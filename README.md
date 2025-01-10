@@ -7,7 +7,7 @@ A collection of poker video annotations.
 Download the videos.
 
 ```console
-yt-dlp -a data/urls.txt -o 'data/videos/%(title)s.%(ext)s' -u [username] -p [password]
+yt-dlp -a data/urls.txt -o 'data/videos/%(title)s%(ext)s' -u [username] -p [password]
 ```
 
 Take screenshots.
