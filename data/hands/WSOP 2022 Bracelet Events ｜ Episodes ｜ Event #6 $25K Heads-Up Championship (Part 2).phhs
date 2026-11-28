@@ -1,0 +1,179 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [4800000, 4800000]
+actions = ['d dh p1 ????', 'd dh p2 3s2c', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #6 $25K Heads-Up Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 1
+players = ['VOGELSANG', 'SMITH']
+finishing_stacks = [4810000, 4790000]
+_time = '0:03:00'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [4790000, 4810000]
+actions = ['d dh p1 AsKd', 'd dh p2 5h5c', 'p2 cbr 50000', 'p1 cbr 200000', 'p2 cc', 'd db 6s4c3h', 'p1 cc', 'p2 cbr 125000', 'p1 cc', 'd db 8c', 'p1 cc', 'p2 cbr 250000', 'p1 cc', 'd db 3d', 'p1 cc', 'p2 cc', 'p1 sm AsKd', 'p2 sm 5h5c']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #6 $25K Heads-Up Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 2
+players = ['SMITH', 'VOGELSANG']
+finishing_stacks = [4215000, 5385000]
+_time = '0:03:30'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [4155000, 5445000]
+actions = ['d dh p1 Jc3h', 'd dh p2 Ah5h', 'p2 cbr 50000', 'p1 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #6 $25K Heads-Up Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 3
+players = ['SMITH', 'VOGELSANG']
+finishing_stacks = [4135000, 5465000]
+_time = '0:08:18'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [3880000, 5720000]
+actions = ['d dh p1 AdQs', 'd dh p2 Qd5d', 'p2 cbr 60000', 'p1 cbr 250000', 'p2 cc', 'd db TdTc9s', 'p1 cc', 'p2 cbr 125000', 'p1 cc', 'd db 8s', 'p1 cc', 'p2 cc', 'd db 4h', 'p1 cc', 'p2 cbr 475000', 'p1 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #6 $25K Heads-Up Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 4
+players = ['SMITH', 'VOGELSANG']
+finishing_stacks = [3505000, 6095000]
+_time = '0:10:02'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [15000, 30000]
+min_bet = 30000
+starting_stacks = [6140000, 3460000]
+actions = ['d dh p1 Ad4s', 'd dh p2 Ts5c', 'p2 cbr 70000', 'p1 cc', 'd db 6d4c9s', 'p1 cc', 'p2 cbr 45000', 'p1 cc', 'd db 8h', 'p1 cc', 'p2 cbr 210000', 'p1 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #6 $25K Heads-Up Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 5
+players = ['VOGELSANG', 'SMITH']
+finishing_stacks = [6025000, 3575000]
+_time = '0:15:06'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [30000, 60000]
+min_bet = 60000
+starting_stacks = [5640000, 3960000]
+actions = ['d dh p1 AsJs', 'd dh p2 Qc4c', 'p2 cbr 135000', 'p1 cbr 460000', 'p2 cc', 'd db AhQd3s', 'p1 cbr 300000', 'p2 cc', 'd db Jd', 'p1 cbr 875000', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #6 $25K Heads-Up Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 6
+players = ['VOGELSANG', 'SMITH']
+finishing_stacks = [6400000, 3200000]
+_time = '0:15:46'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [40000, 80000]
+min_bet = 80000
+starting_stacks = [4230000, 5370000]
+actions = ['d dh p1 8d6h', 'd dh p2 Qd3s', 'p2 cbr 180000', 'p1 cc', 'd db 7c3h6c', 'p1 cc', 'p2 cc', 'd db 8s', 'p1 cbr 200000', 'p2 cc', 'd db 2d', 'p1 cbr 760000', 'p2 cc', 'p1 sm 8d6h', 'p2 sm']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #6 $25K Heads-Up Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 7
+players = ['SMITH', 'VOGELSANG']
+finishing_stacks = [5370000, 4230000]
+_time = '0:21:22'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [50000, 100000]
+min_bet = 100000
+starting_stacks = [5985000, 3615000]
+actions = ['d dh p1 8d2h', 'd dh p2 9d6d', 'p2 cc', 'p1 cc', 'd db 6c2dAd', 'p1 cc', 'p2 cbr 100000', 'p1 cc', 'd db Kd', 'p1 cc', 'p2 cbr 325000', 'p1 cbr 925000', 'p2 cc', 'd db 7h', 'p1 cbr 2490000', 'p2 cc', 'p1 sm 8d2h', 'p2 sm 9d6d']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #6 $25K Heads-Up Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 8
+players = ['SMITH', 'VOGELSANG']
+finishing_stacks = [2370000, 7230000]
+_time = '0:25:42'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [100000, 150000]
+min_bet = 150000
+starting_stacks = [2735000, 6865000]
+actions = ['d dh p1 6h6d', 'd dh p2 Ad5h', 'p2 cc', 'p1 cbr 450000', 'p2 cbr 2735000', 'p1 cc', 'p2 sm Ad5h', 'p1 sm 6h6d', 'd db Qc4sTd', 'd db 8c', 'd db 3h']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #6 $25K Heads-Up Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 9
+players = ['SMITH', 'VOGELSANG']
+finishing_stacks = [5470000, 4130000]
+_time = '0:32:42'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [100000, 150000]
+min_bet = 150000
+starting_stacks = [4130000, 5470000]
+actions = ['d dh p1 AcTc', 'd dh p2 Ah4d', 'p2 cc', 'p1 cbr 550000', 'p2 cbr 4130000', 'p1 cc', 'p2 sm Ah4d', 'p1 sm AcTc', 'd db 4s8h2d', 'd db 7d', 'd db 3s']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #6 $25K Heads-Up Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 10
+players = ['VOGELSANG', 'SMITH']
+finishing_stacks = [0, 9600000]
+_time = '0:38:12'

@@ -1,0 +1,284 @@
+[1]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [15000, 30000, 0, 0, 0, 0]
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [910000, 1200000, 870000, 205000, 1180000, 2145000]
+actions = ['d dh p1 Qs3c', 'd dh p2 5h2d', 'd dh p3 ????', 'd dh p4 Th6s', 'd dh p5 KdQc', 'd dh p6 9d4h', 'p3 f', 'p4 f', 'p5 cbr 60000', 'p6 f', 'p1 f', 'p2 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #44 $3K Limit Hold'em (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 1
+players = ['HSIUNG', 'DENG', 'ICHINOSE', 'CHANTHABOUASY', 'HANSEN', 'ERICKSON']
+finishing_stacks = [895000, 1170000, 870000, 205000, 1225000, 2145000]
+_time = '0:02:04'
+
+[2]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [15000, 30000, 0, 0, 0, 0]
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [1170000, 870000, 205000, 1225000, 2145000, 895000]
+actions = ['d dh p1 Kd3s', 'd dh p2 AsQc', 'd dh p3 9h8h', 'd dh p4 Qd2c', 'd dh p5 Qh2d', 'd dh p6 9s7c', 'p3 cbr 60000', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db 2s6dKs', 'p2 cc', 'p3 cbr 30000', 'p2 cc', 'd db 6c', 'p2 cc', 'p3 cc', 'd db Kc', 'p2 cc', 'p3 cbr 60000', 'p2 cc', 'p3 sm 9h8h', 'p2 sm AsQc']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #44 $3K Limit Hold'em (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 2
+players = ['DENG', 'ICHINOSE', 'CHANTHABOUASY', 'HANSEN', 'ERICKSON', 'HSIUNG']
+finishing_stacks = [1155000, 1035000, 55000, 1225000, 2145000, 895000]
+_time = '0:03:10'
+
+[3]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [15000, 30000, 0, 0, 0, 0]
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [1035000, 55000, 1225000, 2145000, 895000, 1155000]
+actions = ['d dh p1 Ah8h', 'd dh p2 QhTs', 'd dh p3 7c6h', 'd dh p4 4d3h', 'd dh p5 Js9d', 'd dh p6 Qc6d', 'p3 f', 'p4 f', 'p5 cbr 60000', 'p6 f', 'p1 cc', 'p2 cc', 'd db 4h7s7d', 'p1 cc', 'p5 cc', 'd db As', 'p1 cc', 'p5 cc', 'd db Jc', 'p1 cbr 60000', 'p5 f', 'p1 sm Ah8h', 'p2 sm QhTs']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #44 $3K Limit Hold'em (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 3
+players = ['ICHINOSE', 'CHANTHABOUASY', 'HANSEN', 'ERICKSON', 'HSIUNG', 'DENG']
+finishing_stacks = [1150000, 0, 1225000, 2145000, 835000, 1155000]
+_time = '0:05:38'
+
+[4]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0, 0]
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [750000, 1090000, 1265000, 1405000, 2000000]
+actions = ['d dh p1 ????', 'd dh p2 KsKc', 'd dh p3 TsTc', 'd dh p4 ????', 'd dh p5 ????', 'p3 cbr 80000', 'p4 f', 'p5 f', 'p1 f', 'p2 cc', 'd db Qs6s5h', 'p2 cc', 'p3 cbr 40000', 'p2 cc', 'd db 5d', 'p2 cc', 'p3 cbr 80000', 'p2 cbr 160000', 'p3 cc', 'd db 6d', 'p2 cbr 80000', 'p3 cc', 'p2 sm KsKc', 'p3 sm']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #44 $3K Limit Hold'em (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 4
+players = ['HSIUNG', 'DENG', 'ICHINOSE', 'HANSEN', 'ERICKSON']
+finishing_stacks = [730000, 1470000, 905000, 1405000, 2000000]
+_time = '0:09:20'
+
+[5]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0, 0]
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [865000, 1405000, 2000000, 790000, 1450000]
+actions = ['d dh p1 ????', 'd dh p2 QsTc', 'd dh p3 QdJd', 'd dh p4 ????', 'd dh p5 ????', 'p3 cbr 80000', 'p4 f', 'p5 f', 'p1 f', 'p2 cc', 'd db Qc8s8h', 'p2 cc', 'p3 cbr 40000', 'p2 cc', 'd db 3s', 'p2 cc', 'p3 cbr 80000', 'p2 cc', 'd db Th', 'p2 cbr 80000', 'p3 cc', 'p2 sm QsTc', 'p3 sm']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #44 $3K Limit Hold'em (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 5
+players = ['ICHINOSE', 'HANSEN', 'ERICKSON', 'HSIUNG', 'DENG']
+finishing_stacks = [845000, 1705000, 1720000, 790000, 1450000]
+_time = '0:12:00'
+
+[6]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0, 0]
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [1440000, 970000, 1710000, 585000, 1805000]
+actions = ['d dh p1 AhKd', 'd dh p2 QcJd', 'd dh p3 4d3c', 'd dh p4 7d2h', 'd dh p5 4s3h', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 80000', 'p2 cc', 'd db KcThAd', 'p1 cbr 40000', 'p2 cc', 'd db 2d', 'p1 cbr 80000', 'p2 cbr 160000', 'p1 cc', 'd db Td', 'p1 cc', 'p2 cbr 80000', 'p1 cc', 'p2 sm QcJd', 'p1 sm']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #44 $3K Limit Hold'em (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 6
+players = ['ERICKSON', 'HSIUNG', 'DENG', 'ICHINOSE', 'HANSEN']
+finishing_stacks = [1080000, 1330000, 1710000, 585000, 1805000]
+_time = '0:14:42'
+
+[7]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0, 0]
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [1330000, 1710000, 585000, 1805000, 1080000]
+actions = ['d dh p1 3s2d', 'd dh p2 AcQh', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 JhTc', 'p3 f', 'p4 f', 'p5 cbr 80000', 'p1 f', 'p2 cbr 120000', 'p5 cc', 'd db 9s8d4s', 'p2 cbr 40000', 'p5 cc', 'd db 6c', 'p2 cbr 80000', 'p5 cc', 'd db 6s', 'p2 cc', 'p5 cbr 80000', 'p2 cc', 'p5 sm JhTc', 'p2 sm AcQh']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #44 $3K Limit Hold'em (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 7
+players = ['HSIUNG', 'DENG', 'ICHINOSE', 'HANSEN', 'ERICKSON']
+finishing_stacks = [1310000, 2050000, 585000, 1805000, 760000]
+_time = '0:18:00'
+
+[8]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [25000, 50000, 0, 0, 0]
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [720000, 1370000, 1970000, 725000, 1725000]
+actions = ['d dh p1 Jc8h', 'd dh p2 3s3c', 'd dh p3 9c6d', 'd dh p4 Ks7s', 'd dh p5 9d8s', 'p3 f', 'p4 cbr 100000', 'p5 f', 'p1 f', 'p2 cc', 'd db 4s9hAs', 'p2 cc', 'p4 cbr 50000', 'p2 cbr 100000', 'p4 cc', 'd db Kh', 'p2 cbr 100000', 'p4 cc', 'd db 7c', 'p2 cc', 'p4 cbr 100000', 'p2 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #44 $3K Limit Hold'em (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 8
+players = ['ERICKSON', 'HSIUNG', 'DENG', 'ICHINOSE', 'HANSEN']
+finishing_stacks = [695000, 1070000, 1970000, 1050000, 1725000]
+_time = '0:21:24'
+
+[9]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [25000, 50000, 0, 0, 0]
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [1070000, 1970000, 1050000, 1725000, 695000]
+actions = ['d dh p1 Js4c', 'd dh p2 Th8h', 'd dh p3 Qd3h', 'd dh p4 8s3s', 'd dh p5 Kh2c', 'p3 f', 'p4 f', 'p5 f', 'p1 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #44 $3K Limit Hold'em (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 9
+players = ['HSIUNG', 'DENG', 'ICHINOSE', 'HANSEN', 'ERICKSON']
+finishing_stacks = [1045000, 1995000, 1050000, 1725000, 695000]
+_time = '0:23:32'
+
+[10]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [25000, 50000, 0, 0, 0]
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [1995000, 1050000, 1725000, 695000, 1045000]
+actions = ['d dh p1 AdKc', 'd dh p2 Ah9c', 'd dh p3 8c3c', 'd dh p4 QhQc', 'd dh p5 Tc5s', 'p3 f', 'p4 cbr 100000', 'p5 f', 'p1 cbr 150000', 'p2 f', 'p4 cc', 'd db 4c7d3h', 'p1 cbr 50000', 'p4 cc', 'd db 5d', 'p1 cc', 'p4 cbr 100000', 'p1 cc', 'd db 8s', 'p1 cc', 'p4 cbr 100000', 'p1 cc', 'p4 sm QhQc', 'p1 sm']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #44 $3K Limit Hold'em (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 10
+players = ['DENG', 'ICHINOSE', 'HANSEN', 'ERICKSON', 'HSIUNG']
+finishing_stacks = [1595000, 1000000, 1725000, 1145000, 1045000]
+_time = '0:24:16'
+
+[11]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [25000, 50000, 0, 0, 0]
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [1045000, 870000, 1595000, 1050000, 1950000]
+actions = ['d dh p1 Jd4h', 'd dh p2 8h8d', 'd dh p3 Kc5d', 'd dh p4 AsQh', 'd dh p5 Qd8c', 'p3 f', 'p4 cbr 100000', 'p5 f', 'p1 f', 'p2 cc', 'd db 9h9c5h', 'p2 cc', 'p4 cc', 'd db 6h', 'p2 cbr 100000', 'p4 cc', 'd db Ad', 'p2 cc', 'p4 cbr 100000', 'p2 cc', 'p4 sm AsQh', 'p2 sm']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #44 $3K Limit Hold'em (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 11
+players = ['ERICKSON', 'HSIUNG', 'DENG', 'ICHINOSE', 'HANSEN']
+finishing_stacks = [1020000, 570000, 1595000, 1375000, 1950000]
+_time = '0:27:36'
+
+[12]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [25000, 50000, 0, 0, 0]
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [1900000, 1020000, 445000, 1495000, 1650000]
+actions = ['d dh p1 6d3d', 'd dh p2 KcTs', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cbr 100000', 'p1 cc', 'd db 4sKd8d', 'p1 cc', 'p2 cbr 50000', 'p1 cc', 'd db 3s', 'p1 cbr 100000', 'p2 cc', 'd db 9d', 'p1 cbr 100000', 'p2 cc', 'p1 sm 6d3d', 'p2 sm']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #44 $3K Limit Hold'em (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 12
+players = ['HANSEN', 'ERICKSON', 'HSIUNG', 'DENG', 'ICHINOSE']
+finishing_stacks = [2250000, 670000, 445000, 1495000, 1650000]
+_time = '0:30:06'
+
+[13]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [25000, 50000, 0, 0, 0]
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [570000, 1720000, 1600000, 1975000, 645000]
+actions = ['d dh p1 Th9s', 'd dh p2 9h5h', 'd dh p3 8c6d', 'd dh p4 JsJc', 'd dh p5 4c2h', 'p3 f', 'p4 cbr 100000', 'p5 f', 'p1 f', 'p2 cc', 'd db 8dAhQh', 'p2 cc', 'p4 cbr 50000', 'p2 cc', 'd db Qd', 'p2 cc', 'p4 cc', 'd db Ks', 'p2 cbr 100000', 'p4 cc', 'p2 sm 9h5h', 'p4 sm JsJc']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #44 $3K Limit Hold'em (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 13
+players = ['HSIUNG', 'DENG', 'ICHINOSE', 'HANSEN', 'ERICKSON']
+finishing_stacks = [545000, 1470000, 1600000, 2250000, 645000]
+_time = '0:32:08'
+
+[14]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [25000, 50000, 0, 0, 0]
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [570000, 1820000, 1300000, 2325000, 495000]
+actions = ['d dh p1 ????', 'd dh p2 KcQs', 'd dh p3 AdAc', 'd dh p4 ????', 'd dh p5 ????', 'p3 cbr 100000', 'p4 f', 'p5 f', 'p1 f', 'p2 cc', 'd db Ks9d9s', 'p2 cc', 'p3 cbr 50000', 'p2 cbr 100000', 'p3 cc', 'd db 3d', 'p2 cbr 100000', 'p3 cbr 200000', 'p2 cc', 'd db Qh', 'p2 cc', 'p3 cbr 100000', 'p2 cc', 'p3 sm AdAc', 'p2 sm']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #44 $3K Limit Hold'em (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 14
+players = ['HSIUNG', 'DENG', 'ICHINOSE', 'HANSEN', 'ERICKSON']
+finishing_stacks = [545000, 1320000, 1825000, 2325000, 495000]
+_time = '0:34:24'
+
+[15]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [30000, 60000, 0, 0, 0]
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [495000, 1445000, 1875000, 2275000, 420000]
+actions = ['d dh p1 KdTc', 'd dh p2 6h2c', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 2s2h', 'p3 f', 'p4 f', 'p5 cbr 120000', 'p1 cbr 180000', 'p2 f', 'p5 cc', 'd db 4s6d9c', 'p1 cbr 60000', 'p5 cbr 120000', 'p1 cc', 'd db Jh', 'p1 cc', 'p5 cbr 120000', 'p1 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #44 $3K Limit Hold'em (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 15
+players = ['HSIUNG', 'DENG', 'ICHINOSE', 'HANSEN', 'ERICKSON']
+finishing_stacks = [195000, 1385000, 1875000, 2275000, 780000]
+_time = '0:37:44'

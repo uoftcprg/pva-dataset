@@ -1,0 +1,4990 @@
+[
+ {
+  "time": "0:01:18",
+  "variant": "NT",
+  "players": [
+   "HOY",
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   11650000,
+   4425000,
+   12775000,
+   4675000,
+   16575000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 9d7s",
+   "d dh p2 AdJh",
+   "d dh p3 JsJc",
+   "d dh p4 Qc4c",
+   "d dh p5 Ks9s",
+   "p3 cbr 500000",
+   "p4 f",
+   "p5 cbr 1300000",
+   "p1 f",
+   "p2 f",
+   "p3 cbr 3600000",
+   "p5 f"
+  ],
+  "pot": 5525000,
+  "error": null
+ },
+ {
+  "time": "0:03:42",
+  "variant": "NT",
+  "players": [
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY"
+  ],
+  "starting_stacks": [
+   3925000,
+   14700000,
+   4675000,
+   15275000,
+   11525000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 As8d",
+   "d dh p2 7s6s",
+   "d dh p3 Js3c",
+   "d dh p4 Td6c",
+   "d dh p5 9c8c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 500000",
+   "p1 cbr 3925000",
+   "p2 f",
+   "p5 f"
+  ],
+  "pot": 4925000,
+  "error": null
+ },
+ {
+  "time": "0:05:06",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "STAMM"
+  ],
+  "starting_stacks": [
+   14200000,
+   4675000,
+   15275000,
+   11025000,
+   4925000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Tc5h",
+   "d dh p2 4c2s",
+   "d dh p3 Th5s",
+   "d dh p4 Kc6s",
+   "d dh p5 Qd7c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 625000,
+  "error": null
+ },
+ {
+  "time": "0:06:00",
+  "variant": "NT",
+  "players": [
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "STAMM",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   4800000,
+   15275000,
+   11025000,
+   4925000,
+   14075000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Ts7c",
+   "d dh p2 9s5s",
+   "d dh p3 AcTh",
+   "d dh p4 Ad2s",
+   "p3 cbr 500000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 9d2hQh",
+   "p2 cc",
+   "p3 cbr 400000",
+   "p2 cc",
+   "d db 7h",
+   "p2 cc",
+   "p3 cc",
+   "d db 4s",
+   "p2 cc",
+   "p3 cc"
+  ],
+  "pot": 2175000,
+  "error": null
+ },
+ {
+  "time": "0:09:18",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "HOY",
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ"
+  ],
+  "starting_stacks": [
+   16300000,
+   10125000,
+   4925000,
+   14075000,
+   4675000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 8s2c",
+   "d dh p2 9h7h",
+   "d dh p3 KhJs",
+   "d dh p5 Th7d",
+   "p3 cbr 600000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db Ad9c6h",
+   "p2 cc",
+   "p3 cbr 400000",
+   "p2 cc",
+   "d db 3d",
+   "p2 cc",
+   "p3 cbr 900000",
+   "p2 f"
+  ],
+  "pot": 3350000,
+  "error": null
+ },
+ {
+  "time": "0:11:36",
+  "variant": "NT",
+  "players": [
+   "HOY",
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   8825000,
+   6375000,
+   14075000,
+   4675000,
+   16150000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Qc2s",
+   "d dh p2 8d6c",
+   "d dh p3 As6d",
+   "d dh p4 Ah2d",
+   "d dh p5 8s8c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 600000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "0:12:48",
+  "variant": "NT",
+  "players": [
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY"
+  ],
+  "starting_stacks": [
+   5775000,
+   14075000,
+   4675000,
+   16900000,
+   8675000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Qh5c",
+   "d dh p2 Kd2h",
+   "d dh p3 Kc6c",
+   "d dh p4 AdTs",
+   "d dh p5 Th5d",
+   "p3 f",
+   "p4 cbr 600000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "0:14:24",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "STAMM"
+  ],
+  "starting_stacks": [
+   13475000,
+   4675000,
+   17650000,
+   8675000,
+   5625000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 9s7s",
+   "d dh p2 QsTc",
+   "d dh p3 8c6d",
+   "d dh p4 4d2d",
+   "d dh p5 9d6h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db Th7c8h",
+   "p1 cc",
+   "p2 cbr 425000",
+   "p1 cc",
+   "d db Ad",
+   "p1 cc",
+   "p2 cc",
+   "d db Qc",
+   "p1 cc",
+   "p2 cbr 650000",
+   "p1 cc"
+  ],
+  "pot": 3050000,
+  "error": null
+ },
+ {
+  "time": "0:17:12",
+  "variant": "NT",
+  "players": [
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "STAMM",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   6050000,
+   17650000,
+   8675000,
+   5625000,
+   12100000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 9s2c",
+   "d dh p2 9h4c",
+   "d dh p3 Qc6c",
+   "d dh p4 Kh7d",
+   "d dh p5 Th5c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 750000,
+  "error": null
+ },
+ {
+  "time": "0:18:18",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "HOY",
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ"
+  ],
+  "starting_stacks": [
+   17800000,
+   8675000,
+   5625000,
+   12100000,
+   5900000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 7c3d",
+   "d dh p2 Kd4s",
+   "d dh p3 Ac3h",
+   "d dh p4 9c3c",
+   "d dh p5 AhTd",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 600000",
+   "p1 f",
+   "p2 cc",
+   "d db 7s8hAd",
+   "p2 cc",
+   "p5 cbr 825000",
+   "p2 f"
+  ],
+  "pot": 2475000,
+  "error": null
+ },
+ {
+  "time": "0:20:30",
+  "variant": "NT",
+  "players": [
+   "HOY",
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   7775000,
+   5625000,
+   12100000,
+   6950000,
+   17650000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Qs5h",
+   "d dh p2 Qh8c",
+   "d dh p3 4h4c",
+   "d dh p4 5d3d",
+   "d dh p5 9s3s",
+   "p3 cbr 600000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "0:21:36",
+  "variant": "NT",
+  "players": [
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY"
+  ],
+  "starting_stacks": [
+   5025000,
+   12850000,
+   6950000,
+   17650000,
+   7625000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 7d3h",
+   "d dh p2 As9s",
+   "d dh p3 3s2d",
+   "d dh p4 JdTd",
+   "d dh p5 Kc4s",
+   "p3 f",
+   "p4 cbr 600000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db Kd8s8c",
+   "p2 cc",
+   "p4 cbr 450000",
+   "p2 cc",
+   "d db 6s",
+   "p2 cc",
+   "p4 cc",
+   "d db 7s",
+   "p2 cbr 1300000",
+   "p4 f"
+  ],
+  "pot": 3850000,
+  "error": null
+ },
+ {
+  "time": "0:24:06",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "STAMM"
+  ],
+  "starting_stacks": [
+   14050000,
+   6950000,
+   16600000,
+   7625000,
+   4875000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Kd8s",
+   "d dh p2 Jh4h",
+   "d dh p3 Ks7s",
+   "d dh p4 QhJs",
+   "d dh p5 5s3d",
+   "p3 cbr 600000",
+   "p4 cc",
+   "p5 f",
+   "p1 cbr 2500000",
+   "p2 f",
+   "p3 f",
+   "p4 f"
+  ],
+  "pot": 4300000,
+  "error": null
+ },
+ {
+  "time": "0:26:18",
+  "variant": "NT",
+  "players": [
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "STAMM",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   6350000,
+   16000000,
+   7025000,
+   4875000,
+   15850000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Ks2s",
+   "d dh p2 Ts8s",
+   "d dh p3 Td5d",
+   "d dh p4 Jd9d",
+   "p3 f",
+   "p4 cbr 600000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 9s7d8h",
+   "p2 cc",
+   "p4 cbr 700000",
+   "p2 cbr 4275000",
+   "p4 cc",
+   "d db Ac",
+   "d db Qh"
+  ],
+  "pot": 10200000,
+  "error": null
+ },
+ {
+  "time": "0:30:36",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "HOY",
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ"
+  ],
+  "starting_stacks": [
+   10825000,
+   7025000,
+   10200000,
+   15850000,
+   6200000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Qh9c",
+   "d dh p2 Kd9d",
+   "d dh p3 Ts8d",
+   "d dh p4 As3h",
+   "d dh p5 Qd2s",
+   "p3 f",
+   "p4 cbr 600000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 7d7cTd",
+   "p2 cc",
+   "p4 cc",
+   "d db 6d",
+   "p2 cbr 500000",
+   "p4 f"
+  ],
+  "pot": 2150000,
+  "error": null
+ },
+ {
+  "time": "0:34:00",
+  "variant": "NT",
+  "players": [
+   "HOY",
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   7775000,
+   10200000,
+   15250000,
+   6200000,
+   10675000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 8d8c",
+   "d dh p2 8h4s",
+   "d dh p3 9h5s",
+   "d dh p4 Jc9s",
+   "d dh p5 Ad6s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 600000",
+   "p1 cc",
+   "p2 f",
+   "d db 3cQdQh",
+   "p1 cc",
+   "p5 cbr 350000",
+   "p1 cc",
+   "d db Js",
+   "p1 cc",
+   "p5 cc",
+   "d db 9c",
+   "p1 cc",
+   "p5 cc"
+  ],
+  "pot": 2500000,
+  "error": null
+ },
+ {
+  "time": "0:37:06",
+  "variant": "NT",
+  "players": [
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY"
+  ],
+  "starting_stacks": [
+   9600000,
+   15250000,
+   6200000,
+   9725000,
+   9325000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Kc4c",
+   "d dh p2 7h2d",
+   "d dh p3 6h4s",
+   "d dh p4 KsJd",
+   "d dh p5 8c3s",
+   "p3 f",
+   "p4 cbr 600000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "0:38:30",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "STAMM"
+  ],
+  "starting_stacks": [
+   14650000,
+   6200000,
+   10475000,
+   9325000,
+   9450000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 6d3s",
+   "d dh p2 AsQc",
+   "d dh p3 8c3c",
+   "d dh p4 Jh4d",
+   "d dh p5 3d2s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 750000,
+  "error": null
+ },
+ {
+  "time": "0:39:48",
+  "variant": "NT",
+  "players": [
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "STAMM",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   6350000,
+   10475000,
+   9325000,
+   9450000,
+   14500000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Kd4d",
+   "d dh p2 AhAc",
+   "d dh p3 6d2d",
+   "d dh p4 7s5c",
+   "d dh p5 7h6s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 600000",
+   "p2 cbr 1500000",
+   "p1 f"
+  ],
+  "pot": 2400000,
+  "error": null
+ },
+ {
+  "time": "0:41:36",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "HOY",
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ"
+  ],
+  "starting_stacks": [
+   11075000,
+   9325000,
+   9450000,
+   14500000,
+   5750000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 JsTd",
+   "d dh p2 7h6d",
+   "d dh p3 8c4d",
+   "d dh p4 Jd6s",
+   "d dh p5 8d2s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 7c7d8h",
+   "p1 cc",
+   "p2 cc",
+   "d db 6c",
+   "p1 cbr 300000",
+   "p2 cc",
+   "d db Ah",
+   "p1 cbr 500000",
+   "p2 cbr 2000000",
+   "p1 f"
+  ],
+  "pot": 4000000,
+  "error": null
+ },
+ {
+  "time": "0:45:06",
+  "variant": "NT",
+  "players": [
+   "HOY",
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   10425000,
+   9450000,
+   14500000,
+   5750000,
+   9975000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 QsTc",
+   "d dh p2 9h9c",
+   "d dh p3 KhTh",
+   "d dh p4 8d5s",
+   "d dh p5 9d3d",
+   "p3 cbr 600000",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cbr 2500000",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 4000000,
+  "error": null
+ },
+ {
+  "time": "0:47:54",
+  "variant": "NT",
+  "players": [
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY"
+  ],
+  "starting_stacks": [
+   10650000,
+   13900000,
+   5750000,
+   9975000,
+   9825000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Ks6h",
+   "d dh p2 4c2s",
+   "d dh p3 9h3c",
+   "d dh p4 Th7d",
+   "d dh p5 Jd7s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 600000",
+   "p1 f",
+   "p2 cc",
+   "d db 6d4s5d",
+   "p2 cc",
+   "p5 cbr 500000",
+   "p2 cc",
+   "d db As",
+   "p2 cc",
+   "p5 cbr 2000000",
+   "p2 f"
+  ],
+  "pot": 4650000,
+  "error": null
+ },
+ {
+  "time": "0:50:12",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "STAMM"
+  ],
+  "starting_stacks": [
+   12500000,
+   5750000,
+   9975000,
+   11375000,
+   10500000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Ad4d",
+   "d dh p2 7d3h",
+   "d dh p3 Js9h",
+   "d dh p4 Ac8s",
+   "d dh p5 Kc6c",
+   "p3 f",
+   "p4 cbr 600000",
+   "p5 f",
+   "p1 cc",
+   "p2 f",
+   "d db Td8d2d",
+   "p1 cc",
+   "p4 cbr 500000",
+   "p1 cc",
+   "d db 6h",
+   "p1 cbr 1300000",
+   "p4 cc",
+   "d db 4h",
+   "p1 cbr 3500000",
+   "p4 f"
+  ],
+  "pot": 8900000,
+  "error": null
+ },
+ {
+  "time": "0:56:00",
+  "variant": "NT",
+  "players": [
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "STAMM",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   5150000,
+   9975000,
+   8975000,
+   10500000,
+   15500000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 6d5s",
+   "d dh p2 As5c",
+   "d dh p3 Qs2c",
+   "d dh p4 9h8d",
+   "d dh p5 Qc8c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 600000",
+   "p1 f",
+   "p2 cc",
+   "d db 6cTh3h",
+   "p2 cc",
+   "p5 cbr 550000",
+   "p2 cc",
+   "d db Ac",
+   "p2 cc",
+   "p5 cbr 1500000",
+   "p2 cc",
+   "d db Qh",
+   "p2 cc",
+   "p5 cc"
+  ],
+  "pot": 5750000,
+  "error": null
+ },
+ {
+  "time": "1:00:12",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "HOY",
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ"
+  ],
+  "starting_stacks": [
+   12775000,
+   8975000,
+   10500000,
+   12850000,
+   5000000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 5d3c",
+   "d dh p2 7c4s",
+   "d dh p3 KdTc",
+   "d dh p4 7d5h",
+   "d dh p5 Jd2d",
+   "p3 cbr 600000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "1:01:42",
+  "variant": "NT",
+  "players": [
+   "HOY",
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   8375000,
+   11250000,
+   12850000,
+   5000000,
+   12625000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 9s4d",
+   "d dh p2 Tc7d",
+   "d dh p3 AhQh",
+   "d dh p4 Qd8d",
+   "d dh p5 4c2h",
+   "p3 cbr 600000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "1:02:48",
+  "variant": "NT",
+  "players": [
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY"
+  ],
+  "starting_stacks": [
+   10650000,
+   13600000,
+   5000000,
+   12625000,
+   8225000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 5d2h",
+   "d dh p2 Kd2c",
+   "d dh p3 2s2d",
+   "d dh p4 4d3s",
+   "d dh p5 Th5h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 600000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "1:03:48",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "STAMM"
+  ],
+  "starting_stacks": [
+   13000000,
+   5000000,
+   12625000,
+   8975000,
+   10500000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 9c7s",
+   "d dh p2 Kh3d",
+   "d dh p3 Td2d",
+   "d dh p4 Ks6c",
+   "d dh p5 Tc8c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 600000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "1:04:54",
+  "variant": "NT",
+  "players": [
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "STAMM",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   4400000,
+   12625000,
+   8975000,
+   11250000,
+   12850000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 8h4c",
+   "d dh p2 Jc2h",
+   "d dh p3 9s3s",
+   "d dh p4 Jd8d",
+   "d dh p5 As6d",
+   "p3 f",
+   "p4 cbr 600000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "1:05:48",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "HOY",
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ"
+  ],
+  "starting_stacks": [
+   12025000,
+   8975000,
+   12000000,
+   12850000,
+   4250000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 ThTc",
+   "d dh p2 7d6h",
+   "d dh p3 6d6c",
+   "p3 cbr 600000",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db KhTd7c",
+   "p1 cc",
+   "p2 cc",
+   "p3 cc",
+   "d db Ah",
+   "p1 cbr 1200000",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 3300000,
+  "error": null
+ },
+ {
+  "time": "1:09:18",
+  "variant": "NT",
+  "players": [
+   "HOY",
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   8075000,
+   11400000,
+   12850000,
+   4250000,
+   13525000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Ad9d",
+   "d dh p2 Ts2d",
+   "d dh p3 QsTc",
+   "d dh p4 8s4h",
+   "d dh p5 Ac5d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 800000",
+   "p1 cbr 2000000",
+   "p2 f",
+   "p5 f"
+  ],
+  "pot": 3600000,
+  "error": null
+ },
+ {
+  "time": "1:11:12",
+  "variant": "NT",
+  "players": [
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY"
+  ],
+  "starting_stacks": [
+   10600000,
+   12850000,
+   4250000,
+   12725000,
+   9675000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 AsJh",
+   "d dh p2 8s7s",
+   "d dh p3 5h3c",
+   "d dh p4 AdKh",
+   "d dh p5 6d2c",
+   "p3 f",
+   "p4 cbr 800000",
+   "p5 f",
+   "p1 cbr 2500000",
+   "p2 f",
+   "p4 cbr 10600000",
+   "p1 f"
+  ],
+  "pot": 13900000,
+  "error": null
+ },
+ {
+  "time": "1:13:18",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "STAMM"
+  ],
+  "starting_stacks": [
+   12050000,
+   4250000,
+   16025000,
+   9675000,
+   8100000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 6d5s",
+   "d dh p2 8d2s",
+   "d dh p3 9c4d",
+   "d dh p4 AdJh",
+   "d dh p5 As4s",
+   "p3 f",
+   "p4 cbr 800000",
+   "p5 cbr 2300000",
+   "p1 f",
+   "p2 f",
+   "p4 cc",
+   "d db 5cTs2d",
+   "p4 cc",
+   "p5 cc",
+   "d db Kd",
+   "p4 cc",
+   "p5 cbr 2500000",
+   "p4 f"
+  ],
+  "pot": 8100000,
+  "error": null
+ },
+ {
+  "time": "1:16:06",
+  "variant": "NT",
+  "players": [
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "STAMM",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   3450000,
+   16025000,
+   7375000,
+   11400000,
+   11850000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Qd2c",
+   "d dh p2 Kc9c",
+   "d dh p3 KhKd",
+   "d dh p4 AcTs",
+   "p3 cbr 800000",
+   "p4 cbr 2500000",
+   "p5 f",
+   "p1 f",
+   "p2 f",
+   "p3 cbr 7375000",
+   "p4 f"
+  ],
+  "pot": 10875000,
+  "error": null
+ },
+ {
+  "time": "1:17:30",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "HOY",
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ"
+  ],
+  "starting_stacks": [
+   15225000,
+   10875000,
+   8900000,
+   11850000,
+   3250000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Qs3s",
+   "d dh p2 5d3c",
+   "d dh p3 Jh2s",
+   "d dh p4 Ks8h",
+   "d dh p5 6s6h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 3250000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 4250000,
+  "error": null
+ },
+ {
+  "time": "1:18:36",
+  "variant": "NT",
+  "players": [
+   "HOY",
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   10075000,
+   8900000,
+   11850000,
+   4250000,
+   15025000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Jh2c",
+   "d dh p2 Jc6c",
+   "d dh p3 7d4d",
+   "d dh p4 Kc5s",
+   "d dh p5 Th6s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 3s2s8s",
+   "p1 cc",
+   "p2 cc",
+   "d db Ad",
+   "p1 cc",
+   "p2 cc",
+   "d db 7h",
+   "p1 cc",
+   "p2 cbr 400000",
+   "p1 f"
+  ],
+  "pot": 1600000,
+  "error": null
+ },
+ {
+  "time": "1:22:12",
+  "variant": "NT",
+  "players": [
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY"
+  ],
+  "starting_stacks": [
+   9300000,
+   11850000,
+   4250000,
+   15025000,
+   9675000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Tc3s",
+   "d dh p2 8d4d",
+   "d dh p3 8s6c",
+   "d dh p4 9s6d",
+   "d dh p5 3c2h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db Jh9cKc",
+   "p1 cbr 400000",
+   "p2 f"
+  ],
+  "pot": 1600000,
+  "error": null
+ },
+ {
+  "time": "1:24:12",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "STAMM"
+  ],
+  "starting_stacks": [
+   11050000,
+   4250000,
+   15025000,
+   9675000,
+   10100000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 8d3h",
+   "d dh p2 8h5s",
+   "d dh p3 AdJd",
+   "d dh p4 Ah4d",
+   "d dh p5 Kd9h",
+   "p3 cbr 800000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "1:25:24",
+  "variant": "NT",
+  "players": [
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "STAMM",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   3450000,
+   16025000,
+   9675000,
+   10100000,
+   10850000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 7c4s",
+   "d dh p2 Ac5h",
+   "d dh p3 7d5c",
+   "d dh p4 QsQc",
+   "d dh p5 Kc9d",
+   "p3 f",
+   "p4 cbr 800000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 9sAd7h",
+   "p2 cc",
+   "p4 cbr 500000",
+   "p2 cc",
+   "d db Td",
+   "p2 cc",
+   "p4 cc",
+   "d db 9h",
+   "p2 cbr 400000",
+   "p4 f"
+  ],
+  "pot": 3600000,
+  "error": null
+ },
+ {
+  "time": "1:29:00",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "HOY",
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ"
+  ],
+  "starting_stacks": [
+   17525000,
+   9675000,
+   8800000,
+   10850000,
+   3250000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Jc6d",
+   "d dh p2 Qh3s",
+   "d dh p3 6c5d",
+   "d dh p4 Qc3h",
+   "d dh p5 Tc5h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 1200000",
+   "p2 f"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "1:30:06",
+  "variant": "NT",
+  "players": [
+   "HOY",
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   8875000,
+   8800000,
+   10850000,
+   3250000,
+   18325000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 9h6h",
+   "d dh p2 8d5c",
+   "d dh p3 AsKc",
+   "d dh p4 7s6c",
+   "d dh p5 8h2h",
+   "p3 cbr 800000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "1:31:12",
+  "variant": "NT",
+  "players": [
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY"
+  ],
+  "starting_stacks": [
+   8000000,
+   11850000,
+   3250000,
+   18325000,
+   8675000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 QcJc",
+   "d dh p2 Ac3h",
+   "d dh p3 Td5d",
+   "d dh p4 Kd9s",
+   "d dh p5 Qh2s",
+   "p3 f",
+   "p4 cbr 800000",
+   "p5 f",
+   "p1 cbr 2100000",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 3700000,
+  "error": null
+ },
+ {
+  "time": "1:33:00",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "STAMM"
+  ],
+  "starting_stacks": [
+   11050000,
+   3250000,
+   17525000,
+   8675000,
+   9600000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Jh9d",
+   "d dh p2 9h4c",
+   "d dh p3 8d3c",
+   "d dh p4 Kd7c",
+   "d dh p5 Td6h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 2850000",
+   "p2 f"
+  ],
+  "pot": 3650000,
+  "error": null
+ },
+ {
+  "time": "1:34:18",
+  "variant": "NT",
+  "players": [
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "STAMM",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   2450000,
+   17525000,
+   8675000,
+   9600000,
+   11850000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Ah8s",
+   "d dh p2 7d2c",
+   "d dh p3 Ts5d",
+   "d dh p4 Kh4c",
+   "d dh p5 Kd2d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 2450000",
+   "p2 f"
+  ],
+  "pot": 3250000,
+  "error": null
+ },
+ {
+  "time": "1:35:12",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "HOY",
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ"
+  ],
+  "starting_stacks": [
+   16725000,
+   8675000,
+   9600000,
+   11850000,
+   3250000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 7s7c",
+   "d dh p2 Tc8c",
+   "d dh p3 Kd4d",
+   "d dh p4 AhTs",
+   "d dh p5 8h3h",
+   "p3 f",
+   "p4 cbr 800000",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 3cThKc",
+   "p1 cc",
+   "p2 cc",
+   "p4 cc",
+   "d db Ac",
+   "p1 cc",
+   "p2 cbr 2200000",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 5000000,
+  "error": null
+ },
+ {
+  "time": "1:37:54",
+  "variant": "NT",
+  "players": [
+   "HOY",
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   10275000,
+   9600000,
+   11050000,
+   3250000,
+   15925000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 As3d",
+   "d dh p2 Kd7s",
+   "d dh p3 9s8s",
+   "d dh p4 8d5h",
+   "d dh p5 8c2d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 800000",
+   "p2 cbr 2000000",
+   "p1 cbr 9200000",
+   "p2 f"
+  ],
+  "pot": 11600000,
+  "error": null
+ },
+ {
+  "time": "1:40:42",
+  "variant": "NT",
+  "players": [
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY"
+  ],
+  "starting_stacks": [
+   7200000,
+   11050000,
+   3250000,
+   15925000,
+   12675000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Qh4h",
+   "d dh p2 9h8s",
+   "d dh p3 9c4c",
+   "d dh p4 Kh9d",
+   "d dh p5 Kc3c",
+   "p3 f",
+   "p4 cbr 800000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 7sJsQs",
+   "p2 cc",
+   "p4 cbr 500000",
+   "p2 cc",
+   "d db 4d",
+   "p2 cc",
+   "p4 cbr 1300000",
+   "p2 f"
+  ],
+  "pot": 4500000,
+  "error": null
+ },
+ {
+  "time": "1:43:18",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "STAMM"
+  ],
+  "starting_stacks": [
+   9350000,
+   3250000,
+   17825000,
+   12675000,
+   7000000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 AsTs",
+   "d dh p2 Th5c",
+   "d dh p3 Td2s",
+   "d dh p4 6d3h",
+   "d dh p5 Ah3d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 800000",
+   "p1 cbr 7000000",
+   "p2 f",
+   "p5 f"
+  ],
+  "pot": 8600000,
+  "error": null
+ },
+ {
+  "time": "1:44:42",
+  "variant": "NT",
+  "players": [
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "STAMM",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   2450000,
+   17825000,
+   12675000,
+   6200000,
+   10950000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 9h5s",
+   "d dh p2 Ks7d",
+   "d dh p3 9d3d",
+   "d dh p4 As4h",
+   "d dh p5 7c4s",
+   "p3 f",
+   "p4 cbr 800000",
+   "p5 f",
+   "p1 f",
+   "p2 cbr 2100000",
+   "p4 f"
+  ],
+  "pot": 3500000,
+  "error": null
+ },
+ {
+  "time": "1:46:48",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "HOY",
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ"
+  ],
+  "starting_stacks": [
+   18825000,
+   12675000,
+   5400000,
+   10950000,
+   2250000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 9d2c",
+   "d dh p2 5d2s",
+   "d dh p3 KcQd",
+   "d dh p4 6c2h",
+   "d dh p5 8s6d",
+   "p3 cbr 800000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "1:47:48",
+  "variant": "NT",
+  "players": [
+   "HOY",
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   11875000,
+   6400000,
+   10950000,
+   2250000,
+   18625000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 QsQh",
+   "d dh p2 6s3s",
+   "d dh p3 7c2s",
+   "d dh p4 7d5c",
+   "d dh p5 Kh3h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 800000",
+   "p1 cbr 2200000",
+   "p2 f",
+   "p5 cc",
+   "d db ThAdKc",
+   "p1 cbr 2000000",
+   "p5 cc",
+   "d db 9d",
+   "p1 cc",
+   "p5 cc",
+   "d db Kd",
+   "p1 cbr 3000000",
+   "p5 cc"
+  ],
+  "pot": 15200000,
+  "error": null
+ },
+ {
+  "time": "1:52:54",
+  "variant": "NT",
+  "players": [
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY"
+  ],
+  "starting_stacks": [
+   5600000,
+   10950000,
+   2250000,
+   26625000,
+   4675000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 AcTc",
+   "d dh p2 7c4s",
+   "d dh p3 Jh5s",
+   "d dh p4 Kh2s",
+   "d dh p5 8h2c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 5600000",
+   "p2 f"
+  ],
+  "pot": 6400000,
+  "error": null
+ },
+ {
+  "time": "1:54:18",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "STAMM"
+  ],
+  "starting_stacks": [
+   10150000,
+   2250000,
+   26625000,
+   4675000,
+   6400000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 5h4h",
+   "d dh p2 7s5d",
+   "d dh p3 Kh8s",
+   "d dh p4 6d5s",
+   "d dh p5 KcJd",
+   "p3 cbr 800000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "1:55:24",
+  "variant": "NT",
+  "players": [
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "STAMM",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   1450000,
+   27625000,
+   4675000,
+   6400000,
+   9950000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 8h6c",
+   "d dh p2 Jc2h",
+   "d dh p3 4h2s",
+   "d dh p4 AhKc",
+   "d dh p5 7d2d",
+   "p3 f",
+   "p4 cbr 800000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "1:56:24",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "HOY",
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ"
+  ],
+  "starting_stacks": [
+   26825000,
+   4675000,
+   7400000,
+   9950000,
+   1250000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Ad9d",
+   "d dh p2 Qh7s",
+   "d dh p3 8s3s",
+   "d dh p4 Jc5h",
+   "d dh p5 Qd2c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 1000000",
+   "p2 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "1:57:54",
+  "variant": "NT",
+  "players": [
+   "HOY",
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   3875000,
+   7400000,
+   9950000,
+   1250000,
+   27625000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 8d4c",
+   "d dh p2 6d5c",
+   "d dh p3 QdTh",
+   "d dh p4 7d3s",
+   "d dh p5 Js7c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 800000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "1:59:12",
+  "variant": "NT",
+  "players": [
+   "STAMM",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY"
+  ],
+  "starting_stacks": [
+   6600000,
+   9950000,
+   1250000,
+   28625000,
+   3675000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 AhKc",
+   "d dh p2 AsJc",
+   "d dh p3 KdQh",
+   "d dh p4 8c2s",
+   "d dh p5 Jd9c",
+   "p3 cbr 1250000",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 6600000",
+   "p2 cc",
+   "d db 7cJh8d",
+   "d db Qd",
+   "d db 5h"
+  ],
+  "pot": 14850000,
+  "error": null
+ },
+ {
+  "time": "2:02:48",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY"
+  ],
+  "starting_stacks": [
+   13650000,
+   4150000,
+   28625000,
+   3675000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 2s2d",
+   "d dh p2 4c2h",
+   "d dh p3 Ac9h",
+   "d dh p4 9c5c",
+   "p3 cbr 800000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "2:05:54",
+  "variant": "NT",
+  "players": [
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   3350000,
+   29625000,
+   3675000,
+   13450000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 6c4d",
+   "d dh p2 Ks5s",
+   "d dh p3 Qs4s",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "2:06:30",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "HOY",
+   "MELSON",
+   "SCHWARTZ"
+  ],
+  "starting_stacks": [
+   29825000,
+   3675000,
+   13450000,
+   3150000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Kd5s",
+   "d dh p2 Ts2s",
+   "d dh p3 AhQs",
+   "d dh p4 Jd6c",
+   "p3 cbr 800000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "2:07:48",
+  "variant": "NT",
+  "players": [
+   "HOY",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   2875000,
+   14450000,
+   3150000,
+   29625000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Tc6s",
+   "d dh p2 AdKc",
+   "d dh p3 Jh4h",
+   "d dh p4 9d8h",
+   "p3 f",
+   "p4 cbr 800000",
+   "p1 f",
+   "p2 cbr 14050000",
+   "p4 f"
+  ],
+  "pot": 15450000,
+  "error": null
+ },
+ {
+  "time": "2:09:54",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY"
+  ],
+  "starting_stacks": [
+   15450000,
+   3150000,
+   28825000,
+   2675000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Qc3h",
+   "d dh p2 8c2h",
+   "d dh p3 9s6s",
+   "d dh p4 Ah3d",
+   "p3 f",
+   "p4 cbr 2675000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 3925000,
+  "error": null
+ },
+ {
+  "time": "2:10:30",
+  "variant": "NT",
+  "players": [
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   2150000,
+   28825000,
+   3925000,
+   15200000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Tc5d",
+   "d dh p2 7d3h",
+   "d dh p3 6s4c",
+   "d dh p4 AdKd",
+   "p3 f",
+   "p4 cbr 1000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2250000,
+  "error": null
+ },
+ {
+  "time": "2:11:24",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "HOY",
+   "MELSON",
+   "SCHWARTZ"
+  ],
+  "starting_stacks": [
+   27825000,
+   3925000,
+   16450000,
+   1900000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 AhKd",
+   "d dh p2 Jc7d",
+   "d dh p3 Qh6d",
+   "d dh p4 Td8h",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 3425000",
+   "p2 f"
+  ],
+  "pot": 4425000,
+  "error": null
+ },
+ {
+  "time": "2:12:30",
+  "variant": "NT",
+  "players": [
+   "HOY",
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   2925000,
+   16450000,
+   1900000,
+   28825000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Qd9s",
+   "d dh p2 KsTd",
+   "d dh p3 KhTs",
+   "d dh p4 9c7h",
+   "p3 cbr 1900000",
+   "p4 f",
+   "p1 f",
+   "p2 cc",
+   "d db As6d3h",
+   "d db 8d"
+  ],
+  "pot": 4550000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "2:14:24",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY"
+  ],
+  "starting_stacks": [
+   16325000,
+   2275000,
+   28825000,
+   2675000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 KdTd",
+   "d dh p2 Jd2c",
+   "d dh p3 9h9d",
+   "d dh p4 QcJs",
+   "p3 cbr 1000000",
+   "p4 cbr 2675000",
+   "p1 f",
+   "p2 f",
+   "p3 cc",
+   "d db Kc8hQh",
+   "d db 3d",
+   "d db Jh"
+  ],
+  "pot": 6600000,
+  "error": null
+ },
+ {
+  "time": "2:17:06",
+  "variant": "NT",
+  "players": [
+   "SCHWARTZ",
+   "YOSIFOV",
+   "HOY",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   1275000,
+   26150000,
+   6600000,
+   16075000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 7h5s",
+   "d dh p2 8c3s",
+   "d dh p3 3h3c",
+   "d dh p4 5h4s",
+   "p3 cbr 1000000",
+   "p4 f",
+   "p1 cbr 1275000",
+   "p2 f",
+   "p3 cc",
+   "d db Kd6cAs",
+   "d db 4c",
+   "d db Tc"
+  ],
+  "pot": 3550000,
+  "error": null
+ },
+ {
+  "time": "2:19:54",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "HOY",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   25150000,
+   8875000,
+   16075000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 JhTs",
+   "d dh p2 5h5d",
+   "d dh p3 Qd6s",
+   "p3 f",
+   "p1 cc",
+   "p2 cbr 1500000",
+   "p1 cc",
+   "d db 4h7sAc",
+   "p1 cc",
+   "p2 cbr 2500000",
+   "p1 f"
+  ],
+  "pot": 6000000,
+  "error": null
+ },
+ {
+  "time": "2:22:12",
+  "variant": "NT",
+  "players": [
+   "HOY",
+   "MELSON",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   10375000,
+   16075000,
+   23650000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 9d5d",
+   "d dh p2 Ac5h",
+   "d dh p3 9s9h",
+   "p3 cbr 1000000",
+   "p1 f",
+   "p2 cc",
+   "d db 8h4h8s",
+   "p2 cc",
+   "p3 cbr 650000",
+   "p2 cc",
+   "d db Jd",
+   "p2 cc",
+   "p3 cc",
+   "d db Jh",
+   "p2 cbr 1500000",
+   "p3 cc"
+  ],
+  "pot": 7050000,
+  "error": null
+ },
+ {
+  "time": "2:24:30",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "YOSIFOV",
+   "HOY"
+  ],
+  "starting_stacks": [
+   12425000,
+   27550000,
+   10125000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p2 Kd4d",
+   "d dh p3 7d5c",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 3s2c9d",
+   "p1 cc",
+   "p2 cbr 500000",
+   "p1 f"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "2:26:26",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "HOY",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   28050000,
+   10125000,
+   11925000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 4s3h",
+   "d dh p2 Ks8h",
+   "d dh p3 7c2d",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 8sTh4d",
+   "p1 cc",
+   "p2 cc",
+   "d db 6s",
+   "p1 cc",
+   "p2 cbr 500000",
+   "p1 cc",
+   "d db Js",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 2500000,
+  "error": null
+ },
+ {
+  "time": "2:27:30",
+  "variant": "NT",
+  "players": [
+   "HOY",
+   "MELSON",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   11125000,
+   11925000,
+   27050000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 8d6s",
+   "d dh p2 QdTh",
+   "d dh p3 8s6h",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db QhAcAh",
+   "p1 cc",
+   "p2 cc",
+   "d db Qc",
+   "p1 cc",
+   "p2 cbr 500000",
+   "p1 f"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "2:28:48",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "YOSIFOV",
+   "HOY"
+  ],
+  "starting_stacks": [
+   12425000,
+   27050000,
+   10625000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Td6c",
+   "d dh p2 9h2c",
+   "d dh p3 7d2s",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 1250000,
+  "error": null
+ },
+ {
+  "time": "2:29:36",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "HOY",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   27300000,
+   10625000,
+   12175000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 4d2s",
+   "d dh p2 Kd9s",
+   "d dh p3 QcJd",
+   "p3 cbr 1000000",
+   "p1 f",
+   "p2 cc",
+   "d db Ac7c8s",
+   "p2 cc",
+   "p3 cbr 700000",
+   "p2 f"
+  ],
+  "pot": 3450000,
+  "error": null
+ },
+ {
+  "time": "2:30:54",
+  "variant": "NT",
+  "players": [
+   "HOY",
+   "MELSON",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   9125000,
+   13925000,
+   27050000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 5d4s",
+   "d dh p2 3s2c",
+   "d dh p3 Ts5c",
+   "p3 f",
+   "p1 cc",
+   "p2 cbr 1600000",
+   "p1 f"
+  ],
+  "pot": 2600000,
+  "error": null
+ },
+ {
+  "time": "2:32:06",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "YOSIFOV",
+   "HOY"
+  ],
+  "starting_stacks": [
+   14425000,
+   27050000,
+   8625000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 9d2d",
+   "d dh p2 Ac5s",
+   "d dh p3 Jh4h",
+   "p3 cbr 1000000",
+   "p1 f",
+   "p2 cbr 8625000",
+   "p3 f"
+  ],
+  "pot": 10375000,
+  "error": null
+ },
+ {
+  "time": "2:33:18",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "HOY",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   28300000,
+   7625000,
+   14175000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Tc4d",
+   "d dh p2 Qd7c",
+   "d dh p3 8d7d",
+   "p3 cbr 1000000",
+   "p1 f",
+   "p2 cc",
+   "d db Jc5hJs",
+   "p2 cc",
+   "p3 cc",
+   "d db Jh",
+   "p2 cc",
+   "p3 cbr 1000000",
+   "p2 f"
+  ],
+  "pot": 3750000,
+  "error": null
+ },
+ {
+  "time": "2:34:54",
+  "variant": "NT",
+  "players": [
+   "HOY",
+   "MELSON",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   6125000,
+   15925000,
+   28050000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Qs2d",
+   "d dh p2 5h3s",
+   "d dh p3 JhJc",
+   "p3 cbr 1000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2250000,
+  "error": null
+ },
+ {
+  "time": "2:35:48",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "YOSIFOV",
+   "HOY"
+  ],
+  "starting_stacks": [
+   14925000,
+   29300000,
+   5875000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Jd7c",
+   "d dh p2 JhTs",
+   "d dh p3 Ad9s",
+   "p3 cbr 1000000",
+   "p1 f",
+   "p2 cc",
+   "d db 4dQc4c",
+   "p2 cc",
+   "p3 cc",
+   "d db Ks",
+   "p2 cbr 1000000",
+   "p3 f"
+  ],
+  "pot": 3750000,
+  "error": null
+ },
+ {
+  "time": "2:37:42",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "HOY",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   30550000,
+   4875000,
+   14675000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 9c4d",
+   "d dh p2 As8h",
+   "d dh p3 Tc6s",
+   "p3 f",
+   "p1 cc",
+   "p2 cbr 4375000",
+   "p1 f"
+  ],
+  "pot": 5375000,
+  "error": null
+ },
+ {
+  "time": "2:39:12",
+  "variant": "NT",
+  "players": [
+   "HOY",
+   "MELSON",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   5375000,
+   14675000,
+   30050000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ac6d",
+   "d dh p2 KsQh",
+   "d dh p3 Kd5c",
+   "p3 cbr 1000000",
+   "p1 cbr 5375000",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 7375000,
+  "error": null
+ },
+ {
+  "time": "2:40:24",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "YOSIFOV",
+   "HOY"
+  ],
+  "starting_stacks": [
+   13675000,
+   29050000,
+   7375000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 KcQd",
+   "d dh p2 4d3s",
+   "d dh p3 Kd4h",
+   "p3 f",
+   "p1 cc",
+   "p2 cbr 1600000",
+   "p1 cbr 13675000",
+   "p2 f"
+  ],
+  "pot": 15775000,
+  "error": null
+ },
+ {
+  "time": "2:41:54",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "HOY",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   26950000,
+   7375000,
+   15775000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 3c2d",
+   "d dh p2 2h2c",
+   "d dh p3 Td9d",
+   "p3 cbr 1000000",
+   "p1 f",
+   "p2 cbr 6875000",
+   "p3 f"
+  ],
+  "pot": 8625000,
+  "error": null
+ },
+ {
+  "time": "2:43:00",
+  "variant": "NT",
+  "players": [
+   "HOY",
+   "MELSON",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   8625000,
+   14775000,
+   26700000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 AcJd",
+   "d dh p2 Qc9c",
+   "d dh p3 8d5s",
+   "p3 f",
+   "p1 cbr 1000000",
+   "p2 cc",
+   "d db 3sJh9h",
+   "p1 cbr 1000000",
+   "p2 cc",
+   "d db 4s",
+   "p1 cbr 3000000",
+   "p2 cc",
+   "d db 7s",
+   "p1 cbr 3625000",
+   "p2 cc"
+  ],
+  "pot": 17750000,
+  "error": null
+ },
+ {
+  "time": "2:46:12",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "YOSIFOV",
+   "HOY"
+  ],
+  "starting_stacks": [
+   5650000,
+   26700000,
+   17750000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 7d5s",
+   "d dh p2 Jd7c",
+   "d dh p3 Jh5h",
+   "p3 cbr 1000000",
+   "p1 f",
+   "p2 cc",
+   "d db Kc4c7h",
+   "p2 cc",
+   "p3 cbr 1000000",
+   "p2 cc",
+   "d db 4d",
+   "p2 cc",
+   "p3 cc",
+   "d db 5c",
+   "p2 cbr 525000",
+   "p3 cbr 3000000",
+   "p2 cc"
+  ],
+  "pot": 10750000,
+  "error": null
+ },
+ {
+  "time": "2:49:48",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "HOY",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   31950000,
+   12750000,
+   5400000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ks4s",
+   "d dh p2 Tc2c",
+   "d dh p3 JdTh",
+   "p3 cbr 5400000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 6650000,
+  "error": null
+ },
+ {
+  "time": "2:51:00",
+  "variant": "NT",
+  "players": [
+   "HOY",
+   "MELSON",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   11750000,
+   6650000,
+   31700000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Kd5d",
+   "d dh p2 Kh6s",
+   "d dh p3 Jd3s",
+   "p3 f",
+   "p1 cbr 1000000",
+   "p2 cc",
+   "d db TdTcKs",
+   "p1 cbr 1000000",
+   "p2 cbr 2050000",
+   "p1 cbr 5150000",
+   "p2 cc",
+   "d db Qd",
+   "d db Kc"
+  ],
+  "pot": 12800000,
+  "error": null
+ },
+ {
+  "time": "2:54:30",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "YOSIFOV",
+   "HOY"
+  ],
+  "starting_stacks": [
+   6400000,
+   31700000,
+   12000000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 4h4d",
+   "d dh p2 8d5d",
+   "d dh p3 5c3d",
+   "p3 f",
+   "p1 cbr 6400000",
+   "p2 f"
+  ],
+  "pot": 7400000,
+  "error": null
+ },
+ {
+  "time": "2:55:30",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "HOY",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   30700000,
+   12000000,
+   7400000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ah3s",
+   "d dh p2 Td3c",
+   "d dh p3 7h7d",
+   "p3 cbr 7400000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 8650000,
+  "error": null
+ },
+ {
+  "time": "2:56:42",
+  "variant": "NT",
+  "players": [
+   "HOY",
+   "MELSON",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   11000000,
+   8650000,
+   30450000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Js6c",
+   "d dh p2 9s8d",
+   "d dh p3 7h2h",
+   "p3 f",
+   "p1 cbr 1000000",
+   "p2 cc",
+   "d db 7c8c4s",
+   "p1 cbr 1000000",
+   "p2 cbr 7150000",
+   "p1 f"
+  ],
+  "pot": 10650000,
+  "error": null
+ },
+ {
+  "time": "2:58:30",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "YOSIFOV",
+   "HOY"
+  ],
+  "starting_stacks": [
+   10650000,
+   30450000,
+   9000000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Td4d",
+   "d dh p2 9d3s",
+   "d dh p3 Ks9h",
+   "p3 cbr 1000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2250000,
+  "error": null
+ },
+ {
+  "time": "2:59:36",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "HOY",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   29450000,
+   10250000,
+   10400000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ks6d",
+   "d dh p2 Td4h",
+   "d dh p3 Ts8d",
+   "p3 f",
+   "p1 cbr 1500000",
+   "p2 f"
+  ],
+  "pot": 2500000,
+  "error": null
+ },
+ {
+  "time": "3:00:24",
+  "variant": "NT",
+  "players": [
+   "HOY",
+   "MELSON",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   9250000,
+   10400000,
+   30450000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ac7c",
+   "d dh p2 3s3h",
+   "d dh p3 Td2s",
+   "p3 f",
+   "p1 cbr 1000000",
+   "p2 cbr 9250000",
+   "p1 cc",
+   "d db 4sQdKc",
+   "d db 9s",
+   "d db Qc"
+  ],
+  "pot": 19000000,
+  "error": null
+ },
+ {
+  "time": "3:02:36",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   30450000,
+   19650000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 9s2h",
+   "d dh p2 Jc4c",
+   "p2 cc",
+   "p1 cc",
+   "d db 7sAh2d",
+   "p1 cc",
+   "p2 cc",
+   "d db 3c",
+   "p1 cbr 500000",
+   "p2 f"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "3:05:42",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   19150000,
+   30950000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Js8d",
+   "d dh p2 Jh8c",
+   "p2 cbr 1250000",
+   "p1 cc",
+   "d db JcQc7s",
+   "p1 cc",
+   "p2 cc",
+   "d db Kh",
+   "p1 cc",
+   "p2 cc",
+   "d db Td",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 3000000,
+  "error": null
+ },
+ {
+  "time": "3:08:00",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   31200000,
+   18900000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 7s7d",
+   "d dh p2 Ah3s",
+   "p2 cbr 1200000",
+   "p1 cc",
+   "d db KdJdJc",
+   "p1 cc",
+   "p2 cbr 600000",
+   "p1 cc",
+   "d db Js",
+   "p1 cc",
+   "p2 cbr 1100000",
+   "p1 cc",
+   "d db Qd",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 6300000,
+  "error": null
+ },
+ {
+  "time": "3:11:00",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   16000000,
+   34100000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 4h3s",
+   "d dh p2 4d2h",
+   "p2 cc",
+   "p1 cbr 2100000",
+   "p2 f"
+  ],
+  "pot": 3300000,
+  "error": null
+ },
+ {
+  "time": "3:11:36",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   33500000,
+   16600000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Qc8d",
+   "d dh p2 9s7s",
+   "p2 cbr 1300000",
+   "p1 cc",
+   "d db 4sKs7c",
+   "p1 cc",
+   "p2 cbr 1200000",
+   "p1 f"
+  ],
+  "pot": 4400000,
+  "error": null
+ },
+ {
+  "time": "3:13:12",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   18500000,
+   31600000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Kd2c",
+   "d dh p2 Jh8d",
+   "p2 cbr 1300000",
+   "p1 cc",
+   "d db Js4s4c",
+   "p1 cc",
+   "p2 cbr 700000",
+   "p1 f"
+  ],
+  "pot": 3900000,
+  "error": null
+ },
+ {
+  "time": "3:14:42",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   33500000,
+   16600000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 7d2d",
+   "d dh p2 Td4d",
+   "p2 cc",
+   "p1 cc",
+   "d db Ac3c3s",
+   "p1 cc",
+   "p2 cc",
+   "d db 9s",
+   "p1 cc",
+   "p2 cc",
+   "d db 2c",
+   "p1 cbr 600000",
+   "p2 f"
+  ],
+  "pot": 2400000,
+  "error": null
+ },
+ {
+  "time": "3:16:24",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   16000000,
+   34100000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Ah6c",
+   "d dh p2 9c7d",
+   "p2 cc",
+   "p1 cc",
+   "d db 9hThJh",
+   "p1 cc",
+   "p2 cc",
+   "d db 5d",
+   "p1 cbr 3500000",
+   "p2 f"
+  ],
+  "pot": 5300000,
+  "error": null
+ },
+ {
+  "time": "3:18:00",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   33500000,
+   16600000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 7s4d",
+   "d dh p2 9d8d",
+   "p2 cbr 1300000",
+   "p1 f"
+  ],
+  "pot": 2500000,
+  "error": null
+ },
+ {
+  "time": "3:18:54",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   17800000,
+   32300000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Kh3d",
+   "d dh p2 Qh2c",
+   "p2 cc",
+   "p1 cc",
+   "d db Jd9s9h",
+   "p1 cc",
+   "p2 cbr 600000",
+   "p1 cc",
+   "d db 8c",
+   "p1 cc",
+   "p2 cbr 2700000",
+   "p1 f"
+  ],
+  "pot": 5700000,
+  "error": null
+ },
+ {
+  "time": "3:21:00",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   34100000,
+   16000000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 4c3s",
+   "d dh p2 6h5d",
+   "p2 cc",
+   "p1 cc",
+   "d db 7c5h9d",
+   "p1 cc",
+   "p2 cc",
+   "d db Jc",
+   "p1 cc",
+   "p2 cc",
+   "d db Kh",
+   "p1 cbr 600000",
+   "p2 cc"
+  ],
+  "pot": 3000000,
+  "error": null
+ },
+ {
+  "time": "3:22:42",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   17800000,
+   32300000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 8d6h",
+   "d dh p2 2s2d",
+   "p2 cc",
+   "p1 cbr 2100000",
+   "p2 cc",
+   "d db Jc9hTs",
+   "p1 cbr 1600000",
+   "p2 f"
+  ],
+  "pot": 6400000,
+  "error": null
+ },
+ {
+  "time": "3:25:00",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   30200000,
+   19900000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 AsKh",
+   "d dh p2 9h7s",
+   "p2 cc",
+   "p1 cbr 2100000",
+   "p2 f"
+  ],
+  "pot": 3300000,
+  "error": null
+ },
+ {
+  "time": "3:26:06",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   19300000,
+   30800000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 KsQs",
+   "d dh p2 6s2c",
+   "p2 cc",
+   "p1 cbr 2100000",
+   "p2 f"
+  ],
+  "pot": 3300000,
+  "error": null
+ },
+ {
+  "time": "3:27:24",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   30200000,
+   19900000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Ks6s",
+   "d dh p2 7c3s",
+   "p2 f"
+  ],
+  "pot": 1500000,
+  "error": null
+ },
+ {
+  "time": "3:28:06",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   19600000,
+   30500000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Jc2s",
+   "d dh p2 9d6c",
+   "p2 cc",
+   "p1 cc",
+   "d db 7h9s3d",
+   "p1 cc",
+   "p2 cbr 600000",
+   "p1 f"
+  ],
+  "pot": 2400000,
+  "error": null
+ },
+ {
+  "time": "3:29:18",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   31700000,
+   18400000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p2 8c2c",
+   "p2 f"
+  ],
+  "pot": 1500000,
+  "error": null
+ },
+ {
+  "time": "3:30:06",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   18100000,
+   32000000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 AdTd",
+   "d dh p2 KhKd",
+   "p2 cc",
+   "p1 cbr 2100000",
+   "p2 cbr 5600000",
+   "p1 cbr 17500000",
+   "p2 cc",
+   "d db Qc9h5d",
+   "d db Js",
+   "d db Ks"
+  ],
+  "pot": 35600000,
+  "error": null
+ },
+ {
+  "time": "3:33:30",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   14500000,
+   35600000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Kc5c",
+   "d dh p2 JsJd",
+   "p2 cbr 1300000",
+   "p1 cc",
+   "d db TsAc7h",
+   "p1 cc",
+   "p2 cbr 1200000",
+   "p1 cc",
+   "d db Ad",
+   "p1 cc",
+   "p2 cc",
+   "d db 6c",
+   "p1 cc",
+   "p2 cbr 4000000",
+   "p1 cc"
+  ],
+  "pot": 13600000,
+  "error": null
+ },
+ {
+  "time": "3:38:12",
+  "variant": "NT",
+  "players": [
+   "MELSON",
+   "YOSIFOV"
+  ],
+  "starting_stacks": [
+   42700000,
+   7400000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Js2d",
+   "d dh p2 KdQh",
+   "p2 cbr 7400000",
+   "p1 f"
+  ],
+  "pot": 8600000,
+  "error": null
+ },
+ {
+  "time": "3:39:12",
+  "variant": "NT",
+  "players": [
+   "YOSIFOV",
+   "MELSON"
+  ],
+  "starting_stacks": [
+   8600000,
+   41500000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Ac7h",
+   "d dh p2 AdQs",
+   "p2 cbr 1300000",
+   "p1 cbr 8000000",
+   "p2 cc",
+   "d db 2s2c4h",
+   "d db 2h",
+   "d db 6d"
+  ],
+  "pot": 16600000,
+  "error": null
+ }
+]

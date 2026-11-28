@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [8350000, 9725000, 23575000, 2050000, 3525000, 12700000]
+actions = ['d dh p1 KsJh', 'd dh p2 4c2c', 'd dh p3 ????', 'd dh p4 Kh9h', 'd dh p5 AdQh', 'd dh p6 ????', 'p3 f', 'p4 cbr 2050000', 'p5 cbr 3525000', 'p6 f', 'p1 f', 'p2 f', 'p5 sm AdQh', 'p4 sm Kh9h', 'd db Qs9d8s', 'd db 6c', 'd db Ac']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #65 $5K No-Limit Hold'em 6-Handed (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['GARAGNANI', 'PU', 'SZÉCSI', 'DZIVIELEVSKI', 'CORNELL', 'RICH']
+finishing_stacks = [8250000, 9325000, 23575000, 0, 6075000, 12700000]
+_time = '0:22:32'
+_note = '''Added the missing river Ac, seen only on the overhead table shot at 0:23:36 (the board graphic stops at Qs 9d 8s 6c, 0:23:22-0:23:34); Dzivielevski is then shown ELIMINATED: 6TH at 0:23:44, consistent with Cornell's AdQh winning.'''

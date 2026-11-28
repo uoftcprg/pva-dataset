@@ -1,0 +1,935 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [1325000, 27580000, 9505000, 4760000, 5930000]
+actions = ['d dh p1 ????????', 'd dh p2 AsAc4h2h', 'd dh p3 KsKd3h2s', 'd dh p4 9d7s6s3s', 'd dh p5 QsTs7h4s', 'p3 cc', 'p4 f', 'p5 f', 'p1 f', 'p2 cbr 560000', 'p3 cc', 'd db Qd8h2d', 'p2 cc', 'p3 cc', 'd db 5d', 'p2 cc', 'p3 cc', 'd db 8s', 'p2 cbr 175000', 'p3 cc', 'p2 sm AsAc4h2h', 'p3 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 1
+players = ['LAHMANI', 'ADKINS', 'NAKACHE', 'NGUYEN', 'BOWERS']
+finishing_stacks = [1245000, 28395000, 8770000, 4760000, 5930000]
+_time = '0:02:06'
+
+[2]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [28395000, 8770000, 4760000, 5930000, 1245000]
+actions = ['d dh p1 Qd7h5c4h', 'd dh p2 QsTd8h4s', 'd dh p3 Ac9h3h3d', 'd dh p4 AhTc5d3c', 'd dh p5 AsQcJd2d', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db JsJc6d', 'p1 cc', 'p2 cc', 'd db Kd', 'p1 cc', 'p2 cbr 160000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 2
+players = ['ADKINS', 'NAKACHE', 'NGUYEN', 'BOWERS', 'LAHMANI']
+finishing_stacks = [28235000, 8930000, 4760000, 5930000, 1245000]
+_time = '0:05:42'
+
+[3]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [8930000, 4760000, 5930000, 1245000, 28235000]
+actions = ['d dh p1 QsTd4d2h', 'd dh p2 9s6s2s2c', 'd dh p3 ????????', 'd dh p4 QcJcTs7h', 'd dh p5 KsQdJd7d', 'p3 f', 'p4 cbr 560000', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 3
+players = ['NAKACHE', 'NGUYEN', 'BOWERS', 'LAHMANI', 'ADKINS']
+finishing_stacks = [8850000, 4440000, 5930000, 1645000, 28235000]
+_time = '0:08:54'
+
+[4]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [4440000, 5930000, 1645000, 28235000, 8850000]
+actions = ['d dh p1 5s4c3s2d', 'd dh p2 AsAhAdTc', 'd dh p3 ????????', 'd dh p4 QhJd9s2h', 'd dh p5 Qd7c6s2s', 'p3 f', 'p4 cbr 480000', 'p5 f', 'p1 f', 'p2 cc', 'd db 6hAc3d', 'p2 cc', 'p4 cbr 400000', 'p2 cc', 'd db 5h', 'p2 cc', 'p4 cbr 1600000', 'p2 cc', 'd db Qc', 'p2 cc', 'p4 cbr 3290000', 'p2 cc', 'p4 sm QhJd9s2h', 'p2 sm AsAhAdTc']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 4
+players = ['NGUYEN', 'BOWERS', 'LAHMANI', 'ADKINS', 'NAKACHE']
+finishing_stacks = [4360000, 11780000, 1645000, 22465000, 8850000]
+_time = '0:10:18'
+
+[5]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [11775000, 1650000, 22450000, 8850000, 4375000]
+actions = ['d dh p1 Tc7h7d4d', 'd dh p2 9s9d7s6h', 'd dh p3 Jd8d7c4c', 'd dh p4 AdTh9c2h', 'd dh p5 As8c5d2d', 'p3 cbr 600000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 5
+players = ['BOWERS', 'LAHMANI', 'ADKINS', 'NAKACHE', 'NGUYEN']
+finishing_stacks = [11675000, 1250000, 22950000, 8850000, 4375000]
+_time = '0:20:30'
+
+[6]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [1250000, 22950000, 8850000, 4375000, 11675000]
+actions = ['d dh p1 ????????', 'd dh p2 QcJh8h7s', 'd dh p3 Js8c7h3d', 'd dh p4 AsQh7c6s', 'd dh p5 KdKc5d4h', 'p3 f', 'p4 cbr 400000', 'p5 f', 'p1 f', 'p2 cc', 'd db Qs4s8s', 'p2 cc', 'p4 cbr 600000', 'p2 cc', 'd db 9d', 'p2 cc', 'p4 cbr 2300000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 6
+players = ['LAHMANI', 'ADKINS', 'NAKACHE', 'NGUYEN', 'BOWERS']
+finishing_stacks = [1150000, 21750000, 8850000, 5675000, 11675000]
+_time = '0:21:36'
+
+[7]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [8250000, 5675000, 12375000, 1150000, 21650000]
+actions = ['d dh p1 AdTsTc7h', 'd dh p2 9s6s5d2c', 'd dh p3 ????????', 'd dh p4 Jh8h2h2d', 'd dh p5 9c5h4h3c', 'p3 f', 'p4 f', 'p5 cbr 600000', 'p1 f', 'p2 cc', 'd db Jc3dKh', 'p2 cc', 'p5 cc', 'd db 6h', 'p2 cc', 'p5 cbr 750000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 7
+players = ['NAKACHE', 'NGUYEN', 'BOWERS', 'LAHMANI', 'ADKINS']
+finishing_stacks = [8150000, 4875000, 12375000, 1150000, 22550000]
+_time = '0:26:48'
+
+[8]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [4875000, 12375000, 1150000, 22550000, 8150000]
+actions = ['d dh p1 KcTc8d8c', 'd dh p2 KsQsJc5d', 'd dh p3 Ah7s7c4c', 'd dh p4 AdAcQdJd', 'd dh p5 QhJsTd5s', 'p3 f', 'p4 cbr 600000', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 8
+players = ['NGUYEN', 'BOWERS', 'LAHMANI', 'ADKINS', 'NAKACHE']
+finishing_stacks = [4775000, 11975000, 1150000, 23050000, 8150000]
+_time = '0:30:06'
+
+[9]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [11975000, 1150000, 23050000, 8150000, 4775000]
+actions = ['d dh p1 ????????', 'd dh p2 Qs7s5s5d', 'd dh p3 AcJc6s6h', 'd dh p4 KsQd4c3s', 'd dh p5 Td8h4s3d', 'p3 cbr 700000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 9
+players = ['BOWERS', 'LAHMANI', 'ADKINS', 'NAKACHE', 'NGUYEN']
+finishing_stacks = [11875000, 750000, 23550000, 8150000, 4775000]
+_time = '0:30:54'
+
+[10]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [23150000, 8400000, 4775000, 12125000, 650000]
+actions = ['d dh p1 Qs5h5d2c', 'd dh p2 JsJh9c3h', 'd dh p3 AdTc5s5c', 'd dh p4 Jd7h6h2h', 'd dh p5 ????????', 'p3 f', 'p4 f', 'p5 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 10
+players = ['ADKINS', 'NAKACHE', 'NGUYEN', 'BOWERS', 'LAHMANI']
+finishing_stacks = [23050000, 8500000, 4775000, 12125000, 650000]
+_time = '0:35:24'
+
+[11]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [8500000, 4775000, 12125000, 650000, 23050000]
+actions = ['d dh p1 8c7s6h6d', 'd dh p2 Ad6c5s3d', 'd dh p3 ????????', 'd dh p4 8h4s3h2s', 'd dh p5 JhTc9c7c', 'p3 f', 'p4 f', 'p5 cbr 600000', 'p1 f', 'p2 cc', 'd db 3c7dQd', 'p2 cc', 'p5 cbr 500000', 'p2 cc', 'd db 2c', 'p2 cc', 'p5 cc', 'd db 7h', 'p2 cc', 'p5 cbr 1300000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 11
+players = ['NAKACHE', 'NGUYEN', 'BOWERS', 'LAHMANI', 'ADKINS']
+finishing_stacks = [8400000, 3475000, 12125000, 650000, 24450000]
+_time = '0:37:00'
+
+[12]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [3475000, 12125000, 650000, 24450000, 8400000]
+actions = ['d dh p1 QhJs8h6d', 'd dh p2 9s8c7h3c', 'd dh p3 KsQdTh3d', 'd dh p4 Jc9d6s4c', 'd dh p5 Ts9c7c6h', 'p3 cbr 650000', 'p4 f', 'p5 cc', 'p1 cc', 'p2 cc', 'd db Ah5c6c', 'p1 cc', 'p2 cc', 'p5 cbr 600000', 'p1 f', 'p2 cc', 'd db Jh', 'p2 cc', 'p5 cc', 'd db 4s', 'p2 cbr 800000', 'p5 f', 'p2 sm 9s8c7h3c', 'p3 sm KsQdTh3d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 12
+players = ['NGUYEN', 'BOWERS', 'LAHMANI', 'ADKINS', 'NAKACHE']
+finishing_stacks = [2825000, 14675000, 0, 24450000, 7150000]
+_time = '0:41:30'
+
+[13]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [14600000, 24450000, 7175000, 2850000]
+actions = ['d dh p1 JsTs8d6s', 'd dh p2 AsAdTh3d', 'd dh p3 KhQsJhJc', 'd dh p4 9s7h5c2d', 'p3 cc', 'p4 f', 'p1 cc', 'p2 cbr 800000', 'p3 cc', 'p1 f', 'd db 9c2s5d', 'p2 cbr 700000', 'p3 cc', 'd db 4s', 'p2 cbr 1900000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 13
+players = ['BOWERS', 'ADKINS', 'NAKACHE', 'NGUYEN']
+finishing_stacks = [14400000, 26150000, 5675000, 2850000]
+_time = '0:44:48'
+
+[14]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [26150000, 5675000, 2850000, 14400000]
+actions = ['d dh p1 QhTsTh6s', 'd dh p2 QsQdJc6c', 'd dh p3 ????????', 'd dh p4 KhJd8c3h', 'p3 f', 'p4 f', 'p1 cbr 600000', 'p2 cc', 'd db 7d7cJs', 'p1 cc', 'p2 cc', 'd db 8s', 'p1 cbr 900000', 'p2 cc', 'd db 4s', 'p1 cc', 'p2 cc', 'p1 sm QhTsTh6s', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 14
+players = ['ADKINS', 'NAKACHE', 'NGUYEN', 'BOWERS']
+finishing_stacks = [27850000, 3975000, 2850000, 14400000]
+_time = '0:48:48'
+
+[15]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [3975000, 2850000, 14400000, 27850000]
+actions = ['d dh p1 Qd9c7h6h', 'd dh p2 ThTc8s2h', 'd dh p3 Jd5d4s3s', 'd dh p4 Qh6c5h4h', 'p3 f', 'p4 cbr 600000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 15
+players = ['NAKACHE', 'NGUYEN', 'BOWERS', 'ADKINS']
+finishing_stacks = [3875000, 2450000, 14400000, 28350000]
+_time = '0:52:12'
+
+[16]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [2450000, 14400000, 28350000, 3875000]
+actions = ['d dh p1 ????????', 'd dh p2 ????????', 'd dh p3 KsJc4h3s', 'd dh p4 AcKhKd5h', 'p3 cbr 700000', 'p4 cbr 2400000', 'p1 f', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 16
+players = ['NGUYEN', 'BOWERS', 'ADKINS', 'NAKACHE']
+finishing_stacks = [2350000, 14000000, 27650000, 5075000]
+_time = '0:54:12'
+
+[17]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [14000000, 27650000, 5075000, 2350000]
+actions = ['d dh p1 AhKcTsTc', 'd dh p2 Ks8c7h4s', 'd dh p3 AsQd9s9d', 'd dh p4 7d7c4c3d', 'p3 cc', 'p4 cc', 'p1 cc', 'p2 cc', 'd db Qs6s5s', 'p1 cc', 'p2 cc', 'p3 cbr 200000', 'p4 cc', 'p1 f', 'p2 cc', 'd db Ac', 'p2 cc', 'p3 cbr 500000', 'p4 f', 'p2 cc', 'd db Ad', 'p2 cc', 'p3 cbr 1000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 17
+players = ['BOWERS', 'ADKINS', 'NAKACHE', 'NGUYEN']
+finishing_stacks = [13800000, 26550000, 6775000, 1950000]
+_time = '0:57:06'
+
+[18]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [26550000, 6775000, 1950000, 13800000]
+actions = ['d dh p1 Ks7h6d3s', 'd dh p2 Qd9h8d7d', 'd dh p3 ????????', 'd dh p4 QhTd7c4h', 'p3 f', 'p4 f', 'p1 cbr 600000', 'p2 cc', 'd db 3cAd5h', 'p1 cbr 1000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 18
+players = ['ADKINS', 'NAKACHE', 'NGUYEN', 'BOWERS']
+finishing_stacks = [27350000, 5975000, 1950000, 13800000]
+_time = '1:01:00'
+
+[19]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [5975000, 1950000, 13800000, 27350000]
+actions = ['d dh p1 AsKs9h5h', 'd dh p2 9c5s3c2h', 'd dh p3 Tc8d8c7d', 'd dh p4 KdTh5c3s', 'p3 cc', 'p4 f', 'p1 cc', 'p2 cc', 'd db Js6c3d', 'p1 cc', 'p2 cc', 'p3 cc', 'd db 2d', 'p1 cc', 'p2 cbr 600000', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 19
+players = ['NAKACHE', 'NGUYEN', 'BOWERS', 'ADKINS']
+finishing_stacks = [5775000, 2350000, 13600000, 27350000]
+_time = '1:03:18'
+
+[20]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [2350000, 13600000, 27350000, 5775000]
+actions = ['d dh p1 KhKc4c3c', 'd dh p2 ????????', 'd dh p3 AcQs3d2c', 'd dh p4 Jc9s8s2d', 'p3 cbr 600000', 'p4 f', 'p1 cbr 2000000', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 20
+players = ['NGUYEN', 'BOWERS', 'ADKINS', 'NAKACHE']
+finishing_stacks = [3350000, 13200000, 26750000, 5775000]
+_time = '1:05:48'
+
+[21]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [13200000, 26750000, 5775000, 3350000]
+actions = ['d dh p1 AsKsJh2s', 'd dh p2 Jd8s8h6h', 'd dh p3 AcQs8c5s', 'd dh p4 Ad9c7c6c', 'p3 cc', 'p4 f', 'p1 cc', 'p2 cc', 'd db Js3d7s', 'p1 cc', 'p2 cbr 500000', 'p3 cc', 'p1 cc', 'd db Tc', 'p1 cc', 'p2 cbr 1800000', 'p3 cc', 'p1 f', 'd db Kd', 'p2 cbr 1700000', 'p3 cbr 3275000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 21
+players = ['BOWERS', 'ADKINS', 'NAKACHE', 'NGUYEN']
+finishing_stacks = [12500000, 22350000, 10875000, 3350000]
+_time = '1:08:54'
+
+[22]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [22350000, 10875000, 3350000, 12500000]
+actions = ['d dh p1 Kd8c7d2d', 'd dh p2 JhTd8d3h', 'd dh p3 JdJcTs6d', 'd dh p4 AdKcJs9s', 'p3 cc', 'p4 cc', 'p1 cc', 'p2 cc', 'd db 3d4cQc', 'p1 cc', 'p2 cc', 'p3 cc', 'p4 cc', 'd db 9c', 'p1 cc', 'p2 cc', 'p3 cc', 'p4 cbr 600000', 'p1 f', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 22
+players = ['ADKINS', 'NAKACHE', 'NGUYEN', 'BOWERS']
+finishing_stacks = [22150000, 10475000, 3150000, 13300000]
+_time = '1:14:24'
+
+[23]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [10475000, 3150000, 13300000, 22150000]
+actions = ['d dh p1 ????????', 'd dh p2 As9c6s5c', 'd dh p3 KcQd8c2s', 'd dh p4 AcQcJsJc', 'p3 f', 'p4 cbr 700000', 'p1 f', 'p2 cc', 'd db 7hTd5s', 'p2 cc', 'p4 cbr 900000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 23
+players = ['NAKACHE', 'NGUYEN', 'BOWERS', 'ADKINS']
+finishing_stacks = [10375000, 2250000, 13300000, 23150000]
+_time = '1:17:12'
+
+[24]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [2250000, 13300000, 23150000, 10375000]
+actions = ['d dh p1 JhTd7d4d', 'd dh p2 Ts9s4h2h', 'd dh p3 Qs6h5h5d', 'd dh p4 ????????', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 24
+players = ['NGUYEN', 'BOWERS', 'ADKINS', 'NAKACHE']
+finishing_stacks = [2125000, 13425000, 23150000, 10375000]
+_time = '1:21:42'
+
+[25]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [13425000, 23150000, 10375000, 2125000]
+actions = ['d dh p1 AdKh8c5d', 'd dh p2 KdQdJc4s', 'd dh p3 Jh9s9c3s', 'd dh p4 ????????', 'p3 f', 'p4 f', 'p1 cc', 'p2 cbr 750000', 'p1 cc', 'd db Jd4d6c', 'p1 cc', 'p2 cbr 1000000', 'p1 cc', 'd db 6h', 'p1 cc', 'p2 cbr 1300000', 'p1 cbr 3500000', 'p2 cc', 'd db 8h', 'p1 cc', 'p2 cbr 5000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 25
+players = ['BOWERS', 'ADKINS', 'NAKACHE', 'NGUYEN']
+finishing_stacks = [8175000, 28400000, 10375000, 2125000]
+_time = '1:22:24'
+
+[26]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [28400000, 10375000, 2125000, 8175000]
+actions = ['d dh p1 Th8d8c2s', 'd dh p2 KsQc8h6c', 'd dh p3 Kd7h5d4d', 'd dh p4 QsQdTc5c', 'p3 f', 'p4 f', 'p1 cc', 'p2 cc', 'd db 7sAdJs', 'p1 cc', 'p2 cc', 'd db 6h', 'p1 cc', 'p2 cbr 500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 26
+players = ['ADKINS', 'NAKACHE', 'NGUYEN', 'BOWERS']
+finishing_stacks = [28150000, 10625000, 2125000, 8175000]
+_time = '1:27:42'
+
+[27]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [10625000, 2125000, 8175000, 28150000]
+actions = ['d dh p1 AdQc6s2c', 'd dh p2 Td9s8h4h', 'd dh p3 ????????', 'd dh p4 KdQs7d2h', 'p3 f', 'p4 f', 'p1 cbr 750000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 27
+players = ['NAKACHE', 'NGUYEN', 'BOWERS', 'ADKINS']
+finishing_stacks = [11125000, 1625000, 8175000, 28150000]
+_time = '1:30:42'
+
+[28]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [1625000, 8175000, 28150000, 11125000]
+actions = ['d dh p1 AhJs7h3d', 'd dh p2 QhJc5d2c', 'd dh p3 QdTc9d8h', 'd dh p4 ????????', 'p3 cbr 875000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 28
+players = ['NGUYEN', 'BOWERS', 'ADKINS', 'NAKACHE']
+finishing_stacks = [1500000, 7675000, 28775000, 11125000]
+_time = '1:32:54'
+
+[29]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [7675000, 28775000, 11125000, 1500000]
+actions = ['d dh p1 AcJdTc6s', 'd dh p2 AsJs4c2s', 'd dh p3 Th6c4s4h', 'd dh p4 AdKsQd6d', 'p3 f', 'p4 cbr 875000', 'p1 cc', 'p2 cc', 'd db 2c3sAh', 'p1 cc', 'p2 cc', 'p4 cbr 625000', 'p1 cc', 'p2 cc', 'd db 9s', 'p1 cc', 'p2 cc', 'd db 4d', 'p1 cc', 'p2 cc', 'p1 sm AcJdTc6s', 'p2 sm AsJs4c2s', 'p4 sm AdKsQd6d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 29
+players = ['BOWERS', 'ADKINS', 'NAKACHE', 'NGUYEN']
+finishing_stacks = [6175000, 31775000, 11125000, 0]
+_time = '1:33:24'
+
+[30]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [31775000, 11125000, 6175000]
+actions = ['d dh p1 Qc5d4d3c', 'd dh p2 Ks6d5s2c', 'd dh p3 KdTd9d8c', 'p3 cc', 'p1 cc', 'p2 cc', 'd db 2h9s3s', 'p1 cbr 350000', 'p2 cc', 'p3 f', 'd db 8s', 'p1 cc', 'p2 cbr 600000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 30
+players = ['ADKINS', 'NAKACHE', 'BOWERS']
+finishing_stacks = [31175000, 11975000, 5925000]
+_time = '1:36:36'
+
+[31]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [11975000, 5925000, 31175000]
+actions = ['d dh p1 AsQsJc6c', 'd dh p2 TsTc9s2c', 'd dh p3 KdQc8d5c', 'p3 cbr 750000', 'p1 cc', 'p2 cc', 'd db 5hQh3h', 'p1 cc', 'p2 cc', 'p3 cbr 600000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 31
+players = ['NAKACHE', 'BOWERS', 'ADKINS']
+finishing_stacks = [11225000, 4925000, 32925000]
+_time = '1:39:42'
+
+[32]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [4925000, 32925000, 11225000]
+actions = ['d dh p1 As9h8h3d', 'd dh p2 6h6c3s3h', 'd dh p3 TsTc9d2s', 'p3 cc', 'p1 cc', 'p2 cc', 'd db Ah2hQd', 'p1 cc', 'p2 cc', 'p3 cc', 'd db Js', 'p1 cc', 'p2 cc', 'p3 cbr 750000', 'p1 cc', 'p2 f', 'd db 6s', 'p1 cc', 'p3 cbr 2500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 32
+players = ['BOWERS', 'ADKINS', 'NAKACHE']
+finishing_stacks = [3925000, 32425000, 12725000]
+_time = '1:43:06'
+
+[33]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [32425000, 12725000, 3925000]
+actions = ['d dh p1 Ad7c6h3d', 'd dh p2 Kh8h4c2d', 'd dh p3 Jc6c5d3s', 'p3 f', 'p1 cbr 750000', 'p2 cc', 'd db Td3c7h', 'p1 cbr 1500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 33
+players = ['ADKINS', 'NAKACHE', 'BOWERS']
+finishing_stacks = [33425000, 11725000, 3925000]
+_time = '1:47:42'
+
+[34]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [11725000, 3925000, 33425000]
+actions = ['d dh p1 JsTs8c5h', 'd dh p2 Qd7d5c3d', 'd dh p3 AhJh6d4c', 'p3 cbr 875000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 34
+players = ['NAKACHE', 'BOWERS', 'ADKINS']
+finishing_stacks = [11600000, 3425000, 34050000]
+_time = '1:49:18'
+
+[35]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [3425000, 34050000, 11600000]
+actions = ['d dh p1 KhTd8h2d', 'd dh p2 AdTh8s7d', 'd dh p3 ????????', 'p3 f', 'p1 cc', 'p2 cbr 750000', 'p1 cc', 'd db 3d8d9d', 'p1 cc', 'p2 cbr 300000', 'p1 cc', 'd db Qc', 'p1 cc', 'p2 cbr 2350000', 'p1 cbr 2375000', 'p2 cc', 'p1 sm KhTd8h2d', 'p2 sm AdTh8s7d', 'd db 8c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 35
+players = ['BOWERS', 'ADKINS', 'NAKACHE']
+finishing_stacks = [0, 37475000, 11600000]
+_time = '1:50:48'
+
+[36]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [11625000, 36975000]
+actions = ['d dh p1 AdJh5h2s', 'd dh p2 JcTs4c2h', 'p2 cc', 'p1 cbr 750000', 'p2 cc', 'd db Kd6hAs', 'p1 cbr 600000', 'p2 cc', 'd db 7h', 'p1 cc', 'p2 cbr 2000000', 'p1 cc', 'd db 9h', 'p1 cc', 'p2 cbr 2500000', 'p1 cc', 'p2 sm JcTs4c2h', 'p1 sm AdJh5h2s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 36
+players = ['NAKACHE', 'ADKINS']
+finishing_stacks = [17475000, 31125000]
+_time = '1:56:54'
+
+[37]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [31125000, 17475000]
+actions = ['d dh p1 Qh9d7d4h', 'd dh p2 Kh9s7s7h', 'p2 cbr 750000', 'p1 cc', 'd db Ac2cAh', 'p1 cc', 'p2 cbr 500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 37
+players = ['ADKINS', 'NAKACHE']
+finishing_stacks = [30125000, 18475000]
+_time = '1:59:36'
+
+[38]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [18475000, 30125000]
+actions = ['d dh p1 AcKc4d2c', 'd dh p2 8s6c5s4h', 'p2 cbr 750000', 'p1 cc', 'd db Td7d5d', 'p1 cc', 'p2 cbr 400000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 38
+players = ['NAKACHE', 'ADKINS']
+finishing_stacks = [17475000, 31125000]
+_time = '2:01:06'
+
+[39]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [31125000, 17475000]
+actions = ['d dh p1 AhKdJd6c', 'd dh p2 KsTh5d4c', 'p2 cc', 'p1 cbr 750000', 'p2 cc', 'd db 4h7s4s', 'p1 cc', 'p2 cc', 'd db 2d', 'p1 cc', 'p2 cbr 600000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 39
+players = ['ADKINS', 'NAKACHE']
+finishing_stacks = [30125000, 18475000]
+_time = '2:02:36'
+
+[40]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [18475000, 30125000]
+actions = ['d dh p1 AsJd9h4c', 'd dh p2 QsTd4s3h', 'p2 cc', 'p1 cc', 'd db 8hQd6c', 'p1 cc', 'p2 cc', 'd db 2h', 'p1 cbr 750000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 40
+players = ['NAKACHE', 'ADKINS']
+finishing_stacks = [18725000, 29875000]
+_time = '2:04:48'
+
+[41]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [29875000, 18725000]
+actions = ['d dh p1 AhAcTs5h', 'd dh p2 KcQc8d4h', 'p2 cbr 750000', 'p1 cbr 2250000', 'p2 cc', 'd db 8sJdQd', 'p1 cc', 'p2 cbr 1600000', 'p1 cc', 'd db Jc', 'p1 cc', 'p2 cc', 'd db 8c', 'p1 cc', 'p2 cbr 5500000', 'p1 cc', 'p2 sm KcQc8d4h', 'p1 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 41
+players = ['ADKINS', 'NAKACHE']
+finishing_stacks = [20275000, 28325000]
+_time = '2:06:42'
+
+[42]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [28325000, 20275000]
+actions = ['d dh p1 QcTd4s2h', 'd dh p2 QsJc6s2d', 'p2 cc', 'p1 cc', 'd db 5hQhAh', 'p1 cc', 'p2 cbr 250000', 'p1 cc', 'd db 3d', 'p1 cc', 'p2 cc', 'd db 7s', 'p1 cbr 400000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 42
+players = ['NAKACHE', 'ADKINS']
+finishing_stacks = [28825000, 19775000]
+_time = '2:11:18'
+
+[43]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [19775000, 28825000]
+actions = ['d dh p1 AdQs5s2s', 'd dh p2 9d7h6s4c', 'p2 cc', 'p1 cbr 750000', 'p2 cc', 'd db Jd8hKd', 'p1 cbr 900000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 43
+players = ['ADKINS', 'NAKACHE']
+finishing_stacks = [20525000, 28075000]
+_time = '2:14:42'
+
+[44]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [28075000, 20525000]
+actions = ['d dh p1 Ks6d5h4s', 'd dh p2 AsQc4d3h', 'p2 cc', 'p1 cbr 750000', 'p2 cc', 'd db 6sAc2c', 'p1 cbr 600000', 'p2 cc', 'd db 2h', 'p1 cbr 2950000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 44
+players = ['NAKACHE', 'ADKINS']
+finishing_stacks = [29425000, 19175000]
+_time = '2:16:12'
+
+[45]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [19175000, 29425000]
+actions = ['d dh p1 KhKc5d4h', 'd dh p2 Jc8d7d5c', 'p2 cbr 750000', 'p1 cbr 2250000', 'p2 cc', 'd db 4cQc3h', 'p1 cbr 1600000', 'p2 cc', 'd db Js', 'p1 cc', 'p2 cbr 7950000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 45
+players = ['ADKINS', 'NAKACHE']
+finishing_stacks = [15075000, 33525000]
+_time = '2:20:18'
+
+[46]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [33525000, 15075000]
+actions = ['d dh p1 Kh6d6c3s', 'd dh p2 Ts3h2h2c', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 46
+players = ['NAKACHE', 'ADKINS']
+finishing_stacks = [33675000, 14925000]
+_time = '2:27:54'
+
+[47]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [14925000, 33675000]
+actions = ['d dh p1 Kd6c5d4s', 'd dh p2 AcTdTc4d', 'p2 cbr 900000', 'p1 cc', 'd db Qh8s5h', 'p1 cc', 'p2 cc', 'd db Jd', 'p1 cc', 'p2 cbr 2100000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 47
+players = ['ADKINS', 'NAKACHE']
+finishing_stacks = [13725000, 34875000]
+_time = '2:28:00'
+
+[48]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [34875000, 13725000]
+actions = ['d dh p1 Jc3h2s2d', 'd dh p2 KcQhQc5d', 'p2 cbr 900000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 48
+players = ['NAKACHE', 'ADKINS']
+finishing_stacks = [34275000, 14325000]
+_time = '2:29:48'
+
+[49]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [14325000, 34275000]
+actions = ['d dh p1 TsTh7h7d', 'd dh p2 9c7c6d2c', 'p2 cbr 900000', 'p1 cbr 2700000', 'p2 cc', 'd db 8c8dAc', 'p1 cbr 600000', 'p2 cbr 2000000', 'p1 cbr 3500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 49
+players = ['ADKINS', 'NAKACHE']
+finishing_stacks = [19025000, 29575000]
+_time = '2:30:42'
+
+[50]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [29575000, 19025000]
+actions = ['d dh p1 9s8s7d7c', 'd dh p2 Ad9d3d2s', 'p2 cbr 900000', 'p1 cc', 'd db Qs7sJh', 'p1 cc', 'p2 cbr 1050000', 'p1 cbr 3500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 50
+players = ['NAKACHE', 'ADKINS']
+finishing_stacks = [31525000, 17075000]
+_time = '2:34:18'
+
+[51]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [17075000, 31525000]
+actions = ['d dh p1 KcJcTs7h', 'd dh p2 8c6c5c4h', 'p2 cbr 900000', 'p1 cc', 'd db Qh4d8s', 'p1 cc', 'p2 cbr 1500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 51
+players = ['ADKINS', 'NAKACHE']
+finishing_stacks = [15875000, 32725000]
+_time = '2:37:00'
+
+[52]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [32725000, 15875000]
+actions = ['d dh p1 8c5d4s3h', 'd dh p2 AsAcKsQc', 'p2 cbr 900000', 'p1 cc', 'd db 4h2s6c', 'p1 cc', 'p2 cbr 600000', 'p1 cbr 2000000', 'p2 cc', 'd db Kd', 'p1 cbr 3500000', 'p2 cc', 'd db Ts', 'p1 cbr 9475000', 'p2 cc', 'p1 sm 8c5d4s3h', 'p2 sm AsAcKsQc']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 52
+players = ['NAKACHE', 'ADKINS']
+finishing_stacks = [48600000, 0]
+_time = '2:38:48'

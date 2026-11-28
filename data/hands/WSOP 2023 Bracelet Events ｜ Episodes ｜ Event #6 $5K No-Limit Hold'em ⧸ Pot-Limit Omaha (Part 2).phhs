@@ -1,0 +1,323 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [3735000, 9160000, 10420000, 5060000]
+actions = ['d dh p1 Td8d5h2s', 'd dh p2 AsAdKh2h', 'd dh p3 Jd6s5d2c', 'd dh p4 KdQh9c7c', 'p3 f', 'p4 cbr 550000', 'p1 f', 'p2 cbr 1775000', 'p4 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #6 $5K No-Limit Hold'em ⧸ Pot-Limit Omaha (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 1
+players = ['HABEGGER', 'MONCEK', 'LIVINGSTON', 'BANDUCCI']
+finishing_stacks = [3610000, 9835000, 10420000, 4510000]
+_time = '0:01:06'
+
+[2]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [10670000, 4510000, 3610000, 9585000]
+actions = ['d dh p1 AhJcTd9h', 'd dh p2 9s9c7s4s', 'd dh p3 8h6c5s5c', 'd dh p4 AcQhJs7d', 'p3 f', 'p4 cbr 750000', 'p1 cbr 2500000', 'p2 f', 'p4 cbr 7750000', 'p1 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #6 $5K No-Limit Hold'em ⧸ Pot-Limit Omaha (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 2
+players = ['LIVINGSTON', 'BANDUCCI', 'HABEGGER', 'MONCEK']
+finishing_stacks = [8170000, 4010000, 3610000, 12585000]
+_time = '0:02:44'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [4010000, 3610000, 12585000, 8170000]
+actions = ['d dh p1 JcTd', 'd dh p2 AdQs', 'd dh p3 Ah5d', 'd dh p4 AsTh', 'p3 f', 'p4 cbr 3360000', 'p1 f', 'p2 cc', 'p4 sm AsTh', 'p2 sm AdQs', 'd db QhQd7s', 'd db 5s', 'd db Tc']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #6 $5K No-Limit Hold'em ⧸ Pot-Limit Omaha (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 3
+players = ['BANDUCCI', 'HABEGGER', 'MONCEK', 'LIVINGSTON']
+finishing_stacks = [3885000, 7095000, 12585000, 4810000]
+_time = '0:05:10'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [7095000, 12585000, 4810000, 3885000]
+actions = ['d dh p1 6d5c', 'd dh p2 5s5d', 'd dh p3 7h4c', 'd dh p4 8d3d', 'p3 f', 'p4 cbr 500000', 'p1 f', 'p2 cbr 3885000', 'p4 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #6 $5K No-Limit Hold'em ⧸ Pot-Limit Omaha (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 4
+players = ['HABEGGER', 'MONCEK', 'LIVINGSTON', 'BANDUCCI']
+finishing_stacks = [6970000, 13210000, 4810000, 3385000]
+_time = '0:07:14'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [13210000, 4810000, 3385000, 6970000]
+actions = ['d dh p1 QsQc', 'd dh p2 9s6c', 'd dh p3 ????', 'd dh p4 AsTs', 'p3 f', 'p4 cbr 550000', 'p1 cbr 1725000', 'p2 f', 'p4 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #6 $5K No-Limit Hold'em ⧸ Pot-Limit Omaha (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 5
+players = ['MONCEK', 'LIVINGSTON', 'BANDUCCI', 'HABEGGER']
+finishing_stacks = [14260000, 4310000, 3385000, 6420000]
+_time = '0:08:46'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [4310000, 3385000, 6420000, 14260000]
+actions = ['d dh p1 Tc4s', 'd dh p2 Td9h', 'd dh p3 Qs8d', 'd dh p4 Js3d', 'p3 f', 'p4 f', 'p1 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #6 $5K No-Limit Hold'em ⧸ Pot-Limit Omaha (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 6
+players = ['LIVINGSTON', 'BANDUCCI', 'HABEGGER', 'MONCEK']
+finishing_stacks = [4185000, 3510000, 6420000, 14260000]
+_time = '0:10:10'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [3510000, 6420000, 14260000, 4185000]
+actions = ['d dh p1 AcKc', 'd dh p2 8s8c', 'd dh p3 6h2s', 'd dh p4 9d6c', 'p3 f', 'p4 f', 'p1 cbr 3510000', 'p2 cc', 'p1 sm AcKc', 'p2 sm 8s8c', 'd db 5hJhQh', 'd db 5s', 'd db Qc']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #6 $5K No-Limit Hold'em ⧸ Pot-Limit Omaha (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 7
+players = ['BANDUCCI', 'HABEGGER', 'MONCEK', 'LIVINGSTON']
+finishing_stacks = [0, 9930000, 14260000, 4185000]
+_time = '0:10:50'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [9930000, 14260000, 4185000]
+actions = ['d dh p1 2h2c', 'd dh p2 KdQh', 'd dh p3 Jc4c', 'p3 f', 'p1 cc', 'p2 cbr 800000', 'p1 cc', 'd db 9c3h8h', 'p1 cc', 'p2 cbr 1100000', 'p1 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #6 $5K No-Limit Hold'em ⧸ Pot-Limit Omaha (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 8
+players = ['HABEGGER', 'MONCEK', 'LIVINGSTON']
+finishing_stacks = [9130000, 15060000, 4185000]
+_time = '0:13:12'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [15050000, 4200000, 9125000]
+actions = ['d dh p1 Qc7h', 'd dh p2 Ad4d', 'd dh p3 9d5h', 'p3 f', 'p1 cbr 3900000', 'p2 cc', 'p1 sm Qc7h', 'p2 sm Ad4d', 'd db 3dQh9s', 'd db Td', 'd db 6s']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #6 $5K No-Limit Hold'em ⧸ Pot-Limit Omaha (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 9
+players = ['MONCEK', 'LIVINGSTON', 'HABEGGER']
+finishing_stacks = [19250000, 0, 9125000]
+_time = '0:15:46'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [9125000, 19250000]
+actions = ['d dh p1 Qd2d', 'd dh p2 Js4h', 'p2 cbr 750000', 'p1 cc', 'd db 9sQc2s', 'p1 cc', 'p2 cbr 950000', 'p1 cbr 2700000', 'p2 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #6 $5K No-Limit Hold'em ⧸ Pot-Limit Omaha (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 10
+players = ['HABEGGER', 'MONCEK']
+finishing_stacks = [10825000, 17550000]
+_time = '0:18:44'
+
+[11]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [15750000, 12625000]
+actions = ['d dh p1 AsAhQs3d', 'd dh p2 KdJhJd5h', 'p2 cbr 900000', 'p1 cbr 2700000', 'p2 cc', 'd db 2dTsKh', 'p1 cbr 5700000', 'p2 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #6 $5K No-Limit Hold'em ⧸ Pot-Limit Omaha (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 11
+players = ['MONCEK', 'HABEGGER']
+finishing_stacks = [18450000, 9925000]
+_time = '0:21:30'
+
+[12]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [9925000, 18450000]
+actions = ['d dh p1 AsJs8d2h', 'd dh p2 AhJh9d5h', 'p2 cc', 'p1 cc', 'd db 6d8h6h', 'p1 cc', 'p2 cc', 'd db Ks', 'p1 cc', 'p2 cc', 'd db 2s', 'p1 cc', 'p2 cc', 'p1 sm AsJs8d2h', 'p2 sm']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #6 $5K No-Limit Hold'em ⧸ Pot-Limit Omaha (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 12
+players = ['HABEGGER', 'MONCEK']
+finishing_stacks = [10225000, 18150000]
+_time = '0:24:38'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [18150000, 10225000]
+actions = ['d dh p1 AsQs', 'd dh p2 Ks9s', 'p2 cbr 800000', 'p1 cbr 2800000', 'p2 cc', 'd db Ac2d4h', 'p1 cc', 'p2 cc', 'd db 4s', 'p1 cbr 1400000', 'p2 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #6 $5K No-Limit Hold'em ⧸ Pot-Limit Omaha (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 13
+players = ['MONCEK', 'HABEGGER']
+finishing_stacks = [20950000, 7425000]
+_time = '0:25:10'
+
+[14]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [8075000, 20300000]
+actions = ['d dh p1 Ad6c', 'd dh p2 2h2d', 'p2 cbr 850000', 'p1 cbr 2800000', 'p2 cbr 7775000', 'p1 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #6 $5K No-Limit Hold'em ⧸ Pot-Limit Omaha (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 14
+players = ['HABEGGER', 'MONCEK']
+finishing_stacks = [4975000, 23400000]
+_time = '0:28:10'
+
+[15]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [24775000, 3600000]
+actions = ['d dh p1 AcJdJc7c', 'd dh p2 AhKd8s7s', 'p2 cbr 1200000', 'p1 cbr 3600000', 'p2 cc', 'p1 sm AcJdJc7c', 'p2 sm AhKd8s7s', 'd db 4h5dAs', 'd db Qs', 'd db 5h']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #6 $5K No-Limit Hold'em ⧸ Pot-Limit Omaha (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 15
+players = ['MONCEK', 'HABEGGER']
+finishing_stacks = [20775000, 7600000]
+_time = '0:30:12'
+
+[16]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [10000000, 18375000]
+actions = ['d dh p1 Ks9s8h3c', 'd dh p2 7h7d6h4s', 'p2 cc', 'p1 cc', 'd db 9c5s8s', 'p1 cc', 'p2 cbr 1000000', 'p1 cc', 'd db 2h', 'p1 cc', 'p2 cbr 3200000', 'p1 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #6 $5K No-Limit Hold'em ⧸ Pot-Limit Omaha (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 16
+players = ['HABEGGER', 'MONCEK']
+finishing_stacks = [8200000, 20175000]
+_time = '0:32:36'
+
+[17]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [20175000, 8200000]
+actions = ['d dh p1 QsTh', 'd dh p2 JhTs', 'p2 cbr 1000000', 'p1 cc', 'd db QhQcAd', 'p1 cc', 'p2 cbr 700000', 'p1 cc', 'd db As', 'p1 cc', 'p2 cc', 'd db 6c', 'p1 cc', 'p2 cc', 'p1 sm QsTh', 'p2 sm']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #6 $5K No-Limit Hold'em ⧸ Pot-Limit Omaha (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 17
+players = ['MONCEK', 'HABEGGER']
+finishing_stacks = [21875000, 6500000]
+_time = '0:35:38'
+
+[18]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [2900000, 25475000]
+actions = ['d dh p1 Ac9h3d3c', 'd dh p2 KdJcTs4d', 'p2 cbr 1200000', 'p1 cbr 2500000', 'p2 cc', 'p1 sm Ac9h3d3c', 'p2 sm KdJcTs4d', 'd db JsKc5s', 'd db Td', 'd db Kh']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #6 $5K No-Limit Hold'em ⧸ Pot-Limit Omaha (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 18
+players = ['HABEGGER', 'MONCEK']
+finishing_stacks = [0, 28375000]
+_time = '0:39:06'

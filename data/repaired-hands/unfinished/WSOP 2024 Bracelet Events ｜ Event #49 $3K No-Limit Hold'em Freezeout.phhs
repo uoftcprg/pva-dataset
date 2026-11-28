@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0]
+min_bet = 500000
+starting_stacks = [2925000, 16450000, 1900000, 28825000]
+actions = ['d dh p1 Qd9s', 'd dh p2 KsTd', 'd dh p3 KhTs', 'd dh p4 9c7h', 'p3 cbr 1900000', 'p4 f', 'p1 f', 'p2 cc', 'p3 sm KhTs', 'p2 sm KsTd', 'd db As6d3h', 'd db 8d', 'd db 3s']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HOY', 'MELSON', 'SCHWARTZ', 'YOSIFOV']
+finishing_stacks = [2675000, 16325000, 2275000, 28825000]
+_time = '2:12:30'
+_note = 'Added the missing river 3s, shown on the full-screen board graphic at 2:14:18 and on the board As 6d 3h 8d 3s at 2:14:20 (Schwartz +375K, chop). Finishing stacks match the TABLE at 2:14:22.'

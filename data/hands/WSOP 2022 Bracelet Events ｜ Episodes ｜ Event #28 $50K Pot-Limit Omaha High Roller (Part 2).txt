@@ -1,0 +1,346 @@
+[0:00:00] -
+[0:00:58]  || POT: $159,464
+[0:01:00]  || POT: 159,464
+[0:01:14] -
+[0:01:42] TABLE: HEADER: BLINDS 150K/300K | BB ANTE 300K ; COWEN 7,675,000 SB ; KARAKITUKOV 3,625,000 BB ; DUDLEY 9,200,000 ; LAMB 11,275,000 D || 
+[0:01:48] DUDLEY | Kd Kc Tc 9s || POT: 750,000
+[0:01:50] DUDLEY | Kd Kc Tc 9s | | 9.2M || POT: 750,000
+[0:02:00] DUDLEY | Kd Kc Th 9s | ? | 9.2M || POT: 750,000
+[0:02:02] DUDLEY | Kd Kc Tc 9s | ? | 9.2M || POT: 750,000
+[0:02:04] DUDLEY | Kd Kc Tc 9s | | 9.2M || POT: 750,000
+[0:02:08] DUDLEY | Kd Kc Tc 9s | ? | 9.2M || POT: 750,000
+[0:02:10] DUDLEY | Kd Kc Tc 9s |  | 9.2M || POT: 750,000
+[0:02:12] DUDLEY | Kd Kc Tc 9s | | 9.2M || POT: 750,000
+[0:02:14] COWEN | Qh 8d 7h 6s ; DUDLEY | Kd Kc Tc 9s | RAISE TO 700K | 8.5M || POT: 1,450,000
+[0:02:18] KARAKITUKOV | Qs 8h 7s 4h ; COWEN | Qh 8d 7h 6s | FOLD | 7.5M ; DUDLEY | Kd Kc Tc 9s | RAISE TO 700K | 8.5M || POT: 1,450,000
+[0:02:20] KARAKITUKOV | Qs 8h 7s 4h ; DUDLEY | Kd Kc Tc 9s | RAISE TO 700K | 8.5M || POT: 1,450,000
+[0:02:22] KARAKITUKOV | Qs 8h 7s 4h |  | 3M ; DUDLEY | Kd Kc Tc 9s |  RAISE TO 700K | 8.5M || POT: 1,450,000
+[0:02:24] KARAKITUKOV | Qs 8h 7s 4h | | 3M ; DUDLEY | Kd Kc Tc 9s | RAISE TO 700K | 8.5M || POT: 1,450,000
+[0:02:42] KARAKITUKOV | Qs 8h 7s 4h | CALL 400K ; DUDLEY | Kd Kc Tc 9s | RAISE TO 700K | 8.5M || POT: 1,850,000
+[0:02:44] KARAKITUKOV | Qs 8h 7s 4h || 2.6M ; DUDLEY | Kd Kc Tc 9s || 8.5M || POT: 1,850,000
+[0:02:48] -
+[0:02:52] KARAKITUKOV | Qs 8h 7s 4h |  | 2.6M ; DUDLEY | Kd Kc Tc 9s |  | 8.5M || BOARD: 3h 8c Ah ; POT: 1,850,000
+[0:02:54] KARAKITUKOV | Qs 8h 7s 4h | | 2.6M ; DUDLEY | Kd Kc Tc 9s | | 8.5M || BOARD: 3h 8c Ah ; POT: 1,850,000
+[0:02:56] KARAKITUKOV | Qs 8h 7s 4h | CHECK | 2.6M ; DUDLEY | Kd Kc Tc 9s | | 8.5M || BOARD: 3h 8c Ah ; POT: 1,850,000
+[0:03:04] KARAKITUKOV | Qs 8h 7s 4h | CHECK | 2.6M ; DUDLEY | Kd Kc Tc 9s | BET 400K || BOARD: 3h 8c Ah ; POT: 2,250,000
+[0:03:06] KARAKITUKOV | Qs 8h 7s 4h | CHECK | 2.6M ; DUDLEY | Kd Kc Tc 9s | BET 400K | 8.1M || BOARD: 3h 8c Ah ; POT: 2,250,000
+[0:03:38] KARAKITUKOV | Qs 8h 7s 4h | CALL 400K | 2.2M ; DUDLEY | Kd Kc Tc 9s | BET 400K | 8.1M || BOARD: 3h 8c Ah ; POT: 2,650,000
+[0:03:40] -
+[0:03:44] KARAKITUKOV | Qs 8h 7s 4h | | 2.2M ; DUDLEY | Kd Kc Tc 9s | | 8.1M || BOARD: 3h 8c Ah 4s ; POT: 2,650,000
+[0:03:46] KARAKITUKOV | Qs 8h 7s 4h | CHECK | 2.2M ; DUDLEY | Kd Kc Tc 9s | | 8.1M || BOARD: 3h 8c Ah 4s ; POT: 2,650,000
+[0:03:58] -
+[0:04:02] KARAKITUKOV | Qs 8h 7s 4h || 2.2M ; DUDLEY | Kd Kc Tc 9s || 8.1M || BOARD: 3h 8c Ah 4s Td ; POT: 2,650,000
+[0:04:08] KARAKITUKOV | Qs 8h 7s 4h | | 2.2M ; DUDLEY | Kd Kc Tc 9s | | 8.1M || BOARD: 3h 8c Ah 4s Td ; POT: 2,650,000
+[0:04:20] KARAKITUKOV | Qs 8h 7s 4h | BET 575K | 1.7M ; DUDLEY | Kd Kc Tc 9s | | 8.1M || BOARD: 3h 8c Ah 4s Td ; POT: 3,225,000
+[0:04:56] KARAKITUKOV | Qs 8h 7s 4h | BET 575K | 1.7M ; DUDLEY | Kd Kc Tc 9s | CALL 575K | 7.5M || BOARD: 3h 8c Ah 4s Td ; POT: 3,800,000
+[0:04:58] KARAKITUKOV | Qs 8h 7s 4h | +1.83M | 5.5M ; DUDLEY | Kd Kc Tc 9s | | 7.5M || BOARD: 3h 8c Ah 4s Td ; POT: 3,800,000
+[0:05:00] KARAKITUKOV | Qs 8h 7s 4h | ✓ | 5.5M +1.83M ; DUDLEY | Kd Kc Tc 9s | | 7.5M || BOARD: 3h 8c Ah 4s Td ; POT: 3,800,000
+[0:05:02] KARAKITUKOV | Qs 8h 7s 4h | | 5.5M ; DUDLEY | Kd Kc Tc 9s | | 7.5M || BOARD: 3h 8c Ah 4s Td ; POT: 3,800,000
+[0:05:04] KARAKITUKOV | Qs 8h 7s 4h | +1.83M | 5.5M ; DUDLEY | Kd Kc Tc 9s | | 7.5M || BOARD: 3h 8c Ah 4s Td ; POT: 3,800,000
+[0:05:08] -
+[0:05:12] TABLE: HEADER: BLINDS 150K / 300K | BB ANTE 300K ; COWEN 7,525,000 D ; KARAKITUKOV 5,450,000 SB ; DUDLEY 7,525,000 BB ; LAMB 11,275,000 || 
+[0:06:00] COWEN | Ac Jh Tc 8c ; LAMB | Qh Qc 8d 5s | FOLD | 11.3M || POT: 750,000
+[0:06:02] COWEN | Ac Jh Tc 8c || POT: 750,000
+[0:06:04] COWEN | Ac Jh Tc 8c | | 7.5M || POT: 750,000
+[0:06:08] KARAKITUKOV | Jc Ts 6s 5d ; COWEN | Ac Jh Tc 8c | RAISE TO 600K | 6 || POT: 1,350,000
+[0:06:10] KARAKITUKOV | Jc Ts 6s 5d ; COWEN | Ac Jh Tc 8c | RAISE TO 600K | 6.9M || POT: 1,350,000
+[0:06:12] KARAKITUKOV | Jc Ts 6s 5d | | 5.3M ; COWEN | Ac Jh Tc 8c | RAISE TO 600K | 6.9M || POT: 1,350,000
+[0:06:14] KARAKITUKOV | Jc Ts 6s 5d |  | 5.3M ; COWEN | Ac Jh Tc 8c | RAISE TO 600K | 6.9M || POT: 1,350,000
+[0:06:16] DUDLEY | Kd 7c 4s 2h ; COWEN | Ac Jh Tc 8c | RAISE TO 600K | 6.9M || POT: 1,350,000
+[0:06:18] DUDLEY | Kd 7c 4s 2h |  | 6.9M ; COWEN | Ac Jh Tc 8c | RAISE TO 600K | 6.9M || POT: 1,350,000
+[0:06:20] DUDLEY | Kd 7c 4s 2h | FOLD | 6.9M ; COWEN | Ac Jh Tc 8c | +750K | 8.3M || POT: 1,350,000
+[0:06:22] DUDLEY | Kd 7c 4s 2h |  | 6.9M ; COWEN | Ac Jh Tc 8c | ✓ | 8.3M || POT: 1,350,000
+[0:06:24] DUDLEY | Kd 7c 4s 2h |  | 6.9M ; COWEN | Ac Jh Tc 8c |  | 8.3M || POT: 1,350,000
+[0:06:26] -
+[0:07:00] TABLE: HEADER: BLINDS 150K/300K | BB ANTE 300K ; COWEN 8,275,000 BB ; KARAKITUKOV 5,300,000 ; DUDLEY 6,625,000 D ; LAMB 11,575,000 SB ||  WSOP EVENT #28 - $50K POT-LIMIT OMAHA
+[0:07:00] KARAKITUKOV | 7s 7h 6d 5d | | 5.3M || POT: 750,000
+[0:07:10] DUDLEY | Jc 7c 4c 2s || POT: 750,000
+[0:07:12] LAMB | Th 9h 8h 8d ; DUDLEY | Jc 7c 4c 2s | FOLD | 6.6M || POT: 750,000
+[0:07:14] LAMB | Th 9h 8h 8d | | 11.4M || POT: 750,000
+[0:07:20] COWEN | Ad Js 3s 2h ; LAMB | Th 9h 8h 8d | CALL 150K | 11.3M || POT: 900,000
+[0:07:22] COWEN | Ad Js 3s 2h | | 7.7M ; LAMB | Th 9h 8h 8d | CALL 150K | 11.3M || POT: 900,000
+[0:07:24] COWEN | Ad Js 3s 2h | CHECK | 7.7M ; LAMB | Th 9h 8h 8d | CALL 150K | 11.3M || POT: 900,000
+[0:07:26] LAMB | Th 9h 8h 8d | | 11.3M ; COWEN | Ad Js 3s 2h | | 7.7M || POT: 900,000
+[0:07:28] -
+[0:07:32] LAMB | Th 9h 8h 8d || 11.3M ; COWEN | Ad Js 3s 2h || 7.7M || POT: 900,000
+[0:07:34] LAMB | Th 9h 8h 8d || 11.3M ; COWEN | Ad Js 3s 2h || 7.7M || BOARD: Ah Kh Qd ; POT: 900,000
+[0:07:36] LAMB | Th 9h 8h 8d | CHECK | 11.3M ; COWEN | Ad Js 3s 2h | | 7.7M || BOARD: Ah Kh Qd ; POT: 900,000
+[0:07:40] -
+[0:07:44] LAMB | Th 9h 8h 8d || 11.3M ; COWEN | Ad Js 3s 2h || 7.7M || BOARD: Ah Kh Qd Qs ; POT: 900,000
+[0:07:50] LAMB | Th 9h 8h 8d | | 11.3M ; COWEN | Ad Js 3s 2h | | 7.7M || BOARD: Ah Kh Qd Qs ; POT: 900,000
+[0:07:52] LAMB | Th 9h 8h 8d || 11.3M ; COWEN | Ad Js 3s 2h || 7.7M || POT: 900,000
+[0:07:54] LAMB | Th 9h 8h 8d || 11.3M ; COWEN | Ad Js 3s 2h || 7.7M || BOARD: Ah Kh Qd Qs ; POT: 900,000
+[0:07:56] -
+[0:08:00] LAMB | Th 9h 8h 8d || 11.3M ; COWEN | Ad Js 3s 2h || 7.7M || BOARD: Ah Kh Qd Qs 4h ; POT: 900,000
+[0:08:16] LAMB | Th 9h 8h 8d | BET 375K | 10.9M ; COWEN | Ad Js 3s 2h | | 7.7M || BOARD: As Kh Qd Qs 4h ; POT: 1,275,000
+[0:08:18] LAMB | Th 9h 8h 8d | BET 375K | 10.9M ; COWEN | Ad Js 3s 2h | | 7.7M || BOARD: Ah Kh Qd Qs 4h ; POT: 1,275,000
+[0:08:32] LAMB | Th 9h 8h 8d | BET 375K | 10.9M ; COWEN | Ad Js 3s 2h | | 7.7M || BOARD: As Kh Qd Qs 4h ; POT: 1,275,000
+[0:08:42] LAMB | Th 9h 8h 8d | BET 375K | 10.9M ; COWEN | Ad Js 3s 2h | | 7.7M || BOARD: Ah Kh Qd Qs 4h ; POT: 1,275,000
+[0:08:44] LAMB | Th 9h 8h 8d | BET 375K | 10.9M ; COWEN | Ad Js 3s 2h | CALL 375K | 7.3M || BOARD: Ah Kh Qd Qs 4h ; POT: 1,650,000
+[0:08:46] LAMB | Th 9h 8h 8d | +975K ; COWEN | Ad Js 3s 2h | 7.3M || BOARD: Ah Kh 9d 2s 4h ; POT: 1,650,000
+[0:08:48] LAMB | Th 9h 8h 8d | ✓ | 12.6M ; COWEN | Ad Js 3s 2h | | 7.3M || BOARD: Ah Kh Qd Qs 4h ; POT: 1,650,000
+[0:08:50] LAMB | Th 9h 8h 8d | +975K | 12.6M ; COWEN | Ad Js 3s 2h | | 7.3M || BOARD: Ah Kh Qd Qs 4h ; POT: 1,650,000
+[0:08:52] LAMB | Th 9h 8h 8d | | 12.6M ; COWEN | Ad Js 3s 2h | | 7.3M || BOARD: Ah Kh Qd Qs 4h ; POT: 1,650,000
+[0:08:54] -
+[0:10:30] TABLE: HEADER: BLINDS 150K / 300K | BB ANTE 300K ; COWEN 7,525,000 SB ; KARAKITUKOV 2,800,000 BB ; DUDLEY 5,100,000 ; LAMB 16,350,000 D ||  WSOP EVENT #28 - $50K POT-LIMIT OMAHA
+[0:10:30] COWEN | Ah Qh Jh Ts | | 7.4M || POT: 750,000
+[0:10:36] KARAKITUKOV | ?? ?? ; COWEN | Ah Qh Jh Ts | RAISE TO 900K || POT: 1,500,000
+[0:10:38] KARAKITUKOV | Jc Tc 6d 5c ; COWEN | Ah Qh Jh Ts | RAISE TO 900K | 6.6M || POT: 1,500,000
+[0:10:40] KARAKITUKOV | Jc Tc 6d 5c |  | 2.2M ; COWEN | Ah Qh Jh Ts | RAISE TO 900K | 6.6M || POT: 1,500,000
+[0:10:42] KARAKITUKOV | Jc Tc 6d 5c | | 2.2M ; COWEN | Ah Qh Jh Ts | RAISE TO 900K | 6.6M || POT: 1,500,000
+[0:10:44] KARAKITUKOV | Jc Tc 6d 5c |  | 2.2M ; COWEN | Ah Qh Jh Ts |  | 6.6M || POT: 1,500,000
+[0:10:46] KARAKITUKOV | Jc Tc 6d 5c |  | 2.2M ; COWEN | Ah Qh Jh Ts | RAISE TO 900K | 6.6M || POT: 1,500,000
+[0:10:48] KARAKITUKOV | Jc Tc 6d 5c | | 2.2M ; COWEN | Ah Qh Jh Ts | RAISE TO 900K | 6.6M || POT: 1,500,000
+[0:11:00] KARAKITUKOV | Jc Tc 6d 5c |  | 2.2M ; COWEN | Ah Qh Jh Ts |  RAISE TO 900K | 6.6M || POT: 1,500,000
+[0:11:06] KARAKITUKOV | Jc Tc 6d 5c | | 2.2M ; COWEN | Ah Qh Jh Ts | RAISE TO 900K | 6.6M || POT: 1,500,000
+[0:11:10] KARAKITUKOV | Jc Tc 6d 5c |  | 2.2M ; COWEN | Ah Qh Jh Ts |  RAISE TO 900K | 6.6M || POT: 1,500,000
+[0:11:12] KARAKITUKOV | Jc Tc 6d 5c |  | 2.2M ; COWEN | Ah Qh Jh Ts | RAISE TO 900K | 6.6M || POT: 1,500,000
+[0:11:14] KARAKITUKOV | Jc Tc 6d 5c | | 2.2M ; COWEN | Ah Qh Jh Ts | RAISE TO 900K | 6.6M || POT: 1,500,000
+[0:11:20] KARAKITUKOV | Jc Tc 6d 5c |  | 2.2M ; COWEN | Ah Qh Jh Ts | RAISE TO 900K | 6.6M || POT: 1,500,000
+[0:11:22] KARAKITUKOV | Jc Td 6d 5c | | 2.2M ; COWEN | Ah Qh Jh Ts | RAISE TO 900K | 6.6M || POT: 1,500,000
+[0:11:24] KARAKITUKOV | Jc Tc 6d 5c | CALL 600K | 6.6M || POT: 2,100,000
+[0:11:26] COWEN | Ah Qh Jh Ts || 6.6M ; KARAKITUKOV | Jc Tc 6d 5c || 1.6M || POT: 2,100,000
+[0:11:32] -
+[0:11:36] COWEN | Ah Qh Jh Ts | | 6.6M ; KARAKITUKOV | Jc Tc 6d 5c | | 1.6M || BOARD: 9d Js 4h ; POT: 2,100,000
+[0:11:38] COWEN | Ah Qh Jh Ts || 6.6M ; KARAKITUKOV | Jc Tc 6d 5c || 1.6M || BOARD: 9d Js 4h ; POT: 2,100,000
+[0:11:54] COWEN | Ah Qh Jh Ts | BET 1.6M | 5M ; KARAKITUKOV | Jc Tc 6d 5c | | 1.6M || BOARD: 9d Js 4h ; POT: 3,700,000
+[0:12:30] COWEN | Ah Qh Jh Ts | BET 1.6M | 5M ; KARAKITUKOV | Jc Tc 6d 5c | CALL ALL-IN 1.6M || BOARD: 9d Js 4h ; POT: 5,300,000
+[0:12:32] COWEN | Ah Qh Jh Ts | | 5M ; KARAKITUKOV | Jc Tc 6d 5c | ALL-IN || BOARD: 9d Js 4h ; POT: 5,300,000
+[0:13:16] COWEN | Ah Qh Jh Th | | 5M ; KARAKITUKOV | Jc Tc 6d 5c | ALL-IN || BOARD: 9d Js 4h ; POT: 5,300,000
+[0:13:18] -
+[0:13:20] COWEN | Ah Qh Jh Ts | - | 5M ; KARAKITUKOV | Jc Tc 6d 5c | ALL-IN || BOARD: 9d Js 4h As ; POT: 5,300,000
+[0:13:22] COWEN | Ah Qh Jh Ts | 5M ; KARAKITUKOV | Jc Tc 6d 5c | ALL-IN || BOARD: 9d Js 4h As ; POT: 5,300,000
+[0:13:24] COWEN | Ah Qh Jh Ts || 5M ; KARAKITUKOV | Jc Tc 6d 5c || ALL-IN || BOARD: 9d Js 4h As ; POT: 5,300,000
+[0:13:26] COWEN | Ah Qh Jh Ts | | 5M ; KARAKITUKOV | Jc Tc 6d 5c | ALL-IN || BOARD: 9d Js 4h As ; POT: 5,300,000
+[0:13:28] COWEN | Ah Qh Jh Ts | ✓ | 10.3M +2.8M ; KARAKITUKOV | Jc Tc 6d 5c | ALL-IN | - || BOARD: 9d Js 4h As 3d ; POT: 5,300,000
+[0:13:30] -
+[0:13:58] BEN | ?? ; ROB | ?? ; DAS | ?? ; VES | ?? ; JARE | ?? ; JASO | ?? ; AARO | ?? ; SCOT | ?? || POT: $159,464
+[0:14:00]  || POT: $159,464
+[0:14:18] -
+[0:14:56] LAMB | As 7d 5h 4s | | 16.4M || POT: 600,000
+[0:15:00] TABLE: HEADER: BLINDS 150K/300K | BB ANTE 300K ; COWEN 10,325,000 D ; DUDLEY 5,100,000 BB ; LAMB 16,350,000 ||  WSOP EVENT #28 - $50K POT-LIMIT OMAHA
+[0:15:10] COWEN | Qc 3h 3d 3c ; LAMB | As 7d 5h 4s | RAISE TO 775K | 15.6M || POT: 1,375,000
+[0:15:12] DUDLEY | Ts 8h 4c 2c ; COWEN | Qc 3h 3d 3c | FOLD | 10.3M ; LAMB | As 7d 5h 4s | RAISE TO 775K | 15.6M || POT: 1,375,000
+[0:15:14] DUDLEY | Ts 8h 4c 2c ; LAMB | As 7d 5h 4s | RAISE TO 775K | 15.6M || POT: 1,375,000
+[0:15:16] DUDLEY | Ts 8h 4c 2c | | 4.5M ; LAMB | As 7d 5h 4s | RAISE TO 775K | 15.6M || POT: 1,375,000
+[0:15:18] DUDLEY | Ts 8h 4c 2c | FOLD | 4.5M ; LAMB | As 7d 5h 4s | +600K | 17M || POT: 1,375,000
+[0:15:20] DUDLEY | Td 8h 4c 2c | | 4.5M ; LAMB | As 7d 5h 4s | | 17M || POT: 1,375,000
+[0:15:22] -
+[0:15:24] TABLE: HEADER: BLINDS 150K/300K | BB ANTE 300K ; COWEN 10,325,000 BB ; DUDLEY 4,500,000 D ; LAMB 16,950,000 SB ||  GGPoker
+[0:16:00] DUDLEY | Js 9d 8d 8c |  | 4.4M ; COWEN | 8h 6s / ?? ?? |  RAISE TO 600K | 9.7M || POT: 1,350,000
+[0:16:02] DUDLEY | Js 9d 8d 8c | | 4.4M ; COWEN | 8h 6s ?? ?? | RAISE TO 600K | 9.7M || POT: 1,350,000
+[0:16:04] LAMB | Ac 5h 4s 3c ; COWEN | 8h 6s ?? ?? | RAISE TO 600K | 9.7M || POT: 1,350,000
+[0:16:06] LAMB | Ac 5h 4s 3c | | 16.4M ; COWEN | 8h 6s ?? ?? | RAISE TO 600K | 9.7M || POT: 1,350,000
+[0:16:16] LAMB | Ac 5h 4s 3c |  | 16.4M ; COWEN | 8h 6s ?? ?? | RAISE TO 600K | 9.7M || POT: 1,350,000
+[0:16:18] LAMB | Ac 5h 4s 3c | CALL 300K | 16.1M ; COWEN | 8h 6s ?? ?? | RAISE TO 600K | 9.7M || POT: 1,650,000
+[0:16:20] LAMB | Ac 5h 4s 3c | | 16.1M ; COWEN | 8h 6s ?? ?? | | 9.7M || POT: 1,650,000
+[0:16:22] -
+[0:16:24] LAMB | Ac 5h 4s 3c | | 16.1M ; COWEN | 8h 6s 4d ?? | | 9.7M || POT: 1,650,000
+[0:16:26] LAMB | Ac 5h 4s 3c | | 16.1M ; COWEN | 8h 6s 4d ?? | | 9.7M || BOARD: 2s Qs Ad ; POT: 1,650,000
+[0:16:30] LAMB | Ac 5h 4s 3c |  | 16.1M ; COWEN | 8h 6s 4d ?? |  | 9.7M || BOARD: 2s Qs Ad ; POT: 1,650,000
+[0:16:32] LAMB | Ac 5h 4s 3c | | 16.1M ; COWEN | 8h 6s 4d ?? | | 9.7M || BOARD: 2s Qs As ; POT: 1,650,000
+[0:16:34] LAMB | Ac 5h 4s 3c | | 16.1M ; COWEN | 8h 6s 4d ?? | | 9.7M || BOARD: 2s Qs Ad ; POT: 1,650,000
+[0:16:36] LAMB | Ac 5h 4s 3c | CHECK | 16.1M ; COWEN | 8h 6s 4d ?? | | 9.7M || BOARD: 2s Qs Ad ; POT: 1,650,000
+[0:16:54] LAMB | Ac 5h 4s 3c | CHECK | 16.1M ; COWEN | 8h 6s 4d ?? | BET 550K | 9.2M || BOARD: 2s Qs Ad ; POT: 2,200,000
+[0:17:06] LAMB | Ac 5h 4s 3c | CHECK | 16.1M ; COWEN | As 8h 6s 4d | BET 550K | 9.2M || BOARD: 2s Qs Ad ; POT: 2,200,000
+[0:17:08] LAMB | Ac 5h 4s 3c | CALL 550K ; COWEN | As 8h 6s 4d | BET 550K | 9.2M || BOARD: 2s Qs Ad ; POT: 2,750,000
+[0:17:10] -
+[0:17:12] LAMB | Ac 5h 4s 3c || 15.5M ; COWEN | As 8h 6s 4d || 9.2M || BOARD: 2s Qs Ad 2d ; POT: 2,750,000
+[0:17:20] LAMB | Ac 5h 4s 3c | CHECK | 15.5M ; COWEN | As 8h 6s 4d | | 9.2M || BOARD: 2s Qs Ad 2d ; POT: 2,750,000
+[0:17:56] LAMB | Ac 5h 4s 3c | CHECK | 15.5M ; COWEN | As 8h 6s 4d | BET 850K | 8.3M || BOARD: 2s Qs Ad 2d ; POT: 3,600,000
+[0:18:16] LAMB | Ac 5h 4s 3c | C | 15.5M ; COWEN | As 8h 6s 4d | BET 850K | 8.3M || BOARD: 2s Qs Ad 2d ; POT: 3
+[0:18:18] LAMB | Ac 5h 4s 3c | CALL 850K | 14.7M ; COWEN | As 8h 6s 4d | BET 850K | 8.3M || BOARD: 2s Qs Ad 2d ; POT: 4,450,000
+[0:18:20] -
+[0:18:24] LAMB | Ac 5h 4s 3c || 14.7M ; COWEN | As 8h 6s 4d || 8.3M || BOARD: 2s Qs Ad 2d 5s ; POT: 4,450,000
+[0:18:36] LAMB | Ac 5h 4s 3c | CHECK | 14.7M ; COWEN | As 8h 6s 4d | | 8.3M || BOARD: 2s Qs Ad 2d 5s ; POT: 4,450,000
+[0:18:56] -
+[0:19:30] LAMB | Ac 5h 4s 3c | CHECK | 14.7M ; COWEN | As 8h 6s 4d | BET 2.4M | 5.9M || BOARD: 2s Qs Ad 2d 5s ; POT: 6,850,000
+[0:19:42] LAMB | Ac 5h 4s 3c | CALL 2.4M | 12.3M ; COWEN | As 8h 6s 4d | BET 2.4M | 5.9M || BOARD: 2s Qs Ad 2d 5s ; POT: 9,250,000
+[0:19:44] LAMB | Ac 5h 4s 3c |  | 12.3M ; COWEN | As 8h 6s 4d | ✓ | 15.2M || BOARD: 2s Qs Ad 2d 5s ; POT: 9,250,000
+[0:19:46] LAMB | Ac 5h 4s 3c | | 12.3M ; COWEN | As 8h 6s 4d | | 15.2M || BOARD: 2s Qs Ad 2d 5s ; POT: 9,250,000
+[0:19:48] -
+[0:21:00] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K ; COWEN 19,650,000 BB ; DUDLEY 2,550,000 D ; LAMB 9,575,000 SB ||  WSOP EVENT #28 - $50K POT-LIMIT OMAHA
+[0:21:00] DUDLEY | 9d 8d 6s 3c | | 2.6M || POT: 1,000,000
+[0:21:08] LAMB | 6h 6d 5d 3d ; DUDLEY | 9d 8d 6s 3c | FOLD | 2.6M || POT: 1,000,000
+[0:21:10] LAMB | 6h 6d 5d 3d | | 9.4M || POT: 1,000,000
+[0:21:18] LAMB | 6h 6d 5d 3d |  | 9.4M || POT: 1,000,000
+[0:21:20] COWEN | Kc Ts 4s 4c ; LAMB | 6h 6d 5d 3d | CALL 200K | 9.2M || POT: 1,200,000
+[0:21:22] COWEN | Kc Ts 4s 4c | | 18.9M ; LAMB | 6h 6d 5d 3d | CALL 200K | 9.2M || POT: 1,200,000
+[0:21:24] COWEN | Kc Ts 4s 4c | CHECK | 18.9M ; LAMB | 6h 6d 5d 3d | CALL 200K | 9.2M || POT: 1,200,000
+[0:21:26] LAMB | 6h 6d 5d 3d | | 9.2M ; COWEN | Kc Ts 4s 4c | | 18.9M || POT: 1,200,000
+[0:21:28] -
+[0:21:34] LAMB | 6h 6d 5d 3d || 9.2M ; COWEN | Kc Ts 4s 4c || 18.9M || BOARD: 4d 3s Ad ; POT: 1,200,000
+[0:21:42] LAMB | 6h 6d 5d 3d | CHECK | 9.2M ; COWEN | Kc Ts 4s 4c | | 18.9M || BOARD: 4d 3s Ad ; POT: 1,200,000
+[0:21:44] -
+[0:21:48] LAMB | 6h 6d 5d 3d || 9.2M ; COWEN | Kc Ts 4s 4c || 18.9M || BOARD: 4d 3s Ad 7c ; POT: 1,200,000
+[0:21:58] LAMB | 6h 6d 5d 3d | CHECK | 9.2M ; COWEN | Kc Ts 4s 4c | | 18.9M || BOARD: 4d 3s Ad 7c ; POT: 1,200,000
+[0:22:06] LAMB | 6h 6d 5d 3d | CHECK | 9.2M ; COWEN | Kc Ts 4s 4c | BET 550K | 18.3M || BOARD: 4d 3s Ad 7c ; POT: 1,750,000
+[0:22:28] LAMB | 6h 6d 5d 3d | CALL 550K | 8.6M ; COWEN | Kc Ts 4s 4c | BET 550K | 18.3M || BOARD: 4d 3s Ad 7c ; POT: 2,300,000
+[0:22:30] -
+[0:22:32] LAMB | 6h 6d 5d 3d || 8.6M ; COWEN | Kc Ts 4s 4c || 18.3M || BOARD: 4d 3s Ad 7c 4h ; POT: 2,300,000
+[0:22:50] LAMB | 6h 6d 5d 3d | CHECK | 8.6M ; COWEN | Kc Ts 4s 4c | | 18.3M || BOARD: 4d 3s Ad 7c 4h ; POT: 2,300,000
+[0:23:10] LAMB | 6h 6d 5d 3d | CHECK | 8.6M ; COWEN | Kc Ts 4s 4c | BET POT 2.3M | 16M || BOARD: 4d 3s Ad 7c 4h ; POT: 4,600,000
+[0:23:28] LAMB | 6h 6d 5d 3d | CALL 2.3M ; COWEN | Kc Ts 4s 4c | BET POT 2.3M | 16M || BOARD: 4d 3s Ad 7c 4h ; POT: 6,900,000
+[0:23:30] LAMB | 6h 6d 5d 3d ||  | 6.3M ; COWEN | Kc Ts 4s 4c ||  | 16M || BOARD: 4d 3s Ad 7c 4h ; POT: 6,900,000
+[0:23:32] LAMB | 6h 6d 5d 3d | | 6.3M ; COWEN | Kc Ts 4s 4c | ✓ | 22.9M || BOARD: 4d 3s Ad 7c 4h ; POT: 6,900,000
+[0:23:34] LAMB | 6h 6d 5d 3d | | 6.3M ; COWEN | Kc Ts 4s 4c | ✓ | 22.9M +3.25M || BOARD: 4d 3s Ad 7c 4h ; POT: 6,900,000
+[0:23:38] LAMB | 6h 6d 5d 3d | | 6.3M ; COWEN | Kc Ts 4s 4c | ✓ | 22.9M || BOARD: 4d 3s Ad 7c 4h ; POT: 6,900,000
+[0:23:40] LAMB | 6h 6d 5d 3d | | 6.3M ; COWEN | Kc Ts 4s 4c | +3.25M | 22.9M || BOARD: 4d 3s Ad 7c 4h ; POT: 6,900,000
+[0:23:42] LAMB | 6h 6d 5d 3d | | 6.3M ; COWEN | Kc Ts 4s 4c | | 22.9M || BOARD: 4d 3s Ad 7c 4h ; POT: 6,900,000
+[0:23:44] -
+[0:24:10] LAMB | Ac Jd Th 7c | 3-BET TO 2.55M | 3M ; DUDLEY | Ad Kh 4d 3d | CALL ALL-IN 1.15M || POT: 5,900,000
+[0:24:12] TABLE: HEADER: BLINDS 200K / 400K | BB ANTE 400K ; COWEN 23,700,000 BB ; DUDLEY 2,550,000 D ; LAMB 5,525,000 SB ||  WSOP EVENT #28 - $50K POT-LIMIT OMAHA
+[0:24:12] LAMB | Ac Jd Th 7c | | 3M ; DUDLEY | Ad Kh 4d 3d | ALL-IN || POT: 5,900,000
+[0:24:20] -
+[0:24:24] LAMB | Ac Jd Th 7c |  | 3M ; DUDLEY | Ad Kh 4d 3d | ALL-IN || BOARD: 5c 6d 8h Kc ; POT: 5,900,000
+[0:24:26] LAMB | Ac Js Th 7c | - | 3M ; DUDLEY | Ad Kh 4d 3d | ALL-IN | - || BOARD: 5c 6d 8h Kc ; POT: 5,900,000
+[0:24:28] LAMB | Ac Jd Th 7c | | 3M ; DUDLEY | Ad Kh 4d 3d | ALL-IN | - || BOARD: 5c 6d 8h Kc As ; POT: 5,900,000
+[0:24:30] LAMB | Ac Jd Th 7c | | 3M ; DUDLEY | Ad Kh 4d 3d | ✓ | +3.35M || BOARD: 5c 6d 8h Kc As ; POT: 5,900,000
+[0:24:32] LAMB | Ac Jd Th 7c | | 3M ; DUDLEY | Ad Kh 4d 3d | ✓ | 5.9M || BOARD: 5c 6d 8h Kc As ; POT: 5,900,000
+[0:24:34] -
+[0:24:36] TABLE: HEADER: BLINDS 200K / 400K | BB ANTE 400K ; COWEN 22,500,000 D ; DUDLEY 6,300,000 SB ; LAMB 2,975,000 BB || 
+[0:24:38] COWEN | Th 5d 2h 2c || POT: 1,000,000
+[0:24:40] COWEN | Th 5d 2h 2c | | 22.5M || POT: 1,000,000
+[0:24:42] DUDLEY | Ks Kh 5c ; COWEN | Th 5d 2h 2c | FOLD | 22.5M || POT: 1,000,000
+[0:24:44] DUDLEY | Ks Kh 5c 3d || POT: 1,000,000
+[0:24:46] DUDLEY | Ks Kh 5c 3d | | 6.1M || POT: 1,000,000
+[0:24:48] DUDLEY | Ks Kh 5c 3d |  | 6.1M || POT: 1,000,000
+[0:24:50] LAMB | Ah Qd 6c 4h ; DUDLEY | Ks Kh 5c 3d | RAISE TO 1.2M | 5.1M || POT: 2,000,000
+[0:24:52] LAMB | Ah Qd 6c 4h | | 2.2M ; DUDLEY | Ks Kh 5c 3d | RAISE TO 1.2M | 5.1M || POT: 2,000,000
+[0:25:10] LAMB | Ah Qd 6c 4h | C ; DUDLEY | Ks Kh 5c 3d | RAISE TO 1.2M | 5.1M || POT: 2
+[0:25:12] DUDLEY | Ks Kh 5c 3d || 5.1M ; LAMB | Ah Qd 6c 4h || 1.4M || POT: 2,800,000
+[0:25:14] DUDLEY | Ks Kh 5c 3d | | 5.1M ; LAMB | Ah Qd 6c 4h | | 1.4M || POT: 2,800,000
+[0:25:18] DUDLEY | Ks Kh 5c 3d || 5.1M ; LAMB | Ah Qd 6c 4h || 1.4M || POT: 2,800,000
+[0:25:24] DUDLEY | Ks Kh 5c 3d || 5.1M ; LAMB | Ah Qd 6c 4h || 1.4M || BOARD: Ts 9d 8d ; POT: 2,800,000
+[0:25:26] DUDLEY | Ks Kh 5c 3d || 5.1M ; LAMB | Ah Qd 6c 4h || 1.4M || BOARD: Tc 9d 8d ; POT:
+[0:25:28] DUDLEY | Ks Kh 5c 3d | BET 1.38M | 3.7M ; LAMB | Ah Qd 6c 4h | | 1.4M || BOARD: Ts 9d 8d ; POT: 4,175,000
+[0:25:34] DUDLEY | Ks Kh 5c 3d | +1.6M | 7.9M ; LAMB | Ah Qd 6c 4h | FOLD | 1.4M || BOARD: Ts 9d 8d ; POT: 4,175,000
+[0:25:36] DUDLEY | Ks Kh 5c 3d | ✓ | 7.9M ; LAMB | Ah Qd 6c 4h | | 1.4M || BOARD: Ts 9d 8d ; POT: 4,175,000
+[0:25:38] DUDLEY | Ks Kh 5c 3d | | 7.9M ; LAMB | Ah Qd 6c 4h | | 1.4M || BOARD: Ts 9d 8d ; POT: 4,175,000
+[0:25:40] -
+[0:26:00] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K ; COWEN 22,500,000 BB ; DUDLEY 7,900,000 D ; LAMB 1,375,000 SB || 
+[0:26:04] DUDLEY | Ah 9s 9h 3h || POT: 1,000,000
+[0:26:06] DUDLEY | Ah 9s 9h 3h | | 7.9M || POT: 1,000,000
+[0:26:14] DUDLEY | Ah 9s 9h 3h |  | 7.9M || POT: 1,000,000
+[0:26:16] LAMB | Kd Jd 7s 6d || POT: 1,000,000
+[0:26:18] LAMB | Kd Jd 7s 6d | ? | 1.2M || POT: 1,000,000
+[0:26:20] LAMB | Kd Jd 7s 6d | | 1.2M || POT: 1,000,000
+[0:26:32] COWEN | 7h 5s 4d 3s ; LAMB | Kd Jd 7s 6d | RAISE TO 1.2M | 175K || POT: 2,000,000
+[0:26:34] COWEN | 7h 5s 4d 3s | | 21.7M ; LAMB | Kd Jd 7s 6d | RAISE TO 1.2M | 175K || POT: 2,000,000
+[0:27:12] COWEN | 7h 5s 4d 3s | 3-BET TO 1.38M ; LAMB | Kd Jd 7s 6d | RAISE TO 1.2M | 175K || POT: 2,975,000
+[0:27:14] COWEN | 7h 5s 4d 3s | 3-BET TO 1.38M | 20.7M ; LAMB | Kd Jd 7s 6d | RAISE TO 1.2M | 175K || POT: 2,975,000
+[0:27:16] COWEN | 7h 5s 4d 3s | 3-BET TO 1.38M | 20.7M ; LAMB | Kd Jd 7s 6d | CALL ALL-IN 175K || POT: 3,150,000
+[0:27:18] COWEN | 7h 5s 4d 3s | - | 20.7M ; LAMB | Kd Jd 7s 6d | ALL-IN | - || POT: 3,150,000
+[0:27:28] COWEN | 7h 5s 4d 3s || 20.7M ; LAMB | Kd Jd 7s 6d | 58% ALL-IN || POT: 3,150,000
+[0:27:32] Cowen | 7h 5s 4d 3s | - | 20.7M ; Lamb | Kd Jd 7s 6d | ALL-IN | - || POT: 3,150,000
+[0:27:34] COWEN | 7h 5s 4d 3s || 20.7M ; LAMB | Kd Jd 7s 6d | ALL-IN || POT: 3,150,000
+[0:27:36] COWEN | 7h 5s 4d 3s | | 20.7M ; LAMB | Kd Jd 7s 6d | ALL-IN || POT: 3,150,000
+[0:27:38] COWEN | 7h 5s 4d 3s | - | 20.7M ; LAMB | Kd Jd 7s 6d | ALL-IN | - || POT: 3,150,000
+[0:27:40] -
+[0:27:46] COWEN | 7h 5s 4d 3s | - | 20.7M ; LAMB | Kd Jd 7s 6d | ALL-IN | - || BOARD: Js 3c 2s ; POT: 3,150,000
+[0:27:56] COWEN | 7h 5s 4d 3s || 20.7M ; LAMB | Kd Jd 7s 6d | 34% ALL-IN || BOARD: Js 3c 2s ; POT: 3,150,000
+[0:27:58] COWEN | 7h 5s 4d 3s || 20.7M ; LAMB | Kd Jd 7s 6d | ALL-IN || BOARD: Js 3c 2s ; POT: 3,150,000
+[0:28:00] -
+[0:28:04] COWEN | 7h 5s 4d 3s || 20.7M ; LAMB | Kd Jd 7s 6d | 34% ALL-IN | - || BOARD: Js 3c 2s ; POT: 3,150,000
+[0:28:06] COWEN | 7h 5s 4d 3s | - | 20.7M ; LAMB | Kd Jd 7s 6d | ALL-IN | - || BOARD: Js 3c 2s 6c ; POT: 3,150,000
+[0:28:12] COWEN | 7h 5s 4d 3s || 20.7M ; LAMB | Kd Jd 7s 6d | 10% ALL-IN || BOARD: Js 3c 2s 6c ; POT: 3,150,000
+[0:28:14] COWEN | 7h 5s 4d 3s || 20.7M ; LAMB | Kd Jd 7s 6d | ALL-IN || BOARD: Js 3c 2s 6c ; POT: 3,150,000
+[0:28:16] COWEN | 7h 5s 4d 3s | - | 20.7M ; LAMB | Kd Jd 7s 6d | ALL-IN | - || BOARD: Js 3c 2s 6c ; POT: 3,150,000
+[0:28:20] -
+[0:28:24] COWEN | 7h 5s 4d 3s || 20.7M ; LAMB | Kd Jd 7s 6d | 10% ALL-IN || BOARD: Js 3c 2s 6c ; POT: 3,150,000
+[0:28:26] COWEN | 7h 5s 4d 3s || 20.7M ; LAMB | Kd Jd 7s 6d | ALL-IN || BOARD: Js 3c 2s 6c 4s ; POT: 3,150,000
+[0:28:28] -
+[0:28:44]  || POT: $159,464
+[0:28:46]  || POT: 159,464
+[0:29:10] -
+[0:31:00] TABLE: HEADER: BLINDS 250K / 500K | BB ANTE 500K ; COWEN 24,175,000 BB ; DUDLEY 7,600,000 D ||  WSOP EVENT #28 - $50K POT-LIMIT OMAHA
+[0:31:00] DUDLEY | Qd Qc Ts 4c | | 7.4M || POT: 1,250,000
+[0:31:04] COWEN | Ah Qs 7d 3d ; DUDLEY | Qd Qc Ts 4c | RAISE TO 1.5M | 6.1M || POT: 2,500,000
+[0:31:06] COWEN | Ah Qs 7d 3d | | 23.2M ; DUDLEY | Qd Qc Ts 4c | RAISE TO 1.5M | 6.1M || POT: 2,500,000
+[0:31:20] COWEN | Ah Qs 7d 3d |  | 23.2M ; DUDLEY | Qd Qc Ts 4c | RAISE TO 1.5M | 6.1M || POT: 2,500,000
+[0:31:24] COWEN | Ah Qs 7d 3d | | 23.2M ; DUDLEY | Qd Qc Ts 4c | RAISE TO 1.5M | 6.1M || POT: 2,500,000
+[0:31:30] COWEN | Ah Qs 7d 3d |  | 23.2M ; DUDLEY | Qd Qc Ts 4c | RAISE TO 1.5M | 6.1M || POT: 2,500,000
+[0:31:32] COWEN | Ah Qs 7d 3d | | 23.2M ; DUDLEY | Qd Qc Ts 4c | RAISE TO 1.5M | 6.1M || 
+[0:31:34] COWEN | Ah Qs 7d 3d | 3-BET TO 4.5M | 19.2M ; DUDLEY | Qd Qc Ts 4c | RAISE TO 1.5M | 6.1M || POT: 6,500,000
+[0:32:32] COWEN | Ah Qs 7d 3d | 3-BET TO 4.5M | 19.2M ; DUDLEY | Qd Qc Ts 4c | RAISE ALL-IN 7.6M || POT: 12,600,000
+[0:32:36] COWEN | Ah Qs 7d 3d | CALL 3.1M | 16.1M ; DUDLEY | Qd Qc Ts 4c | RAISE ALL-IN 7.6M || POT: 15,700,000
+[0:32:38] COWEN | Ah Qs 7d 3d | - | 16.1M ; DUDLEY | Qd Qc Ts 4c | ALL-IN || POT: 15,700,000
+[0:32:40] COWEN | Ah Qs 7d 3d || 16.1M ; DUDLEY | Qd Qc Ts 4c || ALL-IN || POT: 15,700,000
+[0:32:42] COWEN | Ah Qs 7d 3d | - | 16.1M ; DUDLEY | Qd Qc Ts 4c | ALL-IN | - || POT: 15,700,000
+[0:33:22] COWEN | Ah Qs 7d 3d |  | 16.1M ; DUDLEY | Qd Qc Ts 4c | ALL-IN || BOARD: 6d 2h 8c ; POT: 15,700,000
+[0:33:24] COWEN | Ah Qs 7d 3d | - | 16.1M ; DUDLEY | Qd Qc Ts 4c | ALL-IN | - || BOARD: 6d 2h 8c ; POT: 15,700,000
+[0:33:30] COWEN | Ah Qs 7d 3d | - | 16.1M ; DUDLEY | Qd Qc Ts 4c | ALL-IN || BOARD: 6d 2h 8c ; POT: 15,700,000
+[0:33:32] COWEN | Ah Qs 7d 3d || 16.1M ; DUDLEY | Qd Qc Ts 4c | 81% ALL-IN || BOARD: 6d 2h 8c ; POT: 15,700,000
+[0:33:34] COWEN | Ah Qs 7d 3d | - | 16.1M ; DUDLEY | Qd Qc Ts 4c | ALL-IN | - || BOARD: 6d 2h 8c ; POT: 15,700,000
+[0:33:36] -
+[0:33:40] COWEN | Ah Qs 7d 3d | - | 16.1M ; DUDLEY | Qd Qc Ts 4c | ALL-IN | - || BOARD: 6d 2h 8c Kh ; POT: 15,700,000
+[0:34:02] -
+[0:34:04] COWEN | Ah Qs 7d 3d || 16.1M ; DUDLEY | Qd Qc Ts 4c | ALL-IN || BOARD: 6d 2h 8c Kh Jc ; POT: 15,700,000
+[0:34:06] COWEN | Ah Qs 7d 3d | | 16.1M ; DUDLEY | Qd Qc Ts 4c | +8.1M | 15.7M || BOARD: 6d 2h 8c Kh Jc ; POT: 15,700,000
+[0:34:12] COWEN | Ah Qs 7d 3d | | 16.1M ; DUDLEY | Qd Qc Ts 4c | | 15.7M || BOARD: 6d 2h 8c Kh Jc ; POT: 15,700,000
+[0:34:14] -
+[0:34:54] TABLE: HEADER: BLINDS 250K / 500K | BB ANTE 500K ; COWEN 16,325,000 D ; DUDLEY 15,450,000 BB ||  WSOP EVENT #28 - $50K POT-LIMIT OMAHA
+[0:34:54] COWEN | Ks Js 7c 2c | - | - || POT: 1,250,000
+[0:34:56] COWEN | Ks Js 7c 2c | | 16.1M || POT: 1,250,000
+[0:35:06] DUDLEY | Jd Tc 9h 8d ; COWEN | Ks Js 7c 2c | RAISE TO 1.2M | 15.1M || POT: 2,200,000
+[0:35:08] DUDLEY | Jd Tc 9h 8d | | 14.5M ; COWEN | Ks Js 7c 2c | RAISE TO 1.2M | 15.1M || POT: 2,200,000
+[0:35:12] DUDLEY | Jd Tc 9h 8d | CALL 700K | 13 ; COWEN | Ks Js 7c 2c | RAISE TO 1.2M | 15.1M || POT: 2,900,000
+[0:35:14] DUDLEY | Jd Tc 9h 8d | | 13.8M ; COWEN | Ks Js 7c 2c | | 15.1M || POT: 2,900,000
+[0:35:18] -
+[0:35:22] DUDLEY | Jd Tc 9h 8d | | 13.8M ; COWEN | Ks Js 7c 2c | | 15.1M || POT: 2,900,000
+[0:35:24] DUDLEY | Jd Tc 9h 8d | | 13.8M ; COWEN | Ks Js 7c 2c | | 15.1M || BOARD: 4s 3c Ts ; POT: 2,900,000
+[0:35:26] DUDLEY | Jd Tc 9h 8d | | 13.8M ; COWEN | Ks Jс 7c 2c | | 15.1M || BOARD: 4s 3c Ts ; POT: 2,900,000
+[0:35:28] DUDLEY | Jd Tc 9h 8d | CHECK | 13.8M ; COWEN | Ks Js 7c 2c | | 15.1M || BOARD: 4s 3c Ts ; POT: 2,900,000
+[0:35:38] DUDLEY | Jd Tc 9h 8d | CHECK | 13.8M ; COWEN | Ks Js 7c 2c | BET 1.8M | 13.3M || BOARD: 4s 3c Ts ; POT: 4,700,000
+[0:35:58] DUDLEY | Jd Tc 9h 8d | CALL 1.8M ; COWEN | Ks Js 7c 2c | BET 1.8M | 13.3M || BOARD: 4s 3c Ts ; POT: 6,500,000
+[0:36:00] DUDLEY | Jd Tc 9h 8d | | 12M ; COWEN | Ks Js 7c 2c | | 13.3M || BOARD: 4s 3c Ts ; POT: 6,500,000
+[0:36:02] -
+[0:36:14] DUDLEY | Jd Tc 9h 8d ||  | 12M ; COWEN | Ks Js 7c 2c ||  | 13.3M || BOARD: 4s 3c Ts 7s ; POT: 6,500,000
+[0:36:16] DUDLEY | Jd Tc 9h 8d | CHECK | 12M ; COWEN | Ks Js 7c 2c | | 13.3M || BOARD: 4s 3c Ts 7s ; POT: 6,500,000
+[0:36:46] DUDLEY | Jd Tc 9h 8d | CHECK | 12M ; COWEN | Ks Js 7c 2c | BET 1 || BOARD: 4s 3c Ts 7s ; POT: 7,95?
+[0:36:48] DUDLEY | Jd Tc 9h 8d | CHECK | 12M ; COWEN | Ks Js 7c 2c | BET 1.45M | 11.9M || BOARD: 4s 3c Ts 7s ; POT: 7,950,000
+[0:37:24] DUDLEY | Jd Tc 9h 8d | | 12M ; COWEN | Ks Js 7c 2c | | 19.8M || BOARD: 4s 3c Ts 7s ; POT: 7,950,000
+[0:37:26] -
+[0:38:06] TABLE: HEADER: BLINDS 250K / 500K | BB ANTE 500K ; COWEN 19,075,000 D ; DUDLEY 12,700,000 BB || 
+[0:38:14] COWEN | Jd 9c 8d 5s || POT: 1,250,000
+[0:38:16] COWEN | Jd 9c 8d 5s | | 18.8M || POT: 1,250,000
+[0:38:26] DUDLEY | Ks Kd Qc 4s ; COWEN | Jd 9c 8d 5s | RAISE TO 1.2M | 17.9M || POT: 2,200,000
+[0:38:28] DUDLEY | Ks Kd Qc 4s | | 11.7M ; COWEN | Jd 9c 8d 5s | RAISE TO 1.2M | 17.9M || POT: 2,200,000
+[0:38:30] DUDLEY | Ks Kd Qc 4s |  | 11.7M ; COWEN | Jd 9c 8d 5s | RAISE TO 1.2M | 17.9M || POT: 2,200,000
+[0:38:38] DUDLEY | Ks Kd Qc 4s | | 11.7M ; COWEN | Jd 9c 8d 5s | RAISE TO 1.2M | 17.9M || POT: 2,200,000
+[0:38:50] DUDLEY | Ks Kd Qc 4s |  | 11.7M ; COWEN | Jd 9c 8d 5s | RAISE TO 1.2M | 17.9M || POT: 2,200,000
+[0:38:52] DUDLEY | Ks Kd Qc 4s | 3-BET TO 3.6M | 8.6M ; COWEN | Jd 9c 8d 5s | RAISE TO 1.2M | 17.9M || POT: 5,300,000
+[0:39:10] DUDLEY | Ks Kd Qc 4s | 3-BET TO 3.6M | 8.6M ; COWEN | Jd 9c 8d 5s | CALL 2.4M | 15.5M || POT: 7,700,000
+[0:39:12] DUDLEY | Kś Kd Qc 4s | | 8.6M ; COWEN | Jd 9c 8d 5s | | 15.5M || POT: 7,700,000
+[0:39:14] DUDLEY | Ks Kd Qc 4s | | 8.6M ; COWEN | Jd 9c 8d 5s | | 15.5M || POT: 7,700,000
+[0:39:16] DUDLEY | Ks Kd Qc 4s || 8.6M ; COWEN | Jd 9c 8d 5s || 15.5M || POT: 7,700,000
+[0:39:22] -
+[0:39:26] DUDLEY | Ks Kd Qc 4s | | 8.6M ; COWEN | Jd 9c 8d 5s | | 15.5M || BOARD: 6h 7s Js ; POT: 7,700,000
+[0:39:28] DUDLEY | Ks Kd Qc 4s || 8.6M ; COWEN | Jd 9c 8d 5s || 15.5M || BOARD: 6h 7s Js ; POT: 7,700,000
+[0:39:42] DUDLEY | Ks Kd Qc 4s | | 8.6M ; COWEN | Jd 9c 8d 5s | | 15.5M || BOARD: 6h 7s Js ; POT: 7,700,000
+[0:39:46] DUDLEY | Ks Kd Qc 4s | BET POT 7.7M | 900K ; COWEN | Jd 9c 8d 5s | | 15.5M || BOARD: 6h 7s Js ; POT: 15,400,000
+[0:39:50] DUDLEY | Ks Kd Qc 4s | BET POT 7.7M | 900K ; COWEN | Jd 9c 8d 5s | RAISE TO 8.6M | 6.9M || BOARD: 6h 7s Js ; POT: 24,000,000
+[0:39:52] DUDLEY | Ks Kd Qc 4s | CALL ALL-IN 900K ; COWEN | Jd 9c 8d 5s | RAISE TO 8.6M | 6.9M || BOARD: 6h 7s Js ; POT: 24,900,000
+[0:39:54] DUDLEY | Ks Kd Qc 4s | A | - ; COWEN | Jd 9c 8d 5s | | 6.9M || BOARD: 6h 7s Js ; POT: 24,900,000
+[0:39:56] DUDLEY | Ks Kd Qc 4s | ALL-IN | - ; COWEN | Jd 9c 8d 5s | | 6.9M || BOARD: 6h 7s Js ; POT: 24,900,000
+[0:40:06] DUDLEY | Ks Kd Qc 4s | ALL-IN | - ; COWEN | Jd 9c 8d 5s | - | 6.9M || BOARD: 6h 7s Js ; POT: 24,900,000
+[0:40:08] DUDLEY | Ks Kd Qc 4s | ALL-IN ; COWEN | Jd 9c 8d 5s | | 6.9M || BOARD: 6h 7s Js ; POT: 24,900,000
+[0:40:12] DUDLEY | Ks Kd Qc 4s | ALL-IN | - ; COWEN | Jd 9c 8d 5s | | 6.9M || BOARD: 6h 7s Js ; POT: 24,900,000
+[0:40:18] DUDLEY | Ks Kd Qc 4s | ALL-IN ; COWEN | Jd 9c 8d 5s | |6.9M || BOARD: 6h 7s Js ; POT: 24,900,000
+[0:40:20] DUDLEY | Ks Kd Qc 4s | ALL-IN | - ; COWEN | Jd 9c 8d 5s | - | 6.9M || BOARD: 6h 7s Js ; POT: 24,900,000
+[0:40:22] DUDLEY | Ks Kd Qc 4s | ALL-IN ; COWEN | Jd 9c 8d 5s | | 6.9M || BOARD: 6h 7s Js ; POT: 24,900,000
+[0:40:24] DUDLEY | Ks Kd Qc 4s | ALL-IN | - ; COWEN | Jd 9c 8d 5s | | 6.9M || BOARD: 6h 7s Js ; POT: 24,900,000
+[0:40:30] -
+[0:40:34] DUDLEY | Ks Kd Qc 4s | ALL-IN ; COWEN | Jd 9c 8d 5s | | 6.9M || BOARD: 6h 7s Js 9d ; POT: 24,900,000
+[0:40:36] DUDLEY | Ks Kd Qc 4s | ALL-IN ; COWEN | Jd 9c 8d 5s | |6.9M || BOARD: 6h 7s Js 9d ; POT: 24,900,000
+[0:40:38] DUDLEY | Ks Kd Qc 4s | ALL-IN | - ; COWEN | Jd 9c 8d 5s | - | 6.9M || BOARD: 6h 7s Js 9d ; POT: 24,900,000
+[0:40:44] DUDLEY | Ks Kd Qc 4s | ALL-IN ; COWEN | Jd 9c 8d 5s | |  6.9M || BOARD: 6h 7s Js 9d ; POT: 24,900,000
+[0:40:46] DUDLEY | Ks Kd Qc 4s | ALL-IN ; COWEN | Jd 9c 8d 5s | |6.9M || BOARD: 6h 7s Js 9d ; POT: 24,900,000
+[0:40:48] DUDLEY | Ks Kd Qc 4s | ALL-IN | - ; COWEN | Jd 9c 8d 5s | - | 6.9M || BOARD: 6h 7s Js 9d ; POT: 24,900,000
+[0:40:52] -
+[0:40:58] DUDLEY | Ks Kd Qc 4s | ALL-IN | - ; COWEN | Jd 9c 8d 5s | ✓ | 31.8M || BOARD: 6h 7s Js 9d 9s ; POT: 24,900,000
+[0:41:00] DUDLEY | Ks Kd 0c 4s | ALL-IN | - ; COWEN | Jd 9c 8d 5s | ✓ | 31.8M || BOARD: 6h 7s Js 9d 9s ; POT: 24,900,000
+[0:41:08] DUDLEY | Ks Kd Qc 4s | ALL-IN | - ; COWEN | Jd 9c 8d 5s | ✓ | 31.8M +12.7M || BOARD: 6h 7s Js 9d 9s ; POT: 24,900,000
+[0:41:10] -
+[0:42:24]  || POT: $159,464
+[0:42:56] -

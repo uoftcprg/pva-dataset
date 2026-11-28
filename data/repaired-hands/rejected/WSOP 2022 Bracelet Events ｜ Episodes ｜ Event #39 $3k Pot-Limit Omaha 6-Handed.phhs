@@ -1,0 +1,17 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [1035000, 2980000, 2470000, 5395000, 2370000, 14515000]
+actions = ['d dh p1 ????????', 'd dh p2 KhKcQd4c', 'd dh p3 ????????', 'd dh p4 ????????', 'd dh p5 ????????', 'd dh p6 AsQhTd9h', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 250000', 'p1 f', 'p2 cc', 'd db 4sQc6h', 'p2 cc', 'p6 cc', 'd db Ts', 'p2 cc', 'p6 cbr 450000', 'p2 cbr 2030000', 'p6 cbr 3610000', 'p2 cc', 'p6 sm AsQhTd9h', 'p2 sm KhKcQd4c', 'd db 7c']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #39 $3k Pot-Limit Omaha 6-Handed'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['WINTER', 'DERKOWSKI', 'DEAK', 'YANOVSKI', 'MORRISON', 'BRANDES']
+finishing_stacks = [975000, 0, 2470000, 5395000, 2370000, 17555000]
+_time = '0:12:14'
+_note = '''Brandes's turn 3-bet is shown as 3-BET TO 2.61M (0:13:24), only Derkowski's all-in total, since Derkowski had 580K behind his pot raise to 2.03M; it is written as the minimum raise to 3.61M. The river 7c is on the GGPoker board graphic (0:13:54) and the box graphic (0:13:56: Brandes 17.6M, +3.04M; Derkowski eliminated 6th at 0:14:02). The broadcast joins on the turn (0:12:14, POT 680,000, stacks 2.6M and 14.3M), so the draft's preflop raise to 250K, call and flop checks are a reconstruction that fits the pot, not shown.'''

@@ -1,0 +1,233 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0]
+min_bet = 800000
+starting_stacks = [31300000, 8000000, 44500000, 49800000]
+actions = ['d dh p1 9d7c', 'd dh p2 Ac4d', 'd dh p3 KcQs', 'd dh p4 Qc8s', 'p3 cbr 1600000', 'p4 cbr 4000000', 'p1 f', 'p2 f', 'p3 cc', 'd db 4sJd2h', 'p3 cc', 'p4 cbr 2500000', 'p3 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #17 $1,500 MILLIONAIRE MAKER (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 1
+players = ['RONCONI', 'GENCARELLI', 'GATHY', 'LAZRUS']
+finishing_stacks = [30900000, 6400000, 40500000, 55800000]
+_time = '0:01:48'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0]
+min_bet = 800000
+starting_stacks = [38100000, 58600000, 30900000, 6000000]
+actions = ['d dh p1 As5c', 'd dh p2 ThTd', 'd dh p3 4h2h', 'd dh p4 Ac7d', 'p3 f', 'p4 cbr 6000000', 'p1 cc', 'p2 cbr 38100000', 'p1 f', 'p2 sm ThTd', 'p4 sm Ac7d', 'd db 2cKc9d', 'd db Tc', 'd db 7c']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #17 $1,500 MILLIONAIRE MAKER (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 2
+players = ['GATHY', 'LAZRUS', 'RONCONI', 'GENCARELLI']
+finishing_stacks = [32100000, 51800000, 30900000, 18800000]
+_time = '0:04:18'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0]
+min_bet = 800000
+starting_stacks = [17200000, 32100000, 55400000, 28900000]
+actions = ['d dh p1 9h2s', 'd dh p2 KcQd', 'd dh p3 Ac7h', 'd dh p4 5c2d', 'p3 cbr 1600000', 'p4 f', 'p1 f', 'p2 cc', 'd db AdThAs', 'p2 cc', 'p3 cbr 800000', 'p2 cc', 'd db Qc', 'p2 cc', 'p3 cbr 2500000', 'p2 cc', 'd db 4h', 'p2 cc', 'p3 cbr 6500000', 'p2 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #17 $1,500 MILLIONAIRE MAKER (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 3
+players = ['GENCARELLI', 'GATHY', 'LAZRUS', 'RONCONI']
+finishing_stacks = [16800000, 26400000, 61500000, 28900000]
+_time = '0:08:04'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0]
+min_bet = 800000
+starting_stacks = [58300000, 28900000, 16800000, 29600000]
+actions = ['d dh p1 7s4h', 'd dh p2 KsQs', 'd dh p3 TsTh', 'd dh p4 JsJd', 'p3 cbr 1600000', 'p4 cbr 4000000', 'p1 f', 'p2 cbr 9000000', 'p3 f', 'p4 cc', 'd db Kc9sTc', 'p2 cbr 10000000', 'p4 cc', 'd db 5d', 'p2 cbr 9100000', 'p4 cc', 'p2 sm KsQs', 'p4 sm JsJd', 'd db 4s']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #17 $1,500 MILLIONAIRE MAKER (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 4
+players = ['LAZRUS', 'RONCONI', 'GENCARELLI', 'GATHY']
+finishing_stacks = [57900000, 59000000, 15200000, 1500000]
+_time = '0:12:52'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000, 0, 0]
+blinds_or_straddles = [500000, 1000000, 0, 0]
+min_bet = 1000000
+starting_stacks = [59000000, 15200000, 1500000, 57900000]
+actions = ['d dh p1 KdQh', 'd dh p2 As4h', 'd dh p3 Ah7s', 'd dh p4 Jc6s', 'p3 cbr 1500000', 'p4 f', 'p1 cbr 14200000', 'p2 f', 'p1 sm KdQh', 'p3 sm Ah7s', 'd db Jh6h9d', 'd db Tc', 'd db 2c']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #17 $1,500 MILLIONAIRE MAKER (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 5
+players = ['RONCONI', 'GENCARELLI', 'GATHY', 'LAZRUS']
+finishing_stacks = [62500000, 13200000, 0, 57900000]
+_time = '0:20:54'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000, 0]
+blinds_or_straddles = [500000, 1000000, 0]
+min_bet = 1000000
+starting_stacks = [13200000, 57900000, 62500000]
+actions = ['d dh p1 Qh6s', 'd dh p2 7s7d', 'd dh p3 AcKh', 'p3 cbr 3000000', 'p1 f', 'p2 cc', 'd db 7c5s8d', 'p2 cc', 'p3 cc', 'd db 3s', 'p2 cbr 4000000', 'p3 cbr 11000000', 'p2 cc', 'd db 4d', 'p2 cc', 'p3 cc', 'p2 sm 7s7d', 'p3 sm']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #17 $1,500 MILLIONAIRE MAKER (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 6
+players = ['GENCARELLI', 'LAZRUS', 'RONCONI']
+finishing_stacks = [12700000, 72400000, 48500000]
+_time = '0:23:34'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000, 0]
+blinds_or_straddles = [500000, 1000000, 0]
+min_bet = 1000000
+starting_stacks = [70400000, 46000000, 17200000]
+actions = ['d dh p1 KsJs', 'd dh p2 7c6c', 'd dh p3 ????', 'p3 f', 'p1 cbr 3200000', 'p2 cc', 'd db Qs7hKh', 'p1 cbr 1800000', 'p2 cc', 'd db 5d', 'p1 cbr 5000000', 'p2 cc', 'd db 3c', 'p1 cc', 'p2 cc', 'p1 sm KsJs', 'p2 sm']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #17 $1,500 MILLIONAIRE MAKER (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 7
+players = ['LAZRUS', 'RONCONI', 'GENCARELLI']
+finishing_stacks = [81400000, 35000000, 17200000]
+_time = '0:26:40'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000, 0]
+blinds_or_straddles = [500000, 1000000, 0]
+min_bet = 1000000
+starting_stacks = [23200000, 81100000, 29300000]
+actions = ['d dh p1 As5s', 'd dh p2 Qd7s', 'd dh p3 7d2s', 'p3 f', 'p1 cbr 3000000', 'p2 cc', 'd db JdQc4d', 'p1 cbr 4000000', 'p2 cc', 'd db Ts', 'p1 cbr 16200000', 'p2 cc', 'p1 sm As5s', 'p2 sm Qd7s', 'd db 9h']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #17 $1,500 MILLIONAIRE MAKER (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 8
+players = ['GENCARELLI', 'LAZRUS', 'RONCONI']
+finishing_stacks = [0, 104300000, 29300000]
+_time = '0:28:56'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000]
+blinds_or_straddles = [500000, 1000000]
+min_bet = 1000000
+starting_stacks = [29300000, 104300000]
+actions = ['d dh p1 8c7d', 'd dh p2 Jc3s', 'p2 cbr 2500000', 'p1 cc', 'd db 4dTsAc', 'p1 cc', 'p2 cbr 1800000', 'p1 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #17 $1,500 MILLIONAIRE MAKER (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 9
+players = ['RONCONI', 'LAZRUS']
+finishing_stacks = [25800000, 107800000]
+_time = '0:33:36'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000]
+blinds_or_straddles = [500000, 1000000]
+min_bet = 1000000
+starting_stacks = [25300000, 108300000]
+actions = ['d dh p1 6h2d', 'd dh p2 AcTd', 'p2 cbr 2500000', 'p1 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #17 $1,500 MILLIONAIRE MAKER (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 10
+players = ['RONCONI', 'LAZRUS']
+finishing_stacks = [23300000, 110300000]
+_time = '0:35:02'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000]
+blinds_or_straddles = [500000, 1000000]
+min_bet = 1000000
+starting_stacks = [110300000, 23300000]
+actions = ['d dh p1 As7c', 'd dh p2 Ah3c', 'p2 cbr 2500000', 'p1 cbr 23300000', 'p2 cc', 'p1 sm As7c', 'p2 sm Ah3c', 'd db QhAd9s', 'd db Qs', 'd db Js']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #17 $1,500 MILLIONAIRE MAKER (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 11
+players = ['LAZRUS', 'RONCONI']
+finishing_stacks = [109800000, 23800000]
+_time = '0:35:32'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000]
+blinds_or_straddles = [500000, 1000000]
+min_bet = 1000000
+starting_stacks = [23800000, 109800000]
+actions = ['d dh p1 Js2d', 'd dh p2 3h3d', 'p2 cbr 2500000', 'p1 cbr 22800000', 'p2 cc', 'p1 sm Js2d', 'p2 sm 3h3d', 'd db Ts8c7c', 'd db Ks', 'd db 9s']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #17 $1,500 MILLIONAIRE MAKER (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 12
+players = ['RONCONI', 'LAZRUS']
+finishing_stacks = [46600000, 87000000]
+_time = '0:37:38'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000]
+blinds_or_straddles = [500000, 1000000]
+min_bet = 1000000
+starting_stacks = [91000000, 42600000]
+actions = ['d dh p1 AsJh', 'd dh p2 Tc7h', 'p2 cbr 2500000', 'p1 cbr 8500000', 'p2 cbr 42600000', 'p1 cc', 'p2 sm Tc7h', 'p1 sm AsJh', 'd db 9h8h9d', 'd db Kc', 'd db 4s']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #17 $1,500 MILLIONAIRE MAKER (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 13
+players = ['LAZRUS', 'RONCONI']
+finishing_stacks = [133600000, 0]
+_time = '0:39:54'

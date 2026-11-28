@@ -1,0 +1,551 @@
+[
+ {
+  "time": "0:00:56",
+  "variant": "NT",
+  "players": [
+   "DOBRIGNA",
+   "ROBINSON",
+   "DUNAWAY",
+   "ROCKOWITZ"
+  ],
+  "starting_stacks": [
+   63000000,
+   41000000,
+   213700000,
+   98300000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Ac4s",
+   "d dh p2 8c2h",
+   "d dh p3 Js5d",
+   "d dh p4 Qc8d",
+   "p3 f",
+   "p4 cbr 6000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 13500000,
+  "error": null
+ },
+ {
+  "time": "0:02:26",
+  "variant": "NT",
+  "players": [
+   "ROBINSON",
+   "DUNAWAY",
+   "ROCKOWITZ",
+   "DOBRIGNA"
+  ],
+  "starting_stacks": [
+   35000000,
+   213700000,
+   105800000,
+   61500000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 AhTc",
+   "d dh p2 Ac2d",
+   "d dh p3 Kh3s",
+   "d dh p4 Jc6c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 35000000",
+   "p2 cc",
+   "d db ThKdAs",
+   "d db Ts",
+   "d db 6d"
+  ],
+  "pot": 73000000,
+  "error": null
+ },
+ {
+  "time": "0:04:36",
+  "variant": "NT",
+  "players": [
+   "DUNAWAY",
+   "ROCKOWITZ",
+   "DOBRIGNA",
+   "ROBINSON"
+  ],
+  "starting_stacks": [
+   175700000,
+   105800000,
+   61500000,
+   73000000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Td5c",
+   "d dh p2 Ad2c",
+   "d dh p3 5d4c",
+   "d dh p4 Js6h",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 7500000,
+  "error": null
+ },
+ {
+  "time": "0:06:06",
+  "variant": "NT",
+  "players": [
+   "ROCKOWITZ",
+   "DOBRIGNA",
+   "ROBINSON",
+   "DUNAWAY"
+  ],
+  "starting_stacks": [
+   107300000,
+   61500000,
+   73000000,
+   174200000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 9s7h",
+   "d dh p2 9d8d",
+   "d dh p3 KsKc",
+   "d dh p4 9h6h",
+   "p3 cbr 6000000",
+   "p4 cc",
+   "p1 f",
+   "p2 cc",
+   "d db Kh3c2s",
+   "p2 cc",
+   "p3 cc",
+   "p4 cc",
+   "d db 8c",
+   "p2 cc",
+   "p3 cbr 7300000",
+   "p4 f",
+   "p2 f"
+  ],
+  "pot": 29800000,
+  "error": null
+ },
+ {
+  "time": "0:08:34",
+  "variant": "NT",
+  "players": [
+   "DOBRIGNA",
+   "ROBINSON",
+   "DUNAWAY",
+   "ROCKOWITZ"
+  ],
+  "starting_stacks": [
+   58500000,
+   66000000,
+   178200000,
+   113300000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 Jc7d",
+   "d dh p2 Qs6s",
+   "d dh p4 3c2c",
+   "p3 f",
+   "p4 cbr 8000000",
+   "p1 f",
+   "p2 cc",
+   "d db 5s6dKs",
+   "p2 cc",
+   "p4 cbr 5500000",
+   "p2 cc",
+   "d db Js",
+   "p2 cc",
+   "p4 cc",
+   "d db As",
+   "p2 cbr 5000000",
+   "p4 f"
+  ],
+  "pot": 38000000,
+  "error": null
+ },
+ {
+  "time": "0:11:54",
+  "variant": "NT",
+  "players": [
+   "ROBINSON",
+   "DUNAWAY",
+   "ROCKOWITZ",
+   "DOBRIGNA"
+  ],
+  "starting_stacks": [
+   81500000,
+   178200000,
+   99800000,
+   56500000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 8h5d",
+   "d dh p2 QhQd",
+   "d dh p3 AdJh",
+   "d dh p4 As2d",
+   "p3 cbr 8000000",
+   "p4 cbr 56500000",
+   "p1 f",
+   "p2 cbr 99800000",
+   "p3 f",
+   "d db Qs8dKh",
+   "d db 3c"
+  ],
+  "pot": 170300000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:14:54",
+  "variant": "NT",
+  "players": [
+   "DUNAWAY",
+   "ROCKOWITZ",
+   "ROBINSON"
+  ],
+  "starting_stacks": [
+   247200000,
+   81300000,
+   87500000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 KdQh",
+   "d dh p2 Ad6h",
+   "p3 f",
+   "p1 cbr 10000000",
+   "p2 cbr 77300000",
+   "p1 cc",
+   "d db 7s5dAs",
+   "d db Js",
+   "d db 3h"
+  ],
+  "pot": 158600000,
+  "error": null
+ },
+ {
+  "time": "0:17:24",
+  "variant": "NT",
+  "players": [
+   "ROCKOWITZ",
+   "ROBINSON",
+   "DUNAWAY"
+  ],
+  "starting_stacks": [
+   175100000,
+   96000000,
+   144900000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 9s8s",
+   "d dh p2 7s6s",
+   "d dh p3 KhJc",
+   "p3 cbr 8000000",
+   "p1 cc",
+   "p2 cc",
+   "d db Js9hAc",
+   "p1 cc",
+   "p2 cc",
+   "p3 cc",
+   "d db 7h",
+   "p1 cc",
+   "p2 cc",
+   "p3 cbr 6500000",
+   "p1 cbr 23500000",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 58000000,
+  "error": null
+ },
+ {
+  "time": "0:21:34",
+  "variant": "NT",
+  "players": [
+   "ROCKOWITZ",
+   "ROBINSON",
+   "DUNAWAY"
+  ],
+  "starting_stacks": [
+   145000000,
+   142000000,
+   129000000
+  ],
+  "antes": [
+   0,
+   5000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000,
+   0
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 As7c",
+   "d dh p2 KcQd",
+   "d dh p3 4s2s",
+   "p3 f",
+   "p1 cbr 13000000",
+   "p2 cc",
+   "d db 5h3h5d",
+   "p1 cbr 9000000",
+   "p2 cc",
+   "d db 8s",
+   "p1 cc",
+   "p2 cc",
+   "d db 3d",
+   "p1 cc",
+   "p2 cbr 58000000",
+   "p1 f"
+  ],
+  "pot": 107000000,
+  "error": null
+ },
+ {
+  "time": "0:27:28",
+  "variant": "NT",
+  "players": [
+   "DUNAWAY",
+   "ROCKOWITZ",
+   "ROBINSON"
+  ],
+  "starting_stacks": [
+   201000000,
+   93000000,
+   122000000
+  ],
+  "antes": [
+   0,
+   5000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000,
+   0
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 Qc6c",
+   "d dh p2 8c7c",
+   "p3 f",
+   "p1 cbr 10000000",
+   "p2 cc",
+   "d db Ks5s7d",
+   "p1 cc",
+   "p2 cc",
+   "d db 4h",
+   "p1 cc",
+   "p2 cbr 10000000",
+   "p1 cbr 78000000",
+   "p2 cc",
+   "d db Qd"
+  ],
+  "pot": 181000000,
+  "error": null
+ },
+ {
+  "time": "0:33:36",
+  "variant": "NT",
+  "players": [
+   "ROBINSON",
+   "DUNAWAY"
+  ],
+  "starting_stacks": [
+   122000000,
+   294000000
+  ],
+  "antes": [
+   0,
+   5000000
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 Th3d",
+   "d dh p2 Kc3s",
+   "p2 cbr 10000000",
+   "p1 f"
+  ],
+  "pot": 20000000,
+  "error": null
+ },
+ {
+  "time": "0:34:42",
+  "variant": "NT",
+  "players": [
+   "DUNAWAY",
+   "ROBINSON"
+  ],
+  "starting_stacks": [
+   304000000,
+   112000000
+  ],
+  "antes": [
+   0,
+   5000000
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 6c4d",
+   "d dh p2 6s6h",
+   "p2 cc",
+   "p1 cc",
+   "d db Ks6dTh",
+   "p1 cc",
+   "p2 cbr 5000000",
+   "p1 cc",
+   "d db 9h",
+   "p1 cc",
+   "p2 cbr 17500000",
+   "p1 f"
+  ],
+  "pot": 42500000,
+  "error": null
+ },
+ {
+  "time": "0:37:18",
+  "variant": "NT",
+  "players": [
+   "ROBINSON",
+   "DUNAWAY"
+  ],
+  "starting_stacks": [
+   127000000,
+   289000000
+  ],
+  "antes": [
+   0,
+   5000000
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 Ad2s",
+   "d dh p2 9c7d",
+   "p2 cc",
+   "p1 cbr 15000000",
+   "p2 cc",
+   "d db 3s2d7h",
+   "p1 cc",
+   "p2 cbr 8000000",
+   "p1 cc",
+   "d db 9h",
+   "p1 cc",
+   "p2 cbr 26000000",
+   "p1 cc",
+   "d db Ks",
+   "p1 cc",
+   "p2 cbr 73000000",
+   "p1 cc"
+  ],
+  "pot": 249000000,
+  "error": null
+ }
+]

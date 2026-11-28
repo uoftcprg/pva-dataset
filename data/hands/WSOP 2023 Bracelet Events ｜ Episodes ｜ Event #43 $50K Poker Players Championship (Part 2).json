@@ -1,0 +1,676 @@
+[
+ {
+  "time": "0:01:12",
+  "variant": "N2L1D",
+  "players": [
+   "TONG",
+   "OBST",
+   "SHAKERCHI",
+   "RAST",
+   "ASHTON"
+  ],
+  "starting_stacks": [
+   2600000,
+   4800000,
+   775000,
+   14325000,
+   7200000
+  ],
+  "antes": [
+   0,
+   225000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   75000,
+   150000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p2 QhJhJc5c3s",
+   "d dh p3 Ah9s8s8c2c",
+   "d dh p4 KhQdJs7h4h",
+   "d dh p5 AdTs7d4c3d",
+   "p3 cbr 775000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1225000,
+  "error": null
+ },
+ {
+  "time": "0:02:54",
+  "variant": "N2L1D",
+  "players": [
+   "RAST",
+   "ASHTON",
+   "TONG",
+   "OBST",
+   "SHAKERCHI"
+  ],
+  "starting_stacks": [
+   13950000,
+   7200000,
+   2975000,
+   4800000,
+   775000
+  ],
+  "antes": [
+   0,
+   225000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   75000,
+   150000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 KdJh6c5s4h",
+   "d dh p2 JsJd8d5h3h",
+   "d dh p3 KhQcTh8h2h",
+   "d dh p4 AhAcKs7c3c",
+   "d dh p5 Ts9s9h4d2c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 775000",
+   "p1 f",
+   "p2 cc",
+   "p2 sd JsJd",
+   "d dh p2 Qh8c",
+   "p5 sd 9h",
+   "d dh p5 4s"
+  ],
+  "pot": 1850000,
+  "error": null
+ },
+ {
+  "time": "0:05:18",
+  "variant": "F2L3D",
+  "players": [
+   "OBST",
+   "SHAKERCHI",
+   "RAST",
+   "ASHTON",
+   "TONG"
+  ],
+  "starting_stacks": [
+   6125000,
+   1500000,
+   14550000,
+   4575000,
+   2950000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 250000,
+  "big_bet": 500000,
+  "actions": [
+   "d dh p1 QdJc8s7d5h",
+   "d dh p2 KsKd4s4c2s",
+   "d dh p3 QhQcJd8c3h",
+   "d dh p4 AhAdQs9h4d",
+   "d dh p5 Js9s9c5d2d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 500000",
+   "p2 cc",
+   "p1 sd QdJc",
+   "d dh p1 As6s",
+   "p2 sd KsKd4s",
+   "d dh p2 7c5c7s",
+   "p1 cbr 250000",
+   "p2 cbr 500000",
+   "p1 cc",
+   "p1 sd As",
+   "d dh p1 9d",
+   "p2 sd 7s",
+   "d dh p2 6h",
+   "p1 cc",
+   "p2 cbr 500000",
+   "p1 cc",
+   "p1 sd 8s",
+   "d dh p1 7h",
+   "p2 sd"
+  ],
+  "pot": 3000000,
+  "error": null
+ },
+ {
+  "time": "0:09:42",
+  "variant": "F2L3D",
+  "players": [
+   "RAST",
+   "ASHTON",
+   "TONG",
+   "OBST",
+   "SHAKERCHI"
+  ],
+  "starting_stacks": [
+   14300000,
+   4575000,
+   2950000,
+   5000000,
+   2875000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 250000,
+  "big_bet": 500000,
+  "actions": [
+   "d dh p2 Jh8s5h4s4c",
+   "d dh p5 Qc7h5c3d2s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 500000",
+   "p1 f",
+   "p2 cc",
+   "p2 sd",
+   "p5 sd",
+   "p2 cc",
+   "p5 cbr 250000",
+   "p2 cc",
+   "p2 sd Jh4s",
+   "d dh p2 4h2d",
+   "p5 sd Qc",
+   "d dh p5 3s",
+   "p2 cc",
+   "p5 cbr 500000",
+   "p2 cc",
+   "p2 sd 4h",
+   "d dh p2 9d",
+   "p5 sd 3s",
+   "d dh p5 6h",
+   "p2 cbr 500000",
+   "p5 cbr 1000000",
+   "p2 cc"
+  ],
+  "pot": 4625000,
+  "error": null
+ },
+ {
+  "time": "0:12:22",
+  "variant": "F2L3D",
+  "players": [
+   "OBST",
+   "SHAKERCHI",
+   "RAST",
+   "ASHTON",
+   "TONG"
+  ],
+  "starting_stacks": [
+   4750000,
+   5250000,
+   14550000,
+   2575000,
+   2575000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 250000,
+  "big_bet": 500000,
+  "actions": [
+   "d dh p2 Kh7c6d2c??",
+   "d dh p3 AsAd6h3h2h",
+   "d dh p4 AcJcThTc3c",
+   "d dh p5 QdJd5h5d4c",
+   "p3 cbr 500000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "p2 sd Kh??",
+   "d dh p2 5s3d",
+   "p3 sd AsAd",
+   "d dh p3 7d2s",
+   "p2 cbr 250000",
+   "p3 cbr 500000",
+   "p2 cbr 750000",
+   "p3 cc",
+   "p2 sd",
+   "p3 sd 2h",
+   "d dh p3 4d",
+   "p2 cbr 500000",
+   "p3 cbr 1000000",
+   "p2 cc",
+   "p2 sd",
+   "p3 sd",
+   "p2 cc",
+   "p3 cbr 500000",
+   "p2 cc"
+  ],
+  "pot": 5625000,
+  "error": null
+ },
+ {
+  "time": "0:16:14",
+  "variant": "NT",
+  "players": [
+   "RAST",
+   "ASHTON",
+   "TONG",
+   "OBST",
+   "SHAKERCHI"
+  ],
+  "starting_stacks": [
+   19050000,
+   2575000,
+   2575000,
+   3125000,
+   2375000
+  ],
+  "antes": [
+   0,
+   225000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   75000,
+   150000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 Kc8h",
+   "d dh p2 8s4s",
+   "d dh p3 9d8c",
+   "d dh p4 Tc2d",
+   "d dh p5 As4c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 2350000",
+   "p2 f"
+  ],
+  "pot": 2725000,
+  "error": null
+ },
+ {
+  "time": "0:17:42",
+  "variant": "NT",
+  "players": [
+   "ASHTON",
+   "TONG",
+   "OBST",
+   "SHAKERCHI",
+   "RAST"
+  ],
+  "starting_stacks": [
+   2275000,
+   3575000,
+   2675000,
+   3125000,
+   18050000
+  ],
+  "antes": [
+   0,
+   225000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   75000,
+   150000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 8d3s",
+   "d dh p2 9d9c",
+   "d dh p3 6c5h",
+   "d dh p4 Js4h",
+   "d dh p5 AcKc",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 300000",
+   "p1 f",
+   "p2 cbr 3350000",
+   "p5 cc",
+   "d db 2c8cTh",
+   "d db Ah",
+   "d db 6d"
+  ],
+  "pot": 7000000,
+  "error": null
+ },
+ {
+  "time": "0:21:00",
+  "variant": "FO/8",
+  "players": [
+   "OBST",
+   "SHAKERCHI",
+   "RAST",
+   "ASHTON"
+  ],
+  "starting_stacks": [
+   2375000,
+   6375000,
+   18400000,
+   2550000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0
+  ],
+  "small_bet": 250000,
+  "big_bet": 500000,
+  "actions": [
+   "d dh p1 Ad7s5s3d",
+   "d dh p2 Td9s4s3h",
+   "d dh p3 Qs6c3s2c",
+   "d dh p4 AhAc8s5c",
+   "p3 cbr 500000",
+   "p4 cbr 750000",
+   "p1 cc",
+   "p2 f",
+   "p3 cc",
+   "d db 8h6dQd",
+   "p1 cc",
+   "p3 cc",
+   "p4 cc",
+   "d db Jd",
+   "p1 cbr 500000",
+   "p3 cc",
+   "p4 cc",
+   "d db Qh",
+   "p1 cbr 500000",
+   "p3 cbr 1000000",
+   "p4 f",
+   "p1 cc"
+  ],
+  "pot": 6000000,
+  "error": null
+ },
+ {
+  "time": "0:26:22",
+  "variant": "FO/8",
+  "players": [
+   "SHAKERCHI",
+   "RAST",
+   "ASHTON",
+   "OBST"
+  ],
+  "starting_stacks": [
+   6125000,
+   22150000,
+   1300000,
+   125000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0
+  ],
+  "small_bet": 250000,
+  "big_bet": 500000,
+  "actions": [
+   "d dh p1 Ad5d4s2c",
+   "d dh p2 QcTc7c3h",
+   "d dh p3 9h9d5h3d",
+   "d dh p4 4d3s3c2d",
+   "p3 f",
+   "p4 cc",
+   "p1 cbr 500000",
+   "p2 cc",
+   "d db JdKs2h",
+   "p1 cbr 250000",
+   "p2 cc",
+   "d db Td",
+   "p1 cc",
+   "p2 cc",
+   "d db Qh",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 1625000,
+  "error": null
+ },
+ {
+  "time": "0:29:36",
+  "variant": "FO/8",
+  "players": [
+   "RAST",
+   "ASHTON",
+   "SHAKERCHI"
+  ],
+  "starting_stacks": [
+   23025000,
+   1300000,
+   5375000
+  ],
+  "antes": [
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "small_bet": 250000,
+  "big_bet": 500000,
+  "actions": [
+   "d dh p1 Ah7s6d2d",
+   "d dh p2 KcQc3s2h",
+   "d dh p3 AcKsQd2s",
+   "p3 cbr 500000",
+   "p1 cc",
+   "p2 cc",
+   "d db 4s3hQh",
+   "p1 cbr 250000",
+   "p2 cbr 500000",
+   "p3 cc",
+   "p1 cbr 750000",
+   "p2 cbr 800000",
+   "p3 cc",
+   "p1 cc",
+   "d db 5s",
+   "p1 cbr 500000",
+   "p3 cc",
+   "d db 5d",
+   "p1 cbr 500000",
+   "p3 cc"
+  ],
+  "pot": 5900000,
+  "error": "ValueError('the pot is 5400000, but 5900000 is shown')"
+ },
+ {
+  "time": "0:34:36",
+  "variant": "FO/8",
+  "players": [
+   "SHAKERCHI",
+   "RAST"
+  ],
+  "starting_stacks": [
+   4550000,
+   25150000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   150000
+  ],
+  "small_bet": 300000,
+  "big_bet": 600000,
+  "actions": [
+   "d dh p1 KsJs5s4h",
+   "d dh p2 9s4s3c2d",
+   "p2 cbr 600000",
+   "p1 cc",
+   "d db 8s2c7d",
+   "p1 cc",
+   "p2 cbr 300000",
+   "p1 cc",
+   "d db Jd",
+   "p1 cc",
+   "p2 cbr 600000",
+   "p1 cc",
+   "d db 8d",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 3000000,
+  "error": null
+ },
+ {
+  "time": "0:36:18",
+  "variant": "FO/8",
+  "players": [
+   "SHAKERCHI",
+   "RAST"
+  ],
+  "starting_stacks": [
+   4550000,
+   25150000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   150000
+  ],
+  "small_bet": 300000,
+  "big_bet": 600000,
+  "actions": [
+   "d dh p1 AhQc9h5d",
+   "d dh p2 4s2s2h2c",
+   "p2 cbr 600000",
+   "p1 cbr 900000",
+   "p2 cc",
+   "d db 2dQsAd",
+   "p1 cbr 300000",
+   "p2 cc",
+   "d db 7d",
+   "p1 cbr 600000",
+   "p2 cc",
+   "d db 9s",
+   "p1 cc",
+   "p2 cbr 600000",
+   "p1 cc"
+  ],
+  "pot": 4800000,
+  "error": null
+ },
+ {
+  "time": "0:38:48",
+  "variant": "FR",
+  "players": [
+   "SHAKERCHI",
+   "RAST"
+  ],
+  "starting_stacks": [
+   2650000,
+   27050000
+  ],
+  "antes": [
+   100000,
+   100000
+  ],
+  "small_bet": 300000,
+  "big_bet": 600000,
+  "bring_in": 100000,
+  "actions": [
+   "d dh p1 8c2h4c",
+   "d dh p2 4h3d8d",
+   "p2 pb",
+   "p1 cbr 300000",
+   "p2 cbr 600000",
+   "p1 cc",
+   "d dh p1 Ad",
+   "d dh p2 2s",
+   "p1 cbr 300000",
+   "p2 cbr 600000",
+   "p1 cc",
+   "d dh p1 Qd",
+   "d dh p2 Td",
+   "p2 cbr 600000",
+   "p1 cc",
+   "d dh p1 Jd",
+   "d dh p2 8s",
+   "p1 cbr 600000",
+   "p2 cbr 750000",
+   "p1 cc",
+   "d dh p1 Kh",
+   "d dh p2 7h"
+  ],
+  "pot": 5300000,
+  "error": "ValueError('Unable to repair the hand history')"
+ }
+]

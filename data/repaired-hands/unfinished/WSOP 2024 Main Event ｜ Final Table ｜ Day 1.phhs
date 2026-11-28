@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1200000, 0, 0, 0, 0]
+blinds_or_straddles = [600000, 1200000, 0, 0, 0, 0]
+min_bet = 1200000
+starting_stacks = [14900000, 44500000, 87200000, 63100000, 15700000, 111100000]
+actions = ['d dh p1 ????', 'd dh p2 KsQd', 'd dh p3 AsKc', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 ????', 'p3 cbr 2400000', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db JsAhKh', 'p2 cc', 'p3 cbr 4000000', 'p2 cc', 'd db 5s', 'p2 cc', 'p3 cbr 11600000', 'p2 cbr 36900000', 'p3 cc', 'p2 sm KsQd', 'p3 sm AsKc', 'd db 6h']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['GONZALEZ', 'K. FOXEN', 'SEROCK', 'ASTEDT', 'COELHO', 'KIM']
+finishing_stacks = [14300000, 0, 132300000, 63100000, 15700000, 111100000]
+_time = '0:59:44'
+_note = '''Added the river 6h, shown only on the full-screen board graphic (1:00:45) and then in the board at 1:00:46 (Foxen ELIMINATED, Serock 132M, +45.1M). This Day 8 hand (graphics say '2024 WSOP MAIN EVENT - DAY 8') is replayed in this stream from the flop on (0:59:44), so the preflop (Serock opens to 2.4M, folds to Foxen, who calls in the BB) is not shown and is reconstructed from the 6.6M flop pot and the stacks (Serock 87.2M to 85M, Foxen 44.5M to 41M); the finishing stacks match the 1:00:48 table (Gonzalez 14,300,000, Serock 132,300,000).'''

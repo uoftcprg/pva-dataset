@@ -1,0 +1,618 @@
+[
+ {
+  "time": "0:02:42",
+  "variant": "NT",
+  "players": [
+   "POLK",
+   "BREWER"
+  ],
+  "starting_stacks": [
+   2400000,
+   2400000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 As9c",
+   "d dh p2 Kh2s",
+   "p2 cbr 30000",
+   "p1 cbr 100000",
+   "p2 f"
+  ],
+  "pot": 130000,
+  "error": null
+ },
+ {
+  "time": "0:03:52",
+  "variant": "NT",
+  "players": [
+   "BREWER",
+   "POLK"
+  ],
+  "starting_stacks": [
+   2370000,
+   2430000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 Th5s",
+   "d dh p2 Qd2d",
+   "p2 cbr 28000",
+   "p1 f"
+  ],
+  "pot": 40000,
+  "error": null
+ },
+ {
+  "time": "0:04:34",
+  "variant": "NT",
+  "players": [
+   "POLK",
+   "BREWER"
+  ],
+  "starting_stacks": [
+   2442000,
+   2358000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 Tc3d",
+   "d dh p2 Qs2c",
+   "p2 cbr 30000",
+   "p1 f"
+  ],
+  "pot": 42000,
+  "error": null
+ },
+ {
+  "time": "0:05:06",
+  "variant": "NT",
+  "players": [
+   "BREWER",
+   "POLK"
+  ],
+  "starting_stacks": [
+   2370000,
+   2430000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 Ac4d",
+   "d dh p2 9s2c",
+   "p2 f"
+  ],
+  "pot": 18000,
+  "error": null
+ },
+ {
+  "time": "0:05:24",
+  "variant": "NT",
+  "players": [
+   "POLK",
+   "BREWER"
+  ],
+  "starting_stacks": [
+   2424000,
+   2376000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 6d4s",
+   "d dh p2 Jh5c",
+   "p2 cbr 30000",
+   "p1 cc",
+   "d db 6hTs4d",
+   "p1 cc",
+   "p2 cc",
+   "d db 9d",
+   "p1 cbr 40000",
+   "p2 f"
+  ],
+  "pot": 100000,
+  "error": null
+ },
+ {
+  "time": "0:07:00",
+  "variant": "NT",
+  "players": [
+   "BREWER",
+   "POLK"
+  ],
+  "starting_stacks": [
+   2346000,
+   2454000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 KhTc",
+   "d dh p2 Qd9s",
+   "p2 cbr 28000",
+   "p1 cc",
+   "d db KsQs5s",
+   "p1 cc",
+   "p2 cbr 12000",
+   "p1 cc",
+   "d db Jd",
+   "p1 cc",
+   "p2 cc",
+   "d db 7c",
+   "p1 cbr 60000",
+   "p2 cc"
+  ],
+  "pot": 200000,
+  "error": null
+ },
+ {
+  "time": "0:09:24",
+  "variant": "NT",
+  "players": [
+   "POLK",
+   "BREWER"
+  ],
+  "starting_stacks": [
+   2372000,
+   2428000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 8d6h",
+   "d dh p2 Jc9s",
+   "p2 cbr 30000",
+   "p1 cc",
+   "d db 3h3c8c",
+   "p1 cc",
+   "p2 cbr 25000",
+   "p1 cc",
+   "d db 6s",
+   "p1 cc",
+   "p2 cbr 80000",
+   "p1 cc",
+   "d db Js",
+   "p1 cc",
+   "p2 cbr 270000",
+   "p1 cc"
+  ],
+  "pot": 810000,
+  "error": null
+ },
+ {
+  "time": "0:11:36",
+  "variant": "NT",
+  "players": [
+   "BREWER",
+   "POLK"
+  ],
+  "starting_stacks": [
+   2833000,
+   1967000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 Jh4s",
+   "d dh p2 7d2d",
+   "p2 cbr 28000",
+   "p1 f"
+  ],
+  "pot": 40000,
+  "error": null
+ },
+ {
+  "time": "0:13:02",
+  "variant": "NT",
+  "players": [
+   "BREWER",
+   "POLK"
+  ],
+  "starting_stacks": [
+   2833000,
+   1967000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 Kd4h",
+   "d dh p2 9h5c",
+   "p2 cbr 28000",
+   "p1 cc",
+   "d db 2c5s5h",
+   "p1 cc",
+   "p2 cbr 18000",
+   "p1 cc",
+   "d db 9c",
+   "p1 cc",
+   "p2 cbr 92000",
+   "p1 f"
+  ],
+  "pot": 184000,
+  "error": null
+ },
+ {
+  "time": "0:26:24",
+  "variant": "NT",
+  "players": [
+   "POLK",
+   "BREWER"
+  ],
+  "starting_stacks": [
+   2534000,
+   2266000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   8000,
+   16000
+  ],
+  "min_bet": 16000,
+  "actions": [
+   "d dh p1 7c2h",
+   "d dh p2 Jd9s",
+   "p2 cbr 38000",
+   "p1 f"
+  ],
+  "pot": 54000,
+  "error": null
+ },
+ {
+  "time": "0:26:42",
+  "variant": "NT",
+  "players": [
+   "BREWER",
+   "POLK"
+  ],
+  "starting_stacks": [
+   2282000,
+   2518000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   8000,
+   16000
+  ],
+  "min_bet": 16000,
+  "actions": [
+   "d dh p1 Ah6d",
+   "d dh p2 Tc6s",
+   "p2 cbr 36000",
+   "p1 cc",
+   "d db 7dQd7c",
+   "p1 cc",
+   "p2 cbr 22000",
+   "p1 cc",
+   "d db 5h",
+   "p1 cc",
+   "p2 cc",
+   "d db Jh",
+   "p1 cc",
+   "p2 cbr 80000",
+   "p1 cc"
+  ],
+  "pot": 276000,
+  "error": null
+ },
+ {
+  "time": "0:29:12",
+  "variant": "NT",
+  "players": [
+   "POLK",
+   "BREWER"
+  ],
+  "starting_stacks": [
+   2380000,
+   2420000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   20000
+  ],
+  "min_bet": 20000,
+  "actions": [
+   "d dh p1 Kc6h",
+   "d dh p2 Qd9h",
+   "p2 cbr 45000",
+   "p1 cbr 180000",
+   "p2 f"
+  ],
+  "pot": 225000,
+  "error": null
+ },
+ {
+  "time": "0:29:54",
+  "variant": "NT",
+  "players": [
+   "BREWER",
+   "POLK"
+  ],
+  "starting_stacks": [
+   2375000,
+   2425000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   20000
+  ],
+  "min_bet": 20000,
+  "actions": [
+   "d dh p1 9s8s",
+   "d dh p2 6c5d",
+   "p2 cbr 45000",
+   "p1 cbr 180000",
+   "p2 f"
+  ],
+  "pot": 225000,
+  "error": null
+ },
+ {
+  "time": "0:31:10",
+  "variant": "NT",
+  "players": [
+   "BREWER",
+   "POLK"
+  ],
+  "starting_stacks": [
+   2460000,
+   2340000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   20000
+  ],
+  "min_bet": 20000,
+  "actions": [
+   "d dh p1 KsKh",
+   "d dh p2 QsQh",
+   "p2 cbr 45000",
+   "p1 cbr 180000",
+   "p2 cbr 490000",
+   "p1 cbr 2340000",
+   "p2 cc",
+   "d db 6s8h5c",
+   "d db 5s",
+   "d db Qd"
+  ],
+  "pot": 4680000,
+  "error": null
+ },
+ {
+  "time": "0:35:36",
+  "variant": "NT",
+  "players": [
+   "POLK",
+   "BREWER"
+  ],
+  "starting_stacks": [
+   4676000,
+   124000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   20000
+  ],
+  "min_bet": 20000,
+  "actions": [
+   "d dh p1 Td8c",
+   "d dh p2 8s6h",
+   "p2 cbr 124000",
+   "p1 cc",
+   "d db 4s6dJh",
+   "d db 5d",
+   "d db Qs"
+  ],
+  "pot": 248000,
+  "error": null
+ },
+ {
+  "time": "0:38:54",
+  "variant": "NT",
+  "players": [
+   "POLK",
+   "BREWER"
+  ],
+  "starting_stacks": [
+   4542000,
+   258000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 4c3d",
+   "d dh p2 Ts4s",
+   "p2 cc",
+   "p1 cc",
+   "d db AhKhQh",
+   "p1 cc",
+   "p2 cbr 25000",
+   "p1 f"
+  ],
+  "pot": 75000,
+  "error": null
+ },
+ {
+  "time": "0:39:36",
+  "variant": "NT",
+  "players": [
+   "BREWER",
+   "POLK"
+  ],
+  "starting_stacks": [
+   283000,
+   4517000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 Kd2c",
+   "d dh p2 5h3d",
+   "p2 f"
+  ],
+  "pot": 35000,
+  "error": null
+ },
+ {
+  "time": "0:40:06",
+  "variant": "NT",
+  "players": [
+   "POLK",
+   "BREWER"
+  ],
+  "starting_stacks": [
+   4507000,
+   293000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 9d7c",
+   "d dh p2 Ah8s",
+   "p2 cbr 293000",
+   "p1 f"
+  ],
+  "pot": 318000,
+  "error": null
+ },
+ {
+  "time": "0:40:42",
+  "variant": "NT",
+  "players": [
+   "BREWER",
+   "POLK"
+  ],
+  "starting_stacks": [
+   318000,
+   4482000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 8s8c",
+   "d dh p2 KdJd",
+   "p2 cbr 50000",
+   "p1 cbr 318000",
+   "p2 cc",
+   "d db Ks9cAc",
+   "d db 6d",
+   "d db Jc"
+  ],
+  "pot": 636000,
+  "error": null
+ }
+]

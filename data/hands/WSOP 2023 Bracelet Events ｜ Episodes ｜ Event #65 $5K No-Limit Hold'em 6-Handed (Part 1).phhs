@@ -1,0 +1,161 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [200000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [200000, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [4725000, 10475000, 18600000, 5850000, 7475000, 12800000]
+actions = ['d dh p1 As6d', 'd dh p2 Kh6c', 'd dh p3 AdJd', 'd dh p4 AcJh', 'd dh p5 Th6h', 'd dh p6 Qd5h', 'p2 f', 'p3 cbr 400000', 'p4 cbr 1100000', 'p5 f', 'p6 f', 'p1 f', 'p3 cc', 'd db Qh3dKd', 'p3 cc', 'p4 cbr 500000', 'p3 cc', 'd db 8d', 'p3 cc', 'p4 cbr 1200000', 'p3 cc', 'd db 9h', 'p3 cc', 'p4 cc', 'p3 sm AdJd', 'p4 sm']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #65 $5K No-Limit Hold'em 6-Handed (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 1
+players = ['GARAGNANI', 'PU', 'SZÉCSI', 'DZIVIELEVSKI', 'CORNELL', 'RICH']
+finishing_stacks = [4325000, 10475000, 21800000, 3050000, 7475000, 12800000]
+_time = '0:02:02'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [4325000, 10475000, 21800000, 3050000, 7475000, 12800000]
+actions = ['d dh p1 Js5h', 'd dh p2 Ks4s', 'd dh p3 7h5c', 'd dh p4 4c3c', 'd dh p5 AhKh', 'd dh p6 As6d', 'p3 f', 'p4 f', 'p5 cbr 450000', 'p6 f', 'p1 f', 'p2 cc', 'd db 5d2c2h', 'p2 cc', 'p5 cbr 300000', 'p2 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #65 $5K No-Limit Hold'em 6-Handed (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 2
+players = ['GARAGNANI', 'PU', 'SZÉCSI', 'DZIVIELEVSKI', 'CORNELL', 'RICH']
+finishing_stacks = [4225000, 9825000, 21800000, 3050000, 8225000, 12800000]
+_time = '0:07:14'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [9825000, 22400000, 2550000, 8625000, 12300000, 4225000]
+actions = ['d dh p1 Qh4s', 'd dh p2 Ad9d', 'd dh p3 As7c', 'd dh p4 9s2d', 'd dh p5 Js6s', 'd dh p6 AhQs', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 4225000', 'p1 f', 'p2 cc', 'p6 sm AhQs', 'p2 sm Ad9d', 'd db QdKdTh', 'd db 2c', 'd db 8c']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #65 $5K No-Limit Hold'em 6-Handed (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 3
+players = ['PU', 'SZÉCSI', 'DZIVIELEVSKI', 'CORNELL', 'RICH', 'GARAGNANI']
+finishing_stacks = [9725000, 17975000, 2550000, 8625000, 12300000, 8750000]
+_time = '0:10:10'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [2150000, 8200000, 12300000, 8750000, 9725000, 18800000]
+actions = ['d dh p1 Ts3s', 'd dh p2 JdTc', 'd dh p3 6d3c', 'd dh p4 Ks4d', 'd dh p5 Kh2s', 'd dh p6 Ac4c', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 400000', 'p1 f', 'p2 cc', 'd db JcQcJh', 'p2 cc', 'p6 cbr 275000', 'p2 cc', 'd db 4s', 'p2 cc', 'p6 cbr 550000', 'p2 cbr 1500000', 'p6 cc', 'd db 5c', 'p2 cbr 2200000', 'p6 cbr 5825000', 'p2 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #65 $5K No-Limit Hold'em 6-Handed (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 4
+players = ['DZIVIELEVSKI', 'CORNELL', 'RICH', 'GARAGNANI', 'PU', 'SZÉCSI']
+finishing_stacks = [2050000, 3625000, 12300000, 8750000, 9725000, 23475000]
+_time = '0:14:40'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [7600000, 9875000, 24700000, 6700000, 11050000]
+actions = ['d dh p1 QhJs', 'd dh p2 Th9s', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db KsAc8s', 'p1 cc', 'p2 cc', 'd db 5c', 'p1 cc', 'p2 cc', 'd db 7s', 'p1 cc', 'p2 cbr 875000', 'p1 cbr 3700000', 'p2 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #65 $5K No-Limit Hold'em 6-Handed (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 5
+players = ['GARAGNANI', 'PU', 'SZECSI', 'CORNELL', 'RICH']
+finishing_stacks = [8975000, 8500000, 24700000, 6700000, 11050000]
+_time = '0:24:16'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [24200000, 6700000, 10500000, 10150000, 8375000]
+actions = ['d dh p1 ????', 'd dh p2 8c6d', 'd dh p3 ????', 'd dh p4 AcTs', 'd dh p5 ????', 'p3 f', 'p4 cbr 525000', 'p5 f', 'p1 f', 'p2 cc', 'd db 4d8h6s', 'p2 cbr 350000', 'p4 cc', 'd db Tc', 'p2 cbr 1400000', 'p4 cbr 5575000', 'p2 cc', 'p4 sm AcTs', 'p2 sm 8c6d', 'd db Qd']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #65 $5K No-Limit Hold'em 6-Handed (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 6
+players = ['SZECSI', 'CORNELL', 'RICH', 'GARAGNANI', 'PU']
+finishing_stacks = [24075000, 13275000, 10500000, 3700000, 8375000]
+_time = '0:28:16'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [23575000, 13150000, 9875000, 3075000, 10250000]
+actions = ['d dh p1 8s7s', 'd dh p2 KhQc', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cbr 750000', 'p1 cc', 'd db Qs5sJc', 'p1 cc', 'p2 cbr 550000', 'p1 cc', 'd db 8c', 'p1 cc', 'p2 cbr 1700000', 'p1 cc', 'd db Kd', 'p1 cc', 'p2 cbr 3400000', 'p1 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #65 $5K No-Limit Hold'em 6-Handed (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 7
+players = ['SZECSI', 'CORNELL', 'RICH', 'GARAGNANI', 'PU']
+finishing_stacks = [20575000, 16150000, 9875000, 3075000, 10250000]
+_time = '0:32:28'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [16150000, 9875000, 3075000, 10250000, 20575000]
+actions = ['d dh p1 6d2d', 'd dh p2 KdJd', 'd dh p3 ????', 'd dh p4 As3s', 'd dh p5 7c5s', 'p3 f', 'p4 cbr 525000', 'p5 f', 'p1 f', 'p2 cc', 'd db 9cKsAd', 'p2 cc', 'p4 cbr 300000', 'p2 cc', 'd db Ac', 'p2 cc', 'p4 cbr 1300000', 'p2 cc', 'd db 4s', 'p2 cc', 'p4 cbr 950000', 'p2 cc', 'p4 sm As3s', 'p2 sm']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #65 $5K No-Limit Hold'em 6-Handed (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 8
+players = ['CORNELL', 'RICH', 'GARAGNANI', 'PU', 'SZECSI']
+finishing_stacks = [16025000, 6550000, 3075000, 13700000, 20575000]
+_time = '0:36:00'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [6550000, 3075000, 13700000, 20575000, 16025000]
+actions = ['d dh p1 Js9h', 'd dh p2 Ac8s', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 6d5s', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 2825000', 'p2 cc', 'p1 sm Js9h', 'p2 sm Ac8s', 'd db TcAs3s', 'd db 2s', 'd db Td']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #65 $5K No-Limit Hold'em 6-Handed (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 9
+players = ['RICH', 'GARAGNANI', 'PU', 'SZECSI', 'CORNELL']
+finishing_stacks = [3725000, 5900000, 13700000, 20575000, 16025000]
+_time = '0:40:30'

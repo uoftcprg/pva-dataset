@@ -1,0 +1,132 @@
+[1]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 0, 0, 0, 0]
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [1105000, 390000, 1405000, 3485000, 1660000]
+actions = ['d dh p1 KdKc9s6d', 'd dh p2 ????????', 'd dh p3 Qs9h9c5c', 'd dh p4 AsKhQc3s', 'd dh p5 8c7d4s2d', 'p2 f', 'p3 f', 'p4 cbr 120000', 'p5 f', 'p1 cc', 'd db 5h6h4c', 'p1 cc', 'p4 cbr 60000', 'p1 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #9 $10K Omaha Hi-Lo Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 1
+players = ['YEH', 'HELLMUTH', 'BLUMENTHAL', 'ENGEL', 'MILCHMAN']
+finishing_stacks = [985000, 390000, 1405000, 3605000, 1660000]
+_time = '0:03:18'
+
+[2]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [30000, 60000, 0, 0, 0]
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [3845000, 1660000, 925000, 300000, 1315000]
+actions = ['d dh p1 9d8h7d3s', 'd dh p2 9s9c7h4c', 'd dh p3 AcKsQd4h', 'd dh p4 AsAdKd5h', 'd dh p5 Kh5d4s3h', 'p3 f', 'p4 cbr 120000', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #9 $10K Omaha Hi-Lo Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 2
+players = ['ENGEL', 'MILCHMAN', 'YEH', 'HELLMUTH', 'BLUMENTHAL']
+finishing_stacks = [3815000, 1600000, 925000, 390000, 1315000]
+_time = '0:05:12'
+
+[3]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [30000, 60000, 0, 0]
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [1675000, 620000, 1030000, 4720000]
+actions = ['d dh p1 Qd7c5h4c', 'd dh p2 AsJcTc4s', 'd dh p3 AdAc7h6c', 'd dh p4 9d9c7s5d', 'p3 cbr 120000', 'p4 f', 'p1 f', 'p2 cc', 'd db Kd9hTs', 'p2 cbr 60000', 'p3 cc', 'd db Qs', 'p2 cbr 120000', 'p3 cbr 240000', 'p2 cbr 360000', 'p3 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #9 $10K Omaha Hi-Lo Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 3
+players = ['MILCHMAN', 'YEH', 'BLUMENTHAL', 'ENGEL']
+finishing_stacks = [1645000, 1070000, 610000, 4720000]
+_time = '0:11:22'
+
+[4]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0]
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [1535000, 1130000, 5380000]
+actions = ['d dh p1 Th9s8d6c', 'd dh p2 AsJd4d4c', 'd dh p3 8s6s3d2c', 'p3 cbr 160000', 'p1 f', 'p2 cc', 'd db 3h3sAc', 'p2 cc', 'p3 cc', 'd db 7c', 'p2 cbr 160000', 'p3 cc', 'd db Qd', 'p2 cbr 160000', 'p3 cc', 'p2 sm AsJd4d4c', 'p3 sm 8s6s3d2c']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #9 $10K Omaha Hi-Lo Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 4
+players = ['MILCHMAN', 'YEH', 'ENGEL']
+finishing_stacks = [1495000, 650000, 5900000]
+_time = '0:15:32'
+
+[5]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0]
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [6300000, 1495000, 250000]
+actions = ['d dh p1 AhTd6s4h', 'd dh p2 Jh8d8c2c', 'd dh p3 AcKd9d6d', 'p3 cbr 160000', 'p1 cbr 240000', 'p2 f', 'p3 cbr 250000', 'p1 cc', 'p3 sm AcKd9d6d', 'p1 sm AhTd6s4h', 'd db Jc8hQs', 'd db 3h', 'd db 2h']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #9 $10K Omaha Hi-Lo Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 5
+players = ['ENGEL', 'MILCHMAN', 'YEH']
+finishing_stacks = [6630000, 1415000, 0]
+_time = '0:17:48'
+
+[6]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [60000, 120000]
+small_bet = 120000
+big_bet = 240000
+starting_stacks = [4380000, 3665000]
+actions = ['d dh p1 AsTc9c4s', 'd dh p2 6d5c4d2h', 'p2 cbr 240000', 'p1 cc', 'd db TdKhKd', 'p1 cc', 'p2 cc', 'd db Qh', 'p1 cc', 'p2 cc', 'd db Jh', 'p1 cc', 'p2 cbr 240000', 'p1 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #9 $10K Omaha Hi-Lo Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 6
+players = ['ENGEL', 'MILCHMAN']
+finishing_stacks = [4140000, 3905000]
+_time = '0:21:14'
+
+[7]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [60000, 120000]
+small_bet = 120000
+big_bet = 240000
+starting_stacks = [7080000, 965000]
+actions = ['d dh p1 AcKs7d4h', 'd dh p2 QdJh5s3d', 'p2 cc', 'p1 cbr 240000', 'p2 cc', 'd db QcKhTd', 'p1 cbr 120000', 'p2 cc', 'd db 6s', 'p1 cc', 'p2 cc', 'd db 8h', 'p1 cc', 'p2 cc', 'p1 sm AcKs7d4h', 'p2 sm']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #9 $10K Omaha Hi-Lo Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 7
+players = ['ENGEL', 'MILCHMAN']
+finishing_stacks = [7440000, 605000]
+_time = '0:30:40'

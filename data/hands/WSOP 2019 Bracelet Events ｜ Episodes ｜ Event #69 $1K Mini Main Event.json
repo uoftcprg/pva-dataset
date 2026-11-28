@@ -1,0 +1,511 @@
+[
+ {
+  "time": "0:01:36",
+  "variant": "NT",
+  "players": [
+   "SADERNE",
+   "ALLOGGIO",
+   "KORN",
+   "WIDMER",
+   "MA",
+   "TAKAGI",
+   "GILDEA",
+   "TAYLOR"
+  ],
+  "starting_stacks": [
+   75100000,
+   8900000,
+   64800000,
+   28400000,
+   57300000,
+   53300000,
+   7400000,
+   36500000
+  ],
+  "antes": [
+   0,
+   2400000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1200000,
+   2400000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2400000,
+  "actions": [
+   "d dh p1 Jc6h",
+   "d dh p2 Kd8s",
+   "d dh p3 8c4s",
+   "d dh p4 Ts2s",
+   "d dh p5 Js8d",
+   "d dh p6 Qd9c",
+   "d dh p7 7c3c",
+   "d dh p8 Ah2h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 5200000",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 cbr 6500000",
+   "p5 cc",
+   "d db Ks9s7d",
+   "d db 4h",
+   "d db Th"
+  ],
+  "pot": 16600000,
+  "error": null
+ },
+ {
+  "time": "0:05:42",
+  "variant": "NT",
+  "players": [
+   "SADERNE",
+   "KORN",
+   "WIDMER",
+   "MA",
+   "TAKAGI",
+   "TAYLOR"
+  ],
+  "starting_stacks": [
+   95500000,
+   52500000,
+   29000000,
+   61000000,
+   57500000,
+   35500000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 AhTd",
+   "d dh p2 5s3h",
+   "d dh p3 4d2d",
+   "d dh p4 Td8c",
+   "d dh p5 9d6s",
+   "d dh p6 Qh4h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 35500000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 43000000,
+  "error": "UserWarning(\"A card being dealt Td is not recommended to be dealt. For more details, please consult the method 'pokerkit.state.State.get_dealable_cards()'.\")"
+ },
+ {
+  "time": "0:07:12",
+  "variant": "NT",
+  "players": [
+   "KORN",
+   "WIDMER",
+   "MA",
+   "TAKAGI",
+   "TAYLOR",
+   "SADERNE"
+  ],
+  "starting_stacks": [
+   46500000,
+   29000000,
+   61000000,
+   57500000,
+   43000000,
+   94000000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Tc5h",
+   "d dh p2 6h5d",
+   "d dh p3 Td2c",
+   "d dh p4 Ah9d",
+   "d dh p5 TsTh",
+   "d dh p6 8h8d",
+   "p3 f",
+   "p4 cbr 6000000",
+   "p5 cc",
+   "p6 cbr 57500000",
+   "p1 f",
+   "p2 f",
+   "p4 f",
+   "p5 cc",
+   "d db Ks9sQh",
+   "d db Jc",
+   "d db Kc"
+  ],
+  "pot": 99500000,
+  "error": null
+ },
+ {
+  "time": "0:14:16",
+  "variant": "NT",
+  "players": [
+   "TAKAGI",
+   "TAYLOR",
+   "SADERNE",
+   "KORN",
+   "MA"
+  ],
+  "starting_stacks": [
+   42000000,
+   100000000,
+   73000000,
+   62000000,
+   54000000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 As8d",
+   "d dh p2 Jd8c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 10500000",
+   "p2 cc",
+   "d db JsAc6h",
+   "p1 cbr 31500000",
+   "p2 cc",
+   "d db Td",
+   "d db Jh"
+  ],
+  "pot": 88000000,
+  "error": null
+ },
+ {
+  "time": "0:17:30",
+  "variant": "NT",
+  "players": [
+   "KORN",
+   "MA",
+   "TAYLOR",
+   "SADERNE"
+  ],
+  "starting_stacks": [
+   51500000,
+   64500000,
+   144000000,
+   71500000
+  ],
+  "antes": [
+   0,
+   5000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000,
+   0,
+   0
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 Ac4c",
+   "d dh p2 Th4s",
+   "d dh p3 AdJs",
+   "d dh p4 TsTd",
+   "p3 cbr 25000000",
+   "p4 cbr 71500000",
+   "p1 f",
+   "p2 f",
+   "p3 cc",
+   "d db Ks5hKd",
+   "d db 5d",
+   "d db Tc"
+  ],
+  "pot": 155500000,
+  "error": null
+ },
+ {
+  "time": "0:22:18",
+  "variant": "NT",
+  "players": [
+   "KORN",
+   "TAYLOR",
+   "SADERNE"
+  ],
+  "starting_stacks": [
+   93500000,
+   85000000,
+   153000000
+  ],
+  "antes": [
+   0,
+   5000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000,
+   0
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 Jh4d",
+   "d dh p2 9d7c",
+   "d dh p3 Ac4c",
+   "p3 cbr 10000000",
+   "p1 f",
+   "p2 cc",
+   "d db JsAh6h",
+   "p2 cc",
+   "p3 cc",
+   "d db 5s",
+   "p2 cbr 7000000",
+   "p3 cc",
+   "d db Qh",
+   "p2 cbr 63000000",
+   "p3 f"
+  ],
+  "pot": 104500000,
+  "error": null
+ },
+ {
+  "time": "0:25:30",
+  "variant": "NT",
+  "players": [
+   "KORN",
+   "TAYLOR",
+   "SADERNE"
+  ],
+  "starting_stacks": [
+   82500000,
+   142500000,
+   106000000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 8h2c",
+   "d dh p2 Qd2d",
+   "d dh p3 Qs9c",
+   "p3 cc",
+   "p1 f",
+   "p2 cc",
+   "d db 7h6cTd",
+   "p2 cc",
+   "p3 cc",
+   "d db Th",
+   "p2 cbr 28000000",
+   "p3 f"
+  ],
+  "pot": 49000000,
+  "error": null
+ },
+ {
+  "time": "0:26:54",
+  "variant": "NT",
+  "players": [
+   "TAYLOR",
+   "SADERNE",
+   "KORN"
+  ],
+  "starting_stacks": [
+   151500000,
+   100000000,
+   79500000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 KdTs",
+   "d dh p2 6h6c",
+   "d dh p3 Ac5h",
+   "p3 f",
+   "p1 cbr 19000000",
+   "p2 cbr 94000000",
+   "p1 cc",
+   "d db Kh8c7c",
+   "d db 2d",
+   "d db 6d"
+  ],
+  "pot": 194000000,
+  "error": null
+ },
+ {
+  "time": "0:32:22",
+  "variant": "NT",
+  "players": [
+   "SADERNE",
+   "KORN",
+   "TAYLOR"
+  ],
+  "starting_stacks": [
+   193000000,
+   79500000,
+   58500000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 KcQc",
+   "d dh p2 Ac9c",
+   "d dh p3 Jd3d",
+   "p3 cbr 58500000",
+   "p1 cbr 73500000",
+   "p2 f",
+   "d db As5dJs",
+   "d db 7h",
+   "d db 4c"
+  ],
+  "pot": 144000000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:34:48",
+  "variant": "NT",
+  "players": [
+   "KORN",
+   "TAYLOR",
+   "SADERNE"
+  ],
+  "starting_stacks": [
+   67500000,
+   129000000,
+   134500000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 5h5d",
+   "d dh p2 Jc6c",
+   "d dh p3 AsAd",
+   "p3 cc",
+   "p1 cbr 67500000",
+   "p2 f",
+   "p3 cc",
+   "d db 3c4cQs",
+   "d db 8c",
+   "d db Qh"
+  ],
+  "pot": 147000000,
+  "error": null
+ },
+ {
+  "time": "0:39:04",
+  "variant": "NT",
+  "players": [
+   "SADERNE",
+   "TAYLOR"
+  ],
+  "starting_stacks": [
+   209500000,
+   122000000
+  ],
+  "antes": [
+   8000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   8000000,
+   4000000
+  ],
+  "min_bet": 8000000,
+  "actions": [
+   "d dh p1 AdAc",
+   "d dh p2 QdTh",
+   "p2 cbr 29000000",
+   "p1 cbr 50000000",
+   "p2 cbr 122000000",
+   "p1 cc",
+   "d db As3d9s",
+   "d db Jh",
+   "d db 4s"
+  ],
+  "pot": 252000000,
+  "error": null
+ }
+]

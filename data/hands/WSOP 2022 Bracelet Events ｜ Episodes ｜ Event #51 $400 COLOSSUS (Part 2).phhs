@@ -1,0 +1,215 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000, 0, 0, 0, 0]
+blinds_or_straddles = [4000000, 8000000, 0, 0, 0, 0]
+min_bet = 8000000
+starting_stacks = [19000000, 112000000, 70000000, 60500000, 188500000, 93500000]
+actions = ['d dh p1 AdAc', 'd dh p2 3d2d', 'd dh p3 9c5d', 'd dh p4 Kd6s', 'd dh p5 9s4d', 'd dh p6 Qh6d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 19000000', 'p2 cc', 'p1 sm AdAc', 'p2 sm 3d2d', 'd db 8cKsTd', 'd db 3c', 'd db Js']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #51 $400 COLOSSUS (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 1
+players = ['LOIACONO', 'JAMES', 'QUACH', 'PELON', 'LASKOWITZ', 'SCOTT']
+finishing_stacks = [46000000, 85000000, 70000000, 60500000, 188500000, 93500000]
+_time = '0:01:54'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000, 0, 0, 0, 0]
+blinds_or_straddles = [4000000, 8000000, 0, 0, 0, 0]
+min_bet = 8000000
+starting_stacks = [54000000, 80500000, 188500000, 93500000, 46000000, 81000000]
+actions = ['d dh p1 2h2c', 'd dh p2 AhKc', 'd dh p3 6c5c', 'd dh p4 QcJh', 'd dh p5 Kd6d', 'd dh p6 Ts4h', 'p3 f', 'p4 cbr 18000000', 'p5 f', 'p6 f', 'p1 f', 'p2 cbr 72500000', 'p4 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #51 $400 COLOSSUS (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 2
+players = ['QUACH', 'PELON', 'LASKOWITZ', 'SCOTT', 'LOIACONO', 'JAMES']
+finishing_stacks = [50000000, 102500000, 188500000, 75500000, 46000000, 81000000]
+_time = '0:05:12'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000, 0, 0, 0, 0]
+blinds_or_straddles = [4000000, 8000000, 0, 0, 0, 0]
+min_bet = 8000000
+starting_stacks = [102500000, 188500000, 75500000, 46000000, 81000000, 50000000]
+actions = ['d dh p1 Ks3s', 'd dh p2 AcQs', 'd dh p3 Ah9s', 'd dh p4 QcTc', 'd dh p5 KcJh', 'd dh p6 9d5c', 'p3 f', 'p4 cbr 46000000', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'p4 sm QcTc', 'p2 sm AcQs', 'd db 4c8d8h', 'd db Kd', 'd db 2h']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #51 $400 COLOSSUS (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 3
+players = ['PELON', 'LASKOWITZ', 'SCOTT', 'LOIACONO', 'JAMES', 'QUACH']
+finishing_stacks = [98500000, 238500000, 75500000, 0, 81000000, 50000000]
+_time = '0:09:04'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000, 0, 0, 0]
+blinds_or_straddles = [4000000, 8000000, 0, 0, 0]
+min_bet = 8000000
+starting_stacks = [238500000, 75500000, 81000000, 50000000, 98500000]
+actions = ['d dh p1 5c3c', 'd dh p2 Js8c', 'd dh p3 JhJc', 'd dh p4 Qh5s', 'd dh p5 Kd2d', 'p3 cbr 81000000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #51 $400 COLOSSUS (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 4
+players = ['LASKOWITZ', 'SCOTT', 'JAMES', 'QUACH', 'PELON']
+finishing_stacks = [234500000, 59500000, 101000000, 50000000, 98500000]
+_time = '0:12:02'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 10000000, 0, 0]
+blinds_or_straddles = [5000000, 10000000, 0, 0]
+min_bet = 10000000
+starting_stacks = [333500000, 120500000, 26000000, 63500000]
+actions = ['d dh p1 8h7d', 'd dh p2 Jh5h', 'd dh p3 Ad2s', 'd dh p4 9c6h', 'p3 cbr 26000000', 'p4 f', 'p1 f', 'p2 cc', 'p3 sm Ad2s', 'p2 sm Jh5h', 'd db 8sKdQs', 'd db Kh', 'd db 2c']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #51 $400 COLOSSUS (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 5
+players = ['LASKOWITZ', 'SCOTT', 'JAMES', 'PELON']
+finishing_stacks = [328500000, 84500000, 67000000, 63500000]
+_time = '0:14:18'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 10000000, 0, 0]
+blinds_or_straddles = [5000000, 10000000, 0, 0]
+min_bet = 10000000
+starting_stacks = [333500000, 79500000, 52000000, 78500000]
+actions = ['d dh p1 Ts8d', 'd dh p2 7d5h', 'd dh p3 Kd3d', 'd dh p4 Qs6h', 'p3 cbr 52000000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #51 $400 COLOSSUS (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 6
+players = ['LASKOWITZ', 'SCOTT', 'JAMES', 'PELON']
+finishing_stacks = [328500000, 59500000, 77000000, 78500000]
+_time = '0:17:52'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 10000000, 0, 0]
+blinds_or_straddles = [5000000, 10000000, 0, 0]
+min_bet = 10000000
+starting_stacks = [59500000, 77000000, 78500000, 328500000]
+actions = ['d dh p1 ThTc', 'd dh p2 Kd9d', 'd dh p3 Js9c', 'd dh p4 9h5c', 'p3 f', 'p4 f', 'p1 cbr 59500000', 'p2 cc', 'p1 sm ThTc', 'p2 sm Kd9d', 'd db 3s7s3h', 'd db Kc', 'd db 4h']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #51 $400 COLOSSUS (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 7
+players = ['SCOTT', 'JAMES', 'PELON', 'LASKOWITZ']
+finishing_stacks = [0, 136500000, 78500000, 328500000]
+_time = '0:19:18'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 10000000, 0]
+blinds_or_straddles = [5000000, 10000000, 0]
+min_bet = 10000000
+starting_stacks = [58500000, 353500000, 131500000]
+actions = ['d dh p1 Qs3s', 'd dh p2 Ah9s', 'd dh p3 9c8d', 'p3 f', 'p1 cbr 58500000', 'p2 cc', 'p1 sm Qs3s', 'p2 sm Ah9s', 'd db Jd7dTs', 'd db Ad', 'd db 7s']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #51 $400 COLOSSUS (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 8
+players = ['PELON', 'LASKOWITZ', 'JAMES']
+finishing_stacks = [0, 412000000, 131500000]
+_time = '0:23:12'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 10000000]
+blinds_or_straddles = [5000000, 10000000]
+min_bet = 10000000
+starting_stacks = [131500000, 412000000]
+actions = ['d dh p1 Kh8h', 'd dh p2 7h2c', 'p2 cbr 21000000', 'p1 cc', 'd db 5dAh9h', 'p1 cc', 'p2 cbr 17000000', 'p1 cbr 100500000', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #51 $400 COLOSSUS (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 9
+players = ['JAMES', 'LASKOWITZ']
+finishing_stacks = [169500000, 374000000]
+_time = '0:28:06'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 10000000]
+blinds_or_straddles = [5000000, 10000000]
+min_bet = 10000000
+starting_stacks = [374000000, 169500000]
+actions = ['d dh p1 3d3c', 'd dh p2 AsQh', 'p2 cbr 169500000', 'p1 cc', 'p2 sm AsQh', 'p1 sm 3d3c', 'd db 8h5sTc', 'd db Js', 'd db Kh']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #51 $400 COLOSSUS (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 10
+players = ['LASKOWITZ', 'JAMES']
+finishing_stacks = [194500000, 349000000]
+_time = '0:30:48'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 12000000]
+blinds_or_straddles = [6000000, 12000000]
+min_bet = 12000000
+starting_stacks = [235500000, 308000000]
+actions = ['d dh p1 7d2s', 'd dh p2 Kc7c', 'p2 cc', 'p1 cbr 36000000', 'p2 cc', 'd db Jd6c8d', 'p1 cbr 21000000', 'p2 cc', 'd db 6s', 'p1 cc', 'p2 cc', 'd db Ac', 'p1 cbr 40000000', 'p2 cc', 'p1 sm 7d2s', 'p2 sm Kc7c']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #51 $400 COLOSSUS (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 11
+players = ['LASKOWITZ', 'JAMES']
+finishing_stacks = [126500000, 417000000]
+_time = '0:34:44'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 16000000]
+blinds_or_straddles = [8000000, 16000000]
+min_bet = 16000000
+starting_stacks = [118500000, 425000000]
+actions = ['d dh p1 8c2c', 'd dh p2 Ac3c', 'p2 cbr 102500000', 'p1 cc', 'p2 sm Ac3c', 'p1 sm 8c2c', 'd db Jc6d7d', 'd db Ks', 'd db Ts']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #51 $400 COLOSSUS (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 12
+players = ['LASKOWITZ', 'JAMES']
+finishing_stacks = [0, 543500000]
+_time = '0:40:10'

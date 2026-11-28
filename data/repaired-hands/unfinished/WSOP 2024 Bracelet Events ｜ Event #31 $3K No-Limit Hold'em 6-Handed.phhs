@@ -1,0 +1,53 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [7000000, 2300000, 3800000, 11975000, 24100000]
+actions = ['d dh p1 Jc6c', 'd dh p2 Ac8d', 'd dh p3 Th4h', 'd dh p4 Kd4d', 'd dh p5 Td7h', 'p3 f', 'p4 f', 'p5 cbr 900000', 'p1 f', 'p2 cbr 1900000', 'p5 cc', 'p2 sm Ac8d', 'p5 sm Td7h', 'd db 6s5h9s', 'd db 9h', 'd db 3d']
+event = '''WSOP 2024 Bracelet Events ｜ Event #31 $3K No-Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HOLSKYI', 'MAEDA', 'ANGELOU', 'SEWARD', 'COLEMAN']
+finishing_stacks = [6800000, 4400000, 3800000, 11975000, 22200000]
+_time = '0:04:34'
+_note = 'Added the missing river 3d, shown only on the full-screen board graphic at 0:07:16 and in the board box at 0:07:18 (6s 5h 9s 9h 3d); Maeda wins with 4.4M after the hand (TABLE at 0:07:20).'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0]
+blinds_or_straddles = [400000, 800000, 0]
+min_bet = 800000
+starting_stacks = [2500000, 13675000, 33050000]
+actions = ['d dh p1 Ah5h', 'd dh p2 Th9d', 'd dh p3 Ts6c', 'p3 cbr 1600000', 'p1 cbr 2500000', 'p2 f', 'p3 cc', 'p1 sm Ah5h', 'p3 sm Ts6c', 'd db 5dJh4s', 'd db 9s', 'd db Ad']
+event = '''WSOP 2024 Bracelet Events ｜ Event #31 $3K No-Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HOLSKYI', 'MAEDA', 'SEWARD']
+finishing_stacks = [6600000, 12075000, 30550000]
+_time = '2:31:00'
+_note = 'Added the missing river Ad, shown on the full-screen board graphic at 2:33:46 and in the board box at 2:33:48 (5d Jh 4s 9s Ad), where Holskyi wins with 6.6M (+4.1M); the TABLE at 2:33:54 matches.'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000]
+blinds_or_straddles = [500000, 1000000]
+min_bet = 1000000
+starting_stacks = [13900000, 35325000]
+actions = ['d dh p1 AsJs', 'd dh p2 Ac8d', 'p2 cbr 12900000', 'p1 cc', 'p2 sm Ac8d', 'p1 sm AsJs', 'd db 4d7h9d', 'd db Jh', 'd db 3c']
+event = '''WSOP 2024 Bracelet Events ｜ Event #31 $3K No-Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HOLSKYI', 'SEWARD']
+finishing_stacks = [26800000, 22425000]
+_time = '2:55:12'
+_note = 'Added the missing river 3c, shown only on the full-screen board graphic at 2:57:02-2:57:04 (9d 7h 4d Jh 3c); Holskyi wins and the TABLE at 2:57:12 shows him with 26,800,000. The preflop betting itself happened during a cutaway (2:55:16-2:55:54); the boxes at 2:55:56 show Seward RAISE TO 12.9M and Holskyi ALL IN 12.9M, kept as a raise and an all-in call.'

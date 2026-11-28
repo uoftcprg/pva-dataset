@@ -1,0 +1,511 @@
+[
+ {
+  "time": "0:01:30",
+  "variant": "NT",
+  "players": [
+   "HANSON",
+   "KATAYAMA",
+   "CHAUVE",
+   "YAROSHEVSKYY",
+   "MCCUE-UNCIANO",
+   "ECTOR"
+  ],
+  "starting_stacks": [
+   40600000,
+   55100000,
+   36700000,
+   17000000,
+   68300000,
+   84300000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 Ks7h",
+   "d dh p2 6s6c",
+   "d dh p3 Kc9h",
+   "d dh p4 8h5d",
+   "d dh p5 Kd4s",
+   "d dh p6 4d3s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 2500000",
+   "p1 f",
+   "p2 cc",
+   "d db 2sThQd",
+   "p2 cc",
+   "p6 cbr 2100000",
+   "p2 cc",
+   "d db 6d",
+   "p2 cc",
+   "p6 cbr 11000000",
+   "p2 cc",
+   "d db Kh",
+   "p2 cc",
+   "p6 cbr 38300000",
+   "p2 cc"
+  ],
+  "pot": 109600000,
+  "error": null
+ },
+ {
+  "time": "0:06:10",
+  "variant": "NT",
+  "players": [
+   "KATAYAMA",
+   "CHAUVE",
+   "MCCUE-UNCIANO",
+   "ECTOR",
+   "HANSON"
+  ],
+  "starting_stacks": [
+   96900000,
+   52200000,
+   117100000,
+   12200000,
+   23600000
+  ],
+  "antes": [
+   0,
+   1600000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   800000,
+   1600000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1600000,
+  "actions": [
+   "d dh p1 QcTc",
+   "d dh p2 Ac7c",
+   "d dh p3 KsJc",
+   "d dh p4 Qd8h",
+   "d dh p5 Td5c",
+   "p3 cbr 3200000",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 8c3d4h",
+   "p1 cc",
+   "p2 cc",
+   "p3 cbr 4300000",
+   "p1 f",
+   "p2 cc",
+   "d db 9s",
+   "p2 cc",
+   "p3 cc",
+   "d db 3c",
+   "p2 cc",
+   "p3 cc"
+  ],
+  "pot": 19800000,
+  "error": null
+ },
+ {
+  "time": "0:09:24",
+  "variant": "NT",
+  "players": [
+   "ECTOR",
+   "HANSON",
+   "KATAYAMA",
+   "CHAUVE",
+   "MCCUE-UNCIANO"
+  ],
+  "starting_stacks": [
+   20400000,
+   23600000,
+   114400000,
+   33200000,
+   110400000
+  ],
+  "antes": [
+   0,
+   1600000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   800000,
+   1600000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1600000,
+  "actions": [
+   "d dh p1 7h7d",
+   "d dh p2 Ad9h",
+   "d dh p3 8c3h",
+   "d dh p4 Kd2c",
+   "d dh p5 Jd8d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 22000000",
+   "p1 cc",
+   "p2 f",
+   "d db 8hQd9d",
+   "d db 2d"
+  ],
+  "pot": 45600000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "0:12:08",
+  "variant": "NT",
+  "players": [
+   "KATAYAMA",
+   "CHAUVE",
+   "MCCUE-UNCIANO",
+   "HANSON"
+  ],
+  "starting_stacks": [
+   109600000,
+   33200000,
+   139600000,
+   19600000
+  ],
+  "antes": [
+   0,
+   1600000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   800000,
+   1600000,
+   0,
+   0
+  ],
+  "min_bet": 1600000,
+  "actions": [
+   "d dh p1 AcJs",
+   "d dh p2 Kd4s",
+   "d dh p4 Ad6s",
+   "p3 f",
+   "p4 cbr 19600000",
+   "p1 cbr 31600000",
+   "p2 f",
+   "d db 4h3d9d",
+   "d db 5h",
+   "d db As"
+  ],
+  "pot": 54400000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:14:54",
+  "variant": "NT",
+  "players": [
+   "CHAUVE",
+   "MCCUE-UNCIANO",
+   "KATAYAMA"
+  ],
+  "starting_stacks": [
+   34200000,
+   142200000,
+   125600000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 Qd6h",
+   "d dh p2 4d3s",
+   "d dh p3 ThTd",
+   "p3 cbr 4000000",
+   "p1 f",
+   "p2 cc",
+   "d db 2h9d6s",
+   "p2 cc",
+   "p3 cbr 4000000",
+   "p2 cbr 9500000",
+   "p3 cc",
+   "d db Tc",
+   "p2 cbr 12500000",
+   "p3 cc",
+   "d db 5s",
+   "p2 cbr 60000000",
+   "p3 cc"
+  ],
+  "pot": 175000000,
+  "error": null
+ },
+ {
+  "time": "0:19:32",
+  "variant": "NT",
+  "players": [
+   "MCCUE-UNCIANO",
+   "KATAYAMA",
+   "CHAUVE"
+  ],
+  "starting_stacks": [
+   263200000,
+   25600000,
+   13200000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 Js3c",
+   "d dh p2 Kc9h",
+   "d dh p3 Ac8s",
+   "p3 cbr 13200000",
+   "p1 f",
+   "p2 cc",
+   "d db 7sAd7h",
+   "d db 7d",
+   "d db 2d"
+  ],
+  "pot": 29400000,
+  "error": null
+ },
+ {
+  "time": "0:21:58",
+  "variant": "NT",
+  "players": [
+   "KATAYAMA",
+   "CHAUVE",
+   "MCCUE-UNCIANO"
+  ],
+  "starting_stacks": [
+   10400000,
+   24400000,
+   267200000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 Jc4d",
+   "d dh p2 QhJh",
+   "d dh p3 4s3s",
+   "p3 f",
+   "p1 cbr 10400000",
+   "p2 cc",
+   "d db 2sQc7h",
+   "d db Jd"
+  ],
+  "pot": 22800000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "0:23:54",
+  "variant": "NT",
+  "players": [
+   "CHAUVE",
+   "MCCUE-UNCIANO"
+  ],
+  "starting_stacks": [
+   32800000,
+   269200000
+  ],
+  "antes": [
+   2000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   1000000
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 Ac5s",
+   "d dh p2 Kc7c",
+   "p2 cbr 30800000",
+   "p1 cc",
+   "d db As9sTh",
+   "d db 7d",
+   "d db 6s"
+  ],
+  "pot": 63600000,
+  "error": null
+ },
+ {
+  "time": "0:26:18",
+  "variant": "NT",
+  "players": [
+   "MCCUE-UNCIANO",
+   "CHAUVE"
+  ],
+  "starting_stacks": [
+   220400000,
+   81600000
+  ],
+  "antes": [
+   2400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   2400000,
+   1200000
+  ],
+  "min_bet": 2400000,
+  "actions": [
+   "d dh p1 As4s",
+   "d dh p2 4d4c",
+   "p2 cc",
+   "p1 cbr 9400000",
+   "p2 cc",
+   "d db 5dJdJs",
+   "p1 cbr 6200000",
+   "p2 cc",
+   "d db 3s",
+   "p1 cc",
+   "p2 cbr 9000000",
+   "p1 cbr 66000000",
+   "p2 cc",
+   "d db Td"
+  ],
+  "pot": 165600000,
+  "error": null
+ },
+ {
+  "time": "0:34:30",
+  "variant": "NT",
+  "players": [
+   "CHAUVE",
+   "MCCUE-UNCIANO"
+  ],
+  "starting_stacks": [
+   179500000,
+   122500000
+  ],
+  "antes": [
+   5000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   2500000
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 Ks3d",
+   "d dh p2 AsKd",
+   "p2 cbr 12500000",
+   "p1 cbr 39000000",
+   "p2 cbr 122500000",
+   "p1 f"
+  ],
+  "pot": 166500000,
+  "error": null
+ },
+ {
+  "time": "0:36:58",
+  "variant": "NT",
+  "players": [
+   "MCCUE-UNCIANO",
+   "CHAUVE"
+  ],
+  "starting_stacks": [
+   228000000,
+   74000000
+  ],
+  "antes": [
+   5000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   2500000
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 Kd5c",
+   "d dh p2 Th2d",
+   "p2 cc",
+   "p1 cc",
+   "d db Jh9h5s",
+   "p1 cc",
+   "p2 cbr 8000000",
+   "p1 cc",
+   "d db Js",
+   "p1 cc",
+   "p2 cc",
+   "d db 2s",
+   "p1 cbr 18000000",
+   "p2 cc"
+  ],
+  "pot": 67000000,
+  "error": null
+ },
+ {
+  "time": "0:41:42",
+  "variant": "NT",
+  "players": [
+   "CHAUVE",
+   "MCCUE-UNCIANO"
+  ],
+  "starting_stacks": [
+   43000000,
+   259000000
+  ],
+  "antes": [
+   5000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   2500000
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 TdTc",
+   "d dh p2 Kc6c",
+   "p2 cbr 38000000",
+   "p1 cc",
+   "d db JdKh6d",
+   "d db Kd"
+  ],
+  "pot": 81000000,
+  "error": "ValueError('the hand is unfinished')"
+ }
+]

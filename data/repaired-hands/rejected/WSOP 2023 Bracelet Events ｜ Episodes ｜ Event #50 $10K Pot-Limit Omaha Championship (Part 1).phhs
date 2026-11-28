@@ -1,0 +1,35 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [14950000, 5575000, 7350000, 7800000, 8075000]
+actions = ['d dh p1 KdJd6c2h', 'd dh p2 AsKh5s4d', 'd dh p3 ????????', 'd dh p4 QsJs9c8c', 'd dh p5 KcQc8d2s', 'p3 f', 'p4 cbr 600000', 'p5 f', 'p1 f', 'p2 cc', 'd db Ts4s5h', 'p2 cc', 'p4 cc', 'd db Jh', 'p2 cc', 'p4 cbr 750000', 'p2 cbr 3825000', 'p4 cbr 6900000', 'p2 cc', 'p4 sm QsJs9c8c', 'p2 sm AsKh5s4d', 'd db 6s']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #50 $10K Pot-Limit Omaha Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['HALATENKO', 'MORRIS', 'PEARSON', 'SHAN', 'GARZA']
+finishing_stacks = [14825000, 11025000, 7350000, 2475000, 8075000]
+_time = '0:14:42'
+_note = '''Shan's turn re-raise is shown as 3-BET TO 4.725M (0:17:02), which is only Morris's all-in total after his RAISE POT TO 3.825M left him 900K (0:16:58); it is written as the minimum legal re-raise to 6.9M, Morris calls all-in 900K and the uncalled 2.175M returns (pot 11,025,000). Cards, the flop Ts4s5h, turn Jh and river 6s checked at 0:15:00-0:17:46; Morris +5.45M to 11M and the next TABLE (0:17:54: Morris 11,025,000, Shan 2,475,000, Halatenko 14,825,000) match.'''
+
+[2]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [5450000, 4650000, 25000000, 8650000]
+actions = ['d dh p1 Tc8d4s3c', 'd dh p2 AcKsQhQc', 'd dh p3 AsJsJc4h', 'd dh p4 JdTs5s2c', 'p3 cbr 1000000', 'p4 f', 'p1 f', 'p2 cbr 3000000', 'p3 cbr 5000000', 'p2 cc', 'p3 sm AsJsJc4h', 'p2 sm AcKsQhQc', 'd db 6hAh6s', 'd db 6d', 'd db 6c']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #50 $10K Pot-Limit Omaha Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['PEARSON', 'GARZA', 'HALATENKO', 'MORRIS']
+finishing_stacks = [5250000, 9100000, 20750000, 8650000]
+_time = '0:27:42'
+_note = '''Halatenko's preflop 4-BET TO 4.25M (0:28:10) is only Garza's all-in total after his 3-BET TO 3M left him 1.25M; it is written as the minimum legal re-raise to 5M, Garza calls all-in 1.25M (0:28:12) and the uncalled 750K returns (pot 9,100,000). Cards and the board 6hAh6s 6d 6c checked at 0:27:42-0:29:10; Garza +4.45M to 9.1M and the next TABLE (0:29:18: Pearson 5,250,000, Garza 9,100,000, Halatenko 20,750,000, Morris 8,650,000) match.'''

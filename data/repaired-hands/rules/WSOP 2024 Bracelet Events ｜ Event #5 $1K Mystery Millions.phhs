@@ -1,0 +1,18 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+full_blind_or_straddle_status = true
+antes = [0, 0, 0]
+blinds_or_straddles = [4000000, 8000000, 0]
+min_bet = 8000000
+starting_stacks = [578400000, 6000000, 101600000]
+actions = ['d dh p1 Td3c', 'd dh p2 KsJd', 'd dh p3 Jh4s', 'p3 cc', 'p1 cc', 'd db KdQsTs', 'p1 cc', 'p3 cc', 'd db Ad', 'p1 cc', 'p3 cc', 'd db 6c', 'p1 cc', 'p3 cc', 'p1 sm Td3c', 'p2 sm KsJd', 'p3 sm Jh4s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['TRAYNER', 'TITO', 'RICHARDS']
+finishing_stacks = [570400000, 9000000, 106600000]
+_time = '1:27:54'
+_note = '''Live Action Rule 150 (full blind): Tito's big blind is ALL IN 6M of the 8M blind (POT 10,000,000 = 4M + 6M at 1:27:54), yet Richards CALL 8M (1:28:08, POT 18,000,000) and Trayner CALL 4M (1:28:14, POT 22,000,000), so full_blind_or_straddle_status is set. All 6M went to the blind, so Tito's 8M BB ante is 0 (antes [0, 0, 0]); the pipeline's actions are kept, with no bet on the board Kd Qs Ts (1:29:00), Ad (1:29:04), 6c (1:29:22), where Tito and Richards split the main pot.'''

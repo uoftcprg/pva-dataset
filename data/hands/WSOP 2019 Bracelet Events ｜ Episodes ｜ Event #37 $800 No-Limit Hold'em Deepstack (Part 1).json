@@ -1,0 +1,549 @@
+[
+ {
+  "time": "0:01:42",
+  "variant": "NT",
+  "players": [
+   "EVARD",
+   "MOKHAMMAD",
+   "MITCHELL",
+   "UNDERWOOD",
+   "BOGNANNI",
+   "HALLAY"
+  ],
+  "starting_stacks": [
+   8425000,
+   5325000,
+   34525000,
+   9800000,
+   28325000,
+   26000000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 AsQd",
+   "d dh p2 8c7h",
+   "d dh p3 KsKc",
+   "d dh p4 6s4h",
+   "d dh p5 5h5c",
+   "d dh p6 Qh7d",
+   "p3 cbr 875000",
+   "p4 f",
+   "p5 cc",
+   "p6 f",
+   "p1 cbr 8425000",
+   "p2 f",
+   "p3 cbr 28325000",
+   "p5 f",
+   "d db 4c2hAc",
+   "d db Th",
+   "d db 3s"
+  ],
+  "pot": 38425000,
+  "error": null
+ },
+ {
+  "time": "0:05:44",
+  "variant": "NT",
+  "players": [
+   "BOGNANNI",
+   "HALLAY",
+   "EVARD",
+   "MOKHAMMAD",
+   "MITCHELL",
+   "UNDERWOOD"
+  ],
+  "starting_stacks": [
+   25425000,
+   26000000,
+   20250000,
+   4725000,
+   25700000,
+   10300000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Jc4s",
+   "d dh p2 KdTc",
+   "d dh p6 AsJs",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 850000",
+   "p1 f",
+   "p2 cc",
+   "d db 9c3sTd",
+   "p2 cc",
+   "p6 cc",
+   "d db Qd",
+   "p2 cc",
+   "p6 cc",
+   "d db Qs",
+   "p2 cbr 2000000",
+   "p6 cc"
+  ],
+  "pot": 6300000,
+  "error": null
+ },
+ {
+  "time": "0:09:26",
+  "variant": "NT",
+  "players": [
+   "UNDERWOOD",
+   "BOGNANNI",
+   "HALLAY",
+   "EVARD",
+   "MOKHAMMAD",
+   "MITCHELL"
+  ],
+  "starting_stacks": [
+   6250000,
+   26725000,
+   31250000,
+   19250000,
+   3225000,
+   25700000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 AdTh",
+   "d dh p2 Tc9c",
+   "d dh p4 AhKh",
+   "d dh p5 Ac5c",
+   "d dh p6 8h8d",
+   "p3 f",
+   "p4 cbr 800000",
+   "p5 f",
+   "p6 cc",
+   "p1 f",
+   "p2 cc",
+   "d db 4h4dQc",
+   "p2 cc",
+   "p4 cbr 725000",
+   "p6 cc",
+   "p2 f",
+   "d db Jc",
+   "p4 cc",
+   "p6 cc",
+   "d db 8s",
+   "p4 cc",
+   "p6 cbr 850000",
+   "p4 f"
+  ],
+  "pot": 5300000,
+  "error": null
+ },
+ {
+  "time": "0:15:12",
+  "variant": "NT",
+  "players": [
+   "BOGNANNI",
+   "HALLAY",
+   "EVARD",
+   "MOKHAMMAD",
+   "MITCHELL",
+   "UNDERWOOD"
+  ],
+  "starting_stacks": [
+   25525000,
+   31250000,
+   17725000,
+   3225000,
+   28625000,
+   6050000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 7h2d",
+   "d dh p2 8h6s",
+   "d dh p4 JcTs",
+   "d dh p5 AcQh",
+   "d dh p6 As6h",
+   "p3 f",
+   "p4 cbr 3225000",
+   "p5 cc",
+   "p6 f",
+   "p1 f",
+   "p2 f",
+   "d db 5h9c2h",
+   "d db 7s"
+  ],
+  "pot": 7450000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "0:18:06",
+  "variant": "NT",
+  "players": [
+   "BOGNANNI",
+   "HALLAY",
+   "EVARD",
+   "MITCHELL",
+   "UNDERWOOD"
+  ],
+  "starting_stacks": [
+   25375000,
+   31500000,
+   15475000,
+   35250000,
+   4800000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 KcQc",
+   "d dh p2 QhTh",
+   "d dh p3 7h6h",
+   "d dh p4 Qd8s",
+   "d dh p5 9c4s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cbr 1800000",
+   "p1 cc",
+   "d db Td3d9h",
+   "p1 cc",
+   "p2 cbr 2000000",
+   "p1 cc",
+   "d db 7c",
+   "p1 cc",
+   "p2 cbr 4000000",
+   "p1 f"
+  ],
+  "pot": 12100000,
+  "error": null
+ },
+ {
+  "time": "0:23:00",
+  "variant": "NT",
+  "players": [
+   "EVARD",
+   "MITCHELL",
+   "UNDERWOOD",
+   "BOGNANNI",
+   "HALLAY"
+  ],
+  "starting_stacks": [
+   13975000,
+   39950000,
+   6050000,
+   16875000,
+   35550000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ts2d",
+   "d dh p2 QcJd",
+   "d dh p3 Js4c",
+   "d dh p4 Tc8d",
+   "d dh p5 Ks5d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 1000000",
+   "p1 f",
+   "p2 cc",
+   "d db 4d7d3c",
+   "p2 cbr 1200000",
+   "p5 cbr 3500000",
+   "p2 f"
+  ],
+  "pot": 7450000,
+  "error": null
+ },
+ {
+  "time": "0:26:24",
+  "variant": "NT",
+  "players": [
+   "MITCHELL",
+   "UNDERWOOD",
+   "BOGNANNI",
+   "HALLAY",
+   "EVARD"
+  ],
+  "starting_stacks": [
+   37400000,
+   7300000,
+   20500000,
+   35500000,
+   11700000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 8h5s",
+   "d dh p2 Td9h",
+   "d dh p3 KdJs",
+   "d dh p4 7h5c",
+   "d dh p5 Jc4s",
+   "p3 cc",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db JdKcKh",
+   "p1 cc",
+   "p2 cc",
+   "p3 cc",
+   "d db Qc",
+   "p1 cc",
+   "p2 cbr 900000",
+   "p3 cc",
+   "p1 f",
+   "d db 6s",
+   "p2 cbr 3000000",
+   "p3 cbr 5200000",
+   "p2 cc"
+  ],
+  "pot": 14600000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:32:08",
+  "variant": "NT",
+  "players": [
+   "BOGNANNI",
+   "HALLAY",
+   "EVARD",
+   "MITCHELL"
+  ],
+  "starting_stacks": [
+   28400000,
+   35500000,
+   11700000,
+   36800000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 6c4h",
+   "d dh p2 As2s",
+   "d dh p4 Kd5d",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db JdTs4s",
+   "p1 cc",
+   "p2 cbr 1100000",
+   "p1 cc",
+   "d db 2d",
+   "p1 cc",
+   "p2 cbr 3000000",
+   "p1 cc",
+   "d db Jc",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 10000000,
+  "error": null
+ },
+ {
+  "time": "0:36:02",
+  "variant": "NT",
+  "players": [
+   "HALLAY",
+   "EVARD",
+   "MITCHELL",
+   "BOGNANNI"
+  ],
+  "starting_stacks": [
+   30200000,
+   6000000,
+   38000000,
+   38200000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p2 Tc4c",
+   "d dh p3 AhKh",
+   "d dh p4 9h9d",
+   "p3 cbr 1400000",
+   "p4 cc",
+   "p1 f",
+   "p2 f",
+   "d db 6cJh5c",
+   "p3 cbr 2100000",
+   "p4 cc",
+   "d db Ks",
+   "p3 cbr 3000000",
+   "p4 cc",
+   "d db 4s",
+   "p3 cc",
+   "p4 cc"
+  ],
+  "pot": 14500000,
+  "error": null
+ },
+ {
+  "time": "0:40:54",
+  "variant": "NT",
+  "players": [
+   "EVARD",
+   "MITCHELL",
+   "BOGNANNI",
+   "HALLAY"
+  ],
+  "starting_stacks": [
+   4800000,
+   46000000,
+   31700000,
+   29900000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 AdQs",
+   "d dh p2 Qc2s",
+   "d dh p3 6s5c",
+   "d dh p4 5s5d",
+   "p3 f",
+   "p4 cbr 1200000",
+   "p1 cbr 4800000",
+   "p2 f",
+   "p4 cc",
+   "d db 9s3h2d",
+   "d db 7c",
+   "d db 7h"
+  ],
+  "pot": 10800000,
+  "error": null
+ }
+]

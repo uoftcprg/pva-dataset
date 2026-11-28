@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [1530000, 8070000]
+actions = ['d dh p1 Kh8d', 'd dh p2 KsTs', 'p2 cc', 'p1 cbr 1530000', 'p2 cc', 'p1 sm Kh8d', 'p2 sm KsTs', 'd db 5c2dAc', 'd db 7s', 'd db 9s']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #8 $25K Heads-Up Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['POLK', 'KHUN']
+finishing_stacks = [0, 9600000]
+_time = '0:39:42'
+_note = 'Added the missing river 9s, dealt on the overhead table shot at 0:41:12.5-0:41:13 and shown in the board graphic at 0:41:13.5-0:41:15; Khun finishes with 9.6M (+1.53M) at 0:41:15.5 and is shown as the winner at 0:41:20, Polk as runner-up at 0:41:36.'

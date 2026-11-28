@@ -1,0 +1,56 @@
+[1]
+variant = 'FR'
+ante_trimming_status = false
+antes = [20000, 20000, 20000, 20000, 20000]
+bring_in = 30000
+small_bet = 100000
+big_bet = 200000
+starting_stacks = [2005000, 1830000, 490000, 6755000, 190000]
+actions = ['d dh p1 ????4d', 'd dh p2 ????7c', 'd dh p3 As6s4c', 'd dh p4 5h3dAd', 'd dh p5 5c2cTc', 'p5 pb', 'p1 f', 'p2 f', 'p3 cbr 100000', 'p4 cbr 200000', 'p5 f', 'p3 cc', 'd dh p3 3s', 'd dh p4 Jh', 'p3 cbr 100000', 'p4 cc', 'd dh p3 7h', 'd dh p4 9h', 'p3 cbr 170000', 'p4 cc', 'p3 sm As6s4c3s7h', 'p4 sm 5h3dAdJh9h', 'd dh p3 2h', 'd dh p4 Ac', 'd dh p3 7s', 'd dh p4 Jc', 'p3 sm As6s4c3s7h2h7s', 'p4 sm 5h3dAdJh9hAcJc']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #32 $3K H.O.R.S.E. (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['ELEZRA', 'GILL', 'MOHAMED', 'COLLOPY', 'HO']
+finishing_stacks = [1985000, 1810000, 1070000, 6265000, 140000]
+_time = '0:02:14'
+_note = '''Elezra and Gill were also dealt in and fold after Ho's bring-in: the TABLE at 0:02:00 lists all five players (ELEZRA 2,005,000, GILL 1,830,000, MOHAMED 490,000, COLLOPY 6,755,000, HO 190,000) and the overhead shot at 0:01:59.7 shows their up cards 4d and 7c (both mucked by 0:02:10), so the five 20K antes make the 230,000 (0:02:14) and 1,070,000 (0:02:52) pots. Collopy's stack is 6,755,000, not 6,720,000, which fits his 6.3M after the call (0:02:52); Mohamed wins with 6-4 and shows 1.1M +580K (0:03:46).'''
+
+[2]
+variant = 'FR'
+ante_trimming_status = false
+antes = [30000, 30000, 30000, 30000, 30000]
+bring_in = 30000
+small_bet = 120000
+big_bet = 240000
+starting_stacks = [1985000, 1810000, 1070000, 6265000, 140000]
+actions = ['d dh p1 As6cTc', 'd dh p2 Ac8s8h', 'd dh p3 ????Ts', 'd dh p4 ????9d', 'd dh p5 4h3sKc', 'p5 pb', 'p1 cc', 'p2 cbr 120000', 'p3 f', 'p4 f', 'p5 cc', 'p1 cc', 'd dh p1 5d', 'd dh p2 6h', 'd dh p5 Jc', 'p2 cc', 'p1 cc', 'd dh p1 7h', 'd dh p2 5s', 'd dh p5 2h', 'p2 cc', 'p1 cc', 'd dh p1 8c', 'd dh p2 2d', 'd dh p5 6s', 'p2 cbr 240000', 'p1 f', 'p2 sm Ac8s8h6h5s2d', 'p5 sm 4h3sKcJc2h6s', 'd dh p2 2c', 'd dh p5 6d', 'p2 sm Ac8s8h6h5s2d2c', 'p5 sm 4h3sKcJc2h6s6d']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #32 $3K H.O.R.S.E. (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['ELEZRA', 'GILL', 'MOHAMED', 'COLLOPY', 'HO']
+finishing_stacks = [1835000, 2160000, 1040000, 6235000, 0]
+_time = '0:05:24'
+_note = 'Mohamed and Collopy were also dealt in and fold on third street: the TABLE at 0:04:44-0:05:24 lists all five players (ELEZRA 1,985,000, GILL 1,810,000, MOHAMED 1,070,000, COLLOPY 6,265,000, HO 140,000), and the overhead shot at 0:05:13-0:05:16 shows their up cards Ts and 9d, so the five 30K antes make the 180,000 pot at 0:05:24. The pot is the 480K main pot plus the 20K side pot shown as POT 480K / 20K (0:06:06, 0:08:08), which Gill wins with 8-6 to show 2.2M +350K (0:09:04).'
+
+[3]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [30000, 30000, 30000, 30000]
+bring_in = 30000
+small_bet = 120000
+big_bet = 240000
+starting_stacks = [965000, 1530000, 2360000, 6415000]
+actions = ['d dh p1 5h4c4d', 'd dh p2 ??????', 'd dh p3 ??????', 'd dh p4 Kc7hKh', 'p1 pb', 'p2 f', 'p3 f', 'p4 cbr 120000', 'p1 cbr 240000', 'p4 cc', 'd dh p1 Td', 'd dh p4 8c', 'p4 cc', 'p1 cbr 120000', 'p4 cc', 'd dh p1 2s', 'd dh p4 9c', 'p4 cc', 'p1 cc', 'd dh p1 Js', 'd dh p4 8h', 'p4 cbr 240000', 'p1 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #32 $3K H.O.R.S.E. (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['ELEZRA', 'GILL', 'MOHAMED', 'COLLOPY']
+finishing_stacks = [575000, 1500000, 2330000, 6865000]
+_time = '0:13:24'
+_note = '''Gill and Mohamed were also dealt in and fold to Elezra's 4d bring-in: the TABLE at 0:13:12-0:13:28 lists ELEZRA 965,000, GILL 1,530,000, MOHAMED 2,360,000 and COLLOPY 6,415,000, and the four 30K antes make the 150,000 pot at 0:13:24. Their up cards are never legible, since this hand has no overhead shot and the side shots at 0:13:17-0:13:28 show the cards edge-on, so their cards are left unknown. Collopy's 5th-street card is 9c, not 9s (0:14:36), and he shows 6.9M +450K after Elezra folds (0:14:46).'''

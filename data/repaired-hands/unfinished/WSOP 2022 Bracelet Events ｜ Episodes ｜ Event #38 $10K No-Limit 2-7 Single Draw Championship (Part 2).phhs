@@ -1,0 +1,17 @@
+[1]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 60000, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0]
+min_bet = 40000
+starting_stacks = [2380000, 3955000, 500000, 425000]
+actions = ['d dh p1 JhTd8s7d6d', 'd dh p2 Ad9s9d8d4s', 'd dh p3 QdTs6c3s2s', 'd dh p4 KhTc3d2d2c', 'p3 cbr 500000', 'p4 f', 'p1 cc', 'p2 f', 'p1 sd', 'p3 sd Qd', 'd dh p3 ??', 'p1 sm JhTd8s7d6d', 'p3 sm ??????????']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #38 $10K No-Limit 2-7 Single Draw Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['SEIVER', 'BROMFMAN', 'LIVINGSTON', 'KATZ']
+finishing_stacks = [2980000, 3855000, 0, 425000]
+_time = '0:25:24'
+_note = 'Added the draw, which the log missed: Seiver stands pat (his box keeps Jh Td 8s 7d 6d through 0:26:09) and Livingston discards the Qd. His new card stays a card back in the graphics (0:25:56-0:26:09) and he only peeks at it in the overhead shot (0:26:02), so it is dealt as ??. Livingston is eliminated 4th (0:26:10), and the next TABLE (0:26:42) shows Seiver 2,980,000, Bromfman 3,855,000 and Katz 425,000, as PokerKit finds.'

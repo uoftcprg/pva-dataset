@@ -1,0 +1,197 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [6275000, 5275000, 2830000, 9205000, 7385000, 3910000, 735000, 9510000]
+actions = ['d dh p1 8s4c', 'd dh p2 JsJh', 'd dh p3 7d5d', 'd dh p4 Qh8d', 'd dh p5 4s3c', 'd dh p6 9s6h', 'd dh p7 Qd9c', 'd dh p8 6d3s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 735000', 'p8 f', 'p1 f', 'p2 cc', 'p7 sm Qd9c', 'p2 sm JsJh', 'd db Kh2h5s', 'd db Ac', 'd db Jc']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #44 $1.5K No-Limit Hold'em Bounty'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 1
+players = ['STEPHENS', 'ZAVOROTNIJS', 'HILLS', 'RADANOV', 'RODER', 'TRUONG', 'GIMBEL', 'MOSHE']
+finishing_stacks = [6215000, 6070000, 2830000, 9205000, 7385000, 3910000, 0, 9510000]
+_time = '0:01:22'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [14425000, 7350000, 9025000, 8025000, 6300000]
+actions = ['d dh p1 As5s', 'd dh p2 Qd9d', 'd dh p3 Jd8c', 'd dh p4 Qc6c', 'd dh p5 Qs3d', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 600000', 'p2 cc', 'd db 4h5h4d', 'p1 cbr 475000', 'p2 cc', 'd db 6s', 'p1 cc', 'p2 cbr 750000', 'p1 cc', 'd db 8d', 'p1 cc', 'p2 cbr 1600000', 'p1 cc', 'p2 sm Qd9d', 'p1 sm As5s']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #44 $1.5K No-Limit Hold'em Bounty'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 2
+players = ['MOSHE', 'ZAVOROTNIJS', 'RADANOV', 'RODER', 'TRUONG']
+finishing_stacks = [18050000, 3725000, 9025000, 8025000, 6300000]
+_time = '0:05:54'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [5875000, 7550000, 6850000, 5850000, 19000000]
+actions = ['d dh p1 AsQs', 'd dh p2 6d3c', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 QhQd', 'p3 f', 'p4 f', 'p5 cbr 425000', 'p1 cbr 5875000', 'p2 f', 'p5 cc', 'p1 sm AsQs', 'p5 sm QhQd', 'd db 3hJsJd', 'd db 5h', 'd db Qc']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #44 $1.5K No-Limit Hold'em Bounty'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 3
+players = ['ZAVOROTNIJS', 'RADANOV', 'RODER', 'TRUONG', 'MOSHE']
+finishing_stacks = [0, 7150000, 6850000, 5850000, 25275000]
+_time = '0:12:26'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [6175000, 5225000, 27800000, 5925000]
+actions = ['d dh p1 4d2h', 'd dh p2 3s3h', 'd dh p3 AsJc', 'd dh p4 QsJh', 'p3 cbr 525000', 'p4 f', 'p1 f', 'p2 cbr 4975000', 'p3 cc', 'p2 sm 3s3h', 'p3 sm AsJc', 'd db 5c9hAd', 'd db 7d', 'd db 4c']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #44 $1.5K No-Limit Hold'em Bounty'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 4
+players = ['RODER', 'TRUONG', 'MOSHE', 'RADANOV']
+finishing_stacks = [6050000, 0, 33150000, 5925000]
+_time = '0:14:42'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [4425000, 35700000, 5000000]
+actions = ['d dh p1 AcJd', 'd dh p2 AhQh', 'd dh p3 4h3d', 'p3 f', 'p1 cbr 4425000', 'p2 cc', 'p1 sm AcJd', 'p2 sm AhQh', 'd db TcKsAs', 'd db Qc', 'd db 4c']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #44 $1.5K No-Limit Hold'em Bounty'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 5
+players = ['RODER', 'MOSHE', 'RADANOV']
+finishing_stacks = [9100000, 31025000, 5000000]
+_time = '0:19:18'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [31125000, 4375000, 9625000]
+actions = ['d dh p1 Kd5c', 'd dh p2 JdJc', 'd dh p3 Ts2d', 'p3 f', 'p1 cbr 4125000', 'p2 cc', 'p1 sm Kd5c', 'p2 sm JdJc', 'd db ThQh9c', 'd db 3h', 'd db 4c']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #44 $1.5K No-Limit Hold'em Bounty'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 6
+players = ['MOSHE', 'RADANOV', 'RODER']
+finishing_stacks = [27000000, 8500000, 9625000]
+_time = '0:21:52'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [9025000, 27750000, 8350000]
+actions = ['d dh p1 Jd9h', 'd dh p2 Td6h', 'd dh p3 AsTs', 'p3 cbr 650000', 'p1 f', 'p2 cc', 'd db 2h5cTh', 'p2 cc', 'p3 cbr 500000', 'p2 cbr 1400000', 'p3 cbr 7700000', 'p2 cc', 'p3 sm AsTs', 'p2 sm Td6h', 'd db 5d', 'd db Qh']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #44 $1.5K No-Limit Hold'em Bounty'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 7
+players = ['RODER', 'MOSHE', 'RADANOV']
+finishing_stacks = [8875000, 19100000, 17150000]
+_time = '0:24:26'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [19025000, 15425000, 10675000]
+actions = ['d dh p1 Ts9s', 'd dh p2 8c7c', 'd dh p3 AsQc', 'p3 cbr 600000', 'p1 cc', 'p2 cc', 'd db 5c8s3c', 'p1 cc', 'p2 cc', 'p3 cc', 'd db 5d', 'p1 cbr 950000', 'p2 cc', 'p3 f', 'd db 9h', 'p1 cbr 2700000', 'p2 cc', 'p1 sm Ts9s', 'p2 sm']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #44 $1.5K No-Limit Hold'em Bounty'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 8
+players = ['MOSHE', 'RADANOV', 'RODER']
+finishing_stacks = [24175000, 10875000, 10075000]
+_time = '0:27:30'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [31750000, 6375000, 7000000]
+actions = ['d dh p1 As2h', 'd dh p2 KcTc', 'd dh p3 JhJd', 'p3 cc', 'p1 cbr 7000000', 'p2 f', 'p3 cc', 'p1 sm As2h', 'p3 sm JhJd', 'd db 4h7d9d', 'd db Td', 'd db 6h']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #44 $1.5K No-Limit Hold'em Bounty'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 9
+players = ['MOSHE', 'RADANOV', 'RODER']
+finishing_stacks = [24750000, 5575000, 14800000]
+_time = '0:31:06'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [15000000, 24750000, 5375000]
+actions = ['d dh p1 Kh9s', 'd dh p2 AdAc', 'd dh p3 Jh7c', 'p3 f', 'p1 cbr 1400000', 'p2 cc', 'd db Jd3d4c', 'p1 cbr 1100000', 'p2 cc', 'd db Th', 'p1 cbr 3700000', 'p2 cc', 'd db 7h', 'p1 cbr 8800000', 'p2 cc', 'p1 sm Kh9s', 'p2 sm AdAc']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #44 $1.5K No-Limit Hold'em Bounty'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 10
+players = ['RODER', 'MOSHE', 'RADANOV']
+finishing_stacks = [0, 39750000, 5375000]
+_time = '0:34:12'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [6350000, 38775000]
+actions = ['d dh p1 Td8d', 'd dh p2 4s3s', 'p2 cbr 5950000', 'p1 cc', 'p2 sm 4s3s', 'p1 sm Td8d', 'd db 2hQh2c', 'd db Qd', 'd db 4h']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #44 $1.5K No-Limit Hold'em Bounty'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 11
+players = ['RADANOV', 'MOSHE']
+finishing_stacks = [0, 45125000]
+_time = '0:40:30'

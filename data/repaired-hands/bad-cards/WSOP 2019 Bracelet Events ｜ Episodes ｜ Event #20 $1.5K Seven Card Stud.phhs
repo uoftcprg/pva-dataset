@@ -1,0 +1,18 @@
+[1]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [3000, 3000, 3000, 3000, 3000, 3000]
+bring_in = 3000
+small_bet = 12000
+big_bet = 24000
+starting_stacks = [48000, 250000, 46000, 1270000, 1224000, 15000]
+actions = ['d dh p1 ThTc5c', 'd dh p2 Jc2hKh', 'd dh p3 ??????', 'd dh p4 ??????', 'd dh p5 ??????', 'd dh p6 Ac3d6d', 'p1 pb', 'p2 cbr 12000', 'p3 f', 'p4 f', 'p5 f', 'p6 cc', 'p1 cc', 'd dh p1 6c', 'd dh p2 Ah', 'd dh p6 5s', 'p2 cbr 12000', 'p1 cc', 'd dh p1 Jd', 'd dh p2 Kd', 'd dh p6 Td', 'p2 cbr 24000', 'p1 f', 'p2 sm Jc2hKhAhKd', 'p6 sm Ac3d6d5sTd', 'd dh p2 Ad', 'd dh p6 9c', 'd dh p2 As', 'd dh p6 7s', 'p2 sm Jc2hKhAhKdAdAs', 'p6 sm Ac3d6d5sTd9c7s']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #20 $1.5K Seven Card Stud'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['THIPTINNAKON', 'VORNICU', 'PORTER', 'ZINNO', 'ELEZRA', 'SINGER']
+finishing_stacks = [21000, 301000, 43000, 1267000, 1221000, 0]
+_time = '0:03:04'
+_note = '''Porter, Zinno and Elezra fold on third street but their up cards are never shown (the broadcast joins at 0:03:04 after the bring-in and completion; the cards on the table are unreadable), so they are dealt as unknown; PokerKit then picks Thiptinnakon's 5c for the bring-in, as shown (BRINGS IN 3,000). Vornicu's fifth-street BET 21,000 (0:04:48) is Thiptinnakon's all-in amount, a full 24,000 in limit, returned when Thiptinnakon folds (0:04:52); Vornicu's end stack 301K (+51,000, 0:05:26) matches.'''

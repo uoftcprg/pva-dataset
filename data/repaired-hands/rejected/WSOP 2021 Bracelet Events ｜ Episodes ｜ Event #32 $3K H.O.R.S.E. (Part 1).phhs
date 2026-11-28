@@ -1,0 +1,37 @@
+[1]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0]
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [1575000, 3395000, 745000, 360000, 3260000, 2000000]
+actions = ['d dh p1 Ks9h9c4s', 'd dh p2 AhAd7s5s', 'd dh p3 ????????', 'd dh p4 AsKd5c2d', 'd dh p5 QcTh8c7d', 'd dh p6 QdJh9d2s', 'p3 f', 'p4 cbr 160000', 'p5 f', 'p6 f', 'p1 f', 'p2 cbr 240000', 'p4 cbr 320000', 'p2 cbr 400000', 'p4 cc', 'p2 sm AhAd7s5s', 'p4 sm AsKd5c2d', 'd db 6s6c9s', 'd db 2h', 'd db 5h']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #32 $3K H.O.R.S.E. (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['MOHAMED', 'COLLOPY', 'HO', 'TRIVETT', 'ELEZRA', 'GILL']
+finishing_stacks = [1535000, 3795000, 745000, 0, 3260000, 2000000]
+_time = '0:31:50'
+_note = '''Collopy's cap is shown as CAPPED 360K (0:32:12), Trivett's all-in total, with Trivett then calling all-in for 40,000; in limit it is the full raise to 400K, and PokerKit returns the uncalled 40K. The river 5h, missing from the draft, is on the full-screen board at 0:33:24 and in the board at 0:33:26, where Collopy SCOOPS +400K to 3.8M and Trivett is eliminated in 6th (0:33:38).'''
+
+[2]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+small_bet = 100000
+big_bet = 200000
+starting_stacks = [340000, 6620000, 255000, 1995000, 2060000]
+actions = ['d dh p1 9d6s', 'd dh p2 Qc4s', 'd dh p3 TsTc', 'd dh p4 9s2s', 'd dh p5 8c2c', 'p3 cbr 200000', 'p4 f', 'p5 f', 'p1 f', 'p2 cc', 'd db 3d3sJc', 'p2 cbr 100000', 'p3 cc', 'p2 sm Qc4s', 'p3 sm TsTc', 'd db 5s', 'd db 9c']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #32 $3K H.O.R.S.E. (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['MOHAMED', 'COLLOPY', 'HO', 'ELEZRA', 'GILL']
+finishing_stacks = [290000, 6365000, 560000, 1995000, 2060000]
+_time = '0:41:40'
+_note = '''Collopy's flop bet is shown as BET 55,000 (0:42:28), Ho's remaining stack, and Ho calls all-in for 55,000 (0:42:30); in limit it is the full 100K bet, and PokerKit returns the uncalled 45K. Ho wins the 560,000 pot and shows 560K +305K (0:43:24).'''

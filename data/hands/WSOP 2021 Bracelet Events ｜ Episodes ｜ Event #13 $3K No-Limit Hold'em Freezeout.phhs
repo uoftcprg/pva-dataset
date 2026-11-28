@@ -1,0 +1,215 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [0, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [7335000, 7330000, 8020000, 4365000, 1840000]
+actions = ['d dh p1 Tc6d', 'd dh p2 KhKc', 'd dh p3 9c8c', 'd dh p4 KsKd', 'd dh p5 5h3h', 'p3 cbr 325000', 'p4 cbr 900000', 'p5 f', 'p1 f', 'p2 cbr 1700000', 'p3 f', 'p4 cbr 4365000', 'p2 cc', 'p4 sm KsKd', 'p2 sm KhKc', 'd db 4dAcAs', 'd db 9h', 'd db 3s']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #13 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 1
+players = ['ANDRADE', 'APTE', 'GATHY', 'CAPUTO', 'MATHEWS']
+finishing_stacks = [7335000, 7412500, 7695000, 4607500, 1840000]
+_time = '0:02:54'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [4285000, 2240000, 7735000, 7335000, 7295000]
+actions = ['d dh p1 Qh4d', 'd dh p2 JsJc', 'd dh p3 9c8h', 'd dh p4 Ks9h', 'd dh p5 8c2h', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 2080000', 'p2 cc', 'p1 sm Qh4d', 'p2 sm JsJc', 'd db 5c6c5h', 'd db Ac', 'd db Kh']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #13 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 2
+players = ['CAPUTO', 'MATHEWS', 'ANDRADE', 'APTE', 'GATHY']
+finishing_stacks = [2205000, 4320000, 7735000, 7335000, 7295000]
+_time = '0:07:12'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [2285000, 4240000, 7735000, 6935000, 7695000]
+actions = ['d dh p1 Td3s', 'd dh p2 7c4c', 'd dh p3 ????', 'd dh p4 Ah8c', 'd dh p5 9s8h', 'p3 f', 'p4 cbr 350000', 'p5 f', 'p1 f', 'p2 cc', 'd db 5c3h6d', 'p2 cc', 'p4 cc', 'd db Jh', 'p2 cbr 450000', 'p4 cc', 'd db 3c', 'p2 cbr 1200000', 'p4 cbr 3280000', 'p2 cc', 'p4 sm Ah8c', 'p2 sm 7c4c']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #13 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 3
+players = ['CAPUTO', 'MATHEWS', 'ANDRADE', 'APTE', 'GATHY']
+finishing_stacks = [2205000, 8400000, 7735000, 2855000, 7695000]
+_time = '0:10:28'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [1885000, 9620000, 5935000, 3570000, 7880000]
+actions = ['d dh p1 AsAd', 'd dh p2 7d2d', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db Ts2h3d', 'p1 cbr 160000', 'p2 cc', 'd db 8d', 'p1 cbr 300000', 'p2 cbr 1570000', 'p1 cc', 'p2 sm 7d2d', 'p1 sm AsAd', 'd db Qd']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #13 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 4
+players = ['CAPUTO', 'MATHEWS', 'ANDRADE', 'APTE', 'GATHY']
+finishing_stacks = [0, 11505000, 5935000, 3570000, 7880000]
+_time = '0:14:34'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [4560000, 3670000, 8130000, 12530000]
+actions = ['d dh p1 4s2d', 'd dh p2 Kc8d', 'd dh p3 9h2h', 'd dh p4 5s2s', 'p3 f', 'p4 cbr 425000', 'p1 f', 'p2 cc', 'd db 9s4d6h', 'p2 cbr 325000', 'p4 cc', 'd db Ks', 'p2 cbr 450000', 'p4 cc', 'd db As', 'p2 cc', 'p4 cbr 1500000', 'p2 cc', 'p4 sm 5s2s', 'p2 sm']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #13 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 5
+players = ['ANDRADE', 'APTE', 'GATHY', 'MATHEWS']
+finishing_stacks = [4460000, 770000, 8130000, 15530000]
+_time = '0:19:04'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [4760000, 670000, 7930000, 15530000]
+actions = ['d dh p1 8c3s', 'd dh p2 Kd9c', 'd dh p3 Ad9s', 'd dh p4 6s5d', 'p3 cbr 470000', 'p4 f', 'p1 f', 'p2 cc', 'p3 sm Ad9s', 'p2 sm Kd9c', 'd db As8d4d', 'd db Ac', 'd db 9d']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #13 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 6
+players = ['ANDRADE', 'APTE', 'GATHY', 'MATHEWS']
+finishing_stacks = [4660000, 0, 8700000, 15530000]
+_time = '0:22:02'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [0, 200000, 0]
+min_bet = 200000
+starting_stacks = [4660000, 8700000, 15530000]
+actions = ['d dh p1 ????', 'd dh p2 Kc8c', 'd dh p3 Ac5h', 'p3 cbr 525000', 'p1 f', 'p2 cc', 'd db 4h5dJc', 'p2 cc', 'p3 cbr 525000', 'p2 cbr 1250000', 'p3 cc', 'd db Qc', 'p2 cc', 'p3 cc', 'd db Ts', 'p2 cbr 2500000', 'p3 cc', 'p2 sm Kc8c', 'p3 sm Ac5h']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #13 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 7
+players = ['ANDRADE', 'GATHY', 'MATHEWS']
+finishing_stacks = [4660000, 4225000, 20005000]
+_time = '0:24:36'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [19605000, 5160000, 4125000]
+actions = ['d dh p1 QdQc', 'd dh p2 AhKc', 'd dh p3 KhJd', 'p3 cbr 400000', 'p1 cbr 1000000', 'p2 cbr 4960000', 'p3 f', 'p1 cc', 'p2 sm AhKc', 'p1 sm QdQc', 'd db 6c8dAd', 'd db 7c', 'd db 6s']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #13 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 8
+players = ['MATHEWS', 'ANDRADE', 'GATHY']
+finishing_stacks = [14645000, 10520000, 3725000]
+_time = '0:29:18'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [15720000, 10045000, 3125000]
+actions = ['d dh p1 AcKc', 'd dh p2 7d6h', 'd dh p3 Ah8d', 'p3 cc', 'p1 cbr 800000', 'p2 f', 'p3 cbr 3125000', 'p1 cc', 'p3 sm Ah8d', 'p1 sm AcKc', 'd db 9s4cQh', 'd db Kh', 'd db 8s']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #13 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 9
+players = ['MATHEWS', 'ANDRADE', 'GATHY']
+finishing_stacks = [19245000, 9645000, 0]
+_time = '0:32:32'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [18370000, 10520000]
+actions = ['d dh p1 Ah2c', 'd dh p2 Ks4s', 'p2 cc', 'p1 cc', 'd db 8d8cKc', 'p1 cc', 'p2 cc', 'd db Kh', 'p1 cbr 250000', 'p2 cc', 'd db Js', 'p1 cc', 'p2 cbr 1300000', 'p1 cc', 'p2 sm Ks4s', 'p1 sm']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #13 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 10
+players = ['MATHEWS', 'ANDRADE']
+finishing_stacks = [16420000, 12470000]
+_time = '0:35:48'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 240000]
+blinds_or_straddles = [120000, 240000]
+min_bet = 240000
+starting_stacks = [11945000, 16945000]
+actions = ['d dh p1 6h6d', 'd dh p2 Ad9c', 'p2 cc', 'p1 cc', 'd db 7d8c7h', 'p1 cc', 'p2 cbr 400000', 'p1 cc', 'd db Ah', 'p1 cc', 'p2 cbr 1200000', 'p1 cc', 'd db 3s', 'p1 cc', 'p2 cbr 5000000', 'p1 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #13 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 11
+players = ['ANDRADE', 'MATHEWS']
+finishing_stacks = [9865000, 19025000]
+_time = '0:37:36'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 240000]
+blinds_or_straddles = [120000, 240000]
+min_bet = 240000
+starting_stacks = [3665000, 25225000]
+actions = ['d dh p1 As9d', 'd dh p2 KhTd', 'p2 cbr 3425000', 'p1 cc', 'p2 sm KhTd', 'p1 sm As9d', 'd db 8h5d8s', 'd db 2h', 'd db Ks']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #13 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 12
+players = ['ANDRADE', 'MATHEWS']
+finishing_stacks = [0, 28890000]
+_time = '0:40:40'

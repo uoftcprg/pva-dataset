@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0]
+blinds_or_straddles = [1500000, 3000000, 0]
+min_bet = 3000000
+starting_stacks = [97000000, 290500000, 132500000]
+actions = ['d dh p1 Kh8d', 'd dh p2 Kd8c', 'd dh p3 AcJc', 'p3 cbr 6000000', 'p1 cbr 23000000', 'p2 f', 'p3 cc', 'd db Qd5hTc', 'p1 cc', 'p3 cc', 'd db Ks', 'p1 cbr 17000000', 'p3 cc', 'd db 3s', 'p1 cbr 52000000', 'p3 cbr 92500000', 'p1 cc', 'p3 sm AcJc', 'p1 sm Kh8d']
+event = 'WSOP 2022 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['DUEK', 'JORSTAD', 'ATTENBOROUGH']
+finishing_stacks = [0, 284500000, 235500000]
+_time = '0:04:10'
+_note = '''Attenborough's river raise is shown as RAISE TO 57M with 35.5M behind (0:07:02), Duek's all-in total after his 52M bet left him 5M; a full raise would be to 104M, more than Attenborough's 92.5M, so the minimum legal raise is all-in for 92.5M, and PokerKit returns the uncalled 35.5M after Duek's CALL ALL-IN 5M (0:07:16). Attenborough ends with 235.5M (+103M, 0:07:20).'''

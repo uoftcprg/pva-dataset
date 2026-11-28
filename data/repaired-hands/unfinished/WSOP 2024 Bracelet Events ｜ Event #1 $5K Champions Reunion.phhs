@@ -1,0 +1,53 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [5515000, 3050000, 2630000, 2900000, 3375000, 1755000, 5425000]
+actions = ['d dh p1 Js4d', 'd dh p2 AsKs', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 QdQc', 'd dh p6 9h8h', 'd dh p7 QhJh', 'p3 f', 'p4 f', 'p5 cbr 250000', 'p6 f', 'p7 cc', 'p1 f', 'p2 cbr 2930000', 'p5 cbr 3375000', 'p7 f', 'p5 sm QdQc', 'p2 sm AsKs', 'd db 2cAhKc', 'd db 2h', 'd db 2s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #1 $5K Champions Reunion'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['CONNIFF', 'TASYUREK', 'YIN', 'FLEISCHER', 'DUKIC', 'COLEMAN', 'PASTORE']
+finishing_stacks = [5455000, 6290000, 2630000, 2900000, 445000, 1755000, 5175000]
+_time = '0:58:36'
+_note = '''Added the river 2s, shown on the full-screen board at 1:02:08 and in the box at 1:02:10 (Tasyurek wins +3.24M). Dukic's reply to Tasyurek's all-in is shown as ALL IN 3.375M with POT 6,735,000 (1:00:56), so it is an all-in raise, not a call; after Pastore's fold the 445K is returned (RAISE TO 2.93M, POT 6,290,000 at 1:01:00). Pot set to the largest shown, 6,735,000.'''
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [21275000, 3375000]
+actions = ['d dh p1 Ac7s', 'd dh p2 Kc5s', 'p2 cbr 3375000', 'p1 cc', 'p2 sm Kc5s', 'p1 sm Ac7s', 'd db 4d2c5h', 'd db Qh', 'd db Ts']
+event = 'WSOP 2024 Bracelet Events ｜ Event #1 $5K Champions Reunion'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['TASYUREK', 'CONNIFF']
+finishing_stacks = [17650000, 7000000]
+_time = '3:24:48'
+_note = 'Added the river Ts, shown on the full-screen board at 3:26:56 and in the board box at 3:26:58, where Conniff wins +3.625M to 7M; this matches the 3:27:00 header (Conniff 7,000,000, Tasyurek 17,650,000).'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [19750000, 4900000]
+actions = ['d dh p1 AsTs', 'd dh p2 KsTd', 'p2 cc', 'p1 cbr 4900000', 'p2 cc', 'p1 sm AsTs', 'p2 sm KsTd', 'd db Kh5h3d', 'd db 8c', 'd db 7h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #1 $5K Champions Reunion'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['TASYUREK', 'CONNIFF']
+finishing_stacks = [14600000, 10050000]
+_time = '3:42:48'
+_note = 'Added the river 7h, shown on the full-screen board at 3:44:32 and in the board box at 3:44:34, where Conniff wins +5.15M to 10M; this matches the 3:44:36 header (Conniff 10,050,000, Tasyurek 14,600,000).'

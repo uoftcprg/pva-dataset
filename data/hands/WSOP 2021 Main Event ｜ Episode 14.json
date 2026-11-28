@@ -1,0 +1,598 @@
+[
+ {
+  "time": "0:02:26",
+  "variant": "NT",
+  "players": [
+   "SECILMIS",
+   "HOLMES",
+   "REMITIO",
+   "LOCOCO",
+   "PARK",
+   "ALDEMIR",
+   "OLIVER"
+  ],
+  "starting_stacks": [
+   10300000,
+   58300000,
+   54900000,
+   68900000,
+   41200000,
+   134900000,
+   30800000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 9d3d",
+   "d dh p2 Jd6h",
+   "d dh p5 TsTc",
+   "d dh p6 9c6c",
+   "d dh p7 Ks2d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 2000000",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 cc",
+   "d db 2sQs7s",
+   "p2 cc",
+   "p5 cc",
+   "d db 7h",
+   "p2 cbr 3500000",
+   "p5 cc",
+   "d db Kh",
+   "p2 cbr 27000000",
+   "p5 f"
+  ],
+  "pot": 39500000,
+  "error": null
+ },
+ {
+  "time": "0:05:28",
+  "variant": "NT",
+  "players": [
+   "SECILMIS",
+   "HOLMES",
+   "REMITIO",
+   "LOCOCO",
+   "PARK",
+   "ALDEMIR",
+   "OLIVER"
+  ],
+  "starting_stacks": [
+   8800000,
+   63800000,
+   58400000,
+   67000000,
+   33200000,
+   139800000,
+   28300000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Ah4h",
+   "d dh p2 7h7c",
+   "d dh p4 TsTc",
+   "d dh p5 AdTd",
+   "d dh p6 9h9d",
+   "d dh p7 5c2h",
+   "p3 f",
+   "p4 cbr 2000000",
+   "p5 f",
+   "p6 cbr 5600000",
+   "p7 f",
+   "p1 f",
+   "p2 f",
+   "p4 cc",
+   "d db Jh9cJc",
+   "p4 cc",
+   "p6 cbr 3900000",
+   "p4 cc",
+   "d db 8h",
+   "p4 cc",
+   "p6 cbr 11400000",
+   "p4 cc",
+   "d db 3d",
+   "p4 cc",
+   "p6 cbr 46100000",
+   "p4 cc"
+  ],
+  "pot": 136500000,
+  "error": null
+ },
+ {
+  "time": "0:13:18",
+  "variant": "NT",
+  "players": [
+   "PARK",
+   "ALDEMIR",
+   "OLIVER",
+   "SECILMIS",
+   "HOLMES",
+   "REMITIO"
+  ],
+  "starting_stacks": [
+   27800000,
+   237100000,
+   33500000,
+   5300000,
+   51900000,
+   43700000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 KcTs",
+   "d dh p2 4s4d",
+   "d dh p3 KsQh",
+   "d dh p4 AdQc",
+   "d dh p5 5d3d",
+   "d dh p6 As5c",
+   "p3 f",
+   "p4 cbr 5300000",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 cc",
+   "d db Ac8sKd",
+   "d db Jh",
+   "d db 3c"
+  ],
+  "pot": 12400000,
+  "error": null
+ },
+ {
+  "time": "0:15:48",
+  "variant": "NT",
+  "players": [
+   "PARK",
+   "ALDEMIR",
+   "OLIVER",
+   "SECILMIS",
+   "HOLMES",
+   "REMITIO"
+  ],
+  "starting_stacks": [
+   20600000,
+   231800000,
+   35900000,
+   17200000,
+   53100000,
+   40700000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 7s7c",
+   "d dh p2 AcQd",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cc",
+   "p2 cbr 3800000",
+   "p1 cbr 20600000",
+   "p2 cc",
+   "d db 2dKd8h",
+   "d db Qh",
+   "d db 9d"
+  ],
+  "pot": 42400000,
+  "error": null
+ },
+ {
+  "time": "0:20:14",
+  "variant": "NT",
+  "players": [
+   "ALDEMIR",
+   "OLIVER",
+   "SECILMIS",
+   "HOLMES",
+   "REMITIO"
+  ],
+  "starting_stacks": [
+   252400000,
+   35900000,
+   17200000,
+   53100000,
+   40700000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p2 Ad7c",
+   "d dh p5 Ah9h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 2400000",
+   "p1 f",
+   "p2 cc",
+   "d db 6d2d3c",
+   "p2 cc",
+   "p5 cc",
+   "d db 7h",
+   "p2 cbr 1200000",
+   "p5 cc",
+   "d db 6h",
+   "p2 cbr 2000000",
+   "p5 cc"
+  ],
+  "pot": 13000000,
+  "error": null
+ },
+ {
+  "time": "0:23:12",
+  "variant": "NT",
+  "players": [
+   "HOLMES",
+   "REMITIO",
+   "ALDEMIR",
+   "OLIVER",
+   "SECILMIS"
+  ],
+  "starting_stacks": [
+   56100000,
+   35100000,
+   253600000,
+   41500000,
+   13000000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 AhJs",
+   "d dh p2 7h3d",
+   "d dh p3 Ks4s",
+   "d dh p4 Tc5s",
+   "d dh p5 Td2c",
+   "p3 cbr 2400000",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 f",
+   "d db 8sQdAs",
+   "p1 cc",
+   "p3 cbr 2900000",
+   "p1 cbr 8000000",
+   "p3 cc",
+   "d db Jd",
+   "p1 cbr 13000000",
+   "p3 cc",
+   "d db Ad",
+   "p1 cbr 32700000",
+   "p3 f"
+  ],
+  "pot": 81900000,
+  "error": null
+ },
+ {
+  "time": "0:27:06",
+  "variant": "NT",
+  "players": [
+   "ALDEMIR",
+   "OLIVER",
+   "SECILMIS",
+   "HOLMES",
+   "REMITIO"
+  ],
+  "starting_stacks": [
+   227800000,
+   41500000,
+   16000000,
+   81900000,
+   32100000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 Tc9s",
+   "d dh p2 Td8s",
+   "d dh p3 AdAc",
+   "d dh p4 5h5c",
+   "d dh p5 8h6s",
+   "p3 cbr 16000000",
+   "p4 cc",
+   "p5 f",
+   "p1 f",
+   "p2 f",
+   "d db 3dTs7d",
+   "d db Ah",
+   "d db 3s"
+  ],
+  "pot": 35000000,
+  "error": null
+ },
+ {
+  "time": "0:29:24",
+  "variant": "NT",
+  "players": [
+   "REMITIO",
+   "ALDEMIR",
+   "OLIVER",
+   "SECILMIS",
+   "HOLMES"
+  ],
+  "starting_stacks": [
+   16100000,
+   236300000,
+   35500000,
+   40800000,
+   70600000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 Td9d",
+   "d dh p2 3d2h",
+   "d dh p4 KsKc",
+   "d dh p5 Js3c",
+   "p3 f",
+   "p4 cbr 2400000",
+   "p5 f",
+   "p1 cbr 16100000",
+   "p2 f",
+   "p4 cc",
+   "d db TsTc7s",
+   "d db Jd",
+   "d db Ad"
+  ],
+  "pot": 34600000,
+  "error": null
+ },
+ {
+  "time": "0:33:06",
+  "variant": "NT",
+  "players": [
+   "ALDEMIR",
+   "OLIVER",
+   "SECILMIS",
+   "HOLMES",
+   "REMITIO"
+  ],
+  "starting_stacks": [
+   257300000,
+   29500000,
+   17500000,
+   67600000,
+   27400000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 9s9h",
+   "d dh p2 8d4h",
+   "d dh p3 Kh5h",
+   "d dh p4 4c2h",
+   "d dh p5 Qc2s",
+   "p3 cbr 17500000",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 f",
+   "d db JhAhAd",
+   "d db As",
+   "d db 8c"
+  ],
+  "pot": 37400000,
+  "error": null
+ },
+ {
+  "time": "0:36:32",
+  "variant": "NT",
+  "players": [
+   "REMITIO",
+   "ALDEMIR",
+   "OLIVER",
+   "HOLMES"
+  ],
+  "starting_stacks": [
+   27200000,
+   294200000,
+   20500000,
+   57400000
+  ],
+  "antes": [
+   0,
+   1600000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   800000,
+   1600000,
+   0,
+   0
+  ],
+  "min_bet": 1600000,
+  "actions": [
+   "d dh p1 AhJs",
+   "d dh p2 QsQh",
+   "d dh p3 Jd9d",
+   "d dh p4 6d4c",
+   "p3 cbr 20500000",
+   "p4 f",
+   "p1 cbr 27200000",
+   "p2 cc",
+   "d db 9hTd8s",
+   "d db 3d",
+   "d db 7d"
+  ],
+  "pot": 63100000,
+  "error": "ValueError('the pot is 76500000, but 63100000 is shown')"
+ },
+ {
+  "time": "0:40:18",
+  "variant": "NT",
+  "players": [
+   "ALDEMIR",
+   "OLIVER",
+   "HOLMES",
+   "REMITIO"
+  ],
+  "starting_stacks": [
+   265400000,
+   63100000,
+   57400000,
+   13400000
+  ],
+  "antes": [
+   0,
+   1600000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   800000,
+   1600000,
+   0,
+   0
+  ],
+  "min_bet": 1600000,
+  "actions": [
+   "d dh p1 Kc5d",
+   "d dh p2 Ac2s",
+   "d dh p3 7c5c",
+   "d dh p4 Jh7h",
+   "p3 f",
+   "p4 cbr 13400000",
+   "p1 f",
+   "p2 cc",
+   "d db TcAs7d",
+   "d db 4s",
+   "d db 2c"
+  ],
+  "pot": 29200000,
+  "error": null
+ }
+]

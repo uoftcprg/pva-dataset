@@ -1,0 +1,18 @@
+[1]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [85000, 2489000, 1196000, 924000, 592000]
+actions = ['d dh p1 QsJs4s', 'd dh p2 6s6h6d', 'd dh p3 AhQc8c', 'd dh p4 ??????', 'd dh p5 Tc7dTh', 'p1 pb', 'p2 cc', 'p3 cc', 'p4 f', 'p5 cbr 30000', 'p1 cbr 60000', 'p2 cc', 'p3 f', 'p5 cc', 'd dh p1 Qd', 'd dh p2 3c', 'd dh p5 4c', 'p1 cbr 18000', 'p2 cc', 'p5 cc', 'd dh p1 Jc', 'd dh p2 5c', 'd dh p5 2d', 'p2 cbr 60000', 'p5 f', 'p2 sm 6s6h6d3c5c', 'p1 sm QsJs4sQdJc', 'd dh p1 9c', 'd dh p2 9s', 'd dh p1 Td', 'd dh p2 4d', 'p1 sm QsJs4sQdJc9cTd', 'p2 sm 6s6h6d3c5c9s4d']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #41 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['SINGER', 'NEGREANU', 'BAKER', 'HENNIGAN', 'SEMIN']
+finishing_stacks = [0, 2683000, 1179000, 917000, 507000]
+_time = '0:39:30'
+_note = '''On fifth street Negreanu acts first (highlighted at 0:41:42-0:41:48, since the high board, Singer, is all-in) and bets 60K, and Semin folds; removed Semin's invented check before the bet, which had pushed the bet into sixth street. Negreanu's seventh-street card is 4d, not 4h (zoomed at 0:42:47). Finishing stacks match the 0:42:54 table (Negreanu 2,683,000, Baker 1,179,000, Hennigan 917,000, Semin 507,000).'''

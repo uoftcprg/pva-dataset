@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [3885000, 6005000, 4240000, 11750000, 3165000]
+actions = ['d dh p1 Td9s', 'd dh p2 8d7d', 'd dh p3 9h9c', 'd dh p4 Jc4c', 'd dh p5 Th7s', 'p3 cbr 600000', 'p4 f', 'p5 f', 'p1 f', 'p2 cc', 'd db 5d4d5h', 'p2 cbr 350000', 'p3 cbr 850000', 'p2 cbr 1350000', 'p3 cbr 3640000', 'p2 cc', 'p3 sm 9h9c', 'p2 sm 8d7d', 'd db Qc', 'd db 6d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['NAKANISHI', 'ROCCO', 'BOIKA', 'WEIS', 'FUNARO']
+finishing_stacks = [3735000, 10395000, 0, 11750000, 3165000]
+_time = '0:59:00'
+_note = 'Added the missing river 6d, shown on the board 5d 4d 5h Qc 6d at 1:04:40 (Rocco +4.39M to 10M, Boika ELIMINATED) and on the full-screen board graphic at 1:04:42.'

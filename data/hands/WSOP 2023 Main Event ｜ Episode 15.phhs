@@ -1,0 +1,233 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0]
+blinds_or_straddles = [1000000, 2000000, 0]
+min_bet = 2000000
+starting_stacks = [173000000, 199000000, 230500000]
+actions = ['d dh p1 Qd6c', 'd dh p2 Ad7d', 'd dh p3 Jh2h', 'p3 f', 'p1 cc', 'p2 cbr 7000000', 'p1 cbr 23000000', 'p2 cc', 'd db 4h5sKd', 'p1 cc', 'p2 cbr 12000000', 'p1 f']
+event = 'WSOP 2023 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 1
+players = ['WALTON', 'WEINMAN', 'JONES']
+finishing_stacks = [150000000, 222000000, 230500000]
+_time = '0:02:32'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0]
+blinds_or_straddles = [1000000, 2000000, 0]
+min_bet = 2000000
+starting_stacks = [121000000, 221000000, 260500000]
+actions = ['d dh p1 AsKc', 'd dh p2 7d3h', 'd dh p3 AcQs', 'p3 cbr 6500000', 'p1 cbr 22500000', 'p2 f', 'p3 cc', 'd db 5dJd7h', 'p1 cbr 8500000', 'p3 cbr 22000000', 'p1 cbr 98500000', 'p3 f']
+event = 'WSOP 2023 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 2
+players = ['WALTON', 'WEINMAN', 'JONES']
+finishing_stacks = [169500000, 217000000, 216000000]
+_time = '0:05:38'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0]
+blinds_or_straddles = [1000000, 2000000, 0]
+min_bet = 2000000
+starting_stacks = [217000000, 216000000, 169500000]
+actions = ['d dh p1 AsJd', 'd dh p2 9d7c', 'd dh p3 ????', 'p3 f', 'p1 cc', 'p2 cc', 'd db TcQs2d', 'p1 cc', 'p2 cc', 'd db Ks', 'p1 cc', 'p2 cc', 'd db 7h', 'p1 cbr 2000000', 'p2 cc', 'p1 sm AsJd', 'p2 sm']
+event = 'WSOP 2023 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 3
+players = ['WEINMAN', 'JONES', 'WALTON']
+finishing_stacks = [223000000, 210000000, 169500000]
+_time = '0:09:44'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0]
+blinds_or_straddles = [1000000, 2000000, 0]
+min_bet = 2000000
+starting_stacks = [225000000, 208000000, 169500000]
+actions = ['d dh p1 Tc2d', 'd dh p2 Ks8h', 'd dh p3 Qh9c', 'p3 cbr 5000000', 'p1 f', 'p2 cc', 'd db 5d2cQs', 'p2 cc', 'p3 cbr 2500000', 'p2 cc', 'd db 5s', 'p2 cc', 'p3 cc', 'd db Kd', 'p2 cc', 'p3 cc', 'p2 sm Ks8h', 'p3 sm']
+event = 'WSOP 2023 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 4
+players = ['WEINMAN', 'JONES', 'WALTON']
+finishing_stacks = [224000000, 216500000, 162000000]
+_time = '0:11:28'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0]
+blinds_or_straddles = [1000000, 2000000, 0]
+min_bet = 2000000
+starting_stacks = [226000000, 208500000, 168000000]
+actions = ['d dh p1 KdTc', 'd dh p2 Qd8s', 'd dh p3 6s5d', 'p3 cbr 5000000', 'p1 cc', 'p2 cc', 'd db 4h5s7d', 'p1 cc', 'p2 cc', 'p3 cbr 5500000', 'p1 f', 'p2 cc', 'd db 7c', 'p2 cc', 'p3 cc', 'd db 9d', 'p2 cc', 'p3 cbr 10000000', 'p2 f']
+event = 'WSOP 2023 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 5
+players = ['WEINMAN', 'JONES', 'WALTON']
+finishing_stacks = [221000000, 196000000, 185500000]
+_time = '0:13:56'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0]
+blinds_or_straddles = [1000000, 2000000, 0]
+min_bet = 2000000
+starting_stacks = [196000000, 185500000, 221000000]
+actions = ['d dh p1 Kc7h', 'd dh p2 7d3h', 'd dh p3 6c3d', 'p3 f', 'p1 cc', 'p2 cc', 'd db Qc8c3c', 'p1 cc', 'p2 cbr 2500000', 'p1 cc', 'd db Qh', 'p1 cc', 'p2 cbr 5500000', 'p1 cc', 'd db 8d', 'p1 cc', 'p2 cbr 8000000', 'p1 cc', 'p2 sm 7d3h', 'p1 sm Kc7h']
+event = 'WSOP 2023 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 6
+players = ['JONES', 'WALTON', 'WEINMAN']
+finishing_stacks = [216000000, 165500000, 221000000]
+_time = '0:15:52'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0]
+blinds_or_straddles = [1000000, 2000000, 0]
+min_bet = 2000000
+starting_stacks = [212000000, 168500000, 222000000]
+actions = ['d dh p1 KdJh', 'd dh p2 AhKh', 'd dh p3 ????', 'p3 f', 'p1 cbr 7500000', 'p2 cbr 23500000', 'p1 cc', 'd db 4c2c9c', 'p1 cc', 'p2 cc', 'd db Ac', 'p1 cbr 11000000', 'p2 cc', 'd db 9h', 'p1 cc', 'p2 cc', 'p1 sm KdJh', 'p2 sm AhKh']
+event = 'WSOP 2023 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 7
+players = ['JONES', 'WALTON', 'WEINMAN']
+finishing_stacks = [177500000, 203000000, 222000000]
+_time = '0:19:20'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1000000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [209500000, 227500000, 165500000]
+actions = ['d dh p1 8s8c', 'd dh p2 AhAd', 'd dh p3 Qd6d', 'p3 cbr 6000000', 'p1 cc', 'p2 cbr 27000000', 'p3 f', 'p1 cbr 209500000', 'p2 cc', 'p1 sm 8s8c', 'p2 sm AhAd', 'd db 7c3c5h', 'd db 9s', 'd db Kc']
+event = 'WSOP 2023 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 8
+players = ['WALTON', 'WEINMAN', 'JONES']
+finishing_stacks = [0, 443000000, 159500000]
+_time = '0:21:52'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000]
+blinds_or_straddles = [1000000, 2500000]
+min_bet = 2500000
+starting_stacks = [165500000, 437000000]
+actions = ['d dh p1 4s4d', 'd dh p2 AsJd', 'p2 cbr 6000000', 'p1 cc', 'd db 8sKh3c', 'p1 cc', 'p2 cbr 4500000', 'p1 cc', 'd db 9c', 'p1 cc', 'p2 cc', 'd db 8c', 'p1 cc', 'p2 cc', 'p1 sm 4s4d', 'p2 sm']
+event = 'WSOP 2023 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 9
+players = ['JONES', 'WEINMAN']
+finishing_stacks = [176000000, 426500000]
+_time = '0:25:40'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000]
+blinds_or_straddles = [1000000, 2500000]
+min_bet = 2500000
+starting_stacks = [426500000, 176000000]
+actions = ['d dh p1 Jd2d', 'd dh p2 KdQh', 'p2 cbr 7000000', 'p1 cc', 'd db Qc3dQd', 'p1 cc', 'p2 cbr 5500000', 'p1 cc', 'd db 8c', 'p1 cc', 'p2 cbr 16000000', 'p1 cc', 'd db 5s', 'p1 cc', 'p2 cbr 42000000', 'p1 f']
+event = 'WSOP 2023 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 10
+players = ['WEINMAN', 'JONES']
+finishing_stacks = [395500000, 207000000]
+_time = '0:28:10'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000]
+blinds_or_straddles = [1000000, 2500000]
+min_bet = 2500000
+starting_stacks = [404000000, 198500000]
+actions = ['d dh p1 Kd7c', 'd dh p2 Ks9h', 'p2 cc', 'p1 cc', 'd db 3cJh7s', 'p1 cc', 'p2 cc', 'd db 5d', 'p1 cbr 2500000', 'p2 cc', 'd db Td', 'p1 cbr 7500000', 'p2 cc', 'p1 sm Kd7c', 'p2 sm']
+event = 'WSOP 2023 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 11
+players = ['WEINMAN', 'JONES']
+finishing_stacks = [416500000, 186000000]
+_time = '0:31:32'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000]
+blinds_or_straddles = [1000000, 2500000]
+min_bet = 2500000
+starting_stacks = [449500000, 153000000]
+actions = ['d dh p1 9c5c', 'd dh p2 QdTc', 'p2 cc', 'p1 cbr 10000000', 'p2 cc', 'd db Jc8sAh', 'p1 cbr 16000000', 'p2 cc', 'd db Js', 'p1 cc', 'p2 cbr 33000000', 'p1 f']
+event = 'WSOP 2023 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 12
+players = ['WEINMAN', 'JONES']
+finishing_stacks = [421000000, 181500000]
+_time = '0:33:38'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000]
+blinds_or_straddles = [1000000, 2500000]
+min_bet = 2500000
+starting_stacks = [431500000, 171000000]
+actions = ['d dh p1 KcJd', 'd dh p2 Jc8d', 'p2 cbr 7000000', 'p1 cc', 'd db Js5s2d', 'p1 cc', 'p2 cbr 6000000', 'p1 cbr 18500000', 'p2 cc', 'd db 4c', 'p1 cbr 38000000', 'p2 cbr 145500000', 'p1 cc', 'p2 sm Jc8d', 'p1 sm KcJd', 'd db Ah']
+event = 'WSOP 2023 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 13
+players = ['WEINMAN', 'JONES']
+finishing_stacks = [602500000, 0]
+_time = '0:36:56'

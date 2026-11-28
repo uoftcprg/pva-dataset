@@ -1,0 +1,17 @@
+[1]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [9375000, 3205000, 8755000]
+actions = ['d dh p1 Jh9h8d6c2s', 'd dh p2 ??????????', 'd dh p3 KdQdTh7d4h', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['EDENGREN', 'SEIDENSTICKER', 'JUVANCIC']
+finishing_stacks = [9295000, 3285000, 8755000]
+_time = '4:03:40'
+_note = 'Checked against the frames; no changes. Big O walk; stacks from the TABLE at 4:03:40, Juvancic KdQdTh7d4h folds at 4:03:46, Edengren Jh9h8d6c2s folds at 4:04:10, and Seidensticker wins 80K at 4:04:12. The finishing stacks match the TABLE at 4:04:18.'

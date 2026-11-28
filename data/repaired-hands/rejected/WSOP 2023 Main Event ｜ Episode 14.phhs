@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [138800000, 130600000, 175400000, 112600000, 22700000, 22400000]
+actions = ['d dh p1 Td6h', 'd dh p2 7s7h', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 5d5c', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 18400000', 'p1 f', 'p2 cbr 35200000', 'p6 cc', 'p2 sm 7s7h', 'p6 sm 5d5c', 'd db Js9c2h', 'd db As', 'd db 4d']
+event = 'WSOP 2023 Main Event ｜ Episode 14'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['WEINMAN', 'JACHTMANN', 'JONES', 'WALTON', 'PRYDRYK', 'HUTCHISON']
+finishing_stacks = [138000000, 153800000, 175400000, 112600000, 22700000, 0]
+_time = '0:12:26'
+_note = '''Jachtmann's 3-bet is shown as 3-BET TO 22.4M (0:12:44), Hutchison's all-in total, since Hutchison had only 4M left after raising to 18.4M; written as the minimum legal re-raise to 35.2M (the uncalled part is returned). Hutchison CALL ALL-IN 4M, pot 47.2M, and Jachtmann wins +23.2M to 153M on Js9c2h As 4d (0:13:46).'''

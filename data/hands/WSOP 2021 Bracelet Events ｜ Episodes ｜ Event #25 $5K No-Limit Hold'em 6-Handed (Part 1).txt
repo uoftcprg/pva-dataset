@@ -1,0 +1,333 @@
+[0:00:00] -
+[0:02:36] TABLE: HEADER: BLINDS 40,000/80,000 | BB ANTE 80,000 ; BALL 7,820,000 SB ; HALL 2,245,000 BB ; JAFFE 6,170,000 ; WENG 3,980,000 ; TSAI 8,040,000 ; RACENER 1,950,000 D || 
+[0:02:42] JAFFE | 5c 3h || POT: 200,000
+[0:02:44] JAFFE | 5c 3h | | 6.2M || POT: 200,000
+[0:02:50] WENG | Ac Kc || POT: 200,000
+[0:02:52] WENG | Ac Kc | | 4M || POT: 200,000
+[0:03:08] RACENER | Ad Ts ; TSAI | Jh 2h | FOLD ; WENG | Ac Kc | RAISE TO 160K | 3.8M || POT: 360,000
+[0:03:10] RACENER | Ad Ts ; TSAI | Jh 2h | FOLD | 8M ; WENG | Ac Kc | RAISE TO 160K | 3.8M || POT: 360,000
+[0:03:12] RACENER | Ad Ts |  | 2M ; WENG | Ac Ks | RAISE TO 160K | 3.8M || POT: 360,000
+[0:03:14] RACENER | Ad Ts | | 2M ; WENG | Ac Kc | RAISE TO 160K | 3.8M || POT: 360,000
+[0:03:22] RACENER | Ad Ts |  | 2M ; WENG | Ac Kc | RAISE TO 160K | 3.8M || POT: 360,000
+[0:03:24] RACENER | Ad Ts |  | 2M ; WENG | Ac Ks | RAISE TO 160K | 3.8M || POT: 360,000
+[0:03:26] RACENER | Ad Ts | | 2M ; WENG | Ac Ks | RAISE TO 160K | 3.8M || POT: 360,000
+[0:03:28] RACENER | Ad Ts | | 2M ; WENG | Ac Kc | RAISE TO 160K | 3.8M || POT: 360,000
+[0:03:34] RACENER | Ad Ts |  | 2M ; WENG | Ac Kc | RAISE TO 160K | 3.8M || POT: 360,000
+[0:03:36] RACENER | Ad Ts | CALL 160K ; WENG | Ac Ks | RAISE TO 160K | 3.8M || POT: 520,000
+[0:03:38] HALL | Td ; BALL | Jc 7s | FOLD ; RACENER | Ad Ts | CALL 160K | 1.8M ; WENG | Ac Kc | RAISE TO 160K | 3.8M || POT: 520,000
+[0:03:40] HALL | Td 9h ; RACENER | Ad Ts | CALL 160K | 1.8M ; WENG | Ac Kc | RAISE TO 160K | 3.8M || POT: 520,000
+[0:03:42] HALL | Td 9h | | 2.1M ; RACENER | Ad Ts | CALL 160K | 1.8M ; WENG | Ac Kc | RAISE TO 160K | 3.8M || POT: 520,000
+[0:03:52] HALL | Td 9h | CALL 80,000 | 2M ; WENG | Ac Kc | | 3.8M ; RACENER | Ad Ts | CALL 160K | 1.8M || POT: 600,000
+[0:03:54] HALL | Td 9h || 2M ; WENG | Ac Kc || 3.8M ; RACENER | Ad Ts || 1.8M || POT: 600,000
+[0:03:56] HALL | Td 9h | | 2M ; WENG | Ac Kc | | 3.8M ; RACENER | Ad Ts | | 1.8M || POT: 600,000
+[0:04:02] HALL | Td 9h | | 2M ; WENG | Ac Kc | | 3.8M ; RACENER | Ad Ts | | 1.8M || BOARD: 7d 2s 7h ; POT: 600,000
+[0:04:08] HALL | Td 9h | BB | 2M ; WENG | Ac Kc | | 3.8M ; RACENER | Ad Ts | | 1.8M || BOARD: 7d 2s 7h ; POT: 600,000
+[0:04:10] HALL | Td 9h | CHECK | 2M ; WENG | Ac Kc | | 3.8M ; RACENER | Ad Ts | | 1.8M || BOARD: 7d 2s 7h ; POT: 600,000
+[0:04:12] HALL | Td 9h | CHECK | 2M ; WENG | As Ks | | 3.8M ; RACENER | Ad Ts | | 1.8M || BOARD: 7d 2s 7h ; POT: 600,000
+[0:04:16] HALL | Td 9h | CHECK | 2M ; WENG | Ac Kc | | 3.8M ; RACENER | Ad Ts | | 1.8M || BOARD: 7d 2s 7h ; POT: 600,000
+[0:04:28] HALL | Td 9h | CHECK | 2M ; WENG | Ac Kc | BET 225K | 3.6M ; RACENER | Ad Ts | | 1.8M || BOARD: 7d 2s 7h ; POT: 825,000
+[0:04:42] HALL | Td 9h | CHECK | 2M ; WENG | Ac Kc | BET 225K | 3.6M ; RACENER | Ad Ts | FOLD | 1.8M || BOARD: 7d 2s 7h ; POT: 825,000
+[0:04:44] HALL | Td 9h | FOLD | 2M ; WENG | Ac Kc | +440K | 4.4M || BOARD: 7d 2s 7h ; POT: 825,000
+[0:04:46] HALL | Td 9h | | 2M ; WENG | Ac Kc | ✓ | 4.4M +440K || BOARD: 7d 2s 7h ; POT: 825,000
+[0:04:48] -
+[0:04:54] TABLE: HEADER: BLINDS 40,000/80,000 | BB ANTE 80,000 ; BALL 7,780,000 D ; HALL 2,005,000 SB ; JAFFE 6,170,000 BB ; WENG 4,420,000 ; TSAI 8,040,000 ; RACENER 1,790,000 ||  GG POKER
+[0:05:14] WENG | Qs 5h | | 4.4M || POT: 200,000
+[0:05:16] TSAI | 7d 4s || POT: 200,000
+[0:05:18] RACENER | 5c 3h || POT: 200,000
+[0:05:20] BALL | 4h 2h ; RACENER | 5c 3h | FOLD | 1.8M || POT: 200,000
+[0:05:22] BALL | 4h 2h | BALL || POT: 200,000
+[0:05:24] BALL | 4h 2h |  | 7.8M || POT: 200,000
+[0:05:26] HALL | Tc 6c | SB || POT: 200,000
+[0:05:28] HALL | Tc 6c | SB | 2M || POT: 200,000
+[0:05:54] JAFFE | Jc 9c ; HALL | Tc 6c | CALL 40,000 | 1.9M || POT: 240,000
+[0:05:56] JAFFE | Jc 9c | | 6M ; HALL | Tc 6c | CALL 40,000 | 1.9M || POT: 240,000
+[0:06:14] JAFFE | Jc 9c | RAISE TO 2.01M | 4.1M ; HALL | Tc 6c | CALL 40,000 | 1.9M || POT: 2,165,000
+[0:06:16] JAFFE | Jc 9c | +80,000 | 6.3M ; HALL | Tc 6c | FOLD | 1.9M || POT: 2,165,000
+[0:06:18] JAFFE | Jc 9c | +80,000 | 6.3M ; HALL | Tc 6c | | 1.9M || POT: 2,165,000
+[0:06:20] -
+[0:06:24] TABLE: HEADER: BLINDS 40,000/80,000 | BB ANTE 80,000 ; BALL 7,780,000 D ; HALL 1,925,000 ; JAFFE 6,250,000 SB ; WENG 4,420,000 BB ; TSAI 8,040,000 ; RACENER 1,790,000 || 
+[0:06:42]  || POT: $115,694
+[0:06:56]  || POT: $115,694 ; POT: $199,227
+[0:06:58] -
+[0:07:06] HALL | Kc 9h | ?? | 1.9M || POT: 200,000
+[0:07:08] HALL | Kc 9h | | 1.9M || POT: 200,000
+[0:07:16] JAFFE | Ac 7c ; HALL | Kc 9h | RAISE TO 180K | 1.7M || POT: 380,000
+[0:07:20] JAFFE | Ac 7c |  | 6.2M ; HALL | Kc 9h | RAISE TO 180K | 1.7M || POT: 380,000
+[0:07:24] JAFFE | Ac 7c | | 6.2M ; HALL | Kc 9h | RAISE TO 180K | 1.7M || POT: 380,000
+[0:07:34] JAFFE | Ac 7c |  | 6.2M ; HALL | Kc 9h | RAISE TO 180K | 1.7M || POT: 380,000
+[0:07:40] JAFFE | Ac 7c | | 6.2M ; HALL | Kc 9h | RAISE TO 180K | 1.7M || POT: 380,000
+[0:07:52] JAFFE | Ac 7c |  | 6.2M ; HALL | Kc 9h | RAISE TO 180K | 1.7M || POT: 380,000
+[0:08:02] JAFFE | Ac 7c | | 6.2M ; HALL | Kc 9h | RAISE TO 180K | 1.7M || POT: 380,000
+[0:08:06] JAFFE | Ac 7c |  | 6.2M ; HALL | Kc 9h | RAISE TO 180K | 1.7M || POT: 380,000
+[0:08:10] JAFFE | Ac 7c | | 6.2M ; HALL | Kc 9h | RAISE TO 180K | 1.7M || POT: 380,000
+[0:08:12] WENG | Jh 4c ; JAFFE | Ac 7c | 3-BET TO 4.34M | 1.9M ; HALL | Kc 9h | RAISE TO 180K | 1.7M || POT: 4,680,000
+[0:08:14] JAFFE | Ac 7c | 3-BET TO 1.93M | 4.3M ; HALL | Kc 9h | RAISE TO 180K | 1.7M || POT: 2,265,000
+[0:08:16] JAFFE | Ac 7c | ✓ | +340K ; HALL | Kc 9h | FOLD | 1.7M || POT: 2,265,000
+[0:08:18] JAFFE | Ac 7c | +340K | 6.6M ; HALL | Kc 9h | | 1.7M || POT: 2,265,000
+[0:08:20] JAFFE | Ac 7c | SB | 6.6M ; HALL | Kc 9h | D | 1.7M || POT: 2,265,000
+[0:08:22] -
+[0:09:34] HALL | Ks Kc |  | 1.8M ; RACENER | Ad Qh | RAISE TO 180K | 1.6M || POT: 380,000
+[0:09:36] TABLE: HEADER: BLINDS 40,000 / 80,000 | BB ANTE 80,000 ; BALL 7,620,000 SB ; HALL 1,945,000 BB ; JAFFE 6,650,000 ; WENG 4,220,000 ; TSAI 8,040,000 ; RACENER 1,730,000 D ||  WSOP EVENT #25 - $5K 6-MAX NLH
+[0:09:36] HALL | Ks Kc | | 1.8M ; RACENER | Ad Qh | RAISE TO 180K | 1.6M || POT: 380,000
+[0:09:52] HALL | Ks Kc | 3-BET TO 525K | 1.3M ; RACENER | Ad Qh | RAISE TO 180K | 1.6M || POT: 825,000
+[0:10:30] HALL | Ks Kc | 3-BET TO 525K | 1.3M ; RACENER | Ad Qh | RAISE ALL-IN 1.73M || POT: 2,375,000
+[0:10:32] HALL | Ks Kc | CALL 1.21M | 135K ; RACENER | Ad Qh | RAISE ALL-IN 1.73M || POT: 3,580,000
+[0:10:34] HALL | Ks Kc | | 135K ; RACENER | Ad Qh | ALL-IN | - || POT: 3,580,000
+[0:10:36] HALL | Ks Kc | - | 135K ; RACENER | Ad Qh | ALL-IN | - || POT: 3,580,000
+[0:11:36] -
+[0:11:40] HALL | Ks Kc | - | 135K ; RACENER | Ad Qh | ALL-IN | - || POT: 3,580,000
+[0:11:42] HALL | Ks Kc | | 135K ; RACENER | Ad Qh | ALL-IN | - || BOARD: Ah 9d Kh ; POT: 3,580,000
+[0:11:46] HALL | Ks Kc | - | 135K ; RACENER | Ad Qh | ALL-IN | - || BOARD: Ah 9d Kh ; POT: 3,580,000
+[0:11:48] HALL | Ks Kc | | 135K ; RACENER | Ad Qh | ALL-IN || BOARD: Ah 9d Kh ; POT: 3,580,000
+[0:11:50] HALL | Ks Kc | | 135K ; RACENER | Ad Qh | ALL-IN | - || BOARD: Ah 9d Kh ; POT: 3,580,000
+[0:11:52] HALL | Ks Kc | - | 135K ; RACENER | Ad Qh | ALL-IN | - || BOARD: Ah 9d Kh ; POT: 3,580,000
+[0:11:54] -
+[0:11:58] HALL | Ks Kc | | 135K ; RACENER | Ad Qh | ALL-IN || BOARD: Ah 9d Kh 8h ; POT: 3,580,000
+[0:12:00] HALL | Ks Kc | - | 135K ; RACENER | Ad Qh | ALL-IN | - || BOARD: Ah 9d Kh 8h ; POT: 3,580,000
+[0:12:16] -
+[0:12:18] HALL | Ks Kc | - | 135K ; RACENER | Ad Qh | ALL-IN | - || BOARD: Ah 9d Kh 8h As ; POT: 3,580,000
+[0:12:20] HALL | Ks Kc | +1.77M | 3.7M ; RACENER | Ad Qh | ALL-IN | - || BOARD: Ah 9d Kh 8h As ; POT: 3,580,000
+[0:12:22] HALL | Ks Kc | ✓ | 3.7M ; RACENER | Ad Qh | ALL-IN | - || BOARD: Ah 9d Kh 8h As ; POT: 3,580,000
+[0:12:28] HALL | Ks Kc | ✓ | 3.7M ; RACENER | Ad Qh | AL | - || BOARD: Ah 9d Kh 8h Ac ; POT: 3,580,000
+[0:12:30] TABLE: HEADER: BLINDS 40,000/80,000 | BB ANTE 80,000 ; BALL 7,620,000 SB ; HALL 1,945,000 BB ; JAFFE 6,650,000 ; WENG 4,220,000 ; TSAI 8,040,000 || 
+[0:12:30] -
+[0:12:36] TABLE: HEADER: BLINDS 40,000/80,000 | BB ANTE 80,000 ; BALL 7,580,000 D ; HALL 3,715,000 SB ; JAFFE 6,650,000 BB ; WENG 4,220,000 ; TSAI 8,040,000 || 
+[0:13:36] TABLE: HEADER: BLINDS 50K / 100K | BB ANTE 100K ; BALL 8,250,000 D ; HALL 4,225,000 ; JAFFE 5,750,000 SB ; WENG 4,620,000 BB ; TSAI 7,360,000 ||  WSOP EVENT #25 - $5K 6-MAX NLH
+[0:13:36] WENG | Jh 8s || 4.3M ; HALL | Jd 9s || 4M || POT: 600,000
+[0:13:44] WENG | Jh 8s | | 4.3M ; HALL | Jd 9s | | 4M || BOARD: 6h 6d Jc ; POT: 600,000
+[0:13:46] WENG | Jh 8s | CHECK | 4.3M ; HALL | Jd 9s | | 4M || BOARD: 6h 6d Jc ; POT: 600,000
+[0:13:54] -
+[0:13:58] WENG | Jh 8s || 4.3M ; HALL | Jd 9s || 4M || BOARD: 6h 6d Jc 8d ; POT: 600,000
+[0:14:08] WENG | Jh 8s | BB | 4.3M ; HALL | Jd 9s | D | 4M || BOARD: 6h 6d Jc 8d ; POT: 600,000
+[0:14:12] WENG | Jh 8s || 4.3M ; HALL | Jd 9s || 4M || BOARD: 6h 6d Jc 8d ; POT: 600,000
+[0:14:36] WENG | Jh 8s | BET 285K | 4M ; HALL | Jd 9s | | 4M || BOARD: 6h 6d Jc 8d ; POT: 885,000
+[0:14:52] WENG | Jh 8s | BET 285K | 4M ; HALL | Jd 9s | CALL 285K | 3.7M || BOARD: 6h 6d Jc 8d ; POT: 1,170,000
+[0:14:54] WENG | Jh 8s || 4M ; HALL | Jd 9s || 3.7M || BOARD: 6h 6d Jc 8d ; POT: 1,170,000
+[0:14:56] -
+[0:15:00] WENG | Jh 8s | | 4M ; HALL | Jd 9s | | 3.7M || BOARD: 6h 6d Jc 8d 2s ; POT: 1,170,000
+[0:15:02] WENG | Jh 8s || 4M ; HALL | Jd 9s || 3.7M || BOARD: 6h 6d Jc 8d 2s ; POT: 1,170,000
+[0:15:28] -
+[0:15:48] WENG | Jh 8s || 4M ; HALL | Jd 9s || 3.7M || BOARD: 6h 6d Jc 8d 2s ; POT: 1,170,000
+[0:16:00] WENG | Jh 8s | BET 885K | 3.1M ; HALL | Jd 9s | | 3.7M || BOARD: 6h 6d Jc 8d 2s ; POT: 2,055
+[0:16:02] WENG | Jh 8s | BET 885K | 3.1M ; HALL | Jd 9s | CALL 885K | 2.8M || BOARD: 6h 6d Jc 8d 2s ; POT: 2,940,000
+[0:16:12] WENG | Jh 8s | ✓ | 6.1M ; HALL | Jd 9s | | 2.8M || BOARD: 6h 6d Jc 8d 2s ; POT: 2,940,000
+[0:16:16] WENG | Jh 8s | | 6.1M ; HALL | Jd 9s | | 2.8M || BOARD: 6h 6d Jc 8d 2s ; POT: 2,940,000
+[0:16:18] WENG | Jh 8s | +1.45M | 6.1M ; HALL | Jd 9s | | 2.8M || BOARD: 6h 6d Jc 8d 2s ; POT: 2,940,000
+[0:16:22] WENG | Jh 8s | ✓ | 6.1M ; HALL | Jd 9s | | 2.8M || BOARD: 6h 6d Jc 8d 2s ; POT: 2,940,000
+[0:16:26] -
+[0:16:44] TSAI | 7s 7d |  | 6.2M ; JAFFE | Kd 5d | RAISE TO 200K | 5.3M || POT: 450,000
+[0:16:48] TABLE: HEADER: BLINDS 50K/100K | BB ANTE 100K ; BALL 7,800,000 BB ; HALL 1,805,000 ; JAFFE 5,450,000 ; WENG 8,865,000 D ; TSAI 6,285,000 SB ||  WSOP EVENT #25 - $5K 6-MAX NLH
+[0:16:52] TSAI | 7s 7d | | 6.2M ; JAFFE | Kd 5d | RAISE TO 200K | 5.3M || POT: 450,000
+[0:17:18] TSAI | 7s 7d |  | 6.2M ; JAFFE | Kd 5d | RAISE TO 200K | 5.3M || POT: 450,000
+[0:17:24] TSAI | 7s 7d | | 6.2M ; JAFFE | Kd 5d | RAISE TO 200K | 5.3M || POT: 450,000
+[0:17:26] BALL | 8h 4c ; TSAI | 7s 7d | CALL 150K | 6.1M ; JAFFE | Kd 5d | RAISE TO 200K | 5.3M || POT: 600,000
+[0:17:28] BALL | 8h 4c |  | 7.6M ; TSAI | 7s 7d | CALL 150K | 6.1M ; JAFFE | Kd 5d | RAISE TO 200K | 5.3M || POT: 600,000
+[0:17:30] TSAI | 7s 7d | CALL 150K | 6.1M ; JAFFE | Kd 5d | RAISE TO 200K | 5.3M || POT: 600,000
+[0:17:32] -
+[0:17:36] TSAI | 7s 7d | SB | 6.1M ; JAFFE | Kd 5d | | 5.3M || BOARD: 4d 3h Qc ; POT: 600,000
+[0:17:38] TSAI | 7s 7d | CHECK | 6.1M ; JAFFE | Kd 5d | | 5.3M || BOARD: 4d 3h Qc ; POT: 600,000
+[0:18:02] TSAI | 7s 7d | CHECK | 6.1M ; JAFFE | Kd 5d | BET 300K || BOARD: 4d 3h Qc ; POT: 900,000
+[0:18:04] TSAI | 7s 7d | CHECK | 6.1M ; JAFFE | Kd 5d | BET 300K | 5M || BOARD: 4d 3h Qc ; POT: 900,000
+[0:18:10] TSAI | 7s 7d | CALL 300K | 5.8M ; JAFFE | Kd 5d | BET 300K | 5M || BOARD: 4d 3h Qc ; POT: 1,200,000
+[0:18:12] -
+[0:18:14] TSAI | 7s 7d | 5.8M ; JAFFE | Kd 5d | 5M || BOARD: 4d 3h Qc 2d ; POT: 1,200,000
+[0:18:16] TSAI | 7s 7d || 5.8M ; JAFFE | Kd 5d || 5M || BOARD: 4d 3h Qc 2d ; POT: 1,200,000
+[0:18:18] TSAI | 7s 7d | CHECK | 5.8M ; JAFFE | Kd 5d | | 5M || BOARD: 4d 3h Qc 2d ; POT: 1,200,000
+[0:18:52] TSAI | 7s 7d | CHECK | 5.8M ; JAFFE | Kd 5d | BET 600K | 4.4M || BOARD: 4d 3h Qc 2d ; POT: 1,800,000
+[0:19:20] -
+[0:19:22] TSAI | 7s 7d | | 5.2M ; JAFFE | Kd 5d | | 4.4M || BOARD: 4d 3h Qc 2d ; POT: 2,400,000
+[0:19:24] TSAI | 7s 7d || 5.2M ; JAFFE | Kd 5d || 4.4M || BOARD: 4d 3h Qc 2d Kc ; POT: 2,400,000
+[0:19:42] TSAI | 7s 7d | CHECK | 5.2M ; JAFFE | Kd 5d | | 4.4M || BOARD: 4d 3h Qc 2d Kc ; POT: 2,400,000
+[0:20:02] TSAI | 7s 7d | CHECK | 5.2M ; JAFFE | Kd 5d | | 4.4M || BOARD: 4d 3h Qc 2d Kc ; POT: 2,40
+[0:20:04] TSAI | 7s 7d | CHECK | 5.2M ; JAFFE | Kd 5d | BET 1.05M | 3.3M || BOARD: 4d 3h Qc 2d Kc ; POT: 3,450,000
+[0:20:06] TSAI | 7s 7d | FOLD | 5.2M ; JAFFE | Kd 5d | +1.3M | 6.8M || BOARD: 4d 3h Qc 2d Kc ; POT: 3,450,000
+[0:20:08] TSAI | 7s 7d |  | 5.2M ; JAFFE | Kd 5d | ✓ | 6.8M || BOARD: 4d 3h Qc 2d Kc ; POT: 3,450,000
+[0:20:10] -
+[0:20:12] TABLE: HEADER: BLINDS 50K / 100K | BB ANTE 100K ; BALL 7,600,000 SB ; HALL 1,805,000 BB ; JAFFE 6,750,000 ; WENG 8,865,000 ; TSAI 5,185,000 D ||  GGPOKER
+[0:21:20] HALL | Kc Jh | 2M || POT: 250,000
+[0:21:22] HALL | Kc Jh | | 2M || POT: 250,000
+[0:21:24] TABLE: HEADER: BLINDS 50K/100K | BB ANTE 100K ; BALL 7,600,000 D ; HALL 2,005,000 ; JAFFE 6,550,000 SB ; WENG 8,865,000 BB ; TSAI 5,185,000 ||  WSOP EVENT #25 - $5K 6-MAX NLH
+[0:21:36] HALL | Kc Jh | D | 2M || POT: 250,000
+[0:21:38] JAFFE | 5h 5c ; HALL | Kc Jh | RAISE TO 225K | 1.8M || POT: 475,000
+[0:21:40] JAFFE | 5h 5c | | 6.5M ; HALL | Kc Jh | RAISE TO 225K | 1.8M || POT: 475,000
+[0:21:48] JAFFE | 5h 5c |  | 6.5M ; HALL | Kc Jh | RAISE TO 225K | 1.8M || POT: 475,000
+[0:21:52] JAFFE | 5h 5c | | 6.5M ; HALL | Kc Jh | RAISE TO 225K | 1.8M || POT: 475,000
+[0:22:06] WENG | Ks 8c ; JAFFE | 5h 5c | CALL 175K | 6.3M ; HALL | Kc Jh | RAISE TO 225K | 1.8M || POT: 650,000
+[0:22:08] WENG | Ks 8c |  | 8.7M ; JAFFE | 5h 5c | CALL 175K | 6.3M ; HALL | Kc Jh | RAISE TO 225K | 1.8M || POT: 650,000
+[0:22:18] WENG | Ks 8c | | 8.7M ; JAFFE | 5h 5c | CALL 175K | 6.3M ; HALL | Kc Jh | RAISE TO 225K | 1.8M || POT: 650,000
+[0:22:40] WENG | Ks 8c | CALL 125K | 8.5M ; JAFFE | 5h 5c | CALL 175K | 6.3M ; HALL | Kc Jh | RAISE TO 225K | 1.8M || POT: 775,000
+[0:22:42] JAFFE | 5h 5c || 6.3M ; WENG | Ks 8c || 8.5M ; HALL | Kc Jh || 1.8M || POT: 775,000
+[0:22:44] -
+[0:22:48] JAFFE | 5h 5c | | 6.3M ; WENG | Ks 8c | | 8.5M ; HALL | Kc Jh | | 1.8M || BOARD: Qh Th 7h ; POT: 775,000
+[0:22:52] JAFFE | 5h 5c | CHECK | 6.3M ; WENG | Ks 8c | | 8.5M ; HALL | Kc Jh | | 1.8M || BOARD: Qh Th 7h ; POT: 775,000
+[0:22:58] JAFFE | 5h 5c | CHECK | 6.3M ; WENG | Ks 8c | CHECK | 8.5M ; HALL | Kc Jh | | 1.8M || BOARD: Qh Th 7h ; POT: 775,000
+[0:23:14] -
+[0:23:16] JAFFE | 5h 5c || 6.3M ; WENG | Ks 8c || 8.5M ; HALL | Kc Jh || 1.8M || BOARD: Qh Th 7h 6d ; POT: 775,000
+[0:23:20] JAFFE | 5h 5c | | 6.3M ; WENG | Ks 8c | | 8.5M ; HALL | Kc Jh | | 1.8M || BOARD: Qh Th 7h 6d ; POT: 775,000
+[0:23:24] JAFFE | 5h 5c | CHECK | 6.3M ; WENG | Ks 8c | | 8.5M ; HALL | Kc Jh | | 1.8M || BOARD: Qh Th 7h 6d ; POT: 775,000
+[0:23:30] JAFFE | 5h 5c | CHECK | 6.3M ; WENG | Ks 8c | CHECK | 8.5M ; HALL | Kc Jh | | 1.8M || BOARD: Qh Th 7h 6d ; POT: 775,000
+[0:23:42] JAFFE | 5h 5c | CHECK | 6.3M ; WENG | Ks 8c | CHECK | 8.5M ; HALL | Kc Jh | CHECK | 1.8M || BOARD: Qh Th 7h 6d ; POT: 775,000
+[0:23:44] -
+[0:23:46] JAFFE | 5h 5c | | 6.3M ; WENG | Ks 8c | | 8.5M ; HALL | Kc Jh | | 1.8M || BOARD: Qh Th 7h 6d 7c ; POT: 775,000
+[0:23:48] JAFFE | 5h 5c || 6.3M ; WENG | Ks 8c || 8.5M ; HALL | Kc Jh || 1.8M || BOARD: Qh Th 7h 6d 7c ; POT: 775,000
+[0:23:52] JAFFE | 5h 5c | CHECK | 6.3M ; WENG | Ks 8c | | 8.5M ; HALL | Kc Jh | | 1.8M || BOARD: Qh Th 7h 6d 7c ; POT: 775,000
+[0:24:32] JAFFE | 5h 5c | CHECK | 6.3M ; WENG | Ks 8c | | 8 ; HALL | Kc Jh | | 1.8M || BOARD: Qh Th 7h 6d 7c ; POT: 1
+[0:24:34] JAFFE | 5h 5c | CHECK | 6.3M ; WENG | Ks 8c | BET 650K | 7.9M ; HALL | Kc Jh | | 1.8M || BOARD: Qh Th 7h 6d 7c ; POT: 1,425,000
+[0:24:36] JAFFE | 5h 5c | CHECK | 6.3M ; WENG | Ks 8c | BET 650K | 7.9M || BOARD: Qh Th 7h 6d 7c ; POT: 1,425,000
+[0:25:12] JAFFE | 5h 5c | CALL 650K | 5.7M ; WENG | Ks 8c | BET 650K | 7.9M || BOARD: Qh Th 7h 6d 7c ; POT: 2,075,000
+[0:25:14] JAFFE | 5h 5c | +1.2M | 7.8M ; WENG | Ks 8c | | 7.9M || BOARD: Qh Th 7h 6d 7c ; POT: 2,075,000
+[0:25:16] JAFFE | 5h 5c | ✓ | 7.8M ; WENG | Ks 8c | | 7.9M || BOARD: Qh Th 7h 6d 7c ; POT: 2,075,000
+[0:25:18] JAFFE | 5h 5c | | 7.8M ; WENG | Ks 8c | | 7.9M || BOARD: Qh Th 7h 6d 7c ; POT: 2,075,000
+[0:25:20] -
+[0:25:46] WENG | Th Tc | | 9.1M || POT: 300,000
+[0:25:48] TABLE: HEADER: BLINDS 60K / 120K | BB ANTE 120K ; BALL 6,700,000 BB ; HALL 2,140,000 ; JAFFE 7,015,000 ; WENG 9,080,000 D ; TSAI 5,280,000 SB ||  WSOP EVENT #25 - $5K 6-MAX NLH
+[0:25:58] WENG | Th Tc | | 9.1M || POT: 300,
+[0:26:00] TSAI | Ts 8s ; WENG | Th Tc | RAISE TO 240K | 8.8M || POT: 540,000
+[0:26:02] BALL | As Kd ; WENG | Th Tc | RAISE TO 240K | 8.8M || POT: 540,000
+[0:26:04] BALL | As Kd | | 6.5M ; WENG | Th Tc | RAISE TO 240K | 8.8M || POT: 540,000
+[0:26:14] BALL | As Kd | BALL | 6.5M ; WENG | Th Tc | RAISE TO 240K | 8.8M || POT: 540,000
+[0:26:28] BALL | As Kd | | 6.5M ; WENG | Th Tc | RAISE TO 240K | 8.8M || POT: 540,000
+[0:26:52] BALL | As Kd | 3-BET TO 920K | 5.7M ; WENG | Th Tc | RAISE TO 240K | 8.8M || POT: 1,340,000
+[0:27:20] BALL | As Kd | 3-BET TO 920K | 5.7M ; WENG | Th Tc | CALL 680K | 8.2M || POT: 2,020,000
+[0:27:22] BALL | As Kd || 5.7M ; WENG | Th Tc || 8.2M || POT: 2,020,000
+[0:27:32] BALL | As Kd || 5.7M ; WENG | Th Tc || 8.2M || BOARD: Kc 2c Ac ; POT: 2,020,000
+[0:27:58] BALL | As Kd | BET 200K ; WENG | Th Tc || 8.2M || BOARD: Kc 2c Ac ; POT: 2,220,000
+[0:28:00] BALL | As Kd | BET 200K | 5.5M ; WENG | Th Tc | | 8.2M || BOARD: Kc 2c Ac ; POT: 2,220,000
+[0:28:20] BALL | As Kd | BET 200K | 5.5M ; WENG | Th Tc | CALL 200K | 8M || BOARD: Kc 2c Ac ; POT: 2,420,000
+[0:28:22] -
+[0:28:24] BALL | As Kd || 5.5M ; WENG | Th Tc || 8M || BOARD: Kc 2c Ac 9s ; POT: 2,420,000
+[0:29:10] BALL | As Kd | BET 1.6M | 3.9M ; WENG | Th Tc | | 8M || BOARD: Kc 2c Ac 9s ; POT: 4,020,000
+[0:29:12] BALL | As Kd | +1.18M | 7.9M ; WENG | Th Tc | FOLD | 8M || BOARD: Kc 2c Ac 9s ; POT: 4,020,000
+[0:29:14] -
+[0:29:30] TABLE: HEADER: BLINDS 60K/120K | BB ANTE 120K ; BALL 7,820,000 D ; HALL 1,900,000 SB ; JAFFE 7,565,000 BB ; WENG 7,960,000 ; TSAI 4,970,000 ||  WSOP EVENT #25 - $5K 6-MAX NLH
+[0:29:30] WENG | Jd 7d | | 8M || POT: 300,000
+[0:29:34] WENG | Jd 7d | — | 8M || POT: 300,000
+[0:29:36] WENG | Jd 7d | NONE | 8M || POT: 300,000
+[0:29:38] WENG | Jd 7d | | 8M || POT: 300,000
+[0:29:44] TSAI | ?? ?? ; WENG | Jd 7d || POT: 54
+[0:29:46] BALL | ?? ?? ; TSAI | 6h 2h | FOLD ; WENG | Jd 7d | RAISE TO 240K | 7.7M || POT: 540,000
+[0:29:48] HALL | ?? ?? ; BALL | 9d 4c | F ; WENG | Jd 7d | RAISE TO 240K | 7.7M || POT: 540,000
+[0:29:50] HALL | Tc 9h ; WENG | Jd 7d | RAISE TO 240K | 7.7M || POT: 540,000
+[0:29:52] HALL | Tc 9h | | 1.8M ; WENG | Jd 7d | RAISE TO 240K | 7.7M || POT: 540,000
+[0:29:54] HALL | Tc 9h | FO | 1.8M ; WENG | Jd 7d | RAISE TO 240K | 7.7M || POT: 540,000
+[0:29:56] JAFFE | Ks Kc ; WENG | Jd 7d | RAISE TO 240K | 7.7M || POT: 540,000
+[0:29:58] JAFFE | Ks Kc | | 7.3M ; WENG | Jd 7d | RAISE TO 240K | 7.7M || POT: 540,000
+[0:30:06] JAFFE | Ks Kc | 3-BET TO 850K | 6.6M ; WENG | Jd 7d | RAISE TO 240K | 7.7M || POT: 1,270,000
+[0:30:26] JAFFE | Ks Kc | 3-BET TO 850K | 6.6M ; WENG | Jd 7d | CALL 610K | 7.1M || POT: 1,880,000
+[0:30:28] JAFFE | Ks Kc | | 6.6M ; WENG | Jd 7d | | 7.1M || POT: 1,880,000
+[0:30:30] JAFFE | Ks Kc || 6.6M ; WENG | Jd 7d || 7.1M || POT: 1,880,000
+[0:30:34] -
+[0:30:36] TABLE: HEADER: NONE ||  Copag
+[0:30:38] JAFFE | Ks Kc || 6.6M ; WENG | Jd 7d || 7.1M || BOARD: 3d Ad 4h ; POT: 1,880,000
+[0:30:42] TABLE: HEADER: BLINDS 60K / 120K | BB ANTE 120K ; BALL 7,820,000 D ; HALL 1,900,000 SB ; JAFFE 7,565,000 BB ; WENG 7,960,000 ; TSAI 4,970,000 ||  WSOP EVENT #25 - $5K 6-MAX NLH
+[0:30:44] JAFFE | Ks Kc | CHECK | 6.6M ; WENG | Jd 7d | | 7.1M || BOARD: 3d Ad 4h ; POT: 1,880,000
+[0:30:46] -
+[0:30:48] TABLE: HEADER: NONE || 
+[0:30:50] JAFFE | Ks Kc || 6.6M ; WENG | Jd 7d || 7.1M || BOARD: 3d Ad 4h Td ; POT: 1,880,000
+[0:30:54] TABLE: HEADER: BLINDS 60K / 120K | BB ANTE 120K ; BALL 7,820,000 D ; HALL 1,900,000 SB ; JAFFE 7,565,000 BB ; WENG 7,960,000 ; TSAI 4,970,000 ||  WSOP EVENT #25 - $5K 6-MAX NLH
+[0:30:54] JAFFE | Ks Kc | CHECK | 6.6M ; WENG | Jd 7d | | 7.1M || BOARD: 3d Ad 4h Td ; POT: 1,880,000
+[0:31:22] JAFFE | Ks Kc | CHECK | 6.6M ; WENG | Jd 7d | BET 1.48M | 5.6M || BOARD: 3d Ad 4h Td ; POT: 3,360,000
+[0:31:38] JAFFE | Ks Kc | FOLD | 6.6M ; WENG | Jd 7d | +1.03M | 9M || BOARD: 3d Ad 4h Td ; POT: 3,360,000
+[0:31:40] JAFFE | Ks Kc | | 6.6M ; WENG | Jd 7d | ✓ | 9M +1.03M || BOARD: 3d Ad 4h Td ; POT: 3,360,000
+[0:31:42] JAFFE | Ks Kc | | 6.6M ; WENG | Jd 7d | | 9M || BOARD: 3d Ad 4h Td ; POT: 3,360,000
+[0:31:44] -
+[0:31:48] TABLE: HEADER: BLINDS 60K/120K | BB ANTE 120K ; BALL 7,820,000 D ; HALL 1,840,000 ; JAFFE 6,595,000 SB ; WENG 8,990,000 BB ; TSAI 4,970,000 ||  GGPOKER
+[0:32:42] TABLE: HEADER: BLINDS 60K/120K | BB ANTE 120K ; BALL 7,255,000 BB ; HALL 1,840,000 ; JAFFE 7,520,000 ; WENG 8,870,000 D ; TSAI 4,730,000 SB || 
+[0:32:48] HALL | Ac 2c || POT: 300,000
+[0:32:50] HALL | Ac 2c | | 1.8M || POT: 300,000
+[0:32:56] HALL | Ac 2c |  | 1.8M || POT: 300,000
+[0:33:02] HALL | Ac 2c | | 1.8M || POT: 300,000
+[0:33:10] JAFFE | 8c 2h | - | - ; HALL | Ac 2c | RAISE ALL-IN 1.84M | - || POT: 2,140,000
+[0:33:12] JAFFE | 8c 2h |  | 7.5M ; HALL | Ac 2c | RAISE ALL-IN 1.84M || POT: 2,140,000
+[0:33:14] JAFFE | 8c 2h | | 7.5M ; HALL | Ac 2c | RAISE ALL-IN 1.84M || POT: 2,140,000
+[0:33:16] WENG | 7d 7c | - | - ; JAFFE | - | FOLD | - ; HALL | Ac 2c | RAISE ALL-IN 1.84M | - || POT: 2,140,000
+[0:33:18] WENG | 7d 7c | | 8.9M ; HALL | Ac 2c | RAISE ALL-IN 1.84M | - || POT: 2,140,000
+[0:33:20] WENG | 7d 7c | - | 8.9M ; HALL | Ac 2c | RAISE ALL-IN 1.84M | - || POT: 2,140,000
+[0:33:24] WENG | 7d 7c | | 8.9M ; HALL | Ac 2c | RAISE ALL-IN 1.84M || POT: 2,140,000
+[0:33:36] TSAI | Kd 3c ; WENG | 7d 7c | CALL 1.84M | 7M ; HALL | Ac 2c | RAISE ALL-IN 1.84M | - || POT: 3,980,000
+[0:33:38] BALL | Th 8d ; TSAI | Kd 3c | FOLD | 4.7M ; WENG | 7d 7c | CALL 1.84M | 7M ; HALL | Ac 2c | RAISE ALL-IN 1.84M || POT: 3,980,000
+[0:33:40] BALL | Th 8d | | 7M ; WENG | 7d 7c | CALL 1.84M | 7M ; HALL | Ac 2c | RAISE ALL-IN 1.84M || POT: 3,980,000
+[0:33:42] WENG | 7d 7c | C | 7M ; HALL | Ac 2c | R | - || POT: 3,980,000
+[0:33:44] WENG | 7d 7c | - | 7M ; HALL | Ac 2c | ALL-IN | - || POT: 3,980,000
+[0:34:02] WENG | 7d 7c | | 7M ; HALL | Ac 2c | ALL-IN || POT: 3,980,000
+[0:34:04] WENG | 7d 7c | | 7M ; HALL | Ac 2c | ALL-IN | - || POT: 3,980,000
+[0:34:06] WENG | 7d 7c | - | 7M ; HALL | Ac 2c | ALL-IN | - || POT: 3,980,000
+[0:34:18] WENG | 7d 7c || 7M ; HALL | Ac 2c || ALL-IN | - || POT: 3,980,000
+[0:34:20] WENG | 7d 7c || 7M ; HALL | Ac 2c | ALL-IN | - || POT: 3,980,000
+[0:34:26] -
+[0:34:30] WENG | 7d 7c | | 7M ; HALL | Ac 2c | ALL-IN || POT: 3,980,000
+[0:34:32] WENG | 7d 7c | | 7M ; HALL | Ac 2c | ALL-IN || BOARD: Ah 9s Ks ; POT: 3,980,000
+[0:34:34] WENG | 7d 7c | - | 7M ; HALL | Ac 2c | ALL-IN | - || BOARD: Ah 9s Ks ; POT: 3,980,000
+[0:34:40] WENG | 7d 7c | | 7M ; HALL | Ac 2c | ALL-IN || BOARD: Ah 9s Ks ; POT: 3,980,000
+[0:34:42] -
+[0:34:44] WENG | 7d 7c | - | 7M ; HALL | Ac 2c | ALL-IN | - || BOARD: Ah 9s Ks 3d ; POT: 3,980,000
+[0:34:50] WENG | 7d 7c | - | 7M ; HALL | Ac 2c | ALL-IN | - || BOARD: As 9s Ks 3d ; POT: 3,980,000
+[0:34:52] -
+[0:34:58] WENG | 7d 7c | | 7M ; HALL | Ac 2c | +2.14M | 4M || BOARD: Ah 9s Ks 3d 5h ; POT: 3,980,000
+[0:35:00] WENG | 7d 7c | | 7M ; HALL | Ac 2c ✓ | +2.14M | 4M || BOARD: Ah 9s Ks 3d 5h ; POT: 3,980,000
+[0:35:02] -
+[0:35:06] TABLE: HEADER: BLINDS 60K / 120K | BB ANTE 120K ; BALL 7,015,000 SB ; HALL 3,980,000 BB ; JAFFE 7,520,000 ; WENG 7,030,000 ; TSAI 4,670,000 D ||  GGPoker
+[0:35:24] TABLE: HEADER: BLINDS 60K / 120K | BB ANTE 120K ; BALL 7,970,000 BB ; HALL 3,560,000 ; JAFFE 7,520,000 ; WENG 5,945,000 D ; TSAI 5,220,000 SB ||  WSOP EVENT #25 - $5K 6-MAX NLH
+[0:35:24] WENG | 9h 3h | | 5.9M || POT: 300,000
+[0:35:36] WENG | 9h 3h | | 5.9M || 
+[0:35:38] BALL | Ac Kc ; TSAI | Js 4s | FOLD ; WENG | 9h 3h | RAISE TO 240K | 5.7M || POT: 540,000
+[0:35:40] BALL | Ac Kc |  | 7.7M ; WENG | 9h 3h | RAISE TO 240K | 5.7M || POT: 540,000
+[0:35:48] BALL | Ac Kc | | 7.7M ; WENG | 9h 3h | RAISE TO 240K | 5.7M || POT: 540,000
+[0:35:52] BALL | Ac Kc |  | 7.7M ; WENG | 9h 3h | RAISE TO 240K | 5.7M || POT: 540,000
+[0:35:56] BALL | Ac Kc | | 7.7M ; WENG | 9h 3h | RAISE TO 240K | 5.7M || POT: 540,000
+[0:36:00] BALL | Ac Kc | 3-BET TO 1.12M ; WENG | 9h 3h | RAISE TO 240K | 5.7M || POT: 1,540,000
+[0:36:02] BALL | Ac Kc | 3-BET TO 1.12M | 6.7M ; WENG | 9h 3h | RAISE TO 240K | 5.7M || POT: 1,540,000
+[0:36:32] BALL | Ac Kc | 3-BET TO 1.12M | 6.7M ; WENG | 9h 3h | 4-BET TO 2.23M | 3.7M || POT: 3,525,000
+[0:37:02] BALL | Ac Kc | CALL 1.11M | 5.6M ; WENG | 9h 3h | 4-BET TO 2.23M | 3.7M || POT: 4,630,000
+[0:37:04] BALL | Ac Kc || 5.6M ; WENG | 9h 3h || 3.7M || POT: 4,630,000
+[0:37:16] -
+[0:37:20] BALL | Ac Kc | | 5.6M ; WENG | 9h 3h | | 3.7M || BOARD: 7c 6h 2h ; POT: 4,630,000
+[0:37:22] BALL | Ac Kc || 5.6M ; WENG | 9h 3h || 3.7M || BOARD: 7c 6h 2d ; POT: 4,630,000
+[0:37:38] BALL | Ac Kc | CHECK | 5.6M ; WENG | 9h 3h | | 3.7M || BOARD: 7c 6h 2d ; POT: 4,630,000
+[0:37:54] -
+[0:37:56] BALL | Ac Kc || 5.6M ; WENG | 9h 3h || 3.7M || BOARD: 7c 6h 2d 3d ; POT: 4,630,000
+[0:38:10] BALL | Ac Kc | | 5.6M ; WENG | 9h 3h | | 3.7M || BOARD: 7c 6h 2d 3d ; POT: 4,630,000
+[0:38:14] BALL | Ac Kc | CHECK | 5.6M ; WENG | 9h 3h | | 3.7M || BOARD: 7c 6h 2d 3d ; POT: 4,630,000
+[0:38:26] BALL | Ac Kc | CHECK | 5.6M ; WENG | 9h 3h | BET 885K | 2.8M || BOARD: 7c 6h 2d 3d ; POT: 5,515,000
+[0:39:10] BALL | Ac Kc | CALL 885K ; WENG | 9h 3h | BET 885K | 2.8M || BOARD: 7c 6h 2d 3d ; POT: 6,400,000
+[0:39:12] BALL | Ac Kc || 4.7M ; WENG | 9h 3h || 2.8M || BOARD: 7c 6h 2d 3d ; POT: 6,400,000
+[0:39:18] -
+[0:39:24] BALL | Ac Kc || 4.7M ; WENG | 9h 3h || 2.8M || BOARD: 7c 6h 2d 3d Ad ; POT: 6,400,000
+[0:39:28] BALL | Ac Kc | CHECK | 4.7M ; WENG | 9h 3h | | 2.8M || BOARD: 7c 6h 2d 3d Ad ; POT: 6,400,000
+[0:39:32] BALL | Ac Kc | CHECK | 4.7M ; WENG | 9h 3h | CHECK | 2.8M || BOARD: 7c 6h 2d 3d Ad ; POT: 6,400,000
+[0:39:34] BALL | Ac Kc | +3.17M | 11.1M ; WENG | 9h 3h | | 2.8M || BOARD: 7c 6h 2d 3d Ad ; POT: 6,400,000
+[0:39:42] BALL | Ac Kc | BB | 11.1M ; WENG | 9h 3h | D | 2.8M || BOARD: 7c 6h 2d 3d Ad ; POT: 6,400,000
+[0:39:44] -
+[0:39:48] TABLE: HEADER: BLINDS 60K / 120K | BB ANTE 120K ; BALL 11,140,000 SB ; HALL 3,560,000 BB ; JAFFE 7,520,000 ; WENG 2,835,000 ; TSAI 5,160,000 D ||  GG
+[0:40:36] TABLE: HEADER: BLINDS 80K/160K | BB ANTE 160K ; BALL 10,720,000 D ; HALL 4,465,000 ; JAFFE 7,160,000 SB ; WENG 3,010,000 BB ; TSAI 4,860,000 ||  WSOP EVENT #25 - $5K 6-MAX NLH
+[0:40:36] BALL | Qs Tc | BALL || POT: 400,000
+[0:40:38] BALL | Qs Tc | BALL | 10.7M || POT: 400,000
+[0:40:40] Ball | Qs Tc | BALL | 10.7M || POT: 400,000
+[0:40:44] BALL | Qs Tc | | 10.7M || POT: 400,000
+[0:40:52] HALL | Ah Td || POT: 400,000
+[0:40:54] HALL | Ah Th | | 4.5M || POT: 400,000
+[0:41:00] HALL | Ah Td | | 4.5M || POT: 400,000
+[0:41:18] JAFFE | Qc 8d ; HALL | Ah Td | RAISE TO 320K | 4.1M || POT: 720,000
+[0:41:20] WENG | Kh ; JAFFE | Qc 8d | FOLD | 7.1M ; HALL | Ah Td | RAISE TO 320K | 4.1M || POT: 720,000
+[0:41:22] WENG | Kh Qd ; HALL | Ah Th | RAISE TO 320K | 4.1M || POT: 720,000
+[0:41:24] WENG | Kh Qd | | 2.7M ; HALL | Ah Th | RAISE TO 320K | 4.1M || POT: 720,000
+[0:41:30] WENG | Kh Qd | RAISE ALL-IN 2.85M | - ; HALL | Ah Th | RAISE TO 320K | 4.1M || POT: 3,410,000
+[0:41:32] WENG | Kh Qd | RAISE ALL-IN 2.85M ; HALL | Ah Th | RAISE TO 320K | 4.1M || POT: 3,410,000
+[0:41:34] WENG | Kh Qd | RAISE ALL-IN 2.85M ; HALL | Ah Th | CALL 2.53M | 1.6M || POT: 5,940,000
+[0:41:36] WENG | Kh Qd | ALL-IN | - ; HALL | Ah Th | - | 1.6M || POT: 5,940,000
+[0:42:04] WENG | Kh Qd | ALL-IN | - ; HALL | Ah Th | | 1.6M || POT: 5,940,000
+[0:42:06] WENG | Kh Qd | ALL-IN ; HALL | Ah Th | | 1.6M || POT: 5,940,000
+[0:42:16] WENG | Kh Qd | ALL-IN | - ; HALL | Ah Th | - | 1.6M || POT: 5,940,000
+[0:42:18] WENG | Kh Qd | ALL-IN | - ; HALL | Ah Th | | 1.6M || POT: 5,940,000
+[0:42:24] -
+[0:42:28] WENG | Kh Qd | ALL-IN | - ; HALL | Ah Th || 1.6M || BOARD: Ac 9h 4h ; POT: 5,940,000
+[0:42:30] WENG | Kh Qd | ALL-IN | - ; HALL | Ah Th | - | 1.6M || BOARD: Ac 9h 4h ; POT: 5,940,000
+[0:42:32] WENG | Kh Qd | ALL-IN | - ; HALL | Ah Th | | 1.6M || BOARD: Ac 9h 4h ; POT: 5,940,000
+[0:42:36] WENG | Kh Qd | ALL-IN | - ; HALL | Ah Th | - | 1.6M || BOARD: Ac 9h 4h ; POT: 5,940,000
+[0:42:38] -
+[0:42:42] WENG | Kh Qd | ALL-IN | - ; HALL | Ah Th | - | 1.6M || BOARD: Ac 9h 4h 7s ; POT: 5,940,000
+[0:42:44] WENG | Kh Qd | ALL-IN | - ; HALL | Ah Th || 1.6M || BOARD: Ac 9h 4h 7s ; POT: 5,940,000
+[0:42:46] WENG | Kh Qd | ALL-IN | - ; HALL | Ah Th | - | 1.6M || BOARD: As 9h 4h 7s Jh ; POT: 5,940,000
+[0:42:48] WENG | Kh Qd | ALL-IN | - ; HALL | Ah Th | ✓ | +3.09M || BOARD: Ac 9h 4h 7s Jh ; POT: 5,940,000
+[0:42:50] WENG | Kh Qd | ALL-IN | - ; HALL | Ah Th | ✓ | 7.6M || BOARD: Ac 9h 4h 7s Jh ; POT: 5,940,000
+[0:42:52] -

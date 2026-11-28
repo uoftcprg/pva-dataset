@@ -1,0 +1,552 @@
+[
+ {
+  "time": "0:02:36",
+  "variant": "NT",
+  "players": [
+   "LIN",
+   "WINTER",
+   "HALLAY",
+   "WEISSMAN",
+   "VUILLEUMIER",
+   "KORNUTH"
+  ],
+  "starting_stacks": [
+   1480000,
+   6545000,
+   6850000,
+   2200000,
+   6475000,
+   7510000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Tc6d",
+   "d dh p2 Qs2d",
+   "d dh p3 Ac9s",
+   "d dh p4 3d3c",
+   "d dh p5 Js8d",
+   "d dh p6 Ks3s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 240000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 540000,
+  "error": null
+ },
+ {
+  "time": "0:03:30",
+  "variant": "NT",
+  "players": [
+   "WINTER",
+   "HALLAY",
+   "WEISSMAN",
+   "VUILLEUMIER",
+   "KORNUTH",
+   "LIN"
+  ],
+  "starting_stacks": [
+   6305000,
+   6850000,
+   2200000,
+   6475000,
+   7810000,
+   1420000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Qs4s",
+   "d dh p2 Ad9c",
+   "d dh p3 TsTc",
+   "d dh p4 Kd2d",
+   "d dh p5 Qh5s",
+   "d dh p6 JhJd",
+   "p3 cbr 260000",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 1420000",
+   "p1 f",
+   "p2 f",
+   "p3 cc",
+   "d db 2cJs5d",
+   "d db Td",
+   "d db 6c"
+  ],
+  "pot": 3140000,
+  "error": null
+ },
+ {
+  "time": "0:07:38",
+  "variant": "NT",
+  "players": [
+   "WEISSMAN",
+   "VUILLEUMIER",
+   "KORNUTH",
+   "LIN",
+   "WINTER",
+   "HALLAY"
+  ],
+  "starting_stacks": [
+   460000,
+   6475000,
+   8210000,
+   3140000,
+   6245000,
+   6530000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 KsKd",
+   "d dh p2 Jc3h",
+   "d dh p4 Ac4d",
+   "d dh p5 9c6c",
+   "d dh p6 7s6d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 460000",
+   "p2 cc",
+   "d db 3s3c7h",
+   "d db 8s",
+   "d db 8d"
+  ],
+  "pot": 1080000,
+  "error": null
+ },
+ {
+  "time": "0:10:50",
+  "variant": "NT",
+  "players": [
+   "KORNUTH",
+   "LIN",
+   "WINTER",
+   "HALLAY",
+   "VUILLEUMIER"
+  ],
+  "starting_stacks": [
+   7890000,
+   3140000,
+   6645000,
+   6530000,
+   6855000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Qd8d",
+   "d dh p2 Ah2h",
+   "d dh p5 9s8h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cbr 480000",
+   "p1 cc",
+   "d db 3cTh8s",
+   "p1 cc",
+   "p2 cbr 350000",
+   "p1 cc",
+   "d db Ad",
+   "p1 cc",
+   "p2 cbr 475000",
+   "p1 cc",
+   "d db Jd",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 2770000,
+  "error": null
+ },
+ {
+  "time": "0:15:00",
+  "variant": "NT",
+  "players": [
+   "LIN",
+   "WINTER",
+   "HALLAY",
+   "VUILLEUMIER",
+   "KORNUTH"
+  ],
+  "starting_stacks": [
+   4045000,
+   7615000,
+   6130000,
+   6835000,
+   6435000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 QhTd",
+   "d dh p2 Ad6s",
+   "d dh p3 Ks8s",
+   "d dh p5 As5s",
+   "p3 cbr 350000",
+   "p4 f",
+   "p5 cc",
+   "p1 f",
+   "p2 f",
+   "d db 2s8h8c",
+   "p3 cc",
+   "p5 cbr 220000",
+   "p3 cc",
+   "d db 2h",
+   "p3 cc",
+   "p5 cc",
+   "d db 6d",
+   "p3 cc",
+   "p5 cbr 785000",
+   "p3 cbr 2600000",
+   "p5 f"
+  ],
+  "pot": 4925000,
+  "error": null
+ },
+ {
+  "time": "0:21:16",
+  "variant": "NT",
+  "players": [
+   "LIN",
+   "WINTER",
+   "HALLAY",
+   "VUILLEUMIER",
+   "KORNUTH"
+  ],
+  "starting_stacks": [
+   3645000,
+   7615000,
+   7535000,
+   6435000,
+   5830000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p2 Kc9h",
+   "d dh p3 As3s",
+   "p3 cbr 350000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 4h9d3h",
+   "p2 cc",
+   "p3 cbr 350000",
+   "p2 cbr 850000",
+   "p3 cbr 1700000",
+   "p2 cc",
+   "d db 4s",
+   "p2 cc",
+   "p3 cbr 1200000",
+   "p2 cc",
+   "d db 6s",
+   "p2 cc",
+   "p3 cc"
+  ],
+  "pot": 6740000,
+  "error": null
+ },
+ {
+  "time": "0:28:04",
+  "variant": "NT",
+  "players": [
+   "KORNUTH",
+   "LIN",
+   "WINTER",
+   "HALLAY",
+   "VUILLEUMIER"
+  ],
+  "starting_stacks": [
+   5000000,
+   4315000,
+   8595000,
+   5555000,
+   7595000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Kc8d",
+   "d dh p2 Ts4c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 2d5h2h",
+   "p1 cc",
+   "p2 cbr 160000",
+   "p1 cc",
+   "d db 7c",
+   "p1 cc",
+   "p2 cbr 375000",
+   "p1 cc",
+   "d db Jd",
+   "p1 cc",
+   "p2 cbr 950000",
+   "p1 cc"
+  ],
+  "pot": 3450000,
+  "error": null
+ },
+ {
+  "time": "0:32:12",
+  "variant": "NT",
+  "players": [
+   "HALLAY",
+   "VUILLEUMIER",
+   "KORNUTH",
+   "LIN",
+   "WINTER"
+  ],
+  "starting_stacks": [
+   4755000,
+   8495000,
+   6805000,
+   2410000,
+   8595000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p2 KcQd",
+   "d dh p5 Qh9c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 435000",
+   "p1 f",
+   "p2 cc",
+   "d db 6c8sKd",
+   "p2 cc",
+   "p5 cbr 725000",
+   "p2 cc",
+   "d db 5d",
+   "p2 cc",
+   "p5 cc",
+   "d db Qc",
+   "p2 cbr 1790000",
+   "p5 cbr 7135000",
+   "p2 cc"
+  ],
+  "pot": 16890000,
+  "error": null
+ },
+ {
+  "time": "0:36:42",
+  "variant": "NT",
+  "players": [
+   "VUILLEUMIER",
+   "KORNUTH",
+   "LIN",
+   "WINTER",
+   "HALLAY"
+  ],
+  "starting_stacks": [
+   16890000,
+   6805000,
+   2410000,
+   300000,
+   4655000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 As5h",
+   "d dh p2 8c4h",
+   "d dh p3 Jc8h",
+   "d dh p4 KhQd",
+   "d dh p5 AhTc",
+   "p3 f",
+   "p4 cc",
+   "p5 cbr 300000",
+   "p1 f",
+   "p2 f",
+   "p4 cc",
+   "d db Ac7s4s",
+   "d db Td",
+   "d db Jd"
+  ],
+  "pot": 1100000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:40:00",
+  "variant": "NT",
+  "players": [
+   "KORNUTH",
+   "LIN",
+   "WINTER",
+   "HALLAY",
+   "VUILLEUMIER"
+  ],
+  "starting_stacks": [
+   6405000,
+   2410000,
+   1100000,
+   4355000,
+   16790000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Ac3c",
+   "d dh p2 8d6s",
+   "d dh p3 JsJc",
+   "d dh p4 4s2h",
+   "d dh p5 QsJd",
+   "p3 cbr 700000",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 1100000",
+   "p2 f",
+   "p3 cc",
+   "d db 8hJhTh",
+   "d db Kc",
+   "d db 6h"
+  ],
+  "pot": 2600000,
+  "error": "ValueError('Unable to repair the hand history')"
+ }
+]

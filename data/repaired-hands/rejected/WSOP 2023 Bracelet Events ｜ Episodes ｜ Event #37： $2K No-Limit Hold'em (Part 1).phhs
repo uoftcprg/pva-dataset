@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [10050000, 5850000, 11575000, 6600000, 8200000, 16600000]
+actions = ['d dh p1 Js8d', 'd dh p2 JdJc', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 As7c', 'd dh p6 8s8c', 'p3 f', 'p4 f', 'p5 cbr 650000', 'p6 cc', 'p1 f', 'p2 cbr 4000000', 'p5 f', 'p6 cbr 7350000', 'p2 cc', 'p6 sm 8s8c', 'p2 sm JdJc', 'd db QhTc2s', 'd db 6s', 'd db 9s']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #37： $2K No-Limit Hold'em (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['LI', 'CAMARA', 'TRUONG', 'JOSEPH', 'SEIF', 'SPIRINS']
+finishing_stacks = [9900000, 12200000, 11575000, 6600000, 7550000, 11050000]
+_time = '0:38:50'
+_note = '''Spirins's 4-bet is shown as 4-BET TO 5.55M (0:41:48, stack 11.1M), Camara's all-in total after his 3-bet to 4M left him 1.55M; written as the minimum legal raise to 7.35M, and PokerKit returns the uncalled part. Camara's ALL-IN (0:41:52) is the call; board Qh Tc 2s 6s 9s and Camara 12.2M (+6.35M) at 0:43:00.'''

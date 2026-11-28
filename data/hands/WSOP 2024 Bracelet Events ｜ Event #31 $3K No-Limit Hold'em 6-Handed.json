@@ -1,0 +1,3606 @@
+[
+ {
+  "time": "0:01:38",
+  "variant": "NT",
+  "players": [
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA",
+   "BUELL",
+   "ANGELOU",
+   "SEWARD"
+  ],
+  "starting_stacks": [
+   24300000,
+   7800000,
+   2300000,
+   3200000,
+   3800000,
+   7775000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 8h7s",
+   "d dh p2 9h8s",
+   "d dh p3 7h6h",
+   "d dh p4 4s4c",
+   "d dh p5 Qc3h",
+   "d dh p6 JdJc",
+   "p3 f",
+   "p4 cbr 3200000",
+   "p5 f",
+   "p6 cbr 7775000",
+   "p1 f",
+   "p2 f",
+   "d db KcQh2d",
+   "d db 6c",
+   "d db 8c"
+  ],
+  "pot": 11975000,
+  "error": null
+ },
+ {
+  "time": "0:04:34",
+  "variant": "NT",
+  "players": [
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN"
+  ],
+  "starting_stacks": [
+   7000000,
+   2300000,
+   3800000,
+   11975000,
+   24100000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Jc6c",
+   "d dh p2 Ac8d",
+   "d dh p3 Th4h",
+   "d dh p4 Kd4d",
+   "d dh p5 Td7h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 900000",
+   "p1 f",
+   "p2 cbr 1900000",
+   "p5 cc",
+   "d db 6s5h9s",
+   "d db 9h"
+  ],
+  "pot": 4400000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "0:08:26",
+  "variant": "NT",
+  "players": [
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI"
+  ],
+  "starting_stacks": [
+   4400000,
+   3800000,
+   11975000,
+   22200000,
+   6800000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Jd2s",
+   "d dh p2 AdKs",
+   "d dh p3 Js4s",
+   "d dh p4 Ac5h",
+   "d dh p5 6h2h",
+   "p3 f",
+   "p4 cbr 6800000",
+   "p5 f",
+   "p1 f",
+   "p2 cbr 3400000",
+   "d db AhQdQc",
+   "d db 6d",
+   "d db 7s"
+  ],
+  "pot": 7800000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:12:18",
+  "variant": "NT",
+  "players": [
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA"
+  ],
+  "starting_stacks": [
+   7400000,
+   11975000,
+   18800000,
+   6800000,
+   4200000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Kd6s",
+   "d dh p2 8s2s",
+   "d dh p3 Kh7h",
+   "d dh p4 Jc9h",
+   "d dh p5 Qc3c",
+   "p3 cbr 800000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "0:13:46",
+  "variant": "NT",
+  "players": [
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU"
+  ],
+  "starting_stacks": [
+   11175000,
+   19800000,
+   6800000,
+   4200000,
+   7200000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 QhJd",
+   "d dh p2 6c2h",
+   "d dh p4 8d8c",
+   "d dh p5 9h4d",
+   "p3 f",
+   "p4 cbr 1000000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "0:15:08",
+  "variant": "NT",
+  "players": [
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD"
+  ],
+  "starting_stacks": [
+   19000000,
+   6800000,
+   5200000,
+   7200000,
+   10975000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 9c5d",
+   "d dh p2 Tc6h",
+   "d dh p3 6d2c",
+   "d dh p4 Qd5s",
+   "d dh p5 6s3c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 1000000",
+   "p2 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "0:16:58",
+  "variant": "NT",
+  "players": [
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN"
+  ],
+  "starting_stacks": [
+   6000000,
+   5200000,
+   7200000,
+   10975000,
+   19800000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Kd2s",
+   "d dh p2 3s3c",
+   "d dh p3 8c5h",
+   "d dh p4 AsTh",
+   "d dh p5 Qs8s",
+   "p3 f",
+   "p4 cbr 800000",
+   "p5 cbr 2000000",
+   "p1 f",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 3800000,
+  "error": null
+ },
+ {
+  "time": "0:19:08",
+  "variant": "NT",
+  "players": [
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI"
+  ],
+  "starting_stacks": [
+   4400000,
+   7200000,
+   10175000,
+   21600000,
+   5800000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 9c2c",
+   "d dh p2 Ad7d",
+   "d dh p3 Jh8c",
+   "d dh p4 5h4h",
+   "d dh p5 As6d",
+   "p3 f",
+   "p4 cbr 6800000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 7800000,
+  "error": null
+ },
+ {
+  "time": "0:20:46",
+  "variant": "NT",
+  "players": [
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA"
+  ],
+  "starting_stacks": [
+   6400000,
+   10175000,
+   22600000,
+   5800000,
+   4200000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Ts7s",
+   "d dh p2 Th9d",
+   "d dh p3 9c6h",
+   "d dh p4 Qc8s",
+   "d dh p5 7d3c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 1000000",
+   "p2 cc",
+   "d db Td7h3h",
+   "p1 cbr 600000",
+   "p2 cc",
+   "d db Jc",
+   "p1 cbr 1200000",
+   "p2 cc",
+   "d db 8d",
+   "p1 cc",
+   "p2 cbr 3600000",
+   "p1 f"
+  ],
+  "pot": 9600000,
+  "error": null
+ },
+ {
+  "time": "0:27:48",
+  "variant": "NT",
+  "players": [
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU"
+  ],
+  "starting_stacks": [
+   12975000,
+   22600000,
+   5800000,
+   4200000,
+   3600000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Ks3d",
+   "d dh p2 QsQc",
+   "d dh p3 9s2d",
+   "d dh p4 Kd6h",
+   "d dh p5 9c6c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "0:29:56",
+  "variant": "NT",
+  "players": [
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD"
+  ],
+  "starting_stacks": [
+   22800000,
+   5800000,
+   4200000,
+   3600000,
+   12775000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 5h5d",
+   "d dh p2 9s6s",
+   "d dh p3 KhTc",
+   "d dh p4 AcKs",
+   "d dh p5 Ad7d",
+   "p3 f",
+   "p4 cbr 3600000",
+   "p5 f",
+   "p1 cbr 5300000",
+   "p2 f",
+   "d db QdAs3s",
+   "d db 9c",
+   "d db 2h"
+  ],
+  "pot": 9900000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:33:24",
+  "variant": "NT",
+  "players": [
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN"
+  ],
+  "starting_stacks": [
+   4800000,
+   4200000,
+   8200000,
+   12775000,
+   19200000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 As3d",
+   "d dh p2 AcQh",
+   "d dh p3 KhTs",
+   "d dh p4 Ks8h",
+   "d dh p5 9s3s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 4800000",
+   "p1 f",
+   "p2 cbr 3700000",
+   "d db 8c7s2h",
+   "d db Td",
+   "d db Qd"
+  ],
+  "pot": 8150000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:36:50",
+  "variant": "NT",
+  "players": [
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI"
+  ],
+  "starting_stacks": [
+   8150000,
+   8200000,
+   12775000,
+   15500000,
+   4550000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Tc5d",
+   "d dh p2 8c5c",
+   "d dh p3 9d3c",
+   "d dh p4 Kd2h",
+   "d dh p5 Ad3h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 1000000",
+   "p1 f",
+   "p2 cc",
+   "d db Js8d8h",
+   "p2 cc",
+   "p5 cbr 500000",
+   "p2 cc",
+   "d db 9c",
+   "p2 cc",
+   "p5 cc",
+   "d db 6s",
+   "p2 cbr 3050000",
+   "p5 f"
+  ],
+  "pot": 6800000,
+  "error": null
+ },
+ {
+  "time": "0:40:54",
+  "variant": "NT",
+  "players": [
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA"
+  ],
+  "starting_stacks": [
+   9950000,
+   12775000,
+   15500000,
+   3050000,
+   7900000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 QhTd",
+   "d dh p2 9s4s",
+   "d dh p3 Kd5d",
+   "d dh p4 Ts7h",
+   "d dh p5 7s2d",
+   "p3 cbr 1000000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2250000,
+  "error": null
+ },
+ {
+  "time": "0:42:24",
+  "variant": "NT",
+  "players": [
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU"
+  ],
+  "starting_stacks": [
+   11775000,
+   16750000,
+   3050000,
+   7900000,
+   9700000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 JhTs",
+   "d dh p2 6s6c",
+   "d dh p4 Kc8s",
+   "d dh p5 Jd7d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db JcKh5c",
+   "p1 cc",
+   "p2 cc",
+   "d db Qh",
+   "p1 cc",
+   "p2 cc",
+   "d db As",
+   "p1 cbr 500000",
+   "p2 f"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "0:46:20",
+  "variant": "NT",
+  "players": [
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD"
+  ],
+  "starting_stacks": [
+   15750000,
+   3050000,
+   7900000,
+   9700000,
+   12775000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 AhTd",
+   "d dh p2 3d2h",
+   "d dh p4 8d4s",
+   "d dh p5 Th2d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 2550000",
+   "p2 f"
+  ],
+  "pot": 3550000,
+  "error": null
+ },
+ {
+  "time": "0:47:56",
+  "variant": "NT",
+  "players": [
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN"
+  ],
+  "starting_stacks": [
+   2050000,
+   7900000,
+   9700000,
+   12775000,
+   16750000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Js8s",
+   "d dh p2 9s4c",
+   "d dh p5 Jh3c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 2050000",
+   "p2 cc",
+   "d db 2hTs6s",
+   "d db 3h",
+   "d db 7d"
+  ],
+  "pot": 4600000,
+  "error": null
+ },
+ {
+  "time": "0:51:46",
+  "variant": "NT",
+  "players": [
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI"
+  ],
+  "starting_stacks": [
+   5350000,
+   9700000,
+   12775000,
+   16750000,
+   4600000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p2 Ad8h",
+   "d dh p3 9h5c",
+   "d dh p4 Qc2s",
+   "d dh p5 7s6h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 1250000,
+  "error": null
+ },
+ {
+  "time": "0:52:54",
+  "variant": "NT",
+  "players": [
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA"
+  ],
+  "starting_stacks": [
+   9950000,
+   12775000,
+   16750000,
+   4600000,
+   5100000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 JhTh",
+   "d dh p2 Qh8h",
+   "d dh p3 Qd5h",
+   "d dh p4 Kc3d",
+   "d dh p5 8s8c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 3000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 4250000,
+  "error": null
+ },
+ {
+  "time": "0:54:22",
+  "variant": "NT",
+  "players": [
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU"
+  ],
+  "starting_stacks": [
+   11775000,
+   16750000,
+   4600000,
+   6350000,
+   9700000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 5d3h",
+   "d dh p2 9h9c",
+   "d dh p3 Ah4s",
+   "d dh p4 Qc8d",
+   "d dh p5 6c3d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 1250000,
+  "error": null
+ },
+ {
+  "time": "0:55:14",
+  "variant": "NT",
+  "players": [
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD"
+  ],
+  "starting_stacks": [
+   17000000,
+   4600000,
+   6350000,
+   9700000,
+   11525000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 7d5c",
+   "d dh p2 Th6h",
+   "d dh p4 5d4h",
+   "d dh p5 JdTc",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 1100000",
+   "p2 cc",
+   "d db As7h6c",
+   "p1 cbr 675000",
+   "p2 cbr 3000000",
+   "p1 cc",
+   "d db Kh",
+   "d db 6d"
+  ],
+  "pot": 8700000,
+  "error": null
+ },
+ {
+  "time": "1:00:06",
+  "variant": "NT",
+  "players": [
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN"
+  ],
+  "starting_stacks": [
+   8700000,
+   6350000,
+   9700000,
+   11525000,
+   12900000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 JhTs",
+   "d dh p2 Kh8h",
+   "d dh p3 8c3s",
+   "d dh p4 9c7d",
+   "d dh p5 8s8d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 1000000",
+   "p1 f",
+   "p2 cc",
+   "d db 3d9d3c",
+   "p2 cc",
+   "p5 cbr 500000",
+   "p2 cc",
+   "d db Ah",
+   "p2 cc",
+   "p5 cbr 750000",
+   "p2 cc",
+   "d db Kd",
+   "p2 cc",
+   "p5 cc"
+  ],
+  "pot": 5250000,
+  "error": null
+ },
+ {
+  "time": "1:05:00",
+  "variant": "NT",
+  "players": [
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI"
+  ],
+  "starting_stacks": [
+   8850000,
+   9700000,
+   11525000,
+   10650000,
+   8450000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 AdTh",
+   "d dh p2 Tc7s",
+   "d dh p3 As9c",
+   "d dh p4 8c5d",
+   "d dh p5 6d5c",
+   "p3 cbr 1000000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2250000,
+  "error": null
+ },
+ {
+  "time": "1:06:42",
+  "variant": "NT",
+  "players": [
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA"
+  ],
+  "starting_stacks": [
+   8700000,
+   12775000,
+   10650000,
+   8450000,
+   8600000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 6s4d",
+   "d dh p2 Qd4c",
+   "d dh p5 9h9d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 1150000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2400000,
+  "error": null
+ },
+ {
+  "time": "1:08:48",
+  "variant": "NT",
+  "players": [
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU"
+  ],
+  "starting_stacks": [
+   11775000,
+   10650000,
+   8450000,
+   9850000,
+   8450000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Qs3d",
+   "d dh p2 Th2h",
+   "d dh p3 Qd6h",
+   "d dh p4 Kc2d",
+   "d dh p5 As7d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 8450000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 9700000,
+  "error": null
+ },
+ {
+  "time": "1:10:12",
+  "variant": "NT",
+  "players": [
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD"
+  ],
+  "starting_stacks": [
+   9650000,
+   8450000,
+   9850000,
+   9700000,
+   11525000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Js4s",
+   "d dh p2 9s2s",
+   "d dh p3 AdQc",
+   "d dh p4 9d3d",
+   "d dh p5 AsJd",
+   "p3 cbr 1200000",
+   "p4 f",
+   "p5 cbr 2700000",
+   "p1 f",
+   "p2 f",
+   "p3 cc",
+   "d db Td4c9c",
+   "p3 cc",
+   "p5 cc",
+   "d db Ah",
+   "p3 cc",
+   "p5 cbr 1400000",
+   "p3 cc",
+   "d db Jc",
+   "p3 cc",
+   "p5 cc"
+  ],
+  "pot": 9700000,
+  "error": null
+ },
+ {
+  "time": "1:16:42",
+  "variant": "NT",
+  "players": [
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN"
+  ],
+  "starting_stacks": [
+   7250000,
+   5750000,
+   9700000,
+   17125000,
+   9350000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Ts9h",
+   "d dh p2 8h3c",
+   "d dh p3 8c5s",
+   "d dh p4 Ad2d",
+   "d dh p5 7h7c",
+   "p3 f",
+   "p4 cbr 9350000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 10850000,
+  "error": null
+ },
+ {
+  "time": "1:19:00",
+  "variant": "NT",
+  "players": [
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI"
+  ],
+  "starting_stacks": [
+   4550000,
+   9700000,
+   18625000,
+   9350000,
+   6950000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 AsTs",
+   "d dh p2 Qh6s",
+   "d dh p3 Ks4c",
+   "d dh p4 8d5h",
+   "d dh p5 Qs4d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 4550000",
+   "p2 f"
+  ],
+  "pot": 5750000,
+  "error": null
+ },
+ {
+  "time": "1:21:26",
+  "variant": "NT",
+  "players": [
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA"
+  ],
+  "starting_stacks": [
+   8500000,
+   18625000,
+   9350000,
+   6950000,
+   5750000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Ad6s",
+   "d dh p2 Td3d",
+   "d dh p3 QcTc",
+   "d dh p4 Ac7s",
+   "d dh p5 7c5c",
+   "p3 cbr 5400000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 6900000,
+  "error": null
+ },
+ {
+  "time": "1:22:30",
+  "variant": "NT",
+  "players": [
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU"
+  ],
+  "starting_stacks": [
+   17425000,
+   10850000,
+   6950000,
+   5750000,
+   8200000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Kh4s",
+   "d dh p2 9d7c",
+   "d dh p4 Jd7h",
+   "d dh p5 Jc8h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 10250000",
+   "p2 f"
+  ],
+  "pot": 11450000,
+  "error": null
+ },
+ {
+  "time": "1:23:54",
+  "variant": "NT",
+  "players": [
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD"
+  ],
+  "starting_stacks": [
+   9650000,
+   6950000,
+   5750000,
+   8200000,
+   18625000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 AdJs",
+   "d dh p2 9c4s",
+   "d dh p3 9s7h",
+   "d dh p4 8c4c",
+   "d dh p5 5d2h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 6350000",
+   "p2 f"
+  ],
+  "pot": 7550000,
+  "error": null
+ },
+ {
+  "time": "1:26:20",
+  "variant": "NT",
+  "players": [
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN"
+  ],
+  "starting_stacks": [
+   5750000,
+   5750000,
+   8200000,
+   18625000,
+   10850000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Kc9c",
+   "d dh p2 Qh9h",
+   "d dh p3 9s3h",
+   "d dh p4 Kd4c",
+   "d dh p5 7d2d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 5150000",
+   "p2 cc",
+   "d db 6dAcTd",
+   "d db Jd",
+   "d db 8h"
+  ],
+  "pot": 10900000,
+  "error": null
+ },
+ {
+  "time": "1:29:00",
+  "variant": "NT",
+  "players": [
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI"
+  ],
+  "starting_stacks": [
+   10900000,
+   8200000,
+   18625000,
+   10850000,
+   600000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 6s3h",
+   "d dh p2 9s8h",
+   "d dh p3 Ad2h",
+   "d dh p4 Ks3c",
+   "d dh p5 4h2c",
+   "p3 cbr 10900000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 12400000,
+  "error": null
+ },
+ {
+  "time": "1:31:30",
+  "variant": "NT",
+  "players": [
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA"
+  ],
+  "starting_stacks": [
+   7000000,
+   20125000,
+   10850000,
+   600000,
+   10600000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 KcQs",
+   "d dh p2 Kd6h",
+   "d dh p3 KsQd",
+   "d dh p4 JsTd",
+   "d dh p5 9s5d",
+   "p3 cbr 1350000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2850000,
+  "error": null
+ },
+ {
+  "time": "1:33:18",
+  "variant": "NT",
+  "players": [
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU"
+  ],
+  "starting_stacks": [
+   18925000,
+   12350000,
+   1100000,
+   10600000,
+   6700000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 9d8d",
+   "d dh p2 AhJh",
+   "d dh p3 9c2c",
+   "d dh p4 7s6h",
+   "d dh p5 8c4c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 11750000",
+   "p2 f"
+  ],
+  "pot": 12950000,
+  "error": null
+ },
+ {
+  "time": "1:37:06",
+  "variant": "NT",
+  "players": [
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD"
+  ],
+  "starting_stacks": [
+   11150000,
+   1100000,
+   10600000,
+   6700000,
+   20125000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Qh9d",
+   "d dh p2 7s6c",
+   "d dh p3 9s2h",
+   "d dh p4 8h4s",
+   "d dh p5 8s2d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "d db 6h5c8d",
+   "d db 3h",
+   "d db Tc"
+  ],
+  "pot": 1700000,
+  "error": "ValueError('the pot is 1600000, but 1700000 is shown')"
+ },
+ {
+  "time": "1:39:30",
+  "variant": "NT",
+  "players": [
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN"
+  ],
+  "starting_stacks": [
+   1700000,
+   10600000,
+   6700000,
+   20125000,
+   10550000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 AsTh",
+   "d dh p2 Qc2h",
+   "d dh p3 Tc4s",
+   "d dh p4 Qd7c",
+   "d dh p5 Ac5c",
+   "p3 f",
+   "p4 cbr 1200000",
+   "p5 f",
+   "p1 cbr 1700000",
+   "p2 f",
+   "p4 cc",
+   "d db Kh6c2d",
+   "d db Jh",
+   "d db 2c"
+  ],
+  "pot": 4600000,
+  "error": null
+ },
+ {
+  "time": "1:44:00",
+  "variant": "NT",
+  "players": [
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI"
+  ],
+  "starting_stacks": [
+   9400000,
+   6700000,
+   18425000,
+   10550000,
+   4600000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Qh9d",
+   "d dh p2 Jc7c",
+   "d dh p3 9s4h",
+   "d dh p4 KdKc",
+   "d dh p5 Qs3h",
+   "p3 f",
+   "p4 cbr 1200000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2700000,
+  "error": null
+ },
+ {
+  "time": "1:47:48",
+  "variant": "NT",
+  "players": [
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA"
+  ],
+  "starting_stacks": [
+   5500000,
+   18425000,
+   12050000,
+   4600000,
+   9100000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 7d5d",
+   "d dh p2 5c3d",
+   "d dh p3 9h3s",
+   "d dh p4 KdJs",
+   "d dh p5 4h4d",
+   "p3 f",
+   "p4 cbr 4600000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 6100000,
+  "error": null
+ },
+ {
+  "time": "1:51:24",
+  "variant": "NT",
+  "players": [
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU"
+  ],
+  "starting_stacks": [
+   17225000,
+   11900000,
+   6100000,
+   8800000,
+   5200000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 6c2d",
+   "d dh p2 Ts5d",
+   "d dh p3 AcKd",
+   "d dh p4 Jh7c",
+   "d dh p5 Qh3c",
+   "p3 cbr 6100000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 8100000,
+  "error": null
+ },
+ {
+  "time": "1:51:54",
+  "variant": "NT",
+  "players": [
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD"
+  ],
+  "starting_stacks": [
+   10300000,
+   8100000,
+   8800000,
+   5200000,
+   16825000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Qs9c",
+   "d dh p2 8s5h",
+   "d dh p3 6h4s",
+   "d dh p4 As5s",
+   "d dh p5 Kc7c",
+   "p3 f",
+   "p4 cbr 5200000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 7200000,
+  "error": null
+ },
+ {
+  "time": "1:53:48",
+  "variant": "NT",
+  "players": [
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN"
+  ],
+  "starting_stacks": [
+   6500000,
+   8800000,
+   7200000,
+   16825000,
+   9900000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 8h3s",
+   "d dh p2 AsAd",
+   "d dh p3 Ah6c",
+   "d dh p4 QdJd",
+   "d dh p5 Qs7h",
+   "p3 f",
+   "p4 cbr 9900000",
+   "p5 f",
+   "p1 f",
+   "p2 cbr 8000000",
+   "p4 cc",
+   "d db 4d6hAc",
+   "d db Qh",
+   "d db 5h"
+  ],
+  "pot": 17200000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "1:56:06",
+  "variant": "NT",
+  "players": [
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI"
+  ],
+  "starting_stacks": [
+   17200000,
+   7200000,
+   8825000,
+   9900000,
+   6100000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Tc3c",
+   "d dh p2 8d7s",
+   "d dh p3 Jh6h",
+   "d dh p4 Js3s",
+   "d dh p5 AsTd",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 6100000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 8100000,
+  "error": null
+ },
+ {
+  "time": "1:57:36",
+  "variant": "NT",
+  "players": [
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA"
+  ],
+  "starting_stacks": [
+   5600000,
+   8825000,
+   9900000,
+   8100000,
+   16800000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 ThTd",
+   "d dh p2 Jc2d",
+   "d dh p3 9h8d",
+   "d dh p4 Jd6h",
+   "d dh p5 7h5s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 5600000",
+   "p2 f"
+  ],
+  "pot": 7200000,
+  "error": null
+ },
+ {
+  "time": "1:59:52",
+  "variant": "NT",
+  "players": [
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU"
+  ],
+  "starting_stacks": [
+   7225000,
+   9900000,
+   8100000,
+   16800000,
+   7200000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 8d2s",
+   "d dh p2 Kc4s",
+   "d dh p3 JsJc",
+   "d dh p4 7c2h",
+   "d dh p5 Th6s",
+   "p3 cbr 1600000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 3600000,
+  "error": null
+ },
+ {
+  "time": "2:00:48",
+  "variant": "NT",
+  "players": [
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD"
+  ],
+  "starting_stacks": [
+   8300000,
+   10100000,
+   16800000,
+   7200000,
+   6825000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Kc9c",
+   "d dh p2 8h4h",
+   "d dh p3 Ts5h",
+   "d dh p4 Jc5s",
+   "d dh p5 Tc2d",
+   "p3 cbr 1600000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 3600000,
+  "error": null
+ },
+ {
+  "time": "2:02:30",
+  "variant": "NT",
+  "players": [
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN"
+  ],
+  "starting_stacks": [
+   8500000,
+   18800000,
+   7200000,
+   6825000,
+   7900000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 8c5s",
+   "d dh p2 Js3d",
+   "d dh p4 5c4c",
+   "d dh p5 Ts7d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "2:03:18",
+  "variant": "NT",
+  "players": [
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI"
+  ],
+  "starting_stacks": [
+   19200000,
+   7200000,
+   6825000,
+   7900000,
+   8100000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Qc8d",
+   "d dh p2 Qd5d",
+   "d dh p3 Jh9h",
+   "d dh p4 2h2c",
+   "d dh p5 8h6h",
+   "p3 f",
+   "p4 cbr 4800000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 6800000,
+  "error": null
+ },
+ {
+  "time": "2:05:18",
+  "variant": "NT",
+  "players": [
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA"
+  ],
+  "starting_stacks": [
+   5600000,
+   6825000,
+   9900000,
+   8100000,
+   18800000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 7h3s",
+   "d dh p2 Kc5c",
+   "d dh p3 6c4s",
+   "d dh p4 8h4d",
+   "d dh p5 Kd3d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 6025000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 8025000,
+  "error": null
+ },
+ {
+  "time": "2:06:24",
+  "variant": "NT",
+  "players": [
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU"
+  ],
+  "starting_stacks": [
+   5225000,
+   9900000,
+   8100000,
+   20800000,
+   5200000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Ac3h",
+   "d dh p2 Ks2s",
+   "d dh p3 7c5s",
+   "d dh p4 KdTs",
+   "d dh p5 Jh5h",
+   "p3 f",
+   "p4 cbr 9100000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 11100000,
+  "error": null
+ },
+ {
+  "time": "2:07:30",
+  "variant": "NT",
+  "players": [
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD"
+  ],
+  "starting_stacks": [
+   8300000,
+   8100000,
+   22800000,
+   5200000,
+   4825000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 As9d",
+   "d dh p2 KdQd",
+   "d dh p3 AcJs",
+   "d dh p4 Th7s",
+   "d dh p5 Jh5d",
+   "p3 cbr 8300000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 10300000,
+  "error": null
+ },
+ {
+  "time": "2:09:00",
+  "variant": "NT",
+  "players": [
+   "HOLSKYI",
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN"
+  ],
+  "starting_stacks": [
+   6500000,
+   24800000,
+   5200000,
+   4825000,
+   7900000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Jd4d",
+   "d dh p2 KhQd",
+   "d dh p3 Js2d",
+   "d dh p4 9d7s",
+   "d dh p5 QsQc",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 4800000",
+   "p1 f",
+   "p2 cbr 7900000",
+   "p5 cc",
+   "d db 2s9sAd",
+   "d db 5h"
+  ],
+  "pot": 17000000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "2:13:50",
+  "variant": "NT",
+  "players": [
+   "MAEDA",
+   "ANGELOU",
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI"
+  ],
+  "starting_stacks": [
+   16100000,
+   5200000,
+   4825000,
+   17000000,
+   6100000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Kc8c",
+   "d dh p2 KdTc",
+   "d dh p4 6h6d",
+   "d dh p5 Qs9s",
+   "p3 f",
+   "p4 cbr 16100000",
+   "p5 f",
+   "p1 f",
+   "p2 cbr 4400000",
+   "p4 cc",
+   "d db 8s2d3h",
+   "d db 6c",
+   "d db Td"
+  ],
+  "pot": 10000000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "2:17:08",
+  "variant": "NT",
+  "players": [
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA"
+  ],
+  "starting_stacks": [
+   4825000,
+   22600000,
+   6100000,
+   15700000
+  ],
+  "antes": [
+   800000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   800000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 JsTc",
+   "d dh p2 4s2s",
+   "d dh p3 Th4c",
+   "d dh p4 9c6s",
+   "p2 f",
+   "p3 f",
+   "p4 cbr 4025000",
+   "p1 cc",
+   "d db Ac7dTd",
+   "d db 2c",
+   "d db 5s"
+  ],
+  "pot": 8850000,
+  "error": null
+ },
+ {
+  "time": "2:19:06",
+  "variant": "NT",
+  "players": [
+   "SEWARD",
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA"
+  ],
+  "starting_stacks": [
+   8850000,
+   22600000,
+   6100000,
+   11675000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 JhTd",
+   "d dh p2 AsQc",
+   "d dh p3 9d2s",
+   "d dh p4 Jc9c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 8850000",
+   "p2 cc",
+   "d db 5d8sKc",
+   "d db Jd",
+   "d db 2h"
+  ],
+  "pot": 18500000,
+  "error": null
+ },
+ {
+  "time": "2:22:30",
+  "variant": "NT",
+  "players": [
+   "COLEMAN",
+   "HOLSKYI",
+   "MAEDA",
+   "SEWARD"
+  ],
+  "starting_stacks": [
+   12950000,
+   6100000,
+   11675000,
+   18500000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 7s7d",
+   "d dh p2 Ad8d",
+   "d dh p3 Tc3s",
+   "d dh p4 Ks5c",
+   "p3 f",
+   "p4 cbr 12950000",
+   "p1 cc",
+   "p2 f",
+   "d db Kd5dJd",
+   "d db Ts",
+   "d db 6c"
+  ],
+  "pot": 27500000,
+  "error": null
+ },
+ {
+  "time": "2:27:42",
+  "variant": "NT",
+  "players": [
+   "HOLSKYI",
+   "MAEDA",
+   "SEWARD"
+  ],
+  "starting_stacks": [
+   4500000,
+   11675000,
+   33050000
+  ],
+  "antes": [
+   0,
+   800000,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Jh3c",
+   "d dh p2 6d4c",
+   "d dh p3 Qh6c",
+   "p3 cbr 1600000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 3600000,
+  "error": null
+ },
+ {
+  "time": "2:28:24",
+  "variant": "NT",
+  "players": [
+   "MAEDA",
+   "SEWARD",
+   "HOLSKYI"
+  ],
+  "starting_stacks": [
+   10075000,
+   35050000,
+   4100000
+  ],
+  "antes": [
+   0,
+   800000,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 AsQs",
+   "d dh p2 Tc5s",
+   "p3 f",
+   "p1 cbr 10075000",
+   "p2 f"
+  ],
+  "pot": 11675000,
+  "error": null
+ },
+ {
+  "time": "2:29:54",
+  "variant": "NT",
+  "players": [
+   "SEWARD",
+   "HOLSKYI",
+   "MAEDA"
+  ],
+  "starting_stacks": [
+   33450000,
+   4100000,
+   11675000
+  ],
+  "antes": [
+   0,
+   800000,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Jh4c",
+   "d dh p2 Tc5h",
+   "d dh p3 Ah9h",
+   "p3 cbr 4000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 6000000,
+  "error": null
+ },
+ {
+  "time": "2:31:00",
+  "variant": "NT",
+  "players": [
+   "HOLSKYI",
+   "MAEDA",
+   "SEWARD"
+  ],
+  "starting_stacks": [
+   2500000,
+   13675000,
+   33050000
+  ],
+  "antes": [
+   0,
+   800000,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Ah5h",
+   "d dh p2 Th9d",
+   "d dh p3 Ts6c",
+   "p3 cbr 1600000",
+   "p1 cbr 2500000",
+   "p2 f",
+   "p3 cc",
+   "d db 5dJh4s",
+   "d db 9s"
+  ],
+  "pot": 6600000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "2:33:54",
+  "variant": "NT",
+  "players": [
+   "MAEDA",
+   "SEWARD",
+   "HOLSKYI"
+  ],
+  "starting_stacks": [
+   12075000,
+   30550000,
+   6600000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Js3s",
+   "d dh p2 AhAc",
+   "d dh p3 4h2s",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 2500000,
+  "error": null
+ },
+ {
+  "time": "2:35:06",
+  "variant": "NT",
+  "players": [
+   "SEWARD",
+   "HOLSKYI",
+   "MAEDA"
+  ],
+  "starting_stacks": [
+   31050000,
+   6600000,
+   11575000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 9c6h",
+   "d dh p2 5d2s",
+   "d dh p3 Qc7h",
+   "p3 f",
+   "p1 cbr 5600000",
+   "p2 f"
+  ],
+  "pot": 7600000,
+  "error": null
+ },
+ {
+  "time": "2:36:00",
+  "variant": "NT",
+  "players": [
+   "HOLSKYI",
+   "MAEDA",
+   "SEWARD"
+  ],
+  "starting_stacks": [
+   4600000,
+   11575000,
+   33050000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 AsJd",
+   "d dh p2 8s2c",
+   "d dh p3 Ts9d",
+   "p3 cbr 10575000",
+   "p1 cbr 4600000",
+   "p2 f",
+   "p3 cc",
+   "d db 3d5h7h",
+   "d db 4d",
+   "d db 4s"
+  ],
+  "pot": 17175000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "2:38:00",
+  "variant": "NT",
+  "players": [
+   "MAEDA",
+   "SEWARD",
+   "HOLSKYI"
+  ],
+  "starting_stacks": [
+   9575000,
+   28450000,
+   11200000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 6c5h",
+   "d dh p2 7c5s",
+   "d dh p3 6s4c",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 2500000,
+  "error": null
+ },
+ {
+  "time": "2:39:24",
+  "variant": "NT",
+  "players": [
+   "SEWARD",
+   "HOLSKYI",
+   "MAEDA"
+  ],
+  "starting_stacks": [
+   28950000,
+   11200000,
+   9075000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 6c3s",
+   "d dh p2 9d7d",
+   "p3 f",
+   "p1 cbr 2000000",
+   "p2 cc",
+   "d db Ad9s8h",
+   "p1 cbr 1000000",
+   "p2 cc",
+   "d db As",
+   "p1 cc",
+   "p2 cc",
+   "d db 7c",
+   "p1 cbr 7200000",
+   "p2 cc"
+  ],
+  "pot": 21400000,
+  "error": null
+ },
+ {
+  "time": "2:42:54",
+  "variant": "NT",
+  "players": [
+   "HOLSKYI",
+   "MAEDA",
+   "SEWARD"
+  ],
+  "starting_stacks": [
+   21400000,
+   9075000,
+   18750000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 8c2s",
+   "d dh p2 Qh4d",
+   "d dh p3 Kd2d",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 2500000,
+  "error": null
+ },
+ {
+  "time": "2:44:54",
+  "variant": "NT",
+  "players": [
+   "MAEDA",
+   "SEWARD",
+   "HOLSKYI"
+  ],
+  "starting_stacks": [
+   9575000,
+   18750000,
+   20900000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 9s7c",
+   "d dh p2 8h5c",
+   "d dh p3 Js5h",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 2500000,
+  "error": null
+ },
+ {
+  "time": "2:45:48",
+  "variant": "NT",
+  "players": [
+   "SEWARD",
+   "HOLSKYI",
+   "MAEDA"
+  ],
+  "starting_stacks": [
+   19250000,
+   20900000,
+   9075000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 AhJc",
+   "d dh p2 Kh5d",
+   "d dh p3 KsJd",
+   "p3 cbr 5500000",
+   "p1 cbr 19250000",
+   "p2 f",
+   "p3 cc",
+   "d db 2d7hQs",
+   "d db 2s",
+   "d db Th"
+  ],
+  "pot": 26750000,
+  "error": null
+ },
+ {
+  "time": "2:49:12",
+  "variant": "NT",
+  "players": [
+   "HOLSKYI",
+   "SEWARD"
+  ],
+  "starting_stacks": [
+   18900000,
+   30325000
+  ],
+  "antes": [
+   0,
+   1000000
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 5s4d",
+   "d dh p2 Ac2c",
+   "p2 cc",
+   "p1 cc",
+   "d db Js9c9s",
+   "p1 cc",
+   "p2 cc",
+   "d db Qh",
+   "p1 cc",
+   "p2 cc",
+   "d db Ks",
+   "p1 cbr 1000000",
+   "p2 cc"
+  ],
+  "pot": 5000000,
+  "error": null
+ },
+ {
+  "time": "2:53:54",
+  "variant": "NT",
+  "players": [
+   "SEWARD",
+   "HOLSKYI"
+  ],
+  "starting_stacks": [
+   33325000,
+   15900000
+  ],
+  "antes": [
+   0,
+   1000000
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 As8d",
+   "d dh p2 Qd2h",
+   "p2 cbr 2000000",
+   "p1 cbr 15900000",
+   "p2 f"
+  ],
+  "pot": 18900000,
+  "error": null
+ },
+ {
+  "time": "2:55:12",
+  "variant": "NT",
+  "players": [
+   "HOLSKYI",
+   "SEWARD"
+  ],
+  "starting_stacks": [
+   13900000,
+   35325000
+  ],
+  "antes": [
+   0,
+   1000000
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 AsJs",
+   "d dh p2 Ac8d",
+   "p2 cbr 12900000",
+   "p1 cc",
+   "d db 4d7h9d",
+   "d db Jh"
+  ],
+  "pot": 26800000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "2:57:12",
+  "variant": "NT",
+  "players": [
+   "SEWARD",
+   "HOLSKYI"
+  ],
+  "starting_stacks": [
+   22425000,
+   26800000
+  ],
+  "antes": [
+   0,
+   1000000
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Ac2h",
+   "d dh p2 Qh3s",
+   "p2 cbr 2000000",
+   "p1 cbr 21425000",
+   "p2 f"
+  ],
+  "pot": 24425000,
+  "error": null
+ },
+ {
+  "time": "2:59:48",
+  "variant": "NT",
+  "players": [
+   "HOLSKYI",
+   "SEWARD"
+  ],
+  "starting_stacks": [
+   24800000,
+   24425000
+  ],
+  "antes": [
+   0,
+   1000000
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Ah5h",
+   "d dh p2 Kh4s",
+   "p2 cc",
+   "p1 cc",
+   "d db 7dAcQd",
+   "p1 cc",
+   "p2 cc",
+   "d db 9c",
+   "p1 cbr 2500000",
+   "p2 f"
+  ],
+  "pot": 5500000,
+  "error": null
+ },
+ {
+  "time": "3:01:24",
+  "variant": "NT",
+  "players": [
+   "SEWARD",
+   "HOLSKYI"
+  ],
+  "starting_stacks": [
+   23425000,
+   25800000
+  ],
+  "antes": [
+   0,
+   1000000
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Jd8s",
+   "d dh p2 JhTd",
+   "p2 cbr 2000000",
+   "p1 cc",
+   "d db Qs2h9c",
+   "p1 cc",
+   "p2 cc",
+   "d db 3s",
+   "p1 cc",
+   "p2 cbr 6000000",
+   "p1 f"
+  ],
+  "pot": 11000000,
+  "error": null
+ },
+ {
+  "time": "3:04:12",
+  "variant": "NT",
+  "players": [
+   "HOLSKYI",
+   "SEWARD"
+  ],
+  "starting_stacks": [
+   28800000,
+   20425000
+  ],
+  "antes": [
+   0,
+   1000000
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 8c3h",
+   "d dh p2 Ah6h",
+   "p2 cc",
+   "p1 cc",
+   "d db JsQd5c",
+   "p1 cc",
+   "p2 cc",
+   "d db 5s",
+   "p1 cc",
+   "p2 cc",
+   "d db Td",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 3000000,
+  "error": null
+ },
+ {
+  "time": "3:06:06",
+  "variant": "NT",
+  "players": [
+   "SEWARD",
+   "HOLSKYI"
+  ],
+  "starting_stacks": [
+   20425000,
+   28800000
+  ],
+  "antes": [
+   0,
+   1000000
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 6h3c",
+   "d dh p2 KdTs",
+   "p2 cc",
+   "p1 cc",
+   "d db 3s5cKc",
+   "p1 cc",
+   "p2 cbr 1000000",
+   "p1 cc",
+   "d db 5s",
+   "p1 cc",
+   "p2 cbr 3500000",
+   "p1 cc",
+   "d db 6s",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 12000000,
+  "error": null
+ },
+ {
+  "time": "3:08:48",
+  "variant": "NT",
+  "players": [
+   "HOLSKYI",
+   "SEWARD"
+  ],
+  "starting_stacks": [
+   35300000,
+   13925000
+  ],
+  "antes": [
+   0,
+   1000000
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Th5s",
+   "d dh p2 Tc3h",
+   "p2 cc",
+   "p1 cbr 2000000",
+   "p2 cc",
+   "d db AdTsQh",
+   "p1 cc",
+   "p2 cc",
+   "d db 7h",
+   "p1 cbr 1000000",
+   "p2 cc",
+   "d db Qs",
+   "p1 cbr 1000000",
+   "p2 cc"
+  ],
+  "pot": 9000000,
+  "error": null
+ },
+ {
+  "time": "3:12:06",
+  "variant": "NT",
+  "players": [
+   "SEWARD",
+   "HOLSKYI"
+  ],
+  "starting_stacks": [
+   14425000,
+   34800000
+  ],
+  "antes": [
+   0,
+   1000000
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 6s6c",
+   "d dh p2 Jc9d",
+   "p2 cc",
+   "p1 cbr 13425000",
+   "p2 f"
+  ],
+  "pot": 15425000,
+  "error": null
+ },
+ {
+  "time": "3:13:24",
+  "variant": "NT",
+  "players": [
+   "HOLSKYI",
+   "SEWARD"
+  ],
+  "starting_stacks": [
+   33800000,
+   15425000
+  ],
+  "antes": [
+   0,
+   1200000
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 Ac3s",
+   "d dh p2 4s2s",
+   "p2 cc",
+   "p1 cc",
+   "d db Qd5sQc",
+   "p1 cc",
+   "p2 cbr 1200000",
+   "p1 cc",
+   "d db Kd",
+   "p1 cc",
+   "p2 cbr 4000000",
+   "p1 f"
+  ],
+  "pot": 10000000,
+  "error": null
+ },
+ {
+  "time": "3:15:42",
+  "variant": "NT",
+  "players": [
+   "SEWARD",
+   "HOLSKYI"
+  ],
+  "starting_stacks": [
+   19025000,
+   30200000
+  ],
+  "antes": [
+   0,
+   1200000
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 Jh2c",
+   "d dh p2 8d7h",
+   "p2 cc",
+   "p1 cc",
+   "d db 3s5d2h",
+   "p1 cc",
+   "p2 cbr 1200000",
+   "p1 cc",
+   "d db Qc",
+   "p1 cc",
+   "p2 cbr 3500000",
+   "p1 cc",
+   "d db 6d",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 13000000,
+  "error": null
+ },
+ {
+  "time": "3:19:00",
+  "variant": "NT",
+  "players": [
+   "HOLSKYI",
+   "SEWARD"
+  ],
+  "starting_stacks": [
+   24300000,
+   24925000
+  ],
+  "antes": [
+   0,
+   1200000
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 KsTh",
+   "d dh p2 JsTs",
+   "p2 cc",
+   "p1 cc",
+   "d db Td9h2d",
+   "p1 cc",
+   "p2 cbr 1200000",
+   "p1 cbr 4000000",
+   "p2 cbr 21900000",
+   "p1 cc",
+   "d db Qh",
+   "d db Kc"
+  ],
+  "pot": 47400000,
+  "error": null
+ }
+]

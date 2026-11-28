@@ -1,0 +1,197 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [500000, 1000000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1000000
+starting_stacks = [10400000, 18500000, 35000000, 79700000, 96900000, 15600000, 25600000, 14100000, 29200000]
+actions = ['d dh p1 AsTd', 'd dh p2 Ah9h', 'd dh p3 Ks4d', 'd dh p4 Tc3s', 'd dh p5 Ts4s', 'd dh p6 Ad7d', 'd dh p7 Th3d', 'd dh p8 Js2h', 'd dh p9 Jh5d', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 2000000', 'p7 f', 'p8 f', 'p9 f', 'p1 f', 'p2 cc', 'd db QhJd6c', 'p2 cc', 'p6 cbr 1500000', 'p2 cc', 'd db 3h', 'p2 cc', 'p6 cc', 'd db Qc', 'p2 cbr 12100000', 'p6 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #21 $1.5K MONSTER STACK (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 1
+players = ['TEUSL', 'SIMAO', 'MOOLHUIZEN', 'SPINELLA', 'JUKICH', 'CARIDADE', 'ZARRIN', 'AGATA', 'ANDERSON']
+finishing_stacks = [9900000, 22500000, 35000000, 79700000, 96900000, 12100000, 25600000, 14100000, 29200000]
+_time = '0:02:18'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1200000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [600000, 1200000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1200000
+starting_stacks = [76100000, 101100000, 12100000, 25600000, 14100000, 29200000, 9900000, 21500000, 35400000]
+actions = ['d dh p1 Ad8c', 'd dh p2 Ts9d', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 5d5c', 'd dh p7 Tc7d', 'd dh p8 9c7c', 'd dh p9 KhQd', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 cc', 'p1 cbr 4700000', 'p2 f', 'p9 cc', 'd db Ah3hAc', 'p1 cbr 2000000', 'p9 cc', 'd db 2s', 'p1 cbr 6300000', 'p9 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #21 $1.5K MONSTER STACK (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 2
+players = ['SPINELLA', 'JUKICH', 'CARIDADE', 'ZARRIN', 'AGATA', 'ANDERSON', 'TEUSL', 'SIMAO', 'MOOLHUIZEN']
+finishing_stacks = [85200000, 98700000, 12100000, 25600000, 14100000, 29200000, 9900000, 21500000, 28700000]
+_time = '0:06:56'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1200000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [600000, 1200000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1200000
+starting_stacks = [98700000, 12100000, 25600000, 14100000, 29200000, 9900000, 21500000, 28700000, 85200000]
+actions = ['d dh p1 2s2c', 'd dh p2 Qh8c', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 TsTc', 'd dh p6 8s2h', 'd dh p7 9d4c', 'd dh p8 As4s', 'd dh p9 Kd8h', 'p3 f', 'p4 f', 'p5 cbr 2400000', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 cbr 4100000', 'p2 f', 'p5 cc', 'd db 6c8d7h', 'p1 cbr 5500000', 'p5 cc', 'd db Td', 'p1 cc', 'p5 cc', 'd db Ah', 'p1 cbr 13000000', 'p5 cc', 'p1 sm 2s2c', 'p5 sm TsTc']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #21 $1.5K MONSTER STACK (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 3
+players = ['JUKICH', 'CARIDADE', 'ZARRIN', 'AGATA', 'ANDERSON', 'TEUSL', 'SIMAO', 'MOOLHUIZEN', 'SPINELLA']
+finishing_stacks = [76100000, 9700000, 25600000, 14100000, 54200000, 9900000, 21500000, 28700000, 85200000]
+_time = '0:11:56'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1500000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 1500000, 0, 0, 0, 0, 0, 0]
+min_bet = 1500000
+starting_stacks = [37000000, 18500000, 59800000, 5900000, 29100000, 22900000, 88300000, 63500000]
+actions = ['d dh p1 Qc7h', 'd dh p2 8d3h', 'd dh p3 3c2h', 'd dh p4 Ah5c', 'd dh p5 5s4h', 'd dh p6 As3s', 'd dh p7 Qs8c', 'd dh p8 6s6h', 'p3 f', 'p4 cbr 5900000', 'p5 f', 'p6 f', 'p7 f', 'p8 cc', 'p1 f', 'p2 f', 'p4 sm Ah5c', 'p8 sm 6s6h', 'd db Kc2s7d', 'd db Jd', 'd db 9h']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #21 $1.5K MONSTER STACK (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 4
+players = ['ZARRIN', 'AGATA', 'ANDERSON', 'TEUSL', 'SIMAO', 'MOOLHUIZEN', 'SPINELLA', 'JUKICH']
+finishing_stacks = [36000000, 15500000, 59800000, 0, 29100000, 22900000, 88300000, 73400000]
+_time = '0:17:08'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1500000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 1500000, 0, 0, 0, 0, 0]
+min_bet = 1500000
+starting_stacks = [19900000, 88300000, 81400000, 42000000, 14500000, 53800000, 25100000]
+actions = ['d dh p1 Ah2d', 'd dh p2 Js9c', 'd dh p3 Ad9d', 'd dh p4 QsTs', 'd dh p5 8h3h', 'd dh p6 9h3c', 'd dh p7 AsKs', 'p3 cbr 3000000', 'p4 cc', 'p5 f', 'p6 f', 'p7 cbr 25100000', 'p1 f', 'p2 f', 'p3 f', 'p4 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #21 $1.5K MONSTER STACK (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 5
+players = ['MOOLHUIZEN', 'SPINELLA', 'JUKICH', 'ZARRIN', 'AGATA', 'ANDERSON', 'SIMAO']
+finishing_stacks = [18900000, 85300000, 78400000, 39000000, 14500000, 53800000, 35100000]
+_time = '0:20:14'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1500000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 1500000, 0, 0, 0, 0, 0]
+min_bet = 1500000
+starting_stacks = [36000000, 14500000, 57800000, 35100000, 18900000, 82300000, 80400000]
+actions = ['d dh p1 Jh5c', 'd dh p2 KsJd', 'd dh p3 6s4c', 'd dh p4 9c7s', 'd dh p5 6d5d', 'd dh p6 Js9h', 'd dh p7 Ah8s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 3000000', 'p1 f', 'p2 cbr 13000000', 'p7 cc', 'p2 sm KsJd', 'p7 sm Ah8s', 'd db Ac8d9s', 'd db 8c', 'd db Qs']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #21 $1.5K MONSTER STACK (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 6
+players = ['ZARRIN', 'AGATA', 'ANDERSON', 'SIMAO', 'MOOLHUIZEN', 'SPINELLA', 'JUKICH']
+finishing_stacks = [35000000, 0, 57800000, 35100000, 18900000, 82300000, 95900000]
+_time = '0:22:18'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1500000, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 1500000, 0, 0, 0, 0]
+min_bet = 1500000
+starting_stacks = [57800000, 35100000, 18900000, 82300000, 95900000, 35000000]
+actions = ['d dh p1 ????', 'd dh p2 Ah8h', 'd dh p3 KhKc', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 ????', 'p3 cbr 18900000', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'p3 sm KhKc', 'p2 sm Ah8h', 'd db 5dTc5s', 'd db Th', 'd db Jc']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #21 $1.5K MONSTER STACK (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 7
+players = ['ANDERSON', 'SIMAO', 'MOOLHUIZEN', 'SPINELLA', 'JUKICH', 'ZARRIN']
+finishing_stacks = [56800000, 14700000, 40300000, 82300000, 95900000, 35000000]
+_time = '0:24:54'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1500000, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 1500000, 0, 0, 0, 0]
+min_bet = 1500000
+starting_stacks = [14700000, 40300000, 82300000, 95900000, 35000000, 56800000]
+actions = ['d dh p1 AsTh', 'd dh p2 8d7s', 'd dh p3 6s3s', 'd dh p4 7d7c', 'd dh p5 Js5s', 'd dh p6 9h8c', 'p3 f', 'p4 cbr 3000000', 'p5 f', 'p6 f', 'p1 cbr 14700000', 'p2 f', 'p4 cc', 'p1 sm AsTh', 'p4 sm 7d7c', 'd db 9sQhJc', 'd db Kd', 'd db 2s']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #21 $1.5K MONSTER STACK (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 8
+players = ['SIMAO', 'MOOLHUIZEN', 'SPINELLA', 'JUKICH', 'ZARRIN', 'ANDERSON']
+finishing_stacks = [32400000, 37300000, 82300000, 81200000, 35000000, 56800000]
+_time = '0:26:18'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [54300000, 30900000, 76100000, 51500000, 77200000, 35000000]
+actions = ['d dh p1 KhTh', 'd dh p2 Ac7s', 'd dh p3 6s3h', 'd dh p4 9c7d', 'd dh p5 3s2s', 'd dh p6 AdKs', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 4500000', 'p1 cc', 'p2 cc', 'd db 9s4sJh', 'p1 cc', 'p2 cc', 'p6 cc', 'd db 2d', 'p1 cbr 6500000', 'p2 f', 'p6 cc', 'd db 4d', 'p1 cbr 24000000', 'p6 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #21 $1.5K MONSTER STACK (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 9
+players = ['ANDERSON', 'SIMAO', 'MOOLHUIZEN', 'SPINELLA', 'JUKICH', 'ZARRIN']
+finishing_stacks = [71800000, 24400000, 76100000, 51500000, 77200000, 24000000]
+_time = '0:29:42'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [44500000, 67700000, 38000000, 96300000, 19400000, 59100000]
+actions = ['d dh p1 9d7d', 'd dh p2 Jc9s', 'd dh p3 AhQs', 'd dh p4 Td7c', 'd dh p5 KcQh', 'd dh p6 Jd5d', 'p3 cbr 4000000', 'p4 f', 'p5 cbr 19400000', 'p6 f', 'p1 f', 'p2 f', 'p3 cc', 'p5 sm KcQh', 'p3 sm AhQs', 'd db 9h4h2s', 'd db Kh', 'd db 6c']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #21 $1.5K MONSTER STACK (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 10
+players = ['SPINELLA', 'JUKICH', 'ZARRIN', 'ANDERSON', 'SIMAO', 'MOOLHUIZEN']
+finishing_stacks = [43500000, 63700000, 18600000, 96300000, 43800000, 59100000]
+_time = '0:34:02'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2500000, 0, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [54100000, 43500000, 74900000, 12400000, 96300000, 43800000]
+actions = ['d dh p1 Tc9h', 'd dh p2 Ks7h', 'd dh p3 5s5d', 'd dh p4 Qs2h', 'd dh p5 AhQh', 'd dh p6 JsTh', 'p3 cbr 5000000', 'p4 f', 'p5 cc', 'p6 f', 'p1 f', 'p2 f', 'd db 3dAcKc', 'p3 cbr 4500000', 'p5 cc', 'd db 4h', 'p3 cbr 13000000', 'p5 cc', 'd db 2s', 'p3 cbr 52400000', 'p5 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #21 $1.5K MONSTER STACK (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 11
+players = ['MOOLHUIZEN', 'SPINELLA', 'JUKICH', 'ZARRIN', 'ANDERSON', 'SIMAO']
+finishing_stacks = [52900000, 38500000, 103600000, 12400000, 73800000, 43800000]
+_time = '0:38:18'

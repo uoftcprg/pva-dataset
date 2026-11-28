@@ -1,0 +1,73 @@
+[1]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [2135000, 7110000, 995000, 4735000, 615000, 1285000, 4460000]
+actions = ['d dh p1 7d4d3c2s2d', 'd dh p2 KdQdQcTc7h', 'd dh p3 ??????????', 'd dh p4 AhKhTs5h4h', 'd dh p5 ??????????', 'd dh p6 Th8s5c4s3s', 'd dh p7 AsTd6h5s3h', 'p3 f', 'p4 cbr 180000', 'p5 f', 'p6 f', 'p7 cc', 'p1 f', 'p2 cc', 'd db Jd7c8d', 'p2 cc', 'p4 cc', 'p7 cc', 'd db Ac', 'p2 cbr 250000', 'p4 f', 'p7 cc', 'd db 9h', 'p2 cbr 900000', 'p7 cc', 'p2 sm KdQdQcTc7h', 'p7 sm AsTd6h5s3h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HELLMUTH', 'JUVANCIC', 'LAMBE', 'EDENGREN', 'CHU', 'SEIDENSTICKER', 'ADCOCK']
+finishing_stacks = [2095000, 7180000, 995000, 4555000, 615000, 1285000, 4610000]
+_time = '0:24:12'
+_note = '''The pipeline keeps this hand, but its version has 'p2 cc' where the checked hand has 'p2 cbr 900000'; this is the hand as checked against the frames. The river was not checked through: Juvancic's BET 900K (pot 2,060,000) flashes at 0:27:15-0:27:16 and the result shows POT 2,960,000 (0:27:16.5), so Adcock called 900K; changed the river to p2 cbr 900000, p7 cc and the pot to 2,960,000. Checked all five shown hands, the board Jd7c8d Ac 9h and the other actions; Juvancic (Q-high straight) and Adcock (8-7-5-3-A low) split, shown +70K and +150K (0:27:16), matching the next TABLE (0:27:36).'''
+
+[2]
+variant = 'PO/8'
+ante_trimming_status = false
+pot_limit_overbetting_status = true
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [8575000, 4105000, 2340000, 2890000, 3425000]
+actions = ['d dh p1 KdJs5d4h', 'd dh p2 AsAhKc8h', 'd dh p3 Th9h4s3s', 'd dh p4 Ad7s5c2d', 'd dh p5 QsQh9d3c', 'p3 f', 'p4 cbr 350000', 'p5 f', 'p1 f', 'p2 cbr 2890000', 'p4 cc', 'p2 sm AsAhKc8h', 'p4 sm Ad7s5c2d', 'd db TsKhTd', 'd db Ac', 'd db 4c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH']
+finishing_stacks = [8525000, 7045000, 2340000, 0, 3425000]
+_time = '1:49:18'
+_note = '''The pipeline keeps this hand, but its version has 'p2 cbr 1200000' where the checked hand has 'p2 cbr 2890000'; this is the hand as checked against the frames. The graphic shows Edengren 3-BET TO 2.89M (1:50:40, pot 3,390,000), Adcock's whole stack, which is over the pot-limit maximum of 1.2M, then Adcock ALL IN 2.89M (1:51:12, pot 5,930,000); the frames between are wide shots without graphics. Kept as broadcast with pot_limit_overbetting_status (2023 WSOP Tournament Rules, Pot Limit d: an over-bet stands once significant action follows), with Adcock calling all-in; the true raise size is never shown, and a pot raise, Adcock's all-in and Edengren's call would end the same. Cards, board Ts Kh Td Ac 4c (green Ac, 1:52:24) and the result (Edengren +2.94M, Adcock eliminated, 1:52:32; TABLE 1:53:48) checked.'''
+
+[3]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0]
+min_bet = 100000
+starting_stacks = [7145000, 2240000, 2675000, 9275000]
+actions = ['d dh p1 AsQcJd9s5d', 'd dh p2 KdQhTd3h2h', 'd dh p3 JhThTc3d2d', 'd dh p4 Kc9h5s5h4d', 'p3 f', 'p4 f', 'p1 cc', 'p2 cc', 'd db AhJs8d', 'p1 cbr 300000', 'p2 cbr 900000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['EDENGREN', 'SEIDENSTICKER', 'HELLMUTH', 'JUVANCIC']
+finishing_stacks = [6745000, 2640000, 2675000, 9275000]
+_time = '2:11:48'
+_note = '''The pipeline keeps this hand, but its version has 'd db AhJc8d' where the checked hand has 'd db AhJs8d'; this is the hand as checked against the frames. Checked against the frames, nothing changed: Big O with the TABLE at 2:11:48, all four five-card hands (2:12:22-2:12:50; Edengren holds the black As), Hellmuth and Juvancic fold, Edengren completes and Seidensticker checks, flop Ah Js 8d (the J is a black spade at 2:12:58-2:14:04, though the log reads it four ways), Edengren bets 300K, Seidensticker raises to 900K and Edengren folds (Seidensticker +400K at 2:14:04). The finishing stacks match the TABLE at 2:14:12.'''
+
+[4]
+variant = 'P5O/8'
+ante_trimming_status = false
+pot_limit_overbetting_status = true
+antes = [0, 120000, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0]
+min_bet = 120000
+starting_stacks = [2640000, 2675000, 9275000, 6745000]
+actions = ['d dh p1 Ts8h7s5s2h', 'd dh p2 Ad8s3s3h2c', 'd dh p3 KdQcJdThTc', 'd dh p4 AsJc9c6h4c', 'p3 cc', 'p4 f', 'p1 cc', 'p2 cc', 'd db 8c5dQd', 'p1 cc', 'p2 cbr 480000', 'p3 cc', 'p1 f', 'd db Kc', 'p2 cc', 'p3 cbr 1460000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['SEIDENSTICKER', 'HELLMUTH', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [2520000, 1955000, 10115000, 6745000]
+_time = '2:14:12'
+_note = '''The pipeline keeps this hand, but its version has 'p3 cbr 1440000' where the checked hand has 'p3 cbr 1460000'; this is the hand as checked against the frames. Juvancic's turn bet is shown as BET 1.46M with POT 2,900,000 (2:16:57), but the pot before it was 1,440,000 (2:16:56), so it is 20K over the pot limit; kept as broadcast with pot_limit_overbetting_status (2023 WSOP Tournament Rules, Pot Limit d), as an over-bet that stood: Hellmuth folds (2:18:28) and the bet is returned. Everything else checked: Big O at 60K/120K-120K(BB) with the TABLE at 2:14:54, all four five-card hands (2:15:10-2:15:46), the board 8c 5d Qd Kc, the actions, and Juvancic +840K (2:18:28; TABLE 2:18:42).'''

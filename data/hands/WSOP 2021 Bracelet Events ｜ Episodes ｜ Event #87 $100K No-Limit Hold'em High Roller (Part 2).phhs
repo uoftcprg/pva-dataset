@@ -1,0 +1,251 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [0, 300000, 0]
+min_bet = 300000
+starting_stacks = [10225000, 10675000, 17500000]
+actions = ['d dh p1 Jh9s', 'd dh p2 4c3h', 'd dh p3 8c2d', 'p3 cbr 600000', 'p1 f', 'p2 cc', 'd db 6d7sKh', 'p2 cc', 'p3 cbr 500000', 'p2 cc', 'd db Jc', 'p2 cc', 'p3 cc', 'd db Js', 'p2 cbr 1800000', 'p3 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #87 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 1
+players = ['RABICHOW', 'ADDAMO', 'SOVEREL']
+finishing_stacks = [10225000, 11775000, 16400000]
+_time = '0:01:52'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [12325000, 9525000, 16550000]
+actions = ['d dh p1 AdJs', 'd dh p2 Ac2d', 'd dh p3 AhTd', 'p3 cbr 600000', 'p1 cc', 'p2 cc', 'd db 8d5d7h', 'p1 cc', 'p2 cc', 'p3 cc', 'd db 6d', 'p1 cc', 'p2 cc', 'p3 cbr 525000', 'p1 cbr 1900000', 'p2 f', 'p3 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #87 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 2
+players = ['ADDAMO', 'RABICHOW', 'SOVEREL']
+finishing_stacks = [14350000, 8625000, 15425000]
+_time = '0:05:32'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [14825000, 15100000, 8475000]
+actions = ['d dh p1 Kh3h', 'd dh p2 8s3c', 'd dh p3 ????', 'p3 f', 'p1 cc', 'p2 cc', 'd db Ah8hQc', 'p1 cbr 300000', 'p2 cc', 'd db Qs', 'p1 cc', 'p2 cbr 375000', 'p1 cc', 'd db 8d', 'p1 cc', 'p2 cbr 2900000', 'p1 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #87 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 3
+players = ['SOVEREL', 'ADDAMO', 'RABICHOW']
+finishing_stacks = [13850000, 16075000, 8475000]
+_time = '0:10:12'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [12650000, 19750000, 6000000]
+actions = ['d dh p1 Qs6c', 'd dh p2 9s5c', 'd dh p3 As3s', 'p3 cbr 6000000', 'p1 f', 'p2 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #87 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 4
+players = ['SOVEREL', 'ADDAMO', 'RABICHOW']
+finishing_stacks = [12450000, 18950000, 7000000]
+_time = '0:15:34'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [18950000, 7000000, 12450000]
+actions = ['d dh p1 4h3c', 'd dh p2 9d5h', 'd dh p3 9s2d', 'p3 f', 'p1 cc', 'p2 cc', 'd db KdTd7d', 'p1 cc', 'p2 cbr 600000', 'p1 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #87 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 5
+players = ['ADDAMO', 'RABICHOW', 'SOVEREL']
+finishing_stacks = [18550000, 7400000, 12450000]
+_time = '0:16:18'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [7900000, 11450000, 19050000]
+actions = ['d dh p1 KsTh', 'd dh p2 Kd8d', 'd dh p3 QdQc', 'p3 cbr 800000', 'p1 cbr 2100000', 'p2 f', 'p3 cbr 3400000', 'p1 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #87 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 6
+players = ['RABICHOW', 'SOVEREL', 'ADDAMO']
+finishing_stacks = [5800000, 10650000, 21950000]
+_time = '0:19:42'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [10650000, 21950000, 5800000]
+actions = ['d dh p1 9d9c', 'd dh p2 As7h', 'd dh p3 8s4s', 'p3 f', 'p1 cc', 'p2 cbr 10700000', 'p1 cc', 'p2 sm As7h', 'p1 sm 9d9c', 'd db KhJh5h', 'd db 3s', 'd db 3c']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #87 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 7
+players = ['SOVEREL', 'ADDAMO', 'RABICHOW']
+finishing_stacks = [21700000, 10900000, 5800000]
+_time = '0:23:30'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [19700000, 10700000, 8000000]
+actions = ['d dh p1 9s6c', 'd dh p2 3s3c', 'd dh p3 ????', 'p3 f', 'p1 cbr 1200000', 'p2 cbr 10300000', 'p1 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #87 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 8
+players = ['SOVEREL', 'ADDAMO', 'RABICHOW']
+finishing_stacks = [18500000, 11900000, 8000000]
+_time = '0:27:16'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [11900000, 8000000, 18500000]
+actions = ['d dh p1 JdTd', 'd dh p2 8c5h', 'd dh p3 AcJs', 'p3 cbr 800000', 'p1 cbr 6000000', 'p2 f', 'p3 cbr 11900000', 'p1 cc', 'p3 sm AcJs', 'p1 sm JdTd', 'd db 3h7c3s', 'd db Th', 'd db 6h']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #87 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 9
+players = ['ADDAMO', 'RABICHOW', 'SOVEREL']
+finishing_stacks = [24600000, 7200000, 6600000]
+_time = '0:28:24'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [6200000, 5600000, 26600000]
+actions = ['d dh p1 4h3d', 'd dh p2 Jh2c', 'd dh p3 5d4c', 'p3 cbr 800000', 'p1 f', 'p2 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #87 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 10
+players = ['RABICHOW', 'SOVEREL', 'ADDAMO']
+finishing_stacks = [6000000, 4800000, 27600000]
+_time = '0:31:40'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [28000000, 6000000, 4400000]
+actions = ['d dh p1 AsJd', 'd dh p2 Qs9c', 'd dh p3 AhTd', 'p3 cbr 4400000', 'p1 cc', 'p2 f', 'p3 sm AhTd', 'p1 sm AsJd', 'd db JsJcTh', 'd db Ks', 'd db 2c']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #87 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 11
+players = ['ADDAMO', 'RABICHOW', 'SOVEREL']
+finishing_stacks = [33400000, 5000000, 0]
+_time = '0:32:54'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [6000000, 32400000]
+actions = ['d dh p1 Qh8c', 'd dh p2 8h4d', 'p2 cc', 'p1 cc', 'd db JcAsQd', 'p1 cc', 'p2 cbr 500000', 'p1 cc', 'd db Qc', 'p1 cc', 'p2 cc', 'd db Jh', 'p1 cbr 4500000', 'p2 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #87 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 12
+players = ['RABICHOW', 'ADDAMO']
+finishing_stacks = [7000000, 31400000]
+_time = '0:35:52'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [31400000, 7000000]
+actions = ['d dh p1 Kc5s', 'd dh p2 Ts7d', 'p2 cc', 'p1 cbr 7000000', 'p2 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #87 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 13
+players = ['ADDAMO', 'RABICHOW']
+finishing_stacks = [31900000, 6500000]
+_time = '0:38:18'
+
+[14]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [6500000, 31900000]
+actions = ['d dh p1 As6h', 'd dh p2 Kc2s', 'p2 cbr 6000000', 'p1 cc', 'p2 sm Kc2s', 'p1 sm As6h', 'd db 2h5h5d', 'd db Qs', 'd db 7h']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #87 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 14
+players = ['RABICHOW', 'ADDAMO']
+finishing_stacks = [0, 38400000]
+_time = '0:40:00'

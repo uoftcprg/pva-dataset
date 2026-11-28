@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0]
+min_bet = 1600000
+starting_stacks = [109600000, 33200000, 139600000, 19600000]
+actions = ['d dh p1 AcJs', 'd dh p2 Kd4s', 'd dh p3 ????', 'd dh p4 Ad6s', 'p3 f', 'p4 cbr 19600000', 'p1 cbr 37600000', 'p2 f', 'p1 sm AcJs', 'p4 sm Ad6s', 'd db 4h3d9d', 'd db 5h', 'd db As']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #50 $1.5K Monster Stack'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['KATAYAMA', 'CHAUVE', 'MCCUE-UNCIANO', 'HANSON']
+finishing_stacks = [132400000, 30000000, 139600000, 0]
+_time = '0:12:08'
+_note = '''Katayama's 3-bet is shown as 3-BET TO 31.6M (0:12:30), which is Chauve's all-in total (Chauve BB shows 30M TO CALL, his whole stack), below the legal minimum after Hanson's all-in raise to 19.6M; written as the minimum re-raise to 37.6M, and Chauve folds. Pot set to the 42,400,000 shown from 0:12:36 to 0:14:06 (the 54.4M at 0:12:30 counts the effective 31.6M); cards and board 4h3d9d 5h As checked at 0:12:30-0:14:06.'''

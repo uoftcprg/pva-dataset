@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4600000, 0, 0, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0, 0, 0]
+min_bet = 6000000
+starting_stacks = [178000000, 10600000, 66800000, 72600000, 171500000, 120000000]
+actions = ['d dh p1 Qc6d', 'd dh p2 8c6c', 'd dh p3 9s3h', 'd dh p4 Kh6h', 'd dh p5 2h2d', 'd dh p6 Jc8s', 'p3 f', 'p4 f', 'p5 f', 'p6 cc', 'p1 cc', 'd db Kc4s4d', 'p1 cc', 'p6 cc', 'd db Ac', 'p1 cc', 'p6 cc', 'd db Qh', 'p1 cc', 'p6 cc', 'p1 sm Qc6d', 'p2 sm 8c6c', 'p6 sm Jc8s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #20 $300 Gladiators of Poker'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['WINTERS', 'KIM', 'MORGAN', 'VU', 'HERRICK', 'BRITTON']
+finishing_stacks = [194600000, 0, 66800000, 72600000, 171500000, 114000000]
+_time = '2:05:30'
+_note = '''Kim (BB, 10.6M) could not cover both the 6M blind and the 6M BB ante; Britton's CALL 6M (2:07:24) and Winters' CALL 3M (2:07:36) show the blind was full, so Kim's ante is lowered to 4.6M. This gives the shown pots 13.6M (2:06:34) and 22.6M (2:07:36), and Winters' 194,600,000 in the 2:08:18 TABLE.'''

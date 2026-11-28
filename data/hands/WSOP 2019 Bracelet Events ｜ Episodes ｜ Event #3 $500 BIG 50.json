@@ -1,0 +1,540 @@
+[
+ {
+  "time": "0:01:36",
+  "variant": "NT",
+  "players": [
+   "GHOBRIAL",
+   "ATWOOD",
+   "ELHARAR",
+   "CHOW",
+   "FASHAKIN",
+   "CULLEN",
+   "CURRY"
+  ],
+  "starting_stacks": [
+   173000000,
+   201000000,
+   234000000,
+   135000000,
+   442000000,
+   122000000,
+   111000000
+  ],
+  "antes": [
+   0,
+   8000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   4000000,
+   8000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 8000000,
+  "actions": [
+   "d dh p1 JcTd",
+   "d dh p2 Qs5c",
+   "d dh p3 KsKd",
+   "d dh p4 Kh4d",
+   "d dh p5 AdQh",
+   "d dh p6 Ac8s",
+   "d dh p7 ThTc",
+   "p3 cbr 17000000",
+   "p4 f",
+   "p5 cbr 46000000",
+   "p6 f",
+   "p7 cbr 111000000",
+   "p1 f",
+   "p2 f",
+   "p3 cbr 234000000",
+   "p5 f",
+   "d db 6dJs4h",
+   "d db Qc",
+   "d db 2s"
+  ],
+  "pot": 411000000,
+  "error": null
+ },
+ {
+  "time": "0:07:54",
+  "variant": "NT",
+  "players": [
+   "CULLEN",
+   "ATWOOD",
+   "ELHARAR",
+   "CHOW",
+   "FASHAKIN"
+  ],
+  "starting_stacks": [
+   97000000,
+   297000000,
+   174000000,
+   349000000,
+   501000000
+  ],
+  "antes": [
+   0,
+   10000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   10000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 AdAc",
+   "d dh p2 KdJs",
+   "d dh p3 8c5s",
+   "d dh p4 Qc4c",
+   "d dh p5 JcTs",
+   "p3 f",
+   "p4 cbr 23000000",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 4h3dJd",
+   "p1 cc",
+   "p2 cc",
+   "p4 cbr 26000000",
+   "p1 cbr 74000000",
+   "p2 cc",
+   "p4 f",
+   "d db 5h",
+   "d db 2c"
+  ],
+  "pot": 253000000,
+  "error": null
+ },
+ {
+  "time": "0:12:12",
+  "variant": "NT",
+  "players": [
+   "ATWOOD",
+   "ELHARAR",
+   "CHOW",
+   "FASHAKIN",
+   "CULLEN"
+  ],
+  "starting_stacks": [
+   190000000,
+   174000000,
+   300000000,
+   501000000,
+   253000000
+  ],
+  "antes": [
+   0,
+   10000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   10000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 Kh7h",
+   "d dh p2 Jh8h",
+   "d dh p3 AcTs",
+   "d dh p4 As8c",
+   "d dh p5 9c3h",
+   "p3 cbr 23000000",
+   "p4 cbr 50000000",
+   "p5 f",
+   "p1 f",
+   "p2 f",
+   "p3 cc",
+   "d db KcKs5h",
+   "p3 cc",
+   "p4 cbr 35000000",
+   "p3 cbr 80000000",
+   "p4 f"
+  ],
+  "pot": 240000000,
+  "error": null
+ },
+ {
+  "time": "0:18:18",
+  "variant": "NT",
+  "players": [
+   "CHOW",
+   "FASHAKIN",
+   "CULLEN",
+   "ELHARAR"
+  ],
+  "starting_stacks": [
+   465000000,
+   595000000,
+   166000000,
+   192000000
+  ],
+  "antes": [
+   0,
+   20000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000000,
+   20000000,
+   0,
+   0
+  ],
+  "min_bet": 20000000,
+  "actions": [
+   "d dh p1 4s4h",
+   "d dh p2 QcTh",
+   "d dh p3 Ad9h",
+   "d dh p4 Jh9c",
+   "p3 cbr 166000000",
+   "p4 f",
+   "p1 cc",
+   "p2 f",
+   "d db Tc7s8d",
+   "d db 9s",
+   "d db Kd"
+  ],
+  "pot": 372000000,
+  "error": null
+ },
+ {
+  "time": "0:22:36",
+  "variant": "NT",
+  "players": [
+   "CHOW",
+   "FASHAKIN",
+   "CULLEN",
+   "ELHARAR"
+  ],
+  "starting_stacks": [
+   329000000,
+   413000000,
+   362000000,
+   314000000
+  ],
+  "antes": [
+   0,
+   20000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000000,
+   20000000,
+   0,
+   0
+  ],
+  "min_bet": 20000000,
+  "actions": [
+   "d dh p1 Qs5h",
+   "d dh p2 Ac2d",
+   "d dh p3 Qh7d",
+   "d dh p4 Jc8d",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 3hJs2c",
+   "p1 cbr 20000000",
+   "p2 cc",
+   "d db Jh",
+   "p1 cbr 45000000",
+   "p2 cc",
+   "d db 8h",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 190000000,
+  "error": null
+ },
+ {
+  "time": "0:26:00",
+  "variant": "NT",
+  "players": [
+   "CHOW",
+   "FASHAKIN",
+   "CULLEN",
+   "ELHARAR"
+  ],
+  "starting_stacks": [
+   143000000,
+   739000000,
+   246000000,
+   290000000
+  ],
+  "antes": [
+   0,
+   30000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000000,
+   30000000,
+   0,
+   0
+  ],
+  "min_bet": 30000000,
+  "actions": [
+   "d dh p1 Ad4s",
+   "d dh p2 QcTh",
+   "d dh p3 9h5c",
+   "d dh p4 6d4c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 143000000",
+   "p2 cc",
+   "d db Qh2h5h",
+   "d db Js",
+   "d db 3h"
+  ],
+  "pot": 316000000,
+  "error": null
+ },
+ {
+  "time": "0:29:40",
+  "variant": "NT",
+  "players": [
+   "FASHAKIN",
+   "CULLEN",
+   "ELHARAR"
+  ],
+  "starting_stacks": [
+   882000000,
+   246000000,
+   290000000
+  ],
+  "antes": [
+   0,
+   30000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000000,
+   30000000,
+   0
+  ],
+  "min_bet": 30000000,
+  "actions": [
+   "d dh p1 JcTs",
+   "d dh p2 AsKh",
+   "d dh p3 7c4c",
+   "p3 f",
+   "p1 cbr 216000000",
+   "p2 cc",
+   "d db 2c8c2d",
+   "d db 3h",
+   "d db Kc"
+  ],
+  "pot": 462000000,
+  "error": null
+ },
+ {
+  "time": "0:31:50",
+  "variant": "NT",
+  "players": [
+   "ELHARAR",
+   "FASHAKIN",
+   "CULLEN"
+  ],
+  "starting_stacks": [
+   155000000,
+   801000000,
+   462000000
+  ],
+  "antes": [
+   0,
+   30000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000000,
+   30000000,
+   0
+  ],
+  "min_bet": 30000000,
+  "actions": [
+   "d dh p1 Kh6d",
+   "d dh p2 Ad3s",
+   "d dh p3 6c3c",
+   "p3 f",
+   "p1 cbr 155000000",
+   "p2 cc",
+   "d db 3dQd7d",
+   "d db 2h",
+   "d db 9c"
+  ],
+  "pot": 340000000,
+  "error": null
+ },
+ {
+  "time": "0:36:30",
+  "variant": "NT",
+  "players": [
+   "CULLEN",
+   "FASHAKIN"
+  ],
+  "starting_stacks": [
+   462000000,
+   956000000
+  ],
+  "antes": [
+   30000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000000,
+   15000000
+  ],
+  "min_bet": 30000000,
+  "actions": [
+   "d dh p1 Th2s",
+   "d dh p2 AdQc",
+   "p2 cbr 80000000",
+   "p1 f"
+  ],
+  "pot": 140000000,
+  "error": null
+ },
+ {
+  "time": "0:37:30",
+  "variant": "NT",
+  "players": [
+   "FASHAKIN",
+   "CULLEN"
+  ],
+  "starting_stacks": [
+   1031000000,
+   387000000
+  ],
+  "antes": [
+   30000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000000,
+   15000000
+  ],
+  "min_bet": 30000000,
+  "actions": [
+   "d dh p1 AdJh",
+   "d dh p2 4c3s",
+   "p2 cbr 75000000",
+   "p1 cbr 387000000",
+   "p2 f"
+  ],
+  "pot": 492000000,
+  "error": null
+ },
+ {
+  "time": "0:38:30",
+  "variant": "NT",
+  "players": [
+   "CULLEN",
+   "FASHAKIN"
+  ],
+  "starting_stacks": [
+   312000000,
+   1106000000
+  ],
+  "antes": [
+   30000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000000,
+   15000000
+  ],
+  "min_bet": 30000000,
+  "actions": [
+   "d dh p1 9c2h",
+   "d dh p2 Kh8s",
+   "p2 cbr 282000000",
+   "p1 f"
+  ],
+  "pot": 342000000,
+  "error": null
+ },
+ {
+  "time": "0:39:48",
+  "variant": "NT",
+  "players": [
+   "FASHAKIN",
+   "CULLEN"
+  ],
+  "starting_stacks": [
+   1166000000,
+   252000000
+  ],
+  "antes": [
+   30000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000000,
+   15000000
+  ],
+  "min_bet": 30000000,
+  "actions": [
+   "d dh p1 9s4d",
+   "d dh p2 Jc3c",
+   "p2 cbr 252000000",
+   "p1 f"
+  ],
+  "pot": 312000000,
+  "error": null
+ },
+ {
+  "time": "0:40:18",
+  "variant": "NT",
+  "players": [
+   "CULLEN",
+   "FASHAKIN"
+  ],
+  "starting_stacks": [
+   312000000,
+   1106000000
+  ],
+  "antes": [
+   30000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000000,
+   15000000
+  ],
+  "min_bet": 30000000,
+  "actions": [
+   "d dh p1 QsJc",
+   "d dh p2 AhAd",
+   "p2 cc",
+   "p1 cbr 140000000",
+   "p2 cbr 282000000",
+   "p1 cc",
+   "d db 2cQh8c",
+   "d db 4s",
+   "d db Td"
+  ],
+  "pot": 594000000,
+  "error": null
+ }
+]

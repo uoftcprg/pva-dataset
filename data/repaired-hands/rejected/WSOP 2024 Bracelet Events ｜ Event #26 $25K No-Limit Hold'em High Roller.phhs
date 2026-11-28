@@ -1,0 +1,71 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [1900000, 5375000, 4000000, 5875000, 3525000, 3625000, 21550000, 1850000]
+actions = ['d dh p1 4h2h', 'd dh p2 Qs2c', 'd dh p3 Td6h', 'd dh p4 Jd7s', 'd dh p5 7d5d', 'd dh p6 KsKh', 'd dh p7 QhTh', 'd dh p8 Jc8c', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 500000', 'p7 cbr 5125000', 'p8 f', 'p1 f', 'p2 f', 'p6 cc', 'p7 sm QhTh', 'p6 sm KsKh', 'd db 4sAd3d', 'd db 9h', 'd db 3c']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ']
+finishing_stacks = [1775000, 4875000, 4000000, 5875000, 3525000, 7875000, 17925000, 1850000]
+_time = '1:23:24'
+_note = '''Rodriguez's ALL IN 3.625M (1:25:00) after Schulman's 3-BET TO 5.125M (1:24:46) is a call for less, not a raise, so it is now p6 cc and Schulman's spurious call is removed. The shown pot of 7,875,000 (1:25:00) leaves out the uncalled 1.5M; Rodriguez is shown at 7.9M and Schulman at 18M after the river 3c (1:25:46).'''
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [3825000, 1775000, 4750000, 3375000, 2425000, 3525000, 7250000, 20775000]
+actions = ['d dh p1 Qc3s', 'd dh p2 AhJh', 'd dh p3 8h3c', 'd dh p4 5d3h', 'd dh p5 Kc7c', 'd dh p6 Jc2c', 'd dh p7 Ks9h', 'd dh p8 8s7d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 3825000', 'p1 f', 'p2 cc', 'p8 sm 8s7d', 'p2 sm AhJh', 'd db Ac6hJs', 'd db Ad', 'd db 5h']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN']
+finishing_stacks = [3700000, 3425000, 4750000, 3375000, 2425000, 3525000, 7250000, 19250000]
+_time = '1:42:00'
+_note = '''Heath's ALL IN 1.525M (1:43:16) facing Schulman's RAISE TO 3.825M (1:43:06) is a call for less, so it is now p2 cc. The pot is set to the 3,425,000 shown from 1:43:16 on (the 4,450,000 at 1:43:06 was before Heath's call, and PokerKit's largest pot includes Schulman's uncalled 2.3M); Heath ends at 3.4M and Schulman at 19M (1:44:12).'''
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [3125000, 5850000, 4775000, 6500000, 27450000]
+actions = ['d dh p1 AdTs', 'd dh p2 Jh2d', 'd dh p3 Kc5h', 'd dh p4 Qs8c', 'd dh p5 Tc6c', 'p3 f', 'p4 f', 'p5 cbr 5450000', 'p1 cc', 'p2 f', 'p5 sm Tc6c', 'p1 sm AdTs', 'd db 6sKs6h', 'd db Ah', 'd db 7s']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HEATH', 'STAMM', 'LYALL', 'RODRIGUEZ', 'SCHULMAN']
+finishing_stacks = [0, 5050000, 4775000, 6500000, 31375000]
+_time = '3:23:48'
+_note = '''Heath's ALL IN 3.125M (3:25:38) facing Schulman's RAISE TO 5.45M (3:24:42) is a call for less, so it is now p1 cc and Schulman's spurious call after Stamm's fold (3:25:40) is removed. Pots 9,375,000 (3:25:38) and 7,050,000 after the fold match; Schulman ends at 31M with +3.925M (3:26:40).'''
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [3700000, 41425000, 2575000]
+actions = ['d dh p1 AcKd', 'd dh p2 Qs8d', 'd dh p3 Ah3h', 'p3 cbr 1600000', 'p1 cbr 3700000', 'p2 f', 'p3 cc', 'p1 sm AcKd', 'p3 sm Ah3h', 'd db 5s7s8s', 'd db 4c', 'd db 9s']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['RODRIGUEZ', 'SCHULMAN', 'LYALL']
+finishing_stacks = [7075000, 40625000, 0]
+_time = '3:52:30'
+_note = '''Rodriguez's 3-bet is shown as ALL IN 3.7M while Schulman decides (3:53:40, pot 6,100,000); after Schulman folds the graphic changes to RAISE TO 2.575M, Lyall's all-in total, with 1.1M behind (3:53:44), which is below the 2.8M minimum, so it is written as the all-in to 3.7M and PokerKit returns the uncalled 1.125M. Lyall calls ALL IN 2.575M (3:53:46, pot 5,950,000); Rodriguez ends at 7.1M with +3.375M (3:54:50).'''

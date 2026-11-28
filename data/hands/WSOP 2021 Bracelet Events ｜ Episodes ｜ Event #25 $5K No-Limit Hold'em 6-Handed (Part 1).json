@@ -1,0 +1,651 @@
+[
+ {
+  "time": "0:02:36",
+  "variant": "NT",
+  "players": [
+   "BALL",
+   "HALL",
+   "JAFFE",
+   "WENG",
+   "TSAI",
+   "RACENER"
+  ],
+  "starting_stacks": [
+   7820000,
+   2245000,
+   6170000,
+   3980000,
+   8040000,
+   1950000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Jc7s",
+   "d dh p2 Td9h",
+   "d dh p3 5c3h",
+   "d dh p4 AcKc",
+   "d dh p5 Jh2h",
+   "d dh p6 AdTs",
+   "p3 f",
+   "p4 cbr 160000",
+   "p5 f",
+   "p6 cc",
+   "p1 f",
+   "p2 cc",
+   "d db 7d2s7h",
+   "p2 cc",
+   "p4 cbr 225000",
+   "p6 f",
+   "p2 f"
+  ],
+  "pot": 825000,
+  "error": null
+ },
+ {
+  "time": "0:04:54",
+  "variant": "NT",
+  "players": [
+   "HALL",
+   "JAFFE",
+   "WENG",
+   "TSAI",
+   "RACENER",
+   "BALL"
+  ],
+  "starting_stacks": [
+   2005000,
+   6170000,
+   4420000,
+   8040000,
+   1790000,
+   7780000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Tc6c",
+   "d dh p2 Jc9c",
+   "d dh p3 Qs5h",
+   "d dh p4 7d4s",
+   "d dh p5 5c3h",
+   "d dh p6 4h2h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cc",
+   "p2 cbr 2010000",
+   "p1 f"
+  ],
+  "pot": 2165000,
+  "error": null
+ },
+ {
+  "time": "0:06:24",
+  "variant": "NT",
+  "players": [
+   "JAFFE",
+   "WENG",
+   "TSAI",
+   "RACENER",
+   "BALL",
+   "HALL"
+  ],
+  "starting_stacks": [
+   6250000,
+   4420000,
+   8040000,
+   1790000,
+   7780000,
+   1925000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Ac7c",
+   "d dh p2 Jh4c",
+   "d dh p6 Kc9h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 180000",
+   "p1 cbr 1930000",
+   "p2 f",
+   "p6 f"
+  ],
+  "pot": 2265000,
+  "error": null
+ },
+ {
+  "time": "0:09:34",
+  "variant": "NT",
+  "players": [
+   "BALL",
+   "HALL",
+   "JAFFE",
+   "WENG",
+   "TSAI",
+   "RACENER"
+  ],
+  "starting_stacks": [
+   7620000,
+   1945000,
+   6650000,
+   4220000,
+   8040000,
+   1730000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p2 KsKc",
+   "d dh p6 AdQh",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 180000",
+   "p1 f",
+   "p2 cbr 525000",
+   "p6 cbr 1730000",
+   "p2 cc",
+   "d db Ah9dKh",
+   "d db 8h",
+   "d db As"
+  ],
+  "pot": 3580000,
+  "error": null
+ },
+ {
+  "time": "0:13:36",
+  "variant": "NT",
+  "players": [
+   "JAFFE",
+   "WENG",
+   "TSAI",
+   "BALL",
+   "HALL"
+  ],
+  "starting_stacks": [
+   5750000,
+   4620000,
+   7360000,
+   8250000,
+   4225000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p2 Jh8s",
+   "d dh p5 Jd9s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 225000",
+   "p1 f",
+   "p2 cc",
+   "d db 6h6dJc",
+   "p2 cc",
+   "p5 cc",
+   "d db 8d",
+   "p2 cbr 285000",
+   "p5 cc",
+   "d db 2s",
+   "p2 cbr 885000",
+   "p5 cc"
+  ],
+  "pot": 2940000,
+  "error": null
+ },
+ {
+  "time": "0:16:44",
+  "variant": "NT",
+  "players": [
+   "TSAI",
+   "BALL",
+   "HALL",
+   "JAFFE",
+   "WENG"
+  ],
+  "starting_stacks": [
+   6285000,
+   7800000,
+   1805000,
+   5450000,
+   8865000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 7s7d",
+   "d dh p2 8h4c",
+   "d dh p4 Kd5d",
+   "p3 f",
+   "p4 cbr 200000",
+   "p5 f",
+   "p1 cc",
+   "p2 f",
+   "d db 4d3hQc",
+   "p1 cc",
+   "p4 cbr 300000",
+   "p1 cc",
+   "d db 2d",
+   "p1 cc",
+   "p4 cbr 600000",
+   "p1 cc",
+   "d db Kc",
+   "p1 cc",
+   "p4 cbr 1050000",
+   "p1 f"
+  ],
+  "pot": 3450000,
+  "error": null
+ },
+ {
+  "time": "0:21:20",
+  "variant": "NT",
+  "players": [
+   "JAFFE",
+   "WENG",
+   "TSAI",
+   "BALL",
+   "HALL"
+  ],
+  "starting_stacks": [
+   6550000,
+   8865000,
+   5185000,
+   7600000,
+   2005000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 5h5c",
+   "d dh p2 Ks8c",
+   "d dh p5 KcJh",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 225000",
+   "p1 cc",
+   "p2 cc",
+   "d db QhTh7h",
+   "p1 cc",
+   "p2 cc",
+   "p5 cc",
+   "d db 6d",
+   "p1 cc",
+   "p2 cc",
+   "p5 cc",
+   "d db 7c",
+   "p1 cc",
+   "p2 cbr 650000",
+   "p5 f",
+   "p1 cc"
+  ],
+  "pot": 2075000,
+  "error": null
+ },
+ {
+  "time": "0:25:46",
+  "variant": "NT",
+  "players": [
+   "TSAI",
+   "BALL",
+   "HALL",
+   "JAFFE",
+   "WENG"
+  ],
+  "starting_stacks": [
+   5280000,
+   6700000,
+   2140000,
+   7015000,
+   9080000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Ts8s",
+   "d dh p2 AsKd",
+   "d dh p5 ThTc",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 240000",
+   "p1 f",
+   "p2 cbr 920000",
+   "p5 cc",
+   "d db Kc2cAc",
+   "p2 cbr 200000",
+   "p5 cc",
+   "d db 9s",
+   "p2 cbr 1600000",
+   "p5 f"
+  ],
+  "pot": 4020000,
+  "error": null
+ },
+ {
+  "time": "0:29:30",
+  "variant": "NT",
+  "players": [
+   "HALL",
+   "JAFFE",
+   "WENG",
+   "TSAI",
+   "BALL"
+  ],
+  "starting_stacks": [
+   1900000,
+   7565000,
+   7960000,
+   4970000,
+   7820000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Tc9h",
+   "d dh p2 KsKc",
+   "d dh p3 Jd7d",
+   "d dh p4 6h2h",
+   "d dh p5 9d4c",
+   "p3 cbr 240000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cbr 850000",
+   "p3 cc",
+   "d db 3dAd4h",
+   "p2 cc",
+   "p3 cc",
+   "d db Td",
+   "p2 cc",
+   "p3 cbr 1480000",
+   "p2 f"
+  ],
+  "pot": 3360000,
+  "error": null
+ },
+ {
+  "time": "0:32:42",
+  "variant": "NT",
+  "players": [
+   "TSAI",
+   "BALL",
+   "HALL",
+   "JAFFE",
+   "WENG"
+  ],
+  "starting_stacks": [
+   4730000,
+   7255000,
+   1840000,
+   7520000,
+   8870000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Kd3c",
+   "d dh p2 Th8d",
+   "d dh p3 Ac2c",
+   "d dh p4 8c2h",
+   "d dh p5 7d7c",
+   "p3 cbr 1840000",
+   "p4 f",
+   "p5 cc",
+   "p1 f",
+   "p2 f",
+   "d db Ah9sKs",
+   "d db 3d",
+   "d db 5h"
+  ],
+  "pot": 3980000,
+  "error": null
+ },
+ {
+  "time": "0:35:24",
+  "variant": "NT",
+  "players": [
+   "TSAI",
+   "BALL",
+   "HALL",
+   "JAFFE",
+   "WENG"
+  ],
+  "starting_stacks": [
+   5220000,
+   7970000,
+   3560000,
+   7520000,
+   5945000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Js4s",
+   "d dh p2 AcKc",
+   "d dh p5 9h3h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 240000",
+   "p1 f",
+   "p2 cbr 1120000",
+   "p5 cbr 2230000",
+   "p2 cc",
+   "d db 7c6h2d",
+   "p2 cc",
+   "p5 cc",
+   "d db 3d",
+   "p2 cc",
+   "p5 cbr 885000",
+   "p2 cc",
+   "d db Ad",
+   "p2 cc",
+   "p5 cc"
+  ],
+  "pot": 6400000,
+  "error": null
+ },
+ {
+  "time": "0:40:36",
+  "variant": "NT",
+  "players": [
+   "JAFFE",
+   "WENG",
+   "TSAI",
+   "BALL",
+   "HALL"
+  ],
+  "starting_stacks": [
+   7160000,
+   3010000,
+   4860000,
+   10720000,
+   4465000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Qc8d",
+   "d dh p2 KhQd",
+   "d dh p4 QsTc",
+   "d dh p5 AhTh",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 320000",
+   "p1 f",
+   "p2 cbr 2850000",
+   "p5 cc",
+   "d db Ac9h4h",
+   "d db 7s",
+   "d db Jh"
+  ],
+  "pot": 5940000,
+  "error": null
+ }
+]

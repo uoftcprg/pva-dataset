@@ -1,0 +1,215 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [63000000, 41000000, 213700000, 98300000]
+actions = ['d dh p1 Ac4s', 'd dh p2 8c2h', 'd dh p3 Js5d', 'd dh p4 Qc8d', 'p3 f', 'p4 cbr 6000000', 'p1 f', 'p2 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 1
+players = ['DOBRIGNA', 'ROBINSON', 'DUNAWAY', 'ROCKOWITZ']
+finishing_stacks = [61500000, 35000000, 213700000, 105800000]
+_time = '0:00:56'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [35000000, 213700000, 105800000, 61500000]
+actions = ['d dh p1 AhTc', 'd dh p2 Ac2d', 'd dh p3 Kh3s', 'd dh p4 Jc6c', 'p3 f', 'p4 f', 'p1 cbr 35000000', 'p2 cc', 'p1 sm AhTc', 'p2 sm Ac2d', 'd db ThKdAs', 'd db Ts', 'd db 6d']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 2
+players = ['ROBINSON', 'DUNAWAY', 'ROCKOWITZ', 'DOBRIGNA']
+finishing_stacks = [73000000, 175700000, 105800000, 61500000]
+_time = '0:02:26'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [175700000, 105800000, 61500000, 73000000]
+actions = ['d dh p1 Td5c', 'd dh p2 Ad2c', 'd dh p3 5d4c', 'd dh p4 Js6h', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 3
+players = ['DUNAWAY', 'ROCKOWITZ', 'DOBRIGNA', 'ROBINSON']
+finishing_stacks = [174200000, 107300000, 61500000, 73000000]
+_time = '0:04:36'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [107300000, 61500000, 73000000, 174200000]
+actions = ['d dh p1 9s7h', 'd dh p2 9d8d', 'd dh p3 KsKc', 'd dh p4 9h6h', 'p3 cbr 6000000', 'p4 cc', 'p1 f', 'p2 cc', 'd db Kh3c2s', 'p2 cc', 'p3 cc', 'p4 cc', 'd db 8c', 'p2 cc', 'p3 cbr 7300000', 'p4 f', 'p2 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 4
+players = ['ROCKOWITZ', 'DOBRIGNA', 'ROBINSON', 'DUNAWAY']
+finishing_stacks = [105800000, 52500000, 89500000, 168200000]
+_time = '0:06:06'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0, 0]
+blinds_or_straddles = [2000000, 4000000, 0, 0]
+min_bet = 4000000
+starting_stacks = [58500000, 66000000, 178200000, 113300000]
+actions = ['d dh p1 Jc7d', 'd dh p2 Qs6s', 'd dh p3 ????', 'd dh p4 3c2c', 'p3 f', 'p4 cbr 8000000', 'p1 f', 'p2 cc', 'd db 5s6dKs', 'p2 cc', 'p4 cbr 5500000', 'p2 cc', 'd db Js', 'p2 cc', 'p4 cc', 'd db As', 'p2 cbr 5000000', 'p4 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 5
+players = ['DOBRIGNA', 'ROBINSON', 'DUNAWAY', 'ROCKOWITZ']
+finishing_stacks = [56500000, 81500000, 178200000, 99800000]
+_time = '0:08:34'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0]
+blinds_or_straddles = [2000000, 4000000, 0]
+min_bet = 4000000
+starting_stacks = [247200000, 81300000, 87500000]
+actions = ['d dh p1 KdQh', 'd dh p2 Ad6h', 'd dh p3 ????', 'p3 f', 'p1 cbr 10000000', 'p2 cbr 77300000', 'p1 cc', 'p2 sm Ad6h', 'p1 sm KdQh', 'd db 7s5dAs', 'd db Js', 'd db 3h']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 6
+players = ['DUNAWAY', 'ROCKOWITZ', 'ROBINSON']
+finishing_stacks = [169900000, 158600000, 87500000]
+_time = '0:14:54'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0]
+blinds_or_straddles = [2000000, 4000000, 0]
+min_bet = 4000000
+starting_stacks = [175100000, 96000000, 144900000]
+actions = ['d dh p1 9s8s', 'd dh p2 7s6s', 'd dh p3 KhJc', 'p3 cbr 8000000', 'p1 cc', 'p2 cc', 'd db Js9hAc', 'p1 cc', 'p2 cc', 'p3 cc', 'd db 7h', 'p1 cc', 'p2 cc', 'p3 cbr 6500000', 'p1 cbr 23500000', 'p2 f', 'p3 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 7
+players = ['ROCKOWITZ', 'ROBINSON', 'DUNAWAY']
+finishing_stacks = [201600000, 84000000, 130400000]
+_time = '0:17:24'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000, 0]
+blinds_or_straddles = [2500000, 5000000, 0]
+min_bet = 5000000
+starting_stacks = [145000000, 142000000, 129000000]
+actions = ['d dh p1 As7c', 'd dh p2 KcQd', 'd dh p3 4s2s', 'p3 f', 'p1 cbr 13000000', 'p2 cc', 'd db 5h3h5d', 'p1 cbr 9000000', 'p2 cc', 'd db 8s', 'p1 cc', 'p2 cc', 'd db 3d', 'p1 cc', 'p2 cbr 58000000', 'p1 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 8
+players = ['ROCKOWITZ', 'ROBINSON', 'DUNAWAY']
+finishing_stacks = [123000000, 164000000, 129000000]
+_time = '0:21:34'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000, 0]
+blinds_or_straddles = [2500000, 5000000, 0]
+min_bet = 5000000
+starting_stacks = [201000000, 93000000, 122000000]
+actions = ['d dh p1 Qc6c', 'd dh p2 8c7c', 'd dh p3 ????', 'p3 f', 'p1 cbr 10000000', 'p2 cc', 'd db Ks5s7d', 'p1 cc', 'p2 cc', 'd db 4h', 'p1 cc', 'p2 cbr 10000000', 'p1 cbr 78000000', 'p2 cc', 'p1 sm Qc6c', 'p2 sm 8c7c', 'd db Qd']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 9
+players = ['DUNAWAY', 'ROCKOWITZ', 'ROBINSON']
+finishing_stacks = [294000000, 0, 122000000]
+_time = '0:27:28'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000]
+blinds_or_straddles = [2500000, 5000000]
+min_bet = 5000000
+starting_stacks = [122000000, 294000000]
+actions = ['d dh p1 Th3d', 'd dh p2 Kc3s', 'p2 cbr 10000000', 'p1 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 10
+players = ['ROBINSON', 'DUNAWAY']
+finishing_stacks = [112000000, 304000000]
+_time = '0:33:36'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000]
+blinds_or_straddles = [2500000, 5000000]
+min_bet = 5000000
+starting_stacks = [304000000, 112000000]
+actions = ['d dh p1 6c4d', 'd dh p2 6s6h', 'p2 cc', 'p1 cc', 'd db Ks6dTh', 'p1 cc', 'p2 cbr 5000000', 'p1 cc', 'd db 9h', 'p1 cc', 'p2 cbr 17500000', 'p1 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 11
+players = ['DUNAWAY', 'ROBINSON']
+finishing_stacks = [289000000, 127000000]
+_time = '0:34:42'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000]
+blinds_or_straddles = [2500000, 5000000]
+min_bet = 5000000
+starting_stacks = [127000000, 289000000]
+actions = ['d dh p1 Ad2s', 'd dh p2 9c7d', 'p2 cc', 'p1 cbr 15000000', 'p2 cc', 'd db 3s2d7h', 'p1 cc', 'p2 cbr 8000000', 'p1 cc', 'd db 9h', 'p1 cc', 'p2 cbr 26000000', 'p1 cc', 'd db Ks', 'p1 cc', 'p2 cbr 73000000', 'p1 cc', 'p2 sm 9c7d', 'p1 sm Ad2s']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 12
+players = ['ROBINSON', 'DUNAWAY']
+finishing_stacks = [0, 416000000]
+_time = '0:37:18'

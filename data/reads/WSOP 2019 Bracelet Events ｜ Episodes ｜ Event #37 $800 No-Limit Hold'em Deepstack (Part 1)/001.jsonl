@@ -1,0 +1,320 @@
+{"frame": 1001, "players": "NONE", "corner": "OTHER: R, D (partially cropped text, unreadable)"}
+{"frame": 1002, "players": "NONE", "corner": "OTHER: R, P (partial letters at the left edge, cut off; not enough to identify)"}
+{"frame": 1003, "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 28,400,000\nHALLAY 35,500,000\nEVARD 11,700,000\nMITCHELL 36,800,000 D", "players": "BOGNANNI | 6c 4h | SB | 26.7M\nHALLAY | As 2s | BB | 33.2M", "corner": "BOARD: Jd 10s 4s 2h\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1004, "corner": "BOARD: Jd Ts 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK", "players": "BOGNANNI | 6c 4h | SB | 26.7M\nHALLAY | As 2s | BB | 33.2M"}
+{"frame": 1005, "players": "BOGNANNI | 6c 4h | SB | 26.7M\nHALLAY | As 2s | BB | 33.2M", "corner": "BOARD: Jd Ts 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1006, "corner": "BOARD: Jd 10s 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK", "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | (no action shown) | 33.2M", "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 28,400,000\nHALLAY 35,500,000\nEVARD 11,700,000\nMITCHELL 36,800,000 D"}
+{"frame": 1007, "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | | 33.2M", "corner": "BOARD: Jd 10s 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1008, "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | | 33.2M", "corner": "BOARD: Jd Ts 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1009, "corner": "BOARD: Jd 10s 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK", "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | (empty) | 33.2M", "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 28,400,000\nHALLAY 35,500,000\nEVARD 11,700,000\nMITCHELL D 36,800,000"}
+{"frame": 1010, "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | (no action shown) | 33.2M", "corner": "BOARD: Jd 10s 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1011, "corner": "BOARD: Jd Ts 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK", "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | (none) | 33.2M"}
+{"frame": 1012, "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 28,400,000\nHALLAY 35,500,000\nEVARD 11,700,000\nMITCHELL 36,800,000 D", "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | | 33.2M", "corner": "BOARD: Jd 10s 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1013, "corner": "BOARD: Jd 10s 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK", "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | | 33.2M"}
+{"frame": 1014, "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | | 33.2M", "corner": "BOARD: Jd 10s 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1015, "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | BB | 33.2M", "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 28,400,000\nHALLAY 35,500,000\nEVARD 11,700,000\nMITCHELL 36,800,000 D", "corner": "BOARD: Jd 10s 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1016, "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | | 33.2M", "corner": "BOARD: Jd Ts 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1017, "corner": "BOARD: Jd 10s 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK", "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | | 33.2M"}
+{"frame": 1018, "corner": "BOARD: Jd 10s 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK", "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | | 33.2M", "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 28,400,000\nHALLAY 35,500,000\nEVARD 11,700,000\nMITCHELL 36,800,000 D"}
+{"frame": 1019, "corner": "BOARD: Jd 10s 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK", "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | | 33.2M"}
+{"frame": 1020, "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | (no action shown) | 33.2M", "corner": "BOARD: Jd 10s 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1021, "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | (no action shown) | 33.2M", "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 28,400,000\nHALLAY 35,500,000\nEVARD 11,700,000\nMITCHELL D 36,800,000", "corner": "BOARD: Jd 10s 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1022, "corner": "BOARD: Jd 10s 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK", "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | Ah 2s | | 33.2M"}
+{"frame": 1023, "corner": "BOARD: Jd 10s 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK", "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | | 33.2M"}
+{"frame": 1024, "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | (none) | 33.2M", "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 28,400,000\nHALLAY 35,500,000\nEVARD 11,700,000\nMITCHELL 36,800,000 D", "corner": "BOARD: Jd 10s 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1025, "corner": "BOARD: Jd 10s 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK", "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | | 33.2M"}
+{"frame": 1026, "corner": "BOARD: Jd 10s 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK", "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | | 33.2M"}
+{"frame": 1027, "corner": "BOARD: Jd 10s 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 28,400,000\nHALLAY 35,500,000\nEVARD 11,700,000\nMITCHELL 36,800,000 D", "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | (none) | 33.2M"}
+{"frame": 1028, "corner": "BOARD: Jd 10s 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK", "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | | 33.2M"}
+{"frame": 1029, "corner": "BOARD: Jd 10s 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK", "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | | 33.2M"}
+{"frame": 1030, "players": "BOGNANNI | 6c 4h | CHECK | 26.7M\nHALLAY | As 2s | (empty) | 33.2M", "corner": "BOARD: Jd 10s 4s 2d\nPOT: 4,000,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 28,400,000\nHALLAY 35,500,000\nEVARD 11,700,000\nMITCHELL D 36,800,000"}
+{"frame": 1031, "players": "BOGNANNI | 6c 4h | 3M TO CALL | 26.7M\nHALLAY | As 2s | BET 3M | 30.2M", "corner": "BOARD: Jd 10s 4s 2d\nPOT: 7,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1032, "corner": "BOARD: Jd 10s 4s 2d\nPOT: 7,000,000\nOTHER: $800 NLH DEEPSTACK", "players": "BOGNANNI | 6c 4h | 3M TO CALL | 26.7M\nHALLAY | As 2s | BET 3M | 30.2M"}
+{"frame": 1033, "corner": "BOARD: Jd 10s 4s 2d\nPOT: 7,000,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 28,400,000\nHALLAY 35,500,000\nEVARD 11,700,000\nMITCHELL 36,800,000 D", "players": "BOGNANNI | 6c 4h | 3M TO CALL | 26.7M\nHALLAY | As 2s | BET 3M | 30.2M"}
+{"frame": 1034, "players": "BOGNANNI | 6c 4h | 3M TO CALL | 26.7M\nHALLAY | As 2s | BET 3M | 30.2M", "corner": "BOARD: Jd 10s 4s 2d\nPOT: 7,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1035, "players": "BOGNANNI | 6c 4h | 3M TO CALL | 26.7M\nHALLAY | As 2s | BET 3M | 30.2M", "corner": "BOARD: Jd 10s 4s 2d\nPOT: 7,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1036, "players": "BOGNANNI | 6c 4h | 3M TO CALL | 26.7M\nHALLAY | As 2s | BET 3M | 30.2M", "corner": "BOARD: Jd 10s 4s 2d\nPOT: 7,000,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 28,400,000\nHALLAY 35,500,000\nEVARD 11,700,000\nMITCHELL D 36,800,000"}
+{"frame": 1037, "corner": "BOARD: Jd 10s 4s 2d\nPOT: 7,000,000\nOTHER: $800 NLH DEEPSTACK", "players": "BOGNANNI | 6c 4h | 3M TO CALL | 26.7M\nHALLAY | As 2s | BET 3M | 30.2M"}
+{"frame": 1038, "players": "BOGNANNI | 6c 4h | 3M TO CALL | 26.7M\nHALLAY | As 2s | BET 3M | 30.2M", "corner": "BOARD: Jd Ts 4s 2d\nPOT: 7,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1039, "corner": "NONE", "players": "The visible portion shows no player name boxes, action text, or stack counts. Only two face-down-looking card edges appear on the green felt, with no name or action overlay, and the frame is cropped to the lower-left corner.\n\nNONE", "table": "NONE"}
+{"frame": 1040, "corner": "NONE", "players": "NONE"}
+{"frame": 1041, "players": "NONE", "corner": "NONE"}
+{"frame": 1042, "players": "I can't identify the person in this frame, but I can transcribe the visible on-screen elements.\n\nThe frame shows a poker table rail with \"888poker\" branding and a blue screen reading \"DOLLAR SH...\" (partially cut off). At the bottom edge there are two face-up cards partially visible, and some chips, but no player name boxes with names, cards, actions, or stack labels are legible in this crop.\n\nNONE", "corner": "NONE", "table": "NONE"}
+{"frame": 1043, "players": "NONE", "corner": "NONE"}
+{"frame": 1044, "players": "NONE", "corner": "OTHER: ker"}
+{"frame": 1045, "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 28,400,000\nHALLAY 35,500,000\nEVARD 11,700,000\nMITCHELL 36,800,000 D", "corner": "BOARD: Jd 10s 4s 2d\nPOT: 7,000,000\nOTHER: $800 NLH DEEPSTACK", "players": "BOGNANNI | 6c 4h | 3M TO CALL | 26.7M\nHALLAY | As 2s | BET 3M | 30.2M"}
+{"frame": 1046, "corner": "BOARD: Jd 10s 4s 2d\nPOT: 7,000,000\nOTHER: $800 NLH DEEPSTACK", "players": "BOGNANNI | 6c 4h | 3M TO CALL | 26.7M\nHALLAY | As 2s | BET 3M | 30.2M"}
+{"frame": 1047, "players": "BOGNANNI | 6c 4h | 3M TO CALL | 26.7M\nHALLAY | As 2s | BET 3M | 30.2M", "corner": "BOARD: Jd 10s 4s 2d\nPOT: 7,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1048, "players": "BOGNANNI | 6c 4h | 3M TO CALL | 26.7M\nHALLAY | As 2s | BET 3M | 30.2M", "corner": "BOARD: Jd 10s 4s 2d\nPOT: 7,000,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 28,400,000\nHALLAY 35,500,000\nEVARD 11,700,000\nMITCHELL 36,800,000 D"}
+{"frame": 1049, "corner": "BOARD: Jd 10s 4s 2d\nPOT: 7,000,000\nOTHER: $800 NLH DEEPSTACK", "players": "BOGNANNI | 6c 4h | 3M TO CALL | 26.7M\nHALLAY | As 2s | BET 3M | 30.2M"}
+{"frame": 1050, "players": "BOGNANNI | 6c 4h | 3M TO CALL | 26.7M\nHALLAY | As 2s | BET 3M | 30.2M", "corner": "BOARD: Jd 10s 4s 2d\nPOT: 7,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1051, "corner": "BOARD: Jd 10s 4s 2d\nPOT: 7,000,000\nOTHER: $800 NLH DEEPSTACK", "players": "BOGNANNI | 6c 4h | 3M TO CALL | 26.7M\nHALLAY | As 2s | BET 3M | 30.2M", "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 28,400,000\nHALLAY 35,500,000\nEVARD 11,700,000\nMITCHELL 36,800,000 D"}
+{"frame": 1052, "players": "BOGNANNI | 6c 4h | 3M TO CALL | 26.7M\nHALLAY | As 2s | BET 3M | 30.2M", "corner": "BOARD: Jd 10s 4s 2d\nPOT: 7,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1053, "players": "BOGNANNI | 6c 4h | 3M TO CALL | 26.7M\nHALLAY | As 2s | BET 3M | 30.2M", "corner": "BOARD: Jd 10s 4s 2d\nPOT: 7,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1054, "players": "BOGNANNI | 6c 4h | 3M TO CALL | 23.7M\nHALLAY | As 2s | BET 3M | 30.2M", "corner": "BOARD: Jd 10s 4s 2d\nPOT: 7,000,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 28,400,000\nHALLAY 35,500,000\nEVARD 11,700,000\nMITCHELL 36,800,000 D"}
+{"frame": 1055, "corner": "BOARD: Jd 10s 4s 2d\nPOT: 10,000,000\nOTHER: $800 NLH DEEPSTACK", "players": "BOGNANNI | 6c 4h | CALL 3M | 23.7M\nHALLAY | As 2s | BET 3M | 30.2M"}
+{"frame": 1056, "players": "NONE", "corner": "OTHER: R D"}
+{"frame": 1057, "corner": "OTHER: R\nPOT: ?", "table": "NONE", "players": "NONE"}
+{"frame": 1058, "players": "BOGNANNI | 6c 4h | 100% SB | 23.7M\nHALLAY | As 2s | 0% BB | 30.2M", "corner": "BOARD: Jd 10s 4s 2d Jc\nPOT: 10,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1059, "players": "BOGNANNI | 6c 4h | 100% | 23.7M\nHALLAY | As 2s | 0% | 30.2M", "corner": "BOARD: Jd 10s 4s 2d Jc\nPOT: 10,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1060, "corner": "BOARD: Jd 10s 4s 2d Jc\nPOT: 10,000,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 28,400,000\nHALLAY 35,500,000\nEVARD 11,700,000\nMITCHELL 36,800,000 D", "players": "BOGNANNI | 6c 4h | 100% | 23.7M\nHALLAY | As 2s | 0% | 30.2M"}
+{"frame": 1061, "players": "BOGNANNI | 6c 4h | SB | 23.7M\nHALLAY | As 2s | BB | 30.2M", "corner": "BOARD: Jd 10s 4s 2d Jc\nPOT: 10,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1062, "players": "BOGNANNI | 6c 4h | 100% | 23.7M\nHALLAY | As 2s | 0% | 30.2M", "corner": "BOARD: Jd 10s 4s 2d Jc\nPOT: 10,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1063, "players": "BOGNANNI | 6c 4h | SB | 23.7M\nHALLAY | As 2s | BB | 30.2M", "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 28,400,000\nHALLAY 35,500,000\nEVARD 11,700,000\nMITCHELL 36,800,000 D", "corner": "BOARD: Jd 10s 4s 2d Jc\nPOT: 10,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1064, "players": "BOGNANNI | 6c 4h | 100% | 23.7M\nHALLAY | As 2s | 0% | 30.2M", "corner": "BOARD: Jd 10s 4s 2d Jc\nPOT: 10,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1065, "corner": "BOARD: Jd 10s 4s 2d Jc\nPOT: 10,000,000\nOTHER: $800 NLH DEEPSTACK", "players": "BOGNANNI | 6c 4h | SB | 23.7M\nHALLAY | As 2s | BB | 30.2M"}
+{"frame": 1066, "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 28,400,000\nHALLAY 35,500,000\nEVARD 11,700,000\nMITCHELL 36,800,000 D", "players": "BOGNANNI | 6c 4h | 100% | 23.7M\nHALLAY | As 2s | 0% | 30.2M", "corner": "BOARD: Jd 10s 4s 2d Jc\nPOT: 10,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1067, "players": "BOGNANNI | 6\u2660 4\u2665 | \u2713 | 33.7M\nHALLAY | A\u2660 2\u2660 | | 30.2M", "corner": "BOARD: Jd 10s 4s 2d Jc\nPOT: 10,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1068, "players": "BOGNANNI | 6c 4h | \u2713 | 33.7M\nHALLAY | As 2s | BB | 30.2M", "corner": "BOARD: Jd 10s 4s 2d Jc\nPOT: 10,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1069, "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 28,400,000\nHALLAY 35,500,000\nEVARD 11,700,000\nMITCHELL D 36,800,000", "players": "BOGNANNI | 6c 4h | +5.3M | 33.7M\nHALLAY | Ah 2s | | 30.2M", "corner": "BOARD: Jd 10s 4s 2d Jc\nPOT: 10,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1070, "players": "BOGNANNI | 6c 4h | \u2713 | 33.7M\nHALLAY | As 2s | | 30.2M", "corner": "BOARD: Jd 10s 4s 2d Jc\nPOT: 10,000,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1071, "corner": "BOARD: Jd 10s 4s 2d Jc\nPOT: 10,000,000\nOTHER: $800 NLH DEEPSTACK", "players": "BOGNANNI | 6c 4h | \u2713 | 33.7M\nHALLAY | Ah 2s | BB | 30.2M"}
+{"frame": 1072, "players": "NONE", "table": "NONE", "corner": "OTHER: 888poker"}
+{"frame": 1073, "corner": "OTHER: 888poker", "players": "NONE"}
+{"frame": 1074, "corner": "OTHER: WSOP BRACELET EVENTS", "players": "NONE"}
+{"frame": 1075, "corner": "OTHER: WSOP BRACELET EVENTS", "table": "NONE", "players": "NONE"}
+{"frame": 1076, "corner": "OTHER: WSOP BRACELET EVENTS", "players": "NONE"}
+{"frame": 1077, "corner": "NONE", "players": "NONE"}
+{"frame": 1078, "table": "NONE", "corner": "NONE", "players": "NONE"}
+{"frame": 1079, "players": "NONE", "corner": "NONE"}
+{"frame": 1080, "corner": "OTHER: 888poker", "players": "NONE"}
+{"frame": 1081, "players": "NONE", "table": "NONE", "corner": "OTHER: 888poker"}
+{"frame": 1082, "players": "HALLAY | As 2s | 1.1M TO CALL |\nBOGNANNI | 9h 9d | CALL 1.4M |\nMITCHELL | Ah Kh | RAISE TO 1.4M |", "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1083, "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK", "players": "HALLAY | As 2s | 1.1M TO CALL | \nBOGNANNI | 9h 9d | CALL 1.4M | \nMITCHELL | Ah Kh | RAISE TO 1.4M |"}
+{"frame": 1084, "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK", "players": "HALLAY | As 2s | 1.1M TO CALL |\nBOGNANNI | 9h 9d | CALL 1.4M |\nMITCHELL | Ah Kh | RAISE TO 1.4M |"}
+{"frame": 1085, "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK", "players": "HALLAY | As 2s | 1.1M TO CALL |\nBOGNANNI | 9h 9d | CALL 1.4M |\nMITCHELL | Ah Kh | RAISE TO 1.4M |"}
+{"frame": 1086, "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK", "players": "HALLAY | As 2s | 1.1M TO CALL |\nBOGNANNI | 9h 9d | CALL 1.4M |\nMITCHELL | Ah Kh | RAISE TO 1.4M |"}
+{"frame": 1087, "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK", "players": "HALLAY | As 2s | 1.1M TO CALL |\nBOGNANNI | 9h 9d | CALL 1.4M |\nMITCHELL | Ah Kh | RAISE TO 1.4M |"}
+{"frame": 1088, "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK", "players": "HALLAY | As 2s | 1.1M TO CALL |\nBOGNANNI | 9h 9d | CALL 1.4M |\nMITCHELL | Ah Kh | RAISE TO 1.4M |"}
+{"frame": 1089, "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK", "players": "HALLAY | As 2s | 1.1M TO CALL |\nBOGNANNI | 9h 9d | CALL 1.4M |\nMITCHELL | Ah Kh | RAISE TO 1.4M |"}
+{"frame": 1090, "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "players": "HALLAY | As 2s | 1.1M TO CALL |\nBOGNANNI | 9h 9d | CALL 1.4M |\nMITCHELL | Ah Kh | RAISE TO 1.4M |"}
+{"frame": 1091, "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK", "players": "HALLAY | As 2s | 1.1M TO CALL |\nBOGNANNI | 9h 9d | CALL 1.4M |\nMITCHELL | Ah Kh | RAISE TO 1.4M |"}
+{"frame": 1092, "players": "HALLAY | As 2s | 1.1M TO CALL |\nBOGNANNI | 9h 9d | CALL 1.4M |\nMITCHELL | Ah Kh | RAISE TO 1.4M |", "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1093, "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK", "players": "HALLAY | As 2s | 1.1M TO CALL |\nBOGNANNI | 9h 9d | CALL 1.4M |\nMITCHELL | Ah Kh | RAISE TO 1.4M |"}
+{"frame": 1094, "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK", "players": "HALLAY | As 2s | 1.1M TO CALL |\nBOGNANNI | 9h 9d | CALL 1.4M |\nMITCHELL | Ah Kh | RAISE TO 1.4M |"}
+{"frame": 1095, "players": "EVARD | 10c 4c | 800K TO CALL | \nBOGNANNI | 9h 9d | CALL 1.4M | \nMITCHELL | Ah Kh | RAISE TO 1.4M |", "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1096, "players": "EVARD | 10c 4c | 800K TO CALL | \nBOGNANNI | 9h 9d | CALL 1.4M | \nMITCHELL | Ah Kh | RAISE TO 1.4M |", "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000"}
+{"frame": 1097, "players": "EVARD | 10c 4c | 800K TO CALL | \nBOGNANNI | 9h 9d | CALL 1.4M | \nMITCHELL | Ah Kh | RAISE TO 1.4M |", "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1098, "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | 10c 4c | 800K TO CALL |\nBOGNANNI | 9h 9d | CALL 1.4M |\nMITCHELL | Ah Kh | RAISE TO 1.4M |"}
+{"frame": 1099, "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | 10c 4c | 800K TO CALL | \nBOGNANNI | 9h 9d | CALL 1.4M | \nMITCHELL | Ah Kh | RAISE TO 1.4M |"}
+{"frame": 1100, "players": "EVARD | 10c 4c | 800K TO CALL | \nBOGNANNI | 9h 9d | CALL 1.4M | \nMITCHELL | Ah Kh | RAISE TO 1.4M |", "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1101, "players": "EVARD | 10c 4c | 800K TO CALL |\nBOGNANNI | 9h 9d | CALL 1.4M |\nMITCHELL | Ah Kh | RAISE TO 1.4M |", "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1102, "players": "EVARD | 10c 4c | 800K TO CALL | \nBOGNANNI | 9h 9d | CALL 1.4M | \nMITCHELL | Ah Kh | RAISE TO 1.4M |", "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1103, "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | 10c 4c | 800K TO CALL | \nBOGNANNI | 9h 9d | CALL 1.4M | \nMITCHELL | Ah Kh | RAISE TO 1.4M |"}
+{"frame": 1104, "players": "EVARD | 10c 4c | 800K TO CALL |\nBOGNANNI | 9h 9d | CALL 1.4M |\nMITCHELL | Ah Kh | RAISE TO 1.4M |", "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1105, "players": "EVARD | 10c 4c | 800K TO CALL |\nBOGNANNI | 9h 9d | CALL 1.4M |\nMITCHELL | Ah Kh | RAISE TO 1.4M |", "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1106, "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | 10c 4c | 800K TO CALL |\nBOGNANNI | 9h 9d | CALL 1.4M |\nMITCHELL | Ah Kh | RAISE TO 1.4M |"}
+{"frame": 1107, "players": "EVARD | 10c 4c | 800K TO CALL | \nBOGNANNI | 9h 9d | CALL 1.4M | \nMITCHELL | Ah Kh | RAISE TO 1.4M |", "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1108, "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "players": "EVARD | 10c 4c | 800K TO CALL | \nBOGNANNI | 9h 9d | CALL 1.4M | \nMITCHELL | Ah Kh | RAISE TO 1.4M |"}
+{"frame": 1109, "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | 10c 4c | 800K TO CALL |\nBOGNANNI | 9h 9d | CALL 1.4M |\nMITCHELL | Ah Kh | RAISE TO 1.4M |"}
+{"frame": 1110, "players": "EVARD | 10c 4c | 800K TO CALL | \nBOGNANNI | 9h 9d | CALL 1.4M | \nMITCHELL | Ah Kh | RAISE TO 1.4M |", "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1111, "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | 10c 4c | 800K TO CALL |\nBOGNANNI | 9h 9d | CALL 1.4M |\nMITCHELL | Ah Kh | RAISE TO 1.4M |"}
+{"frame": 1112, "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | 10c 4c | 800K TO CALL | \nBOGNANNI | 9h 9d | CALL 1.4M | \nMITCHELL | Ah Kh | RAISE TO 1.4M |"}
+{"frame": 1113, "players": "EVARD | 10c 4c | ?? | \nMITCHELL | Ah Kh | RAISE TO 1.4M | \nBOGNANNI | 9h 9d | CALL 1.4M |", "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1114, "players": "MITCHELL | Ah Kh | | 36.6M\nBOGNANNI | 9h 9d | | 36.8M", "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1115, "players": "MITCHELL | Ah Kh | | 36.6M\nBOGNANNI | 9h 9d | | 36.8M", "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1116, "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | | 36.6M\nBOGNANNI | 9h 9d | | 36.8M"}
+{"frame": 1117, "players": "NONE", "table": "NONE", "corner": "OTHER: R, P (partial text, cut off at the left edge of the crop)"}
+{"frame": 1118, "players": "The frame shows a poker table, but there are no player boxes visible in this corner. The only text is the large vertical \"2019\" graphic, and the card shown (5\u2663) sits in a bordered area without any name, action, or stack text.\n\nNONE", "corner": "OTHER: R, D (partial letters at left edge, cropped; not enough to identify)"}
+{"frame": 1119, "players": "MITCHELL | Ah Kh | 36.6M\nBOGNANNI | 9h 9d | 36.8M", "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1120, "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "players": "MITCHELL | Ah Kh | | 36.6M\nBOGNANNI | 9h 9d | D | 36.8M", "corner": "POT: 4,300,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1121, "players": "MITCHELL | Ah Kh | | 36.6M\nBOGNANNI | 9h 9d | | 36.8M", "corner": "BOARD: 6c Jh 5c\nPOT: 4,300,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1122, "corner": "BOARD: 6c Jh 5c\nPOT: 4,300,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh |  | 36.6M\nBOGNANNI | 9h 9d | D | 36.8M"}
+{"frame": 1123, "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "players": "MITCHELL | Ah Kh | | 36.6M\nBOGNANNI | 9h 9d | | 36.8M", "corner": "BOARD: 6c Jh 5c\nPOT: 4,300,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1124, "players": "MITCHELL | Ah Kh | | 36.6M\nBOGNANNI | 9h 9d | | 36.8M", "corner": "BOARD: 6c Jh 5c\nPOT: 4,300,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1125, "corner": "BOARD: 6c Jh 5c\nPOT: 4,300,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | 36.6M\nBOGNANNI | 9h 9d | 36.8M"}
+{"frame": 1126, "players": "MITCHELL | Ah Kh | | 34.5M\nBOGNANNI | 9h 9d | D | 36.8M", "corner": "BOARD: 6c Jh 5c\nPOT: 6,400,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000"}
+{"frame": 1127, "players": "MITCHELL | Ah Kh | BET 2.1M | 34.5M\nBOGNANNI | 9h 9d | 2.1M TO CALL | 36.8M", "corner": "BOARD: 6c Jh 5c\nPOT: 6,400,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1128, "players": "MITCHELL | Ah Kh | BET 2.1M | 34.5M\nBOGNANNI | 9h 9d | 2.1M TO CALL | 36.8M", "corner": "BOARD: 6c Jh 5c\nPOT: 6,400,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1129, "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "corner": "BOARD: 6c Jh 5c\nPOT: 6,400,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | BET 2.1M | 34.5M\nBOGNANNI | 9h 9d | 2.1M TO CALL | 36.8M"}
+{"frame": 1130, "corner": "BOARD: 6c Jh 5c\nPOT: 6,400,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | BET 2.1M | 34.5M\nBOGNANNI | 9h 9d | 2.1M TO CALL | 36.8M"}
+{"frame": 1131, "players": "MITCHELL | Ah Kh | BET 2.1M | 34.5M\nBOGNANNI | 9h 9d | 2.1M TO CALL | 36.8M", "corner": "BOARD: 6c Jh 5c\nPOT: 6,400,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1132, "players": "MITCHELL | Ah Kh | BET 2.1M | 34.5M\nBOGNANNI | 9h 9d | 2.1M TO CALL | 36.8M", "corner": "BOARD: 6c Jh 5c\nPOT: 6,400,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000"}
+{"frame": 1133, "corner": "BOARD: 6c Jh 5c\nPOT: 6,400,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | BET 2.1M | 34.5M\nBOGNANNI | 9h 9d | 2.1M TO CALL | 36.8M"}
+{"frame": 1134, "corner": "BOARD: 6c Jh 5c\nPOT: 8,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | BET 2.1M | 34.5M\nBOGNANNI | 9h 9d | CALL 2.1M | 34.7M"}
+{"frame": 1135, "players": "MITCHELL | Ah Kh | | 34.5M\nBOGNANNI | 9h 9d | D | 34.7M", "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "corner": "BOARD: 6c Jh 5c\nPOT: 8,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1136, "players": "NONE", "corner": "The image shows only a green background with partial lettering at the left edge (what appears to be the letters \"R\" and \"D\" in a light, bold font). Since this is the lower-right corner of the frame as described, the visible graphics don't clearly form a board, pot, or other readable text.\n\nNONE"}
+{"frame": 1137, "corner": "NONE", "players": "NONE"}
+{"frame": 1138, "players": "MITCHELL | Ah Kh | 95% | 34.5M\nBOGNANNI | 9h 9d | 5% | 34.7M", "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "corner": "BOARD: 6c Jh 5c Ks \nPOT: 8,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1139, "corner": "BOARD: 6c Jh 5c Ks 9h 9d 9s\nPOT: 8,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | 95% | 34.5M\nBOGNANNI | 9h 9d | 5% | 34.7M"}
+{"frame": 1140, "players": "MITCHELL | Ah Kh | | 34.5M\nBOGNANNI | 9h 9d | D | 34.7M", "corner": "BOARD: 6c Jh 5c Ks 7h 7d 7h\nPOT: 8,500,000\nOTHER: $800 NLH DEEPSTACK\n\nWait, I need to correct that: the fifth card slot is face-down (card backs), so only four cards are visible.\n\nBOARD: 6c Jh 5c Ks\nPOT: 8,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1141, "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "corner": "BOARD: 6c Jh 5c K\u0441\n\nCorrection to the above, using the proper suit codes for the four cards shown (6 clubs, J hearts, 5 clubs, K spades) and a fifth card face-down:\n\nBOARD: 6c Jh 5c Ks\nPOT: 8,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | 95% | 34.5M\nBOGNANNI | 9h 9d | 5% | 34.7M"}
+{"frame": 1142, "players": "MITCHELL | Ah Kh | | 34.5M\nBOGNANNI | 9h 9d | | 34.7M", "corner": "BOARD: 6c Jh 5c Ks 8h 8d 8c\nWait \u2014 the last card is face-down (red back), so only four cards are visible. Correcting:\n\nBOARD: 6c Jh 5c Ks\nPOT: 8,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1143, "players": "MITCHELL | Ah Kh | 95% | 34.5M\nBOGNANNI | 9h 9d | 5% | 34.7M", "corner": "BOARD: 6c Jh 5c Ks\nPOT: 8,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1144, "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "players": "MITCHELL | Ah Kh | 95% | 34.5M\nBOGNANNI | 9h 9d | 5% | 34.7M", "corner": "BOARD: 6c Jh 5c Ks\nPOT: 8,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1145, "corner": "BOARD: 6c Jh 5c Ks\nPOT: 8,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | 95% | 34.5M\nBOGNANNI | 9h 9d | 5% | 34.7M"}
+{"frame": 1146, "players": "MITCHELL | Ah Kh | | 34.5M\nBOGNANNI | 9h 9d | | 34.7M", "corner": "BOARD: 6c Jh 5c Ks\nPOT: 8,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1147, "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "players": "MITCHELL | Ah Kh | 95% | 34.5M\nBOGNANNI | 9h 9d | 5% | 34.7M", "corner": "BOARD: 6c Jh 5c Ks\nPOT: 8,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1148, "players": "MITCHELL | Ah Kh | 95% | 31.5M\nBOGNANNI | 9h 9d | 5% | 34.7M", "corner": "BOARD: 6c Jh 5c Ks \nPOT: 11,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1149, "corner": "BOARD: 6c Jh 5c Ks\nPOT: 11,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | BET 3M | 31.5M\nBOGNANNI | 9h 9d | 3M TO CALL | 34.7M"}
+{"frame": 1150, "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "corner": "BOARD: 6c Jh 5c Ks 7?\nPOT: 11,500,000\nOTHER: $800 NLH DEEPSTACK\n\nNote: the fifth card is face-down (card back), so it is not readable; the board as shown has four visible cards, and the fifth should be transcribed as unknown:\n\nBOARD: 6c Jh 5c Ks ??", "players": "MITCHELL | Ah Kh | BET 3M | 31.5M\nBOGNANNI | 9h 9d | 3M TO CALL | 34.7M"}
+{"frame": 1151, "corner": "BOARD: 6c Jh 5c Ks\nPOT: 11,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | BET 3M | 31.5M\nBOGNANNI | 9h 9d | 3M TO CALL | 34.7M"}
+{"frame": 1152, "players": "MITCHELL | Ah Kh | BET 3M | 31.5M\nBOGNANNI | 9h 9d | 3M TO CALL | 34.7M", "corner": "BOARD: 6c Jh 5c Ks\nPOT: 11,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1153, "players": "MITCHELL | Ah Kh | BET 3M | 31.5M\nBOGNANNI | 9h 9d | 3M TO CALL | 34.7M", "corner": "BOARD: 6c Jh 5c Ks\nPOT: 11,500,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000"}
+{"frame": 1154, "players": "MITCHELL | Ah Kh | BET 3M | 31.5M\nBOGNANNI | 9h 9d | 3M TO CALL | 34.7M", "corner": "BOARD: 6c Jh 5c Ks\nPOT: 11,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1155, "corner": "BOARD: 6c Jh 5c Ks\nPOT: 11,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | BET 3M | 31.5M\nBOGNANNI | 9h 9d | 3M TO CALL | 34.7M"}
+{"frame": 1156, "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "corner": "BOARD: 6c Jh 5c Ks\nPOT: 11,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | BET 3M | 31.5M\nBOGNANNI | 9h 9d | 3M TO CALL | 34.7M"}
+{"frame": 1157, "players": "MITCHELL | Ah Kh | BET 3M | 31.5M\nBOGNANNI | 9h 9d | 3M TO CALL | 34.7M", "corner": "BOARD: 6c Jh 5c Ks\nPOT: 11,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1158, "corner": "BOARD: 6c Jh 5c Ks 4d\nPOT: 11,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | BET 3M | 31.5M\nBOGNANNI | 9h 9d | 3M TO CALL | 34.7M"}
+{"frame": 1159, "players": "MITCHELL | Ah Kh | BET 3M | 31.5M\nBOGNANNI | 9h 9d | 3M TO CALL | 34.7M", "corner": "BOARD: 6c Jh 5c Ks\nPOT: 11,500,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000"}
+{"frame": 1160, "players": "MITCHELL | Ah Kh | BET 3M | 31.5M\nBOGNANNI | 9h 9d | 3M TO CALL | 34.7M", "corner": "BOARD: 6c Jh 5c Ks\nPOT: 11,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1161, "players": "MITCHELL | Ah Kh | BET 3M | 31.5M\nBOGNANNI | 9h 9d | 3M TO CALL | 34.7M", "corner": "BOARD: 6c Jh 5c Ks\nPOT: 11,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1162, "players": "MITCHELL | Ah Kh | BET 3M | 31.5M\nBOGNANNI | 9h 9d | 3M TO CALL | 34.7M", "corner": "BOARD: 6c Jh 5c Ks\nPOT: 11,500,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000"}
+{"frame": 1163, "corner": "BOARD: 6c Jh 5c Ks\nPOT: 11,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | BET 3M | 31.5M\nBOGNANNI | 9h 9d | 3M TO CALL | 34.7M"}
+{"frame": 1164, "players": "Mitchell | Ah Kh | BET 3M | 31.5M\nBognanni | 9h 9d | 3M TO CALL | 34.7M", "corner": "BOARD: 6c Jh 5c Ks\nPOT: 11,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1165, "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "players": "MITCHELL | Ah Kh | BET 3M | 31.5M\nBOGNANNI | 9h 9d | 3M TO CALL | 34.7M", "corner": "BOARD: 6c Jh 5c Ks\nPOT: 11,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1166, "players": "MITCHELL | Ah Kh | BET 3M | 31.5M\nBOGNANNI | 9h 9d | 3M TO CALL | 34.7M", "corner": "BOARD: 6c Jh 5c Ks\nPOT: 11,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1167, "players": "MITCHELL | Ah Kh | BET 3M | 31.5M\nBOGNANNI | 9h 9d | 3M TO CALL | 34.7M", "corner": "BOARD: 6c Jh 5c Ks Xx\nPOT: 11,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1168, "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "players": "MITCHELL | Ah Kh | BET 3M | 31.5M\nBOGNANNI | 9h 9d | 3M TO CALL | 34.7M", "corner": "BOARD: 6c Jh 5c Ks Xx\nPOT: 11,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1169, "corner": "BOARD: 6c Jh 5c Ks\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | BET 3M | 31.5M\nBOGNANNI | 9h 9d | CALL 3M | 31.7M"}
+{"frame": 1170, "corner": "BOARD: 6c Jh 5c Ks \ud83c\udca0\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | 95% | 31.5M\nBOGNANNI | 9h 9d | 5% | 31.7M"}
+{"frame": 1171, "table": "NONE", "players": "NONE", "corner": "OTHER: R, P (partial letters at the left edge; the text is cut off by the frame)"}
+{"frame": 1172, "players": "NONE", "corner": "NONE"}
+{"frame": 1173, "players": "MITCHELL | Ah Kh | 95% | 31.5M\nBOGNANNI | 9h 9d | 5% | 31.7M", "corner": "BOARD: 6c Jh 5c Ks 9h\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1174, "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "players": "MITCHELL | Ah Kh | 100% | 31.5M\nBOGNANNI | 9h 9d | 0% | 31.7M", "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1175, "players": "MITCHELL | Ah Kh | 100% | 31.5M\nBOGNANNI | 9h 9d | 0% | 31.7M", "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1176, "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | 100% | 31.5M\nBOGNANNI | 9h 9d | 0% | 31.7M"}
+{"frame": 1177, "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | 100% | 31.5M\nBOGNANNI | 9h 9d | 0% | 31.7M", "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000"}
+{"frame": 1178, "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | 100% | 31.5M\nBOGNANNI | 9h 9d | 0% | 31.7M"}
+{"frame": 1179, "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | 100% |  | 31.5M\nBOGNANNI | 9h 9d | 0% | D | 31.7M"}
+{"frame": 1180, "players": "MITCHELL | Ah Kh | 100% | 31.5M\nBOGNANNI | 9h 9d | 0% | 31.7M", "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000"}
+{"frame": 1181, "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | 100% | 31.5M\nBOGNANNI | 9h 9d | 0% | 31.7M"}
+{"frame": 1182, "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | 100% | 31.5M\nBOGNANNI | 9h 9d | 0% | 31.7M"}
+{"frame": 1183, "players": "MITCHELL | Ah Kh | 100% | 31.5M\nBOGNANNI | 9h 9d | 0% | 31.7M", "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000"}
+{"frame": 1184, "players": "MITCHELL | Ah Kh | 100% | 31.5M\nBOGNANNI | 9h 9d | 0% | 31.7M", "corner": "BOARD: 6c Jh 5c K\u0441 4s\n\nCorrection on my own transcription, the fourth card's suit is clubs, so the board reads:\n\nBOARD: 6c Jh 5c Kc 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1185, "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | 100% | 31.5M\nBOGNANNI | 9h 9d | 0% | 31.7M"}
+{"frame": 1186, "players": "MITCHELL | Ah Kh | CH | 31.5M\nBOGNANNI | 9h 9d | D | 31.7M", "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1187, "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | CHECK | 31.5M\nBOGNANNI | 9h 9d | D | 31.7M"}
+{"frame": 1188, "players": "MITCHELL | Ah Kh | CHECK | 31.5M\nBOGNANNI | 9h 9d | D | 31.7M", "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1189, "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "players": "MITCHELL | Ah Kh | CHECK | 31.5M\nBOGNANNI | 9h 9d | D | 31.7M"}
+{"frame": 1190, "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | CHECK | 31.5M\nBOGNANNI | 9h 9d | D | 31.7M"}
+{"frame": 1191, "players": "MITCHELL | Ah Kh | CHECK | 31.5M\nBOGNANNI | 9h 9d | D | 31.7M", "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1192, "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | CHECK | 31.5M\nBOGNANNI | 9h 9d | D | 31.7M"}
+{"frame": 1193, "corner": "BOARD: 6c Jh 5c Ka 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | CHECK | 31.5M\nBOGNANNI | 9h 9d | D | 31.7M"}
+{"frame": 1194, "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "Mitchell | Ah Kh | CHECK | 31.5M\nBognanni | 9h 9d | D | 31.7M"}
+{"frame": 1195, "players": "MITCHELL | Ah Kh | CHECK | 31.5M\nBOGNANNI | 9h 9d | D | 31.7M", "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1196, "players": "MITCHELL | Ah Kh | CHECK | 31.5M\nBOGNANNI | 9h 9d | D | 31.7M", "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1197, "players": "MITCHELL | Ah Kh | CHECK | 31.5M\nBOGNANNI | 9h 9d | CHECK | 31.7M", "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1198, "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 38,200,000 D\nHALLAY 30,200,000\nEVARD 6,000,000\nMITCHELL 38,000,000", "players": "MITCHELL | Ah Kh | +8M | 46M\nBOGNANNI | 9h 9d | D | 31.7M", "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1199, "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Ah Kh | \u2713 | 46M\nBOGNANNI | 9h 9d | D | 31.7M"}
+{"frame": 1200, "players": "MITCHELL | Ah Kh | | 46M\nBOGNANNI | 9h 9d | D | 31.7M", "corner": "BOARD: 6c Jh 5c Ks 4s\nPOT: 14,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1201, "corner": "NONE", "table": "NONE", "players": "NONE"}
+{"frame": 1202, "players": "NONE", "corner": "OTHER: 888poker"}
+{"frame": 1203, "players": "NONE", "corner": "OTHER: 888poker"}
+{"frame": 1204, "players": "NONE", "corner": "OTHER: 888poker", "table": "NONE"}
+{"frame": 1205, "players": "NONE", "corner": "OTHER: 888poker"}
+{"frame": 1206, "players": "NONE", "corner": "OTHER: 88poker"}
+{"frame": 1207, "table": "NONE", "corner": "OTHER: 888poker", "players": "NONE"}
+{"frame": 1208, "players": "NONE", "corner": "NONE"}
+{"frame": 1209, "players": "NONE", "corner": "OTHER: ALL ABOUT THE $"}
+{"frame": 1210, "table": "NONE", "corner": "OTHER: 24 - HOUR HOME OF CBS SPORTS\nOTHER: CBS SPORTS NETWORK", "players": "NONE"}
+{"frame": 1211, "players": "NONE", "corner": "OTHER: 24 - HOUR HOME OF CBS SPORTS; 24 - HOUR HOME"}
+{"frame": 1212, "players": "NONE", "corner": "OTHER: 24-HOUR HOME OF CBS SPORTS"}
+{"frame": 1213, "table": "NONE", "corner": "OTHER: 24 - HOUR HOME OF CBS SPORTS", "players": "NONE"}
+{"frame": 1214, "players": "NONE", "corner": "OTHER: 24-HOUR HOME OF CBS SPORTS"}
+{"frame": 1215, "players": "NONE", "corner": "OTHER: 24-HOUR HOME OF CBS SPORTS; CBS SPORTS NETWORK"}
+{"frame": 1216, "corner": "OTHER: 24 - HOUR HOME OF CBS SPORTS; 24 - HOUR HOME", "players": "NONE", "table": "NONE"}
+{"frame": 1217, "players": "NONE", "corner": "OTHER: HOME OF CBS SPORTS 24-HOUR HOME OF CBS SPORTS"}
+{"frame": 1218, "players": "NONE", "corner": "NONE"}
+{"frame": 1219, "players": "NONE", "table": "NONE", "corner": "NONE"}
+{"frame": 1220, "corner": "NONE", "players": "NONE"}
+{"frame": 1221, "corner": "NONE", "players": "NONE"}
+{"frame": 1222, "players": "NONE", "corner": "NONE", "table": "NONE"}
+{"frame": 1223, "players": "NONE", "corner": "NONE"}
+{"frame": 1224, "corner": "NONE", "players": "NONE"}
+{"frame": 1225, "corner": "NONE", "players": "NONE", "table": "NONE"}
+{"frame": 1226, "players": "NONE", "corner": "NONE"}
+{"frame": 1227, "corner": "NONE", "players": "The visible frame shows a poker table with players, but I can't see any player name boxes, card displays, action text, or stack counts in this corner. The only overlay text visible is partial chip-related markings on the felt, which are not legible enough to read as player box information.\n\nNONE"}
+{"frame": 1228, "players": "BOGNANNI | 6s 5c | 600K TO CALL |", "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 31,700,000\nHALLAY D 29,900,000\nEVARD 4,800,000\nMITCHELL 46,000,000", "corner": "POT: 1,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1229, "corner": "POT: 1,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "HALLAY | 5s 5d | 600K TO CALL |"}
+{"frame": 1230, "players": "HALLAY | 5s 5d | 600K TO CALL |", "corner": "POT: 1,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1231, "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 31,700,000\nHALLAY 29,900,000 D\nEVARD 4,800,000\nMITCHELL 46,000,000", "corner": "POT: 1,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "HALLAY | 5s 5d | 600K TO CALL |"}
+{"frame": 1232, "corner": "POT: 1,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "HALLAY | 5s 5d | 600K TO CALL |"}
+{"frame": 1233, "corner": "POT: 1,500,000\nOTHER: $800 NLH DEEPSTACK", "players": "HALLAY | 5s 5d | 600K TO CALL |"}
+{"frame": 1234, "players": "HALLAY | 5s 5d | 600K TO CALL |", "corner": "POT: 1,500,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 31,700,000\nHALLAY D 29,900,000\nEVARD 4,800,000\nMITCHELL 46,000,000"}
+{"frame": 1235, "players": "HALLAY | 5s 5d | 600K TO CALL |", "corner": "POT: 1,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1236, "players": "HALLAY | 5s 5d | 600K TO CALL |", "corner": "POT: 1,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1237, "corner": "POT: 1,500,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 31,700,000\nHALLAY (D) 29,900,000\nEVARD 4,800,000\nMITCHELL 46,000,000", "players": "HALLAY | 5s 5d | 600K TO CALL |"}
+{"frame": 1238, "players": "HALLAY | 5s 5d | 600K TO CALL |", "corner": "POT: 1,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1239, "players": "HALLAY | 5s 5d | 600K TO CALL |", "corner": "POT: 1,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1240, "corner": "POT: 1,500,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 31,700,000\nHALLAY D 29,900,000\nEVARD 4,800,000\nMITCHELL 46,000,000", "players": "HALLAY | 5s 5d | 600K TO CALL |"}
+{"frame": 1241, "players": "HALLAY | 5s 5d | 600K TO CALL |", "corner": "POT: 1,500,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1242, "corner": "POT: 2,700,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | Ad Qs | 900K TO CALL |\nHALLAY | 5s 5d | RAISE TO 1.2M |"}
+{"frame": 1243, "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 31,700,000\nHALLAY (D) 29,900,000\nEVARD 4,800,000\nMITCHELL 46,000,000", "players": "EVARD | Ad Qs | 900K TO CALL |\nHALLAY | 5s 5d | RAISE TO 1.2M |", "corner": "POT: 2,700,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1244, "players": "EVARD | Ad Qs | 900K TO CALL |\nHALLAY | 5s 5d | RAISE TO 1.2M |", "corner": "POT: 2,700,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1245, "players": "EVARD | Ad Qs | 900K TO CALL |\nHALLAY | 5s 5d | RAISE TO 1.2M |", "corner": "POT: 2,700,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1246, "corner": "POT: 7,200,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | Ad Qs | | \nHALLAY | 5s 5d | RAISE TO 1.2M |", "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 31,700,000\nHALLAY D 29,900,000\nEVARD 4,800,000\nMITCHELL 46,000,000"}
+{"frame": 1247, "players": "MITCHELL | Qc 2s | 4.2M TO CALL |\nEVARD | Ad Qs | RAISE ALL-IN 4.8M |\nHALLAY | 5s 5d | RAISE TO 1.2M |", "corner": "POT: 7,200,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1248, "players": "MITCHELL | Qc 2s | 4.2M TO CALL |\nEVARD | Ad Qs | RAISE ALL-IN 4.8M |\nHALLAY | 5s 5d | RAISE TO 1.2M |", "corner": "POT: 7,200,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1249, "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 31,700,000\nHALLAY D 29,900,000\nEVARD 4,800,000\nMITCHELL 46,000,000", "players": "MITCHELL | Qc 2s | 4.2M TO CALL |\nEVARD | Ad Qs | RAISE ALL-IN 4.8M |\nHALLAY | 5s 5d | RAISE TO 1.2M |", "corner": "POT: 7,200,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1250, "corner": "POT: 7,200,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Qc 2s | 4.2M TO CALL | \nEVARD | Ad Qs | RAISE ALL-IN 4.8M | \nHALLAY | 5s 5d | RAISE TO 1.2M |"}
+{"frame": 1251, "corner": "POT: 7,200,000\nOTHER: $800 NLH DEEPSTACK", "players": "MITCHELL | Qc 2s | 4.2M TO CALL | \nEVARD | Ad Qs | RAISE ALL-IN 4.8M | \nHALLAY | 5s 5d | |"}
+{"frame": 1252, "players": "EVARD | Ad Qs | RAISE ALL-IN 4.8M |\nHALLAY | 5s 5d | 3.6M TO CALL |", "corner": "POT: 7,200,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 31,700,000\nHALLAY 29,900,000 D\nEVARD 4,800,000\nMITCHELL 46,000,000"}
+{"frame": 1253, "corner": "POT: 10,800,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | Ad Qs | RAISE ALL-IN 4.8M |\nHALLAY | 5s 5d | CALL 3.6M |"}
+{"frame": 1254, "players": "EVARD | Ad Qs | ALL-IN |\nHALLAY | 5s 5d | |", "corner": "POT: 10,800,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1255, "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 31,700,000\nHALLAY D 29,900,000\nEVARD 4,800,000\nMITCHELL 46,000,000", "players": "EVARD | Ad Qs | ALL-IN | \nHALLAY | 5s 5d | |", "corner": "POT: 10,800,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1256, "corner": "POT: 10,800,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | Ad Qs | ALL-IN | \nHALLAY | 5s 5d | |"}
+{"frame": 1257, "corner": "POT: 10,800,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | Ad Qs | ALL-IN |\nHALLAY | 5s 5d | |"}
+{"frame": 1258, "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 31,700,000\nHALLAY D 29,900,000\nEVARD 4,800,000\nMITCHELL 46,000,000", "corner": "POT: 10,800,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | Ad Qs | ALL-IN |\nHALLAY | 5s 5d | |"}
+{"frame": 1259, "corner": "POT: 10,800,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | Ad Qs | ALL-IN |\nHALLAY | 5s 5d | |"}
+{"frame": 1260, "players": "Evard | Ad Qs | ALL-IN |\nHallay | 5s 5d | D |", "corner": "POT: 10,800,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1261, "players": "EVARD | Ad Qs | ALL-IN |\nHALLAY | 5s 5d | |", "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 31,700,000\nHALLAY D 29,900,000\nEVARD 4,800,000\nMITCHELL 46,000,000", "corner": "POT: 10,800,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1262, "corner": "POT: 10,800,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | Ad Qs | ALL-IN |\nHALLAY | 5s 5d | |"}
+{"frame": 1263, "corner": "POT: 10,800,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | Ad Qs | ALL-IN |\nHALLAY | 5s 5d | D |"}
+{"frame": 1264, "corner": "POT: 10,800,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 31,700,000\nHALLAY 29,900,000 D\nEVARD 4,800,000\nMITCHELL 46,000,000", "players": "EVARD | Ad Qs | ALL-IN |\nHALLAY | 5s 5d | |"}
+{"frame": 1265, "players": "EVARD | Ad Qs | ALL-IN |\nHALLAY | 5s 5d | |", "corner": "POT: 10,800,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1266, "players": "Evard | Ad Qs | ALL-IN | \nHallay | 5s 5d | |", "corner": "POT: 10,800,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1267, "players": "EVARD | Ad Qs | ALL-IN |\nHALLAY | 5s 5d | |", "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 31,700,000\nHALLAY (D) 29,900,000\nEVARD 4,800,000\nMITCHELL 46,000,000", "corner": "POT: 10,800,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1268, "corner": "POT: 10,800,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | Ad Qs | ALL-IN |\nHALLAY | 5s 5d | |"}
+{"frame": 1269, "players": "EVARD | Ad Qs | ALL-IN |\nHALLAY | 5s 5d | |", "corner": "POT: 10,800,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1270, "players": "EVARD | Ad Qs | ALL-IN |\nHALLAY | 5s 5d | 54% |", "corner": "POT: 10,800,000\nOTHER: $800 NLH DEEPSTACK", "table": "HEADER: BLINDS 300K / 600K | BB ANTE 600K\nBOGNANNI 31,700,000\nHALLAY (D) 29,900,000\nEVARD 4,800,000\nMITCHELL 46,000,000"}
+{"frame": 1271, "corner": "POT: 10,800,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | As Qd | ALL-IN |\nHALLAY | 5s 5d | D |"}
+{"frame": 1272, "corner": "Based on the visible portion, the left edge shows partial cream-colored letters that appear to be \"R\" and \"P\" (or \"D\") on a green background. The crop is too narrow to read any words, cards, or pot amounts.\n\nNONE", "players": "NONE"}
+{"frame": 1273, "players": "NONE", "corner": "OTHER: R, D (partially visible, cropped at the left edge)", "table": "NONE"}
+{"frame": 1274, "corner": "OTHER: R D", "players": "NONE"}
+{"frame": 1275, "corner": "The image shows only a green field with partial letters on the left edge (\"R\" and a partial \"P\"-like glyph). These are cut off and do not form readable poker graphics, and there are no visible community cards, pot amount, or other text.\n\nNONE", "players": "NONE"}
+{"frame": 1276, "table": "NONE", "corner": "OTHER: R D (partial, cropped text on the left edge; not enough to read a full event or game name)", "players": "NONE"}
+{"frame": 1277, "players": "NONE", "corner": "The visible portion shows only two partial characters in the left edge: a letter \"R\" and a partial letter that looks like \"P\" or \"D\" cut off. There are no community cards, pot amount, or other readable graphics in this frame.\n\nOTHER: R, partial character (cropped)"}
+{"frame": 1278, "players": "EVARD | Ad Qs | ALL-IN |\nHALLAY | 5s 5d | |", "corner": "POT: 10,800,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1279, "corner": "BOARD: 9s 3h Kd\nPOT: 10,800,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | Ad Qs | ALL-IN | \nHALLAY | 5s 5d | |", "table": "HEADER: BLINDS 300K/600K | BB ANTE 600K\nBOGNANNI 31,700,000\nHALLAY D 29,900,000\nEVARD 4,800,000\nMITCHELL 46,000,000"}
+{"frame": 1280, "corner": "BOARD: 9s 3h 2d\nPOT: 10,800,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | Ad Qs | ALL-IN |\nHALLAY | 5s 5d | |"}
+{"frame": 1281, "corner": "BOARD: 9s 3h 2d\nPOT: 10,800,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | Ad Qs | ALL-IN | \nHALLAY | 5s 5d |"}
+{"frame": 1282, "table": "NONE", "corner": "BOARD: 9s 3h 2d\nPOT: 10,800,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | Ad Qs | ALL-IN |\nHALLAY | 5s 5d | |"}
+{"frame": 1283, "corner": "BOARD: 9s 3h 2d\nPOT: 10,800,000\nOTHER: $800 NLH DEEPSTACK", "players": "Evard | Ad Qs | ALL-IN | \nHallay | 5s 5d | (no action text) |"}
+{"frame": 1284, "corner": "NONE", "players": "NONE"}
+{"frame": 1285, "players": "NONE", "table": "NONE", "corner": "NONE"}
+{"frame": 1286, "players": "NONE", "corner": "NONE"}
+{"frame": 1287, "corner": "NONE", "players": "NONE"}
+{"frame": 1288, "corner": "NONE", "table": "NONE", "players": "NONE"}
+{"frame": 1289, "players": "EVARD | Ad Qs | ALL-IN |\nHALLAY | 5s 5d | |", "corner": "BOARD: 9s 3h 2d 7c\nPOT: 10,800,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1290, "players": "EVARD | Ad Qs | ALL-IN |\nHALLAY | 5s 5d | |", "corner": "BOARD: 9s 3h 2d 7c\nPOT: 10,800,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1291, "players": "EVARD | Ad Qs | ALL-IN |\nHALLAY | 5s 5d | |", "table": "NONE", "corner": "BOARD: 9s 3h 2d 7c\nPOT: 10,800,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1292, "players": "EVARD | Ad Qs | ALL-IN |\nHALLAY | 5s 5d | |", "corner": "BOARD: 9s 3h 2d 7c\nPOT: 10,800,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1293, "players": "NONE", "corner": "NONE"}
+{"frame": 1294, "table": "NONE", "corner": "NONE", "players": "NONE"}
+{"frame": 1295, "players": "NONE", "corner": "NONE"}
+{"frame": 1296, "corner": "BOARD: 9s 3h 2d 7c 7h\nPOT: 10,800,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | Ad Qs | ALL-IN |\nHALLAY | 5s 5d | |"}
+{"frame": 1297, "table": "NONE", "players": "EVARD | As Od | ALL-IN | +6M... \n\nCorrection, transcribing precisely:\n\nEVARD | As Od | ALL-IN |\nHALLAY | 5s 5d | \u2713 | +6M", "corner": "BOARD: 9s 3h 2d 7c 7h\nPOT: 10,800,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1298, "corner": "BOARD: 9s 3h 2d 7c 7h\nPOT: 10,800,000\nOTHER: $800 NLH DEEPSTACK", "players": "EVARD | Ad Os | ALL-I | \nHALLAY | 5s 5d | \u2713 | +6M"}
+{"frame": 1299, "players": "NONE", "corner": "POT: 10,800,000\nOTHER: $800 NLH DEEPSTACK"}
+{"frame": 1300, "table": "NONE", "players": "NONE", "corner": "OTHER: DOLLAR SHAVE CLUB"}
+{"frame": 1301, "players": "NONE", "corner": "OTHER: DOLLAR SHAVE"}
+{"frame": 1302, "players": "NONE", "corner": "OTHER: (2)"}
+{"frame": 1303, "corner": "OTHER: 2)", "players": "NONE", "table": "NONE"}
+{"frame": 1304, "corner": "OTHER: 888poker, 888poker", "players": "NONE"}
+{"frame": 1305, "corner": "OTHER: 888poker", "players": "NONE"}
+{"frame": 1306, "corner": "OTHER: 888poker", "table": "NONE", "players": "NONE"}
+{"frame": 1307, "corner": "OTHER: EVENTS", "players": "The visible portion shows a large black letter \"W\" on a white banner, a black bar, a red diamond and black spade symbol, and red text reading \"BRACEL...\" (partially cut off), with a partial red \"...ULL\" word at the bottom edge. There are no readable player names, card values, action text, or stack counts in this crop, and the frame is cut off at the left and top, so no complete player box is visible.\n\nNONE"}
+{"frame": 1308, "players": "NONE", "corner": "NONE"}
+{"frame": 1309, "corner": "NONE", "players": "NONE", "table": "NONE"}
+{"frame": 1310, "players": "NONE", "corner": "NONE"}
+{"frame": 1311, "corner": "NONE", "players": "NONE"}
+{"frame": 1312, "players": "NONE", "corner": "NONE", "table": "NONE"}
+{"frame": 1313, "players": "NONE", "corner": "OTHER: LC"}
+{"frame": 1314, "players": "NONE", "corner": "OTHER: LC"}
+{"frame": 1315, "corner": "OTHER: 888poker", "table": "NONE", "players": "The visible region shows a player seated at the table with chip stacks and two face-up cards on the felt, but there are no player name boxes, action text, or stack labels visible in this frame's lower-left corner. The only overlay text partially visible is a fragment at the bottom-left edge that is cut off and unreadable.\n\nNONE"}
+{"frame": 1316, "players": "NONE", "corner": "OTHER: 9"}
+{"frame": 1317, "players": "NONE", "corner": "OTHER: 0"}
+{"frame": 1318, "corner": "NONE", "players": "NONE", "table": "NONE"}
+{"frame": 1319, "corner": "NONE", "players": "NONE"}
+{"frame": 1320, "corner": "NONE", "players": "The image shows a close-up of a jewelry display box with two rings or bands featuring round stones, set against a blue-lit background. There are no poker player boxes, cards, or chip counts visible in this frame.\n\nNONE"}

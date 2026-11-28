@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0, 0]
+blinds_or_straddles = [2000000, 4000000, 0, 0]
+min_bet = 4000000
+starting_stacks = [81500000, 178200000, 99800000, 56500000]
+actions = ['d dh p1 8h5d', 'd dh p2 QhQd', 'd dh p3 AdJh', 'd dh p4 As2d', 'p3 cbr 8000000', 'p4 cbr 56500000', 'p1 f', 'p2 cbr 105000000', 'p3 f', 'p2 sm QhQd', 'p4 sm As2d', 'd db Qs8dKh', 'd db 3c', 'd db Kc']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['ROBINSON', 'DUNAWAY', 'ROCKOWITZ', 'DOBRIGNA']
+finishing_stacks = [79500000, 244700000, 91800000, 0]
+_time = '0:11:54'
+_note = '''Dunaway's 4-bet is shown as 4-BET TO 99.8M (0:12:32), Rockowitz's whole stack, over Dobrigna's all-in 56.5M; written as the minimum legal raise to 105M, and PokerKit returns the uncalled part when Rockowitz folds (shown as 4-BET TO 56.5M at 0:12:36). Added the river Kc from the board graphic at 0:13:53, and set the pot to the 127,000,000 shown from 0:12:36, since PokerKit's larger pot differs from the capped 170,300,000 shown at 0:12:32; Dunaway's 244,700,000 on the chip counts at 0:14:20 matches.'''

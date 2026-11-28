@@ -1,0 +1,394 @@
+[0:00:00] -
+[0:00:58] ARENDS | Js 5c || POT: 1,000,000
+[0:01:00] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K ; ARENDS 12,225,000 D ; STURM 10,850,000 SB ; KLEIN 14,025,000 BB ||  2023 WSOP - $50K NO-LIMIT HOLD'EM
+[0:01:00] ARENDS | Js 5c | | 12.2M || POT: 1,000,000
+[0:01:06] STURM | Ts 2d ; ARENDS | Js 5c | FOLD | 12.2M || POT: 1,000,000
+[0:01:08] STURM | Ts 2d | | 10.7M || POT: 1,000,000
+[0:01:20] KLEIN | 9c 5h ; STURM | Ts 2d | CALL 200K | 10.5M || POT: 1,200,000
+[0:01:24] KLEIN | 9c 5h |  | 13.2M ; STURM | Ts 2d | CALL 200K | 10.5M || POT: 1,200,000
+[0:01:28] KLEIN | 9c 5h | CHECK | 13.2M ; STURM | Ts 2d | CALL 200K | 10.5M || POT: 1,200,000
+[0:01:30] STURM | Ts 2d || 10.5M ; KLEIN | 9c 5h || 13.2M || POT: 1,200,000
+[0:01:32] -
+[0:01:34] STURM | Ts 2d || 10.5M ; KLEIN | 9c 5h || 13.2M || BOARD: 8h 2s 9d ; POT: 1,200,000
+[0:01:44] STURM | Ts 2d | CHECK | 10.5M ; KLEIN | 9c 5h | | 13.2M || BOARD: 8h 2s 9d ; POT: 1,200,000
+[0:01:52] STURM | Ts 2d | CHECK | 10.5M ; KLEIN | 9c 5h | BET 400K || BOARD: 8h 2s 9d ; POT: 1,600,000
+[0:01:54] STURM | Ts 2d | CHECK | 10.5M ; KLEIN | 9c 5h | BET 400K | 12.8M || BOARD: 8h 2s 9d ; POT: 1,600,000
+[0:02:06] STURM | Ts 2d | CALL 400K ; KLEIN | 9c 5h | BET 400K | 12.8M || BOARD: 8h 2s 9d ; POT: 2,000,000
+[0:02:08] -
+[0:02:10] STURM | Ts 2d | | 10.1M ; KLEIN | 9c 5h | | 12.8M || BOARD: 8h 2s 9d Qc ; POT: 2,000,000
+[0:02:12] STURM | Ts 2d | r 20% | 10.1M ; KLEIN | 9c 5h || 12.8M || BOARD: 8h 2s 9d Qc ; POT: 2,000,000
+[0:02:14] STURM | Ts 2d || 10.1M ; KLEIN | 9c 5h || 12.8M || BOARD: 8h 2s 9d Qc ; POT: 2,000,000
+[0:02:18] STURM | Ts 2d | CHECK | 10.1M ; KLEIN | 9c 5h | | 12.8M || BOARD: 8h 2s 9d Qc ; POT: 2,000,000
+[0:02:28] STURM | Ts 2d | CHECK | 10.1M ; KLEIN | 9c 5h | BET 400K | 12.4M || BOARD: 8h 2s 9d Qc ; POT: 2,400,000
+[0:02:52] STURM | Ts 2d | CALL ; KLEIN | 9c 5h | BET 400K | 12.4M || BOARD: 8h 2s 9d Qc ; POT: 2,800
+[0:02:54] STURM | Ts 2d || 9.65M ; KLEIN | 9c 5h || 12.4M || BOARD: 8h 2s 9d Qc ; POT: 2,800,000
+[0:02:56] -
+[0:02:58] STURM | Ts 2d || 9.65M ; KLEIN | 9c 5h || 12.4M || BOARD: 8h 2s 9d Qc Ah ; POT: 2,800,000
+[0:03:08] STURM | Ts 2d || 9.65M ; CHE | ?? ?? ; KLEIN | 9c 5h || 12.4M || BOARD: 8h 2s 9d Qc Ah ; POT: 2,800,000
+[0:03:10] STURM | Ts 2d | CHECK | 9.65M ; KLEIN | 9c 5h | CHECK | 12.4M || BOARD: 8h 2s 9d Qc Ah ; POT: 2,800,000
+[0:03:12] STURM | Ts 2d | | 9.65M ; KLEIN | 9c 5h | ✓ | 12 || BOARD: 8h 2s 9d Qc Ah ; POT: 2,800,000
+[0:03:14] STURM | Ts 2d | | 9.65M ; KLEIN | 9c 5h | ✓ | 15.2M || BOARD: 8h 2s 9d Qc Ah ; POT: 2,800,000
+[0:03:16] STURM | Ts 2d | SB | 9.65M ; KLEIN | 9c 5h | BB | 15.2M || BOARD: 8h 2s 9d Qc Ah ; POT: 2,800,000
+[0:03:18] -
+[0:03:50] STURM | Kh 3h | | 9.65M || POT: 1,000,000
+[0:03:54] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K ; ARENDS 12,225,000 BB ; STURM 9,650,000 D ; KLEIN 15,225,000 SB ||  2023 WSOP - $50K NO-LIMIT HOLD'EM
+[0:04:02] KLEIN | Ah 6c ; STURM | Kh 3h | RAISE TO 900K | 8.75M || POT: 1,900,000
+[0:04:04] KLEIN | Ah 6c | | 15M ; STURM | Kh 3h | RAISE TO 900K | 8.75M || POT: 1,900,000
+[0:04:06] ARENDS | Qc 4d ; KLEIN | Ah 6c | FOLD | 15M ; STURM | Kh 3h | RAISE TO 900K | 8.75M || POT: 1,900,000
+[0:04:08] ARENDS | Qc 4d | | 11.4M ; STURM | Kh 3h | RAISE TO 900K | 8.75M || POT: 1,900,000
+[0:04:22] ARENDS | Qc 4d | | 11.4M ; STURM | Kh 3h | RAISE TO 900K | 8.75M || POT: 1,90?
+[0:04:24] ARENDS | Qc 4d | 3-BET TO 2.9M | 8.93M ; STURM | Kh 3h | RAISE TO 900K | 8.75M || POT: 4,400,000
+[0:04:42] -
+[0:04:46] ARENDS | Qc 4d | 3-BET TO 2.9M | 8.93M ; STURM | Kh 3h | RAISE TO 900K | 8.75M || POT: 4,400,000
+[0:04:52] ARENDS | Qc 4d | +1.1M | 13.3M ; STURM | Kh 3h | FOLD | 8.75M || POT: 4,400,000
+[0:04:54] ARENDS | Qc 4d | | 13.3M ; STURM | Kh 3h | | 8.75M || POT: 4,400,000
+[0:04:56] -
+[0:05:16] STURM | Ts 5d | | 7.75M || POT: 1,000,000
+[0:05:18] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K ; ARENDS 13,125,000 D ; STURM 7,950,000 SB ; KLEIN 16,025,000 BB ||  2023 WSOP - $50K NO-LIMIT HOLD'EM
+[0:05:32] KLEIN | Jc 9c ; STURM | Ts 5d | CALL 200K | 7.55M || POT: 1,200,000
+[0:05:34] KLEIN | Jc 9c | | 15.2M ; STURM | Ts 5d | CALL 200K | 7.55M || POT: 1,200,000
+[0:05:38] -
+[0:05:44] STURM | Ts 5d || 7.55M ; KLEIN | Jc 9c || 15.2M || BOARD: 3c Tc Th ; POT: 1,200,000
+[0:05:50] STURM | Ts 5d | SB | 7.55M ; KLEIN | Jc 9c | BB | 15.2M || BOARD: 3c Tc Th ; POT: 1,200,000
+[0:05:52] STURM | Ts 5d | CHECK | 7.55M ; KLEIN | Jc 9c | | 15.2M || BOARD: 3c Tc Th ; POT: 1,200,000
+[0:05:54] -
+[0:05:56] STURM | Ts 5d | | 7.55M ; KLEIN | Jc 9c | | 15.2M || BOARD: 3c Tc Th Js ; POT: 1,200,000
+[0:06:14] STURM | Ts 5d || 7.55M ; KLEIN | Jc 9c || 15.2M || BOARD: 3c Tc Th Js ; POT: 1,200,000
+[0:06:16] STURM | Ts 5d | | 7.55M ; KLEIN | Js 9s | | 15.2M || BOARD: 3c Tc Th Js ; POT: 1,200,000
+[0:06:18] STURM | Ts 5d | SB | 7.55M ; KLEIN | Jc 9c | BB | 15.2M || BOARD: 3c Tc Th Js ; POT: 1,200,000
+[0:06:20] STURM | Ts 5d | BET 1M ; KLEIN | Jc 9c | | 15.2M || BOARD: 3c Tc Th Js ; POT: 2,200,000
+[0:06:22] STURM | Ts 5d | BET 1M | 6.55M ; KLEIN | Jc 9c | | 15.2M || BOARD: 3c Tc Th Js ; POT: 2,200,000
+[0:06:32] STURM | Ts 5d | BET 1M | 6.55M ; KLEIN | Jc 9c | CALL 1M || BOARD: 3c Tc Th Js ; POT: 3,200,000
+[0:06:34] -
+[0:06:38] STURM | Ts 5d || 6.55M ; KLEIN | Jc 9c || 14.2M || BOARD: 3c Tc Th Js Qc ; POT: 3,200,000
+[0:07:00] STURM | Ts 5d | BET 1M | 5.55M ; KLEIN | Jc 9c | | 14.2M || BOARD: 3c Tc Th Js Qc ; POT: 4,200,000
+[0:07:24] STURM | Ts 5d | BET 1M | 5.55M ; KLEIN | Jc 9c | RAISE TO 3.5M | 10.7M || BOARD: 3c Tc Th Js Qc ; POT: 7,700,000
+[0:08:00] STURM | Ts 5d | | 5.5 ; KLEIN | Jc 9c | RAISE TO 3.5M | 10.7M || BOARD: 3c Tc Th Js Qc ; POT:
+[0:08:02] STURM | Ts 5d || 3.05M ; KLEIN | Jc 9c | | 10.7M || BOARD: 3c Tc Th Js Qc ; POT: 10,200,000
+[0:08:04] STURM | Ts 5d | | 3.05M ; KLEIN | Jc 9c | ✓ | 20.9M || BOARD: 3c Tc Th Js Qc ; POT: 10,200,000
+[0:08:08] STURM | Ts 5d | | 3.05M ; KLEIN | Js 9s | ✓ | 20.9M || BOARD: 3c Tc Th Js Qc ; POT: 10,200,000
+[0:08:10] STURM | Ts 5d | | 3.05M ; KLEIN | Jc 9c | | 20.9M || BOARD: 3c Tc Th Js Qc ; POT: 10,200,000
+[0:08:12] -
+[0:09:04] KLEIN | 4c 2c |  | 20.5M || POT: 1,000,000
+[0:09:06] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K ; ARENDS 13,525,000 SB ; STURM 3,050,000 BB ; KLEIN 20,525,000 D ||  2023 WSOP - $50K NO-LIMIT HOLD'EM
+[0:09:06] KLEIN | 4c 2c | | 20.5M || POT: 1,000,000
+[0:09:14] AREND S | Kd 9h ; KLEIN | 4c 2c | RAISE TO 900K | 19.6M || POT: 1,900,000
+[0:09:16] STURM | As 2h ; ARENDS | | FOLD ; KLEIN | 4c 2c | RAISE TO 900K | 19.6M || POT: 1,900,000
+[0:09:18] STURM | As 2h | | 2.25M ; KLEIN | 4c 2c | RAISE TO 900K | 19.6M || POT: 1,900,000
+[0:09:34] STURM | As 2h | CALL 500K | 1.75M ; KLEIN | 4c 2c | RAISE TO 900K | 19.6M || POT: 2,400,000
+[0:09:36] -
+[0:09:40] STURM | As 2h || 1.75M ; KLEIN | 4c 2c || 19.6M || BOARD: 7d 4s 5s ; POT: 2,400,000
+[0:09:52] STURM | As 2h | ALL-IN 1.75M | - ; KLEIN | 4c 2c | | 19.6M || BOARD: 7d 4s 5s ; POT: 4,150,000
+[0:09:56] STURM | As 2h | ALL-IN 1.75M ; KLEIN | 4c 2c | | 19.6M || BOARD: 7d 4s 5s ; POT: 4,150,000
+[0:09:58] STURM | As 2h | +1.1M | 4.15M ; KLEIN | 4c 2c | FOLD | 19.6M || BOARD: 7d 4s 5s ; POT: 4,150,000
+[0:10:00] STURM | As 2h | +1.1M | 4.15M ; KLEIN | 4c 2c | | 19.6M || BOARD: 7d 4s 5s ; POT: 4,150,000
+[0:10:02] -
+[0:10:36] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K ; ARENDS 14,325,000 D ; STURM 4,150,000 SB ; KLEIN 18,625,000 BB ||  2023 WSOP - $50K NO-LIMIT HOLD'EM
+[0:10:36] STURM | Qd Th | | 3.95M || POT: 1,000,000
+[0:10:44] KLEIN | As 9d | BB ; STURM | Qd Th | RAISE ALL-IN 4.15M || POT: 4,950,000
+[0:10:46] KLEIN | As 9d | | 17.8M ; STURM | Qd Th | RAISE ALL-IN 4.15M || POT: 4,950,000
+[0:11:06] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K ; AREND 14,325,000 D ; STURM 4,150,000 SB ; KLEIN 18,625,000 BB ||  2023 WSOP - $50K NO-LIMIT HOLD'EM
+[0:11:12] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K ; ARENDS 14,325,000 D ; STURM 4,150,000 SB ; KLEIN 18,625,000 BB ||  2023 WSOP - $50K NO-LIMIT HOLD'EM
+[0:11:22] KLEIN | As 9d | BB | 17.8M ; STURM | Qd Th | SB || POT: 4,950,000
+[0:11:24] KLEIN | As 9d | FOLD | 17.8M ; STURM | Qd Th | +800K | 4.95M || POT: 4,950,000
+[0:11:26] KLEIN | As 9d | | 17.8M ; STURM | Qd Th | ✓ | 4.95M || POT: 4,950,000
+[0:11:28]  || POT:
+[0:11:30] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K ; ARENDS 14,325,000 BB ; STURM 4,950,000 D ; KLEIN 17,825,000 SB || 
+[0:11:30] -
+[0:11:50] STURM | As Kh | D || POT: 1,000,000
+[0:11:52] STURM | As Kh | | 4.95M || POT: 1,000,000
+[0:12:10] STURM | As, Kh | | 4.95M || POT: 1,000,000
+[0:12:14] STURM | As Kh | | 4.95M || POT: 1,000,000
+[0:12:22] KLEIN | Js 4s ; STURM | As Kh | RAISE TO 3.5M | 1.45M || POT: 4,500,000
+[0:12:24] KLEIN | Js 4s | | 17.6M ; STURM | As Kh | RAISE TO 3.5M | 1.45M || POT: 4,500,000
+[0:12:26] ARENDS | 6d 4h ; STURM | As Kh | RAISE TO 3.5M | 1.45M || POT: 4,500,000
+[0:12:28] ARENDS | 6d 4h | FOLD | 13.5M ; STURM | As Kh | +1M | 5.95M || POT: 4,500,000
+[0:12:30] -
+[0:12:38] ARENDS | Ac 3d | ?? | ?? || POT: 1,000,000
+[0:12:40] ARENDS | Ac 3d | | 14.7M || POT: 1,000,000
+[0:12:48] ARENDS | Ac 3d | | 14.7M || POT: 1,000
+[0:12:50] STURM | Kʂ Qh ; ARENDS | Ac 3d | RAISE TO 800K | 13.9M || POT: 1,800,000
+[0:12:52] STURM | Ks Qh | | 7.55M ; ARENDS | Ac 3d | RAISE TO 800K | 13.9M || POT: 1,800,000
+[0:12:54] STURM | Kс Qh | | 7.55M ; ARENDS | Ac 3d | RAISE TO 800K | 13.9M || POT: 1,800,000
+[0:12:56] STURM | Kâ™  Qâ™¥ | | 7.55M ; ARENDS | Aâ™£ 3â™¦ | RAISE TO 800K | 13.9M || POT: 1,800,000
+[0:12:58] STURM | Kh Qs... ; STURM | Ks Qh | | 7.55M ; ARENDS | As 3d | RAISE TO 800K | 13.9M || POT: 1,800,000
+[0:13:00] STURM | Kś Qh | | 7.55M ; ARENDS | Ac 3d | RAISE TO 800K | 13.9M || POT: 1,800,000
+[0:13:06] STURM | Kh Qs | | 7.55M ; ARENDS | Ac 3d | RAISE TO 800K | 13.9M || POT: 1,800,000
+[0:13:08] STURM | Kh Qh | | 7.55M ; ARENDS | Ac 3d | RAISE TO 800K | 13.9M || POT: 1,800,000
+[0:13:10] STURM | Ks Qh | | 7.55M ; ARENDS | Ac 3d | RAISE TO 800K | 13.9M || POT: 1,800,000
+[0:13:14] STURM | Kś Qh | | 7.55M ; ARENDS | As 3d | RAISE TO 800K | 13.9M || POT: 1,800,000
+[0:13:16] STURM | Kâ™  Qâ™¥ | | 7.55M ; ARENDS | Aâ™£ 3â™¦ | RAISE TO 800K | 13.9M || POT: 1,800,000
+[0:13:18] STURM | Ks Qh | | 7.55M ; ARENDS | Ac 3d | RAISE TO 800K | 13.9M || POT: 1,800,000
+[0:13:28] KLEIN | As 9d ; STURM | Ks Qh | 3-BET TO 4.5M | 3.25M ; ARENDS | Ac 3d | RAISE TO 800K | 13.9M || POT: 6,100,000
+[0:13:30] STURM | Ks Qh | 3-BET TO 4.5M | 3.25M ; ARENDS | As 3d | RAISE TO 800K | 13.9M || POT: 6,100,000
+[0:13:32] STURM | Ks Qh | 3-BET TO 4.5M | 3.25M ; ARENDS | Ac 3d | RAISE TO 800K | 13.9M || POT: 6,100,000
+[0:13:34] STURM | Ks Qh | ✓ | 9.35M ; ARENDS | As 3d | FOLD | 13.9M || POT: 6,100,000
+[0:13:36] STURM | Ks Qh | | 9.35M ; ARENDS | Ac 3d | | 13.9M || POT: 6,100,000
+[0:13:38] -
+[0:14:12] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K ; ARENDS 11,025,000 BB ; STURM 13,250,000 D ; KLEIN 12,825,000 SB ||  2023 WSOP - $50K NO-LIMIT HOLD'EM
+[0:14:12] STURM | Ac 4h | | 13.3M || POT: 1,000,000
+[0:14:20] KLEIN | Qc 7c ; STURM | Ac 4h | RAISE TO 800K | 12.5M || POT: 1,800,000
+[0:14:22] KLEIN | Qc 7c | | 12.6M ; STURM | Ac 4h | RAISE TO 800K | 12.5M || POT: 1,800,000
+[0:14:28] ARENDS | Qd Tc ; KLEIN | Qc 7c | CALL 600K | 12M ; STURM | Ac 4h | RAISE TO 800K | 12.5M || POT: 2,400,000
+[0:14:30] ARENDS | Qd Tc | | 10.2M ; KLEIN | Qc 7c | CALL 600K | 12M ; STURM | Ac 4h | RAISE TO 800K | 12.5M || POT: 2,400,000
+[0:14:40] KLEIN | Qc 7c | CALL 600K | 12M ; ARENDS | Qd Tc | CALL 400K | 9.83M ; STURM | Ac 4h | RAISE TO 800K | 12.5M || POT: 2,800,000
+[0:14:42] KLEIN | Qc 7c | | 12M ; ARENDS | Qd Tc | | 9.83M ; STURM | Ac 4h | | 12.5M || POT: 2,800,000
+[0:14:46] -
+[0:14:48] KLEIN | Qc 7c | SB | 12M ; ARENDS | Qd Tc | BB | 9.83M ; STURM | Ac 4h | D | 12.5M || POT: 2,800,000
+[0:14:50] KLEIN | Qc 7c | SB | 12M ; ARENDS | Qd Tc | BB | 9.83M ; STURM | Ac 4h | D | 12.5M || BOARD: 3s 6h Qh ; POT: 2,800,000
+[0:14:52] KLEIN | Qc 7c | CHECK | 12M ; ARENDS | Qd Tc | | 9.83M ; STURM | Ac 4h | | 12.5M || BOARD: 3s 6h Qh ; POT: 2,800,000
+[0:14:54] KLEIN | Qc 7c | CHECK | 12M ; ARENDS | Qd Tc | CHECK | 9.83M ; STURM | Ac 4h | | 12.5M || BOARD: 3s 6h Qh ; POT: 2,800,000
+[0:15:10] -
+[0:15:14] KLEIN | Qc 7c | SB | 12M ; ARENDS | Qd Tc | BB | 9.83M ; STURM | Ac 4h | D | 12.5M || BOARD: 3s 6h Qh Qs ; POT: 2,800,000
+[0:15:16] KLEIN | Qc 7c | CHECK | 12M ; ARENDS | Qd Tc | | 9.83M ; STURM | Ac 4h | | 12.5M || BOARD: 3s 6h Qh Qs ; POT: 2,800,000
+[0:15:32] KLEIN | Qc 7c | CHECK | 12M ; ARENDS | Qd Tc | BET 800K | 9.03M ; STURM | Ac 4h | | 12.5M || BOARD: 3s 6h Qh Qs ; POT: 3,600,000
+[0:15:34] KLEIN | Qc 7c | CHECK | 12M ; ARENDS | Qd Tc | BET 800K | 9.03M ; STURM | Ac 4h | FOLD | 12.5M || BOARD: 3s 6h Qh Qs ; POT: 3,600,000
+[0:15:36] KLEIN | 7c Qc | CHECK | 12M ; ARENDS | Qd Tc | BET 800K | 9.03M || BOARD: 3s 6h Qh Qs ; POT: 3,600,000
+[0:15:38] KLEIN | Qc 7c | CHECK | 12M ; ARENDS | Qd Tc | BET 800K | 9.03M || BOARD: 3s 6h Qh Qs ; POT: 3,600,000
+[0:15:48] KLEIN | Qc 7c | CALL 800K ; ARENDS | Qd Tc | BET 800K | 9.03M || BOARD: 3s 6h Qh Qs ; POT: 4,400,000
+[0:15:50] KLEIN | Qc 7c || 11.2M ; ARENDS | Qd Tc || 9.03M || BOARD: 3s 6h Qh Qs ; POT: 4,400,000
+[0:15:52] -
+[0:15:54] KLEIN | Qc 7c || 11.2M ; ARENDS | Qd Tc || 9.03M || BOARD: 3s 6h Qh Qs 7h ; POT: 4,400,000
+[0:16:08] KLEIN | Qc 7c ||  | 11.2M ; ARENDS | Qd Tc ||  | 9.03M || BOARD: 3s 6h Qh Qs 7h ; POT: 4,400,000
+[0:16:12] KLEIN | Qc 7c || 11.2M ; ARENDS | Qd Tc || 9.03M || BOARD: 3s 6h Qh Qs 7h ; POT: 4,400,000
+[0:16:22] KLEIN | Qc 7c | BET 4.1M ; ARENDS | Qd Tc | | 9.03M || BOARD: 3s 6h Qh Qs 7h ; POT: 8,500,000
+[0:16:24] KLEIN | Qc 7c | BET 4.1M | 7.13M ; ARENDS | Qd Tc | | 9.03M || BOARD: 3s 6h Qh Qs 7h ; POT: 8,500,000
+[0:16:52] KLEIN | Qc 7c | BET 4.1M | 7.13M ; ARENDS | Qd Tc | | 9.03M || BOARD: 3s 6h Qh Qs 7h ; POT: 8,
+[0:16:54] KLEIN | Qc 7c | BET 4.1M | 7.13M ; ARENDS | Qd Tc | CALL 4.1M | 4.93M || BOARD: 3s 6h Qh Qs 7h ; POT: 12,600,000
+[0:16:56] KLEIN | Qc 7c | ✓ | 19.7M ; ARENDS | Qd Tc | | 4.93M || BOARD: 3s 6h Qh Qs 7h ; POT: 12,600,000
+[0:17:08] -
+[0:17:24] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K ; ARENDS 4,925,000 SB ; STURM 12,450,000 BB ; KLEIN 19,725,000 D || 
+[0:17:32] KLEIN | 5d 3c || POT: 1,000,000
+[0:17:34] KLEIN | 5d 3c |  | 19.7M || POT: 1,000,000
+[0:17:36] ARENDS | 5h 5c ; KLEIN | 5d 3c | FOLD | 19.7M || POT: 1,000,000
+[0:17:38] ARENDS | 5h 5c | | 4.7M || POT: 1,000,000
+[0:17:40] ARENDS | 5h 5c | | 4.73M || POT: 1,000,000
+[0:17:42] ARENDS | 5h 5c | SB | 4.73M || POT: 1,000,000
+[0:17:50] ARENDS | 5h 5c | | 4.73M || POT: 1,000,000
+[0:17:54] STURM | Qh Th ; ARENDS | 5h 5c | RAISE ALL-IN 4.925M || POT: 5,725,000
+[0:17:56] STURM | Qh Th | | 11.7M ; ARENDS | 5h 5c | RAISE ALL-IN 4.925M || POT: 5,725,000
+[0:18:20] STURM | Qh Th | CALL 4.525M | 7.13M ; ARENDS | 5h 5c | RAISE ALL-IN 4.925M || POT: 10,250,000
+[0:18:22] STURM | Qh Th | - | 7.13M ; ARENDS | 5h 5c | ALL-IN | - || POT: 10,250,000
+[0:18:24] STURM | Qh Th | | 7.13M ; ARENDS | 5h 5c | ALL-IN || POT: 10,250,000
+[0:18:26] STURM | Qh Th || 7.13M ; ARENDS | 5h 5c || ALL-IN | - || POT: 10,250,000
+[0:18:28] STURM | Qh Th | - | 7.13M ; ARENDS | 5h 5c | ALL-IN | - || POT: 10,250,000
+[0:18:34] STURM | Qh Th || 7.13M ; ARENDS | 5h 5c | ALL-IN | - || POT: 10,250,000
+[0:18:36] Sturm | Qh Th || 7.13M ; Arends | 5h 5c || ALL-IN | - || POT: 10,250,000
+[0:18:38] STURM | Qh Th | - | 7.13M ; ARENDS | 5h 5c | ALL-IN | - || POT: 10,250,000
+[0:18:40] STURM | Qh Th | | 7.13M ; ARENDS | 5h 5c | ALL-IN | - || POT: 10,250,000
+[0:18:44] -
+[0:18:50] STURM | Qh Th | | 7.13M ; ARENDS | 5h 5c | ALL-IN | - || BOARD: 9c Kd 2d ; POT: 10,250,000
+[0:18:52] STURM | Qh Th | - | 7.13M ; ARENDS | 5h 5c | ALL-IN | - || BOARD: 9c Kd 2d ; POT: 10,250,000
+[0:18:54] STURM | Qh Th | | 7.13M ; ARENDS | 5h 5c | ALL-IN || BOARD: 9c Kd 2d ; POT: 10,250,000
+[0:18:56] STURM | Qh Th | | 7.13M ; ARENDS | 5h 5c | ALL-IN | - || BOARD: 9c Kd 2d ; POT: 10,250,000
+[0:18:58] -
+[0:19:00] STURM | Qh Th | - | 7.13M ; ARENDS | 5h 5c | ALL-IN | - || BOARD: 9c Kd 2d 7s ; POT: 10,250,000
+[0:19:02] STURM | Qh Th | | 7.13M ; ARENDS | 5h 5c | ALL-IN | - || BOARD: 9c Kd 2d 7s ; POT: 10,250,000
+[0:19:06] STURM | Qh Th | - | 7.13M ; ARENDS | 5h 5c | ALL-IN | - || BOARD: 9c Kd 2d 7s ; POT: 10,250,000
+[0:19:08] STURM | Qh Th | | 7.13M ; ARENDS | 5h 5c | ALL-IN || BOARD: 9c Kd 2d 7s ; POT: 10,250,000
+[0:19:10] STURM | Qh Th | BB | 7.13M ; ARENDS | 5h 5c | ALL-IN | - || BOARD: 9c Kd 2d 7s ; POT: 10,250,000
+[0:19:12] -
+[0:19:14] STURM | Qh Th | | 7.13M ; ARENDS | 5h 5c || BOARD: 9c Kd 2d 7s 3d ; POT: 10,250,000
+[0:19:16] STURM | Qh Th | | 7.13M ; ARENDS | 5h 5c | ✓ | 10.3M || BOARD: 9c Kd 2d 7s 3d ; POT: 10,250,000
+[0:19:20] STURM | Qh Th | | 7.13M ; ARENDS | 5h 5c | | 10.3M || BOARD: 9c Kd 2d 7s 3d ; POT: 10,250,000
+[0:19:22] -
+[0:20:42] TABLE: HEADER: BLINDS 250K/500K | BB ANTE 500K ; ARENDS 9,000,000 BB ; STURM 7,125,000 D ; KLEIN 20,975,000 SB ||  PokerGOPlay.com, PokerGOPlay.com, 2023
+[0:20:44] STURM | Jh 6s || POT: 1,250,000
+[0:20:46] STURM | Jh 6s | | 7.13M || POT: 1,250,000
+[0:20:48] KLEIN | Ts 7h || POT: 1,250,000
+[0:20:50] KLEIN | Ts 7h | | 20.7M || POT: 1,250,000
+[0:20:56] KLEIN | Ts 7h | SB | 20.7M || POT: 1,250,000
+[0:20:58] ARENDS | Kh 6d ; KLEIN | Ts 7h | CALL 250K | 20.5M || POT: 1,500,000
+[0:21:00] AREENDS | Kh 6d | | 8M ; KLEIN | Ts 7h | CALL 250K | 20.5M || POT: 1,500,000
+[0:21:02] ARENDS | Kh 6d | CHECK | 8M ; KLEIN | Ts 7h | CALL 250K | 20.5M || POT: 1,500,000
+[0:21:04] KLEIN | Ts 7h | | 20.5M ; ARENDS | Kh 6d | | 8M || POT: 1,500,000
+[0:21:06] -
+[0:21:10] KLEIN | Ts 7h || 20.5M ; ARENDS | Kh 6d || 8M || POT: 1,500,000
+[0:21:12] KLEIN | Ts 7h | SB | 20.5M ; ARENDS | Kh 6d | BB | 8M || BOARD: 4h Td Kd ; POT: 1,500,000
+[0:21:14] KLEIN | Ts 7h | CHECK | 20.5M ; ARENDS | Kh 6d | | 8M || BOARD: 4h Td Kd ; POT: 1,500,000
+[0:21:24] KLEIN | Ts 7h | CHECK | 20.5M ; ARENDS | Kh 6d | BET 500K | 7.5M || BOARD: 4h Td Kd ; POT: 2,000,000
+[0:21:26] -
+[0:21:30] KLEIN | Ts 7h || 20M ; ARENDS | Kh 6d || 7.5M || BOARD: 4h Td Kd Th ; POT: 2,500,000
+[0:21:32] KLEIN | Ts 7h | CHECK | 20M ; ARENDS | Kh 6d | | 7.5M || BOARD: 4h Td Kd Th ; POT: 2,500,000
+[0:21:40] KLEIN | Ts 7h | CHECK | 20M ; ARENDS | Kh 6d | CHECK | 7.5M || BOARD: 4h Td Kd Th ; POT: 2,500,000
+[0:21:42] -
+[0:21:46] KLEIN | Ts 7h || 20M ; ARENDS | Kh 6d || 7.5M || BOARD: 4h Td Kd Th 2c ; POT: 2,500,000
+[0:21:56] KLEIN | Ts 7h | BET 2M | 18M ; ARENDS | Kh 6d | | 7.5M || BOARD: 4h Th Kd Th 2c ; POT: 4,500,000
+[0:21:58] KLEIN | Ts 7h | BET 2M | 18M ; ARENDS | Kh 6d | | 7.5M || BOARD: 4h Td Kd Th 2c ; POT: 4,500,000
+[0:22:20] KLEIN | Ts 7h | BET 2M | 18M ; ARENDS | Kh 6d | CALL 2M | 5.5M || BOARD: 4h Td Kd Th 2c ; POT: 6,500,000
+[0:22:22] KLEIN | Ts 7h | ✓ | +3.5M ; ARENDS | Kh 6d | | 5.5M || BOARD: 4h Td Kd Th 2c ; POT: 6,500,000
+[0:22:24] KLEIN | Ts 7h | ✓ | 24.5M ; ARENDS | Kh 6d | | 5.5M || BOARD: 4h Td Kd Th 2c ; POT: 6,500,000
+[0:22:26] KLEIN | Ts 7h | +3.5M | 24.5M ; ARENDS | Kh 6d | | 5.5M || BOARD: 4h Td Kd Th 2c ; POT: 6,500,000
+[0:22:30] -
+[0:22:42]  || POT: ...00
+[0:22:56] -
+[0:22:58] ARENDS | Td 5d | | 6.5M || POT: 1,250,000
+[0:23:00] TABLE: HEADER: BLINDS 250K / 500K | BB ANTE 500K ; ARENDS 6,750,000 SB ; STURM 7,725,000 BB ; KLEIN 22,625,000 D ||  2023 WSOP - $50K NO-LIMIT HOLD'EM
+[0:23:10] STURM | Ah 8h ; ARENDS | Td 5d | RAISE TO 1.15M | 5.6M || POT: 2,150,000
+[0:23:12] STURM | Ah 8h | | 6.73M ; ARENDS | Td 5d | RAISE TO 1.15M | 5.6M || POT: 2,150,000
+[0:23:36] STURM | Ah 8h | CALL 650K | 6.08M ; ARENDS | Td 5d | RAISE TO 1.15M | 5.6M || POT: 2,800,000
+[0:23:38] ARENDS | Td 5d || 5.6M ; STURM | Ah 8h || 6.08M || POT: 2,800,000
+[0:23:40] -
+[0:23:44] ARENDS | Td 5d || 5.6M ; STURM | Ah 8h || 6.08M || BOARD: 2d 6c 6h ; POT: 2,800,000
+[0:23:50] ARENDS | Td 5d | BET 800K | 4.8M ; STURM | Ah 8h | | 6.08M || BOARD: 2d 6c 6h ; POT: 3,600,000
+[0:24:14] ARENDS | Td 5d | BET 800K | 4.8M ; STURM | Ah 8h | CALL 800K | 5 || BOARD: 2d 6c 6h ; POT: 4,400,000
+[0:24:16] -
+[0:24:20] ARENDS | Td 5d | SB | 4.8M ; STURM | Ah 8h | BB | 5.28M || BOARD: 2d 6c 6h Kh ; POT: 4,400,000
+[0:24:28] ARENDS | Td 5d || 4.8M ; STURM | Ah 8h || 5.28M || BOARD: 2d 6c 6h Kh ; POT: 4,400,000
+[0:24:48] ARENDS | Td 5d | BET 1.2M | 3.6M ; STURM | Ah 8h | | 5.28M || BOARD: 2d 6c 6h Kh ; POT: 5,600,000
+[0:25:16] -
+[0:25:20] ARENDS | Td 5d || 3.6M ; STURM | Ah 8h || 4.08M || BOARD: 2d 6c 6h Kh 7d ; POT: 6,800,000
+[0:25:32] ARENDS | Td 5d | ALL-IN 3.6M ; STURM | Ah 8h ||  4.08M || BOARD: 2d 6c 6h Kh 7d ; POT: 10,400,000
+[0:25:34] ARENDS | Td 5d | ALL-IN 3.6M ; STURM | Ah 8h || 4.08M || BOARD: 2d 6c 6h Kh 7d ; POT: 10,400,000
+[0:25:40] ARENDS | Td 5d | ALL-IN 3.6M ; STURM | Ah 8h | | 4.08M || BOARD: 2d 6c 6h Kh 7d ; POT: 10,400,000
+[0:25:50] ARENDS | Td 5d | ALL-IN 3.6M | - ; STURM | Ah 8h | - | 4.08M || BOARD: 2d 6c 6h Kh 7d ; POT: 10,400,000
+[0:25:56] ARENDS | Td 5d | ALL-IN 3.6M ; STURM | Ah 8h | | 4.08M || BOARD: 2d 6c 6h Kh 7d ; POT: 10,400,000
+[0:25:58] ARENDS | Td 5d | A ; STURM | Ah 8h || 4.08M || BOARD: 2d 6c 6h Kh 7d ; POT: 10,400,000
+[0:26:00] ARENDS | Td 5d | +3.65M | 10.4M ; STURM | Ah 8h | FOLD | 4.08M || BOARD: 2d 6c 6h Kh 7d ; POT: 10,400,000
+[0:26:02] ARENDS | Td 5d | ✓ | 10.4M ; STURM | Ah 8h | | 4.08M || BOARD: 2d 6c 6h Kh 7d ; POT: 10,400,000
+[0:26:04]  || BOARD: 2d 6 ; POT:
+[0:26:06] -
+[0:26:36] TABLE: HEADER: BLINDS 250K/500K | BB ANTE 500K ; ARENDS 10,000,000 SB ; STURM 5,075,000 BB ; KLEIN 22,025,000 D ||  PokerGOPlay.com
+[0:26:40] KLEIN | 9s 6c | ? | ? || POT: 1,250,000
+[0:26:42] KLEIN | 9s 6c | | 22M || POT: 1,250,000
+[0:26:44] KLEIN | 9s 6c | ? | 22M || POT: 1,250,000
+[0:26:46] KLEIN | 9s 6c |  | 22M || POT: 1,250,000
+[0:26:48] ARENDS | Kd 5s || POT: 1,250,000
+[0:26:50] ARENDS | Kd 5s | | 9.75M || POT: 1,250,000
+[0:26:58] STURM | Kc 8s ; ARENDS | Kd 5s | RAISE TO 4.575M | 5.43M || POT: 5,575,000
+[0:27:00] STURM | Kc 8s | | 4.08M ; ARENDS | Kd 5s | RAISE TO 4.575M | 5.43M || POT: 5,575,000
+[0:27:16] STURM | Kc 8s | | 4.08M ; ARENDS | Kd 5s | RAISE TO 4.575M | 5.43M || 
+[0:27:18] STURM | Kc 8s || - ; ARENDS | Kd 5s || 5.43M || POT: 9,650,000
+[0:27:20] STURM | Kc 8s | ALL-IN | - ; ARENDS | Kd 5s | - | 5.43M || POT: 9,650,000
+[0:27:40] -
+[0:27:44] STURM | Kc 8s | ALL-IN | - ; ARENDS | Kd 5s | - | 5.43M || POT: 9,650,000
+[0:27:46] STURM | Kc 8s | ALL-IN | - ; ARENDS | Kd 5s | | 5.43M || BOARD: 3h Js 4d ; POT: 9,650,000
+[0:27:48] STURM | Kc 8s | ALL-IN ; ARENDS | Kd 5s | | 5.43M || BOARD: 3h Js 4d ; POT: 9,650,000
+[0:27:54] -
+[0:27:56] STURM | Kc 8s | ALL-IN | - ; ARENDS | Kd 5s | - | 5.43M || BOARD: 3h Js 4d 7c ; POT: 9,650,000
+[0:28:10] -
+[0:28:12] STURM | Kc 8s | | 9.65M ; ARENDS | Kd 5s | | 5.43M || BOARD: 3h Js 4d 7c 9c ; POT: 9,650,000
+[0:28:14] STURM | Kc 8s | ✓ | 9.65M ; ARENDS | Kd 5s | | 5.43M || BOARD: 3h Js 4d 7c 9c ; POT: 9,650,000
+[0:28:22] STURM | Kc 8s | | 9.65M ; ARENDS | Kd 5s | | 5.43M || BOARD: 3h Js 4d 7c 9c ; POT: 9,650,000
+[0:28:24] TABLE: HEADER: BLINDS 250K/500K | BB ANTE 500K ; ARENDS 5,425,000 D ; STURM 9,650,000 SB ; KLEIN 22,025,000 BB || 
+[0:28:24] -
+[0:28:36] TABLE: HEADER: BLINDS 250K/500K | BB ANTE 500K ; ARENDS 8,125,000 BB ; STURM 9,200,000 D ; KLEIN 19,775,000 SB ||  PokerGOPlay.com
+[0:28:40] STURM | Qc 9h | D || POT: 1,250,000
+[0:28:42] STURM | Qc 9h | | 9.2M || POT: 1,250,000
+[0:28:58] KLEIN | 5d 3d ; STURM | Qc 9h | RAISE TO 1M | 8.2M || POT: 2,250,000
+[0:29:00] KLEIN | 5d 3d | | 19.5M ; STURM | Qc 9h | RAISE TO 1M | 8.2M || POT: 2,250,000
+[0:29:02] ARENDS | Ts 9d ; KLEIN | 5d 3d | FOLD | 19.5M ; STURM | Qc 9h | RAISE TO 1M | 8.2M || POT: 2,250,000
+[0:29:04] ARENDS | Ts 9d | | 7.13M ; STURM | Qc 9h | RAISE TO 1M | 8.2M || POT: 2,250,000
+[0:29:14] ARENDS | Ts 9d | CALL 500K | 6.63M ; STURM | Qc 9h | RAISE TO 1M | 8.2M || POT: 2,750,000
+[0:29:16] ARENDS | Ts 9d || 6.63M ; STURM | Qc 9h || 8.2M || POT: 2,750,000
+[0:29:18] -
+[0:29:22] ARENDS | Ts 9d || 6.63M ; STURM | Qc 9h || 8.2M || BOARD: 4c 9s 5s ; POT: 2,750,000
+[0:29:28] ARENDS | Ts 9d | CHECK | 6.63M ; STURM | Qc 9h | | 8.2M || BOARD: 4c 9s 5s ; POT: 2,750,000
+[0:29:56] ARENDS | Ts 9d | CHECK | 6.63M ; STURM | Qc 9h | BET 900K | 7.3M || BOARD: 4c 9s 5s ; POT: 3,650,000
+[0:30:22] ARENDS | Ts 9d | RAISE ALL-IN 6.625M ; STURM | Qc 9h | CALL 5.725M || BOARD: 4c 9s 5s ; POT: 16,000,000
+[0:30:24] ARENDS | Ts 9d | - ; STURM | Qc 9h | - | 1.58M || BOARD: 4c 9s 5s ; POT: 16,000,000
+[0:30:26] ARENDS | Ts 9d | ALL-IN | - ; STURM | Qc 9h | - | 1.58M || BOARD: 4c 9s 5s ; POT: 16,000,000
+[0:30:38] ARENDS | Ts 9d | ALL-IN | - ; STURM | Qc 9h | | 1.58M || BOARD: 4c 9s 5s ; POT: 16,000,000
+[0:30:46] ARENDS | Ts 9d | ALL-IN ; STURM | Qc 9h | | 1.58M || BOARD: 4c 9s 5s ; POT: 16,000,000
+[0:30:48] ARENDS | Ts 9d | ALL-IN ; STURM | Qc 9h | - | 1.58M || BOARD: 4c 9s 5s ; POT: 16,000,000
+[0:30:50] -
+[0:30:54] ARENDS | Ts 9d | ALL-IN | - ; STURM | Qc 9h | - | 1.58M || BOARD: 4c 9s 5s 4d ; POT: 16,000,000
+[0:31:04] ARENDS | Ts 9d | ALL-IN ; STURM | Qc 9h | - | 1.58M || BOARD: 4c 9s 5s 4d ; POT: 16,000,000
+[0:31:06] -
+[0:31:08] ARENDS | Ts 9d | ALL-IN ; STURM | Qc 9h | ✓ | +8.38M || BOARD: 4c 9s 5s 4d 3c ; POT: 16,000,000
+[0:31:10] ARENDS | Ts 9d | ALL-IN ; STURM | Qc 9h | ✓ | 17.6M || BOARD: 4c 9s 5s 4d 3c ; POT: 16,000,000
+[0:31:12] -
+[0:31:28]  || POT: 82,662
+[0:31:36] -
+[0:32:42] TABLE: HEADER: BLINDS 250K/500K | BB ANTE 500K ; STURM 17,675,000 BB ; KLEIN 19,525,000 D || 
+[0:32:48] KLEIN | 8h 3c | ? | ? || POT: 1,250,000
+[0:32:50] KLEIN | 8h 3c | | 19.3M || POT: 1,250,000
+[0:32:56] KLEIN | 8h 3c |  | 19.3M || POT: 1,250,000
+[0:33:00] KLEIN | 8h 3c | | 19.3M || POT: 1,250,000
+[0:33:04] STURM | 8d 2h ; KLEIN | 8h 3c | CALL 250K || POT: 1,500,000
+[0:33:06] STURM | 8d 2h ; KLEIN | 8h 3c | CALL 250K | 19M || POT: 1,500,000
+[0:33:08] STURM | 8d 2h |  | 16.7M ; KLEIN | 8h 3c | CALL 250K | 19M || POT: 1,500,000
+[0:33:10] STURM | 8d 2h | | 16.7M ; KLEIN | 8h 3c | CALL 250K | 19M || POT: 1,500,000
+[0:33:16] STURM | 8d 2h | CHECK | 16.7M ; KLEIN | 8h 3c | CALL 250K | 19M || POT: 1,500,000
+[0:33:18] STURM | 8d 2h | | 16.7M ; KLEIN | 8h 3c | | 19M || POT: 1,500,000
+[0:33:20] -
+[0:33:22] STURM | 8d 2h | | 16.7M ; KLEIN | 8h 3c | | 19M || BOARD: 4s 6c 7c ; POT: 1,500,000
+[0:33:26] STURM | 8d 2h | CHECK | 16.7M ; KLEIN | 8h 3c | CHECK | 19M || BOARD: 4s 6c 7c ; POT: 1,500,000
+[0:33:28] -
+[0:33:30] STURM | 8d 2h | | 16.7M ; KLEIN | 8h 3c | | 19M || BOARD: 4s 6c 7c 4h ; POT: 1,500,000
+[0:33:36] STURM | 8d 2h |  | 16.7M ; KLEIN | 8h 3c |  | 19M || BOARD: 4s 6c 7c 4h ; POT: 1,500,000
+[0:33:40] STURM | 8d 2h | BET 500K | 16.2M ; KLEIN | 8h 3c | | 19M || BOARD: 4s 6c 7c 4h ; POT: 2,000,000
+[0:33:46] STURM | 8d 2h | +500K | 18.2M ; KLEIN | 8h 3c | FOLD | 19M || BOARD: 4s 6c 7c 4h ; POT: 2,000,000
+[0:33:48] STURM | 8d 2h | | 18.2M ; KLEIN | 8h 3c | | 19M || BOARD: 4s 6c 7c 4h ; POT: 2,000,000
+[0:33:50] -
+[0:34:54] TABLE: HEADER: BLINDS 250K / 500K | BB ANTE 500K ; STURM 13,925,000 D ; KLEIN 23,275,000 BB ||  2023 WSOP - $50K NO-LIMIT HOLD'EM
+[0:34:54] KLEIN | Ac Ks | | 22.3M ; STURM | 8d 4d | RAISE TO 1M | 12.9M || POT: 2,000,000
+[0:34:56] KLEIN | Ac Ks |  | 22.3M ; STURM | 8d 4d | RAISE TO 1M | 12.9M || POT: 2,000,000
+[0:35:00] KLEIN | Ac Ks | | 22.3M ; STURM | 8d 4d | RAISE TO 1M | 12.9M || POT: 2,000,000
+[0:35:04] KLEIN | Ac Ks | 3-BET TO 3M | 19.8M ; STURM | 8d 4d | RAISE TO 1M | 12.9M || POT: 4,500,000
+[0:35:32] KLEIN | Ac Ks | 3-BET TO 3M | 19.8M ; STURM | 8d 4d | | 12.9M || 
+[0:35:34] KLEIN | Ac Ks | 3- | 19.8M ; STURM | 8d 4d | C | 10.9M || POT: 6,500,000
+[0:35:36] KLEIN | Ac Ks | | 19.8M ; STURM | 8d 4d | | 10.9M || POT: 6,500,000
+[0:35:38] -
+[0:35:40] KLEIN | Ac Ks || 19.8M ; STURM | 8d 4d || 10.9M || BOARD: Qd Ts 3d ; POT: 6,500,000
+[0:35:42] KLEIN | Ac Ks | | 19.8M ; STURM | 8d 4d | | 10.9M || BOARD: Qd Ts 3d ; POT: 6,500,000
+[0:36:02] KLEIN | Ac Ks | BB | 19.8M ; STURM | 8d 4d | D | 10.9M || BOARD: Qd Ts 3d ; POT: 6,500,000
+[0:36:04] KLEIN | Ac Ks |  | 19.8M ; STURM | 8d 4d |  | 10.9M || BOARD: Qd Ts 3d ; POT: 6,500,000
+[0:36:06] KLEIN | Ac Ks | | 19.8M ; STURM | 8d 4d | | 10.9M || BOARD: Qd Ts 3d ; POT: 6,500,000
+[0:36:08] KLEIN | Ac Ks | BET 2.4M | 17.4M ; STURM | 8d 4d | | 10.9M || BOARD: Qd Ts 3d ; POT: 8,900,000
+[0:36:28] KLEIN | Ac Ks | BET 2.4M | 17.4M ; STURM | 8d 4d | CALL 2.4M | 8.53M || BOARD: Qd Ts 3d ; POT: 11,300,000
+[0:36:30] -
+[0:36:34] KLEIN | Ac Kс 66% | | 17.4M ; STURM | 8d 4d 34% | | 8.53M || BOARD: Qd Ts 3d Qh ; POT: 11,300,000
+[0:36:36] KLEIN | Ac Ks || 17.4M ; STURM | 8d 4d || 8.53M || BOARD: Qd Ts 3d Qh ; POT: 11,300,000
+[0:36:54] KLEIN | Ac Ks | | 17.4M ; STURM | 8d 4d | | 8.53M || BOARD: Qd Ts 3d Qh ; POT: 11,300,000
+[0:36:58] KLEIN | Ac Ks || 17.4M ; STURM | 8d 4d || 8.53M || BOARD: Qd Ts 3d Qh ; POT: 11,300,000
+[0:37:04] KLEIN | Ac Ks | BET 2.7M | 14 ; STURM | 8d 4d | | 8.53M || BOARD: Qd Ts 3d Qh ; POT: 14,000,000
+[0:37:06] KLEIN | Ac Kh | BET 2.7M | 14.7M ; STURM | 8d 4d | | 8.53M || BOARD: Qd Ts 3d Qh ; POT: 14,000,000
+[0:37:08] KLEIN | Ac Ks | BET 2.7M | 14.7M ; STURM | 8d 4d | | 8.53M || BOARD: Qd Ts 3d Qh ; POT: 14,000,000
+[0:37:22] -
+[0:37:32] KLEIN | Ac Ks | BET 2.7M | 14.7M ; STURM | 8d 4d | CALL 2.7M | 5.83M || BOARD: Qd Ts 3d Qh ; POT: 16,700,000
+[0:37:34] KLEIN | Ac Ks || 14.7M ; STURM | 8d 4d || 5.83M || BOARD: Qd Ts 3d Qh ; POT: 16,700,000
+[0:37:40] -
+[0:37:44] KLEIN | Ac Ks || 14.7M ; STURM | 8d 4d || 5.83M || BOARD: Qd Ts 3d Qh 4s ; POT: 16,700,000
+[0:38:08] KLEIN | Ac Ks || 14.7M ; STURM | 8d 4d || 5.83M || BOARD: Qd Th 3d Qh 4s ; POT: 16,700,000
+[0:38:10] KLEIN | Ac Ks | CHECK | 14.7M ; STURM | 8d 4d | | 5.83M || BOARD: Qd Ts 3d Qh 4s ; POT: 16,700,000
+[0:38:14] KLEIN | Ac Ks | CHECK | 14.7M ; STURM | 8d 4d | CHECK | 5.83M || BOARD: Qd Ts 3d Qh 4s ; POT: 16,700,000
+[0:38:16] KLEIN | Ac Kс || 14.7M ; STURM | 8d 4d | | 5.83M || BOARD: Qd Ts 3d Qh 4s ; POT: 16,700,000
+[0:38:18] KLEIN | Ac Ks | | 14.7M ; STURM | 8d 4d | | 22.5M || BOARD: Qd Ts 3d Qh 4s ; POT: 16,700,000
+[0:38:20] KLEIN | Ac Ks | | 14.7M ; STURM | 8d 4d | ✓ | 22.5M || BOARD: Qd Ts 3d Qh 4s ; POT: 16,700,000
+[0:38:22] KLEIN | Ac Kс | | 14.7M ; STURM | 8d 4d | +8.6M | 22.5M || BOARD: Qd Ts 3d Qh 4s ; POT: 16,700,000
+[0:38:24] KLEIN | Ac Ks | | 14.7M ; STURM | 8d 4d | +8.6M | 22.5M || BOARD: Qd Ts 3d Qh 4s ; POT: 16,700,000
+[0:38:26] KLEIN | Ac Ks | | 14.7M ; STURM | 8d 4d | | 22.5M || BOARD: Qd Ts 3d Qh 4 ; POT: 16,700,000
+[0:38:28] -
+[0:39:18] TABLE: HEADER: BLINDS 300K/600K | BB ANTE 600K ; STURM 20,725,000 D ; KLEIN 16,475,000 BB ||  2023 WSOP - $50K NO-LIMIT HOLD'EM
+[0:39:18] STURM | Qc Jd | | 20.4M || POT: 1,500,000
+[0:39:24] KLEIN | 8h 5d ; STURM | Qc Jd | RAISE TO 1.2M | 19.5M || POT: 2,400,000
+[0:39:26] KLEIN | 8h 5d | | 15.3M ; STURM | Qc Jd | RAISE TO 1.2M | 19.5M || POT: 2,400,000
+[0:39:28] KLEIN | 8h 5d |  | 15.3M ; STURM | Qc Jd | RAISE TO 1.2M | 19.5M || POT: 2,400,000
+[0:39:32] KLEIN | 8h 5d | | 15.3M ; STURM | Qc Jd | RAISE TO 1.2M | 19.5M || POT: 2,400,000
+[0:39:36] KLEIN | 8h 5d | | 15.3M ; STURM | Qc Jd | RAISE TO 1.2M | 19.5M || POT: 2
+[0:39:38] KLEIN | 8h 5d | CALL | 14.7M ; STURM | Qc Jd | RAISE | 19.5M || POT: 3,000,000
+[0:39:40] -
+[0:39:44] KLEIN | 8h 5d || 14.7M ; STURM | Qc Jd || 19.5M || POT: 3,000,000
+[0:39:46] KLEIN | 8h 5d || 14.7M ; STURM | Qc Jd || 19.5M || BOARD: Js 3s 8c ; POT: 3,000,000
+[0:39:50] KLEIN | 8h 5d | CHECK | 14.7M ; STURM | Qc Jd | | 19.5M || BOARD: Js 3s 8c ; POT: 3,000,000
+[0:40:02] KLEIN | 8h 5d | CHECK | 14.7M ; STURM | Qc Jd | | 19.5M || BOARD: Js 3s 8c
+[0:40:04] KLEIN | 8h 5d | CHECK | 14.7M ; STURM | Qc Jd | BET 1M | 18.5M || BOARD: Js 3s 8c ; POT: 4,000,000
+[0:40:10] -
+[0:40:16] KLEIN | 8h 5d || 13.7M ; STURM | Qc Jd || 18.5M || BOARD: Js 3s 8c 6d ; POT: 5,000,000
+[0:40:38] KLEIN | 8h 5d | ALL-IN 13.7M ; STURM | Qc Jd | | 18.5M || BOARD: Js 3s 8c 6d ; POT: 18,675,000
+[0:41:14] KLEIN | 8h 5d | ALL-IN 13.7M ; STURM | Qc Jd | CALL 13.7M | 4.85M || BOARD: Js 3s 8c 6d ; POT: 32,350,000
+[0:41:16] KLEIN | 8h 5d | ALL-IN ; STURM | Qc Jd | | 4.85M || BOARD: Js 3s 8c 6d ; POT: 32,350,000
+[0:41:22] KLEIN | 8h 5d | ALL-IN ; STURM | Qc Jd | 4.85M || BOARD: Js 3s 8c 6d ; POT: 32,350,000
+[0:41:24] KLEIN | 8h 5d | ALL-IN | - ; STURM | Qc Jd || 4.85M || BOARD: Js 3s 8c 6d ; POT: 32,350,000
+[0:41:26] KLEIN | 8h 5d | ALL-IN | - ; STURM | Qc Jd | - | 4.85M || BOARD: Js 3s 8c 6d ; POT: 32,350,000
+[0:41:32] KLEIN | 8h 5d | ALL-IN ; STURM | Qc Jd | | 4.85M || BOARD: Js 3s 8c 6d ; POT: 32,350,000
+[0:41:34] KLEIN | 8h 5d | ALL-IN | - ; STURM | Qc Jd | | 4.85M || BOARD: Js 3s 8c 6d ; POT: 32,350,000
+[0:41:46] KLEIN | 8h 5d | ALL-IN | - ; STURM | Qc Jd | 4.85M || BOARD: Js 3s 8c 6d ; POT: 32,350,000
+[0:41:48] -
+[0:41:52] KLEIN | 8h 5d | ALL-IN | - ; STURM | Qc Jd | ✓ | +16.5M || BOARD: Js 3s 8c 6d 2h ; POT: 32,350,000
+[0:41:54] KLEIN | 8h 5d | ALL-IN | - ; STURM | Qc Jd | ✓ | 37.2M || BOARD: Js 3s 8c 6d 2h ; POT: 32,350,000
+[0:41:56] KLEIN | 8h 5d | ALL-IN ; STURM | Qc Jd | +16.5M | 37.2M || BOARD: Js 3s 8c 6d 2h ; POT: 32,350,000
+[0:41:58] -
+[0:42:20]  || POT: $182,662
+[0:42:40] -

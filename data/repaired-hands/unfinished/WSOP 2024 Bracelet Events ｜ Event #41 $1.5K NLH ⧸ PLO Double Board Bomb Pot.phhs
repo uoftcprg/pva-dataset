@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [18725000, 9675000, 4450000]
+actions = ['d dh p1 Qs9d', 'd dh p2 8s8h', 'd dh p3 Kc4c', 'p3 cbr 4450000', 'p1 f', 'p2 cc', 'p3 sm Kc4c', 'p2 sm 8s8h', 'd db 4sQh5d', 'd db 7s', 'd db Td']
+event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['LUO', 'HACHEM', 'KOPP']
+finishing_stacks = [18575000, 14275000, 0]
+_time = '5:32:30'
+_note = '''Ordinary no-limit hold'em hand; added the missing river Td, shown only after the all-in runout on the board graphic at 5:34:25-5:34:26 (board 4s Qh 5d 7s Td) with KOPP ELIMINATED and Hachem winning. Preflop (Kopp ALL IN 4.45M, Luo Qs9d folds, Hachem 8s8h calls 4.15M, POT 9,350,000) checked at 5:32:58-5:33:10; the finishing stacks match the TABLE at 5:35:00 (Hachem 14,275,000, Luo 18,575,000).'''

@@ -1,0 +1,5390 @@
+[
+ {
+  "time": "0:00:58",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "RAGOZZINI",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON"
+  ],
+  "starting_stacks": [
+   4000000,
+   2010000,
+   2520000,
+   6190000,
+   10145000,
+   12080000,
+   1435000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Ts8s",
+   "d dh p2 Td5s",
+   "d dh p3 9c6d",
+   "d dh p4 JdTc",
+   "d dh p5 6c3s",
+   "d dh p6 Js8h",
+   "d dh p7 Jh7s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 1910000",
+   "p2 f"
+  ],
+  "pot": 2110000,
+  "error": null
+ },
+ {
+  "time": "0:02:06",
+  "variant": "NT",
+  "players": [
+   "RAGOZZINI",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   1810000,
+   2520000,
+   6190000,
+   10145000,
+   12080000,
+   1435000,
+   4200000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Ts3s",
+   "d dh p2 6c4s",
+   "d dh p3 Ah4c",
+   "d dh p4 Qc2s",
+   "d dh p5 Ac6s",
+   "d dh p6 9h3d",
+   "d dh p7 8h8c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 200000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 450000,
+  "error": null
+ },
+ {
+  "time": "0:03:30",
+  "variant": "NT",
+  "players": [
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON",
+   "SEPIOL",
+   "RAGOZZINI"
+  ],
+  "starting_stacks": [
+   2320000,
+   6190000,
+   10145000,
+   12080000,
+   1435000,
+   4450000,
+   1760000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 KsJd",
+   "d dh p2 Kh3d",
+   "d dh p3 Tc7s",
+   "d dh p4 KdTs",
+   "d dh p5 9d2h",
+   "d dh p6 Th2s",
+   "d dh p7 8s5d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 7c8dQd",
+   "p1 cc",
+   "p2 cc",
+   "d db Qs",
+   "p1 cc",
+   "p2 cc",
+   "d db Kc",
+   "p1 cbr 200000",
+   "p2 cc"
+  ],
+  "pot": 700000,
+  "error": null
+ },
+ {
+  "time": "0:06:00",
+  "variant": "NT",
+  "players": [
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON",
+   "SEPIOL",
+   "RAGOZZINI",
+   "AUSMUS"
+  ],
+  "starting_stacks": [
+   5790000,
+   10145000,
+   12080000,
+   1435000,
+   4450000,
+   1760000,
+   2720000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Kc4d",
+   "d dh p2 As9s",
+   "d dh p3 9d4h",
+   "d dh p4 Jc2c",
+   "d dh p5 Kd7d",
+   "d dh p6 8c4s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 250000",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 cc",
+   "d db 7c8h3c",
+   "p2 cc",
+   "p5 cbr 325000",
+   "p2 f"
+  ],
+  "pot": 1005000,
+  "error": null
+ },
+ {
+  "time": "0:08:06",
+  "variant": "NT",
+  "players": [
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON",
+   "SEPIOL",
+   "RAGOZZINI",
+   "AUSMUS",
+   "DAVIDSON"
+  ],
+  "starting_stacks": [
+   9775000,
+   12080000,
+   1435000,
+   4880000,
+   1760000,
+   2720000,
+   5730000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 QsJc",
+   "d dh p2 AsKc",
+   "d dh p3 Ah3h",
+   "d dh p4 Tc5c",
+   "d dh p5 Qc8s",
+   "d dh p6 8c6c",
+   "d dh p7 8h6d",
+   "p3 cc",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cc",
+   "p2 cbr 725000",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 1085000,
+  "error": null
+ },
+ {
+  "time": "0:11:18",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "DIXON",
+   "SEPIOL",
+   "RAGOZZINI",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ"
+  ],
+  "starting_stacks": [
+   12320000,
+   1315000,
+   4880000,
+   1760000,
+   2720000,
+   5730000,
+   9655000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Ad2s",
+   "d dh p2 Td5s",
+   "d dh p3 3c2d",
+   "d dh p4 9c4s",
+   "d dh p5 9s7c",
+   "d dh p6 As5d",
+   "d dh p7 Jh6h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 250000",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 550000,
+  "error": null
+ },
+ {
+  "time": "0:13:12",
+  "variant": "NT",
+  "players": [
+   "DIXON",
+   "SEPIOL",
+   "RAGOZZINI",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   1075000,
+   4880000,
+   1760000,
+   2720000,
+   6030000,
+   9655000,
+   12260000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 9c5d",
+   "d dh p2 Td3h",
+   "d dh p3 Js6c",
+   "d dh p4 8d6h",
+   "d dh p5 5h3c",
+   "d dh p6 Ks5s",
+   "d dh p7 8h4d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 240000",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 540000,
+  "error": null
+ },
+ {
+  "time": "0:14:12",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "RAGOZZINI",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON"
+  ],
+  "starting_stacks": [
+   4640000,
+   1760000,
+   2720000,
+   6030000,
+   9955000,
+   12260000,
+   1015000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 8d7h",
+   "d dh p2 Th5c",
+   "d dh p3 QdQc",
+   "d dh p4 4s3h",
+   "d dh p6 8c4d",
+   "d dh p7 9d2h",
+   "p3 cbr 240000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 540000,
+  "error": null
+ },
+ {
+  "time": "0:15:42",
+  "variant": "NT",
+  "players": [
+   "RAGOZZINI",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   1520000,
+   3020000,
+   6030000,
+   9955000,
+   12260000,
+   1015000,
+   4580000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 8d3s",
+   "d dh p2 7h2s",
+   "d dh p3 As9c",
+   "d dh p4 QhTd",
+   "d dh p5 7s2h",
+   "d dh p6 Th4d",
+   "d dh p7 QcJs",
+   "p3 cbr 240000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 710000",
+   "p1 f",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 1250000,
+  "error": null
+ },
+ {
+  "time": "0:17:36",
+  "variant": "NT",
+  "players": [
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON",
+   "SEPIOL",
+   "RAGOZZINI"
+  ],
+  "starting_stacks": [
+   2780000,
+   5790000,
+   9955000,
+   12260000,
+   1015000,
+   5120000,
+   1460000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 5c4d",
+   "d dh p2 7d2d",
+   "d dh p3 Th4c",
+   "d dh p4 Ad6d",
+   "d dh p5 QcJh",
+   "d dh p6 8s5s",
+   "d dh p7 9s4s",
+   "p3 f",
+   "p4 cbr 240000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 540000,
+  "error": null
+ },
+ {
+  "time": "0:19:18",
+  "variant": "NT",
+  "players": [
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON",
+   "SEPIOL",
+   "RAGOZZINI",
+   "AUSMUS"
+  ],
+  "starting_stacks": [
+   5550000,
+   9955000,
+   12560000,
+   1015000,
+   5120000,
+   1460000,
+   2720000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 9d4h",
+   "d dh p2 Ad8h",
+   "d dh p3 2h2d",
+   "d dh p4 5h3s",
+   "d dh p5 Kd8d",
+   "d dh p6 8c5d",
+   "d dh p7 AhKc",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 280000",
+   "p1 f",
+   "p2 cbr 2720000",
+   "p7 cc",
+   "d db Qc4c6h",
+   "d db As",
+   "d db Jc"
+  ],
+  "pot": 5620000,
+  "error": null
+ },
+ {
+  "time": "0:23:24",
+  "variant": "NT",
+  "players": [
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON",
+   "SEPIOL",
+   "RAGOZZINI",
+   "AUSMUS",
+   "DAVIDSON"
+  ],
+  "starting_stacks": [
+   7115000,
+   12560000,
+   1015000,
+   5120000,
+   1460000,
+   5620000,
+   5490000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 3h2s",
+   "d dh p2 Th7d",
+   "d dh p3 Ks3s",
+   "d dh p4 QsTd",
+   "d dh p5 KdQd",
+   "d dh p6 8s6d",
+   "d dh p7 TsTc",
+   "p3 f",
+   "p4 cbr 250000",
+   "p5 cbr 725000",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 1275000,
+  "error": null
+ },
+ {
+  "time": "0:27:30",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "DIXON",
+   "SEPIOL",
+   "RAGOZZINI",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ"
+  ],
+  "starting_stacks": [
+   12320000,
+   1015000,
+   4870000,
+   2010000,
+   5620000,
+   5490000,
+   7055000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 As7s",
+   "d dh p2 Td6c",
+   "d dh p4 Ad9h",
+   "d dh p5 Ks7c",
+   "d dh p6 8h3s",
+   "d dh p7 9d8c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 240000",
+   "p1 cbr 725000",
+   "p2 f",
+   "p7 f"
+  ],
+  "pot": 1205000,
+  "error": null
+ },
+ {
+  "time": "0:29:48",
+  "variant": "NT",
+  "players": [
+   "DIXON",
+   "SEPIOL",
+   "RAGOZZINI",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   775000,
+   4870000,
+   2010000,
+   5620000,
+   5490000,
+   6815000,
+   12800000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 AhKc",
+   "d dh p2 5d2h",
+   "d dh p3 Jc3d",
+   "d dh p4 9h4c",
+   "d dh p5 Td8s",
+   "d dh p6 9s2s",
+   "d dh p7 6s2d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 600000",
+   "p2 f"
+  ],
+  "pot": 840000,
+  "error": null
+ },
+ {
+  "time": "0:31:42",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "RAGOZZINI",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON"
+  ],
+  "starting_stacks": [
+   4630000,
+   2010000,
+   5620000,
+   5490000,
+   6815000,
+   12800000,
+   1015000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 QcJs",
+   "d dh p2 Kc6d",
+   "d dh p3 7s4d",
+   "d dh p5 As9c",
+   "d dh p6 AdJc",
+   "d dh p7 Jd5d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 240000",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 540000,
+  "error": null
+ },
+ {
+  "time": "0:33:48",
+  "variant": "NT",
+  "players": [
+   "RAGOZZINI",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   1770000,
+   5620000,
+   5490000,
+   7115000,
+   12800000,
+   1015000,
+   4570000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Kc7h",
+   "d dh p2 AhJc",
+   "d dh p3 6c3c",
+   "d dh p4 As7d",
+   "d dh p5 6h2h",
+   "d dh p6 6s4h",
+   "d dh p7 9c3s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 320000",
+   "p2 cbr 1770000",
+   "p1 f"
+  ],
+  "pot": 2210000,
+  "error": null
+ },
+ {
+  "time": "0:36:06",
+  "variant": "NT",
+  "players": [
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON",
+   "SEPIOL",
+   "RAGOZZINI"
+  ],
+  "starting_stacks": [
+   5940000,
+   5490000,
+   7115000,
+   12800000,
+   1015000,
+   4570000,
+   1450000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 8d4d",
+   "d dh p2 9s5c",
+   "d dh p3 Jc5s",
+   "d dh p4 8h2h",
+   "d dh p5 Qd2d",
+   "d dh p6 6s4s",
+   "d dh p7 Ad5h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 250000",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 550000,
+  "error": null
+ },
+ {
+  "time": "0:37:36",
+  "variant": "NT",
+  "players": [
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON",
+   "SEPIOL",
+   "RAGOZZINI",
+   "AUSMUS"
+  ],
+  "starting_stacks": [
+   5250000,
+   7115000,
+   12800000,
+   1015000,
+   4870000,
+   1450000,
+   5880000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Ad2s",
+   "d dh p2 4c2h",
+   "d dh p3 KsTd",
+   "d dh p4 7c6c",
+   "d dh p5 Tc7h",
+   "d dh p6 Jc6s",
+   "d dh p7 9h7s",
+   "p3 f",
+   "p4 cbr 240000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 540000,
+  "error": null
+ },
+ {
+  "time": "0:39:42",
+  "variant": "NT",
+  "players": [
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON",
+   "SEPIOL",
+   "RAGOZZINI",
+   "AUSMUS",
+   "DAVIDSON"
+  ],
+  "starting_stacks": [
+   6875000,
+   12800000,
+   1315000,
+   4870000,
+   1450000,
+   5880000,
+   5190000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p2 KhQc",
+   "d dh p3 Ah2c",
+   "d dh p5 Ts5h",
+   "d dh p6 As5d",
+   "d dh p7 Qs2d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 250000",
+   "p1 f",
+   "p2 cc",
+   "d db 7sTdJd",
+   "p2 cc",
+   "p7 cc",
+   "d db 2s",
+   "p2 cc",
+   "p7 cbr 340000",
+   "p2 cbr 1040000",
+   "p7 cc",
+   "d db Jc",
+   "p2 cbr 3900000",
+   "p7 f"
+  ],
+  "pot": 6660000,
+  "error": null
+ },
+ {
+  "time": "0:46:12",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "DIXON",
+   "SEPIOL",
+   "RAGOZZINI",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ"
+  ],
+  "starting_stacks": [
+   14150000,
+   1315000,
+   4870000,
+   1450000,
+   5880000,
+   3900000,
+   6815000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p2 8d6h",
+   "d dh p3 Kc5h",
+   "d dh p4 9s2c",
+   "d dh p5 7h3d",
+   "d dh p6 8h3h",
+   "d dh p7 9h2d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 1195000",
+   "p2 f"
+  ],
+  "pot": 1435000,
+  "error": null
+ },
+ {
+  "time": "0:47:48",
+  "variant": "NT",
+  "players": [
+   "DIXON",
+   "SEPIOL",
+   "RAGOZZINI",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   1075000,
+   4870000,
+   1450000,
+   5880000,
+   3900000,
+   6815000,
+   14390000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 9d6h",
+   "d dh p2 As4h",
+   "d dh p3 AhJc",
+   "d dh p4 Kc6c",
+   "d dh p5 Ks4s",
+   "d dh p7 Kh7c",
+   "p3 cbr 240000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 540000,
+  "error": null
+ },
+ {
+  "time": "0:49:36",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "RAGOZZINI",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON"
+  ],
+  "starting_stacks": [
+   4630000,
+   1750000,
+   5880000,
+   3900000,
+   6815000,
+   14390000,
+   1015000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Qc9s",
+   "d dh p2 Jd3d",
+   "d dh p3 As4c",
+   "d dh p4 Kh2s",
+   "d dh p5 Ts6s",
+   "d dh p6 6h4h",
+   "d dh p7 Kd5d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 330000",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 630000,
+  "error": null
+ },
+ {
+  "time": "0:52:42",
+  "variant": "NT",
+  "players": [
+   "RAGOZZINI",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   1510000,
+   5880000,
+   3900000,
+   6815000,
+   14690000,
+   1015000,
+   4570000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 6c3c",
+   "d dh p2 5c4s",
+   "d dh p3 Tc7d",
+   "d dh p4 7h6h",
+   "d dh p5 AhTs",
+   "d dh p6 QcJs",
+   "d dh p7 Kd6s",
+   "p3 f",
+   "p4 cbr 325000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 725000,
+  "error": null
+ },
+ {
+  "time": "0:53:54",
+  "variant": "NT",
+  "players": [
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON",
+   "SEPIOL",
+   "RAGOZZINI"
+  ],
+  "starting_stacks": [
+   5560000,
+   3900000,
+   7215000,
+   14690000,
+   1015000,
+   4570000,
+   1430000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Jc4c",
+   "d dh p2 Jh4d",
+   "d dh p3 5d3s",
+   "d dh p4 AcTh",
+   "d dh p5 9h7s",
+   "d dh p7 Tc3h",
+   "p3 f",
+   "p4 cbr 330000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 730000,
+  "error": null
+ },
+ {
+  "time": "0:55:48",
+  "variant": "NT",
+  "players": [
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON",
+   "SEPIOL",
+   "RAGOZZINI",
+   "AUSMUS"
+  ],
+  "starting_stacks": [
+   3580000,
+   7215000,
+   15090000,
+   1015000,
+   4550000,
+   1350000,
+   5480000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 8s2d",
+   "d dh p2 AhKc",
+   "d dh p3 7s5h",
+   "d dh p4 9s8d",
+   "d dh p5 Jc6s",
+   "d dh p6 7c6h",
+   "d dh p7 As2h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f"
+  ],
+  "pot": 400000,
+  "error": null
+ },
+ {
+  "time": "0:56:48",
+  "variant": "NT",
+  "players": [
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON",
+   "SEPIOL",
+   "RAGOZZINI",
+   "AUSMUS",
+   "DAVIDSON"
+  ],
+  "starting_stacks": [
+   7295000,
+   15190000,
+   1015000,
+   4550000,
+   1350000,
+   5480000,
+   3500000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Jc6s",
+   "d dh p2 Th5s",
+   "d dh p3 Kh4d",
+   "d dh p4 7h7d",
+   "d dh p5 Ah2s",
+   "d dh p7 9s5c",
+   "p3 f",
+   "p4 cbr 325000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 725000,
+  "error": null
+ },
+ {
+  "time": "0:58:42",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "DIXON",
+   "SEPIOL",
+   "RAGOZZINI",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ"
+  ],
+  "starting_stacks": [
+   14870000,
+   1015000,
+   4950000,
+   1350000,
+   5480000,
+   3500000,
+   7215000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Td2d",
+   "d dh p2 9c3h",
+   "d dh p3 JhTs",
+   "d dh p4 5d3s",
+   "d dh p5 KdQh",
+   "d dh p6 6d4h",
+   "d dh p7 2s2h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 325000",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 725000,
+  "error": null
+ },
+ {
+  "time": "1:00:12",
+  "variant": "NT",
+  "players": [
+   "DIXON",
+   "SEPIOL",
+   "RAGOZZINI",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   695000,
+   4950000,
+   1350000,
+   5880000,
+   3500000,
+   7215000,
+   14790000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 8h2h",
+   "d dh p2 6c5s",
+   "d dh p3 4s3s",
+   "d dh p4 4d2c",
+   "d dh p5 AsTc",
+   "d dh p6 AhAc",
+   "d dh p7 QsJc",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 325000",
+   "p6 cbr 850000",
+   "p7 f",
+   "p1 f",
+   "p2 f",
+   "p5 cc",
+   "d db 5c5hJd",
+   "p5 cc",
+   "p6 cbr 400000",
+   "p5 f"
+  ],
+  "pot": 2500000,
+  "error": null
+ },
+ {
+  "time": "1:02:48",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "RAGOZZINI",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON"
+  ],
+  "starting_stacks": [
+   4630000,
+   1350000,
+   5880000,
+   2650000,
+   8465000,
+   14790000,
+   615000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Kc9s",
+   "d dh p2 3s3d",
+   "d dh p3 Qd9d",
+   "d dh p4 7s6d",
+   "d dh p5 Js3c",
+   "d dh p6 Qc4s",
+   "d dh p7 8d2h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 1190000",
+   "p2 f"
+  ],
+  "pot": 1510000,
+  "error": null
+ },
+ {
+  "time": "1:07:54",
+  "variant": "NT",
+  "players": [
+   "RAGOZZINI",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   1030000,
+   5880000,
+   2650000,
+   8465000,
+   14790000,
+   615000,
+   4950000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Ah5s",
+   "d dh p2 Qd8c",
+   "d dh p3 Js4h",
+   "d dh p4 7d4d",
+   "d dh p5 7s4s",
+   "d dh p6 9s6d",
+   "d dh p7 9c2s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 1030000",
+   "p2 cc",
+   "d db Qc7h5c",
+   "d db Qh",
+   "d db 8d"
+  ],
+  "pot": 2220000,
+  "error": null
+ },
+ {
+  "time": "1:12:48",
+  "variant": "NT",
+  "players": [
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   6910000,
+   2650000,
+   8465000,
+   14790000,
+   615000,
+   4950000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Tc8d",
+   "d dh p2 AhTd",
+   "d dh p3 KcQd",
+   "d dh p4 5h2d",
+   "d dh p5 KhQh",
+   "d dh p6 QsJc",
+   "p3 cbr 325000",
+   "p4 f",
+   "p5 cbr 615000",
+   "p6 f",
+   "p1 f",
+   "p2 f",
+   "p3 cc",
+   "d db 3c4s4c",
+   "d db As",
+   "d db 7c"
+  ],
+  "pot": 1630000,
+  "error": null
+ },
+ {
+  "time": "1:14:54",
+  "variant": "NT",
+  "players": [
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "DIXON",
+   "SEPIOL",
+   "AUSMUS"
+  ],
+  "starting_stacks": [
+   2330000,
+   8665000,
+   14790000,
+   815000,
+   4950000,
+   6830000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p2 Jc8c",
+   "d dh p3 9d5d",
+   "d dh p4 Ad7c",
+   "d dh p5 4c3c",
+   "d dh p6 Qh9h",
+   "p3 f",
+   "p4 cbr 795000",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 cbr 815000",
+   "p4 cc",
+   "d db Kd4h9s",
+   "d db Qc",
+   "d db 8h"
+  ],
+  "pot": 1870000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "1:18:06",
+  "variant": "NT",
+  "players": [
+   "STRELITZ",
+   "NATIVIDAD",
+   "SEPIOL",
+   "AUSMUS",
+   "DAVIDSON"
+  ],
+  "starting_stacks": [
+   9560000,
+   14790000,
+   4950000,
+   6830000,
+   2250000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 As6d",
+   "d dh p2 7d2c",
+   "d dh p3 Tc6c",
+   "d dh p4 KsKh",
+   "d dh p5 Qc9s",
+   "p3 f",
+   "p4 cbr 350000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 750000,
+  "error": null
+ },
+ {
+  "time": "1:19:30",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ"
+  ],
+  "starting_stacks": [
+   14470000,
+   4950000,
+   7230000,
+   2250000,
+   9480000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 8h7d",
+   "d dh p3 As2s",
+   "d dh p4 JcTc",
+   "d dh p5 KhJd",
+   "p3 cbr 350000",
+   "p4 cbr 2250000",
+   "p5 f",
+   "p1 f",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 3000000,
+  "error": null
+ },
+ {
+  "time": "1:22:46",
+  "variant": "NT",
+  "players": [
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   6880000,
+   3000000,
+   9480000,
+   14390000,
+   4630000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 3s3d",
+   "d dh p2 7h4s",
+   "d dh p4 QsQd",
+   "d dh p5 3h2s",
+   "p3 f",
+   "p4 cbr 360000",
+   "p5 f",
+   "p1 cc",
+   "p2 f",
+   "d db TcJdJc",
+   "p1 cc",
+   "p4 cc",
+   "d db 5s",
+   "p1 cc",
+   "p4 cbr 300000",
+   "p1 f"
+  ],
+  "pot": 1340000,
+  "error": null
+ },
+ {
+  "time": "1:25:30",
+  "variant": "NT",
+  "players": [
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "SEPIOL",
+   "AUSMUS"
+  ],
+  "starting_stacks": [
+   2680000,
+   9480000,
+   15070000,
+   4550000,
+   6520000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Kd2d",
+   "d dh p2 7s3c",
+   "d dh p3 4h2s",
+   "d dh p4 5s2h",
+   "d dh p5 Qc9h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 350000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 750000,
+  "error": null
+ },
+ {
+  "time": "1:26:48",
+  "variant": "NT",
+  "players": [
+   "STRELITZ",
+   "NATIVIDAD",
+   "SEPIOL",
+   "AUSMUS",
+   "DAVIDSON"
+  ],
+  "starting_stacks": [
+   9160000,
+   15470000,
+   4550000,
+   6920000,
+   2600000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 7d3h",
+   "d dh p2 Jc3s",
+   "d dh p3 KcQd",
+   "d dh p4 Jd4c",
+   "d dh p5 8d3d",
+   "p3 cbr 325000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 725000,
+  "error": null
+ },
+ {
+  "time": "1:27:54",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ"
+  ],
+  "starting_stacks": [
+   15150000,
+   4950000,
+   6600000,
+   2600000,
+   9080000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Ah3h",
+   "d dh p2 Ac5h",
+   "d dh p3 Kc5d",
+   "d dh p4 KdTd",
+   "d dh p5 QsJc",
+   "p3 f",
+   "p4 cbr 350000",
+   "p5 cbr 875000",
+   "p1 f",
+   "p2 f",
+   "p4 cbr 2600000",
+   "p5 f"
+  ],
+  "pot": 3875000,
+  "error": null
+ },
+ {
+  "time": "1:29:30",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   4630000,
+   6600000,
+   3875000,
+   8205000,
+   15070000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 4s2c",
+   "d dh p2 Ad5c",
+   "d dh p3 Jh2s",
+   "d dh p4 Jc9h",
+   "d dh p5 Jd9s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 400000,
+  "error": null
+ },
+ {
+  "time": "1:31:12",
+  "variant": "NT",
+  "players": [
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   6680000,
+   3875000,
+   8205000,
+   15070000,
+   4550000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Ks2c",
+   "d dh p2 AdAc",
+   "d dh p3 Th4s",
+   "d dh p4 8c7h",
+   "d dh p5 Qc7d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 400000",
+   "p1 f",
+   "p2 cbr 1300000",
+   "p5 f"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "1:32:24",
+  "variant": "NT",
+  "players": [
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "SEPIOL",
+   "AUSMUS"
+  ],
+  "starting_stacks": [
+   4375000,
+   8205000,
+   15070000,
+   4150000,
+   6580000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 9c2s",
+   "d dh p2 8s3s",
+   "d dh p3 Jh7s",
+   "d dh p4 Ad2c",
+   "d dh p5 8h6s",
+   "p3 f",
+   "p4 cbr 400000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "1:33:42",
+  "variant": "NT",
+  "players": [
+   "STRELITZ",
+   "NATIVIDAD",
+   "SEPIOL",
+   "AUSMUS",
+   "DAVIDSON"
+  ],
+  "starting_stacks": [
+   7805000,
+   15070000,
+   4650000,
+   6580000,
+   4275000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Qc5d",
+   "d dh p2 9c6d",
+   "d dh p3 TdTc",
+   "d dh p4 Js5c",
+   "d dh p5 Ad7d",
+   "p3 cbr 400000",
+   "p4 f",
+   "p5 cc",
+   "p1 f",
+   "p2 cc",
+   "d db 6sKdQd",
+   "p2 cc",
+   "p3 cc",
+   "p5 cbr 700000",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 2200000,
+  "error": null
+ },
+ {
+  "time": "1:36:18",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ"
+  ],
+  "starting_stacks": [
+   14470000,
+   4250000,
+   6580000,
+   5375000,
+   7705000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 As6d",
+   "d dh p2 Td5h",
+   "d dh p3 Ts7d",
+   "d dh p4 5c3s",
+   "d dh p5 Qh4c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 600000",
+   "p2 f"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "1:37:24",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   3850000,
+   6580000,
+   5375000,
+   7705000,
+   14870000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 9d5d",
+   "d dh p2 Tc6d",
+   "d dh p3 Jd2s",
+   "d dh p4 Qd5h",
+   "d dh p5 6c3c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db Qh7c8d",
+   "p1 cc",
+   "p2 cbr 300000",
+   "p1 cbr 800000",
+   "p2 cc",
+   "d db Ks",
+   "p1 cbr 650000",
+   "p2 f"
+  ],
+  "pot": 2850000,
+  "error": null
+ },
+ {
+  "time": "1:42:18",
+  "variant": "NT",
+  "players": [
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   5380000,
+   5375000,
+   7705000,
+   14870000,
+   5050000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Qs2h",
+   "d dh p2 Qd3c",
+   "d dh p3 Ks7c",
+   "d dh p4 Jh9s",
+   "d dh p5 Qh6d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 400000",
+   "p1 f",
+   "p2 cc",
+   "d db JdAcTc",
+   "p2 cc",
+   "p5 cbr 350000",
+   "p2 f"
+  ],
+  "pot": 1450000,
+  "error": null
+ },
+ {
+  "time": "1:44:24",
+  "variant": "NT",
+  "players": [
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "SEPIOL",
+   "AUSMUS"
+  ],
+  "starting_stacks": [
+   4775000,
+   7705000,
+   14870000,
+   5750000,
+   5280000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Js5h",
+   "d dh p2 Ah4c",
+   "d dh p4 Kd2c",
+   "p3 cbr 420000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db Qs6d5c",
+   "p2 cc",
+   "p3 cbr 200000",
+   "p2 f"
+  ],
+  "pot": 1340000,
+  "error": null
+ },
+ {
+  "time": "1:46:42",
+  "variant": "NT",
+  "players": [
+   "STRELITZ",
+   "NATIVIDAD",
+   "SEPIOL",
+   "AUSMUS",
+   "DAVIDSON"
+  ],
+  "starting_stacks": [
+   7085000,
+   15590000,
+   5750000,
+   5280000,
+   4675000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Js9h",
+   "d dh p2 Qc2d",
+   "d dh p3 5s4d",
+   "d dh p4 Ah7d",
+   "d dh p5 AdTd",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 450000",
+   "p1 f",
+   "p2 cc",
+   "d db Tc6d7h",
+   "p2 cc",
+   "p5 cbr 425000",
+   "p2 f"
+  ],
+  "pot": 1625000,
+  "error": null
+ },
+ {
+  "time": "1:49:18",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ"
+  ],
+  "starting_stacks": [
+   14940000,
+   5750000,
+   5280000,
+   5425000,
+   6985000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Ah4h",
+   "d dh p2 AcTc",
+   "d dh p3 KcQs",
+   "d dh p4 Ks4c",
+   "d dh p5 Td7d",
+   "p3 cbr 425000",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 1240000",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 2065000,
+  "error": null
+ },
+ {
+  "time": "1:52:36",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   5350000,
+   4855000,
+   5425000,
+   6985000,
+   15765000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p2 Tc6c",
+   "d dh p3 Jd4s",
+   "d dh p4 Ks6s",
+   "d dh p5 Th9c",
+   "p3 f",
+   "p4 cbr 400000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 8h6d7s",
+   "p2 cc",
+   "p4 cc",
+   "d db Jh",
+   "p2 cc",
+   "p4 cc",
+   "d db 5d",
+   "p2 cbr 550000",
+   "p4 f"
+  ],
+  "pot": 1650000,
+  "error": null
+ },
+ {
+  "time": "1:56:48",
+  "variant": "NT",
+  "players": [
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   5355000,
+   5425000,
+   6585000,
+   15765000,
+   5250000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 5c4s",
+   "d dh p2 7h3s",
+   "d dh p4 7s5s",
+   "d dh p5 As8s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 400000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "1:58:12",
+  "variant": "NT",
+  "players": [
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "SEPIOL",
+   "AUSMUS"
+  ],
+  "starting_stacks": [
+   5025000,
+   6585000,
+   15765000,
+   5750000,
+   5255000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Js8c",
+   "d dh p2 Ts7c",
+   "d dh p3 KsJc",
+   "d dh p4 KhQs",
+   "d dh p5 9s5s",
+   "p3 cbr 420000",
+   "p4 cbr 1120000",
+   "p5 f",
+   "p1 f",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 2040000,
+  "error": null
+ },
+ {
+  "time": "2:00:54",
+  "variant": "NT",
+  "players": [
+   "STRELITZ",
+   "NATIVIDAD",
+   "SEPIOL",
+   "AUSMUS",
+   "DAVIDSON"
+  ],
+  "starting_stacks": [
+   6185000,
+   15345000,
+   6670000,
+   5255000,
+   4925000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 AsQc",
+   "d dh p2 QdTh",
+   "d dh p3 Kc9h",
+   "d dh p4 Qh3s",
+   "d dh p5 Tc4d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db Js5d9c",
+   "p1 cc",
+   "p2 cbr 200000",
+   "p1 cc",
+   "d db Ad",
+   "p1 cc",
+   "p2 cc",
+   "d db Kd",
+   "p1 cbr 1000000",
+   "p2 cbr 3300000",
+   "p1 f"
+  ],
+  "pot": 5300000,
+  "error": null
+ },
+ {
+  "time": "2:09:24",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ"
+  ],
+  "starting_stacks": [
+   16745000,
+   6670000,
+   5255000,
+   4925000,
+   4785000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 AhQh",
+   "d dh p2 Ad9c",
+   "d dh p3 Qd8d",
+   "d dh p4 Ts5s",
+   "d dh p5 Jc7h",
+   "p3 cbr 425000",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 1600000",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 2425000,
+  "error": null
+ },
+ {
+  "time": "2:11:36",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   6270000,
+   4830000,
+   4925000,
+   4785000,
+   17570000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 3h2s",
+   "d dh p2 Qh8s",
+   "d dh p3 8h4s",
+   "d dh p4 QdTd",
+   "d dh p5 9d6d",
+   "p3 f",
+   "p4 cbr 400000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db Tc6cJd",
+   "p2 cc",
+   "p4 cc",
+   "d db Kh",
+   "p2 cc",
+   "p4 cc",
+   "d db 9h",
+   "p2 cbr 400000",
+   "p4 cbr 1100000",
+   "p2 cc"
+  ],
+  "pot": 3300000,
+  "error": null
+ },
+ {
+  "time": "2:15:54",
+  "variant": "NT",
+  "players": [
+   "AUSMUS",
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   4800000,
+   4925000,
+   4925000,
+   17550000,
+   6175000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 7s2c",
+   "d dh p2 Ks9d",
+   "d dh p3 4h4d",
+   "d dh p5 Jh8h",
+   "p3 cbr 4925000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 5550000,
+  "error": null
+ },
+ {
+  "time": "2:17:18",
+  "variant": "NT",
+  "players": [
+   "DAVIDSON",
+   "STRELITZ",
+   "NATIVIDAD",
+   "SEPIOL",
+   "AUSMUS"
+  ],
+  "starting_stacks": [
+   4425000,
+   5550000,
+   17550000,
+   6175000,
+   4675000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Ks9s",
+   "d dh p2 Qc3h",
+   "d dh p3 6h6d",
+   "d dh p4 7s5c",
+   "d dh p5 Kh3d",
+   "p3 cbr 525000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1150000,
+  "error": null
+ },
+ {
+  "time": "2:18:48",
+  "variant": "NT",
+  "players": [
+   "STRELITZ",
+   "NATIVIDAD",
+   "SEPIOL",
+   "AUSMUS",
+   "DAVIDSON"
+  ],
+  "starting_stacks": [
+   5050000,
+   18175000,
+   6175000,
+   4675000,
+   4300000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 JdJc",
+   "d dh p2 9d8d",
+   "d dh p3 QhQd",
+   "d dh p4 AdKs",
+   "d dh p5 7d6h",
+   "p3 cbr 500000",
+   "p4 cbr 1150000",
+   "p5 f",
+   "p1 cbr 5050000",
+   "p2 f",
+   "p3 cc",
+   "p4 f",
+   "d db AsTc8s",
+   "d db 6d",
+   "d db 9s"
+  ],
+  "pot": 11750000,
+  "error": null
+ },
+ {
+  "time": "2:25:00",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL",
+   "AUSMUS",
+   "DAVIDSON"
+  ],
+  "starting_stacks": [
+   17675000,
+   12875000,
+   3525000,
+   4300000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 5h3d",
+   "d dh p2 3h2c",
+   "d dh p3 QsTd",
+   "d dh p4 Th7d",
+   "p3 cbr 500000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1125000,
+  "error": null
+ },
+ {
+  "time": "2:27:00",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "AUSMUS",
+   "DAVIDSON",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   12375000,
+   4150000,
+   4300000,
+   17550000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Qc6c",
+   "d dh p2 As9s",
+   "d dh p3 Kd2c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 3900000",
+   "p2 cc",
+   "d db KcJc4h",
+   "d db Qh",
+   "d db 4s"
+  ],
+  "pot": 8050000,
+  "error": null
+ },
+ {
+  "time": "2:30:12",
+  "variant": "NT",
+  "players": [
+   "DAVIDSON",
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   4300000,
+   17550000,
+   16525000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Td2c",
+   "d dh p2 9c6s",
+   "d dh p3 KdTs",
+   "p3 cbr 500000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1125000,
+  "error": null
+ },
+ {
+  "time": "2:31:00",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL",
+   "DAVIDSON"
+  ],
+  "starting_stacks": [
+   17050000,
+   17150000,
+   4175000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 8d2h",
+   "d dh p3 Th3s",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 625000,
+  "error": null
+ },
+ {
+  "time": "2:31:42",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "DAVIDSON",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   17275000,
+   4175000,
+   16925000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Qh2c",
+   "d dh p2 Tc2h",
+   "d dh p3 Ts5d",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 7sAhJh",
+   "p1 cbr 250000",
+   "p2 f"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "2:32:54",
+  "variant": "NT",
+  "players": [
+   "DAVIDSON",
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   3675000,
+   16925000,
+   17775000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Ts3d",
+   "d dh p2 7s6d",
+   "d dh p3 Jh2d",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 625000,
+  "error": null
+ },
+ {
+  "time": "2:33:54",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL",
+   "DAVIDSON"
+  ],
+  "starting_stacks": [
+   17050000,
+   17775000,
+   3550000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 AsTh",
+   "d dh p2 Jh9c",
+   "d dh p3 QcTs",
+   "p3 cbr 500000",
+   "p1 cbr 2500000",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 3500000,
+  "error": null
+ },
+ {
+  "time": "2:36:18",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "DAVIDSON",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   17275000,
+   3050000,
+   18050000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 JcTh",
+   "d dh p2 Ac5s",
+   "d dh p3 9c3d",
+   "p3 cbr 17275000",
+   "p1 f",
+   "p2 cc",
+   "d db Qh7d6s",
+   "d db 7c",
+   "d db 8s"
+  ],
+  "pot": 17900000,
+  "error": null
+ },
+ {
+  "time": "2:38:00",
+  "variant": "NT",
+  "players": [
+   "DAVIDSON",
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   5975000,
+   15250000,
+   17150000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 5c2s",
+   "d dh p2 As4c",
+   "d dh p3 8s6s",
+   "p3 cbr 500000",
+   "p1 f",
+   "p2 cbr 1800000",
+   "p3 f"
+  ],
+  "pot": 2675000,
+  "error": null
+ },
+ {
+  "time": "2:39:54",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL",
+   "DAVIDSON"
+  ],
+  "starting_stacks": [
+   15875000,
+   16650000,
+   5850000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 7c4h",
+   "d dh p2 6h6c",
+   "d dh p3 Qc3c",
+   "p3 cbr 550000",
+   "p1 f",
+   "p2 cbr 5850000",
+   "p3 f"
+  ],
+  "pot": 6775000,
+  "error": null
+ },
+ {
+  "time": "2:41:48",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "DAVIDSON",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   17325000,
+   5300000,
+   15750000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Qs7d",
+   "d dh p3 Td4c",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 8cAdJs",
+   "p1 cbr 250000",
+   "p2 f"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "2:43:12",
+  "variant": "NT",
+  "players": [
+   "DAVIDSON",
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   4800000,
+   15750000,
+   17825000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 5d4c",
+   "d dh p2 Ks3h",
+   "d dh p3 8h2s",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 625000,
+  "error": null
+ },
+ {
+  "time": "2:44:06",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL",
+   "DAVIDSON"
+  ],
+  "starting_stacks": [
+   15875000,
+   17825000,
+   4675000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Jd5d",
+   "d dh p2 AhKh",
+   "d dh p3 9d5s",
+   "p3 f",
+   "p1 cc",
+   "p2 cbr 850000",
+   "p1 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "2:46:24",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "DAVIDSON",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   18075000,
+   4675000,
+   15625000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Tc3c",
+   "d dh p2 9h8h",
+   "d dh p3 AsQh",
+   "p3 cbr 550000",
+   "p1 f",
+   "p2 cc",
+   "d db 9dKd5s",
+   "p2 cc",
+   "p3 cc",
+   "d db Jc",
+   "p2 cc",
+   "p3 cc",
+   "d db 9c",
+   "p2 cc",
+   "p3 cc"
+  ],
+  "pot": 1475000,
+  "error": null
+ },
+ {
+  "time": "2:49:12",
+  "variant": "NT",
+  "players": [
+   "DAVIDSON",
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   5350000,
+   15075000,
+   17950000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Kh8d",
+   "d dh p2 Tc5d",
+   "d dh p3 Ts3s",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 4d7sKs",
+   "p1 cbr 325000",
+   "p2 f"
+  ],
+  "pot": 1075000,
+  "error": null
+ },
+ {
+  "time": "2:50:54",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL",
+   "DAVIDSON"
+  ],
+  "starting_stacks": [
+   14575000,
+   17950000,
+   5850000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 6h5s",
+   "d dh p2 3h2c",
+   "d dh p3 AsTc",
+   "p3 cbr 550000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1175000,
+  "error": null
+ },
+ {
+  "time": "2:51:36",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "DAVIDSON",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   17450000,
+   6475000,
+   14450000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 9d8h",
+   "d dh p2 Ts8c",
+   "d dh p3 Tc7c",
+   "p3 cbr 575000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1200000,
+  "error": null
+ },
+ {
+  "time": "2:52:54",
+  "variant": "NT",
+  "players": [
+   "DAVIDSON",
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   5975000,
+   15075000,
+   17325000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Qs4h",
+   "d dh p2 Jc6d",
+   "d dh p3 QhQc",
+   "p3 cbr 500000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1125000,
+  "error": null
+ },
+ {
+  "time": "2:54:06",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL",
+   "DAVIDSON"
+  ],
+  "starting_stacks": [
+   14575000,
+   17950000,
+   5850000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Ad8h",
+   "d dh p2 8s4s",
+   "d dh p3 3h2s",
+   "p3 f",
+   "p1 cbr 725000",
+   "p2 cc",
+   "d db Kh5dTs",
+   "p1 cbr 300000",
+   "p2 f"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "2:56:30",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "DAVIDSON",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   16975000,
+   5850000,
+   15550000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 8d5c",
+   "d dh p2 Qh9c",
+   "d dh p3 Ac3s",
+   "p3 cbr 575000",
+   "p1 f",
+   "p2 cc",
+   "d db Jc7s3d",
+   "p2 cc",
+   "p3 cc",
+   "d db Kc",
+   "p2 cc",
+   "p3 cc",
+   "d db 9h",
+   "p2 cc",
+   "p3 cc"
+  ],
+  "pot": 1525000,
+  "error": null
+ },
+ {
+  "time": "2:58:48",
+  "variant": "NT",
+  "players": [
+   "DAVIDSON",
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   6550000,
+   14975000,
+   16850000
+  ],
+  "antes": [
+   0,
+   300000,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 9c8h",
+   "d dh p2 AhTc",
+   "d dh p3 Th8c",
+   "p3 cbr 600000",
+   "p1 f",
+   "p2 cbr 1900000",
+   "p3 f"
+  ],
+  "pot": 2950000,
+  "error": null
+ },
+ {
+  "time": "3:01:00",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL",
+   "DAVIDSON"
+  ],
+  "starting_stacks": [
+   15725000,
+   16250000,
+   6400000
+  ],
+  "antes": [
+   0,
+   300000,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 8s7d",
+   "d dh p2 9c2h",
+   "d dh p3 Kd2c",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 8c3d2d",
+   "p1 cbr 350000",
+   "p2 cbr 1050000",
+   "p1 cc",
+   "d db Jc",
+   "p1 cc",
+   "p2 cc",
+   "d db Kc",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 3000000,
+  "error": null
+ },
+ {
+  "time": "3:05:06",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "DAVIDSON",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   14600000,
+   6400000,
+   17375000
+  ],
+  "antes": [
+   0,
+   300000,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 4d3c",
+   "d dh p2 AhTc",
+   "d dh p3 AcQc",
+   "p3 cbr 725000",
+   "p1 f",
+   "p2 cbr 6100000",
+   "p3 cc",
+   "d db As7d9d",
+   "d db 6s",
+   "d db 2s"
+  ],
+  "pot": 12650000,
+  "error": null
+ },
+ {
+  "time": "3:08:00",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   26600000,
+   11775000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 QsQc",
+   "d dh p2 8s5c",
+   "p2 cbr 750000",
+   "p1 cbr 2725000",
+   "p2 f"
+  ],
+  "pot": 3775000,
+  "error": null
+ },
+ {
+  "time": "3:10:24",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   11025000,
+   27350000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Kc5d",
+   "d dh p2 7s6s",
+   "p2 cc",
+   "p1 cc",
+   "d db 6c2h8d",
+   "p1 cc",
+   "p2 cc",
+   "d db 7d",
+   "p1 cc",
+   "p2 cbr 725000",
+   "p1 f"
+  ],
+  "pot": 1625000,
+  "error": null
+ },
+ {
+  "time": "3:13:20",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   27950000,
+   10425000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Ks3h",
+   "d dh p2 Kc3d",
+   "p2 cbr 750000",
+   "p1 cc",
+   "d db 6s7c2h",
+   "p1 cbr 650000",
+   "p2 f"
+  ],
+  "pot": 2450000,
+  "error": null
+ },
+ {
+  "time": "3:15:06",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   9675000,
+   28700000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 As6c",
+   "d dh p2 AcQh",
+   "p2 cbr 725000",
+   "p1 cc",
+   "d db 7sJdKs",
+   "p1 cc",
+   "p2 cbr 575000",
+   "p1 cc",
+   "d db Qc",
+   "p1 cc",
+   "p2 cc",
+   "d db Kc",
+   "p1 cc",
+   "p2 cbr 1800000",
+   "p1 f"
+  ],
+  "pot": 4700000,
+  "error": null
+ },
+ {
+  "time": "3:18:30",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   30300000,
+   8075000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Tc5d",
+   "d dh p2 Qc9h",
+   "p2 cc",
+   "p1 cc",
+   "d db Jd3h6s",
+   "p1 cc",
+   "p2 cc",
+   "d db Th",
+   "p1 cc",
+   "p2 cbr 900000",
+   "p1 cc",
+   "d db Ac",
+   "p1 cc",
+   "p2 cbr 5000000",
+   "p1 cc"
+  ],
+  "pot": 12700000,
+  "error": null
+ },
+ {
+  "time": "3:25:54",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   1875000,
+   36500000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 QsQd",
+   "d dh p2 8s3s",
+   "p2 cc",
+   "p1 cbr 650000",
+   "p2 f"
+  ],
+  "pot": 1250000,
+  "error": null
+ },
+ {
+  "time": "3:27:30",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   36200000,
+   2175000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 9h7h",
+   "d dh p2 JsTd",
+   "p2 cbr 2175000",
+   "p1 f"
+  ],
+  "pot": 2775000,
+  "error": null
+ },
+ {
+  "time": "3:28:54",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   2775000,
+   35600000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Jh5d",
+   "d dh p2 5s4h",
+   "p2 cc",
+   "p1 cc",
+   "d db JdTsAd",
+   "p1 cc",
+   "p2 cbr 375000",
+   "p1 cc",
+   "d db 4c",
+   "p1 cc",
+   "p2 cc",
+   "d db Tc",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 1650000,
+  "error": null
+ },
+ {
+  "time": "3:31:18",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   34925000,
+   3450000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 9c8c",
+   "p2 cbr 700000",
+   "p1 cc",
+   "d db 4c9sQs",
+   "p1 cc",
+   "p2 cbr 550000",
+   "p1 cbr 2750000",
+   "p2 f"
+  ],
+  "pot": 5000000,
+  "error": null
+ },
+ {
+  "time": "3:35:20",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   3900000,
+   36175000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p2 9d7h",
+   "p2 cc",
+   "p1 cbr 3600000",
+   "p2 f"
+  ],
+  "pot": 4200000,
+  "error": null
+ },
+ {
+  "time": "3:35:54",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   35875000,
+   4200000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Kh5c",
+   "p2 cc",
+   "p1 cbr 4200000",
+   "p2 f"
+  ],
+  "pot": 4800000,
+  "error": null
+ },
+ {
+  "time": "3:37:12",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   3900000,
+   35175000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Td9c",
+   "p2 cbr 3600000",
+   "p1 f"
+  ],
+  "pot": 4200000,
+  "error": null
+ },
+ {
+  "time": "3:38:00",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   35775000,
+   3300000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 7h2h",
+   "d dh p2 7c6s",
+   "p2 cc",
+   "p1 cc",
+   "d db 2c6d5h",
+   "p1 cc",
+   "p2 cbr 350000",
+   "p1 cc",
+   "d db 3h",
+   "p1 cc",
+   "p2 cc",
+   "d db Qc",
+   "p1 cc",
+   "p2 cbr 600000",
+   "p1 f"
+  ],
+  "pot": 2200000,
+  "error": null
+ },
+ {
+  "time": "3:43:00",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   4250000,
+   34825000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Qd8c",
+   "d dh p2 9c6s",
+   "p2 cc",
+   "p1 cc",
+   "d db 7dAhQh",
+   "p1 cc",
+   "p2 cbr 475000",
+   "p1 cc",
+   "d db 3c",
+   "p1 cc",
+   "p2 cc",
+   "d db 6h",
+   "p1 cbr 425000",
+   "p2 f"
+  ],
+  "pot": 2575000,
+  "error": null
+ },
+ {
+  "time": "3:46:12",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   33950000,
+   5125000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p2 7c6h",
+   "p2 cc",
+   "p1 cbr 1450000",
+   "p2 f"
+  ],
+  "pot": 2250000,
+  "error": null
+ },
+ {
+  "time": "3:48:18",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   4725000,
+   34350000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 5c3d",
+   "d dh p2 4d2s",
+   "p2 cc",
+   "p1 cc",
+   "d db 4s7s2c",
+   "p1 cc",
+   "p2 cbr 400000",
+   "p1 cbr 3925000",
+   "p2 cc",
+   "d db 8c",
+   "d db As"
+  ],
+  "pot": 9050000,
+  "error": null
+ },
+ {
+  "time": "3:51:48",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   30025000,
+   9250000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 9d3d",
+   "d dh p2 Qc9h",
+   "p2 cc",
+   "p1 cc",
+   "d db 6h5sAd",
+   "p1 cc",
+   "p2 cbr 400000",
+   "p1 f"
+  ],
+  "pot": 1600000,
+  "error": null
+ },
+ {
+  "time": "3:54:30",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   10050000,
+   28325000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 KcJc",
+   "d dh p2 9h7h",
+   "p2 cbr 975000",
+   "p1 cbr 9650000",
+   "p2 f"
+  ],
+  "pot": 11025000,
+  "error": null
+ },
+ {
+  "time": "3:56:00",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   27350000,
+   11025000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 7d3d",
+   "d dh p2 5h3h",
+   "p2 cc",
+   "p1 cc",
+   "d db Ts5sKd",
+   "p1 cc",
+   "p2 cbr 550000",
+   "p1 f"
+  ],
+  "pot": 1750000,
+  "error": null
+ },
+ {
+  "time": "3:57:12",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   11825000,
+   26550000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 6d5h",
+   "d dh p2 8s6c",
+   "p2 cc",
+   "p1 cc",
+   "d db 7sTd2d",
+   "p1 cc",
+   "p2 cc",
+   "d db 7h",
+   "p1 cc",
+   "p2 cbr 450000",
+   "p1 f"
+  ],
+  "pot": 1650000,
+  "error": null
+ },
+ {
+  "time": "3:59:00",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   27350000,
+   11025000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Js9s",
+   "d dh p2 Ks2s",
+   "p2 cc",
+   "p1 cc",
+   "d db Jc7cAd",
+   "p1 cc",
+   "p2 cbr 400000",
+   "p1 cc",
+   "d db 6s",
+   "p1 cc",
+   "p2 cc",
+   "d db Td",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "4:01:48",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   10225000,
+   28150000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 7d3c",
+   "d dh p2 Js5d",
+   "p2 cc",
+   "p1 cbr 1600000",
+   "p2 f"
+  ],
+  "pot": 2400000,
+  "error": null
+ },
+ {
+  "time": "4:03:36",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   27750000,
+   10625000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 QcTd",
+   "d dh p2 Qd4d",
+   "p2 cc",
+   "p1 cc",
+   "d db 2dKc4h",
+   "p1 cc",
+   "p2 cbr 400000",
+   "p1 f"
+  ],
+  "pot": 1600000,
+  "error": null
+ },
+ {
+  "time": "4:04:36",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   11425000,
+   26950000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Tc8h",
+   "d dh p2 7c3c",
+   "p2 cc",
+   "p1 cc",
+   "d db 4h5d7s",
+   "p1 cc",
+   "p2 cbr 400000",
+   "p1 cc",
+   "d db 6c",
+   "p1 cc",
+   "p2 cc",
+   "d db Jh",
+   "p1 cbr 750000",
+   "p2 cc"
+  ],
+  "pot": 3500000,
+  "error": null
+ },
+ {
+  "time": "4:07:18",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   25400000,
+   12975000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Qd6h",
+   "d dh p2 KsQs",
+   "p2 cbr 900000",
+   "p1 cc",
+   "d db 5dThAd",
+   "p1 cc",
+   "p2 cbr 800000",
+   "p1 f"
+  ],
+  "pot": 3000000,
+  "error": null
+ },
+ {
+  "time": "4:09:12",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   14275000,
+   24100000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Kh9c",
+   "d dh p2 QhTc",
+   "p2 cbr 1000000",
+   "p1 cc",
+   "d db Kc4hAd",
+   "p1 cc",
+   "p2 cbr 400000",
+   "p1 cc",
+   "d db Ks",
+   "p1 cc",
+   "p2 cc",
+   "d db 4s",
+   "p1 cbr 2400000",
+   "p2 f"
+  ],
+  "pot": 5600000,
+  "error": null
+ },
+ {
+  "time": "4:12:12",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   22700000,
+   15675000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 7c5h",
+   "d dh p2 As2c",
+   "p2 cc",
+   "p1 cc",
+   "d db Kh7s3d",
+   "p1 cc",
+   "p2 cc",
+   "d db Ac",
+   "p1 cc",
+   "p2 cbr 800000",
+   "p1 cc",
+   "d db Qh",
+   "p1 cc",
+   "p2 cbr 2200000",
+   "p1 cc"
+  ],
+  "pot": 7200000,
+  "error": null
+ },
+ {
+  "time": "4:17:18",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   19475000,
+   18900000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Kc3c",
+   "d dh p2 Ac5h",
+   "p2 cc",
+   "p1 cc",
+   "d db 4dTdQh",
+   "p1 cc",
+   "p2 cbr 400000",
+   "p1 f"
+  ],
+  "pot": 1600000,
+  "error": null
+ },
+ {
+  "time": "4:19:12",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   19700000,
+   18675000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Ks3c",
+   "d dh p2 Ts9s",
+   "p2 cc",
+   "p1 cc",
+   "d db 4c9cJh",
+   "p1 cc",
+   "p2 cc",
+   "d db 2d",
+   "p1 cbr 400000",
+   "p2 cc",
+   "d db 8d",
+   "p1 cc",
+   "p2 cbr 1600000",
+   "p1 f"
+  ],
+  "pot": 3600000,
+  "error": null
+ },
+ {
+  "time": "4:22:42",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   19875000,
+   18500000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 6c5h",
+   "d dh p2 Js2h",
+   "p2 cc",
+   "p1 cc",
+   "d db JdAdJh",
+   "p1 cc",
+   "p2 cbr 500000",
+   "p1 f"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "4:24:28",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   19500000,
+   18875000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ad4s",
+   "d dh p2 5s3s",
+   "p2 cc",
+   "p1 cc",
+   "d db Qh9hAs",
+   "p1 cc",
+   "p2 cbr 600000",
+   "p1 cbr 3000000",
+   "p2 f"
+  ],
+  "pot": 5100000,
+  "error": null
+ },
+ {
+  "time": "4:26:42",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   17775000,
+   20600000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 6s3d",
+   "d dh p2 9c5d",
+   "p2 cc",
+   "p1 cbr 2200000",
+   "p2 f"
+  ],
+  "pot": 3200000,
+  "error": null
+ },
+ {
+  "time": "4:28:00",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   20100000,
+   18275000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Th9s",
+   "d dh p2 9d3h",
+   "p2 cc",
+   "p1 cc",
+   "d db 4dAh7c",
+   "p1 cc",
+   "p2 cbr 500000",
+   "p1 f"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "4:29:36",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   19275000,
+   19100000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Td2h",
+   "d dh p2 9d6s",
+   "p2 cc",
+   "p1 cc",
+   "d db 9h3dJc",
+   "p1 cc",
+   "p2 cbr 500000",
+   "p1 f"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "4:31:18",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   20100000,
+   18275000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Kc5d",
+   "d dh p2 6s2c",
+   "p2 cc",
+   "p1 cc",
+   "d db Qd3hQc",
+   "p1 cc",
+   "p2 cbr 500000",
+   "p1 cc",
+   "d db 4s",
+   "p1 cc",
+   "p2 cc",
+   "d db 7h",
+   "p1 cbr 500000",
+   "p2 f"
+  ],
+  "pot": 3000000,
+  "error": null
+ },
+ {
+  "time": "4:33:48",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   17275000,
+   21100000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Qd2s",
+   "d dh p2 KcTh",
+   "p2 cbr 1750000",
+   "p1 f"
+  ],
+  "pot": 2750000,
+  "error": null
+ },
+ {
+  "time": "4:35:06",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   22100000,
+   16275000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 6d2s",
+   "d dh p2 Ac7c",
+   "p2 cbr 1200000",
+   "p1 f"
+  ],
+  "pot": 2200000,
+  "error": null
+ },
+ {
+  "time": "4:36:06",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   17275000,
+   21100000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 ThTd",
+   "d dh p2 Kh5c",
+   "p2 cc",
+   "p1 cbr 2300000",
+   "p2 f"
+  ],
+  "pot": 3300000,
+  "error": null
+ },
+ {
+  "time": "4:37:54",
+  "variant": "NT",
+  "players": [
+   "NATIVIDAD",
+   "SEPIOL"
+  ],
+  "starting_stacks": [
+   20600000,
+   17775000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 9h8d",
+   "d dh p2 7s6d",
+   "p2 cc",
+   "p1 cc",
+   "d db Td8h4d",
+   "p1 cc",
+   "p2 cbr 700000",
+   "p1 cc",
+   "d db Qh",
+   "p1 cc",
+   "p2 cbr 2100000",
+   "p1 cc",
+   "d db Kc",
+   "p1 cc",
+   "p2 cbr 5200000",
+   "p1 f"
+  ],
+  "pot": 12300000,
+  "error": null
+ },
+ {
+  "time": "4:44:06",
+  "variant": "NT",
+  "players": [
+   "SEPIOL",
+   "NATIVIDAD"
+  ],
+  "starting_stacks": [
+   21575000,
+   16800000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 QsTs",
+   "d dh p2 Ah9h",
+   "p2 cc",
+   "p1 cc",
+   "d db 7h8sQc",
+   "p1 cc",
+   "p2 cbr 750000",
+   "p1 cbr 2300000",
+   "p2 cbr 3900000",
+   "p1 cbr 5400000",
+   "p2 cbr 16300000",
+   "p1 cc",
+   "d db Js",
+   "d db 7s"
+  ],
+  "pot": 34100000,
+  "error": "ValueError('Unable to repair the hand history')"
+ }
+]

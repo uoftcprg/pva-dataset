@@ -1,0 +1,170 @@
+[1]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [3000, 3000, 3000, 3000, 3000, 3000]
+bring_in = 3000
+small_bet = 12000
+big_bet = 24000
+starting_stacks = [60000, 262000, 61000, 1219000, 1221000, 30000]
+actions = ['d dh p1 ??????', 'd dh p2 ??????', 'd dh p3 7s5s3c', 'd dh p4 ??????', 'd dh p5 Ks6h7h', 'd dh p6 ??????', 'p3 pb', 'p4 f', 'p5 cbr 12000', 'p6 f', 'p1 f', 'p2 f', 'p3 f']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #20 $1.5K Seven Card Stud'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 1
+players = ['THIPTINNAKON', 'VORNICU', 'PORTER', 'ZINNO', 'ELEZRA', 'SINGER']
+finishing_stacks = [57000, 259000, 55000, 1216000, 1239000, 27000]
+_time = '0:01:54'
+
+[2]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [3000, 3000, 3000, 3000, 3000]
+bring_in = 3000
+small_bet = 12000
+big_bet = 24000
+starting_stacks = [39000, 181000, 43000, 1252000, 1338000]
+actions = ['d dh p1 ??????', 'd dh p2 ??????', 'd dh p3 5h5dJh', 'd dh p4 ??????', 'd dh p5 Ad8d3d', 'p5 pb', 'p1 f', 'p2 f', 'p3 cbr 12000', 'p4 f', 'p5 cc', 'd dh p3 Qd', 'd dh p5 9h', 'p3 cbr 12000', 'p5 cc', 'd dh p3 2h', 'd dh p5 4d', 'p3 cbr 16000', 'p5 cc', 'p3 sm 5h5dJhQd2h', 'p5 sm Ad8d3d9h4d', 'd dh p3 7s', 'd dh p5 6d', 'd dh p3 6c', 'd dh p5 9s', 'p3 sm 5h5dJhQd2h7s6c', 'p5 sm Ad8d3d9h4d6d9s']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #20 $1.5K Seven Card Stud'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 2
+players = ['THIPTINNAKON', 'VORNICU', 'PORTER', 'ZINNO', 'ELEZRA']
+finishing_stacks = [36000, 178000, 0, 1249000, 1390000]
+_time = '0:06:02'
+
+[3]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000]
+bring_in = 5000
+small_bet = 20000
+big_bet = 40000
+starting_stacks = [69000, 852000, 1932000]
+actions = ['d dh p1 Ad5s8d', 'd dh p2 4h3s5h', 'd dh p3 KcThKh', 'p2 pb', 'p3 cbr 20000', 'p1 cbr 40000', 'p2 f', 'p3 cbr 60000', 'p1 cbr 64000', 'p3 cc', 'p1 sm Ad5s8d', 'p3 sm KcThKh', 'd dh p1 7h', 'd dh p3 7d', 'd dh p1 Td', 'd dh p3 8h', 'd dh p1 9d', 'd dh p3 Ah', 'd dh p1 8s', 'd dh p3 6d', 'p1 sm Ad5s8d7hTd9d8s', 'p3 sm KcThKh7d8hAh6d']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #20 $1.5K Seven Card Stud'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 3
+players = ['VORNICU', 'ZINNO', 'ELEZRA']
+finishing_stacks = [0, 842000, 2011000]
+_time = '0:13:34'
+
+[4]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000]
+bring_in = 5000
+small_bet = 20000
+big_bet = 40000
+starting_stacks = [917000, 1936000]
+actions = ['d dh p1 6c5h4h', 'd dh p2 9c5dTh', 'p1 pb', 'p2 cbr 20000', 'p1 cc', 'd dh p1 8s', 'd dh p2 Qd', 'p2 cbr 20000', 'p1 cc', 'd dh p1 7h', 'd dh p2 9d', 'p2 cbr 40000', 'p1 cc', 'd dh p1 6h', 'd dh p2 Tc', 'p2 cc', 'p1 cbr 40000', 'p2 cc', 'd dh p1 Js', 'd dh p2 As', 'p2 cc', 'p1 cbr 40000', 'p2 cc', 'p1 sm 6c5h4h8s7h6hJs', 'p2 sm']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #20 $1.5K Seven Card Stud'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 4
+players = ['ZINNO', 'ELEZRA']
+finishing_stacks = [1082000, 1771000]
+_time = '0:17:02'
+
+[5]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [1064000, 1789000]
+actions = ['d dh p1 Ad7d8d', 'd dh p2 Js7hKs', 'p1 pb', 'p2 cbr 25000', 'p1 cc', 'd dh p1 8h', 'd dh p2 As', 'p1 cbr 25000', 'p2 cc', 'd dh p1 6d', 'd dh p2 Ac', 'p2 cbr 50000', 'p1 cc', 'd dh p1 5c', 'd dh p2 Jc', 'p2 cbr 50000', 'p1 cbr 100000', 'p2 cc', 'd dh p1 Jd', 'd dh p2 7s', 'p2 cbr 50000', 'p1 cc', 'p2 sm Js7hKsAsAcJc7s', 'p1 sm Ad7d8d8h6d5cJd']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #20 $1.5K Seven Card Stud'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 5
+players = ['ZINNO', 'ELEZRA']
+finishing_stacks = [1319000, 1534000]
+_time = '0:20:38'
+
+[6]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [1473000, 1380000]
+actions = ['d dh p1 Ad3dQd', 'd dh p2 QhJh7s', 'p2 pb', 'p1 cbr 30000', 'p2 cbr 60000', 'p1 cbr 90000', 'p2 cc', 'd dh p1 9d', 'd dh p2 Qs', 'p1 cbr 30000', 'p2 cbr 60000', 'p1 cc', 'd dh p1 2s', 'd dh p2 6c', 'p1 cc', 'p2 cbr 60000', 'p1 cc', 'd dh p1 8d', 'd dh p2 3s', 'p1 cc', 'p2 cc', 'd dh p1 Tc', 'd dh p2 Ac', 'p1 cbr 60000', 'p2 f']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #20 $1.5K Seven Card Stud'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 6
+players = ['ZINNO', 'ELEZRA']
+finishing_stacks = [1690000, 1163000]
+_time = '0:24:08'
+
+[7]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [1375000, 1478000]
+actions = ['d dh p1 QdTd9s', 'd dh p2 QhTsJc', 'p1 pb', 'p2 cbr 40000', 'p1 cc', 'd dh p1 Ah', 'd dh p2 4s', 'p1 cbr 40000', 'p2 cc', 'd dh p1 8h', 'd dh p2 8c', 'p1 cbr 80000', 'p2 cc', 'd dh p1 9h', 'd dh p2 Qs', 'p1 cbr 80000', 'p2 cc', 'd dh p1 6h', 'd dh p2 3h', 'p1 cbr 80000', 'p2 cc', 'p1 sm QdTd9sAh8h9h6h', 'p2 sm QhTsJc4s8cQs3h']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #20 $1.5K Seven Card Stud'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 7
+players = ['ZINNO', 'ELEZRA']
+finishing_stacks = [1045000, 1808000]
+_time = '0:30:06'
+
+[8]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [1045000, 1808000]
+actions = ['d dh p1 8h3hKh', 'd dh p2 Js9hTs', 'p2 pb', 'p1 cbr 40000', 'p2 cc', 'd dh p1 8d', 'd dh p2 8c', 'p1 cbr 40000', 'p2 cbr 80000', 'p1 cc', 'd dh p1 3s', 'd dh p2 7h', 'p1 cc', 'p2 cbr 80000', 'p1 cc', 'd dh p1 Kc', 'd dh p2 7c', 'p1 cbr 80000', 'p2 cbr 160000', 'p1 cc', 'd dh p1 6d', 'd dh p2 Tc', 'p1 cc', 'p2 cbr 80000', 'p1 f']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #20 $1.5K Seven Card Stud'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 8
+players = ['ZINNO', 'ELEZRA']
+finishing_stacks = [675000, 2178000]
+_time = '0:31:56'
+
+[9]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [430000, 2425000]
+actions = ['d dh p1 Qh6dJs', 'd dh p2 As8s2d', 'p2 pb', 'p1 cbr 50000', 'p2 cc', 'd dh p1 Ts', 'd dh p2 Jh', 'p1 cbr 50000', 'p2 cc', 'd dh p1 4c', 'd dh p2 Ac', 'p2 cbr 100000', 'p1 f']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #20 $1.5K Seven Card Stud'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 9
+players = ['ZINNO', 'ELEZRA']
+finishing_stacks = [320000, 2535000]
+_time = '0:38:46'

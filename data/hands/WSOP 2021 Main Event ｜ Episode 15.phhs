@@ -1,0 +1,197 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0]
+blinds_or_straddles = [800000, 1600000, 0]
+min_bet = 1600000
+starting_stacks = [54200000, 264600000, 80500000]
+actions = ['d dh p1 6h4d', 'd dh p2 Ac3c', 'd dh p3 9h8h', 'p3 cbr 4000000', 'p1 f', 'p2 cc', 'd db 4sThAs', 'p2 cc', 'p3 cbr 3200000', 'p2 cc', 'd db 3h', 'p2 cc', 'p3 cbr 8000000', 'p2 cc', 'd db 9s', 'p2 cc', 'p3 cc', 'p2 sm Ac3c', 'p3 sm']
+event = 'WSOP 2021 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 1
+players = ['HOLMES', 'ALDEMIR', 'OLIVER']
+finishing_stacks = [53400000, 280600000, 65300000]
+_time = '0:02:06'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0]
+blinds_or_straddles = [800000, 1600000, 0]
+min_bet = 1600000
+starting_stacks = [248600000, 22500000, 128200000]
+actions = ['d dh p1 Qd7h', 'd dh p2 As5c', 'd dh p3 Kd9d', 'p3 cbr 3600000', 'p1 f', 'p2 cbr 20900000', 'p3 cc', 'p2 sm As5c', 'p3 sm Kd9d', 'd db 7s2sQs', 'd db 2h', 'd db Ks']
+event = 'WSOP 2021 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 2
+players = ['ALDEMIR', 'OLIVER', 'HOLMES']
+finishing_stacks = [247800000, 44200000, 107300000]
+_time = '0:05:38'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0]
+blinds_or_straddles = [800000, 1600000, 0]
+min_bet = 1600000
+starting_stacks = [90300000, 258400000, 50600000]
+actions = ['d dh p1 ????', 'd dh p2 Js9d', 'd dh p3 Qh8d', 'p3 cbr 4000000', 'p1 f', 'p2 cc', 'd db 7hQcQd', 'p2 cc', 'p3 cbr 3000000', 'p2 cbr 8300000', 'p3 cc', 'd db 3h', 'p2 cc', 'p3 cbr 8000000', 'p2 f']
+event = 'WSOP 2021 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 3
+players = ['HOLMES', 'ALDEMIR', 'OLIVER']
+finishing_stacks = [89500000, 244500000, 65300000]
+_time = '0:08:00'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0]
+blinds_or_straddles = [800000, 1600000, 0]
+min_bet = 1600000
+starting_stacks = [40500000, 113900000, 244900000]
+actions = ['d dh p1 5c3c', 'd dh p2 ThTd', 'd dh p3 KdTs', 'p3 cbr 3300000', 'p1 f', 'p2 cc', 'd db JcKc6h', 'p2 cc', 'p3 cbr 3000000', 'p2 cc', 'd db 9d', 'p2 cc', 'p3 cc', 'd db Jd', 'p2 cbr 4000000', 'p3 cbr 15300000', 'p2 cc', 'p3 sm KdTs', 'p2 sm']
+event = 'WSOP 2021 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 4
+players = ['OLIVER', 'HOLMES', 'ALDEMIR']
+finishing_stacks = [39700000, 90700000, 268900000]
+_time = '0:10:30'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0]
+blinds_or_straddles = [1000000, 2000000, 0]
+min_bet = 2000000
+starting_stacks = [35700000, 101700000, 261900000]
+actions = ['d dh p1 Ac8d', 'd dh p2 QsJs', 'd dh p3 ????', 'p3 f', 'p1 cbr 35700000', 'p2 cc', 'p1 sm Ac8d', 'p2 sm QsJs', 'd db 5s8h7h', 'd db Jc', 'd db 9h']
+event = 'WSOP 2021 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 5
+players = ['OLIVER', 'HOLMES', 'ALDEMIR']
+finishing_stacks = [0, 137400000, 261900000]
+_time = '0:14:14'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000]
+blinds_or_straddles = [1000000, 2000000]
+min_bet = 2000000
+starting_stacks = [156900000, 242400000]
+actions = ['d dh p1 5d2c', 'd dh p2 7h3h', 'p2 cbr 4600000', 'p1 cbr 9000000', 'p2 cc', 'd db Td3c6d', 'p1 cbr 5000000', 'p2 cc', 'd db 2h', 'p1 cbr 13000000', 'p2 cc', 'd db Ad', 'p1 cbr 40000000', 'p2 f']
+event = 'WSOP 2021 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 6
+players = ['HOLMES', 'ALDEMIR']
+finishing_stacks = [183900000, 215400000]
+_time = '0:18:44'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000]
+blinds_or_straddles = [1000000, 2000000]
+min_bet = 2000000
+starting_stacks = [189900000, 209400000]
+actions = ['d dh p1 7h7c', 'd dh p2 9h8h', 'p2 cbr 4600000', 'p1 cc', 'd db Kd7sQh', 'p1 cc', 'p2 cbr 3400000', 'p1 cc', 'd db Ks', 'p1 cc', 'p2 cc', 'd db 9s', 'p1 cbr 9000000', 'p2 cc', 'p1 sm 7h7c', 'p2 sm']
+event = 'WSOP 2021 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 7
+players = ['HOLMES', 'ALDEMIR']
+finishing_stacks = [206900000, 192400000]
+_time = '0:22:42'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000]
+blinds_or_straddles = [1000000, 2000000]
+min_bet = 2000000
+starting_stacks = [205100000, 194200000]
+actions = ['d dh p1 AhQh', 'd dh p2 AsKs', 'p2 cbr 4600000', 'p1 cc', 'd db JhThJs', 'p1 cc', 'p2 cbr 3000000', 'p1 cc', 'd db Qc', 'p1 cc', 'p2 cbr 12400000', 'p1 cc', 'd db 7s', 'p1 cc', 'p2 cbr 36000000', 'p1 f']
+event = 'WSOP 2021 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 8
+players = ['HOLMES', 'ALDEMIR']
+finishing_stacks = [183100000, 216200000]
+_time = '0:25:34'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000]
+blinds_or_straddles = [1000000, 2000000]
+min_bet = 2000000
+starting_stacks = [239600000, 159700000]
+actions = ['d dh p1 AcKs', 'd dh p2 Ah8h', 'p2 cbr 4000000', 'p1 cbr 17000000', 'p2 cc', 'd db 7dThAs', 'p1 cbr 10000000', 'p2 cbr 28000000', 'p1 cc', 'd db 6s', 'p1 cc', 'p2 cc', 'd db 8s', 'p1 cbr 9000000', 'p2 cbr 24000000', 'p1 cc', 'p2 sm Ah8h', 'p1 sm']
+event = 'WSOP 2021 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 9
+players = ['ALDEMIR', 'HOLMES']
+finishing_stacks = [168600000, 230700000]
+_time = '0:28:32'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000]
+blinds_or_straddles = [1200000, 2400000]
+min_bet = 2400000
+starting_stacks = [163600000, 235700000]
+actions = ['d dh p1 8c6h', 'd dh p2 Ks6d', 'p2 cbr 4800000', 'p1 cc', 'd db 8d5s7h', 'p1 cc', 'p2 cbr 5400000', 'p1 cc', 'd db 3d', 'p1 cc', 'p2 cc', 'd db 3s', 'p1 cbr 7800000', 'p2 cbr 38000000', 'p1 cc', 'p2 sm Ks6d', 'p1 sm 8c6h']
+event = 'WSOP 2021 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 10
+players = ['ALDEMIR', 'HOLMES']
+finishing_stacks = [211800000, 187500000]
+_time = '0:32:42'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000]
+blinds_or_straddles = [1200000, 2400000]
+min_bet = 2400000
+starting_stacks = [205100000, 194200000]
+actions = ['d dh p1 Td7d', 'd dh p2 KcQs', 'p2 cbr 6000000', 'p1 cc', 'd db Th2h7s', 'p1 cc', 'p2 cbr 6000000', 'p1 cbr 19000000', 'p2 cc', 'd db Ks', 'p1 cbr 36500000', 'p2 cc', 'd db 9c', 'p1 cc', 'p2 cbr 132700000', 'p1 cc', 'p2 sm KcQs', 'p1 sm Td7d']
+event = 'WSOP 2021 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 11
+players = ['ALDEMIR', 'HOLMES']
+finishing_stacks = [399300000, 0]
+_time = '0:36:26'

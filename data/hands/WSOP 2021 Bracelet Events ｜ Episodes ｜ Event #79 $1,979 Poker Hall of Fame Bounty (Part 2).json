@@ -1,0 +1,656 @@
+[
+ {
+  "time": "0:01:24",
+  "variant": "NT",
+  "players": [
+   "UNDERWOOD",
+   "RIVERA",
+   "SCHEMION",
+   "TORRE"
+  ],
+  "starting_stacks": [
+   2120000,
+   3180000,
+   6960000,
+   1825000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Jh4h",
+   "d dh p2 AcTc",
+   "d dh p3 Jd6s",
+   "d dh p4 Jc8h",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 325000",
+   "p2 cbr 2120000",
+   "p1 f"
+  ],
+  "pot": 2545000,
+  "error": null
+ },
+ {
+  "time": "0:03:00",
+  "variant": "NT",
+  "players": [
+   "RIVERA",
+   "SCHEMION",
+   "TORRE",
+   "UNDERWOOD"
+  ],
+  "starting_stacks": [
+   3505000,
+   6960000,
+   1825000,
+   1795000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 7d5d",
+   "d dh p2 9c5h",
+   "d dh p3 Td4h",
+   "d dh p4 4d3d",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db Ks2dKc",
+   "p1 cc",
+   "p2 cc",
+   "d db 7s",
+   "p1 cc",
+   "p2 cbr 225000",
+   "p1 cc",
+   "d db 6h",
+   "p1 cc",
+   "p2 cbr 500000",
+   "p1 f"
+  ],
+  "pot": 1250000,
+  "error": null
+ },
+ {
+  "time": "0:07:28",
+  "variant": "NT",
+  "players": [
+   "TORRE",
+   "UNDERWOOD",
+   "RIVERA",
+   "SCHEMION"
+  ],
+  "starting_stacks": [
+   1625000,
+   1795000,
+   2980000,
+   7685000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 9h5h",
+   "d dh p2 6h2d",
+   "d dh p3 Th7d",
+   "d dh p4 JsJc",
+   "p3 f",
+   "p4 cbr 200000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 450000,
+  "error": null
+ },
+ {
+  "time": "0:09:04",
+  "variant": "NT",
+  "players": [
+   "UNDERWOOD",
+   "RIVERA",
+   "SCHEMION",
+   "TORRE"
+  ],
+  "starting_stacks": [
+   1595000,
+   2980000,
+   7935000,
+   1575000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Ad3d",
+   "d dh p2 KhJs",
+   "d dh p3 6s3c",
+   "d dh p4 5c4c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 1595000",
+   "p2 cc",
+   "d db 9s6h8s",
+   "d db 6c",
+   "d db 3s"
+  ],
+  "pot": 3290000,
+  "error": null
+ },
+ {
+  "time": "0:13:08",
+  "variant": "NT",
+  "players": [
+   "SCHEMION",
+   "TORRE",
+   "UNDERWOOD",
+   "RIVERA"
+  ],
+  "starting_stacks": [
+   7695000,
+   1575000,
+   3290000,
+   1525000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Ks8h",
+   "d dh p2 8d7s",
+   "d dh p3 2s2h",
+   "d dh p4 Jc4c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 1455000",
+   "p2 f"
+  ],
+  "pot": 1695000,
+  "error": null
+ },
+ {
+  "time": "0:13:54",
+  "variant": "NT",
+  "players": [
+   "TORRE",
+   "UNDERWOOD",
+   "RIVERA",
+   "SCHEMION"
+  ],
+  "starting_stacks": [
+   1335000,
+   3290000,
+   1525000,
+   7935000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Qd4c",
+   "d dh p2 9s6h",
+   "d dh p4 9c8s",
+   "p3 f",
+   "p4 cbr 240000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 540000,
+  "error": null
+ },
+ {
+  "time": "0:15:18",
+  "variant": "NT",
+  "players": [
+   "UNDERWOOD",
+   "RIVERA",
+   "SCHEMION",
+   "TORRE"
+  ],
+  "starting_stacks": [
+   3050000,
+   1525000,
+   8235000,
+   1275000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 6s2s",
+   "d dh p2 Ah4s",
+   "d dh p3 8c5h",
+   "d dh p4 As3h",
+   "p3 f",
+   "p4 cbr 240000",
+   "p1 f",
+   "p2 cbr 1275000",
+   "p4 f"
+  ],
+  "pot": 1695000,
+  "error": null
+ },
+ {
+  "time": "0:18:30",
+  "variant": "NT",
+  "players": [
+   "RIVERA",
+   "SCHEMION",
+   "TORRE",
+   "UNDERWOOD"
+  ],
+  "starting_stacks": [
+   1825000,
+   8235000,
+   1035000,
+   2990000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 6s3c",
+   "d dh p2 Kh5s",
+   "d dh p3 9d6h",
+   "d dh p4 QcJc",
+   "p3 f",
+   "p4 cbr 275000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 575000,
+  "error": null
+ },
+ {
+  "time": "0:20:00",
+  "variant": "NT",
+  "players": [
+   "SCHEMION",
+   "TORRE",
+   "UNDERWOOD",
+   "RIVERA"
+  ],
+  "starting_stacks": [
+   7995000,
+   1035000,
+   3290000,
+   1765000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Kd6s",
+   "d dh p2 Th6c",
+   "d dh p3 As9d",
+   "d dh p4 7h4h",
+   "p3 cbr 290000",
+   "p4 f",
+   "p1 cbr 910000",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 1440000,
+  "error": null
+ },
+ {
+  "time": "0:22:44",
+  "variant": "NT",
+  "players": [
+   "TORRE",
+   "UNDERWOOD",
+   "RIVERA",
+   "SCHEMION"
+  ],
+  "starting_stacks": [
+   795000,
+   3000000,
+   1765000,
+   8525000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Kd5d",
+   "d dh p2 6h6c",
+   "d dh p4 Kc4s",
+   "p3 f",
+   "p4 cbr 240000",
+   "p1 f",
+   "p2 cc",
+   "d db 4d9s9d",
+   "p2 cc",
+   "p4 cbr 150000",
+   "p2 cbr 500000",
+   "p4 cc",
+   "d db 5s",
+   "p2 cc",
+   "p4 cbr 365000",
+   "p2 cc",
+   "d db Ks",
+   "p2 cc",
+   "p4 cc"
+  ],
+  "pot": 2390000,
+  "error": null
+ },
+ {
+  "time": "0:26:54",
+  "variant": "NT",
+  "players": [
+   "UNDERWOOD",
+   "RIVERA",
+   "SCHEMION",
+   "TORRE"
+  ],
+  "starting_stacks": [
+   1775000,
+   1765000,
+   9810000,
+   735000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 7d6h",
+   "d dh p2 9h9d",
+   "d dh p3 3c2c",
+   "d dh p4 Jc4c",
+   "p3 cbr 1645000",
+   "p4 f",
+   "p1 f",
+   "p2 cc",
+   "d db 5dQh6s",
+   "d db Qd",
+   "d db 4h"
+  ],
+  "pot": 3470000,
+  "error": null
+ },
+ {
+  "time": "0:30:48",
+  "variant": "NT",
+  "players": [
+   "SCHEMION",
+   "TORRE",
+   "UNDERWOOD"
+  ],
+  "starting_stacks": [
+   11635000,
+   735000,
+   1715000
+  ],
+  "antes": [
+   120000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   120000,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Qs6c",
+   "d dh p2 Tc4h",
+   "d dh p3 9d7h",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 240000,
+  "error": null
+ },
+ {
+  "time": "0:31:52",
+  "variant": "NT",
+  "players": [
+   "SCHEMION",
+   "TORRE",
+   "UNDERWOOD"
+  ],
+  "starting_stacks": [
+   11635000,
+   735000,
+   1715000
+  ],
+  "antes": [
+   0,
+   120000,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Td8d",
+   "d dh p2 Jh6h",
+   "d dh p3 Kh3c",
+   "p3 f",
+   "p1 cbr 615000",
+   "p2 cc",
+   "d db 2d6sJd",
+   "d db Ts",
+   "d db Tc"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "0:35:00",
+  "variant": "NT",
+  "players": [
+   "UNDERWOOD",
+   "SCHEMION"
+  ],
+  "starting_stacks": [
+   1715000,
+   12370000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 9c8h",
+   "d dh p2 9d3c",
+   "p2 cc",
+   "p1 cc",
+   "d db Qd8dKd",
+   "p1 cc",
+   "p2 cbr 120000",
+   "p1 cc",
+   "d db Qc",
+   "p1 cc",
+   "p2 cc",
+   "d db 8s",
+   "p1 cbr 120000",
+   "p2 f"
+  ],
+  "pot": 720000,
+  "error": null
+ },
+ {
+  "time": "0:39:48",
+  "variant": "NT",
+  "players": [
+   "SCHEMION",
+   "UNDERWOOD"
+  ],
+  "starting_stacks": [
+   12130000,
+   1955000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 KcQc",
+   "d dh p2 Td5d",
+   "p2 cbr 240000",
+   "p1 cbr 620000",
+   "p2 f"
+  ],
+  "pot": 980000,
+  "error": null
+ },
+ {
+  "time": "0:41:18",
+  "variant": "NT",
+  "players": [
+   "UNDERWOOD",
+   "SCHEMION"
+  ],
+  "starting_stacks": [
+   1715000,
+   12370000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 KhJd",
+   "d dh p2 Ad5s",
+   "p2 cbr 1595000",
+   "p1 cc",
+   "d db AsAcTc",
+   "d db 7c",
+   "d db 4h"
+  ],
+  "pot": 3310000,
+  "error": null
+ }
+]

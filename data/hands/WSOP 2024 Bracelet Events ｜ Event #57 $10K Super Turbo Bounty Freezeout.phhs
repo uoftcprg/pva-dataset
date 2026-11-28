@@ -1,0 +1,1187 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [4085000, 5360000, 1605000, 4500000, 2670000, 2100000, 1250000, 3180000, 4225000]
+actions = ['d dh p1 9s2d', 'd dh p2 Qd5c', 'd dh p3 9d4d', 'd dh p4 Jd8d', 'd dh p5 Jc8h', 'd dh p6 Ks7h', 'd dh p7 5h3c', 'd dh p8 Th5s', 'd dh p9 Ad2c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 1
+players = ['SAOUT', 'BOIKA', 'JOHNSON', 'WEIS', 'FUNARO', 'NAKANISHI', 'GEILICH', 'ROCCO', 'BUELL']
+finishing_stacks = [4005000, 5440000, 1605000, 4500000, 2670000, 2100000, 1250000, 3180000, 4225000]
+_time = '0:00:30'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [5440000, 1605000, 4500000, 2670000, 2100000, 1250000, 3180000, 4225000, 4005000]
+actions = ['d dh p1 5d2c', 'd dh p2 Td2s', 'd dh p3 3h2h', 'd dh p4 Jc9d', 'd dh p5 7c5c', 'd dh p6 Qc4h', 'd dh p7 8d6c', 'd dh p8 Kc7s', 'd dh p9 Ah2d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 cbr 320000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 2
+players = ['BOIKA', 'JOHNSON', 'WEIS', 'FUNARO', 'NAKANISHI', 'GEILICH', 'ROCCO', 'BUELL', 'SAOUT']
+finishing_stacks = [5760000, 1285000, 4500000, 2670000, 2100000, 1250000, 3180000, 4225000, 4005000]
+_time = '0:02:00'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [1285000, 4500000, 2670000, 2100000, 1250000, 3180000, 4225000, 4005000, 5760000]
+actions = ['d dh p1 3s2s', 'd dh p2 Kc8s', 'd dh p3 AcTs', 'd dh p4 Kh8c', 'd dh p5 9h6h', 'd dh p6 5h4h', 'd dh p7 Tc6c', 'd dh p8 Qc2d', 'd dh p9 8d3h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 cc', 'p2 cbr 1285000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 3
+players = ['JOHNSON', 'WEIS', 'FUNARO', 'NAKANISHI', 'GEILICH', 'ROCCO', 'BUELL', 'SAOUT', 'BOIKA']
+finishing_stacks = [1125000, 4660000, 2670000, 2100000, 1250000, 3180000, 4225000, 4005000, 5760000]
+_time = '0:04:00'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [4660000, 2670000, 2100000, 1250000, 3180000, 4225000, 4005000, 5760000, 1125000]
+actions = ['d dh p1 KsKd', 'd dh p2 9h5s', 'd dh p3 Ah3h', 'd dh p4 9d3c', 'd dh p5 Js2s', 'd dh p6 Qs4c', 'd dh p7 Jh9s', 'd dh p8 Tc7s', 'd dh p9 8s4d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 cbr 400000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 4
+players = ['WEIS', 'FUNARO', 'NAKANISHI', 'GEILICH', 'ROCCO', 'BUELL', 'SAOUT', 'BOIKA', 'JOHNSON']
+finishing_stacks = [4980000, 2350000, 2100000, 1250000, 3180000, 4225000, 4005000, 5760000, 1125000]
+_time = '0:05:24'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [2350000, 2100000, 1250000, 3180000, 4225000, 4005000, 5760000, 1125000, 4980000]
+actions = ['d dh p1 7c3d', 'd dh p2 Tc9h', 'd dh p3 Ad4h', 'd dh p4 As3s', 'd dh p5 8d3c', 'd dh p6 Kc4s', 'd dh p7 ????', 'd dh p8 8s2s', 'd dh p9 KhJs', 'p3 f', 'p4 cbr 320000', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 f', 'p2 cc', 'd db 6cTh5s', 'p2 cc', 'p4 cbr 160000', 'p2 cbr 510000', 'p4 cbr 860000', 'p2 cbr 1620000', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 5
+players = ['FUNARO', 'NAKANISHI', 'GEILICH', 'ROCCO', 'BUELL', 'SAOUT', 'BOIKA', 'JOHNSON', 'WEIS']
+finishing_stacks = [2270000, 3360000, 1250000, 2000000, 4225000, 4005000, 5760000, 1125000, 4980000]
+_time = '0:07:42'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [3360000, 1250000, 2000000, 4225000, 4005000, 5760000, 1125000, 4980000, 2270000]
+actions = ['d dh p1 Qs8c', 'd dh p2 8h6c', 'd dh p3 KsKd', 'd dh p4 Td5h', 'd dh p5 Js2c', 'd dh p6 Ah4h', 'd dh p7 QhJh', 'd dh p8 6h6d', 'd dh p9 4s2s', 'p3 cbr 400000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 6
+players = ['NAKANISHI', 'GEILICH', 'ROCCO', 'BUELL', 'SAOUT', 'BOIKA', 'JOHNSON', 'WEIS', 'FUNARO']
+finishing_stacks = [3260000, 850000, 2500000, 4225000, 4005000, 5760000, 1125000, 4980000, 2270000]
+_time = '0:15:24'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [850000, 2500000, 4225000, 4005000, 5760000, 1125000, 4980000, 2270000, 3260000]
+actions = ['d dh p1 8h2s', 'd dh p2 5c3h', 'd dh p3 Qd7d', 'd dh p4 8d2c', 'd dh p5 KcJh', 'd dh p6 Qc6s', 'd dh p7 5h2h', 'd dh p8 Ks9h', 'd dh p9 Ah3c', 'p3 f', 'p4 f', 'p5 cbr 400000', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 7
+players = ['GEILICH', 'ROCCO', 'BUELL', 'SAOUT', 'BOIKA', 'JOHNSON', 'WEIS', 'FUNARO', 'NAKANISHI']
+finishing_stacks = [750000, 2100000, 4225000, 4005000, 6260000, 1125000, 4980000, 2270000, 3260000]
+_time = '0:16:54'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [2100000, 4225000, 4005000, 6260000, 1125000, 4980000, 2270000, 3260000, 750000]
+actions = ['d dh p1 9d6h', 'd dh p2 Tc3s', 'd dh p3 9c5s', 'd dh p4 8s4s', 'd dh p5 Qs5c', 'd dh p6 6s5h', 'd dh p7 Td8d', 'd dh p8 Kd2d', 'd dh p9 Qc9s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 cbr 650000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 8
+players = ['ROCCO', 'BUELL', 'SAOUT', 'BOIKA', 'JOHNSON', 'WEIS', 'FUNARO', 'NAKANISHI', 'GEILICH']
+finishing_stacks = [2000000, 3825000, 4005000, 6260000, 1125000, 4980000, 2270000, 3260000, 1250000]
+_time = '0:18:24'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [3825000, 4005000, 6260000, 1125000, 4980000, 2270000, 3260000, 1250000, 2000000]
+actions = ['d dh p1 Ks5c', 'd dh p2 6s2s', 'd dh p3 8s7s', 'd dh p4 6h6d', 'd dh p5 Qc5s', 'd dh p6 QsJc', 'd dh p7 4s4c', 'd dh p8 Qh8h', 'd dh p9 AdQd', 'p3 f', 'p4 cbr 1125000', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 cc', 'p1 f', 'p2 f', 'p4 sm 6h6d', 'p9 sm AdQd', 'd db 3hJhJd', 'd db As', 'd db Js']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 9
+players = ['BUELL', 'SAOUT', 'BOIKA', 'JOHNSON', 'WEIS', 'FUNARO', 'NAKANISHI', 'GEILICH', 'ROCCO']
+finishing_stacks = [3725000, 3605000, 6260000, 0, 4980000, 2270000, 3260000, 1250000, 3625000]
+_time = '0:20:30'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [7610000, 4980000, 2270000, 3260000, 3625000, 3725000, 3505000]
+actions = ['d dh p1 6c5d', 'd dh p2 QsJh', 'd dh p3 Ac7s', 'd dh p4 Kh9d', 'd dh p5 AsAd', 'd dh p6 Td8d', 'd dh p7 8s8c', 'p3 f', 'p4 f', 'p5 cbr 400000', 'p6 f', 'p7 cbr 3505000', 'p1 f', 'p2 f', 'p5 cc', 'p7 sm 8s8c', 'p5 sm AsAd', 'd db Th9h4d', 'd db 5h', 'd db 9s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 10
+players = ['BOIKA', 'WEIS', 'FUNARO', 'NAKANISHI', 'ROCCO', 'BUELL', 'SAOUT']
+finishing_stacks = [7510000, 4580000, 2270000, 3260000, 7630000, 3725000, 0]
+_time = '0:26:00'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [4580000, 2270000, 3260000, 7630000, 3725000, 70000, 7510000]
+actions = ['d dh p1 KdQd', 'd dh p2 7c4s', 'd dh p3 5h3s', 'd dh p4 9h7h', 'd dh p5 Tc6h', 'd dh p6 Qs9c', 'd dh p7 Jh6s', 'p3 f', 'p4 cbr 500000', 'p5 f', 'p6 f', 'p7 f', 'p1 cbr 4580000', 'p2 f', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 11
+players = ['WEIS', 'FUNARO', 'NAKANISHI', 'ROCCO', 'BUELL', 'SAOUT', 'BOIKA']
+finishing_stacks = [5580000, 1770000, 3260000, 7130000, 3725000, 70000, 7510000]
+_time = '0:32:00'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [1770000, 3260000, 7130000, 3725000, 70000, 7510000, 5580000]
+actions = ['d dh p1 Qd8s', 'd dh p2 7h7c', 'd dh p3 6s3d', 'd dh p4 6h5h', 'd dh p5 4s2c', 'd dh p6 Kh5c', 'd dh p7 9h4d', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 500000', 'p7 f', 'p1 f', 'p2 cbr 3010000', 'p6 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 12
+players = ['FUNARO', 'NAKANISHI', 'ROCCO', 'BUELL', 'SAOUT', 'BOIKA', 'WEIS']
+finishing_stacks = [1645000, 3885000, 7130000, 3725000, 70000, 7010000, 5580000]
+_time = '0:33:42'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [3885000, 7130000, 3725000, 70000, 7010000, 5580000, 1645000]
+actions = ['d dh p1 4d2d', 'd dh p2 Kd4c', 'd dh p3 8s7c', 'd dh p4 Td3h', 'd dh p5 6h6c', 'd dh p6 Jc7s', 'd dh p7 AhQd', 'p3 f', 'p4 f', 'p5 cbr 500000', 'p6 f', 'p7 cbr 1645000', 'p1 f', 'p2 f', 'p5 cc', 'p7 sm AhQd', 'p5 sm 6h6c', 'd db 4sAs5c', 'd db Jh', 'd db 7d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 13
+players = ['NAKANISHI', 'ROCCO', 'BUELL', 'SAOUT', 'BOIKA', 'WEIS', 'FUNARO']
+finishing_stacks = [3760000, 6630000, 3725000, 70000, 5365000, 5580000, 3915000]
+_time = '0:35:36'
+
+[14]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [4420000, 4865000, 5580000, 3915000, 3760000, 6505000]
+actions = ['d dh p1 AhJd', 'd dh p2 6s2d', 'd dh p3 8h2h', 'd dh p4 6h5c', 'd dh p5 Th3h', 'd dh p6 ????', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 500000', 'p1 cbr 4420000', 'p2 f', 'p6 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 14
+players = ['BUELL', 'BOIKA', 'WEIS', 'FUNARO', 'NAKANISHI', 'ROCCO']
+finishing_stacks = [5420000, 4365000, 5580000, 3915000, 3760000, 6005000]
+_time = '0:43:18'
+
+[15]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [4365000, 5580000, 3915000, 3760000, 6005000, 5420000]
+actions = ['d dh p1 5s2s', 'd dh p2 Ts7d', 'd dh p3 Ah2c', 'd dh p4 9s9c', 'd dh p5 6d3h', 'd dh p6 KhTc', 'p3 f', 'p4 cbr 500000', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 15
+players = ['BOIKA', 'WEIS', 'FUNARO', 'NAKANISHI', 'ROCCO', 'BUELL']
+finishing_stacks = [4240000, 5080000, 3915000, 4385000, 6005000, 5420000]
+_time = '0:45:06'
+
+[16]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [5080000, 3915000, 4385000, 6005000, 5420000, 4240000]
+actions = ['d dh p1 Jd9h', 'd dh p2 Js9d', 'd dh p3 5s2h', 'd dh p4 7h5h', 'd dh p5 Ac6h', 'd dh p6 6c2s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 3665000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 16
+players = ['WEIS', 'FUNARO', 'NAKANISHI', 'ROCCO', 'BUELL', 'BOIKA']
+finishing_stacks = [5580000, 3415000, 4385000, 6005000, 5420000, 4240000]
+_time = '0:46:30'
+
+[17]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [3415000, 4385000, 6005000, 5420000, 4240000, 5580000]
+actions = ['d dh p1 Ad2d', 'd dh p2 9c3d', 'd dh p3 5s4c', 'd dh p4 Js8c', 'd dh p5 6c2s', 'd dh p6 Jc5d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 3415000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 17
+players = ['FUNARO', 'NAKANISHI', 'ROCCO', 'BUELL', 'BOIKA', 'WEIS']
+finishing_stacks = [3915000, 3885000, 6005000, 5420000, 4240000, 5580000]
+_time = '0:48:12'
+
+[18]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [3885000, 6005000, 5420000, 4240000, 5580000, 3915000]
+actions = ['d dh p1 9d4c', 'd dh p2 Jh8s', 'd dh p3 ThTc', 'd dh p4 Ad4s', 'd dh p5 AsKc', 'd dh p6 KdJc', 'p3 cbr 675000', 'p4 f', 'p5 cbr 5420000', 'p6 f', 'p1 f', 'p2 f', 'p3 cc', 'p5 sm AsKc', 'p3 sm ThTc', 'd db 7h7c9c', 'd db Ks', 'd db 3c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 18
+players = ['NAKANISHI', 'ROCCO', 'BUELL', 'BOIKA', 'WEIS', 'FUNARO']
+finishing_stacks = [3735000, 5405000, 0, 4240000, 11750000, 3915000]
+_time = '0:49:30'
+
+[19]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [5405000, 4240000, 11750000, 3915000, 3735000]
+actions = ['d dh p1 ????', 'd dh p2 7c6h', 'd dh p3 KcJh', 'd dh p4 Ts3c', 'd dh p5 Kd2s', 'p3 cbr 600000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 19
+players = ['ROCCO', 'BOIKA', 'WEIS', 'FUNARO', 'NAKANISHI']
+finishing_stacks = [5255000, 3640000, 12500000, 3915000, 3735000]
+_time = '0:52:18'
+
+[20]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [3640000, 12500000, 3915000, 3735000, 5255000]
+actions = ['d dh p1 Ah7s', 'd dh p2 Ts5c', 'd dh p3 9c7c', 'd dh p4 Qd7h', 'd dh p5 Jd8c', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 3000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 20
+players = ['BOIKA', 'WEIS', 'FUNARO', 'NAKANISHI', 'ROCCO']
+finishing_stacks = [4240000, 11900000, 3915000, 3735000, 5255000]
+_time = '0:55:30'
+
+[21]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [11900000, 3915000, 3735000, 5255000, 4240000]
+actions = ['d dh p1 4d3d', 'd dh p2 Jh2d', 'd dh p3 7c2s', 'd dh p4 Ac5c', 'd dh p5 Ks5d', 'p3 f', 'p4 cbr 5255000', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 21
+players = ['WEIS', 'FUNARO', 'NAKANISHI', 'ROCCO', 'BOIKA']
+finishing_stacks = [11750000, 3315000, 3735000, 6005000, 4240000]
+_time = '0:56:36'
+
+[22]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [3315000, 3735000, 6005000, 4240000, 11750000]
+actions = ['d dh p1 7s3d', 'd dh p2 Jh7h', 'd dh p3 Qh5d', 'd dh p4 9s8c', 'd dh p5 6h5c', 'p3 f', 'p4 f', 'p5 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 22
+players = ['FUNARO', 'NAKANISHI', 'ROCCO', 'BOIKA', 'WEIS']
+finishing_stacks = [3165000, 3885000, 6005000, 4240000, 11750000]
+_time = '0:57:42'
+
+[23]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0]
+min_bet = 300000
+starting_stacks = [10395000, 11750000, 3165000, 3735000]
+actions = ['d dh p1 Ks4c', 'd dh p2 AhAd', 'd dh p3 Jh8d', 'd dh p4 Jd2d', 'p3 f', 'p4 f', 'p1 cc', 'p2 cbr 950000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 23
+players = ['ROCCO', 'WEIS', 'FUNARO', 'NAKANISHI']
+finishing_stacks = [10095000, 12050000, 3165000, 3735000]
+_time = '1:04:54'
+
+[24]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0]
+min_bet = 300000
+starting_stacks = [12050000, 3165000, 3735000, 10095000]
+actions = ['d dh p1 5s4d', 'd dh p2 Jd3c', 'd dh p3 8d6h', 'd dh p4 Jh7h', 'p3 f', 'p4 cbr 600000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 24
+players = ['WEIS', 'FUNARO', 'NAKANISHI', 'ROCCO']
+finishing_stacks = [11900000, 2565000, 3735000, 10845000]
+_time = '1:08:06'
+
+[25]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [2565000, 3735000, 10845000, 11900000]
+actions = ['d dh p1 9d6s', 'd dh p2 9s4d', 'd dh p3 Qc7c', 'd dh p4 7d3d', 'p3 cbr 800000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 25
+players = ['FUNARO', 'NAKANISHI', 'ROCCO', 'WEIS']
+finishing_stacks = [2365000, 2935000, 11845000, 11900000]
+_time = '1:09:24'
+
+[26]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [2935000, 11845000, 11900000, 2365000]
+actions = ['d dh p1 9s5s', 'd dh p2 Kh8c', 'd dh p3 AdJs', 'd dh p4 Qh7c', 'p3 cbr 800000', 'p4 f', 'p1 f', 'p2 cc', 'd db 9cQc4d', 'p2 cc', 'p3 cbr 650000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 26
+players = ['NAKANISHI', 'ROCCO', 'WEIS', 'FUNARO']
+finishing_stacks = [2735000, 10645000, 13300000, 2365000]
+_time = '1:10:24'
+
+[27]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [10645000, 13300000, 2365000, 2735000]
+actions = ['d dh p1 Jc9s', 'd dh p2 Qh5s', 'd dh p3 8s2s', 'd dh p4 KcJs', 'p3 f', 'p4 cbr 2735000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 27
+players = ['ROCCO', 'WEIS', 'FUNARO', 'NAKANISHI']
+finishing_stacks = [10445000, 12500000, 2365000, 3735000]
+_time = '1:12:54'
+
+[28]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [12500000, 2365000, 3735000, 10445000]
+actions = ['d dh p1 4d2s', 'd dh p2 7c3d', 'd dh p3 7s5s', 'd dh p4 Kc3h', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 28
+players = ['WEIS', 'FUNARO', 'NAKANISHI', 'ROCCO']
+finishing_stacks = [12300000, 2565000, 3735000, 10445000]
+_time = '1:14:18'
+
+[29]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [2935000, 10445000, 9735000, 5930000]
+actions = ['d dh p1 3s2h', 'd dh p2 Qd8c', 'd dh p3 7h2s', 'd dh p4 Qc9c', 'p3 f', 'p4 cbr 4000000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 29
+players = ['NAKANISHI', 'ROCCO', 'WEIS', 'FUNARO']
+finishing_stacks = [2735000, 9645000, 9735000, 6930000]
+_time = '1:18:06'
+
+[30]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [9645000, 9735000, 6930000, 2735000]
+actions = ['d dh p1 Jd8c', 'd dh p2 8s7d', 'd dh p3 QdTd', 'd dh p4 As9c', 'p3 cbr 800000', 'p4 cbr 2735000', 'p1 f', 'p2 f', 'p3 cc', 'p4 sm As9c', 'p3 sm QdTd', 'd db 4cKd9d', 'd db 8h', 'd db 3c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 30
+players = ['ROCCO', 'WEIS', 'FUNARO', 'NAKANISHI']
+finishing_stacks = [9445000, 8935000, 4195000, 6470000]
+_time = '1:20:12'
+
+[31]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [8935000, 4195000, 6470000, 9445000]
+actions = ['d dh p1 Ks4c', 'd dh p2 As4d', 'd dh p3 QsTs', 'd dh p4 9d3h', 'p3 f', 'p4 f', 'p1 cbr 3795000', 'p2 cc', 'p1 sm Ks4c', 'p2 sm As4d', 'd db 8d3c7h', 'd db Qd', 'd db 6d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 31
+players = ['WEIS', 'FUNARO', 'NAKANISHI', 'ROCCO']
+finishing_stacks = [5140000, 7990000, 6470000, 9445000]
+_time = '1:23:36'
+
+[32]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [7990000, 6470000, 9445000, 5140000]
+actions = ['d dh p1 8s8d', 'd dh p2 KdKc', 'd dh p3 8h5d', 'd dh p4 TsTd', 'p3 f', 'p4 cbr 800000', 'p1 cbr 6070000', 'p2 cc', 'p4 f', 'p1 sm 8s8d', 'p2 sm KdKc', 'd db ThAd6c', 'd db 6h', 'd db 2s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 32
+players = ['FUNARO', 'NAKANISHI', 'ROCCO', 'WEIS']
+finishing_stacks = [1920000, 13340000, 9445000, 4340000]
+_time = '1:26:42'
+
+[33]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0]
+min_bet = 500000
+starting_stacks = [13350000, 9600000, 4325000, 1900000]
+actions = ['d dh p1 ????', 'd dh p2 ????', 'd dh p3 AhKd', 'd dh p4 QhQc', 'p3 cbr 4325000', 'p4 cc', 'p1 f', 'p2 f', 'p3 sm AhKd', 'p4 sm QhQc', 'd db 6s6h8h', 'd db 8c', 'd db 5h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 33
+players = ['NAKANISHI', 'ROCCO', 'WEIS', 'FUNARO']
+finishing_stacks = [13100000, 8600000, 2425000, 5050000]
+_time = '1:32:40'
+
+[34]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0]
+min_bet = 500000
+starting_stacks = [8600000, 2425000, 5050000, 13100000]
+actions = ['d dh p1 AhQs', 'd dh p2 As9d', 'd dh p3 6s3h', 'd dh p4 6h5c', 'p3 f', 'p4 f', 'p1 cbr 1925000', 'p2 cc', 'p1 sm AhQs', 'p2 sm As9d', 'd db AdJh9h', 'd db 7h', 'd db 3s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 34
+players = ['ROCCO', 'WEIS', 'FUNARO', 'NAKANISHI']
+finishing_stacks = [6675000, 4350000, 5050000, 13100000]
+_time = '1:34:42'
+
+[35]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0]
+min_bet = 500000
+starting_stacks = [4350000, 5050000, 13100000, 6675000]
+actions = ['d dh p1 QdJc', 'd dh p2 QcTd', 'd dh p3 Qs8c', 'd dh p4 9s6h', 'p3 cbr 4550000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 35
+players = ['WEIS', 'FUNARO', 'NAKANISHI', 'ROCCO']
+finishing_stacks = [4100000, 4050000, 14350000, 6675000]
+_time = '1:37:06'
+
+[36]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0]
+min_bet = 500000
+starting_stacks = [4050000, 14350000, 6675000, 4100000]
+actions = ['d dh p1 9s3d', 'd dh p2 KsKc', 'd dh p3 Jh6h', 'd dh p4 Tc4h', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 36
+players = ['FUNARO', 'NAKANISHI', 'ROCCO', 'WEIS']
+finishing_stacks = [3800000, 14600000, 6675000, 4100000]
+_time = '1:38:42'
+
+[37]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0]
+min_bet = 500000
+starting_stacks = [14600000, 6675000, 4100000, 3800000]
+actions = ['d dh p1 QcJs', 'd dh p2 7d4s', 'd dh p3 7h5c', 'd dh p4 8s6h', 'p3 f', 'p4 f', 'p1 cbr 6175000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 37
+players = ['NAKANISHI', 'ROCCO', 'WEIS', 'FUNARO']
+finishing_stacks = [15600000, 5675000, 4100000, 3800000]
+_time = '1:39:30'
+
+[38]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0]
+min_bet = 500000
+starting_stacks = [5675000, 4100000, 3800000, 15600000]
+actions = ['d dh p1 As8s', 'd dh p2 Qs5s', 'd dh p3 Ac5h', 'd dh p4 6c2s', 'p3 f', 'p4 f', 'p1 cbr 3600000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 38
+players = ['ROCCO', 'WEIS', 'FUNARO', 'NAKANISHI']
+finishing_stacks = [6675000, 3100000, 3800000, 15600000]
+_time = '1:40:18'
+
+[39]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0]
+min_bet = 500000
+starting_stacks = [3100000, 3800000, 15600000, 6675000]
+actions = ['d dh p1 ????', 'd dh p2 8d3s', 'd dh p3 Qs9s', 'd dh p4 AdQd', 'p3 f', 'p4 cbr 3300000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 39
+players = ['WEIS', 'FUNARO', 'NAKANISHI', 'ROCCO']
+finishing_stacks = [2850000, 2800000, 15600000, 7925000]
+_time = '1:42:24'
+
+[40]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0]
+min_bet = 500000
+starting_stacks = [2800000, 15600000, 7925000, 2850000]
+actions = ['d dh p1 Jh6c', 'd dh p2 As9s', 'd dh p3 9d3c', 'd dh p4 6h5d', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 40
+players = ['FUNARO', 'NAKANISHI', 'ROCCO', 'WEIS']
+finishing_stacks = [2550000, 15850000, 7925000, 2850000]
+_time = '1:43:42'
+
+[41]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0]
+min_bet = 500000
+starting_stacks = [15850000, 7925000, 2850000, 2550000]
+actions = ['d dh p1 Ac5d', 'd dh p2 9h7c', 'd dh p3 ????', 'd dh p4 Ah2h', 'p3 f', 'p4 cbr 2550000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 41
+players = ['NAKANISHI', 'ROCCO', 'WEIS', 'FUNARO']
+finishing_stacks = [15600000, 6925000, 2850000, 3800000]
+_time = '1:44:30'
+
+[42]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0]
+min_bet = 500000
+starting_stacks = [6925000, 2850000, 3800000, 15600000]
+actions = ['d dh p1 Td6s', 'd dh p2 Js5h', 'd dh p3 Qs7c', 'd dh p4 Tc8h', 'p3 f', 'p4 f', 'p1 cbr 2350000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 42
+players = ['ROCCO', 'WEIS', 'FUNARO', 'NAKANISHI']
+finishing_stacks = [7925000, 1850000, 3800000, 15600000]
+_time = '1:46:00'
+
+[43]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0]
+min_bet = 500000
+starting_stacks = [1850000, 3800000, 15600000, 7925000]
+actions = ['d dh p1 Ts2s', 'd dh p2 9d5d', 'd dh p3 Qs9c', 'd dh p4 Jc6h', 'p3 cbr 3300000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 43
+players = ['WEIS', 'FUNARO', 'NAKANISHI', 'ROCCO']
+finishing_stacks = [1600000, 2800000, 16850000, 7925000]
+_time = '1:47:42'
+
+[44]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0]
+min_bet = 500000
+starting_stacks = [2800000, 16850000, 7925000, 1600000]
+actions = ['d dh p1 AhQs', 'd dh p2 Qd8c', 'd dh p3 Ad3h', 'd dh p4 Js5c', 'p3 cbr 1000000', 'p4 f', 'p1 cbr 2800000', 'p2 f', 'p3 cc', 'p1 sm AhQs', 'p3 sm Ad3h', 'd db 9cJd7h', 'd db 5s', 'd db 9h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 44
+players = ['FUNARO', 'NAKANISHI', 'ROCCO', 'WEIS']
+finishing_stacks = [6600000, 15850000, 5125000, 1600000]
+_time = '1:48:36'
+
+[45]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0]
+min_bet = 600000
+starting_stacks = [2925000, 4100000, 6600000, 15550000]
+actions = ['d dh p1 Js2c', 'd dh p2 Qh2s', 'd dh p3 5s4h', 'd dh p4 Qs7c', 'p3 f', 'p4 cbr 3500000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 45
+players = ['ROCCO', 'WEIS', 'FUNARO', 'NAKANISHI']
+finishing_stacks = [2625000, 2900000, 6600000, 17050000]
+_time = '1:54:54'
+
+[46]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0]
+min_bet = 600000
+starting_stacks = [2900000, 6600000, 17050000, 2625000]
+actions = ['d dh p1 9s3s', 'd dh p2 6c3h', 'd dh p3 9h2d', 'd dh p4 8c3d', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 46
+players = ['WEIS', 'FUNARO', 'NAKANISHI', 'ROCCO']
+finishing_stacks = [2600000, 6900000, 17050000, 2625000]
+_time = '1:56:06'
+
+[47]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0]
+min_bet = 600000
+starting_stacks = [6900000, 17050000, 2625000, 2600000]
+actions = ['d dh p1 JdTc', 'd dh p2 Ad5d', 'd dh p3 Jh5c', 'd dh p4 9s2s', 'p3 f', 'p4 f', 'p1 cc', 'p2 cbr 6900000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 47
+players = ['FUNARO', 'NAKANISHI', 'ROCCO', 'WEIS']
+finishing_stacks = [6300000, 17650000, 2625000, 2600000]
+_time = '1:57:26'
+
+[48]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0]
+min_bet = 600000
+starting_stacks = [17650000, 2625000, 2600000, 6300000]
+actions = ['d dh p1 Ks2c', 'd dh p2 Qd3d', 'd dh p3 Qh7s', 'd dh p4 QsJs', 'p3 f', 'p4 cbr 2025000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 48
+players = ['NAKANISHI', 'ROCCO', 'WEIS', 'FUNARO']
+finishing_stacks = [17350000, 1425000, 2600000, 7800000]
+_time = '1:58:12'
+
+[49]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0]
+min_bet = 600000
+starting_stacks = [1425000, 2600000, 7800000, 17350000]
+actions = ['d dh p1 Ah7s', 'd dh p2 Kc3h', 'd dh p3 9h8d', 'd dh p4 8h6c', 'p3 f', 'p4 cbr 2000000', 'p1 cc', 'p2 cc', 'p4 sm 8h6c', 'p1 sm Ah7s', 'p2 sm Kc3h', 'd db 5s8c6s', 'd db Kh', 'd db 4d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 49
+players = ['ROCCO', 'WEIS', 'FUNARO', 'NAKANISHI']
+finishing_stacks = [4875000, 0, 7800000, 16500000]
+_time = '2:00:24'
+
+[50]
+variant = 'NT'
+ante_trimming_status = false
+antes = [600000, 0, 0]
+blinds_or_straddles = [600000, 0, 0]
+min_bet = 600000
+starting_stacks = [7800000, 16500000, 4875000]
+actions = ['d dh p1 Kd6s', 'd dh p2 Kh7c', 'd dh p3 6h4c', 'p2 cbr 7200000', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 50
+players = ['FUNARO', 'NAKANISHI', 'ROCCO']
+finishing_stacks = [6600000, 17700000, 4875000]
+_time = '2:04:30'
+
+[51]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0]
+blinds_or_straddles = [300000, 600000, 0]
+min_bet = 600000
+starting_stacks = [6600000, 17700000, 4875000]
+actions = ['d dh p1 AhJs', 'd dh p2 9s4h', 'd dh p3 Tc9h', 'p3 f', 'p1 cbr 6600000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 51
+players = ['FUNARO', 'NAKANISHI', 'ROCCO']
+finishing_stacks = [7800000, 16500000, 4875000]
+_time = '2:06:06'
+
+[52]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0]
+blinds_or_straddles = [300000, 600000, 0]
+min_bet = 600000
+starting_stacks = [16500000, 4875000, 7800000]
+actions = ['d dh p1 KsJs', 'd dh p2 9h5d', 'd dh p3 8s2s', 'p3 f', 'p1 cbr 4275000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 52
+players = ['NAKANISHI', 'ROCCO', 'FUNARO']
+finishing_stacks = [17700000, 3675000, 7800000]
+_time = '2:06:54'
+
+[53]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0]
+blinds_or_straddles = [300000, 600000, 0]
+min_bet = 600000
+starting_stacks = [3675000, 7800000, 17700000]
+actions = ['d dh p1 KdTd', 'd dh p2 Js6c', 'd dh p3 7h3s', 'p3 f', 'p1 cbr 3675000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 53
+players = ['ROCCO', 'FUNARO', 'NAKANISHI']
+finishing_stacks = [4875000, 6600000, 17700000]
+_time = '2:07:42'
+
+[54]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0]
+blinds_or_straddles = [300000, 600000, 0]
+min_bet = 600000
+starting_stacks = [6600000, 17700000, 4875000]
+actions = ['d dh p1 6h5d', 'd dh p2 Kc4h', 'd dh p3 JdTc', 'p3 cbr 3300000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 54
+players = ['FUNARO', 'NAKANISHI', 'ROCCO']
+finishing_stacks = [6300000, 16500000, 6375000]
+_time = '2:08:42'
+
+[55]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0]
+blinds_or_straddles = [300000, 600000, 0]
+min_bet = 600000
+starting_stacks = [16500000, 6375000, 6300000]
+actions = ['d dh p1 4d3c', 'd dh p2 7d3d', 'd dh p3 5d2s', 'p3 f', 'p1 cbr 5775000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 55
+players = ['NAKANISHI', 'ROCCO', 'FUNARO']
+finishing_stacks = [17700000, 5175000, 6300000]
+_time = '2:09:42'
+
+[56]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0]
+blinds_or_straddles = [300000, 600000, 0]
+min_bet = 600000
+starting_stacks = [5175000, 6300000, 17700000]
+actions = ['d dh p1 7s6s', 'd dh p2 Kd2s', 'd dh p3 Jd9s', 'p3 cbr 5700000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 56
+players = ['ROCCO', 'FUNARO', 'NAKANISHI']
+finishing_stacks = [4875000, 5100000, 19200000]
+_time = '2:10:48'
+
+[57]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0]
+blinds_or_straddles = [300000, 600000, 0]
+min_bet = 600000
+starting_stacks = [5100000, 19200000, 4875000]
+actions = ['d dh p1 Tc6c', 'd dh p2 6d3c', 'd dh p3 9s4s', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 57
+players = ['FUNARO', 'NAKANISHI', 'ROCCO']
+finishing_stacks = [4800000, 19500000, 4875000]
+_time = '2:11:42'
+
+[58]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0]
+blinds_or_straddles = [400000, 800000, 0]
+min_bet = 800000
+starting_stacks = [19500000, 4875000, 4800000]
+actions = ['d dh p1 As7c', 'd dh p2 7s7h', 'd dh p3 9s4c', 'p3 f', 'p1 cbr 4075000', 'p2 cc', 'p1 sm As7c', 'p2 sm 7s7h', 'd db Kh6cAd', 'd db 9c', 'd db Kc']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 58
+players = ['NAKANISHI', 'ROCCO', 'FUNARO']
+finishing_stacks = [24375000, 0, 4800000]
+_time = '2:12:48'
+
+[59]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [4800000, 24375000]
+actions = ['d dh p1 6d4h', 'd dh p2 7c4c', 'p2 cbr 4000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 59
+players = ['FUNARO', 'NAKANISHI']
+finishing_stacks = [3200000, 25975000]
+_time = '2:15:18'
+
+[60]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [25975000, 3200000]
+actions = ['d dh p1 Tc3s', 'd dh p2 6c5d', 'p2 cbr 3200000', 'p1 cc', 'p2 sm 6c5d', 'p1 sm Tc3s', 'd db 3h4d5h', 'd db 7c', 'd db Kh']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 60
+players = ['NAKANISHI', 'FUNARO']
+finishing_stacks = [21975000, 7200000]
+_time = '2:16:30'
+
+[61]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [7200000, 21975000]
+actions = ['d dh p1 4h4d', 'd dh p2 6d3d', 'p2 cc', 'p1 cbr 6400000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 61
+players = ['FUNARO', 'NAKANISHI']
+finishing_stacks = [8000000, 21175000]
+_time = '2:18:06'
+
+[62]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [21175000, 8000000]
+actions = ['d dh p1 7h2s', 'd dh p2 KdTs', 'p2 cc', 'p1 cc', 'd db QsQdJd', 'p1 cc', 'p2 cc', 'd db 8d', 'p1 cbr 1000000', 'p2 cc', 'd db Qh', 'p1 cbr 1800000', 'p2 cc', 'p1 sm 7h2s', 'p2 sm KdTs']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 62
+players = ['NAKANISHI', 'FUNARO']
+finishing_stacks = [16775000, 12400000]
+_time = '2:19:06'
+
+[63]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [12400000, 16775000]
+actions = ['d dh p1 5h4s', 'd dh p2 Kh9h', 'p2 cbr 11600000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 63
+players = ['FUNARO', 'NAKANISHI']
+finishing_stacks = [10800000, 18375000]
+_time = '2:21:54'
+
+[64]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [18375000, 10800000]
+actions = ['d dh p1 Qh3h', 'd dh p2 QsJd', 'p2 cc', 'p1 cbr 10800000', 'p2 cc', 'p1 sm Qh3h', 'p2 sm QsJd', 'd db 6d5c9s', 'd db 9h', 'd db 7c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 64
+players = ['NAKANISHI', 'FUNARO']
+finishing_stacks = [6775000, 22400000]
+_time = '2:22:48'
+
+[65]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [22400000, 6775000]
+actions = ['d dh p1 Kd2d', 'd dh p2 8c5d', 'p2 cc', 'p1 cc', 'd db TdAs9s', 'p1 cc', 'p2 cbr 1000000', 'p1 cc', 'd db Ts', 'p1 cbr 800000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 65
+players = ['FUNARO', 'NAKANISHI']
+finishing_stacks = [24200000, 4975000]
+_time = '2:24:54'
+
+[66]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [4975000, 24200000]
+actions = ['d dh p1 Ac9s', 'd dh p2 Jd6d', 'p2 cbr 4175000', 'p1 cc', 'p2 sm Jd6d', 'p1 sm Ac9s', 'd db 6cJs4h', 'd db Jc', 'd db 4s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 66
+players = ['NAKANISHI', 'FUNARO']
+finishing_stacks = [0, 29175000]
+_time = '2:30:12'

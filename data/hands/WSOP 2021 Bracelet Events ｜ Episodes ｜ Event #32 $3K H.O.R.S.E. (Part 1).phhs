@@ -1,0 +1,132 @@
+[1]
+variant = 'F7S/8'
+ante_trimming_status = false
+antes = [15000, 15000, 15000, 15000, 15000, 15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [3530000, 1320000, 2085000, 1325000, 180000, 1410000, 1485000]
+actions = ['d dh p1 9s3c2d', 'd dh p2 ??????', 'd dh p3 ??????', 'd dh p4 ??????', 'd dh p5 ??????', 'd dh p6 Kd6c6d', 'd dh p7 Ad2c4d', 'p1 pb', 'p2 f', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 60000', 'p7 cbr 120000', 'p1 f', 'p6 cc', 'd dh p6 5h', 'd dh p7 Jc', 'p7 cc', 'p6 cbr 60000', 'p7 cc', 'd dh p6 6s', 'd dh p7 2h', 'p6 cbr 120000', 'p7 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #32 $3K H.O.R.S.E. (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 1
+players = ['ELEZRA', 'GILL', 'MOHAMED', 'COLLOPY', 'PAN', 'HO', 'TRIVETT']
+finishing_stacks = [3495000, 1305000, 2070000, 1310000, 165000, 1700000, 1290000]
+_time = '0:09:02'
+
+[2]
+variant = 'F7S/8'
+ante_trimming_status = false
+antes = [15000, 15000, 15000, 15000, 15000, 15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [3420000, 1290000, 2055000, 1295000, 130000, 1685000, 1460000]
+actions = ['d dh p1 Qc6d6s', 'd dh p2 ??????', 'd dh p3 ??????', 'd dh p4 5h3s2s', 'd dh p5 5d2h5s', 'd dh p6 ??????', 'd dh p7 ??????', 'p4 pb', 'p5 cbr 60000', 'p6 f', 'p7 f', 'p1 cbr 120000', 'p2 f', 'p3 f', 'p4 cc', 'p5 cc', 'd dh p1 2c', 'd dh p4 4h', 'd dh p5 Js', 'p1 cc', 'p4 cbr 60000', 'p1 cc', 'd dh p1 8h', 'd dh p4 7h', 'd dh p5 6c', 'p1 cc', 'p4 cbr 120000', 'p1 f', 'p4 sm 5h3s2s4h7h', 'p5 sm 5d2h5sJs6c', 'd dh p4 Kh', 'd dh p5 Qh', 'd dh p4 7c', 'd dh p5 Kd', 'p4 sm 5h3s2s4h7hKh7c', 'p5 sm 5d2h5sJs6cQhKd']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #32 $3K H.O.R.S.E. (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 2
+players = ['ELEZRA', 'GILL', 'MOHAMED', 'COLLOPY', 'PAN', 'HO', 'TRIVETT']
+finishing_stacks = [3225000, 1275000, 2040000, 1680000, 0, 1670000, 1445000]
+_time = '0:11:32'
+
+[3]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0]
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [2095000, 2295000, 1465000, 1260000, 3020000, 1200000]
+actions = ['d dh p1 8s3c', 'd dh p2 8d5d', 'd dh p3 Ah7h', 'd dh p4 ThTc', 'd dh p5 Qh9d', 'd dh p6 Ks6h', 'p3 f', 'p4 cbr 160000', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db 3d8h7c', 'p2 cc', 'p4 cbr 80000', 'p2 cbr 160000', 'p4 cc', 'd db Kh', 'p2 cc', 'p4 cbr 160000', 'p2 cc', 'd db 5c', 'p2 cc', 'p4 cbr 160000', 'p2 cbr 320000', 'p4 cc', 'p2 sm 8d5d', 'p4 sm']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #32 $3K H.O.R.S.E. (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 3
+players = ['MOHAMED', 'COLLOPY', 'HO', 'TRIVETT', 'ELEZRA', 'GILL']
+finishing_stacks = [2055000, 3135000, 1465000, 460000, 3020000, 1200000]
+_time = '0:15:04'
+
+[4]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0]
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [3460000, 1200000, 2055000, 3095000, 1065000, 460000]
+actions = ['d dh p1 9c2h', 'd dh p2 9s8h', 'd dh p3 ????', 'd dh p4 Qd9d', 'd dh p5 ????', 'd dh p6 KdTc', 'p3 f', 'p4 cbr 160000', 'p5 f', 'p6 cbr 240000', 'p1 f', 'p2 f', 'p4 cc', 'd db 4dKsAs', 'p4 cc', 'p6 cbr 80000', 'p4 cbr 160000', 'p6 cbr 220000', 'p4 cc', 'p6 sm KdTc', 'p4 sm Qd9d', 'd db 8s', 'd db Jd']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #32 $3K H.O.R.S.E. (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 4
+players = ['ELEZRA', 'GILL', 'MOHAMED', 'COLLOPY', 'HO', 'TRIVETT']
+finishing_stacks = [3420000, 1120000, 2055000, 2635000, 1065000, 1040000]
+_time = '0:21:38'
+
+[5]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0]
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [1120000, 2055000, 2635000, 1065000, 1040000, 3420000]
+actions = ['d dh p1 AhKh', 'd dh p2 Jh8d', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 Ac3c', 'd dh p6 As9c', 'p3 f', 'p4 f', 'p5 cbr 160000', 'p6 cc', 'p1 cc', 'p2 cc', 'd db 5h6h7d', 'p1 cc', 'p2 cbr 80000', 'p5 f', 'p6 cbr 160000', 'p1 cc', 'p2 cc', 'd db Kd', 'p1 cc', 'p2 cc', 'p6 cc', 'd db 3d', 'p1 cc', 'p2 cbr 160000', 'p6 f', 'p1 cc', 'p2 sm Jh8d', 'p1 sm AhKh']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #32 $3K H.O.R.S.E. (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 5
+players = ['GILL', 'MOHAMED', 'COLLOPY', 'HO', 'TRIVETT', 'ELEZRA']
+finishing_stacks = [2080000, 1575000, 2635000, 1065000, 880000, 3100000]
+_time = '0:24:00'
+
+[6]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0]
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [985000, 880000, 3100000, 2080000, 1655000, 2635000]
+actions = ['d dh p1 As7d6s5h', 'd dh p2 Ac9s7c4h', 'd dh p3 KcQsJd7h', 'd dh p4 KsJc8h4d', 'd dh p5 Qc5s4c3c', 'd dh p6 Qh8s5c3s', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 160000', 'p1 cc', 'p2 cc', 'd db 9cJsTc', 'p1 cc', 'p2 cc', 'p6 cbr 80000', 'p1 f', 'p2 cbr 160000', 'p6 cc', 'd db 9h', 'p2 cc', 'p6 cbr 160000', 'p2 cc', 'd db 8d', 'p2 cc', 'p6 cc', 'p2 sm Ac9s7c4h', 'p6 sm Qh8s5c3s']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #32 $3K H.O.R.S.E. (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 6
+players = ['HO', 'TRIVETT', 'ELEZRA', 'GILL', 'MOHAMED', 'COLLOPY']
+finishing_stacks = [825000, 400000, 3100000, 2080000, 1655000, 3275000]
+_time = '0:27:26'
+
+[7]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+small_bet = 100000
+big_bet = 200000
+starting_stacks = [2045000, 2210000, 440000, 6020000, 555000]
+actions = ['d dh p1 Jh3h', 'd dh p2 4h2d', 'd dh p3 ????', 'd dh p4 Ah4c', 'd dh p5 KhQd', 'p3 f', 'p4 cbr 200000', 'p5 cbr 300000', 'p1 f', 'p2 f', 'p4 cc', 'd db Tc7d9c', 'p4 cc', 'p5 cc', 'd db Td', 'p4 cbr 200000', 'p5 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #32 $3K H.O.R.S.E. (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 7
+players = ['ELEZRA', 'GILL', 'MOHAMED', 'COLLOPY', 'HO']
+finishing_stacks = [1995000, 2110000, 440000, 6470000, 255000]
+_time = '0:39:20'

@@ -1,0 +1,890 @@
+[
+ {
+  "time": "0:02:24",
+  "variant": "NT",
+  "players": [
+   "LIU",
+   "AOKI",
+   "COOLEY",
+   "BROOKE",
+   "EISENBERG"
+  ],
+  "starting_stacks": [
+   1250000,
+   4865000,
+   1265000,
+   4280000,
+   1200000
+  ],
+  "antes": [
+   0,
+   50000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 50000,
+  "actions": [
+   "d dh p1 AsAc",
+   "d dh p2 Ah4s",
+   "d dh p3 6s5c",
+   "d dh p4 Kc5d",
+   "d dh p5 8h8c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 125000",
+   "p1 cbr 300000",
+   "p2 f",
+   "p5 f"
+  ],
+  "pot": 525000,
+  "error": null
+ },
+ {
+  "time": "0:04:00",
+  "variant": "NT",
+  "players": [
+   "AOKI",
+   "COOLEY",
+   "BROOKE",
+   "EISENBERG",
+   "LIU"
+  ],
+  "starting_stacks": [
+   4765000,
+   1265000,
+   4280000,
+   1075000,
+   1475000
+  ],
+  "antes": [
+   0,
+   50000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 50000,
+  "actions": [
+   "d dh p1 AsKd",
+   "d dh p2 6s4c",
+   "d dh p3 8d2d",
+   "d dh p4 Td3c",
+   "d dh p5 Jh9d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 130000",
+   "p1 cbr 1480000",
+   "p2 f",
+   "p5 f"
+  ],
+  "pot": 1705000,
+  "error": null
+ },
+ {
+  "time": "0:05:48",
+  "variant": "NT",
+  "players": [
+   "COOLEY",
+   "BROOKE",
+   "EISENBERG",
+   "LIU",
+   "AOKI"
+  ],
+  "starting_stacks": [
+   1165000,
+   4280000,
+   1075000,
+   1345000,
+   4995000
+  ],
+  "antes": [
+   0,
+   50000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 50000,
+  "actions": [
+   "d dh p1 6c4c",
+   "d dh p2 9d3d",
+   "d dh p3 Kh5c",
+   "d dh p4 8d4s",
+   "d dh p5 AsQc",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 105000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 230000,
+  "error": null
+ },
+ {
+  "time": "0:07:06",
+  "variant": "NT",
+  "players": [
+   "AOKI",
+   "COOLEY",
+   "BROOKE",
+   "EISENBERG",
+   "LIU"
+  ],
+  "starting_stacks": [
+   5020000,
+   1140000,
+   4230000,
+   1250000,
+   1220000
+  ],
+  "antes": [
+   0,
+   50000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 50000,
+  "actions": [
+   "d dh p1 AcQc",
+   "d dh p2 4d2s",
+   "d dh p3 6c3h",
+   "d dh p4 KcJd",
+   "d dh p5 Tc6s",
+   "p3 f",
+   "p4 cbr 100000",
+   "p5 f",
+   "p1 cbr 325000",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 525000,
+  "error": null
+ },
+ {
+  "time": "0:08:24",
+  "variant": "NT",
+  "players": [
+   "COOLEY",
+   "BROOKE",
+   "EISENBERG",
+   "LIU",
+   "AOKI"
+  ],
+  "starting_stacks": [
+   1040000,
+   4230000,
+   1150000,
+   1220000,
+   5220000
+  ],
+  "antes": [
+   0,
+   50000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 50000,
+  "actions": [
+   "d dh p1 Qc2s",
+   "d dh p2 8s2h",
+   "d dh p3 KdTc",
+   "d dh p4 JdTs",
+   "d dh p5 4h4d",
+   "p3 cbr 100000",
+   "p4 f",
+   "p5 cc",
+   "p1 f",
+   "p2 f",
+   "d db AcAd5d",
+   "p3 cc",
+   "p5 cc",
+   "d db Jc",
+   "p3 cbr 125000",
+   "p5 f"
+  ],
+  "pot": 450000,
+  "error": null
+ },
+ {
+  "time": "0:10:54",
+  "variant": "NT",
+  "players": [
+   "BROOKE",
+   "EISENBERG",
+   "LIU",
+   "AOKI",
+   "COOLEY"
+  ],
+  "starting_stacks": [
+   4130000,
+   1375000,
+   1220000,
+   5120000,
+   1015000
+  ],
+  "antes": [
+   0,
+   50000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 50000,
+  "actions": [
+   "d dh p1 KhTc",
+   "d dh p2 6d2h",
+   "d dh p3 Ad3c",
+   "d dh p4 As9s",
+   "d dh p5 Qs5h",
+   "p3 cbr 125000",
+   "p4 cc",
+   "p5 f",
+   "p1 cc",
+   "p2 f",
+   "d db Jd9hAh",
+   "p1 cc",
+   "p3 cbr 180000",
+   "p4 cbr 400000",
+   "p1 f",
+   "p3 f"
+  ],
+  "pot": 1055000,
+  "error": null
+ },
+ {
+  "time": "0:15:00",
+  "variant": "NT",
+  "players": [
+   "EISENBERG",
+   "LIU",
+   "AOKI",
+   "COOLEY",
+   "BROOKE"
+  ],
+  "starting_stacks": [
+   1125000,
+   765000,
+   5795000,
+   1140000,
+   4035000
+  ],
+  "antes": [
+   0,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 Ad9c",
+   "d dh p2 8s6h",
+   "d dh p5 Ah5s",
+   "p3 f",
+   "p4 f",
+   "p5 cc",
+   "p1 cbr 225000",
+   "p2 f",
+   "p5 cc",
+   "d db 9sTh8d",
+   "p1 cc",
+   "p5 cc",
+   "d db 7d",
+   "p1 cc",
+   "p5 cbr 60000",
+   "p1 cc",
+   "d db Qd",
+   "p1 cc",
+   "p5 cc"
+  ],
+  "pot": 690000,
+  "error": null
+ },
+ {
+  "time": "0:16:54",
+  "variant": "NT",
+  "players": [
+   "AOKI",
+   "COOLEY",
+   "BROOKE",
+   "EISENBERG",
+   "LIU"
+  ],
+  "starting_stacks": [
+   5525000,
+   1290000,
+   3350000,
+   1930000,
+   775000
+  ],
+  "antes": [
+   0,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 Td7c",
+   "d dh p2 Kd4c",
+   "d dh p3 Ts9s",
+   "d dh p4 QdTh",
+   "d dh p5 As5h",
+   "p3 cc",
+   "p4 f",
+   "p5 cbr 775000",
+   "p1 f",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 985000,
+  "error": null
+ },
+ {
+  "time": "0:17:48",
+  "variant": "NT",
+  "players": [
+   "COOLEY",
+   "BROOKE",
+   "EISENBERG",
+   "LIU",
+   "AOKI"
+  ],
+  "starting_stacks": [
+   1170000,
+   3290000,
+   1930000,
+   985000,
+   5495000
+  ],
+  "antes": [
+   0,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 Qc7s",
+   "d dh p2 8s4h",
+   "d dh p4 Ac2d",
+   "d dh p5 6s6c",
+   "p3 f",
+   "p4 cbr 120000",
+   "p5 cbr 300000",
+   "p1 f",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 570000,
+  "error": null
+ },
+ {
+  "time": "0:22:48",
+  "variant": "NT",
+  "players": [
+   "BROOKE",
+   "EISENBERG",
+   "LIU",
+   "AOKI",
+   "COOLEY"
+  ],
+  "starting_stacks": [
+   3170000,
+   1930000,
+   865000,
+   5765000,
+   1140000
+  ],
+  "antes": [
+   0,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 Kc9d",
+   "d dh p2 9c6c",
+   "d dh p3 AhQh",
+   "d dh p4 7s4s",
+   "d dh p5 Ts7d",
+   "p3 cbr 865000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1015000,
+  "error": null
+ },
+ {
+  "time": "0:23:30",
+  "variant": "NT",
+  "players": [
+   "EISENBERG",
+   "LIU",
+   "AOKI",
+   "COOLEY",
+   "BROOKE"
+  ],
+  "starting_stacks": [
+   1810000,
+   1015000,
+   5765000,
+   1140000,
+   3140000
+  ],
+  "antes": [
+   0,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 Jc4d",
+   "d dh p2 KhTc",
+   "d dh p3 AcQd",
+   "d dh p4 Td4c",
+   "d dh p5 9h3d",
+   "p3 cbr 125000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db Jh6hTs",
+   "p2 cc",
+   "p3 cc",
+   "d db 5c",
+   "p2 cc",
+   "p3 cc",
+   "d db 3c",
+   "p2 cbr 110000",
+   "p3 cc"
+  ],
+  "pot": 560000,
+  "error": null
+ },
+ {
+  "time": "0:25:12",
+  "variant": "NT",
+  "players": [
+   "LIU",
+   "AOKI",
+   "COOLEY",
+   "BROOKE",
+   "EISENBERG"
+  ],
+  "starting_stacks": [
+   1280000,
+   5530000,
+   1140000,
+   3140000,
+   1780000
+  ],
+  "antes": [
+   0,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 7h6h",
+   "d dh p2 4s4c",
+   "d dh p3 Tc3h",
+   "d dh p4 Th9d",
+   "d dh p5 Qd9c",
+   "p3 f",
+   "p4 cc",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db KcAsQs",
+   "p1 cc",
+   "p2 cc",
+   "p4 cc",
+   "d db 4d",
+   "p1 cc",
+   "p2 cbr 65000",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 305000,
+  "error": null
+ },
+ {
+  "time": "0:26:54",
+  "variant": "NT",
+  "players": [
+   "AOKI",
+   "COOLEY",
+   "BROOKE",
+   "EISENBERG",
+   "LIU"
+  ],
+  "starting_stacks": [
+   5650000,
+   1140000,
+   3080000,
+   1780000,
+   1220000
+  ],
+  "antes": [
+   0,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 Kd7s",
+   "d dh p2 9s2d",
+   "d dh p3 8h5h",
+   "d dh p4 Qd4d",
+   "d dh p5 5s3s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 125000",
+   "p1 cc",
+   "p2 f",
+   "d db 8s2sTd",
+   "p1 cc",
+   "p5 cbr 155000",
+   "p1 f"
+  ],
+  "pot": 525000,
+  "error": null
+ },
+ {
+  "time": "0:29:12",
+  "variant": "NT",
+  "players": [
+   "LIU",
+   "AOKI",
+   "COOLEY",
+   "BROOKE",
+   "EISENBERG"
+  ],
+  "starting_stacks": [
+   1400000,
+   5400000,
+   1140000,
+   3330000,
+   1600000
+  ],
+  "antes": [
+   0,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 QhJs",
+   "d dh p2 Kc3h",
+   "d dh p4 KhJd",
+   "p3 f",
+   "p4 cc",
+   "p5 f",
+   "p1 cbr 240000",
+   "p2 f",
+   "p4 cc",
+   "d db 5h8s6d",
+   "p1 cbr 220000",
+   "p4 cc",
+   "d db Jc",
+   "p1 cbr 940000",
+   "p4 cc",
+   "d db Th"
+  ],
+  "pot": 2920000,
+  "error": null
+ },
+ {
+  "time": "0:33:52",
+  "variant": "NT",
+  "players": [
+   "COOLEY",
+   "BROOKE",
+   "EISENBERG",
+   "AOKI"
+  ],
+  "starting_stacks": [
+   870000,
+   4635000,
+   1600000,
+   5765000
+  ],
+  "antes": [
+   0,
+   60000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000,
+   0,
+   0
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 9d8c",
+   "d dh p2 Qd8s",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 8h2s3d",
+   "p1 cbr 810000",
+   "p2 f"
+  ],
+  "pot": 990000,
+  "error": null
+ },
+ {
+  "time": "0:34:42",
+  "variant": "NT",
+  "players": [
+   "BROOKE",
+   "EISENBERG",
+   "AOKI",
+   "COOLEY"
+  ],
+  "starting_stacks": [
+   4515000,
+   1600000,
+   5765000,
+   990000
+  ],
+  "antes": [
+   0,
+   60000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000,
+   0,
+   0
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 Qc3h",
+   "d dh p2 Ad7s",
+   "d dh p3 Ac2d",
+   "d dh p4 9c6h",
+   "p3 cbr 125000",
+   "p4 f",
+   "p1 f",
+   "p2 cc",
+   "d db 4s7h6c",
+   "p2 cc",
+   "p3 cbr 60000",
+   "p2 cbr 200000",
+   "p3 f"
+  ],
+  "pot": 600000,
+  "error": null
+ },
+ {
+  "time": "0:36:24",
+  "variant": "NT",
+  "players": [
+   "EISENBERG",
+   "AOKI",
+   "COOLEY",
+   "BROOKE"
+  ],
+  "starting_stacks": [
+   1815000,
+   5580000,
+   990000,
+   4485000
+  ],
+  "antes": [
+   0,
+   60000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000,
+   0,
+   0
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 AdTd",
+   "d dh p2 9h6h",
+   "d dh p3 8s3h",
+   "d dh p4 Kc6s",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cbr 160000",
+   "p1 cbr 1815000",
+   "p2 f"
+  ],
+  "pot": 2035000,
+  "error": null
+ },
+ {
+  "time": "0:39:00",
+  "variant": "NT",
+  "players": [
+   "EISENBERG",
+   "AOKI",
+   "COOLEY",
+   "BROOKE"
+  ],
+  "starting_stacks": [
+   2100000,
+   5330000,
+   1255000,
+   4210000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 AdKs",
+   "d dh p2 AhQd",
+   "d dh p3 Kd9c",
+   "d dh p4 Tc7c",
+   "p3 cbr 160000",
+   "p4 f",
+   "p1 cbr 400000",
+   "p2 cbr 2100000",
+   "p3 f",
+   "p1 cc",
+   "d db Kh7h5s",
+   "d db 2d",
+   "d db Jc"
+  ],
+  "pot": 4440000,
+  "error": null
+ }
+]

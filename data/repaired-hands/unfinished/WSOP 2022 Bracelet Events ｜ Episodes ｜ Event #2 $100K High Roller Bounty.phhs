@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0]
+min_bet = 100000
+starting_stacks = [1565000, 8920000, 1690000, 15425000]
+actions = ['d dh p1 KhQs', 'd dh p2 AsAc', 'd dh p3 9s7s', 'd dh p4 Jh3h', 'p3 f', 'p4 cbr 240000', 'p1 cbr 1400000', 'p2 cc', 'p4 f', 'd db 4s7d8h', 'p1 cbr 165000', 'p2 cc', 'p1 sm KhQs', 'p2 sm AsAc', 'd db 9c', 'd db 5s']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #2 $100K High Roller Bounty'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['IMSIROVIC', 'PETERS', 'SAMMARTINO', 'KORNUTH']
+finishing_stacks = [0, 10725000, 1690000, 15185000]
+_time = '0:08:24'
+_note = '''Added the river 5s, which appears only briefly in the board graphic at 0:11:10 after the turn 9c (0:11:06); Peters's aces hold and Imsirovic is shown ELIMINATED: 4TH at 0:11:12. The finishing stacks match the next TABLE (0:12:24: Kornuth 15,185,000, Peters 10,725,000).'''

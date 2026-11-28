@@ -1,0 +1,735 @@
+[
+ {
+  "time": "0:03:00",
+  "variant": "NT",
+  "players": [
+   "JENSEN",
+   "PONAKOVS",
+   "HEATH",
+   "MONCEK",
+   "IVEY"
+  ],
+  "starting_stacks": [
+   4225000,
+   15025000,
+   5500000,
+   3350000,
+   9100000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 6h6d",
+   "d dh p2 9h7c",
+   "d dh p3 8c5d",
+   "d dh p4 KdJc",
+   "d dh p5 9c3h",
+   "p3 f",
+   "p4 cbr 450000",
+   "p5 f",
+   "p1 cc",
+   "p2 f",
+   "d db Td7dAh",
+   "p1 cc",
+   "p4 cbr 850000",
+   "p1 f"
+  ],
+  "pot": 2150000,
+  "error": null
+ },
+ {
+  "time": "0:04:54",
+  "variant": "NT",
+  "players": [
+   "PONAKOVS",
+   "HEATH",
+   "MONCEK",
+   "IVEY",
+   "JENSEN"
+  ],
+  "starting_stacks": [
+   14625000,
+   5500000,
+   4200000,
+   9100000,
+   3775000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Qc6c",
+   "d dh p2 Th9h",
+   "d dh p3 Kd3h",
+   "d dh p4 Td4c",
+   "d dh p5 4s3c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db AsQdAh",
+   "p1 cc",
+   "p2 cc",
+   "d db 8h",
+   "p1 cbr 275000",
+   "p2 cc",
+   "d db Tc",
+   "p1 cbr 325000",
+   "p2 cc"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "0:10:00",
+  "variant": "NT",
+  "players": [
+   "HEATH",
+   "MONCEK",
+   "IVEY",
+   "JENSEN",
+   "PONAKOVS"
+  ],
+  "starting_stacks": [
+   4500000,
+   4200000,
+   9100000,
+   3775000,
+   15625000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 AdKd",
+   "d dh p2 Ah9h",
+   "d dh p3 Kh6d",
+   "d dh p4 Th2h",
+   "d dh p5 8c7h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 400000",
+   "p1 cbr 1200000",
+   "p2 f",
+   "p5 f"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "0:11:18",
+  "variant": "NT",
+  "players": [
+   "MONCEK",
+   "IVEY",
+   "JENSEN",
+   "PONAKOVS",
+   "HEATH"
+  ],
+  "starting_stacks": [
+   3800000,
+   9100000,
+   3775000,
+   15225000,
+   5300000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Jd6h",
+   "d dh p2 9s7d",
+   "d dh p3 QcJc",
+   "d dh p4 Th9d",
+   "d dh p5 Tc6s",
+   "p3 cbr 400000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 9h3cAd",
+   "p2 cc",
+   "p3 cbr 400000",
+   "p2 cc",
+   "d db Jh",
+   "p2 cc",
+   "p3 cc",
+   "d db Kd",
+   "p2 cc",
+   "p3 cc"
+  ],
+  "pot": 1900000,
+  "error": null
+ },
+ {
+  "time": "0:13:30",
+  "variant": "NT",
+  "players": [
+   "IVEY",
+   "JENSEN",
+   "PONAKOVS",
+   "HEATH",
+   "MONCEK"
+  ],
+  "starting_stacks": [
+   8100000,
+   4875000,
+   15225000,
+   5300000,
+   3700000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Js3h",
+   "d dh p2 Qd6d",
+   "d dh p3 Qs8c",
+   "d dh p4 Kc3d",
+   "d dh p5 9c7c",
+   "p3 cbr 400000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 5cKdTh",
+   "p2 cc",
+   "p3 cbr 200000",
+   "p2 f"
+  ],
+  "pot": 1300000,
+  "error": null
+ },
+ {
+  "time": "0:15:24",
+  "variant": "NT",
+  "players": [
+   "PONAKOVS",
+   "HEATH",
+   "MONCEK",
+   "IVEY",
+   "JENSEN"
+  ],
+  "starting_stacks": [
+   15225000,
+   5300000,
+   3700000,
+   8000000,
+   4975000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 6c3d",
+   "d dh p2 7s2c",
+   "d dh p4 Ad9d",
+   "d dh p5 AsTs",
+   "p3 f",
+   "p4 cbr 450000",
+   "p5 cc",
+   "p1 f",
+   "p2 f",
+   "d db 2s2h7d",
+   "p4 cbr 400000",
+   "p5 cc",
+   "d db 4h",
+   "p4 cc",
+   "p5 cc",
+   "d db Qc",
+   "p4 cc",
+   "p5 cc"
+  ],
+  "pot": 2200000,
+  "error": null
+ },
+ {
+  "time": "0:17:24",
+  "variant": "NT",
+  "players": [
+   "MONCEK",
+   "IVEY",
+   "JENSEN",
+   "PONAKOVS",
+   "HEATH"
+  ],
+  "starting_stacks": [
+   2950000,
+   7150000,
+   6325000,
+   15125000,
+   5650000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 9h4d",
+   "d dh p2 Th4c",
+   "d dh p3 QsJc",
+   "d dh p4 Ac2c",
+   "d dh p5 Tc6d",
+   "p3 f",
+   "p4 cbr 400000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "0:17:54",
+  "variant": "NT",
+  "players": [
+   "IVEY",
+   "JENSEN",
+   "PONAKOVS",
+   "HEATH",
+   "MONCEK"
+  ],
+  "starting_stacks": [
+   6750000,
+   6325000,
+   15625000,
+   5650000,
+   2850000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 9h9d",
+   "d dh p2 KdQh",
+   "d dh p3 2h2c",
+   "d dh p4 7s6s",
+   "d dh p5 5s4c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 600000",
+   "p2 cbr 2300000",
+   "p1 f"
+  ],
+  "pot": 3100000,
+  "error": null
+ },
+ {
+  "time": "0:21:42",
+  "variant": "NT",
+  "players": [
+   "IVEY",
+   "JENSEN",
+   "PONAKOVS",
+   "HEATH",
+   "MONCEK"
+  ],
+  "starting_stacks": [
+   6825000,
+   7525000,
+   15775000,
+   4950000,
+   2125000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 As6h",
+   "d dh p2 AdJh",
+   "d dh p3 Ks6s",
+   "d dh p4 Td2d",
+   "d dh p5 AcQh",
+   "p3 cbr 400000",
+   "p4 f",
+   "p5 cbr 2125000",
+   "p1 f",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 3025000,
+  "error": null
+ },
+ {
+  "time": "0:23:06",
+  "variant": "NT",
+  "players": [
+   "HEATH",
+   "MONCEK",
+   "IVEY",
+   "JENSEN",
+   "PONAKOVS"
+  ],
+  "starting_stacks": [
+   4325000,
+   3025000,
+   7450000,
+   7925000,
+   14475000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 TsTd",
+   "d dh p2 Ah4h",
+   "d dh p4 Js5s",
+   "d dh p5 6s2h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 550000",
+   "p2 cbr 2825000",
+   "p1 cc",
+   "d db 7d2c8c",
+   "d db Qh",
+   "d db 8s"
+  ],
+  "pot": 5850000,
+  "error": null
+ },
+ {
+  "time": "0:26:12",
+  "variant": "NT",
+  "players": [
+   "IVEY",
+   "JENSEN",
+   "PONAKOVS",
+   "HEATH"
+  ],
+  "starting_stacks": [
+   7450000,
+   7925000,
+   14475000,
+   7350000
+  ],
+  "antes": [
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Ks5h",
+   "d dh p3 QdJh",
+   "d dh p4 Th7s",
+   "p2 f",
+   "p3 cbr 400000",
+   "p4 f",
+   "p1 cc",
+   "d db Ah9d3h",
+   "p1 cc",
+   "p3 cbr 200000",
+   "p1 f"
+  ],
+  "pot": 1200000,
+  "error": null
+ },
+ {
+  "time": "0:27:06",
+  "variant": "NT",
+  "players": [
+   "IVEY",
+   "JENSEN",
+   "PONAKOVS",
+   "HEATH"
+  ],
+  "starting_stacks": [
+   6850000,
+   7925000,
+   15075000,
+   7350000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 4d2d",
+   "d dh p2 Ah3h",
+   "d dh p3 6h2h",
+   "d dh p4 Kh7h",
+   "p3 f",
+   "p4 cbr 450000",
+   "p1 f",
+   "p2 cc",
+   "d db 8s4cKc",
+   "p2 cc",
+   "p4 cc",
+   "d db 8h",
+   "p2 cbr 550000",
+   "p4 cc",
+   "d db 8d",
+   "p2 cc",
+   "p4 cbr 1350000",
+   "p2 cc"
+  ],
+  "pot": 5000000,
+  "error": null
+ },
+ {
+  "time": "0:32:00",
+  "variant": "NT",
+  "players": [
+   "PONAKOVS",
+   "HEATH",
+   "IVEY",
+   "JENSEN"
+  ],
+  "starting_stacks": [
+   14325000,
+   10000000,
+   7600000,
+   5275000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 7h5d",
+   "d dh p2 QsQh",
+   "d dh p3 Jh7c",
+   "d dh p4 AsJs",
+   "p3 f",
+   "p4 cbr 500000",
+   "p1 f",
+   "p2 cbr 1650000",
+   "p4 cbr 5275000",
+   "p2 cc",
+   "d db 7s8c7d",
+   "d db 5h"
+  ],
+  "pot": 10925000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "0:35:30",
+  "variant": "NT",
+  "players": [
+   "HEATH",
+   "IVEY",
+   "PONAKOVS"
+  ],
+  "starting_stacks": [
+   15375000,
+   7675000,
+   14150000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Qd9c",
+   "d dh p2 KsKd",
+   "d dh p3 As7s",
+   "p3 cc",
+   "p1 cc",
+   "p2 cbr 1000000",
+   "p3 cc",
+   "p1 f",
+   "d db 9sKhTd",
+   "p2 cbr 800000",
+   "p3 f"
+  ],
+  "pot": 3300000,
+  "error": null
+ },
+ {
+  "time": "0:39:00",
+  "variant": "NT",
+  "players": [
+   "PONAKOVS",
+   "HEATH",
+   "IVEY"
+  ],
+  "starting_stacks": [
+   13650000,
+   15125000,
+   8425000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 9s8h",
+   "d dh p2 AsAh",
+   "d dh p3 Kc9c",
+   "p3 cbr 550000",
+   "p1 f",
+   "p2 cbr 1850000",
+   "p3 cc",
+   "d db 6s2cTc",
+   "p2 cbr 1250000",
+   "p3 cbr 6575000",
+   "p2 cc",
+   "d db 4c",
+   "d db 4s"
+  ],
+  "pot": 17225000,
+  "error": null
+ }
+]

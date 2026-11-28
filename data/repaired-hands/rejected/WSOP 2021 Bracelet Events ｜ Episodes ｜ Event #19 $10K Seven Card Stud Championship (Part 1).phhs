@@ -1,0 +1,37 @@
+[1]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000, 5000, 5000]
+bring_in = 5000
+small_bet = 20000
+big_bet = 40000
+starting_stacks = [120000, 916000, 531000, 602000, 276000, 575000, 700000]
+actions = ['d dh p1 ??????', 'd dh p2 ????Jh', 'd dh p3 AsAh5c', 'd dh p4 Td4c2d', 'd dh p5 AdKd7s', 'd dh p6 ????5s', 'd dh p7 ????Tc', 'p4 pb', 'p5 cbr 20000', 'p6 f', 'p7 f', 'p1 f', 'p2 f', 'p3 cbr 40000', 'p4 f', 'p5 cc', 'd dh p3 3d', 'd dh p5 Qh', 'p5 cc', 'p3 cbr 20000', 'p5 cc', 'd dh p3 Jc', 'd dh p5 Qs', 'p5 cbr 40000', 'p3 cc', 'd dh p3 Qc', 'd dh p5 6h', 'p5 cc', 'p3 cc', 'd dh p3 Jd', 'd dh p5 Ac', 'p5 cc', 'p3 cbr 40000', 'p5 cc', 'p3 sm AsAh5c3dJcQcJd', 'p5 sm AdKd7sQhQs6hAc']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #19 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['MCCLELLAND', 'HELLMUTH', 'PAZ-GUTIERREZ', 'GOLA', 'CHIDWICK', 'ZINNO', 'CHEN']
+finishing_stacks = [115000, 911000, 386000, 592000, 451000, 570000, 695000]
+_time = '0:03:20'
+_note = '''Added every player's third street: Gola's box shows only his down cards Td 4c (0:03:20), and the overhead shot of this deal (0:03:06-0:03:10) shows the up cards in seat order Jh (Hellmuth), 5c (Paz-Gutierrez), 2d (Gola, with the bring-in chip), 7s (Chidwick), 5s (Zinno), Tc (Chen); McClelland's is hidden by the rules graphic. With Gola's 2d up, PokerKit makes him the bring-in as broadcast (BRINGS IN 5,000, 0:03:20); the rest is unchanged and matches the frames (river call implied by POT 320,000 and Chidwick +175K, 451K at 0:05:58).'''
+
+[2]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000, 5000, 5000]
+bring_in = 5000
+small_bet = 20000
+big_bet = 40000
+starting_stacks = [100000, 951000, 351000, 582000, 441000, 615000, 680000]
+actions = ['d dh p1 7s5s7h', 'd dh p2 9h4d2d', 'd dh p3 ??????', 'd dh p4 8h2sAs', 'd dh p5 ??????', 'd dh p6 ??????', 'd dh p7 ??????', 'p2 pb', 'p3 f', 'p4 cbr 20000', 'p5 f', 'p6 f', 'p7 f', 'p1 cc', 'p2 f', 'd dh p1 Kd', 'd dh p4 3h', 'p4 cbr 20000', 'p1 cc', 'd dh p1 6s', 'd dh p4 Ts', 'p4 cbr 40000', 'p1 cc', 'd dh p1 Jh', 'd dh p4 Tc', 'p4 cbr 40000', 'p1 cc', 'p4 sm 8h2sAs3hTsTc', 'p1 sm 7s5s7hKd6sJh', 'd dh p1 7c', 'd dh p4 Qc', 'p4 sm 8h2sAs3hTsTcQc', 'p1 sm 7s5s7hKd6sJh7c']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #19 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['MCCLELLAND', 'HELLMUTH', 'PAZ-GUTIERREZ', 'GOLA', 'CHIDWICK', 'ZINNO', 'CHEN']
+finishing_stacks = [230000, 941000, 346000, 482000, 436000, 610000, 675000]
+_time = '0:07:58'
+_note = '''Gola's sixth-street bet is shown as BET 15,000 (0:09:42), McClelland's all-in amount, because McClelland had only 15K left after calling 40,000 on fifth street (0:09:26); in limit it is the full bet of 40K, and McClelland's CALL ALL-IN 15,000 (0:10:22) is a call for less, so 25K is returned. The folded players' third-street cards are dealt unknown (never readable). Pot 230,000 and McClelland's 230K (+130K) at 0:11:00 and the next TABLE (0:11:24) match.'''

@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0]
+blinds_or_straddles = [300000, 600000, 0]
+min_bet = 600000
+starting_stacks = [64400000, 9850000, 9750000]
+actions = ['d dh p1 Qd3s', 'd dh p2 Ac7c', 'd dh p3 9c5h', 'p3 f', 'p1 cbr 9250000', 'p2 cc', 'p1 sm Qd3s', 'p2 sm Ac7c', 'd db 2s3cAh', 'd db Qc', 'd db Jh']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #50 $250K No-Limit Hold'em Super High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['FOXEN', 'HUNICHEN', 'STEVEN']
+finishing_stacks = [74250000, 0, 9750000]
+_time = '0:29:30'
+_note = '''Added the missing river Jh, dealt on the overhead table shot at 0:31:40-0:31:41 and shown on the board graphic at 0:31:42 (2s 3c Ah Qc Jh, Foxen 100%, then +9.85M); Hunichen's 3rd-place elimination graphic follows at 0:31:54. Finishing stacks match the chip-count graphic at 0:32:34 (Foxen 74,250,000, Steven 9,750,000).'''

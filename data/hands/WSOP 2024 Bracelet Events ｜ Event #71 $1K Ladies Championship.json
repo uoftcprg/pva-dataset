@@ -1,0 +1,4626 @@
+[
+ {
+  "time": "0:02:06",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KAMBER",
+   "DURDEN",
+   "TICHERFATINE",
+   "KERSTETTER",
+   "LIAO"
+  ],
+  "starting_stacks": [
+   8640000,
+   1755000,
+   3105000,
+   1110000,
+   9330000,
+   970000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 7s4h",
+   "d dh p2 As8c",
+   "d dh p3 6c2s",
+   "d dh p4 Ac3s",
+   "d dh p5 9c5d",
+   "d dh p6 Kc8h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 6sKd4s",
+   "p1 cc",
+   "p2 cc",
+   "d db 4d",
+   "p1 cbr 80000",
+   "p2 cc",
+   "d db 7d",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 400000,
+  "error": null
+ },
+ {
+  "time": "0:04:38",
+  "variant": "NT",
+  "players": [
+   "KAMBER",
+   "DURDEN",
+   "TICHERFATINE",
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   1515000,
+   3105000,
+   1110000,
+   9330000,
+   970000,
+   8880000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Ah7h",
+   "d dh p2 Qc7s",
+   "d dh p3 7d2c",
+   "d dh p4 Ts3c",
+   "d dh p5 Ad4c",
+   "d dh p6 Qd3h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 225000",
+   "p2 f"
+  ],
+  "pot": 385000,
+  "error": null
+ },
+ {
+  "time": "0:05:24",
+  "variant": "NT",
+  "players": [
+   "DURDEN",
+   "TICHERFATINE",
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO",
+   "KAMBER"
+  ],
+  "starting_stacks": [
+   2945000,
+   1110000,
+   9330000,
+   970000,
+   8880000,
+   1675000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Ac5h",
+   "d dh p2 Ts2s",
+   "d dh p3 Qs4d",
+   "d dh p4 KdQh",
+   "d dh p5 8h6h",
+   "d dh p6 Kh7c",
+   "p3 f",
+   "p4 cbr 970000",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1170000,
+  "error": null
+ },
+ {
+  "time": "0:06:42",
+  "variant": "NT",
+  "players": [
+   "TICHERFATINE",
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO",
+   "KAMBER",
+   "DURDEN"
+  ],
+  "starting_stacks": [
+   950000,
+   9330000,
+   1170000,
+   8880000,
+   1675000,
+   2905000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Qd4h",
+   "d dh p2 AsKh",
+   "d dh p3 7c3h",
+   "d dh p4 Ks2h",
+   "d dh p5 7s5h",
+   "d dh p6 JhTs",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 f"
+  ],
+  "pot": 200000,
+  "error": null
+ },
+ {
+  "time": "0:09:30",
+  "variant": "NT",
+  "players": [
+   "LIAO",
+   "OKAMOTO",
+   "KAMBER",
+   "DURDEN",
+   "TICHERFATINE",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   1010000,
+   8880000,
+   1675000,
+   2905000,
+   910000,
+   9530000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Jh5d",
+   "d dh p2 Tc7h",
+   "d dh p3 9h4c",
+   "d dh p4 Ts3c",
+   "d dh p5 As2s",
+   "d dh p6 7d3h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 910000",
+   "p6 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1110000,
+  "error": null
+ },
+ {
+  "time": "0:12:20",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KAMBER",
+   "DURDEN",
+   "TICHERFATINE",
+   "KERSTETTER",
+   "LIAO"
+  ],
+  "starting_stacks": [
+   8720000,
+   1675000,
+   2905000,
+   1110000,
+   9530000,
+   970000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p2 KsKd",
+   "d dh p5 Td9d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 160000",
+   "p6 f",
+   "p1 f",
+   "p2 cbr 500000",
+   "p5 f"
+  ],
+  "pot": 780000,
+  "error": null
+ },
+ {
+  "time": "0:13:00",
+  "variant": "NT",
+  "players": [
+   "KAMBER",
+   "DURDEN",
+   "TICHERFATINE",
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   1875000,
+   2905000,
+   1110000,
+   9370000,
+   970000,
+   8680000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 7h5h",
+   "d dh p2 Kc6h",
+   "d dh p3 9c3d",
+   "d dh p4 JdTs",
+   "d dh p5 7d6d",
+   "d dh p6 AdAc",
+   "p3 f",
+   "p4 cbr 160000",
+   "p5 f",
+   "p6 cbr 430000",
+   "p1 f",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 790000,
+  "error": null
+ },
+ {
+  "time": "0:14:42",
+  "variant": "NT",
+  "players": [
+   "DURDEN",
+   "TICHERFATINE",
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO",
+   "KAMBER"
+  ],
+  "starting_stacks": [
+   2745000,
+   1110000,
+   9210000,
+   970000,
+   9040000,
+   1835000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 8s4h",
+   "d dh p2 Ts6s",
+   "d dh p3 Td8d",
+   "d dh p4 7s4c",
+   "d dh p5 9s3c",
+   "d dh p6 2s2c",
+   "p3 cbr 160000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 360000,
+  "error": null
+ },
+ {
+  "time": "0:16:06",
+  "variant": "NT",
+  "players": [
+   "TICHERFATINE",
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO",
+   "KAMBER",
+   "DURDEN"
+  ],
+  "starting_stacks": [
+   950000,
+   9410000,
+   970000,
+   9040000,
+   1835000,
+   2705000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 6d5d",
+   "d dh p2 QdTc",
+   "d dh p3 Kc5c",
+   "d dh p4 7c3h",
+   "d dh p5 8s5h",
+   "d dh p6 8d7d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 160000",
+   "p1 f",
+   "p2 cbr 620000",
+   "p6 f"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "0:18:06",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO",
+   "KAMBER",
+   "DURDEN",
+   "TICHERFATINE"
+  ],
+  "starting_stacks": [
+   9610000,
+   970000,
+   9040000,
+   1835000,
+   2545000,
+   910000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 KhQd",
+   "d dh p2 9h5h",
+   "d dh p3 Jh6c",
+   "d dh p4 Jc4d",
+   "d dh p5 Th3c",
+   "d dh p6 KcJs",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 910000",
+   "p1 cc",
+   "p2 f",
+   "d db Ts3d8d",
+   "d db Jd",
+   "d db Kd"
+  ],
+  "pot": 1980000,
+  "error": null
+ },
+ {
+  "time": "0:21:24",
+  "variant": "NT",
+  "players": [
+   "LIAO",
+   "OKAMOTO",
+   "KAMBER",
+   "DURDEN",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   810000,
+   9040000,
+   1835000,
+   2545000,
+   10680000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Qd8h",
+   "d dh p2 3s2h",
+   "d dh p4 Qs3d",
+   "d dh p5 9d5c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cbr 180000",
+   "p1 f"
+  ],
+  "pot": 340000,
+  "error": null
+ },
+ {
+  "time": "0:23:18",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KAMBER",
+   "DURDEN",
+   "KERSTETTER",
+   "LIAO"
+  ],
+  "starting_stacks": [
+   9120000,
+   1835000,
+   2545000,
+   10680000,
+   730000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Ts8d",
+   "d dh p2 Jd7d",
+   "d dh p4 AdTc",
+   "p3 f",
+   "p4 cbr 160000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 5d4dTd",
+   "p2 cc",
+   "p4 cbr 90000",
+   "p2 cc",
+   "d db 6d",
+   "p2 cc",
+   "p4 cbr 260000",
+   "p2 cbr 600000",
+   "p4 cbr 1505000",
+   "p2 cc",
+   "d db 8h"
+  ],
+  "pot": 3630000,
+  "error": null
+ },
+ {
+  "time": "0:30:06",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "DURDEN",
+   "KERSTETTER",
+   "LIAO"
+  ],
+  "starting_stacks": [
+   9080000,
+   2545000,
+   12555000,
+   730000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Qc3c",
+   "d dh p2 2s2c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 160000",
+   "p2 cc",
+   "d db Ah6d8s",
+   "p1 cbr 110000",
+   "p2 f"
+  ],
+  "pot": 510000,
+  "error": null
+ },
+ {
+  "time": "0:32:24",
+  "variant": "NT",
+  "players": [
+   "DURDEN",
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   2305000,
+   12555000,
+   730000,
+   9320000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p2 5d4s",
+   "d dh p4 As3c",
+   "p3 f",
+   "p4 cbr 160000",
+   "p1 f",
+   "p2 cc",
+   "d db 7h5cKs",
+   "p2 cc",
+   "p4 cc",
+   "d db 3d",
+   "p2 cc",
+   "p4 cc",
+   "d db 4c",
+   "p2 cbr 150000",
+   "p4 cc"
+  ],
+  "pot": 740000,
+  "error": null
+ },
+ {
+  "time": "0:34:54",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO",
+   "DURDEN"
+  ],
+  "starting_stacks": [
+   12905000,
+   730000,
+   9010000,
+   2265000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Th8h",
+   "d dh p2 Jd9s",
+   "d dh p3 8c4d",
+   "d dh p4 Tc9d",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 650000",
+   "p2 f"
+  ],
+  "pot": 810000,
+  "error": null
+ },
+ {
+  "time": "0:36:36",
+  "variant": "NT",
+  "players": [
+   "LIAO",
+   "OKAMOTO",
+   "DURDEN",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   570000,
+   9010000,
+   2265000,
+   13065000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Qd5s",
+   "d dh p2 3s3d",
+   "d dh p3 As8c",
+   "d dh p4 Ah9h",
+   "p3 f",
+   "p4 cbr 160000",
+   "p1 f",
+   "p2 cc",
+   "d db 4d2d6d",
+   "p2 cc",
+   "p4 cbr 90000",
+   "p2 cc",
+   "d db 7h",
+   "p2 cc",
+   "p4 cc",
+   "d db Qh",
+   "p2 cc",
+   "p4 cc"
+  ],
+  "pot": 620000,
+  "error": null
+ },
+ {
+  "time": "0:39:30",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "DURDEN",
+   "KERSTETTER",
+   "LIAO"
+  ],
+  "starting_stacks": [
+   9300000,
+   2265000,
+   12815000,
+   530000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Tc4d",
+   "d dh p2 7h4h",
+   "d dh p3 AhKd",
+   "d dh p4 Jd6h",
+   "p3 cbr 160000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 360000,
+  "error": null
+ },
+ {
+  "time": "0:40:42",
+  "variant": "NT",
+  "players": [
+   "DURDEN",
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   2105000,
+   13015000,
+   530000,
+   9260000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Kc5h",
+   "d dh p2 Jh7d",
+   "d dh p4 8s8c",
+   "p3 f",
+   "p4 cbr 160000",
+   "p1 f",
+   "p2 cc",
+   "d db 5d9s3d",
+   "p2 cc",
+   "p4 cbr 90000",
+   "p2 cc",
+   "d db Js",
+   "p2 cc",
+   "p4 cc",
+   "d db As",
+   "p2 cc",
+   "p4 cc"
+  ],
+  "pot": 620000,
+  "error": null
+ },
+ {
+  "time": "0:43:12",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO",
+   "DURDEN"
+  ],
+  "starting_stacks": [
+   13305000,
+   530000,
+   9010000,
+   2065000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 6s2h",
+   "d dh p2 Ks7h",
+   "d dh p3 Td7d",
+   "d dh p4 9h7s",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 210000",
+   "p2 cbr 450000",
+   "p1 f"
+  ],
+  "pot": 740000,
+  "error": null
+ },
+ {
+  "time": "0:44:30",
+  "variant": "NT",
+  "players": [
+   "LIAO",
+   "OKAMOTO",
+   "DURDEN",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   740000,
+   9010000,
+   2065000,
+   13095000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Ah9d",
+   "d dh p2 Ad6s",
+   "d dh p3 7d6d",
+   "d dh p4 Kh6h",
+   "p3 f",
+   "p4 cbr 160000",
+   "p1 cbr 740000",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 1060000,
+  "error": null
+ },
+ {
+  "time": "0:46:36",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "DURDEN",
+   "KERSTETTER",
+   "LIAO"
+  ],
+  "starting_stacks": [
+   8850000,
+   2065000,
+   12935000,
+   1060000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 QsJd",
+   "d dh p2 6s6c",
+   "d dh p3 JsJc",
+   "d dh p4 9h8s",
+   "p3 cbr 160000",
+   "p4 f",
+   "p1 cbr 600000",
+   "p2 f",
+   "p3 cc",
+   "d db 7c6d7d",
+   "p1 cbr 520000",
+   "p3 cc",
+   "d db 7h",
+   "p1 cbr 1000000",
+   "p3 cc",
+   "d db 5d",
+   "p1 cc",
+   "p3 cc"
+  ],
+  "pot": 4400000,
+  "error": null
+ },
+ {
+  "time": "0:51:24",
+  "variant": "NT",
+  "players": [
+   "DURDEN",
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   1905000,
+   15215000,
+   1060000,
+   6730000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Th5d",
+   "d dh p2 Ad9c",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 200000,
+  "error": null
+ },
+ {
+  "time": "0:52:24",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO",
+   "DURDEN"
+  ],
+  "starting_stacks": [
+   15255000,
+   1060000,
+   6730000,
+   1865000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Qh7h",
+   "d dh p2 Jc9s",
+   "d dh p3 Ad4d",
+   "d dh p4 Kd3s",
+   "p3 cbr 160000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 360000,
+  "error": null
+ },
+ {
+  "time": "0:53:36",
+  "variant": "NT",
+  "players": [
+   "LIAO",
+   "OKAMOTO",
+   "DURDEN",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   900000,
+   6930000,
+   1865000,
+   15215000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 AdKd",
+   "d dh p2 Qc2s",
+   "d dh p3 KsJc",
+   "d dh p4 8h6s",
+   "p3 cbr 300000",
+   "p4 f",
+   "p1 cbr 900000",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 1360000,
+  "error": null
+ },
+ {
+  "time": "0:56:06",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "DURDEN",
+   "KERSTETTER",
+   "LIAO"
+  ],
+  "starting_stacks": [
+   6770000,
+   1565000,
+   15215000,
+   1360000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 8s7s",
+   "d dh p2 Js5s",
+   "d dh p3 Qd4c",
+   "d dh p4 Ac9c",
+   "p3 f",
+   "p4 cbr 1360000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1560000,
+  "error": null
+ },
+ {
+  "time": "0:57:30",
+  "variant": "NT",
+  "players": [
+   "DURDEN",
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   1405000,
+   15215000,
+   1560000,
+   6730000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 As7d",
+   "d dh p2 6c5s",
+   "d dh p3 6d3h",
+   "d dh p4 9h4d",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 200000,
+  "error": null
+ },
+ {
+  "time": "0:58:30",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO",
+   "DURDEN"
+  ],
+  "starting_stacks": [
+   15255000,
+   1560000,
+   6730000,
+   1365000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Ts4c",
+   "d dh p2 Qh8d",
+   "d dh p3 8s3s",
+   "d dh p4 7c5s",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 5c6s8c",
+   "p1 cbr 80000",
+   "p2 cc",
+   "d db 6d",
+   "p1 cbr 210000",
+   "p2 cc",
+   "d db Kc",
+   "p1 cbr 550000",
+   "p2 f"
+  ],
+  "pot": 1370000,
+  "error": null
+ },
+ {
+  "time": "1:03:36",
+  "variant": "NT",
+  "players": [
+   "LIAO",
+   "OKAMOTO",
+   "DURDEN",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   1110000,
+   6730000,
+   1365000,
+   15705000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 4c3h",
+   "d dh p2 JcTd",
+   "d dh p3 Kd6s",
+   "d dh p4 Kc7h",
+   "p3 f",
+   "p4 cbr 200000",
+   "p1 f",
+   "p2 cc",
+   "d db 5s2d9c",
+   "p2 cc",
+   "p4 cbr 120000",
+   "p2 f"
+  ],
+  "pot": 670000,
+  "error": null
+ },
+ {
+  "time": "1:04:42",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "DURDEN",
+   "KERSTETTER",
+   "LIAO"
+  ],
+  "starting_stacks": [
+   6430000,
+   1365000,
+   16055000,
+   1060000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 8c7c",
+   "d dh p2 KcJc",
+   "d dh p3 9h3c",
+   "d dh p4 KsKh",
+   "p3 f",
+   "p4 cbr 210000",
+   "p1 f",
+   "p2 cc",
+   "d db 8d9s4h",
+   "p2 cbr 850000",
+   "p4 cc",
+   "d db Qd",
+   "d db Ah"
+  ],
+  "pot": 2270000,
+  "error": null
+ },
+ {
+  "time": "1:07:18",
+  "variant": "NT",
+  "players": [
+   "DURDEN",
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   205000,
+   16055000,
+   2270000,
+   6380000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 8h3s",
+   "d dh p2 Jc9d",
+   "d dh p3 3h2c",
+   "d dh p4 7c6c",
+   "p3 f",
+   "p4 cbr 200000",
+   "p1 f",
+   "p2 cc",
+   "d db As3c6d",
+   "p2 cc",
+   "p4 cbr 100000",
+   "p2 f"
+  ],
+  "pot": 650000,
+  "error": null
+ },
+ {
+  "time": "1:09:12",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO",
+   "DURDEN"
+  ],
+  "starting_stacks": [
+   15755000,
+   2270000,
+   6730000,
+   155000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 7s2s",
+   "d dh p2 JsTs",
+   "d dh p4 Th6c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 2170000",
+   "p2 f"
+  ],
+  "pot": 2370000,
+  "error": null
+ },
+ {
+  "time": "1:10:12",
+  "variant": "NT",
+  "players": [
+   "LIAO",
+   "OKAMOTO",
+   "DURDEN",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   2070000,
+   6730000,
+   155000,
+   15955000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Kh3h",
+   "d dh p2 Td8h",
+   "d dh p3 Tc2d",
+   "d dh p4 7c4d",
+   "p3 f",
+   "p4 cbr 200000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 450000,
+  "error": null
+ },
+ {
+  "time": "1:11:18",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "DURDEN",
+   "KERSTETTER",
+   "LIAO"
+  ],
+  "starting_stacks": [
+   6530000,
+   155000,
+   16205000,
+   2020000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 9d2s",
+   "d dh p2 6h3s",
+   "d dh p3 Qh2h",
+   "d dh p4 As5d",
+   "p3 f",
+   "p4 cc",
+   "p1 f",
+   "d db 7h9cQc",
+   "d db 3c",
+   "d db Ks"
+  ],
+  "pot": 305000,
+  "error": "ValueError('the pot is 260000, but 305000 is shown')"
+ },
+ {
+  "time": "1:14:00",
+  "variant": "NT",
+  "players": [
+   "DURDEN",
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   305000,
+   16205000,
+   1920000,
+   6480000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 8s5d",
+   "d dh p2 Jh3d",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 250000,
+  "error": null
+ },
+ {
+  "time": "1:15:00",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO",
+   "DURDEN"
+  ],
+  "starting_stacks": [
+   16255000,
+   1920000,
+   6480000,
+   255000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Th2s",
+   "d dh p2 Qs3h",
+   "d dh p3 JcTd",
+   "d dh p4 9s2h",
+   "p3 cbr 200000",
+   "p4 f",
+   "p1 f",
+   "p2 cc",
+   "d db 4c7h4h",
+   "p2 cc",
+   "p3 cbr 125000",
+   "p2 f"
+  ],
+  "pot": 675000,
+  "error": null
+ },
+ {
+  "time": "1:16:30",
+  "variant": "NT",
+  "players": [
+   "LIAO",
+   "OKAMOTO",
+   "DURDEN",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   1620000,
+   6830000,
+   255000,
+   16205000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Ks8h",
+   "d dh p2 Qc6h",
+   "d dh p3 9h9d",
+   "d dh p4 Ad7d",
+   "p3 cbr 255000",
+   "p4 cbr 450000",
+   "p1 f",
+   "p2 f",
+   "d db 3s6sAc",
+   "d db Kh",
+   "d db 2s"
+  ],
+  "pot": 955000,
+  "error": null
+ },
+ {
+  "time": "1:18:54",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER",
+   "LIAO"
+  ],
+  "starting_stacks": [
+   6630000,
+   16710000,
+   1570000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Tc3c",
+   "d dh p2 KdQd",
+   "d dh p3 Qc7s",
+   "p3 f",
+   "p1 cc",
+   "p2 cbr 350000",
+   "p1 f"
+  ],
+  "pot": 550000,
+  "error": null
+ },
+ {
+  "time": "1:20:18",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   16810000,
+   1570000,
+   6530000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Ah9h",
+   "d dh p2 Qc6c",
+   "d dh p3 Ks8h",
+   "p3 cbr 200000",
+   "p1 cc",
+   "p2 cc",
+   "d db AsJcJh",
+   "p1 cc",
+   "p2 cc",
+   "p3 cc",
+   "d db 7c",
+   "p1 cc",
+   "p2 cc",
+   "p3 cbr 200000",
+   "p1 cc",
+   "p2 cc",
+   "d db 9d",
+   "p1 cc",
+   "p2 cc",
+   "p3 cc"
+  ],
+  "pot": 1300000,
+  "error": null
+ },
+ {
+  "time": "1:22:42",
+  "variant": "NT",
+  "players": [
+   "LIAO",
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   1070000,
+   6130000,
+   17710000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 5h2s",
+   "d dh p2 Th7h",
+   "d dh p3 8s2d",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 250000,
+  "error": null
+ },
+ {
+  "time": "1:23:24",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER",
+   "LIAO"
+  ],
+  "starting_stacks": [
+   6180000,
+   17710000,
+   1020000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Ks6s",
+   "d dh p2 Tc2d",
+   "d dh p3 As5h",
+   "p3 cbr 1020000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1270000,
+  "error": null
+ },
+ {
+  "time": "1:24:18",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   17510000,
+   1270000,
+   6130000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Ah7c",
+   "d dh p2 3h2c",
+   "d dh p3 AsTs",
+   "p3 cbr 200000",
+   "p1 cbr 875000",
+   "p2 f",
+   "p3 cc",
+   "d db 4d4s8h",
+   "p1 cbr 450000",
+   "p3 cc",
+   "d db 9c",
+   "p1 cc",
+   "p3 cbr 500000",
+   "p1 f"
+  ],
+  "pot": 3350000,
+  "error": null
+ },
+ {
+  "time": "1:28:36",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER",
+   "LIAO"
+  ],
+  "starting_stacks": [
+   7705000,
+   16185000,
+   1020000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Tc6c",
+   "d dh p2 QdTd",
+   "d dh p3 4h3s",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 7h9sAh",
+   "p1 cc",
+   "p2 cc",
+   "d db 3d",
+   "p1 cbr 175000",
+   "p2 f"
+  ],
+  "pot": 475000,
+  "error": null
+ },
+ {
+  "time": "1:29:42",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   15985000,
+   1020000,
+   7905000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 JdTc",
+   "d dh p2 Kd9s",
+   "p3 f",
+   "p1 cbr 920000",
+   "p2 f"
+  ],
+  "pot": 1120000,
+  "error": null
+ },
+ {
+  "time": "1:30:48",
+  "variant": "NT",
+  "players": [
+   "LIAO",
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   820000,
+   7905000,
+   16185000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 As3s",
+   "d dh p2 9h2h",
+   "d dh p3 Td5d",
+   "p3 f",
+   "p1 cbr 820000",
+   "p2 f"
+  ],
+  "pot": 1020000,
+  "error": null
+ },
+ {
+  "time": "1:31:36",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER",
+   "LIAO"
+  ],
+  "starting_stacks": [
+   7705000,
+   16185000,
+   1020000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 6s6d",
+   "d dh p2 AdTs",
+   "d dh p3 5s4d",
+   "p3 f",
+   "p1 cc",
+   "p2 cbr 350000",
+   "p1 cc",
+   "d db 2c3h4s",
+   "p1 cc",
+   "p2 cc",
+   "d db 8c",
+   "p1 cbr 400000",
+   "p2 cc",
+   "d db 3c",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 1600000,
+  "error": null
+ },
+ {
+  "time": "1:33:36",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   15335000,
+   1020000,
+   8555000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 7c5d",
+   "d dh p2 Ac3d",
+   "d dh p3 Ad9s",
+   "p3 cbr 200000",
+   "p1 f",
+   "p2 cc",
+   "d db QhKs6h",
+   "p2 cc",
+   "p3 cbr 100000",
+   "p2 f"
+  ],
+  "pot": 650000,
+  "error": null
+ },
+ {
+  "time": "1:35:18",
+  "variant": "NT",
+  "players": [
+   "LIAO",
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   720000,
+   8905000,
+   15285000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 8h2d",
+   "d dh p2 Qh7h",
+   "d dh p3 Kh2s",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 250000,
+  "error": null
+ },
+ {
+  "time": "1:36:30",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER",
+   "LIAO"
+  ],
+  "starting_stacks": [
+   8955000,
+   15285000,
+   670000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 QsJd",
+   "d dh p2 AsQh",
+   "d dh p3 Jc4s",
+   "p3 f",
+   "p1 cc",
+   "p2 cbr 350000",
+   "p1 cc",
+   "d db Th3s2c",
+   "p1 cc",
+   "p2 cbr 250000",
+   "p1 f"
+  ],
+  "pot": 1050000,
+  "error": null
+ },
+ {
+  "time": "1:37:48",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   15635000,
+   670000,
+   8605000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Jd2h",
+   "d dh p2 6c4s",
+   "d dh p3 4h3c",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 250000,
+  "error": null
+ },
+ {
+  "time": "1:38:30",
+  "variant": "NT",
+  "players": [
+   "LIAO",
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   720000,
+   8605000,
+   15585000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Td8s",
+   "d dh p2 Ad2c",
+   "d dh p3 Kc9s",
+   "p3 cbr 200000",
+   "p1 f",
+   "p2 cc",
+   "d db 9cKdQd",
+   "p2 cc",
+   "p3 cbr 250000",
+   "p2 f"
+  ],
+  "pot": 800000,
+  "error": null
+ },
+ {
+  "time": "1:39:48",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER",
+   "LIAO"
+  ],
+  "starting_stacks": [
+   8305000,
+   15935000,
+   670000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 8d5d",
+   "d dh p2 Ts8h",
+   "d dh p3 8c4c",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 9s8s3s",
+   "p1 cc",
+   "p2 cbr 100000",
+   "p1 cc",
+   "d db 6h",
+   "p1 cc",
+   "p2 cc",
+   "d db 7h",
+   "p1 cbr 200000",
+   "p2 cc"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "1:42:00",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   16335000,
+   670000,
+   7905000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 AcJc",
+   "d dh p2 Kh4c",
+   "d dh p3 8s4h",
+   "p3 f",
+   "p1 cbr 570000",
+   "p2 cc",
+   "d db Qh7c4s",
+   "d db Kc",
+   "d db Qd"
+  ],
+  "pot": 1240000,
+  "error": null
+ },
+ {
+  "time": "1:44:06",
+  "variant": "NT",
+  "players": [
+   "LIAO",
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   1240000,
+   7905000,
+   15765000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 AsQs",
+   "d dh p2 9d4c",
+   "d dh p3 9h8h",
+   "p3 cbr 200000",
+   "p1 cbr 1240000",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 1640000,
+  "error": null
+ },
+ {
+  "time": "1:46:00",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER",
+   "LIAO"
+  ],
+  "starting_stacks": [
+   7705000,
+   15565000,
+   1640000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Ks3h",
+   "d dh p2 Td6h",
+   "d dh p3 8s7s",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db Kc4hJs",
+   "p1 cbr 100000",
+   "p2 f"
+  ],
+  "pot": 400000,
+  "error": null
+ },
+ {
+  "time": "1:47:00",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   15365000,
+   1640000,
+   7905000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 QsJd",
+   "d dh p2 Kc8d",
+   "d dh p3 6d3c",
+   "p3 f",
+   "p1 cbr 1540000",
+   "p2 f"
+  ],
+  "pot": 1740000,
+  "error": null
+ },
+ {
+  "time": "1:47:48",
+  "variant": "NT",
+  "players": [
+   "LIAO",
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   1440000,
+   7905000,
+   15565000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Kd4s",
+   "d dh p2 Th3s",
+   "d dh p3 Ac3c",
+   "p3 cbr 200000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 450000,
+  "error": null
+ },
+ {
+  "time": "1:48:30",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER",
+   "LIAO"
+  ],
+  "starting_stacks": [
+   7705000,
+   15815000,
+   1390000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 7d5s",
+   "d dh p2 Kh3h",
+   "d dh p3 AcKs",
+   "p3 cbr 1390000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1640000,
+  "error": null
+ },
+ {
+  "time": "1:49:18",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   15615000,
+   1640000,
+   7655000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Js4d",
+   "d dh p2 QcTh",
+   "d dh p3 3d2s",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 250000,
+  "error": null
+ },
+ {
+  "time": "1:49:54",
+  "variant": "NT",
+  "players": [
+   "LIAO",
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   1690000,
+   7655000,
+   15565000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Qs6h",
+   "d dh p2 8s4s",
+   "d dh p3 7h6d",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 250000,
+  "error": null
+ },
+ {
+  "time": "1:50:30",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER",
+   "LIAO"
+  ],
+  "starting_stacks": [
+   7705000,
+   15565000,
+   1640000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Ks5d",
+   "d dh p2 6s2c",
+   "d dh p3 Ah8d",
+   "p3 cbr 1640000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1890000,
+  "error": null
+ },
+ {
+  "time": "1:51:30",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   15365000,
+   1890000,
+   7655000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Qh9h",
+   "d dh p2 8c3s",
+   "d dh p3 5d2d",
+   "p3 f",
+   "p1 cbr 1790000",
+   "p2 f"
+  ],
+  "pot": 1990000,
+  "error": null
+ },
+ {
+  "time": "1:52:06",
+  "variant": "NT",
+  "players": [
+   "LIAO",
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   1690000,
+   7655000,
+   15565000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Qc8h",
+   "d dh p2 Js6h",
+   "d dh p3 Jd3d",
+   "p3 cbr 200000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 450000,
+  "error": null
+ },
+ {
+  "time": "1:52:48",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER",
+   "LIAO"
+  ],
+  "starting_stacks": [
+   7455000,
+   15815000,
+   1640000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 8h2h",
+   "d dh p2 Qc7s",
+   "d dh p3 TsTd",
+   "p3 cbr 1640000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1890000,
+  "error": null
+ },
+ {
+  "time": "1:53:36",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "LIAO",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   15615000,
+   1890000,
+   7405000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 3h2s",
+   "d dh p2 4d3s",
+   "d dh p3 Td5s",
+   "p3 cbr 200000",
+   "p1 f",
+   "p2 cc",
+   "d db 7c3dKc",
+   "p2 cc",
+   "p3 cbr 100000",
+   "p2 cc",
+   "d db 2h",
+   "p2 cc",
+   "p3 cc",
+   "d db 6c",
+   "p2 cbr 200000",
+   "p3 f"
+  ],
+  "pot": 950000,
+  "error": null
+ },
+ {
+  "time": "1:55:30",
+  "variant": "NT",
+  "players": [
+   "LIAO",
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   2240000,
+   7105000,
+   15565000
+  ],
+  "antes": [
+   0,
+   100000,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 QsQh",
+   "d dh p2 KdKc",
+   "d dh p3 As9h",
+   "p3 cbr 200000",
+   "p1 cbr 850000",
+   "p2 cbr 2240000",
+   "p3 f",
+   "p1 cc",
+   "d db Ks4h7h"
+  ],
+  "pot": 4780000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "2:09:00",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   15250000,
+   9640000
+  ],
+  "antes": [
+   0,
+   100000
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 9s6d",
+   "d dh p2 KcJs",
+   "p2 cbr 250000",
+   "p1 cc",
+   "d db As6sJh",
+   "p1 cc",
+   "p2 cbr 200000",
+   "p1 cc",
+   "d db Qc",
+   "p1 cc",
+   "p2 cc",
+   "d db 3d",
+   "p1 cc",
+   "p2 cbr 250000",
+   "p1 cc"
+  ],
+  "pot": 1500000,
+  "error": null
+ },
+ {
+  "time": "2:11:48",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   10440000,
+   14450000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Qh8h",
+   "d dh p2 4d2d",
+   "p2 cc",
+   "p1 cbr 400000",
+   "p2 cc",
+   "d db JcQcAs",
+   "p1 cc",
+   "p2 cc",
+   "d db 7s",
+   "p1 cbr 500000",
+   "p2 f"
+  ],
+  "pot": 1420000,
+  "error": null
+ },
+ {
+  "time": "2:13:00",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   14050000,
+   10840000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Qd7h",
+   "d dh p2 Js7c",
+   "p2 cbr 275000",
+   "p1 cc",
+   "d db Th7s8d",
+   "p1 cc",
+   "p2 cc",
+   "d db 9h",
+   "p1 cc",
+   "p2 cbr 300000",
+   "p1 cc",
+   "d db 4s",
+   "p1 cc",
+   "p2 cbr 800000",
+   "p1 f"
+  ],
+  "pot": 2070000,
+  "error": null
+ },
+ {
+  "time": "2:15:48",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   11535000,
+   13355000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 QsQh",
+   "d dh p2 Jc5d",
+   "p2 cbr 250000",
+   "p1 cbr 900000",
+   "p2 f"
+  ],
+  "pot": 1270000,
+  "error": null
+ },
+ {
+  "time": "2:17:12",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   13105000,
+   11785000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Ad2s",
+   "d dh p2 Jh7h",
+   "p2 cbr 275000",
+   "p1 cc",
+   "d db KdKs8d",
+   "p1 cc",
+   "p2 cc",
+   "d db 4s",
+   "p1 cc",
+   "p2 cc",
+   "d db 5d",
+   "p1 cbr 200000",
+   "p2 f"
+  ],
+  "pot": 870000,
+  "error": null
+ },
+ {
+  "time": "2:19:18",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   11510000,
+   13380000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Jd7h",
+   "d dh p2 9c5d",
+   "p2 cbr 250000",
+   "p1 cc",
+   "d db 5sJsQs",
+   "p1 cc",
+   "p2 cc",
+   "d db 7c",
+   "p1 cbr 475000",
+   "p2 f"
+  ],
+  "pot": 1095000,
+  "error": null
+ },
+ {
+  "time": "2:20:48",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   13130000,
+   11760000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Qh4s",
+   "d dh p2 6d5c",
+   "p2 cbr 275000",
+   "p1 cbr 850000",
+   "p2 f"
+  ],
+  "pot": 1245000,
+  "error": null
+ },
+ {
+  "time": "2:22:00",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   11485000,
+   13405000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Kc8c",
+   "d dh p2 3d2s",
+   "p2 cc",
+   "p1 cbr 400000",
+   "p2 f"
+  ],
+  "pot": 640000,
+  "error": null
+ },
+ {
+  "time": "2:22:54",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   13285000,
+   11605000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 AcQh",
+   "d dh p2 9h2s",
+   "p2 f"
+  ],
+  "pot": 300000,
+  "error": null
+ },
+ {
+  "time": "2:23:48",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   11545000,
+   13345000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 As6h",
+   "d dh p2 ThTd",
+   "p2 cbr 250000",
+   "p1 cc",
+   "d db Kc9c3h",
+   "p1 cc",
+   "p2 cbr 200000",
+   "p1 cc",
+   "d db 2s",
+   "p1 cc",
+   "p2 cc",
+   "d db 3d",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 1020000,
+  "error": null
+ },
+ {
+  "time": "2:25:54",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   13915000,
+   10975000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 5h5c",
+   "d dh p2 Td7c",
+   "p2 cbr 275000",
+   "p1 cc",
+   "d db As4cQc",
+   "p1 cc",
+   "p2 cbr 200000",
+   "p1 cc",
+   "d db 9h",
+   "p1 cc",
+   "p2 cc",
+   "d db 6h",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 1070000,
+  "error": null
+ },
+ {
+  "time": "2:28:00",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   10500000,
+   14390000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Qs4h",
+   "d dh p2 9d5d",
+   "p2 cc",
+   "p1 cc",
+   "d db Ac6h6s",
+   "p1 cc",
+   "p2 cbr 125000",
+   "p1 cc",
+   "d db 7h",
+   "p1 cc",
+   "p2 cc",
+   "d db Td",
+   "p1 cbr 425000",
+   "p2 f"
+  ],
+  "pot": 1035000,
+  "error": null
+ },
+ {
+  "time": "2:29:54",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   14145000,
+   10745000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 8h6c",
+   "d dh p2 6d3s",
+   "p2 cbr 275000",
+   "p1 cc",
+   "d db Jc9sKc",
+   "p1 cc",
+   "p2 cbr 175000",
+   "p1 f"
+  ],
+  "pot": 845000,
+  "error": null
+ },
+ {
+  "time": "2:31:24",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   11140000,
+   13750000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 6h5d",
+   "d dh p2 6c2s",
+   "p2 f"
+  ],
+  "pot": 300000,
+  "error": null
+ },
+ {
+  "time": "2:32:00",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   13690000,
+   11200000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Td9c",
+   "d dh p2 AsTs",
+   "p2 cbr 275000",
+   "p1 cc",
+   "d db 3c5d2c",
+   "p1 cc",
+   "p2 cc",
+   "d db Js",
+   "p1 cc",
+   "p2 cc",
+   "d db 9s",
+   "p1 cbr 250000",
+   "p2 cc"
+  ],
+  "pot": 1170000,
+  "error": null
+ },
+ {
+  "time": "2:34:30",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   10675000,
+   14215000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Qd5h",
+   "d dh p2 Jd9s",
+   "p2 cbr 250000",
+   "p1 cc",
+   "d db 4dAcTs",
+   "p1 cc",
+   "p2 cbr 210000",
+   "p1 cbr 650000",
+   "p2 f"
+  ],
+  "pot": 1480000,
+  "error": null
+ },
+ {
+  "time": "2:36:18",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   13755000,
+   11135000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 8d5s",
+   "d dh p2 Kd5c",
+   "p2 cbr 275000",
+   "p1 cc",
+   "d db 6h8hQc",
+   "p1 cc",
+   "p2 cc",
+   "d db Kh",
+   "p1 cc",
+   "p2 cbr 375000",
+   "p1 cc",
+   "d db Qh",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 1420000,
+  "error": null
+ },
+ {
+  "time": "2:38:24",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   11905000,
+   12985000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 JcTs",
+   "d dh p2 7d2d",
+   "p2 cbr 250000",
+   "p1 cc",
+   "d db 3c9hAd",
+   "p1 cc",
+   "p2 cbr 200000",
+   "p1 f"
+  ],
+  "pot": 820000,
+  "error": null
+ },
+ {
+  "time": "2:39:54",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   13355000,
+   11535000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Js4d",
+   "d dh p2 Kc7s",
+   "p2 cc",
+   "p1 cc",
+   "d db 5c4s7h",
+   "p1 cc",
+   "p2 cbr 125000",
+   "p1 cc",
+   "d db Jd",
+   "p1 cc",
+   "p2 cbr 350000",
+   "p1 cc",
+   "d db Jh",
+   "p1 cbr 1300000",
+   "p2 f"
+  ],
+  "pot": 2610000,
+  "error": null
+ },
+ {
+  "time": "2:42:42",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   10940000,
+   13950000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Qs6c",
+   "d dh p2 5s4d",
+   "p2 cbr 250000",
+   "p1 cc",
+   "d db 4c2dJc",
+   "p1 cc",
+   "p2 cc",
+   "d db Ac",
+   "p1 cc",
+   "p2 cc",
+   "d db 3c",
+   "p1 cbr 1000000",
+   "p2 f"
+  ],
+  "pot": 1620000,
+  "error": null
+ },
+ {
+  "time": "2:44:18",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   13700000,
+   11190000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Ks6h",
+   "d dh p2 Ad7h",
+   "p2 cc",
+   "p1 cbr 500000",
+   "p2 cc",
+   "d db 5dQs3c",
+   "p1 cbr 300000",
+   "p2 cc",
+   "d db Js",
+   "p1 cc",
+   "p2 cbr 800000",
+   "p1 f"
+  ],
+  "pot": 2520000,
+  "error": null
+ },
+ {
+  "time": "2:46:24",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   12110000,
+   12780000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 AhJs",
+   "d dh p2 6h5c",
+   "p2 cc",
+   "p1 cbr 400000",
+   "p2 cc",
+   "d db 8cTc2h",
+   "p1 cc",
+   "p2 cc",
+   "d db 6c",
+   "p1 cc",
+   "p2 cc",
+   "d db Jc",
+   "p1 cbr 225000",
+   "p2 cc"
+  ],
+  "pot": 1370000,
+  "error": null
+ },
+ {
+  "time": "2:48:30",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   13525000,
+   11365000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Tc7s",
+   "d dh p2 5c4c",
+   "p2 cbr 275000",
+   "p1 cc",
+   "d db 4d9c3s",
+   "p1 cc",
+   "p2 cbr 175000",
+   "p1 f"
+  ],
+  "pot": 845000,
+  "error": null
+ },
+ {
+  "time": "2:49:48",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   11760000,
+   13130000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Ah2s",
+   "d dh p2 Th8d",
+   "p2 cbr 250000",
+   "p1 cc",
+   "d db 2h9h7s",
+   "p1 cc",
+   "p2 cbr 200000",
+   "p1 cc",
+   "d db 2d",
+   "p1 cbr 400000",
+   "p2 cc",
+   "d db Ad",
+   "p1 cbr 1500000",
+   "p2 cbr 3500000",
+   "p1 cc"
+  ],
+  "pot": 8820000,
+  "error": null
+ },
+ {
+  "time": "2:53:48",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   8780000,
+   16110000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Ad7h",
+   "d dh p2 Jc8s",
+   "p2 cbr 250000",
+   "p1 cc",
+   "d db 3cQc9d",
+   "p1 cc",
+   "p2 cbr 175000",
+   "p1 f"
+  ],
+  "pot": 795000,
+  "error": null
+ },
+ {
+  "time": "2:55:18",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   16480000,
+   8410000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Kh9h",
+   "d dh p2 9d6h",
+   "p2 cbr 250000",
+   "p1 cbr 900000",
+   "p2 f"
+  ],
+  "pot": 1270000,
+  "error": null
+ },
+ {
+  "time": "2:56:40",
+  "variant": "NT",
+  "players": [
+   "JORSTAD-LEONARD",
+   "KERSTETTER-PAGGEOT"
+  ],
+  "starting_stacks": [
+   12000000,
+   6250000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 7h7d",
+   "d dh p2 KdJc",
+   "p2 cc",
+   "p1 cbr 6250000",
+   "p2 cc",
+   "d db 8cAc8h",
+   "d db 4d",
+   "d db 3d"
+  ],
+  "pot": 12750000,
+  "error": null
+ },
+ {
+  "time": "2:58:20",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   17100000,
+   7790000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 QsJc",
+   "d dh p2 7h5c",
+   "p2 cbr 250000",
+   "p1 cc",
+   "d db AsJs3h",
+   "p1 cc",
+   "p2 cbr 175000",
+   "p1 cc",
+   "d db 6s",
+   "p1 cc",
+   "p2 cc",
+   "d db 8d",
+   "p1 cbr 225000",
+   "p2 f"
+  ],
+  "pot": 1195000,
+  "error": null
+ },
+ {
+  "time": "2:59:48",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   7365000,
+   17525000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 As6s",
+   "d dh p2 Ts4h",
+   "p2 cc",
+   "p1 cbr 400000",
+   "p2 f"
+  ],
+  "pot": 640000,
+  "error": null
+ },
+ {
+  "time": "3:01:12",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   17405000,
+   7485000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Ts8c",
+   "d dh p2 JdTh",
+   "p2 cc",
+   "p1 cc",
+   "d db 7s2cAd",
+   "p1 cc",
+   "p2 cc",
+   "d db Jh",
+   "p1 cbr 150000",
+   "p2 cc",
+   "d db As",
+   "p1 cc",
+   "p2 cbr 350000",
+   "p1 f"
+  ],
+  "pot": 1010000,
+  "error": null
+ },
+ {
+  "time": "3:03:12",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   7875000,
+   17015000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Ks5h",
+   "d dh p2 Js7c",
+   "p2 cbr 250000",
+   "p1 cc",
+   "d db 7hQcTc",
+   "p1 cc",
+   "p2 cc",
+   "d db 3d",
+   "p1 cc",
+   "p2 cbr 200000",
+   "p1 f"
+  ],
+  "pot": 820000,
+  "error": null
+ },
+ {
+  "time": "3:05:00",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   17385000,
+   7505000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 8h4s",
+   "d dh p2 Tc9s",
+   "p2 cbr 250000",
+   "p1 f"
+  ],
+  "pot": 490000,
+  "error": null
+ },
+ {
+  "time": "3:05:42",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   7745000,
+   17145000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 8s7h",
+   "d dh p2 JsTh",
+   "p2 cbr 250000",
+   "p1 cc",
+   "d db As9d3h",
+   "p1 cc",
+   "p2 cbr 175000",
+   "p1 f"
+  ],
+  "pot": 795000,
+  "error": null
+ },
+ {
+  "time": "3:07:00",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   17515000,
+   7375000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 9c8h",
+   "d dh p2 As5h",
+   "p2 cbr 250000",
+   "p1 cc",
+   "d db 7d8cJc",
+   "p1 cc",
+   "p2 cc",
+   "d db 6h",
+   "p1 cbr 300000",
+   "p2 cc",
+   "d db 3d",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 1220000,
+  "error": null
+ },
+ {
+  "time": "3:08:48",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   6825000,
+   18065000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 4s3d",
+   "d dh p2 7d6d",
+   "p2 cbr 250000",
+   "p1 cc",
+   "d db Kc7c2c",
+   "p1 cc",
+   "p2 cc",
+   "d db 5s",
+   "p1 cbr 300000",
+   "p2 cc",
+   "d db Js",
+   "p1 cbr 500000",
+   "p2 f"
+  ],
+  "pot": 1720000,
+  "error": null
+ },
+ {
+  "time": "3:10:36",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   17515000,
+   7375000
+  ],
+  "antes": [
+   0,
+   120000
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Qs3d",
+   "d dh p2 Jh8c",
+   "p2 cbr 250000",
+   "p1 cc",
+   "d db 4hAcQc",
+   "p1 cc",
+   "p2 cbr 200000",
+   "p1 cc",
+   "d db 9d",
+   "p1 cc",
+   "p2 cbr 600000",
+   "p1 cc",
+   "d db 8s",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 2220000,
+  "error": null
+ },
+ {
+  "time": "3:13:30",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   6325000,
+   18565000
+  ],
+  "antes": [
+   0,
+   160000
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 6c3h",
+   "d dh p2 Kd2c",
+   "p2 cbr 325000",
+   "p1 f"
+  ],
+  "pot": 645000,
+  "error": null
+ },
+ {
+  "time": "3:13:48",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   18885000,
+   6005000
+  ],
+  "antes": [
+   0,
+   160000
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Qs3d",
+   "d dh p2 AhTh",
+   "p2 cc",
+   "p1 cbr 500000",
+   "p2 cc",
+   "d db 6c3sQc",
+   "p1 cbr 400000",
+   "p2 f"
+  ],
+  "pot": 1560000,
+  "error": null
+ },
+ {
+  "time": "3:15:36",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   5505000,
+   19385000
+  ],
+  "antes": [
+   0,
+   160000
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Ks9c",
+   "d dh p2 KdQd",
+   "p2 cbr 325000",
+   "p1 cc",
+   "d db 3sQs9d",
+   "p1 cc",
+   "p2 cbr 200000",
+   "p1 cc",
+   "d db As",
+   "p1 cc",
+   "p2 cc",
+   "d db 7d",
+   "p1 cc",
+   "p2 cbr 450000",
+   "p1 cc"
+  ],
+  "pot": 2110000,
+  "error": null
+ },
+ {
+  "time": "3:18:06",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   20520000,
+   4370000
+  ],
+  "antes": [
+   0,
+   160000
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 6h5d",
+   "d dh p2 KcJs",
+   "p2 cc",
+   "p1 cc",
+   "d db 7d3dAs",
+   "p1 cc",
+   "p2 cc",
+   "d db Qc",
+   "p1 cc",
+   "p2 cc",
+   "d db Ad",
+   "p1 cbr 200000",
+   "p2 cc"
+  ],
+  "pot": 880000,
+  "error": null
+ },
+ {
+  "time": "3:20:58",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   4890000,
+   20000000
+  ],
+  "antes": [
+   0,
+   160000
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 8h7d",
+   "d dh p2 Qs8d",
+   "p2 cbr 325000",
+   "p1 cc",
+   "d db TsJd6s",
+   "p1 cc",
+   "p2 cbr 200000",
+   "p1 cbr 775000",
+   "p2 f"
+  ],
+  "pot": 1785000,
+  "error": null
+ },
+ {
+  "time": "3:21:42",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   19475000,
+   5415000
+  ],
+  "antes": [
+   0,
+   160000
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Ts3d",
+   "d dh p2 Ks3c",
+   "p2 cbr 350000",
+   "p1 cc",
+   "d db 3h5sTc",
+   "p1 cc",
+   "p2 cc",
+   "d db 4d",
+   "p1 cbr 400000",
+   "p2 cc",
+   "d db Ah",
+   "p1 cbr 800000",
+   "p2 f"
+  ],
+  "pot": 2460000,
+  "error": null
+ },
+ {
+  "time": "3:24:00",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   4665000,
+   20225000
+  ],
+  "antes": [
+   0,
+   160000
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 7d4c",
+   "d dh p2 Tc9s",
+   "p2 cc",
+   "p1 cc",
+   "d db AhKh7s",
+   "p1 cc",
+   "p2 cc",
+   "d db Td",
+   "p1 cc",
+   "p2 cc",
+   "d db As",
+   "p1 cc",
+   "p2 cbr 200000",
+   "p1 cc"
+  ],
+  "pot": 880000,
+  "error": null
+ },
+ {
+  "time": "3:25:36",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   20745000,
+   4145000
+  ],
+  "antes": [
+   0,
+   160000
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 QsTs",
+   "d dh p2 5d3s",
+   "p2 cc",
+   "p1 cbr 425000",
+   "p2 f"
+  ],
+  "pot": 745000,
+  "error": null
+ },
+ {
+  "time": "3:27:00",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   3985000,
+   20905000
+  ],
+  "antes": [
+   0,
+   160000
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 6h2c",
+   "d dh p2 8d2d",
+   "p2 cc",
+   "p1 cc",
+   "d db 7hQs5c",
+   "p1 cc",
+   "p2 cc",
+   "d db 4d",
+   "p1 cbr 200000",
+   "p2 f"
+  ],
+  "pot": 680000,
+  "error": null
+ },
+ {
+  "time": "3:28:36",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   20745000,
+   4145000
+  ],
+  "antes": [
+   0,
+   160000
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Qs5d",
+   "d dh p2 Qc2c",
+   "p2 cbr 350000",
+   "p1 cc",
+   "d db TcTd3d",
+   "p1 cc",
+   "p2 cbr 190000",
+   "p1 f"
+  ],
+  "pot": 1050000,
+  "error": null
+ },
+ {
+  "time": "3:30:00",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   4655000,
+   20235000
+  ],
+  "antes": [
+   0,
+   160000
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Kh7c",
+   "d dh p2 9s6c",
+   "p2 cbr 325000",
+   "p1 cc",
+   "d db 3c8s6d",
+   "p1 cc",
+   "p2 cbr 200000",
+   "p1 f"
+  ],
+  "pot": 1010000,
+  "error": null
+ },
+ {
+  "time": "3:31:18",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   20720000,
+   4170000
+  ],
+  "antes": [
+   0,
+   160000
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Qs8d",
+   "d dh p2 Kh5h",
+   "p2 cbr 350000",
+   "p1 cc",
+   "d db 2sAs8h",
+   "p1 cc",
+   "p2 cc",
+   "d db Ks",
+   "p1 cc",
+   "p2 cbr 350000",
+   "p1 cc",
+   "d db Qd",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 1560000,
+  "error": null
+ },
+ {
+  "time": "3:33:12",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   3470000,
+   21420000
+  ],
+  "antes": [
+   0,
+   160000
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Js8d",
+   "d dh p2 Jd4d",
+   "p2 cbr 325000",
+   "p1 cc",
+   "d db Ad8s2s",
+   "p1 cc",
+   "p2 cbr 200000",
+   "p1 cc",
+   "d db Th",
+   "p1 cc",
+   "p2 cbr 500000",
+   "p1 cc",
+   "d db 2d",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 2210000,
+  "error": null
+ },
+ {
+  "time": "3:35:36",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   20395000,
+   4495000
+  ],
+  "antes": [
+   0,
+   160000
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 9c6h",
+   "d dh p2 9s8h",
+   "p2 cbr 350000",
+   "p1 cc",
+   "d db 3hKd5c",
+   "p1 cc",
+   "p2 cbr 225000",
+   "p1 cbr 700000",
+   "p2 f"
+  ],
+  "pot": 1785000,
+  "error": null
+ },
+ {
+  "time": "3:37:00",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER",
+   "OKAMOTO"
+  ],
+  "starting_stacks": [
+   3920000,
+   20970000
+  ],
+  "antes": [
+   0,
+   160000
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 5h2d",
+   "d dh p2 4c2s",
+   "p2 cc",
+   "p1 cc",
+   "d db JcAcTd",
+   "p1 cc",
+   "p2 cc",
+   "d db Kd",
+   "p1 cc",
+   "p2 cbr 160000",
+   "p1 f"
+  ],
+  "pot": 640000,
+  "error": null
+ },
+ {
+  "time": "3:38:24",
+  "variant": "NT",
+  "players": [
+   "OKAMOTO",
+   "KERSTETTER"
+  ],
+  "starting_stacks": [
+   21290000,
+   3600000
+  ],
+  "antes": [
+   0,
+   160000
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 9s5d",
+   "d dh p2 Ad7h",
+   "p2 cc",
+   "p1 cc",
+   "d db 9dAcTs",
+   "p1 cc",
+   "p2 cbr 200000",
+   "p1 cc",
+   "d db 5h",
+   "p1 cc",
+   "p2 cbr 550000",
+   "p1 cbr 3240000",
+   "p2 cc"
+  ],
+  "pot": 7360000,
+  "error": "ValueError('the hand is unfinished')"
+ }
+]

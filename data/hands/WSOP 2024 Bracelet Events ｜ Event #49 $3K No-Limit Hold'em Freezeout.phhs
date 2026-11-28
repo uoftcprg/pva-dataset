@@ -1,0 +1,2033 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [11650000, 4425000, 12775000, 4675000, 16575000]
+actions = ['d dh p1 9d7s', 'd dh p2 AdJh', 'd dh p3 JsJc', 'd dh p4 Qc4c', 'd dh p5 Ks9s', 'p3 cbr 500000', 'p4 f', 'p5 cbr 1300000', 'p1 f', 'p2 f', 'p3 cbr 3600000', 'p5 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 1
+players = ['HOY', 'STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV']
+finishing_stacks = [11525000, 3925000, 14700000, 4675000, 15275000]
+_time = '0:01:18'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [3925000, 14700000, 4675000, 15275000, 11525000]
+actions = ['d dh p1 As8d', 'd dh p2 7s6s', 'd dh p3 Js3c', 'd dh p4 Td6c', 'd dh p5 9c8c', 'p3 f', 'p4 f', 'p5 cbr 500000', 'p1 cbr 3925000', 'p2 f', 'p5 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 2
+players = ['STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY']
+finishing_stacks = [4925000, 14200000, 4675000, 15275000, 11025000]
+_time = '0:03:42'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [14200000, 4675000, 15275000, 11025000, 4925000]
+actions = ['d dh p1 Tc5h', 'd dh p2 4c2s', 'd dh p3 Th5s', 'd dh p4 Kc6s', 'd dh p5 Qd7c', 'p3 f', 'p4 f', 'p5 f', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 3
+players = ['MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY', 'STAMM']
+finishing_stacks = [14075000, 4800000, 15275000, 11025000, 4925000]
+_time = '0:05:06'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [4800000, 15275000, 11025000, 4925000, 14075000]
+actions = ['d dh p1 Ts7c', 'd dh p2 9s5s', 'd dh p3 AcTh', 'd dh p4 Ad2s', 'd dh p5 ????', 'p3 cbr 500000', 'p4 f', 'p5 f', 'p1 f', 'p2 cc', 'd db 9d2hQh', 'p2 cc', 'p3 cbr 400000', 'p2 cc', 'd db 7h', 'p2 cc', 'p3 cc', 'd db 4s', 'p2 cc', 'p3 cc', 'p2 sm 9s5s', 'p3 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 4
+players = ['SCHWARTZ', 'YOSIFOV', 'HOY', 'STAMM', 'MELSON']
+finishing_stacks = [4675000, 16300000, 10125000, 4925000, 14075000]
+_time = '0:06:00'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [16300000, 10125000, 4925000, 14075000, 4675000]
+actions = ['d dh p1 8s2c', 'd dh p2 9h7h', 'd dh p3 KhJs', 'd dh p4 ????', 'd dh p5 Th7d', 'p3 cbr 600000', 'p4 f', 'p5 f', 'p1 f', 'p2 cc', 'd db Ad9c6h', 'p2 cc', 'p3 cbr 400000', 'p2 cc', 'd db 3d', 'p2 cc', 'p3 cbr 900000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 5
+players = ['YOSIFOV', 'HOY', 'STAMM', 'MELSON', 'SCHWARTZ']
+finishing_stacks = [16150000, 8825000, 6375000, 14075000, 4675000]
+_time = '0:09:18'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [8825000, 6375000, 14075000, 4675000, 16150000]
+actions = ['d dh p1 Qc2s', 'd dh p2 8d6c', 'd dh p3 As6d', 'd dh p4 Ah2d', 'd dh p5 8s8c', 'p3 f', 'p4 f', 'p5 cbr 600000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 6
+players = ['HOY', 'STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV']
+finishing_stacks = [8675000, 5775000, 14075000, 4675000, 16900000]
+_time = '0:11:36'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [5775000, 14075000, 4675000, 16900000, 8675000]
+actions = ['d dh p1 Qh5c', 'd dh p2 Kd2h', 'd dh p3 Kc6c', 'd dh p4 AdTs', 'd dh p5 Th5d', 'p3 f', 'p4 cbr 600000', 'p5 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 7
+players = ['STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY']
+finishing_stacks = [5625000, 13475000, 4675000, 17650000, 8675000]
+_time = '0:12:48'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [13475000, 4675000, 17650000, 8675000, 5625000]
+actions = ['d dh p1 9s7s', 'd dh p2 QsTc', 'd dh p3 8c6d', 'd dh p4 4d2d', 'd dh p5 9d6h', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db Th7c8h', 'p1 cc', 'p2 cbr 425000', 'p1 cc', 'd db Ad', 'p1 cc', 'p2 cc', 'd db Qc', 'p1 cc', 'p2 cbr 650000', 'p1 cc', 'p2 sm QsTc', 'p1 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 8
+players = ['MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY', 'STAMM']
+finishing_stacks = [12100000, 6050000, 17650000, 8675000, 5625000]
+_time = '0:14:24'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [6050000, 17650000, 8675000, 5625000, 12100000]
+actions = ['d dh p1 9s2c', 'd dh p2 9h4c', 'd dh p3 Qc6c', 'd dh p4 Kh7d', 'd dh p5 Th5c', 'p3 f', 'p4 f', 'p5 f', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 9
+players = ['SCHWARTZ', 'YOSIFOV', 'HOY', 'STAMM', 'MELSON']
+finishing_stacks = [5900000, 17800000, 8675000, 5625000, 12100000]
+_time = '0:17:12'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [17800000, 8675000, 5625000, 12100000, 5900000]
+actions = ['d dh p1 7c3d', 'd dh p2 Kd4s', 'd dh p3 Ac3h', 'd dh p4 9c3c', 'd dh p5 AhTd', 'p3 f', 'p4 f', 'p5 cbr 600000', 'p1 f', 'p2 cc', 'd db 7s8hAd', 'p2 cc', 'p5 cbr 825000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 10
+players = ['YOSIFOV', 'HOY', 'STAMM', 'MELSON', 'SCHWARTZ']
+finishing_stacks = [17650000, 7775000, 5625000, 12100000, 6950000]
+_time = '0:18:18'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [7775000, 5625000, 12100000, 6950000, 17650000]
+actions = ['d dh p1 Qs5h', 'd dh p2 Qh8c', 'd dh p3 4h4c', 'd dh p4 5d3d', 'd dh p5 9s3s', 'p3 cbr 600000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 11
+players = ['HOY', 'STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV']
+finishing_stacks = [7625000, 5025000, 12850000, 6950000, 17650000]
+_time = '0:20:30'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [5025000, 12850000, 6950000, 17650000, 7625000]
+actions = ['d dh p1 7d3h', 'd dh p2 As9s', 'd dh p3 3s2d', 'd dh p4 JdTd', 'd dh p5 Kc4s', 'p3 f', 'p4 cbr 600000', 'p5 f', 'p1 f', 'p2 cc', 'd db Kd8s8c', 'p2 cc', 'p4 cbr 450000', 'p2 cc', 'd db 6s', 'p2 cc', 'p4 cc', 'd db 7s', 'p2 cbr 1300000', 'p4 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 12
+players = ['STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY']
+finishing_stacks = [4875000, 14050000, 6950000, 16600000, 7625000]
+_time = '0:21:36'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [14050000, 6950000, 16600000, 7625000, 4875000]
+actions = ['d dh p1 Kd8s', 'd dh p2 Jh4h', 'd dh p3 Ks7s', 'd dh p4 QhJs', 'd dh p5 5s3d', 'p3 cbr 600000', 'p4 cc', 'p5 f', 'p1 cbr 2500000', 'p2 f', 'p3 f', 'p4 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 13
+players = ['MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY', 'STAMM']
+finishing_stacks = [15850000, 6350000, 16000000, 7025000, 4875000]
+_time = '0:24:06'
+
+[14]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [6350000, 16000000, 7025000, 4875000, 15850000]
+actions = ['d dh p1 Ks2s', 'd dh p2 Ts8s', 'd dh p3 Td5d', 'd dh p4 Jd9d', 'd dh p5 ????', 'p3 f', 'p4 cbr 600000', 'p5 f', 'p1 f', 'p2 cc', 'd db 9s7d8h', 'p2 cc', 'p4 cbr 700000', 'p2 cbr 4275000', 'p4 cc', 'p2 sm Ts8s', 'p4 sm Jd9d', 'd db Ac', 'd db Qh']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 14
+players = ['SCHWARTZ', 'YOSIFOV', 'HOY', 'STAMM', 'MELSON']
+finishing_stacks = [6200000, 10825000, 7025000, 10200000, 15850000]
+_time = '0:26:18'
+
+[15]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [10825000, 7025000, 10200000, 15850000, 6200000]
+actions = ['d dh p1 Qh9c', 'd dh p2 Kd9d', 'd dh p3 Ts8d', 'd dh p4 As3h', 'd dh p5 Qd2s', 'p3 f', 'p4 cbr 600000', 'p5 f', 'p1 f', 'p2 cc', 'd db 7d7cTd', 'p2 cc', 'p4 cc', 'd db 6d', 'p2 cbr 500000', 'p4 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 15
+players = ['YOSIFOV', 'HOY', 'STAMM', 'MELSON', 'SCHWARTZ']
+finishing_stacks = [10675000, 7775000, 10200000, 15250000, 6200000]
+_time = '0:30:36'
+
+[16]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [7775000, 10200000, 15250000, 6200000, 10675000]
+actions = ['d dh p1 8d8c', 'd dh p2 8h4s', 'd dh p3 9h5s', 'd dh p4 Jc9s', 'd dh p5 Ad6s', 'p3 f', 'p4 f', 'p5 cbr 600000', 'p1 cc', 'p2 f', 'd db 3cQdQh', 'p1 cc', 'p5 cbr 350000', 'p1 cc', 'd db Js', 'p1 cc', 'p5 cc', 'd db 9c', 'p1 cc', 'p5 cc', 'p1 sm 8d8c', 'p5 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 16
+players = ['HOY', 'STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV']
+finishing_stacks = [9325000, 9600000, 15250000, 6200000, 9725000]
+_time = '0:34:00'
+
+[17]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [9600000, 15250000, 6200000, 9725000, 9325000]
+actions = ['d dh p1 Kc4c', 'd dh p2 7h2d', 'd dh p3 6h4s', 'd dh p4 KsJd', 'd dh p5 8c3s', 'p3 f', 'p4 cbr 600000', 'p5 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 17
+players = ['STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY']
+finishing_stacks = [9450000, 14650000, 6200000, 10475000, 9325000]
+_time = '0:37:06'
+
+[18]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [14650000, 6200000, 10475000, 9325000, 9450000]
+actions = ['d dh p1 6d3s', 'd dh p2 AsQc', 'd dh p3 8c3c', 'd dh p4 Jh4d', 'd dh p5 3d2s', 'p3 f', 'p4 f', 'p5 f', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 18
+players = ['MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY', 'STAMM']
+finishing_stacks = [14500000, 6350000, 10475000, 9325000, 9450000]
+_time = '0:38:30'
+
+[19]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [6350000, 10475000, 9325000, 9450000, 14500000]
+actions = ['d dh p1 Kd4d', 'd dh p2 AhAc', 'd dh p3 6d2d', 'd dh p4 7s5c', 'd dh p5 7h6s', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 600000', 'p2 cbr 1500000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 19
+players = ['SCHWARTZ', 'YOSIFOV', 'HOY', 'STAMM', 'MELSON']
+finishing_stacks = [5750000, 11075000, 9325000, 9450000, 14500000]
+_time = '0:39:48'
+
+[20]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [11075000, 9325000, 9450000, 14500000, 5750000]
+actions = ['d dh p1 JsTd', 'd dh p2 7h6d', 'd dh p3 8c4d', 'd dh p4 Jd6s', 'd dh p5 8d2s', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db 7c7d8h', 'p1 cc', 'p2 cc', 'd db 6c', 'p1 cbr 300000', 'p2 cc', 'd db Ah', 'p1 cbr 500000', 'p2 cbr 2000000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 20
+players = ['YOSIFOV', 'HOY', 'STAMM', 'MELSON', 'SCHWARTZ']
+finishing_stacks = [9975000, 10425000, 9450000, 14500000, 5750000]
+_time = '0:41:36'
+
+[21]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [10425000, 9450000, 14500000, 5750000, 9975000]
+actions = ['d dh p1 QsTc', 'd dh p2 9h9c', 'd dh p3 KhTh', 'd dh p4 8d5s', 'd dh p5 9d3d', 'p3 cbr 600000', 'p4 f', 'p5 f', 'p1 cc', 'p2 cbr 2500000', 'p3 f', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 21
+players = ['HOY', 'STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV']
+finishing_stacks = [9825000, 10650000, 13900000, 5750000, 9975000]
+_time = '0:45:06'
+
+[22]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [10650000, 13900000, 5750000, 9975000, 9825000]
+actions = ['d dh p1 Ks6h', 'd dh p2 4c2s', 'd dh p3 9h3c', 'd dh p4 Th7d', 'd dh p5 Jd7s', 'p3 f', 'p4 f', 'p5 cbr 600000', 'p1 f', 'p2 cc', 'd db 6d4s5d', 'p2 cc', 'p5 cbr 500000', 'p2 cc', 'd db As', 'p2 cc', 'p5 cbr 2000000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 22
+players = ['STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY']
+finishing_stacks = [10500000, 12500000, 5750000, 9975000, 11375000]
+_time = '0:47:54'
+
+[23]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [12500000, 5750000, 9975000, 11375000, 10500000]
+actions = ['d dh p1 Ad4d', 'd dh p2 7d3h', 'd dh p3 Js9h', 'd dh p4 Ac8s', 'd dh p5 Kc6c', 'p3 f', 'p4 cbr 600000', 'p5 f', 'p1 cc', 'p2 f', 'd db Td8d2d', 'p1 cc', 'p4 cbr 500000', 'p1 cc', 'd db 6h', 'p1 cbr 1300000', 'p4 cc', 'd db 4h', 'p1 cbr 3500000', 'p4 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 23
+players = ['MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY', 'STAMM']
+finishing_stacks = [15500000, 5150000, 9975000, 8975000, 10500000]
+_time = '0:50:12'
+
+[24]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [5150000, 9975000, 8975000, 10500000, 15500000]
+actions = ['d dh p1 6d5s', 'd dh p2 As5c', 'd dh p3 Qs2c', 'd dh p4 9h8d', 'd dh p5 Qc8c', 'p3 f', 'p4 f', 'p5 cbr 600000', 'p1 f', 'p2 cc', 'd db 6cTh3h', 'p2 cc', 'p5 cbr 550000', 'p2 cc', 'd db Ac', 'p2 cc', 'p5 cbr 1500000', 'p2 cc', 'd db Qh', 'p2 cc', 'p5 cc', 'p2 sm As5c', 'p5 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 24
+players = ['SCHWARTZ', 'YOSIFOV', 'HOY', 'STAMM', 'MELSON']
+finishing_stacks = [5000000, 12775000, 8975000, 10500000, 12850000]
+_time = '0:56:00'
+
+[25]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [12775000, 8975000, 10500000, 12850000, 5000000]
+actions = ['d dh p1 5d3c', 'd dh p2 7c4s', 'd dh p3 KdTc', 'd dh p4 7d5h', 'd dh p5 Jd2d', 'p3 cbr 600000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 25
+players = ['YOSIFOV', 'HOY', 'STAMM', 'MELSON', 'SCHWARTZ']
+finishing_stacks = [12625000, 8375000, 11250000, 12850000, 5000000]
+_time = '1:00:12'
+
+[26]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [8375000, 11250000, 12850000, 5000000, 12625000]
+actions = ['d dh p1 9s4d', 'd dh p2 Tc7d', 'd dh p3 AhQh', 'd dh p4 Qd8d', 'd dh p5 4c2h', 'p3 cbr 600000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 26
+players = ['HOY', 'STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV']
+finishing_stacks = [8225000, 10650000, 13600000, 5000000, 12625000]
+_time = '1:01:42'
+
+[27]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [10650000, 13600000, 5000000, 12625000, 8225000]
+actions = ['d dh p1 5d2h', 'd dh p2 Kd2c', 'd dh p3 2s2d', 'd dh p4 4d3s', 'd dh p5 Th5h', 'p3 f', 'p4 f', 'p5 cbr 600000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 27
+players = ['STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY']
+finishing_stacks = [10500000, 13000000, 5000000, 12625000, 8975000]
+_time = '1:02:48'
+
+[28]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [13000000, 5000000, 12625000, 8975000, 10500000]
+actions = ['d dh p1 9c7s', 'd dh p2 Kh3d', 'd dh p3 Td2d', 'd dh p4 Ks6c', 'd dh p5 Tc8c', 'p3 f', 'p4 f', 'p5 cbr 600000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 28
+players = ['MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY', 'STAMM']
+finishing_stacks = [12850000, 4400000, 12625000, 8975000, 11250000]
+_time = '1:03:48'
+
+[29]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [4400000, 12625000, 8975000, 11250000, 12850000]
+actions = ['d dh p1 8h4c', 'd dh p2 Jc2h', 'd dh p3 9s3s', 'd dh p4 Jd8d', 'd dh p5 As6d', 'p3 f', 'p4 cbr 600000', 'p5 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 29
+players = ['SCHWARTZ', 'YOSIFOV', 'HOY', 'STAMM', 'MELSON']
+finishing_stacks = [4250000, 12025000, 8975000, 12000000, 12850000]
+_time = '1:04:54'
+
+[30]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [12025000, 8975000, 12000000, 12850000, 4250000]
+actions = ['d dh p1 ThTc', 'd dh p2 7d6h', 'd dh p3 6d6c', 'd dh p4 ????', 'd dh p5 ????', 'p3 cbr 600000', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db KhTd7c', 'p1 cc', 'p2 cc', 'p3 cc', 'd db Ah', 'p1 cbr 1200000', 'p2 f', 'p3 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 30
+players = ['YOSIFOV', 'HOY', 'STAMM', 'MELSON', 'SCHWARTZ']
+finishing_stacks = [13525000, 8075000, 11400000, 12850000, 4250000]
+_time = '1:05:48'
+
+[31]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [8075000, 11400000, 12850000, 4250000, 13525000]
+actions = ['d dh p1 Ad9d', 'd dh p2 Ts2d', 'd dh p3 QsTc', 'd dh p4 8s4h', 'd dh p5 Ac5d', 'p3 f', 'p4 f', 'p5 cbr 800000', 'p1 cbr 2000000', 'p2 f', 'p5 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 31
+players = ['HOY', 'STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV']
+finishing_stacks = [9675000, 10600000, 12850000, 4250000, 12725000]
+_time = '1:09:18'
+
+[32]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [10600000, 12850000, 4250000, 12725000, 9675000]
+actions = ['d dh p1 AsJh', 'd dh p2 8s7s', 'd dh p3 5h3c', 'd dh p4 AdKh', 'd dh p5 6d2c', 'p3 f', 'p4 cbr 800000', 'p5 f', 'p1 cbr 2500000', 'p2 f', 'p4 cbr 10600000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 32
+players = ['STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY']
+finishing_stacks = [8100000, 12050000, 4250000, 16025000, 9675000]
+_time = '1:11:12'
+
+[33]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [12050000, 4250000, 16025000, 9675000, 8100000]
+actions = ['d dh p1 6d5s', 'd dh p2 8d2s', 'd dh p3 9c4d', 'd dh p4 AdJh', 'd dh p5 As4s', 'p3 f', 'p4 cbr 800000', 'p5 cbr 2300000', 'p1 f', 'p2 f', 'p4 cc', 'd db 5cTs2d', 'p4 cc', 'p5 cc', 'd db Kd', 'p4 cc', 'p5 cbr 2500000', 'p4 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 33
+players = ['MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY', 'STAMM']
+finishing_stacks = [11850000, 3450000, 16025000, 7375000, 11400000]
+_time = '1:13:18'
+
+[34]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [3450000, 16025000, 7375000, 11400000, 11850000]
+actions = ['d dh p1 Qd2c', 'd dh p2 Kc9c', 'd dh p3 KhKd', 'd dh p4 AcTs', 'd dh p5 ????', 'p3 cbr 800000', 'p4 cbr 2500000', 'p5 f', 'p1 f', 'p2 f', 'p3 cbr 7375000', 'p4 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 34
+players = ['SCHWARTZ', 'YOSIFOV', 'HOY', 'STAMM', 'MELSON']
+finishing_stacks = [3250000, 15225000, 10875000, 8900000, 11850000]
+_time = '1:16:06'
+
+[35]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [15225000, 10875000, 8900000, 11850000, 3250000]
+actions = ['d dh p1 Qs3s', 'd dh p2 5d3c', 'd dh p3 Jh2s', 'd dh p4 Ks8h', 'd dh p5 6s6h', 'p3 f', 'p4 f', 'p5 cbr 3250000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 35
+players = ['YOSIFOV', 'HOY', 'STAMM', 'MELSON', 'SCHWARTZ']
+finishing_stacks = [15025000, 10075000, 8900000, 11850000, 4250000]
+_time = '1:17:30'
+
+[36]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [10075000, 8900000, 11850000, 4250000, 15025000]
+actions = ['d dh p1 Jh2c', 'd dh p2 Jc6c', 'd dh p3 7d4d', 'd dh p4 Kc5s', 'd dh p5 Th6s', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db 3s2s8s', 'p1 cc', 'p2 cc', 'd db Ad', 'p1 cc', 'p2 cc', 'd db 7h', 'p1 cc', 'p2 cbr 400000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 36
+players = ['HOY', 'STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV']
+finishing_stacks = [9675000, 9300000, 11850000, 4250000, 15025000]
+_time = '1:18:36'
+
+[37]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [9300000, 11850000, 4250000, 15025000, 9675000]
+actions = ['d dh p1 Tc3s', 'd dh p2 8d4d', 'd dh p3 8s6c', 'd dh p4 9s6d', 'd dh p5 3c2h', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db Jh9cKc', 'p1 cbr 400000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 37
+players = ['STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY']
+finishing_stacks = [10100000, 11050000, 4250000, 15025000, 9675000]
+_time = '1:22:12'
+
+[38]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [11050000, 4250000, 15025000, 9675000, 10100000]
+actions = ['d dh p1 8d3h', 'd dh p2 8h5s', 'd dh p3 AdJd', 'd dh p4 Ah4d', 'd dh p5 Kd9h', 'p3 cbr 800000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 38
+players = ['MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY', 'STAMM']
+finishing_stacks = [10850000, 3450000, 16025000, 9675000, 10100000]
+_time = '1:24:12'
+
+[39]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [3450000, 16025000, 9675000, 10100000, 10850000]
+actions = ['d dh p1 7c4s', 'd dh p2 Ac5h', 'd dh p3 7d5c', 'd dh p4 QsQc', 'd dh p5 Kc9d', 'p3 f', 'p4 cbr 800000', 'p5 f', 'p1 f', 'p2 cc', 'd db 9sAd7h', 'p2 cc', 'p4 cbr 500000', 'p2 cc', 'd db Td', 'p2 cc', 'p4 cc', 'd db 9h', 'p2 cbr 400000', 'p4 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 39
+players = ['SCHWARTZ', 'YOSIFOV', 'HOY', 'STAMM', 'MELSON']
+finishing_stacks = [3250000, 17525000, 9675000, 8800000, 10850000]
+_time = '1:25:24'
+
+[40]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [17525000, 9675000, 8800000, 10850000, 3250000]
+actions = ['d dh p1 Jc6d', 'd dh p2 Qh3s', 'd dh p3 6c5d', 'd dh p4 Qc3h', 'd dh p5 Tc5h', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 1200000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 40
+players = ['YOSIFOV', 'HOY', 'STAMM', 'MELSON', 'SCHWARTZ']
+finishing_stacks = [18325000, 8875000, 8800000, 10850000, 3250000]
+_time = '1:29:00'
+
+[41]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [8875000, 8800000, 10850000, 3250000, 18325000]
+actions = ['d dh p1 9h6h', 'd dh p2 8d5c', 'd dh p3 AsKc', 'd dh p4 7s6c', 'd dh p5 8h2h', 'p3 cbr 800000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 41
+players = ['HOY', 'STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV']
+finishing_stacks = [8675000, 8000000, 11850000, 3250000, 18325000]
+_time = '1:30:06'
+
+[42]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [8000000, 11850000, 3250000, 18325000, 8675000]
+actions = ['d dh p1 QcJc', 'd dh p2 Ac3h', 'd dh p3 Td5d', 'd dh p4 Kd9s', 'd dh p5 Qh2s', 'p3 f', 'p4 cbr 800000', 'p5 f', 'p1 cbr 2100000', 'p2 f', 'p4 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 42
+players = ['STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY']
+finishing_stacks = [9600000, 11050000, 3250000, 17525000, 8675000]
+_time = '1:31:12'
+
+[43]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [11050000, 3250000, 17525000, 8675000, 9600000]
+actions = ['d dh p1 Jh9d', 'd dh p2 9h4c', 'd dh p3 8d3c', 'd dh p4 Kd7c', 'd dh p5 Td6h', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 2850000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 43
+players = ['MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY', 'STAMM']
+finishing_stacks = [11850000, 2450000, 17525000, 8675000, 9600000]
+_time = '1:33:00'
+
+[44]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [2450000, 17525000, 8675000, 9600000, 11850000]
+actions = ['d dh p1 Ah8s', 'd dh p2 7d2c', 'd dh p3 Ts5d', 'd dh p4 Kh4c', 'd dh p5 Kd2d', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 2450000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 44
+players = ['SCHWARTZ', 'YOSIFOV', 'HOY', 'STAMM', 'MELSON']
+finishing_stacks = [3250000, 16725000, 8675000, 9600000, 11850000]
+_time = '1:34:18'
+
+[45]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [16725000, 8675000, 9600000, 11850000, 3250000]
+actions = ['d dh p1 7s7c', 'd dh p2 Tc8c', 'd dh p3 Kd4d', 'd dh p4 AhTs', 'd dh p5 8h3h', 'p3 f', 'p4 cbr 800000', 'p5 f', 'p1 cc', 'p2 cc', 'd db 3cThKc', 'p1 cc', 'p2 cc', 'p4 cc', 'd db Ac', 'p1 cc', 'p2 cbr 2200000', 'p4 f', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 45
+players = ['YOSIFOV', 'HOY', 'STAMM', 'MELSON', 'SCHWARTZ']
+finishing_stacks = [15925000, 10275000, 9600000, 11050000, 3250000]
+_time = '1:35:12'
+
+[46]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [10275000, 9600000, 11050000, 3250000, 15925000]
+actions = ['d dh p1 As3d', 'd dh p2 Kd7s', 'd dh p3 9s8s', 'd dh p4 8d5h', 'd dh p5 8c2d', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 800000', 'p2 cbr 2000000', 'p1 cbr 9200000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 46
+players = ['HOY', 'STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV']
+finishing_stacks = [12675000, 7200000, 11050000, 3250000, 15925000]
+_time = '1:37:54'
+
+[47]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [7200000, 11050000, 3250000, 15925000, 12675000]
+actions = ['d dh p1 Qh4h', 'd dh p2 9h8s', 'd dh p3 9c4c', 'd dh p4 Kh9d', 'd dh p5 Kc3c', 'p3 f', 'p4 cbr 800000', 'p5 f', 'p1 f', 'p2 cc', 'd db 7sJsQs', 'p2 cc', 'p4 cbr 500000', 'p2 cc', 'd db 4d', 'p2 cc', 'p4 cbr 1300000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 47
+players = ['STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY']
+finishing_stacks = [7000000, 9350000, 3250000, 17825000, 12675000]
+_time = '1:40:42'
+
+[48]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [9350000, 3250000, 17825000, 12675000, 7000000]
+actions = ['d dh p1 AsTs', 'd dh p2 Th5c', 'd dh p3 Td2s', 'd dh p4 6d3h', 'd dh p5 Ah3d', 'p3 f', 'p4 f', 'p5 cbr 800000', 'p1 cbr 7000000', 'p2 f', 'p5 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 48
+players = ['MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY', 'STAMM']
+finishing_stacks = [10950000, 2450000, 17825000, 12675000, 6200000]
+_time = '1:43:18'
+
+[49]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [2450000, 17825000, 12675000, 6200000, 10950000]
+actions = ['d dh p1 9h5s', 'd dh p2 Ks7d', 'd dh p3 9d3d', 'd dh p4 As4h', 'd dh p5 7c4s', 'p3 f', 'p4 cbr 800000', 'p5 f', 'p1 f', 'p2 cbr 2100000', 'p4 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 49
+players = ['SCHWARTZ', 'YOSIFOV', 'HOY', 'STAMM', 'MELSON']
+finishing_stacks = [2250000, 18825000, 12675000, 5400000, 10950000]
+_time = '1:44:42'
+
+[50]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [18825000, 12675000, 5400000, 10950000, 2250000]
+actions = ['d dh p1 9d2c', 'd dh p2 5d2s', 'd dh p3 KcQd', 'd dh p4 6c2h', 'd dh p5 8s6d', 'p3 cbr 800000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 50
+players = ['YOSIFOV', 'HOY', 'STAMM', 'MELSON', 'SCHWARTZ']
+finishing_stacks = [18625000, 11875000, 6400000, 10950000, 2250000]
+_time = '1:46:48'
+
+[51]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [11875000, 6400000, 10950000, 2250000, 18625000]
+actions = ['d dh p1 QsQh', 'd dh p2 6s3s', 'd dh p3 7c2s', 'd dh p4 7d5c', 'd dh p5 Kh3h', 'p3 f', 'p4 f', 'p5 cbr 800000', 'p1 cbr 2200000', 'p2 f', 'p5 cc', 'd db ThAdKc', 'p1 cbr 2000000', 'p5 cc', 'd db 9d', 'p1 cc', 'p5 cc', 'd db Kd', 'p1 cbr 3000000', 'p5 cc', 'p1 sm QsQh', 'p5 sm Kh3h']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 51
+players = ['HOY', 'STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV']
+finishing_stacks = [4675000, 5600000, 10950000, 2250000, 26625000]
+_time = '1:47:48'
+
+[52]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [5600000, 10950000, 2250000, 26625000, 4675000]
+actions = ['d dh p1 AcTc', 'd dh p2 7c4s', 'd dh p3 Jh5s', 'd dh p4 Kh2s', 'd dh p5 8h2c', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 5600000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 52
+players = ['STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY']
+finishing_stacks = [6400000, 10150000, 2250000, 26625000, 4675000]
+_time = '1:52:54'
+
+[53]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [10150000, 2250000, 26625000, 4675000, 6400000]
+actions = ['d dh p1 5h4h', 'd dh p2 7s5d', 'd dh p3 Kh8s', 'd dh p4 6d5s', 'd dh p5 KcJd', 'p3 cbr 800000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 53
+players = ['MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY', 'STAMM']
+finishing_stacks = [9950000, 1450000, 27625000, 4675000, 6400000]
+_time = '1:54:18'
+
+[54]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [1450000, 27625000, 4675000, 6400000, 9950000]
+actions = ['d dh p1 8h6c', 'd dh p2 Jc2h', 'd dh p3 4h2s', 'd dh p4 AhKc', 'd dh p5 7d2d', 'p3 f', 'p4 cbr 800000', 'p5 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 54
+players = ['SCHWARTZ', 'YOSIFOV', 'HOY', 'STAMM', 'MELSON']
+finishing_stacks = [1250000, 26825000, 4675000, 7400000, 9950000]
+_time = '1:55:24'
+
+[55]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [26825000, 4675000, 7400000, 9950000, 1250000]
+actions = ['d dh p1 Ad9d', 'd dh p2 Qh7s', 'd dh p3 8s3s', 'd dh p4 Jc5h', 'd dh p5 Qd2c', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 1000000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 55
+players = ['YOSIFOV', 'HOY', 'STAMM', 'MELSON', 'SCHWARTZ']
+finishing_stacks = [27625000, 3875000, 7400000, 9950000, 1250000]
+_time = '1:56:24'
+
+[56]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [3875000, 7400000, 9950000, 1250000, 27625000]
+actions = ['d dh p1 8d4c', 'd dh p2 6d5c', 'd dh p3 QdTh', 'd dh p4 7d3s', 'd dh p5 Js7c', 'p3 f', 'p4 f', 'p5 cbr 800000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 56
+players = ['HOY', 'STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV']
+finishing_stacks = [3675000, 6600000, 9950000, 1250000, 28625000]
+_time = '1:57:54'
+
+[57]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [6600000, 9950000, 1250000, 28625000, 3675000]
+actions = ['d dh p1 AhKc', 'd dh p2 AsJc', 'd dh p3 KdQh', 'd dh p4 8c2s', 'd dh p5 Jd9c', 'p3 cbr 1250000', 'p4 f', 'p5 f', 'p1 cbr 6600000', 'p2 cc', 'p1 sm AhKc', 'p2 sm AsJc', 'p3 sm KdQh', 'd db 7cJh8d', 'd db Qd', 'd db 5h']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 57
+players = ['STAMM', 'MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY']
+finishing_stacks = [0, 13650000, 4150000, 28625000, 3675000]
+_time = '1:59:12'
+
+[58]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [13650000, 4150000, 28625000, 3675000]
+actions = ['d dh p1 2s2d', 'd dh p2 4c2h', 'd dh p3 Ac9h', 'd dh p4 9c5c', 'p3 cbr 800000', 'p4 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 58
+players = ['MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY']
+finishing_stacks = [13450000, 3350000, 29625000, 3675000]
+_time = '2:02:48'
+
+[59]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [3350000, 29625000, 3675000, 13450000]
+actions = ['d dh p1 6c4d', 'd dh p2 Ks5s', 'd dh p3 Qs4s', 'd dh p4 ????', 'p3 f', 'p4 f', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 59
+players = ['SCHWARTZ', 'YOSIFOV', 'HOY', 'MELSON']
+finishing_stacks = [3150000, 29825000, 3675000, 13450000]
+_time = '2:05:54'
+
+[60]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [29825000, 3675000, 13450000, 3150000]
+actions = ['d dh p1 Kd5s', 'd dh p2 Ts2s', 'd dh p3 AhQs', 'd dh p4 Jd6c', 'p3 cbr 800000', 'p4 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 60
+players = ['YOSIFOV', 'HOY', 'MELSON', 'SCHWARTZ']
+finishing_stacks = [29625000, 2875000, 14450000, 3150000]
+_time = '2:06:30'
+
+[61]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [2875000, 14450000, 3150000, 29625000]
+actions = ['d dh p1 Tc6s', 'd dh p2 AdKc', 'd dh p3 Jh4h', 'd dh p4 9d8h', 'p3 f', 'p4 cbr 800000', 'p1 f', 'p2 cbr 14050000', 'p4 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 61
+players = ['HOY', 'MELSON', 'SCHWARTZ', 'YOSIFOV']
+finishing_stacks = [2675000, 15450000, 3150000, 28825000]
+_time = '2:07:48'
+
+[62]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0]
+min_bet = 500000
+starting_stacks = [15450000, 3150000, 28825000, 2675000]
+actions = ['d dh p1 Qc3h', 'd dh p2 8c2h', 'd dh p3 9s6s', 'd dh p4 Ah3d', 'p3 f', 'p4 cbr 2675000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 62
+players = ['MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY']
+finishing_stacks = [15200000, 2150000, 28825000, 3925000]
+_time = '2:09:54'
+
+[63]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0]
+min_bet = 500000
+starting_stacks = [2150000, 28825000, 3925000, 15200000]
+actions = ['d dh p1 Tc5d', 'd dh p2 7d3h', 'd dh p3 6s4c', 'd dh p4 AdKd', 'p3 f', 'p4 cbr 1000000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 63
+players = ['SCHWARTZ', 'YOSIFOV', 'HOY', 'MELSON']
+finishing_stacks = [1900000, 27825000, 3925000, 16450000]
+_time = '2:10:30'
+
+[64]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0]
+min_bet = 500000
+starting_stacks = [27825000, 3925000, 16450000, 1900000]
+actions = ['d dh p1 AhKd', 'd dh p2 Jc7d', 'd dh p3 Qh6d', 'd dh p4 Td8h', 'p3 f', 'p4 f', 'p1 cbr 3425000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 64
+players = ['YOSIFOV', 'HOY', 'MELSON', 'SCHWARTZ']
+finishing_stacks = [28825000, 2925000, 16450000, 1900000]
+_time = '2:11:24'
+
+[65]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0]
+min_bet = 500000
+starting_stacks = [16325000, 2275000, 28825000, 2675000]
+actions = ['d dh p1 KdTd', 'd dh p2 Jd2c', 'd dh p3 9h9d', 'd dh p4 QcJs', 'p3 cbr 1000000', 'p4 cbr 2675000', 'p1 f', 'p2 f', 'p3 cc', 'p4 sm QcJs', 'p3 sm 9h9d', 'd db Kc8hQh', 'd db 3d', 'd db Jh']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 65
+players = ['MELSON', 'SCHWARTZ', 'YOSIFOV', 'HOY']
+finishing_stacks = [16075000, 1275000, 26150000, 6600000]
+_time = '2:14:24'
+
+[66]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0]
+min_bet = 500000
+starting_stacks = [1275000, 26150000, 6600000, 16075000]
+actions = ['d dh p1 7h5s', 'd dh p2 8c3s', 'd dh p3 3h3c', 'd dh p4 5h4s', 'p3 cbr 1000000', 'p4 f', 'p1 cbr 1275000', 'p2 f', 'p3 cc', 'p1 sm 7h5s', 'p3 sm 3h3c', 'd db Kd6cAs', 'd db 4c', 'd db Tc']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 66
+players = ['SCHWARTZ', 'YOSIFOV', 'HOY', 'MELSON']
+finishing_stacks = [0, 25150000, 8875000, 16075000]
+_time = '2:17:06'
+
+[67]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [25150000, 8875000, 16075000]
+actions = ['d dh p1 JhTs', 'd dh p2 5h5d', 'd dh p3 Qd6s', 'p3 f', 'p1 cc', 'p2 cbr 1500000', 'p1 cc', 'd db 4h7sAc', 'p1 cc', 'p2 cbr 2500000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 67
+players = ['YOSIFOV', 'HOY', 'MELSON']
+finishing_stacks = [23650000, 10375000, 16075000]
+_time = '2:19:54'
+
+[68]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [10375000, 16075000, 23650000]
+actions = ['d dh p1 9d5d', 'd dh p2 Ac5h', 'd dh p3 9s9h', 'p3 cbr 1000000', 'p1 f', 'p2 cc', 'd db 8h4h8s', 'p2 cc', 'p3 cbr 650000', 'p2 cc', 'd db Jd', 'p2 cc', 'p3 cc', 'd db Jh', 'p2 cbr 1500000', 'p3 cc', 'p2 sm Ac5h', 'p3 sm 9s9h']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 68
+players = ['HOY', 'MELSON', 'YOSIFOV']
+finishing_stacks = [10125000, 12425000, 27550000]
+_time = '2:22:12'
+
+[69]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [12425000, 27550000, 10125000]
+actions = ['d dh p1 ????', 'd dh p2 Kd4d', 'd dh p3 7d5c', 'p3 f', 'p1 cc', 'p2 cc', 'd db 3s2c9d', 'p1 cc', 'p2 cbr 500000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 69
+players = ['MELSON', 'YOSIFOV', 'HOY']
+finishing_stacks = [11925000, 28050000, 10125000]
+_time = '2:24:30'
+
+[70]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [28050000, 10125000, 11925000]
+actions = ['d dh p1 4s3h', 'd dh p2 Ks8h', 'd dh p3 7c2d', 'p3 f', 'p1 cc', 'p2 cc', 'd db 8sTh4d', 'p1 cc', 'p2 cc', 'd db 6s', 'p1 cc', 'p2 cbr 500000', 'p1 cc', 'd db Js', 'p1 cc', 'p2 cc', 'p1 sm 4s3h', 'p2 sm Ks8h']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 70
+players = ['YOSIFOV', 'HOY', 'MELSON']
+finishing_stacks = [27050000, 11125000, 11925000]
+_time = '2:26:26'
+
+[71]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [11125000, 11925000, 27050000]
+actions = ['d dh p1 8d6s', 'd dh p2 QdTh', 'd dh p3 8s6h', 'p3 f', 'p1 cc', 'p2 cc', 'd db QhAcAh', 'p1 cc', 'p2 cc', 'd db Qc', 'p1 cc', 'p2 cbr 500000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 71
+players = ['HOY', 'MELSON', 'YOSIFOV']
+finishing_stacks = [10625000, 12425000, 27050000]
+_time = '2:27:30'
+
+[72]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [12425000, 27050000, 10625000]
+actions = ['d dh p1 Td6c', 'd dh p2 9h2c', 'd dh p3 7d2s', 'p3 f', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 72
+players = ['MELSON', 'YOSIFOV', 'HOY']
+finishing_stacks = [12175000, 27300000, 10625000]
+_time = '2:28:48'
+
+[73]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [27300000, 10625000, 12175000]
+actions = ['d dh p1 4d2s', 'd dh p2 Kd9s', 'd dh p3 QcJd', 'p3 cbr 1000000', 'p1 f', 'p2 cc', 'd db Ac7c8s', 'p2 cc', 'p3 cbr 700000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 73
+players = ['YOSIFOV', 'HOY', 'MELSON']
+finishing_stacks = [27050000, 9125000, 13925000]
+_time = '2:29:36'
+
+[74]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [9125000, 13925000, 27050000]
+actions = ['d dh p1 5d4s', 'd dh p2 3s2c', 'd dh p3 Ts5c', 'p3 f', 'p1 cc', 'p2 cbr 1600000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 74
+players = ['HOY', 'MELSON', 'YOSIFOV']
+finishing_stacks = [8625000, 14425000, 27050000]
+_time = '2:30:54'
+
+[75]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [14425000, 27050000, 8625000]
+actions = ['d dh p1 9d2d', 'd dh p2 Ac5s', 'd dh p3 Jh4h', 'p3 cbr 1000000', 'p1 f', 'p2 cbr 8625000', 'p3 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 75
+players = ['MELSON', 'YOSIFOV', 'HOY']
+finishing_stacks = [14175000, 28300000, 7625000]
+_time = '2:32:06'
+
+[76]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [28300000, 7625000, 14175000]
+actions = ['d dh p1 Tc4d', 'd dh p2 Qd7c', 'd dh p3 8d7d', 'p3 cbr 1000000', 'p1 f', 'p2 cc', 'd db Jc5hJs', 'p2 cc', 'p3 cc', 'd db Jh', 'p2 cc', 'p3 cbr 1000000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 76
+players = ['YOSIFOV', 'HOY', 'MELSON']
+finishing_stacks = [28050000, 6125000, 15925000]
+_time = '2:33:18'
+
+[77]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [6125000, 15925000, 28050000]
+actions = ['d dh p1 Qs2d', 'd dh p2 5h3s', 'd dh p3 JhJc', 'p3 cbr 1000000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 77
+players = ['HOY', 'MELSON', 'YOSIFOV']
+finishing_stacks = [5875000, 14925000, 29300000]
+_time = '2:34:54'
+
+[78]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [14925000, 29300000, 5875000]
+actions = ['d dh p1 Jd7c', 'd dh p2 JhTs', 'd dh p3 Ad9s', 'p3 cbr 1000000', 'p1 f', 'p2 cc', 'd db 4dQc4c', 'p2 cc', 'p3 cc', 'd db Ks', 'p2 cbr 1000000', 'p3 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 78
+players = ['MELSON', 'YOSIFOV', 'HOY']
+finishing_stacks = [14675000, 30550000, 4875000]
+_time = '2:35:48'
+
+[79]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [30550000, 4875000, 14675000]
+actions = ['d dh p1 9c4d', 'd dh p2 As8h', 'd dh p3 Tc6s', 'p3 f', 'p1 cc', 'p2 cbr 4375000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 79
+players = ['YOSIFOV', 'HOY', 'MELSON']
+finishing_stacks = [30050000, 5375000, 14675000]
+_time = '2:37:42'
+
+[80]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [5375000, 14675000, 30050000]
+actions = ['d dh p1 Ac6d', 'd dh p2 KsQh', 'd dh p3 Kd5c', 'p3 cbr 1000000', 'p1 cbr 5375000', 'p2 f', 'p3 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 80
+players = ['HOY', 'MELSON', 'YOSIFOV']
+finishing_stacks = [7375000, 13675000, 29050000]
+_time = '2:39:12'
+
+[81]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [13675000, 29050000, 7375000]
+actions = ['d dh p1 KcQd', 'd dh p2 4d3s', 'd dh p3 Kd4h', 'p3 f', 'p1 cc', 'p2 cbr 1600000', 'p1 cbr 13675000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 81
+players = ['MELSON', 'YOSIFOV', 'HOY']
+finishing_stacks = [15775000, 26950000, 7375000]
+_time = '2:40:24'
+
+[82]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [26950000, 7375000, 15775000]
+actions = ['d dh p1 3c2d', 'd dh p2 2h2c', 'd dh p3 Td9d', 'p3 cbr 1000000', 'p1 f', 'p2 cbr 6875000', 'p3 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 82
+players = ['YOSIFOV', 'HOY', 'MELSON']
+finishing_stacks = [26700000, 8625000, 14775000]
+_time = '2:41:54'
+
+[83]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [8625000, 14775000, 26700000]
+actions = ['d dh p1 AcJd', 'd dh p2 Qc9c', 'd dh p3 8d5s', 'p3 f', 'p1 cbr 1000000', 'p2 cc', 'd db 3sJh9h', 'p1 cbr 1000000', 'p2 cc', 'd db 4s', 'p1 cbr 3000000', 'p2 cc', 'd db 7s', 'p1 cbr 3625000', 'p2 cc', 'p1 sm AcJd', 'p2 sm Qc9c']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 83
+players = ['HOY', 'MELSON', 'YOSIFOV']
+finishing_stacks = [17750000, 5650000, 26700000]
+_time = '2:43:00'
+
+[84]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [5650000, 26700000, 17750000]
+actions = ['d dh p1 7d5s', 'd dh p2 Jd7c', 'd dh p3 Jh5h', 'p3 cbr 1000000', 'p1 f', 'p2 cc', 'd db Kc4c7h', 'p2 cc', 'p3 cbr 1000000', 'p2 cc', 'd db 4d', 'p2 cc', 'p3 cc', 'd db 5c', 'p2 cbr 525000', 'p3 cbr 3000000', 'p2 cc', 'p3 sm Jh5h', 'p2 sm Jd7c']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 84
+players = ['MELSON', 'YOSIFOV', 'HOY']
+finishing_stacks = [5400000, 31950000, 12750000]
+_time = '2:46:12'
+
+[85]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [31950000, 12750000, 5400000]
+actions = ['d dh p1 Ks4s', 'd dh p2 Tc2c', 'd dh p3 JdTh', 'p3 cbr 5400000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 85
+players = ['YOSIFOV', 'HOY', 'MELSON']
+finishing_stacks = [31700000, 11750000, 6650000]
+_time = '2:49:48'
+
+[86]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [11750000, 6650000, 31700000]
+actions = ['d dh p1 Kd5d', 'd dh p2 Kh6s', 'd dh p3 Jd3s', 'p3 f', 'p1 cbr 1000000', 'p2 cc', 'd db TdTcKs', 'p1 cbr 1000000', 'p2 cbr 2050000', 'p1 cbr 5150000', 'p2 cc', 'p1 sm Kd5d', 'p2 sm Kh6s', 'd db Qd', 'd db Kc']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 86
+players = ['HOY', 'MELSON', 'YOSIFOV']
+finishing_stacks = [12000000, 6400000, 31700000]
+_time = '2:51:00'
+
+[87]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [6400000, 31700000, 12000000]
+actions = ['d dh p1 4h4d', 'd dh p2 8d5d', 'd dh p3 5c3d', 'p3 f', 'p1 cbr 6400000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 87
+players = ['MELSON', 'YOSIFOV', 'HOY']
+finishing_stacks = [7400000, 30700000, 12000000]
+_time = '2:54:30'
+
+[88]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [30700000, 12000000, 7400000]
+actions = ['d dh p1 Ah3s', 'd dh p2 Td3c', 'd dh p3 7h7d', 'p3 cbr 7400000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 88
+players = ['YOSIFOV', 'HOY', 'MELSON']
+finishing_stacks = [30450000, 11000000, 8650000]
+_time = '2:55:30'
+
+[89]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [11000000, 8650000, 30450000]
+actions = ['d dh p1 Js6c', 'd dh p2 9s8d', 'd dh p3 7h2h', 'p3 f', 'p1 cbr 1000000', 'p2 cc', 'd db 7c8c4s', 'p1 cbr 1000000', 'p2 cbr 7150000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 89
+players = ['HOY', 'MELSON', 'YOSIFOV']
+finishing_stacks = [9000000, 10650000, 30450000]
+_time = '2:56:42'
+
+[90]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [10650000, 30450000, 9000000]
+actions = ['d dh p1 Td4d', 'd dh p2 9d3s', 'd dh p3 Ks9h', 'p3 cbr 1000000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 90
+players = ['MELSON', 'YOSIFOV', 'HOY']
+finishing_stacks = [10400000, 29450000, 10250000]
+_time = '2:58:30'
+
+[91]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [29450000, 10250000, 10400000]
+actions = ['d dh p1 Ks6d', 'd dh p2 Td4h', 'd dh p3 Ts8d', 'p3 f', 'p1 cbr 1500000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 91
+players = ['YOSIFOV', 'HOY', 'MELSON']
+finishing_stacks = [30450000, 9250000, 10400000]
+_time = '2:59:36'
+
+[92]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [9250000, 10400000, 30450000]
+actions = ['d dh p1 Ac7c', 'd dh p2 3s3h', 'd dh p3 Td2s', 'p3 f', 'p1 cbr 1000000', 'p2 cbr 9250000', 'p1 cc', 'p2 sm 3s3h', 'p1 sm Ac7c', 'd db 4sQdKc', 'd db 9s', 'd db Qc']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 92
+players = ['HOY', 'MELSON', 'YOSIFOV']
+finishing_stacks = [0, 19650000, 30450000]
+_time = '3:00:24'
+
+[93]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [30450000, 19650000]
+actions = ['d dh p1 9s2h', 'd dh p2 Jc4c', 'p2 cc', 'p1 cc', 'd db 7sAh2d', 'p1 cc', 'p2 cc', 'd db 3c', 'p1 cbr 500000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 93
+players = ['YOSIFOV', 'MELSON']
+finishing_stacks = [30950000, 19150000]
+_time = '3:02:36'
+
+[94]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [19150000, 30950000]
+actions = ['d dh p1 Js8d', 'd dh p2 Jh8c', 'p2 cbr 1250000', 'p1 cc', 'd db JcQc7s', 'p1 cc', 'p2 cc', 'd db Kh', 'p1 cc', 'p2 cc', 'd db Td', 'p1 cc', 'p2 cc', 'p1 sm Js8d', 'p2 sm Jh8c']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 94
+players = ['MELSON', 'YOSIFOV']
+finishing_stacks = [18900000, 31200000]
+_time = '3:05:42'
+
+[95]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [31200000, 18900000]
+actions = ['d dh p1 7s7d', 'd dh p2 Ah3s', 'p2 cbr 1200000', 'p1 cc', 'd db KdJdJc', 'p1 cc', 'p2 cbr 600000', 'p1 cc', 'd db Js', 'p1 cc', 'p2 cbr 1100000', 'p1 cc', 'd db Qd', 'p1 cc', 'p2 cc', 'p1 sm 7s7d', 'p2 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 95
+players = ['YOSIFOV', 'MELSON']
+finishing_stacks = [34100000, 16000000]
+_time = '3:08:00'
+
+[96]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [16000000, 34100000]
+actions = ['d dh p1 4h3s', 'd dh p2 4d2h', 'p2 cc', 'p1 cbr 2100000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 96
+players = ['MELSON', 'YOSIFOV']
+finishing_stacks = [16600000, 33500000]
+_time = '3:11:00'
+
+[97]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [33500000, 16600000]
+actions = ['d dh p1 Qc8d', 'd dh p2 9s7s', 'p2 cbr 1300000', 'p1 cc', 'd db 4sKs7c', 'p1 cc', 'p2 cbr 1200000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 97
+players = ['YOSIFOV', 'MELSON']
+finishing_stacks = [31600000, 18500000]
+_time = '3:11:36'
+
+[98]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [18500000, 31600000]
+actions = ['d dh p1 Kd2c', 'd dh p2 Jh8d', 'p2 cbr 1300000', 'p1 cc', 'd db Js4s4c', 'p1 cc', 'p2 cbr 700000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 98
+players = ['MELSON', 'YOSIFOV']
+finishing_stacks = [16600000, 33500000]
+_time = '3:13:12'
+
+[99]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [33500000, 16600000]
+actions = ['d dh p1 7d2d', 'd dh p2 Td4d', 'p2 cc', 'p1 cc', 'd db Ac3c3s', 'p1 cc', 'p2 cc', 'd db 9s', 'p1 cc', 'p2 cc', 'd db 2c', 'p1 cbr 600000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 99
+players = ['YOSIFOV', 'MELSON']
+finishing_stacks = [34100000, 16000000]
+_time = '3:14:42'
+
+[100]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [16000000, 34100000]
+actions = ['d dh p1 Ah6c', 'd dh p2 9c7d', 'p2 cc', 'p1 cc', 'd db 9hThJh', 'p1 cc', 'p2 cc', 'd db 5d', 'p1 cbr 3500000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 100
+players = ['MELSON', 'YOSIFOV']
+finishing_stacks = [16600000, 33500000]
+_time = '3:16:24'
+
+[101]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [33500000, 16600000]
+actions = ['d dh p1 7s4d', 'd dh p2 9d8d', 'p2 cbr 1300000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 101
+players = ['YOSIFOV', 'MELSON']
+finishing_stacks = [32300000, 17800000]
+_time = '3:18:00'
+
+[102]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [17800000, 32300000]
+actions = ['d dh p1 Kh3d', 'd dh p2 Qh2c', 'p2 cc', 'p1 cc', 'd db Jd9s9h', 'p1 cc', 'p2 cbr 600000', 'p1 cc', 'd db 8c', 'p1 cc', 'p2 cbr 2700000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 102
+players = ['MELSON', 'YOSIFOV']
+finishing_stacks = [16000000, 34100000]
+_time = '3:18:54'
+
+[103]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [34100000, 16000000]
+actions = ['d dh p1 4c3s', 'd dh p2 6h5d', 'p2 cc', 'p1 cc', 'd db 7c5h9d', 'p1 cc', 'p2 cc', 'd db Jc', 'p1 cc', 'p2 cc', 'd db Kh', 'p1 cbr 600000', 'p2 cc', 'p1 sm 4c3s', 'p2 sm 6h5d']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 103
+players = ['YOSIFOV', 'MELSON']
+finishing_stacks = [32300000, 17800000]
+_time = '3:21:00'
+
+[104]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [17800000, 32300000]
+actions = ['d dh p1 8d6h', 'd dh p2 2s2d', 'p2 cc', 'p1 cbr 2100000', 'p2 cc', 'd db Jc9hTs', 'p1 cbr 1600000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 104
+players = ['MELSON', 'YOSIFOV']
+finishing_stacks = [19900000, 30200000]
+_time = '3:22:42'
+
+[105]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [30200000, 19900000]
+actions = ['d dh p1 AsKh', 'd dh p2 9h7s', 'p2 cc', 'p1 cbr 2100000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 105
+players = ['YOSIFOV', 'MELSON']
+finishing_stacks = [30800000, 19300000]
+_time = '3:25:00'
+
+[106]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [19300000, 30800000]
+actions = ['d dh p1 KsQs', 'd dh p2 6s2c', 'p2 cc', 'p1 cbr 2100000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 106
+players = ['MELSON', 'YOSIFOV']
+finishing_stacks = [19900000, 30200000]
+_time = '3:26:06'
+
+[107]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [30200000, 19900000]
+actions = ['d dh p1 Ks6s', 'd dh p2 7c3s', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 107
+players = ['YOSIFOV', 'MELSON']
+finishing_stacks = [30500000, 19600000]
+_time = '3:27:24'
+
+[108]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [19600000, 30500000]
+actions = ['d dh p1 Jc2s', 'd dh p2 9d6c', 'p2 cc', 'p1 cc', 'd db 7h9s3d', 'p1 cc', 'p2 cbr 600000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 108
+players = ['MELSON', 'YOSIFOV']
+finishing_stacks = [18400000, 31700000]
+_time = '3:28:06'
+
+[109]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [31700000, 18400000]
+actions = ['d dh p1 ????', 'd dh p2 8c2c', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 109
+players = ['YOSIFOV', 'MELSON']
+finishing_stacks = [32000000, 18100000]
+_time = '3:29:18'
+
+[110]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [18100000, 32000000]
+actions = ['d dh p1 AdTd', 'd dh p2 KhKd', 'p2 cc', 'p1 cbr 2100000', 'p2 cbr 5600000', 'p1 cbr 17500000', 'p2 cc', 'p1 sm AdTd', 'p2 sm KhKd', 'd db Qc9h5d', 'd db Js', 'd db Ks']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 110
+players = ['MELSON', 'YOSIFOV']
+finishing_stacks = [35600000, 14500000]
+_time = '3:30:06'
+
+[111]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [14500000, 35600000]
+actions = ['d dh p1 Kc5c', 'd dh p2 JsJd', 'p2 cbr 1300000', 'p1 cc', 'd db TsAc7h', 'p1 cc', 'p2 cbr 1200000', 'p1 cc', 'd db Ad', 'p1 cc', 'p2 cc', 'd db 6c', 'p1 cc', 'p2 cbr 4000000', 'p1 cc', 'p2 sm JsJd', 'p1 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 111
+players = ['YOSIFOV', 'MELSON']
+finishing_stacks = [7400000, 42700000]
+_time = '3:33:30'
+
+[112]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [42700000, 7400000]
+actions = ['d dh p1 Js2d', 'd dh p2 KdQh', 'p2 cbr 7400000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 112
+players = ['MELSON', 'YOSIFOV']
+finishing_stacks = [41500000, 8600000]
+_time = '3:38:12'
+
+[113]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [8600000, 41500000]
+actions = ['d dh p1 Ac7h', 'd dh p2 AdQs', 'p2 cbr 1300000', 'p1 cbr 8000000', 'p2 cc', 'p1 sm Ac7h', 'p2 sm AdQs', 'd db 2s2c4h', 'd db 2h', 'd db 6d']
+event = '''WSOP 2024 Bracelet Events ｜ Event #49 $3K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 113
+players = ['YOSIFOV', 'MELSON']
+finishing_stacks = [0, 50100000]
+_time = '3:39:12'

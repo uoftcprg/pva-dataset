@@ -1,0 +1,1655 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [28900000, 29800000, 172200000, 25500000, 27000000, 101000000, 50800000]
+actions = ['d dh p1 Qh6c', 'd dh p2 KhJd', 'd dh p3 AsKs', 'd dh p4 ????', 'd dh p5 Qs6s', 'd dh p6 3h3c', 'd dh p7 7c6h', 'p3 cbr 4000000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 cc', 'd db 3d2dTd', 'p2 cc', 'p3 cbr 2500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 1
+players = ['REILLY', 'MAHER', 'NEVES', 'LI', 'BRITO', 'JOHNSON', 'ROFF']
+finishing_stacks = [27900000, 23800000, 179200000, 25500000, 27000000, 101000000, 50800000]
+_time = '0:01:06'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [23800000, 179200000, 25500000, 27000000, 101000000, 50800000, 27900000]
+actions = ['d dh p1 2s2h', 'd dh p2 5c2c', 'd dh p3 Ks3s', 'd dh p4 Jc2d', 'd dh p5 Qd8c', 'd dh p6 Ac4s', 'd dh p7 QsTd', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cc', 'p1 cc', 'p2 cc', 'd db 3c4c7c', 'p1 cc', 'p2 cbr 2500000', 'p7 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 2
+players = ['MAHER', 'NEVES', 'LI', 'BRITO', 'JOHNSON', 'ROFF', 'REILLY']
+finishing_stacks = [21800000, 183200000, 25500000, 27000000, 101000000, 50800000, 25900000]
+_time = '0:03:00'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [183200000, 25500000, 27000000, 101000000, 50800000, 25900000, 21800000]
+actions = ['d dh p1 Tc4s', 'd dh p2 8d7d', 'd dh p3 8s7s', 'd dh p4 Ts4h', 'd dh p5 8h4d', 'd dh p6 KsJh', 'd dh p7 Kd9h', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 25900000', 'p7 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 3
+players = ['NEVES', 'LI', 'BRITO', 'JOHNSON', 'ROFF', 'REILLY', 'MAHER']
+finishing_stacks = [182200000, 21500000, 27000000, 101000000, 50800000, 30900000, 21800000]
+_time = '0:05:54'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [21500000, 27000000, 101000000, 50800000, 30900000, 21800000, 182200000]
+actions = ['d dh p1 ????', 'd dh p2 6h4s', 'd dh p3 Ks9d', 'd dh p4 Kc7s', 'd dh p5 Qh8h', 'd dh p6 8s2c', 'd dh p7 Kh7c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 4000000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 4
+players = ['LI', 'BRITO', 'JOHNSON', 'ROFF', 'REILLY', 'MAHER', 'NEVES']
+finishing_stacks = [20500000, 23000000, 101000000, 50800000, 30900000, 21800000, 187200000]
+_time = '0:08:12'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [23000000, 101000000, 50800000, 30900000, 21800000, 187200000, 20500000]
+actions = ['d dh p1 7h4s', 'd dh p2 Qh2c', 'd dh p3 4h4d', 'd dh p4 KcJc', 'd dh p5 Tc7d', 'd dh p6 8d4c', 'd dh p7 5c3d', 'p3 cbr 4000000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 5
+players = ['BRITO', 'JOHNSON', 'ROFF', 'REILLY', 'MAHER', 'NEVES', 'LI']
+finishing_stacks = [22000000, 97000000, 55800000, 30900000, 21800000, 187200000, 20500000]
+_time = '0:09:54'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [97000000, 55800000, 30900000, 21800000, 187200000, 20500000, 22000000]
+actions = ['d dh p1 KsQh', 'd dh p2 9d2h', 'd dh p3 7d6h', 'd dh p4 8c5s', 'd dh p5 8d6d', 'd dh p6 Qd4h', 'd dh p7 JsJd', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 22000000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 6
+players = ['JOHNSON', 'ROFF', 'REILLY', 'MAHER', 'NEVES', 'LI', 'BRITO']
+finishing_stacks = [96000000, 51800000, 30900000, 21800000, 187200000, 20500000, 27000000]
+_time = '0:11:42'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [51800000, 30900000, 21800000, 187200000, 20500000, 27000000, 96000000]
+actions = ['d dh p1 QcJs', 'd dh p2 Ah3d', 'd dh p3 Ad4c', 'd dh p4 8d2d', 'd dh p5 Ks2c', 'd dh p6 Tc6d', 'd dh p7 Jh8h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 4000000', 'p1 f', 'p2 cbr 28900000', 'p7 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 7
+players = ['ROFF', 'REILLY', 'MAHER', 'NEVES', 'LI', 'BRITO', 'JOHNSON']
+finishing_stacks = [50800000, 35900000, 21800000, 187200000, 20500000, 27000000, 92000000]
+_time = '0:14:06'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [35900000, 21800000, 187200000, 20500000, 27000000, 92000000, 50800000]
+actions = ['d dh p1 Th5s', 'd dh p2 AcJc', 'd dh p3 Tc7d', 'd dh p4 9s2s', 'd dh p5 Jh3c', 'd dh p6 9d7s', 'd dh p7 Qc4d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 cc', 'p2 cbr 19800000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 8
+players = ['REILLY', 'MAHER', 'NEVES', 'LI', 'BRITO', 'JOHNSON', 'ROFF']
+finishing_stacks = [33900000, 23800000, 187200000, 20500000, 27000000, 92000000, 50800000]
+_time = '0:16:24'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [23800000, 187200000, 20500000, 27000000, 92000000, 50800000, 33900000]
+actions = ['d dh p1 KhJh', 'd dh p2 AcQd', 'd dh p3 Qh6h', 'd dh p4 Ks9h', 'd dh p5 Kd3h', 'd dh p6 5c3d', 'd dh p7 Tc7s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 cc', 'p2 cbr 5500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 9
+players = ['MAHER', 'NEVES', 'LI', 'BRITO', 'JOHNSON', 'ROFF', 'REILLY']
+finishing_stacks = [21800000, 189200000, 20500000, 27000000, 92000000, 50800000, 33900000]
+_time = '0:18:12'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [189200000, 20500000, 27000000, 92000000, 50800000, 33900000, 21800000]
+actions = ['d dh p1 8c7s', 'd dh p2 Jc4s', 'd dh p3 Qc9d', 'd dh p4 Jd8d', 'd dh p5 Tc4d', 'd dh p6 7d3h', 'd dh p7 AsTs', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 21800000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 10
+players = ['NEVES', 'LI', 'BRITO', 'JOHNSON', 'ROFF', 'REILLY', 'MAHER']
+finishing_stacks = [188200000, 16500000, 27000000, 92000000, 50800000, 33900000, 26800000]
+_time = '0:21:00'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [16500000, 27000000, 92000000, 50800000, 33900000, 26800000, 188200000]
+actions = ['d dh p1 Ah2d', 'd dh p2 8s6s', 'd dh p3 KcQc', 'd dh p4 Ts8d', 'd dh p5 7c2s', 'd dh p6 JdTh', 'd dh p7 QdTc', 'p3 cbr 4000000', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 11000000', 'p1 f', 'p2 f', 'p3 cbr 26500000', 'p7 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 11
+players = ['LI', 'BRITO', 'JOHNSON', 'ROFF', 'REILLY', 'MAHER', 'NEVES']
+finishing_stacks = [15500000, 23000000, 108000000, 50800000, 33900000, 26800000, 177200000]
+_time = '0:22:42'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [23000000, 108000000, 50800000, 33900000, 26800000, 177200000, 15500000]
+actions = ['d dh p1 AcTd', 'd dh p2 Qd2s', 'd dh p3 5d4h', 'd dh p4 8c4d', 'd dh p5 6s3h', 'd dh p6 Ks9d', 'd dh p7 Kc3c', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 4000000', 'p7 f', 'p1 cbr 23000000', 'p2 f', 'p6 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 12
+players = ['BRITO', 'JOHNSON', 'ROFF', 'REILLY', 'MAHER', 'NEVES', 'LI']
+finishing_stacks = [31000000, 104000000, 50800000, 33900000, 26800000, 173200000, 15500000]
+_time = '0:26:12'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [104000000, 50800000, 33900000, 26800000, 173200000, 15500000, 31000000]
+actions = ['d dh p1 ????', 'd dh p2 6c2d', 'd dh p3 8h7c', 'd dh p4 9d2c', 'd dh p5 Jd9h', 'd dh p6 Ts8s', 'd dh p7 Jc7d', 'p3 f', 'p4 f', 'p5 cbr 4000000', 'p6 f', 'p7 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 13
+players = ['JOHNSON', 'ROFF', 'REILLY', 'MAHER', 'NEVES', 'LI', 'BRITO']
+finishing_stacks = [103000000, 46800000, 33900000, 26800000, 178200000, 15500000, 31000000]
+_time = '0:28:18'
+
+[14]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [29900000, 28800000, 178200000, 15500000, 31000000, 103000000, 48800000]
+actions = ['d dh p1 6s6d', 'd dh p2 Jd9h', 'd dh p3 5d4s', 'd dh p4 Ah9c', 'd dh p5 8s6h', 'd dh p6 7c5c', 'd dh p7 Qc9d', 'p3 f', 'p4 cbr 15500000', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 14
+players = ['REILLY', 'MAHER', 'NEVES', 'LI', 'BRITO', 'JOHNSON', 'ROFF']
+finishing_stacks = [28900000, 24800000, 178200000, 20500000, 31000000, 103000000, 48800000]
+_time = '0:32:48'
+
+[15]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [24800000, 178200000, 20500000, 31000000, 103000000, 48800000, 28900000]
+actions = ['d dh p1 AsTc', 'd dh p2 Th8d', 'd dh p3 7s3h', 'd dh p4 7h5h', 'd dh p5 Kh5s', 'd dh p6 Ah8s', 'd dh p7 6h3c', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 4000000', 'p7 f', 'p1 f', 'p2 cc', 'd db 7d2cTs', 'p2 cc', 'p6 cc', 'd db 3s', 'p2 cbr 6000000', 'p6 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 15
+players = ['MAHER', 'NEVES', 'LI', 'BRITO', 'JOHNSON', 'ROFF', 'REILLY']
+finishing_stacks = [23800000, 183200000, 20500000, 31000000, 103000000, 44800000, 28900000]
+_time = '0:34:42'
+
+[16]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [183200000, 20500000, 31000000, 103000000, 44800000, 28900000, 23800000]
+actions = ['d dh p1 7h4c', 'd dh p2 Ks4h', 'd dh p3 7d6d', 'd dh p4 Ah7s', 'd dh p5 5h3d', 'd dh p6 8s4d', 'd dh p7 Qh9d', 'p3 f', 'p4 cbr 5000000', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 16
+players = ['NEVES', 'LI', 'BRITO', 'JOHNSON', 'ROFF', 'REILLY', 'MAHER']
+finishing_stacks = [181900000, 15500000, 31000000, 109300000, 44800000, 28900000, 23800000]
+_time = '0:39:00'
+
+[17]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [15500000, 31000000, 109300000, 44800000, 28900000, 23800000, 181900000]
+actions = ['d dh p1 Qh9d', 'd dh p2 Ks3c', 'd dh p3 Kd4d', 'd dh p4 Th3h', 'd dh p5 Js6h', 'd dh p6 3s2d', 'd dh p7 Tc5h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 cbr 15500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 17
+players = ['LI', 'BRITO', 'JOHNSON', 'ROFF', 'REILLY', 'MAHER', 'NEVES']
+finishing_stacks = [20500000, 26000000, 109300000, 44800000, 28900000, 23800000, 181900000]
+_time = '0:40:06'
+
+[18]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [26000000, 109300000, 44800000, 28900000, 23800000, 181900000, 20500000]
+actions = ['d dh p1 7d7c', 'd dh p2 Js3s', 'd dh p3 Kc9h', 'd dh p4 AcKd', 'd dh p5 9s8c', 'd dh p6 Jd8d', 'd dh p7 AdQs', 'p3 f', 'p4 cbr 24000000', 'p5 f', 'p6 f', 'p7 cc', 'p1 f', 'p2 f', 'p4 sm AcKd', 'p7 sm AdQs', 'd db 6d5hQd', 'd db 4s', 'd db 3h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 18
+players = ['BRITO', 'JOHNSON', 'ROFF', 'REILLY', 'MAHER', 'NEVES', 'LI']
+finishing_stacks = [24700000, 104300000, 44800000, 8400000, 23800000, 181900000, 47300000]
+_time = '0:41:36'
+
+[19]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [104300000, 44800000, 8400000, 23800000, 181900000, 47300000, 24700000]
+actions = ['d dh p1 7s7h', 'd dh p2 4s4d', 'd dh p3 AcJh', 'd dh p4 6s2c', 'd dh p5 Tc3d', 'd dh p6 AsKc', 'd dh p7 7c2s', 'p3 cbr 8400000', 'p4 f', 'p5 f', 'p6 cc', 'p7 f', 'p1 cc', 'p2 cc', 'd db AdJcKh', 'p1 cc', 'p2 cc', 'p6 cc', 'd db 6c', 'p1 cc', 'p2 cc', 'p6 cc', 'd db Qh', 'p1 cc', 'p2 cc', 'p6 cc', 'p1 sm 7s7h', 'p2 sm 4s4d', 'p3 sm AcJh', 'p6 sm AsKc']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 19
+players = ['JOHNSON', 'ROFF', 'REILLY', 'MAHER', 'NEVES', 'LI', 'BRITO']
+finishing_stacks = [95900000, 33900000, 0, 23800000, 181900000, 75000000, 24700000]
+_time = '0:45:06'
+
+[20]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [33900000, 23800000, 181900000, 75000000, 24700000, 95900000]
+actions = ['d dh p1 Ts3c', 'd dh p2 Ks4c', 'd dh p3 As7c', 'd dh p4 Qc5d', 'd dh p5 Kh3h', 'd dh p6 KdJd', 'p3 cbr 5000000', 'p4 f', 'p5 f', 'p6 cc', 'p1 f', 'p2 f', 'd db Qh8d3d', 'p3 cc', 'p6 cc', 'd db 7d', 'p3 cc', 'p6 cbr 5500000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 20
+players = ['ROFF', 'MAHER', 'NEVES', 'LI', 'BRITO', 'JOHNSON']
+finishing_stacks = [32600000, 18800000, 176900000, 75000000, 24700000, 107200000]
+_time = '0:49:06'
+
+[21]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [18800000, 176900000, 75000000, 24700000, 107200000, 32600000]
+actions = ['d dh p1 KsQd', 'd dh p2 Ac3d', 'd dh p3 JcTh', 'd dh p4 ????', 'd dh p5 Js8c', 'd dh p6 Qh9h', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 5000000', 'p1 cbr 18800000', 'p2 f', 'p6 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 21
+players = ['MAHER', 'NEVES', 'LI', 'BRITO', 'JOHNSON', 'ROFF']
+finishing_stacks = [28800000, 171900000, 75000000, 24700000, 107200000, 27600000]
+_time = '0:53:06'
+
+[22]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [171900000, 75000000, 24700000, 107200000, 27600000, 28800000]
+actions = ['d dh p1 7c4h', 'd dh p2 5s3h', 'd dh p3 6s2c', 'd dh p4 ????', 'd dh p5 KdQc', 'd dh p6 7s5c', 'p3 f', 'p4 f', 'p5 cbr 27600000', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 22
+players = ['NEVES', 'LI', 'BRITO', 'JOHNSON', 'ROFF', 'MAHER']
+finishing_stacks = [170600000, 70000000, 24700000, 107200000, 33900000, 28800000]
+_time = '0:56:24'
+
+[23]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [70000000, 24700000, 107200000, 33900000, 28800000, 170600000]
+actions = ['d dh p1 As3s', 'd dh p2 Tc4h', 'd dh p3 9c3d', 'd dh p4 Js8c', 'd dh p5 Td8d', 'd dh p6 KhTs', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 5000000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 23
+players = ['LI', 'BRITO', 'JOHNSON', 'ROFF', 'MAHER', 'NEVES']
+finishing_stacks = [68700000, 19700000, 107200000, 33900000, 28800000, 176900000]
+_time = '0:57:18'
+
+[24]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [19700000, 107200000, 33900000, 28800000, 176900000, 68700000]
+actions = ['d dh p1 Kc6c', 'd dh p2 Td6h', 'd dh p3 KhJc', 'd dh p4 Ad7c', 'd dh p5 9h3h', 'd dh p6 Qc8s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 19700000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 24
+players = ['BRITO', 'JOHNSON', 'ROFF', 'MAHER', 'NEVES', 'LI']
+finishing_stacks = [24700000, 102200000, 33900000, 28800000, 176900000, 68700000]
+_time = '0:59:06'
+
+[25]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [102200000, 33900000, 28800000, 176900000, 68700000, 24700000]
+actions = ['d dh p1 Qh8h', 'd dh p2 Kh5c', 'd dh p3 8d4c', 'd dh p4 Ah6s', 'd dh p5 4h3c', 'd dh p6 Ad2d', 'p3 f', 'p4 cbr 5000000', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 25
+players = ['JOHNSON', 'ROFF', 'MAHER', 'NEVES', 'LI', 'BRITO']
+finishing_stacks = [100900000, 28900000, 28800000, 183200000, 68700000, 24700000]
+_time = '1:01:00'
+
+[26]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [28900000, 28800000, 183200000, 68700000, 24700000, 100900000]
+actions = ['d dh p1 Jd6s', 'd dh p2 Ks7s', 'd dh p3 Js5s', 'd dh p4 AhQs', 'd dh p5 AsKh', 'd dh p6 4d2s', 'p3 f', 'p4 cbr 5000000', 'p5 cbr 24700000', 'p6 f', 'p1 f', 'p2 f', 'p4 cc', 'p5 sm AsKh', 'p4 sm AhQs', 'd db 9sThKc', 'd db 9h', 'd db 9d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 26
+players = ['ROFF', 'MAHER', 'NEVES', 'LI', 'BRITO', 'JOHNSON']
+finishing_stacks = [27600000, 23800000, 183200000, 44000000, 55700000, 100900000]
+_time = '1:03:06'
+
+[27]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [23800000, 183200000, 44000000, 55700000, 100900000, 27600000]
+actions = ['d dh p1 8d6c', 'd dh p2 AcJh', 'd dh p3 Kh7s', 'd dh p4 5d3s', 'd dh p5 6h4h', 'd dh p6 Ah9d', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 27600000', 'p1 f', 'p2 cc', 'p6 sm Ah9d', 'p2 sm AcJh', 'd db Ad8c7c', 'd db 4c', 'd db Tc']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 27
+players = ['MAHER', 'NEVES', 'LI', 'BRITO', 'JOHNSON', 'ROFF']
+finishing_stacks = [22500000, 212100000, 44000000, 55700000, 100900000, 0]
+_time = '1:07:36'
+
+[28]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [212100000, 44000000, 55700000, 100900000, 22500000]
+actions = ['d dh p1 Ac4c', 'd dh p2 8s4h', 'd dh p3 As9d', 'd dh p4 5s3s', 'd dh p5 9c4d', 'p3 cbr 5000000', 'p4 f', 'p5 f', 'p1 cbr 55700000', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 28
+players = ['NEVES', 'LI', 'BRITO', 'JOHNSON', 'MAHER']
+finishing_stacks = [222100000, 39000000, 50700000, 100900000, 22500000]
+_time = '1:11:48'
+
+[29]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [39000000, 50700000, 100900000, 22500000, 222100000]
+actions = ['d dh p1 AsJh', 'd dh p2 7d3c', 'd dh p3 Ks9d', 'd dh p4 Ah3h', 'd dh p5 Kh2s', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 5000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 29
+players = ['LI', 'BRITO', 'JOHNSON', 'MAHER', 'NEVES']
+finishing_stacks = [44000000, 45700000, 100900000, 22500000, 222100000]
+_time = '1:14:00'
+
+[30]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [45700000, 100900000, 22500000, 222100000, 44000000]
+actions = ['d dh p1 JhTd', 'd dh p2 9s8h', 'd dh p3 4h3d', 'd dh p4 7d5c', 'd dh p5 QdTs', 'p3 f', 'p4 f', 'p5 cbr 5000000', 'p1 f', 'p2 cc', 'd db 8sAsKc', 'p2 cc', 'p5 cbr 3500000', 'p2 cc', 'd db 9c', 'p2 cc', 'p5 cc', 'd db 4d', 'p2 cbr 16500000', 'p5 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 30
+players = ['BRITO', 'JOHNSON', 'MAHER', 'NEVES', 'LI']
+finishing_stacks = [44400000, 110700000, 22500000, 222100000, 35500000]
+_time = '1:16:24'
+
+[31]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [110700000, 22500000, 222100000, 35500000, 44400000]
+actions = ['d dh p1 Td6c', 'd dh p2 Ac3h', 'd dh p3 Ah4d', 'd dh p4 KdJd', 'd dh p5 6d4h', 'p3 cbr 5000000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 31
+players = ['JOHNSON', 'MAHER', 'NEVES', 'LI', 'BRITO']
+finishing_stacks = [109400000, 17500000, 228400000, 35500000, 44400000]
+_time = '1:20:48'
+
+[32]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [17500000, 228400000, 35500000, 44400000, 109400000]
+actions = ['d dh p1 7s3h', 'd dh p2 Ac5d', 'd dh p3 Ad3d', 'd dh p4 KsKc', 'd dh p5 4s4c', 'p3 f', 'p4 cbr 5000000', 'p5 f', 'p1 f', 'p2 cbr 13800000', 'p4 cbr 44400000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 32
+players = ['MAHER', 'NEVES', 'LI', 'BRITO', 'JOHNSON']
+finishing_stacks = [16200000, 212100000, 35500000, 62000000, 109400000]
+_time = '1:21:36'
+
+[33]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [212100000, 35500000, 62000000, 109400000, 16200000]
+actions = ['d dh p1 5h3s', 'd dh p2 Tc8h', 'd dh p3 Ad9d', 'd dh p4 5s5d', 'd dh p5 Kd6d', 'p3 cbr 5000000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 33
+players = ['NEVES', 'LI', 'BRITO', 'JOHNSON', 'MAHER']
+finishing_stacks = [210800000, 30500000, 68300000, 109400000, 16200000]
+_time = '1:25:42'
+
+[34]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [30500000, 68300000, 109400000, 16200000, 210800000]
+actions = ['d dh p1 As5c', 'd dh p2 6h4s', 'd dh p3 9d5s', 'd dh p4 QdJd', 'd dh p5 Jh3c', 'p3 f', 'p4 cbr 16200000', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 34
+players = ['LI', 'BRITO', 'JOHNSON', 'MAHER', 'NEVES']
+finishing_stacks = [29200000, 63300000, 109400000, 22500000, 210800000]
+_time = '1:27:54'
+
+[35]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [63300000, 109400000, 22500000, 210800000, 29200000]
+actions = ['d dh p1 Kd2s', 'd dh p2 8c6s', 'd dh p3 Ac4s', 'd dh p4 8h6h', 'd dh p5 AdTc', 'p3 f', 'p4 cbr 5000000', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 35
+players = ['BRITO', 'JOHNSON', 'MAHER', 'NEVES', 'LI']
+finishing_stacks = [62000000, 104400000, 22500000, 217100000, 29200000]
+_time = '1:29:00'
+
+[36]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [104400000, 22500000, 217100000, 29200000, 62000000]
+actions = ['d dh p1 8s5c', 'd dh p2 2s2h', 'd dh p3 3c2d', 'd dh p4 Qh9c', 'd dh p5 Th3s', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 6000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 36
+players = ['JOHNSON', 'MAHER', 'NEVES', 'LI', 'BRITO']
+finishing_stacks = [109400000, 17500000, 217100000, 29200000, 62000000]
+_time = '1:30:24'
+
+[37]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [17500000, 217100000, 29200000, 62000000, 109400000]
+actions = ['d dh p1 6c4d', 'd dh p2 Jc2s', 'd dh p3 AsTd', 'd dh p4 7h5s', 'd dh p5 Qs7c', 'p3 f', 'p4 f', 'p5 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 37
+players = ['MAHER', 'NEVES', 'LI', 'BRITO', 'JOHNSON']
+finishing_stacks = [16200000, 218400000, 29200000, 62000000, 109400000]
+_time = '1:32:48'
+
+[38]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [218400000, 29200000, 62000000, 109400000, 16200000]
+actions = ['d dh p1 Ac7s', 'd dh p2 3h2h', 'd dh p3 8c6d', 'd dh p4 7d7c', 'd dh p5 AhAd', 'p3 f', 'p4 cbr 5000000', 'p5 cbr 16200000', 'p1 f', 'p2 f', 'p4 cc', 'p5 sm AhAd', 'p4 sm 7d7c', 'd db KcQc9s', 'd db 4s', 'd db 8s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 38
+players = ['NEVES', 'LI', 'BRITO', 'JOHNSON', 'MAHER']
+finishing_stacks = [217100000, 24200000, 62000000, 93200000, 38700000]
+_time = '1:34:12'
+
+[39]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0]
+blinds_or_straddles = [1300000, 2500000, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [24200000, 62000000, 93200000, 38700000, 217100000]
+actions = ['d dh p1 TsTd', 'd dh p2 Ad7c', 'd dh p3 9s3s', 'd dh p4 Kc2h', 'd dh p5 8h4c', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 24200000', 'p2 cc', 'p1 sm TsTd', 'p2 sm Ad7c', 'd db Ks3cQs', 'd db 8c', 'd db As']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 39
+players = ['LI', 'BRITO', 'JOHNSON', 'MAHER', 'NEVES']
+finishing_stacks = [0, 86200000, 93200000, 38700000, 217100000]
+_time = '1:37:18'
+
+[40]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [86200000, 93200000, 38700000, 217100000]
+actions = ['d dh p1 7c3c', 'd dh p2 Qs8c', 'd dh p3 AcQc', 'd dh p4 8s3h', 'p3 cbr 38700000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 40
+players = ['BRITO', 'JOHNSON', 'MAHER', 'NEVES']
+finishing_stacks = [84700000, 87200000, 46200000, 217100000]
+_time = '1:45:00'
+
+[41]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [87200000, 46200000, 217100000, 84700000]
+actions = ['d dh p1 6s4c', 'd dh p2 7d6c', 'd dh p3 QdTc', 'd dh p4 8d4s', 'p3 cbr 6000000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 41
+players = ['JOHNSON', 'MAHER', 'NEVES', 'BRITO']
+finishing_stacks = [85700000, 40200000, 224600000, 84700000]
+_time = '1:46:18'
+
+[42]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [40200000, 224600000, 84700000, 85700000]
+actions = ['d dh p1 Ks6d', 'd dh p2 As5h', 'd dh p3 Qd9d', 'd dh p4 7h4h', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 42
+players = ['MAHER', 'NEVES', 'BRITO', 'JOHNSON']
+finishing_stacks = [38700000, 226100000, 84700000, 85700000]
+_time = '1:47:24'
+
+[43]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [226100000, 84700000, 85700000, 38700000]
+actions = ['d dh p1 Js6d', 'd dh p2 Qc5c', 'd dh p3 Jh9s', 'd dh p4 Ac3d', 'p3 f', 'p4 f', 'p1 cbr 7500000', 'p2 cc', 'd db Td4cAs', 'p1 cbr 4500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 43
+players = ['NEVES', 'BRITO', 'JOHNSON', 'MAHER']
+finishing_stacks = [236600000, 74200000, 85700000, 38700000]
+_time = '1:48:48'
+
+[44]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [74200000, 85700000, 38700000, 236600000]
+actions = ['d dh p1 AcQh', 'd dh p2 8s6c', 'd dh p3 ????', 'd dh p4 9c5c', 'p3 f', 'p4 cbr 6000000', 'p1 cbr 74200000', 'p2 f', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 44
+players = ['BRITO', 'JOHNSON', 'MAHER', 'NEVES']
+finishing_stacks = [86200000, 79700000, 38700000, 230600000]
+_time = '1:52:08'
+
+[45]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [79700000, 38700000, 230600000, 86200000]
+actions = ['d dh p1 8h4h', 'd dh p2 9c3c', 'd dh p3 5s5h', 'd dh p4 6d3h', 'p3 cbr 6000000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 45
+players = ['JOHNSON', 'MAHER', 'NEVES', 'BRITO']
+finishing_stacks = [78200000, 32700000, 238100000, 86200000]
+_time = '1:53:42'
+
+[46]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [32700000, 238100000, 86200000, 78200000]
+actions = ['d dh p1 Ts3c', 'd dh p2 AhKc', 'd dh p3 As6h', 'd dh p4 9s2d', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 46
+players = ['MAHER', 'NEVES', 'BRITO', 'JOHNSON']
+finishing_stacks = [31200000, 239600000, 86200000, 78200000]
+_time = '1:55:06'
+
+[47]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [239600000, 86200000, 78200000, 31200000]
+actions = ['d dh p1 Qs2c', 'd dh p2 Qh2s', 'd dh p3 Qc8s', 'd dh p4 Td5d', 'p3 f', 'p4 f', 'p1 cbr 7500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 47
+players = ['NEVES', 'BRITO', 'JOHNSON', 'MAHER']
+finishing_stacks = [245600000, 80200000, 78200000, 31200000]
+_time = '1:56:00'
+
+[48]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [80200000, 78200000, 31200000, 245600000]
+actions = ['d dh p1 AdTd', 'd dh p2 Kc9s', 'd dh p3 Ts7h', 'd dh p4 Jd5s', 'p3 f', 'p4 f', 'p1 cc', 'p2 cc', 'd db 8s8cAh', 'p1 cbr 3000000', 'p2 cc', 'd db 5c', 'p1 cc', 'p2 cc', 'd db 2d', 'p1 cbr 8500000', 'p2 cc', 'p1 sm AdTd', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 48
+players = ['BRITO', 'JOHNSON', 'MAHER', 'NEVES']
+finishing_stacks = [97700000, 60700000, 31200000, 245600000]
+_time = '1:57:00'
+
+[49]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [60700000, 31200000, 245600000, 97700000]
+actions = ['d dh p1 9s8h', 'd dh p2 KsQs', 'd dh p3 As7c', 'd dh p4 Ac8s', 'p3 cbr 6000000', 'p4 f', 'p1 f', 'p2 cbr 28200000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 49
+players = ['JOHNSON', 'MAHER', 'NEVES', 'BRITO']
+finishing_stacks = [59200000, 38700000, 239600000, 97700000]
+_time = '2:02:30'
+
+[50]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [38700000, 239600000, 97700000, 59200000]
+actions = ['d dh p1 AsKs', 'd dh p2 8s4c', 'd dh p3 8d6c', 'd dh p4 Ah9h', 'p3 f', 'p4 cbr 6000000', 'p1 cbr 38700000', 'p2 f', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 50
+players = ['MAHER', 'NEVES', 'BRITO', 'JOHNSON']
+finishing_stacks = [50700000, 233600000, 97700000, 53200000]
+_time = '2:05:18'
+
+[51]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [233600000, 97700000, 53200000, 50700000]
+actions = ['d dh p1 Jh4h', 'd dh p2 KhTd', 'd dh p3 5c4s', 'd dh p4 6c3s', 'p3 f', 'p4 f', 'p1 cbr 7500000', 'p2 cc', 'd db 7hJd5s', 'p1 cbr 4500000', 'p2 cc', 'd db 9c', 'p1 cc', 'p2 cc', 'd db 8h', 'p1 cc', 'p2 cbr 7500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 51
+players = ['NEVES', 'BRITO', 'JOHNSON', 'MAHER']
+finishing_stacks = [221600000, 109700000, 53200000, 50700000]
+_time = '2:07:30'
+
+[52]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [109700000, 53200000, 50700000, 221600000]
+actions = ['d dh p1 JsTc', 'd dh p2 KcJc', 'd dh p3 Qc7s', 'd dh p4 Ah8c', 'p3 f', 'p4 cbr 6000000', 'p1 f', 'p2 cbr 50200000', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 52
+players = ['BRITO', 'JOHNSON', 'MAHER', 'NEVES']
+finishing_stacks = [108200000, 60700000, 50700000, 215600000]
+_time = '2:14:54'
+
+[53]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [60700000, 50700000, 215600000, 108200000]
+actions = ['d dh p1 Ts7c', 'd dh p2 5d2s', 'd dh p3 KcQs', 'd dh p4 Tc8h', 'p3 cbr 6000000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 53
+players = ['JOHNSON', 'MAHER', 'NEVES', 'BRITO']
+finishing_stacks = [59200000, 44700000, 223100000, 108200000]
+_time = '2:17:48'
+
+[54]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [44700000, 223100000, 108200000, 59200000]
+actions = ['d dh p1 Qc2d', 'd dh p2 3h2s', 'd dh p3 8s2h', 'd dh p4 As7c', 'p3 f', 'p4 cbr 6000000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 54
+players = ['MAHER', 'NEVES', 'BRITO', 'JOHNSON']
+finishing_stacks = [43200000, 217100000, 108200000, 66700000]
+_time = '2:19:12'
+
+[55]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [217100000, 108200000, 66700000, 43200000]
+actions = ['d dh p1 8d6h', 'd dh p2 9s8s', 'd dh p3 9c2c', 'd dh p4 QsJh', 'p3 f', 'p4 cbr 6000000', 'p1 f', 'p2 cc', 'd db AhKh6c', 'p2 cc', 'p4 cbr 7000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 55
+players = ['NEVES', 'BRITO', 'JOHNSON', 'MAHER']
+finishing_stacks = [215600000, 99200000, 66700000, 53700000]
+_time = '2:20:18'
+
+[56]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [99200000, 66700000, 53700000, 215600000]
+actions = ['d dh p1 9d6h', 'd dh p2 Kh4c', 'd dh p3 Ac6d', 'd dh p4 5s3h', 'p3 f', 'p4 f', 'p1 cc', 'p2 cbr 9500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 56
+players = ['BRITO', 'JOHNSON', 'MAHER', 'NEVES']
+finishing_stacks = [96200000, 69700000, 53700000, 215600000]
+_time = '2:23:18'
+
+[57]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [69700000, 53700000, 215600000, 96200000]
+actions = ['d dh p1 KhQs', 'd dh p2 Td9c', 'd dh p3 Tc4d', 'd dh p4 Jd4s', 'p3 f', 'p4 f', 'p1 cc', 'p2 cc', 'd db 7sAs5d', 'p1 cc', 'p2 cc', 'd db Qh', 'p1 cbr 3000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 57
+players = ['JOHNSON', 'MAHER', 'NEVES', 'BRITO']
+finishing_stacks = [75700000, 47700000, 215600000, 96200000]
+_time = '2:25:36'
+
+[58]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [47700000, 215600000, 96200000, 75700000]
+actions = ['d dh p1 Ks2d', 'd dh p2 Kh7c', 'd dh p3 ????', 'd dh p4 KdQh', 'p3 f', 'p4 cbr 6000000', 'p1 f', 'p2 cc', 'd db 6sKc8c', 'p2 cc', 'p4 cbr 4500000', 'p2 cc', 'd db 5d', 'p2 cbr 8500000', 'p4 cc', 'd db 2s', 'p2 cbr 13500000', 'p4 cc', 'p2 sm Kh7c', 'p4 sm KdQh']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 58
+players = ['MAHER', 'NEVES', 'BRITO', 'JOHNSON']
+finishing_stacks = [46200000, 180100000, 96200000, 112700000]
+_time = '2:28:00'
+
+[59]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [180100000, 96200000, 112700000, 46200000]
+actions = ['d dh p1 Ts6s', 'd dh p2 8h5d', 'd dh p3 Ad4d', 'd dh p4 Kd3h', 'p3 cbr 6000000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 59
+players = ['NEVES', 'BRITO', 'JOHNSON', 'MAHER']
+finishing_stacks = [178600000, 90200000, 120200000, 46200000]
+_time = '2:33:30'
+
+[60]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [90200000, 120200000, 46200000, 178600000]
+actions = ['d dh p1 Jc7d', 'd dh p2 Qc6c', 'd dh p3 KhKc', 'd dh p4 Qs2s', 'p3 cbr 7000000', 'p4 f', 'p1 f', 'p2 cc', 'd db 2dJd5s', 'p2 cc', 'p3 cbr 6000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 60
+players = ['BRITO', 'JOHNSON', 'MAHER', 'NEVES']
+finishing_stacks = [88700000, 110200000, 57700000, 178600000]
+_time = '2:35:00'
+
+[61]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [110200000, 57700000, 178600000, 88700000]
+actions = ['d dh p1 Ts6h', 'd dh p2 Ah6s', 'd dh p3 KdJh', 'd dh p4 4s3d', 'p3 cbr 6000000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 61
+players = ['JOHNSON', 'MAHER', 'NEVES', 'BRITO']
+finishing_stacks = [108700000, 51700000, 186100000, 88700000]
+_time = '2:37:48'
+
+[62]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [51700000, 186100000, 88700000, 108700000]
+actions = ['d dh p1 Tc4s', 'd dh p2 Kh9s', 'd dh p3 Kd2c', 'd dh p4 Ts4c', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 62
+players = ['MAHER', 'NEVES', 'BRITO', 'JOHNSON']
+finishing_stacks = [50200000, 187600000, 88700000, 108700000]
+_time = '2:39:06'
+
+[63]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [187600000, 88700000, 108700000, 50200000]
+actions = ['d dh p1 5d5c', 'd dh p2 4d2c', 'd dh p3 Js7h', 'd dh p4 9h4h', 'p3 f', 'p4 f', 'p1 cbr 7500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 63
+players = ['NEVES', 'BRITO', 'JOHNSON', 'MAHER']
+finishing_stacks = [193600000, 82700000, 108700000, 50200000]
+_time = '2:40:06'
+
+[64]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [82700000, 108700000, 50200000, 193600000]
+actions = ['d dh p1 Qs4c', 'd dh p2 As2h', 'd dh p3 Ts9d', 'd dh p4 Kd4h', 'p3 f', 'p4 cbr 6000000', 'p1 f', 'p2 cc', 'd db 7hAd6d', 'p2 cc', 'p4 cbr 4000000', 'p2 cc', 'd db 7s', 'p2 cc', 'p4 cbr 18000000', 'p2 cc', 'd db 5c', 'p2 cc', 'p4 cbr 45000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 64
+players = ['BRITO', 'JOHNSON', 'MAHER', 'NEVES']
+finishing_stacks = [81200000, 77700000, 50200000, 226100000]
+_time = '2:41:36'
+
+[65]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0, 0]
+blinds_or_straddles = [2000000, 4000000, 0, 0]
+min_bet = 4000000
+starting_stacks = [77700000, 50200000, 226100000, 81200000]
+actions = ['d dh p1 Qs6c', 'd dh p2 6h5h', 'd dh p3 Jh3s', 'd dh p4 AsTc', 'p3 f', 'p4 cbr 8000000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 65
+players = ['JOHNSON', 'MAHER', 'NEVES', 'BRITO']
+finishing_stacks = [75700000, 42200000, 226100000, 91200000]
+_time = '2:47:42'
+
+[66]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0, 0]
+blinds_or_straddles = [2000000, 4000000, 0, 0]
+min_bet = 4000000
+starting_stacks = [42200000, 226100000, 91200000, 75700000]
+actions = ['d dh p1 7d4h', 'd dh p2 Th7h', 'd dh p3 8d2d', 'd dh p4 AcJs', 'p3 f', 'p4 cbr 8000000', 'p1 f', 'p2 cc', 'd db Td4dKd', 'p2 cc', 'p4 cbr 4500000', 'p2 cc', 'd db 2h', 'p2 cc', 'p4 cc', 'd db As', 'p2 cc', 'p4 cc', 'p2 sm Th7h', 'p4 sm AcJs']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 66
+players = ['MAHER', 'NEVES', 'BRITO', 'JOHNSON']
+finishing_stacks = [40200000, 209600000, 91200000, 94200000]
+_time = '2:49:00'
+
+[67]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0, 0]
+blinds_or_straddles = [2000000, 4000000, 0, 0]
+min_bet = 4000000
+starting_stacks = [209600000, 91200000, 94200000, 40200000]
+actions = ['d dh p1 9d5d', 'd dh p2 5h3s', 'd dh p3 8d7d', 'd dh p4 Js3c', 'p3 cbr 8000000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 67
+players = ['NEVES', 'BRITO', 'JOHNSON', 'MAHER']
+finishing_stacks = [207600000, 83200000, 104200000, 40200000]
+_time = '2:52:48'
+
+[68]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0, 0]
+blinds_or_straddles = [2000000, 4000000, 0, 0]
+min_bet = 4000000
+starting_stacks = [83200000, 104200000, 40200000, 207600000]
+actions = ['d dh p1 Js6d', 'd dh p2 Qs5s', 'd dh p3 KdTd', 'd dh p4 Ah8h', 'p3 cbr 40200000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 68
+players = ['BRITO', 'JOHNSON', 'MAHER', 'NEVES']
+finishing_stacks = [81200000, 96200000, 50200000, 207600000]
+_time = '2:54:06'
+
+[69]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0, 0]
+blinds_or_straddles = [2000000, 4000000, 0, 0]
+min_bet = 4000000
+starting_stacks = [96200000, 50200000, 207600000, 81200000]
+actions = ['d dh p1 Tc5d', 'd dh p2 KdJc', 'd dh p3 Td3c', 'd dh p4 Ts6h', 'p3 f', 'p4 f', 'p1 cc', 'p2 cc', 'd db 8h3h6s', 'p1 cc', 'p2 cbr 6000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 69
+players = ['JOHNSON', 'MAHER', 'NEVES', 'BRITO']
+finishing_stacks = [92200000, 54200000, 207600000, 81200000]
+_time = '2:56:12'
+
+[70]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0, 0]
+blinds_or_straddles = [2000000, 4000000, 0, 0]
+min_bet = 4000000
+starting_stacks = [54200000, 207600000, 81200000, 92200000]
+actions = ['d dh p1 7c5h', 'd dh p2 8d2h', 'd dh p3 6h4c', 'd dh p4 QhJs', 'p3 f', 'p4 cbr 8000000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 70
+players = ['MAHER', 'NEVES', 'BRITO', 'JOHNSON']
+finishing_stacks = [52200000, 199600000, 81200000, 102200000]
+_time = '2:58:06'
+
+[71]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0, 0]
+blinds_or_straddles = [2000000, 4000000, 0, 0]
+min_bet = 4000000
+starting_stacks = [199600000, 81200000, 102200000, 52200000]
+actions = ['d dh p1 Kd3d', 'd dh p2 Ac5d', 'd dh p3 4h2h', 'd dh p4 6c5c', 'p3 f', 'p4 cbr 8000000', 'p1 f', 'p2 cc', 'd db 2sQc3h', 'p2 cc', 'p4 cbr 7000000', 'p2 cbr 17000000', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 71
+players = ['NEVES', 'BRITO', 'JOHNSON', 'MAHER']
+finishing_stacks = [197600000, 98200000, 102200000, 37200000]
+_time = '2:59:24'
+
+[72]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0, 0]
+blinds_or_straddles = [2000000, 4000000, 0, 0]
+min_bet = 4000000
+starting_stacks = [98200000, 102200000, 37200000, 197600000]
+actions = ['d dh p1 Qc7s', 'd dh p2 4d3s', 'd dh p3 As2h', 'd dh p4 Kc2s', 'p3 f', 'p4 f', 'p1 cc', 'p2 cc', 'd db 6sQd5s', 'p1 cc', 'p2 cbr 4000000', 'p1 cc', 'd db 7c', 'p1 cc', 'p2 cbr 8000000', 'p1 cc', 'd db Tc', 'p1 cc', 'p2 cbr 27000000', 'p1 cc', 'p2 sm 4d3s', 'p1 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 72
+players = ['BRITO', 'JOHNSON', 'MAHER', 'NEVES']
+finishing_stacks = [55200000, 145200000, 37200000, 197600000]
+_time = '3:05:18'
+
+[73]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0, 0]
+blinds_or_straddles = [2000000, 4000000, 0, 0]
+min_bet = 4000000
+starting_stacks = [145200000, 37200000, 197600000, 55200000]
+actions = ['d dh p1 8h6s', 'd dh p2 KdJs', 'd dh p3 7c2c', 'd dh p4 5c2h', 'p3 f', 'p4 f', 'p1 cc', 'p2 cbr 33200000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 73
+players = ['JOHNSON', 'MAHER', 'NEVES', 'BRITO']
+finishing_stacks = [141200000, 41200000, 197600000, 55200000]
+_time = '3:11:18'
+
+[74]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0, 0]
+blinds_or_straddles = [2000000, 4000000, 0, 0]
+min_bet = 4000000
+starting_stacks = [41200000, 197600000, 55200000, 141200000]
+actions = ['d dh p1 7h2s', 'd dh p2 AsKs', 'd dh p3 Jh6d', 'd dh p4 JsJd', 'p3 f', 'p4 cbr 8000000', 'p1 f', 'p2 cbr 28000000', 'p4 cc', 'd db Kc9hQh', 'p2 cc', 'p4 cc', 'd db 3c', 'p2 cbr 35000000', 'p4 cc', 'd db Ac', 'p2 cc', 'p4 cc', 'p2 sm AsKs', 'p4 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 74
+players = ['MAHER', 'NEVES', 'BRITO', 'JOHNSON']
+finishing_stacks = [39200000, 262600000, 55200000, 78200000]
+_time = '3:13:24'
+
+[75]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0, 0]
+blinds_or_straddles = [2000000, 4000000, 0, 0]
+min_bet = 4000000
+starting_stacks = [262600000, 55200000, 78200000, 39200000]
+actions = ['d dh p1 Qs7c', 'd dh p2 8h3h', 'd dh p3 AsKd', 'd dh p4 Th4d', 'p3 cbr 8000000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 75
+players = ['NEVES', 'BRITO', 'JOHNSON', 'MAHER']
+finishing_stacks = [260600000, 47200000, 88200000, 39200000]
+_time = '3:19:48'
+
+[76]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0, 0]
+blinds_or_straddles = [2000000, 4000000, 0, 0]
+min_bet = 4000000
+starting_stacks = [47200000, 88200000, 39200000, 260600000]
+actions = ['d dh p1 9h2s', 'd dh p2 5d3h', 'd dh p3 AcTs', 'd dh p4 Jh3s', 'p3 cbr 39200000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 76
+players = ['BRITO', 'JOHNSON', 'MAHER', 'NEVES']
+finishing_stacks = [45200000, 80200000, 49200000, 260600000]
+_time = '3:21:18'
+
+[77]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0, 0]
+blinds_or_straddles = [2000000, 4000000, 0, 0]
+min_bet = 4000000
+starting_stacks = [80200000, 49200000, 260600000, 45200000]
+actions = ['d dh p1 3s2s', 'd dh p2 Ts7d', 'd dh p3 9s6d', 'd dh p4 Qc9c', 'p3 f', 'p4 f', 'p1 cbr 10500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 77
+players = ['JOHNSON', 'MAHER', 'NEVES', 'BRITO']
+finishing_stacks = [88200000, 41200000, 260600000, 45200000]
+_time = '3:22:30'
+
+[78]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0, 0]
+blinds_or_straddles = [2000000, 4000000, 0, 0]
+min_bet = 4000000
+starting_stacks = [41200000, 260600000, 45200000, 88200000]
+actions = ['d dh p1 Ad5h', 'd dh p2 Kc5s', 'd dh p3 6d5d', 'd dh p4 4s4c', 'p3 f', 'p4 cbr 8000000', 'p1 f', 'p2 cc', 'd db 3cAc8c', 'p2 cc', 'p4 cc', 'd db 6h', 'p2 cbr 15500000', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 78
+players = ['MAHER', 'NEVES', 'BRITO', 'JOHNSON']
+finishing_stacks = [39200000, 270600000, 45200000, 80200000]
+_time = '3:24:18'
+
+[79]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0, 0]
+blinds_or_straddles = [2000000, 4000000, 0, 0]
+min_bet = 4000000
+starting_stacks = [270600000, 45200000, 80200000, 39200000]
+actions = ['d dh p1 QsJc', 'd dh p2 Td5d', 'd dh p3 6h4h', 'd dh p4 9h6c', 'p3 f', 'p4 f', 'p1 cbr 41200000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 79
+players = ['NEVES', 'BRITO', 'JOHNSON', 'MAHER']
+finishing_stacks = [278600000, 37200000, 80200000, 39200000]
+_time = '3:27:30'
+
+[80]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0, 0]
+blinds_or_straddles = [2000000, 4000000, 0, 0]
+min_bet = 4000000
+starting_stacks = [37200000, 80200000, 39200000, 278600000]
+actions = ['d dh p1 KsTs', 'd dh p2 6d4s', 'd dh p3 Qs7c', 'd dh p4 AdKc', 'p3 f', 'p4 cbr 8000000', 'p1 cbr 37200000', 'p2 f', 'p4 cc', 'p1 sm KsTs', 'p4 sm AdKc', 'd db 8h3h6c', 'd db 7d', 'd db 2h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 80
+players = ['BRITO', 'JOHNSON', 'MAHER', 'NEVES']
+finishing_stacks = [0, 72200000, 39200000, 323800000]
+_time = '3:28:54'
+
+[81]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0]
+blinds_or_straddles = [2000000, 4000000, 0]
+min_bet = 4000000
+starting_stacks = [72200000, 39200000, 323800000]
+actions = ['d dh p1 Qh7c', 'd dh p2 7s3c', 'd dh p3 5h5c', 'p3 cbr 35200000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 81
+players = ['JOHNSON', 'MAHER', 'NEVES']
+finishing_stacks = [70200000, 31200000, 333800000]
+_time = '3:31:54'
+
+[82]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0]
+blinds_or_straddles = [2000000, 4000000, 0]
+min_bet = 4000000
+starting_stacks = [31200000, 333800000, 70200000]
+actions = ['d dh p1 Ah3d', 'd dh p2 9h6d', 'd dh p3 KcQc', 'p3 cbr 8000000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 82
+players = ['MAHER', 'NEVES', 'JOHNSON']
+finishing_stacks = [29200000, 325800000, 80200000]
+_time = '3:33:36'
+
+[83]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0]
+blinds_or_straddles = [2000000, 4000000, 0]
+min_bet = 4000000
+starting_stacks = [325800000, 80200000, 29200000]
+actions = ['d dh p1 6s6c', 'd dh p2 6d3s', 'd dh p3 Kh5s', 'p3 f', 'p1 cbr 76200000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 83
+players = ['NEVES', 'JOHNSON', 'MAHER']
+finishing_stacks = [333800000, 72200000, 29200000]
+_time = '3:35:12'
+
+[84]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000, 0]
+blinds_or_straddles = [2000000, 4000000, 0]
+min_bet = 4000000
+starting_stacks = [72200000, 29200000, 333800000]
+actions = ['d dh p1 8s5s', 'd dh p2 JdTh', 'd dh p3 7s7c', 'p3 cbr 25200000', 'p1 f', 'p2 cc', 'p3 sm 7s7c', 'p2 sm JdTh', 'd db As9c4c', 'd db 6c', 'd db 3s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 84
+players = ['JOHNSON', 'MAHER', 'NEVES']
+finishing_stacks = [70200000, 0, 365000000]
+_time = '3:36:18'
+
+[85]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000]
+blinds_or_straddles = [2000000, 4000000]
+min_bet = 4000000
+starting_stacks = [365000000, 70200000]
+actions = ['d dh p1 6s3c', 'd dh p2 8d3h', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 85
+players = ['NEVES', 'JOHNSON']
+finishing_stacks = [367000000, 68200000]
+_time = '3:40:18'
+
+[86]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000]
+blinds_or_straddles = [2000000, 4000000]
+min_bet = 4000000
+starting_stacks = [68200000, 367000000]
+actions = ['d dh p1 6h3d', 'd dh p2 Ad2c', 'p2 cbr 64200000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 86
+players = ['JOHNSON', 'NEVES']
+finishing_stacks = [60200000, 375000000]
+_time = '3:41:48'
+
+[87]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000]
+blinds_or_straddles = [2000000, 4000000]
+min_bet = 4000000
+starting_stacks = [375000000, 60200000]
+actions = ['d dh p1 9s6s', 'd dh p2 KsKh', 'p2 cc', 'p1 cc', 'd db 5c6c3s', 'p1 cbr 4000000', 'p2 cc', 'd db 5s', 'p1 cc', 'p2 cbr 13000000', 'p1 cc', 'd db Ts', 'p1 cc', 'p2 cbr 30000000', 'p1 cc', 'p2 sm KsKh', 'p1 sm 9s6s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 87
+players = ['NEVES', 'JOHNSON']
+finishing_stacks = [426000000, 9200000]
+_time = '3:42:36'
+
+[88]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000]
+blinds_or_straddles = [2500000, 5000000]
+min_bet = 5000000
+starting_stacks = [19200000, 416000000]
+actions = ['d dh p1 QsQc', 'd dh p2 5c2d', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 88
+players = ['JOHNSON', 'NEVES']
+finishing_stacks = [21700000, 413500000]
+_time = '3:49:48'
+
+[89]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000]
+blinds_or_straddles = [2500000, 5000000]
+min_bet = 5000000
+starting_stacks = [413500000, 21700000]
+actions = ['d dh p1 7h4c', 'd dh p2 Ah6d', 'p2 cbr 21700000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 89
+players = ['NEVES', 'JOHNSON']
+finishing_stacks = [403500000, 31700000]
+_time = '3:50:18'
+
+[90]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000]
+blinds_or_straddles = [2500000, 5000000]
+min_bet = 5000000
+starting_stacks = [31700000, 403500000]
+actions = ['d dh p1 AhQs', 'd dh p2 Qd5s', 'p2 cbr 26700000', 'p1 cc', 'p2 sm Qd5s', 'p1 sm AhQs', 'd db As6d3c', 'd db 5c', 'd db 9c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 90
+players = ['JOHNSON', 'NEVES']
+finishing_stacks = [58400000, 376800000]
+_time = '3:52:30'
+
+[91]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000]
+blinds_or_straddles = [2500000, 5000000]
+min_bet = 5000000
+starting_stacks = [376800000, 58400000]
+actions = ['d dh p1 Kc6c', 'd dh p2 6s4s', 'p2 cc', 'p1 cc', 'd db 2c5h4d', 'p1 cc', 'p2 cc', 'd db 7d', 'p1 cc', 'p2 cc', 'd db 5s', 'p1 cc', 'p2 cbr 10000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 91
+players = ['NEVES', 'JOHNSON']
+finishing_stacks = [366800000, 68400000]
+_time = '3:54:30'
+
+[92]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000]
+blinds_or_straddles = [2500000, 5000000]
+min_bet = 5000000
+starting_stacks = [68400000, 366800000]
+actions = ['d dh p1 Ac2s', 'd dh p2 AdKd', 'p2 cc', 'p1 cbr 63400000', 'p2 cc', 'p1 sm Ac2s', 'p2 sm AdKd', 'd db 3d4d7c', 'd db 5s', 'd db 6d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 92
+players = ['JOHNSON', 'NEVES']
+finishing_stacks = [0, 435200000]
+_time = '3:58:00'

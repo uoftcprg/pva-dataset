@@ -1,0 +1,358 @@
+[0:00:00] -
+[0:01:24] TABLE: HEADER: BLINDS 250K / 500K | BB ANTE 500K ; MORRIS 10,500,000 SB ; GARZA 13,600,000 BB ; HALATENKO 19,650,000 D ||  2023 WSOP - $10K POT-LIMIT OMAHA
+[0:01:24] HALATENKO | Kh Qc Th 3s || POT: 1,250,000
+[0:01:26] HALATENKO | Kh Qc Th 3s | | 19.7M || POT: 1,250,000
+[0:01:50] MORRIS | Ac Td Tc 7d ; HALATENKO | Kh Qc Th 3s | RAISE TO 1.2M | 18.5M || POT: 2,450,000
+[0:01:52] MORRIS | Ac Td Tc 7d | | 10.3M ; HALATENKO | Kh Qc Th 3s | RAISE TO 1.2M | 18.5M || POT: 2,450,000
+[0:01:54] GARZA | 9d 8s 4h 2h ; MORRIS | Ac Td Tc 7d | CALL 950K | 9.3M ; HALATENKO | Kh Qc Th 3s | RAISE TO 1.2M | 18.5M || POT: 3,400,000
+[0:01:56] GARZA | 9d 8s 4h 2h |  | 12.6M ; MORRIS | Ac Td Tc 7d | CALL 950K | 9.3M ; HALATENKO | Kh Qc Th 3s | RAISE TO 1.2M | 18.5M || POT: 3,400,000
+[0:01:58] MORRIS | Ac Td Tc 7d | CALL 950K | 9.3M ; HALATENKO | Kh Qc Th 3s | RAISE TO 1.2M | 18.5M || POT: 3,400,000
+[0:02:00] MORRIS | Ac Td Tc 7d || 9.3M ; HALATENKO | Kh Qc Th 3s || 18.5M || POT: 3,400,000
+[0:02:02] MORRIS | Ac Td Tc 7d | | 9.3M ; HALATENKO | Kh Qc Th 3s | | 18.5M || POT: 3,400,000
+[0:02:10] MORRIS | Ac Td Tc 7d || 9.3M ; HALATENKO | Kh Qc Th 3s || 18.5M || BOARD: Ks Kd 6s ; POT: 3,400,000
+[0:02:12] MORRIS | Ac Td Tc 7d | CHECK | 9.3M ; HALATENKO | Kh Qc Th 3s | | 18.5M || BOARD: Ks Kd 6s ; POT: 3,400,000
+[0:02:22] MORRIS | Ac Td Tc 7d | CHECK | 9.3M ; HALATENKO | Kh Qc Th 3s | BET 800K | 17.7M || BOARD: Ks Kd 6s ; POT: 4,200,000
+[0:02:24] MORRIS | Ac Td Tc 7d | FOLD | 9.3M ; HALATENKO | Kh Qc Th 3s | +2.2M | 21.9M || BOARD: Ks Kd 6s ; POT: 4,200,000
+[0:02:26] MORRIS | Ac Td Tc 7d |  | 9.3M ; HALATENKO | Kh Qc Th 3s |  | 21.9M || BOARD: Ks Kd 6s ; POT: 4,200,000
+[0:02:28] -
+[0:02:30] TABLE: HEADER: BLINDS 250K / 500K | BB ANTE 500K ; MORRIS 9,300,000 D ; GARZA 12,600,000 SB ; HALATENKO 21,850,000 BB || 
+[0:02:54] TABLE: HEADER: BLINDS 250K/500K | BB ANTE 500K ; MORRIS 9,300,000 BB ; GARZA 12,350,000 D ; HALATENKO 22,100,000 SB ||  2023 WSOP - $10K POT-LIMIT OMAHA
+[0:02:54] GARZA | As Ah 8d 6h | | 12.4M || POT: 1,250,000
+[0:03:08] HALATENKO | ?? ?? ; GARZA | As Ah 8d 6h | | 12 || 
+[0:03:10] HALATENKO | Qd 5h 3c 2s ; GARZA | As Ah 8d 6h | RAISE TO 1.3M | 11.1M || POT: 2,550,000
+[0:03:12] MORRIS | Ac Jh 7h 7d ; HAL | | FOL ; GARZA | As Ah 8d 6h | RAISE TO 1.3M | 11.1M || POT: 2,550,000
+[0:03:14] MORRIS | Ac Jh 7h 7d | | 8.3M ; GARZA | As Ah 8d 6h | RAISE TO 1.3M | 11.1M || POT: 2,550,000
+[0:03:20] MORRIS | Ac Jh 7h 7d | CALL 800K ; GARZA | As Ah 8d 6h | RAISE TO 1.3M | 11.1M || POT: 3,350,000
+[0:03:22] MORRIS | Ac Jh 7h 7d | | 7.5M ; GARZA | As Ah 8d 6h | | 11.1M || POT: 3,350,000
+[0:03:26] -
+[0:03:28] MORRIS | Ac Jh 7h 7d || 7.5M ; GARZA | As Ah 8d 6h || 11.1M || POT: 3,350,000
+[0:03:30] MORRIS | Ac Jh 7h 7d | | 7.5M ; GARZA | As Ah 8d 6h | | 11.1M || BOARD: Kh 9h 9d ; POT: 3,350,000
+[0:03:36] MORRIS | Ac Jh 7h 7d || 7.5M ; GARZA | As Ah 8d 6h || 11.1M || BOARD: Kh 9h 9d ; POT: 3,350,000
+[0:03:40] MORRIS | Ac Jh 7h 7d | | 7.5M ; GARZA | As Ah 8d 6h | | 11.1M || BOARD: Kh 9h 9d ; POT: 3,350,000
+[0:03:42] MORRIS | Ac Jh 7h 7d | CHECK | 7.5M ; GARZA | As Ah 8d 6h | | 11.1M || BOARD: Kh 9h 9d ; POT: 3,350,000
+[0:03:52] MORRIS | Ac Jh 7h 7d | CHECK | 7.5M ; GARZA | As Ah 8d 6h | C | 11.1M || BOARD: Kh 9h 9d ; POT: 3,350,000
+[0:03:54] MORRIS | Ac Jh 7h 7d | | 7.5M ; GARZA | As Ah 8d 6h | | 11.1M || BOARD: Kh 9h 9d Ad ; POT: 3,350,000
+[0:03:56] MORRIS | Ac Jh 7h 7d || 7.5M ; GARZA | As Ah 8d 6h || 11.1M || BOARD: Kh 9h 9d Ad ; POT: 3,350,000
+[0:04:14] MORRIS | Ac Jh 7h 7d | CHECK | 7.5M ; GARZA | As Ah 8d 6h | | 11.1M || BOARD: Kh 9h 9d Ad ; POT: 3,350,000
+[0:04:36] MORRIS | Ac Jh 7h 7d | CHECK | 7.5M ; GARZA | As Ah 8d 6h | BET 1.3M | 9.75M || BOARD: Kh 9h 9d Ad ; POT: 4,650,000
+[0:04:52] MORRIS | Ac Jh 7h 7d | CALL 1.3M | 6.2M ; GARZA | As Ah 8d 6h | BET 1.3M | 9.75M || BOARD: Kh 9h 9d Ad ; POT: 5,950,000
+[0:04:54] MORRIS | Ac Jh 7h 7d || 6.2M ; GARZA | As Ah 8d 6h || 9.75M || BOARD: Kh 9h 9d Ad ; POT: 5,950,000
+[0:04:56] -
+[0:04:58] MORRIS | Ac Jh 7h 7d || 6.2M ; GARZA | As Ah 8d 6h || 9.75M || BOARD: Kh 9h 9d Ad Th ; POT: 5,950,000
+[0:05:04] MORRIS | Ac Jh 7h 7d | CHECK | 6.2M ; GARZA | As Ah 8d 6h | | 9.75M || BOARD: Kh 9h 9d Ad Th ; POT: 5,950,000
+[0:05:32] MORRIS | Ac Jh 7h 7d | CHECK | 6.2M ; GARZA | As Ah 8d 6h | BET 3.3M || BOARD: Kh 9h 9d Ad Th ; POT: 9,250,000
+[0:05:34] MORRIS | Ac Jh 7h 7d | CHECK | 6.2M ; GARZA | As Ah 8d 6h | BET 3.3M | 6.45M || BOARD: Kh 9h 9d Ad Th ; POT: 9,250,000
+[0:06:02] MORRIS | Ac Jh 7h 7d | CHECK | 6.2M ; GARZA | As Ad 8d 6h | BET 3.3M | 6.45M || BOARD: Kh 9h 9d Ad Th ; POT: 9,250,000
+[0:06:04] MORRIS | Ac Jh 7h 7d | 0% CALL 3.3M | 2.9M ; GARZA | As Ah 8d 6h | 100% BET 3.3M | 6.45M || BOARD: Kh 9h 9d Ad Th ; POT: 12,550,000
+[0:06:06] MORRIS | Ac Jh 7h 7d | | 2.9M ; GARZA | As Ah 8d 6h | | 19M || BOARD: Kh 9h 9d Ad Th ; POT: 12,550,000
+[0:06:10] MORRIS | Ac Jh 7h 7d | | 2.9M ; GARZA | As Ah 8d 6h | +6.65M | 19M || BOARD: Kh 9h 9d Ad Th ; POT: 12,550,000
+[0:06:12] MORRIS | 7c... ; MORRIS | Ac Jh 7h 7d | | 2.9M ; GARZA | As Ah 8d 6h | ✓ | 19M +6.65M || BOARD: Kh 9h 9d Ad Th ; POT: 12,550,000
+[0:06:14] MORRIS | Ac Jh 7h 7d | | 2.9M ; GARZA | As Ah 8d 6h | ✓ | 19M || BOARD: Kh 9h 9d Ad Th ; POT: 12,550,000
+[0:06:16] MORRIS | Ac Jh 7h 7d | | 2.9M ; GARZA | As Ah 8d 6h | | 19M || BOARD: Kh 9h 9d Ad Th ; POT: 12,550,000
+[0:06:18] TABLE: HEADER: BLINDS 250K / 500K | BB ANTE 500K ; MORRIS 2,900,000 SB ; GARZA 19,000,000 BB ; HALATENKO 21,850,000 D || 
+[0:06:18] -
+[0:06:52] HALATENKO | 9h 5d 2d 2c | | 21.9M || POT: 1,250,000
+[0:07:02] MORRIS | Kh Js 7h 5s || POT: 1,250,000
+[0:07:04] MORRIS | Kh Js 7h 5s | | 2.65M || POT: 1,250,000
+[0:07:06] MORRIS | Kh Js 7h 5s | — | 2.65M || POT: 1,250,000
+[0:07:12] GARZA | 7s 6h 2s 2h ; MORRIS | Kh Js 7h 5s | CALL 250K | 2.4M || POT: 1,500,000
+[0:07:14] GARZA | 7s 6h 2s 2h | | 18M ; MORRIS | Kh Js 7h 5s | CALL 250K | 2.4M || POT: 1,500,000
+[0:07:18] MORRIS | Kh Js 7h 5s | CALL 250K | 2.4M ; GARZA | 7s 6h 2s 2h | CHECK | 18M || POT: 1,500,000
+[0:07:20] MORRIS | Kh Js 7h 5s || 2.4M ; GARZA | 7s 6h 2s 2h || 18M || POT: 1,500,000
+[0:07:28] MORRIS | Kh Js 7h 5s || 2.4M ; GARZA | 7s 6h 2s 2h || 18M || BOARD: Qh 3h 4h ; POT: 1,500,000
+[0:07:30] MORRIS | Kh Js 7h 5s | CHECK | 2.4M ; GARZA | 7s 6h 2s 2h | | 18M || BOARD: Qh 3h 4h ; POT: 1,500,000
+[0:07:40] -
+[0:07:42] MORRIS | Kh Js 7h 5s | | 2.4M ; GARZA | 7s 6h 2s 2h | | 18M || BOARD: Qh 3h 4h Jc ; POT: 1,500,000
+[0:07:44] MORRIS | Kh Js 7h 5s || 2.4M ; GARZA | 7s 6h 2s 2h || 18M || BOARD: Qh 3h 4h Jc ; POT: 1,500,000
+[0:07:50] MORRIS | Kh Js 7h 5s | BET 600K ; GARZA | 7s 6h 2s 2h | | 18M || BOARD: Qh 3h 4h Jc ; POT: 2,100,000
+[0:07:52] MORRIS | Kh Js 7h 5s | BET 600K | 1.8M ; GARZA | 7s 6h 2s 2h | | 18M || BOARD: Qh 3h 4h Jc ; POT: 2,100,000
+[0:08:16] MORRIS | Kh Js 7h 5s | BET 600K | 1.8M ; GARZA | 7s 6h 2s 2h | CALL 600K | 17.4M || BOARD: Qh 3h 4h Jc ; POT: 2,700,000
+[0:08:18] MORRIS | Kh Js 7h 5s || 1.8M ; GARZA | 7s 6h 2s 2h || 17.4M || BOARD: Qh 3h 4h Jc ; POT: 2,700,000
+[0:08:20] MORRIS | Kh Js 7h 5s | | 1.8M ; GARZA | 7s 6h 2s 2h | | 17.4M || BOARD: Qh 3h 4h Jc 3d ; POT: 2,700,000
+[0:08:22] MORRIS | Kh Js 7h 5s || 1.8M ; GARZA | 7s 6h 2s 2h || 17.4M || BOARD: Qh 3h 4h Jc 3d ; POT: 2,700,000
+[0:08:30] MORRIS | Kh Js 7h 5s | ALL-IN 1.8M | - ; GARZA | 7s 6h 2s 2h | - | 17.4M || BOARD: Qh 3h 4h Jc 3d ; POT: 4,500,000
+[0:08:32] MORRIS | Kh Js 7h 5s | ALL-IN 1.8M ; GARZA | 7s 6h 2s 2h | CALL 1.8M || BOARD: Qh 3h 4h Jc 3d ; POT: 6,300,000
+[0:08:34] MORRIS | Kh Js 7h 5s | ALL-IN | - ; GARZA | 7s 6h 2s 2h | - | 15.6M || BOARD: Qh 3h 4h Jc 3d ; POT: 6,300,000
+[0:08:42] MORRIS | Kh Js 7h 5s | ALL-IN ; GARZA | 7s 6h 2s 2h | | 15.6M || BOARD: Qh 3h 4h Jc 3d ; POT: 6,300,000
+[0:08:44] MORRIS | Kh Js 7h 5s | ✓ | 6.3M ; GARZA | 7s 6h 2s 2h | | 15.6M || BOARD: Qh 3h 4h Jc 3d ; POT: 6,300,000
+[0:08:50] MORRIS | ?? ?? ; GARZA | ?? ?? || POT: ; BOARD: NONE
+[0:08:52] -
+[0:08:54] TABLE: HEADER: BLINDS 250K / 500K | BB ANTE 500K ; MORRIS 6,300,000 D ; GARZA 15,600,000 SB ; HALATENKO 21,850,000 BB ||  PokerGOPlay.com
+[0:09:38] HALATENKO | Kh Kd 8d 4d | | 18.8M || POT: 1,250,000
+[0:09:40] HALATENKO | Kh Kd 8d 4d | - | 18.8M || POT: 1,250,000
+[0:09:42] TABLE: HEADER: BLINDS 250K / 500K | BB ANTE 500K ; MORRIS 12,100,000 SB ; GARZA 12,850,000 BB ; HALATENKO 18,800,000 D ||  2023 WSOP - $10K POT-LIMIT OMAHA
+[0:09:50] MORRIS | Kc Jh 4c 3c ; HALATENKO | Kh Kd 8d 4d | CALL 500K | 18.3M || POT: 1,750,000
+[0:09:52] MORRIS | Kc Jh 4c 3c | | 11.9M ; HALATENKO | Kh Kd 8d 4d | CALL 500K | 18.3M || POT: 1,750,000
+[0:09:54] GARZA | Th 9d 8s 2h ; MORRIS | Kc Jh 4c 3c | FOLD | 11.9M ; HALATENKO | Kh Kd 8d 4d | CALL 500K | 18.3M || POT: 1,750,000
+[0:09:56] GARZA | Th 9d 8s 2h ; HALATENKO | Kh Kd 8d 4d | CALL 500K | 18.3M || POT: 1,750,000
+[0:09:58] GARZA | Th 9d 8s 2h | | 11.9M ; HALATENKO | Kh Kd 8d 4d | CALL 500K | 18.3M || POT: 1,750,000
+[0:10:06] GARZA | Th 9d 8s 2h | CHECK | 11.9M ; HALATENKO | Kh Kd 8d 4d | CALL 500K | 18.3M || POT: 1,750,000
+[0:10:08] GARZA | Th 9d 8s 2h || 11.9M ; HALATENKO | Kh Kd 8d 4d || 18.3M || POT: 1,750,000
+[0:10:12] -
+[0:10:16] GARZA | Th 9d 8s 2h || 11.9M ; HALATENKO | Kh Kd 8d 4d || 18.3M || BOARD: Ts 3d 7h ; POT: 1,750,000
+[0:10:24] GARZA | Th 9d 8s 2h | CHECK | 11.9M ; HALATENKO | Kh Kd 8d 4d | | 18.3M || BOARD: Ts 3d 7h ; POT: 1,750,000
+[0:10:26] GARZA | Th 9d 8s 2h | CHECK | 11.9M ; HALATENKO | Kh Kd 8d 4d | | 18.3M || BOARD: Th 3d 7h ; POT: 1,750,000
+[0:10:28] GARZA | Th 9d 8s 2h | CHECK | 11.9M ; HALATENKO | Kh Kd 8d 4d | BET 1M | 17.3M || BOARD: Ts 3d 7h ; POT: 2,750,000
+[0:10:54] GARZA | Th 9d 8s 2h | CALL 1M | 10.9M ; HALATENKO | Kh Kd 8d 4d | BET 1M | 17.3M || BOARD: Ts 3d 7h ; POT: 3,750,000
+[0:10:56] GARZA | Th 9d 8s 2h || 10.9M ; HALATENKO | Kh Kd 8d 4d || 17.3M || BOARD: Ts 3d 7h ; POT: 3,750,000
+[0:10:58] -
+[0:11:00] GARZA | Th 9d 8s 2h || 10.9M ; HALATENKO | Kh Kd 8d 4d || 17.3M || BOARD: Ts 3d 7h Ah ; POT: 3,750,000
+[0:11:06] GARZA | Th 9d 8s 2h | CHECK | 10.9M ; HALATENKO | Kh Kd 8d 4d | | 17.3M || BOARD: Ts 3d 7h Ah ; POT: 3,750,000
+[0:11:32] GARZA | Th 9d 8s 2h | CHECK | 10.9M ; HALATENKO | Kh Kd 8d 4d | BET 1.8M || BOARD: Ts 3d 7h Ah ; POT: 5,550,000
+[0:11:34] GARZA | Th 9d 8s 2h | CHECK | 10.9M ; HALATENKO | Kh Kd 8d 4d | BET 1.8M | 15.5M || BOARD: Ts 3d 7h Ah ; POT: 5,550,000
+[0:11:54] GARZA | Th 9d 8s 2h | RAISE TO 8.175M ; HALATENKO | Kh Kd 8d 4d | BET 1.8M | 15.5M || BOARD: Ts 3d 7h Ah ; POT: 13,725,000
+[0:11:56] GARZA | Th 9d 8s 2h | RAISE TO 8.175M | 2.68M ; HALATENKO | Kh Kd 8d 4d | BET 1.8M | 15.5M || BOARD: Ts 3d 7h Ah ; POT: 13,725,000
+[0:11:58] GARZA | Th 9d 8s 2h | +3.55M | 16.4M ; HALATENKO | Kh Kd 8d 4d | FOLD | 15.5M || BOARD: Ts 3d 7h Ah ; POT: 13,725,000
+[0:12:00] GARZA | Th 9d 8s 2h | | 16.4M ; HALATENKO | Kh Kd 8d 4d | | 15.5M || BOARD: Ts 3d 7h Ah ; POT: 13,725,000
+[0:12:02] -
+[0:12:06] TABLE: HEADER: BLINDS 250K/500K | BB ANTE 500K ; MORRIS 11,850,000 D ; GARZA 16,400,000 SB ; HALATENKO 15,500,000 BB || 
+[0:12:30]  || POT: 324,243
+[0:12:32]  || POT: 124,243
+[0:12:48] -
+[0:12:50] GARZA | Ts Tc 8s 3d || POT: 1,250,000
+[0:12:52] GARZA | Ts Tc 8s 3d | | 16.2M || POT: 1,250,000
+[0:12:56] HALATENKO | Ah 4d 4c 2s ; GARZA | Ts Tc 8s 3d | CALL 250K | 15.9M || POT: 1,500,000
+[0:12:58] HALATENKO | Ah 4d 4c 2s |  | 14.5M ; GARZA | Ts Tc 8s 3d | CALL 250K | 15.9M || POT: 1,500,000
+[0:13:04] GARZA | Ts Tc 8s 3d | CALL 250K | 15.9M ; HALATENKO | Ah 4d 4c 2s | CHECK | 14.5M || POT: 1,500,000
+[0:13:06] GARZA | Ts Tc 8s 3d || 15.9M ; HALATENKO | Ah 4d 4c 2s || 14.5M || POT: 1,500,000
+[0:13:10] GARZA | Th Tc 8s 3d || 15.9M ; HALATENKO | Ah 4d 4c 2s || 14.5M || POT: 1,500,000
+[0:13:12] -
+[0:13:14] GARZA | Ts Tc 8s 3d | | 15.9M ; HALATENKO | As 4d 4c 2s | | 14.5M || POT: 1,500,000
+[0:13:16] GARZA | Ts Tc 8s 3d || 15.9M ; HALATENKO | Ah 4d 4c 2s || 14.5M || BOARD: Jd 9d 5c ; POT: 1,500,000
+[0:13:22] GARZA | Ts Tc 8s 3d | CHECK | 15.9M ; HALATENKO | As 4d 4c 2s | | 14.5M || BOARD: Jd 9d 5c ; POT: 1,500,000
+[0:13:24] GARZA | Th Tc 8s 3d | CHECK | 15.9M ; HALATENKO | Ah 4d 4c 2s | | 14.5M || BOARD: Js 9s 5c ; POT: 1,500,000
+[0:13:26] GARZA | Ts Tc 8s 3d | CHECK | 15.9M ; HALATENKO | Ah 4d 4c 2s | | 14.5M || BOARD: Jd 9d 5c ; POT: 1,500,000
+[0:13:30] -
+[0:13:32] GARZA | Ts Tc 8s 3d || 15.9M ; HALATENKO | Ah 4d 4c 2s || 14.5M || BOARD: Jd 9d 5c Kd ; POT: 1,500,000
+[0:13:42] GARZA | Th Ts 8s 3d || 15.9M ; HALATENKO | Ah 4d 4c 2s || 14.5M || BOARD: Jd 9d 5c Kd ; POT: 1,500,000
+[0:13:44] GARZA | Ts Tc 8s 3d || 15.9M ; HALATENKO | As 4d 4c 2s || 14.5M || BOARD: Jd 9d 5c Kd ; POT: 1,500,000
+[0:13:46] GARZA | Ts Tc 8s 3d || 15.9M ; HALATENKO | Ah 4d 4c 2s || 14.5M || BOARD: Jd 9d 5c Kd ; POT: 1,500,000
+[0:13:50] GARZA | Th Ts 8s 3d || 15.9M ; HALATENKO | Ah 4d 4c 2s || 14.5M || BOARD: Jd 9d 5c Kd ; POT: 1,500,000
+[0:13:52] GARZA | Ts Tc 8s 3d | BET 700K | 15.2M ; HALATENKO | Ah 4d 4c 2s | | 14.5M || BOARD: Jd 9d 5c Kd ; POT: 2,200,000
+[0:14:08] GARZA | Ts Tc 8s 3d | BET 700K | 15.2M ; HALATENKO | Ah 4d 4c 2s | CALL 700K | 13.8 || BOARD: Jd 9d 5c Kd ; POT: 2,900,000
+[0:14:10] GARZA | Td Tc 8s 3d || 15.2M ; HALATENKO | Ah 4d 4c 2s || 13.8M || BOARD: Jd 9d 5c Kd ; POT: 2,900,000
+[0:14:12] GARZA | Ts Tc 8s 3d || 15.2M ; HALATENKO | Ah 4d 4c 2s || 13.8M || BOARD: Jd 9d 5c Kd ; POT: 2,900,000
+[0:14:14] -
+[0:14:18] GARZA | Ts Tc 8s 3d || 15.2M ; HALATENKO | Ah 4d 4c 2s || 13.8M || BOARD: Jd 9d 5c Kd Qd ; POT: 2,900,000
+[0:14:40] GARZA | Th Tc 8s 3d | CHECK | 15.2M ; HALATENKO | Ah 4d 4c 2s | | 13.8M || BOARD: Jd 9d 5c Kd Qd ; POT: 2,900,000
+[0:14:42] GARZA | Ts Tc 8s 3d | CHECK | 15.2M ; HALATENKO | Ah 4d 4c 2s | | 13.8M || BOARD: Jd 9d 5c Kd Qd ; POT: 2,900,000
+[0:15:06] GARZA | Th Ts 8s 3d | CHECK | 15.2M ; HALATENKO | Ah 4d 4c 2s | | 13.8M || BOARD: Jd 9d 5c Kd Qd ; POT: 2,900,000
+[0:15:08] GARZA | Tc Ts 8s 3d | CHECK | 15.2M ; HALATENKO | Ah 4d 4c 2s | BET 2.3M || BOARD: Jd 9d 5c Kd Qd ; POT: 5,200,000
+[0:15:10] GARZA | Ts Tc 8s 3d | CHECK | 15.2M ; HALATENKO | Ah 4d 4c 2s | BET 2.3M | 11.5M || BOARD: Jd 9d 5c Kd Qd ; POT: 5,200,000
+[0:15:26] GARZA | Td Tc 8s 3d | CHECK | 15.2M ; HALATENKO | Ah 4d 4c 2s | BET 2.3M | 11.5M || BOARD: Jd 9d 5c Kd Qd ; POT: 5,200,000
+[0:15:28] GARZA | Th Ts 8s 3d | CHECK | 15.2M ; HALATENKO | Ah 4d 4c 2s | BET 2.3M | 11.5M || BOARD: Jd 9d 5c Kd Qd ; POT: 5,200,000
+[0:15:30] GARZA | Ts Tc 8s 3d | CHECK | 15.2M ; HALATENKO | Ah 4d 4c 2s | BET 2.3M | 11.5M || BOARD: Jd 9d 5c Kd Qd ; POT: 5,200,000
+[0:15:44] GARZA | Ts Tc 8s 3d | CALL 2.3M | 11.5M ; HALATENKO | Ah 4d 4c 2s | BET 2.3M | 11.5M || BOARD: Jd 9d 5c Kd Qd ; POT: 7,500,000
+[0:15:46] GARZA | Ts Tc 8s 3d | +4M | 20.4M ; HALATENKO | Ah 4d 4c 2s | | 11.5M || BOARD: Jd 9d 5c Kd Qd ; POT: 7,500,000
+[0:15:50] GARZA | Ts Tc 8s 3d | +4M | 20.4M ; HALATENKO | As 4d 4c 2s | | 11.5M || BOARD: Jd 9d 5c Kd Qd ; POT: 7,500,000
+[0:15:52] -
+[0:15:54] TABLE: HEADER: BLINDS 250K / 500K | BB ANTE 500K ; MORRIS 11,850,000 BB ; GARZA 20,400,000 D ; HALATENKO 11,500,000 SB || 
+[0:16:50] HALATENKO | Jc 9d 3h 3c | | 10.3M ; MORRIS | Ac Kh 4h 2s | RAISE TO 1.5M | 9M || POT: 3,000,000
+[0:16:52] HALATENKO | Jc 9d 3h 3c |  | 10.3M ; MORRIS | Ac Kh 4h 2s | RAISE TO 1.5M | 9M || POT: 3,000,000
+[0:16:54] TABLE: HEADER: BLINDS 300K/600K | BB ANTE 600K ; MORRIS 10,500,000 D ; GARZA 21,800,000 SB ; HALATENKO 11,450,000 BB ||  2023 WSOP - $10K POT-LIMIT OMAHA
+[0:16:58] HALATENKO | Jc 9d 3h 3c | CALL 900K | 9.35M ; MORRIS | Ac Kh 4h 2s | RAISE TO 1.5M | 9M || POT: 3,900,000
+[0:17:00] HALATENKO | Jc 9d 3h 3c || 9.35M ; MORRIS | Ac Kh 4h 2s || 9M || POT: 3,900,000
+[0:17:04] -
+[0:17:06] TABLE: HEADER: NONE || 
+[0:17:08] HALATENKO | Jc 9d 3h 3c | | 9.35M ; MORRIS | Ac Kh 4h 2s | | 9M || BOARD: 8c 9s 4d ; POT: 3,900,000
+[0:17:10] HALATENKO | Jc 9d 3h 3c || 9.35M ; MORRIS | Ac Kh 4h 2s || 9M || BOARD: 8c 9s 4d ; POT: 3,900,000
+[0:17:12] TABLE: HEADER: BLINDS 300K/600K | BB ANTE 600K ; MORRIS 10,500,000 D ; GARZA 21,800,000 SB ; HALATENKO 11,450,000 BB ||  2023 WSOP - $10K POT-LIMIT OMAHA
+[0:17:16] -
+[0:17:20] HALATENKO | Jc 9d 3h 3c || 9.35M ; MORRIS | Ac Kh 4h 2s || 9M || BOARD: 8c 9s 4d 4s ; POT: 3,900,000
+[0:17:22] HALATENKO | Jc 9d 3h 3c | 9.35M ; MORRIS | Ac Kh 4h 2s | 9M || BOARD: 8c 9s 4d 4s ; POT: 3,900,000
+[0:17:24] HALATENKO | Jc 9d 3h 3c | | 9.35M ; MORRIS | Ac Kh 4h 2s | | 9M || BOARD: 8c 9s 4d 4s ; POT: 3,900,000
+[0:17:26] HALATENKO | Jc 9d 3h 3c || 9.35M ; MORRIS | Ac Kh 4h 2s || 9M || BOARD: 8c 9s 4d 4s ; POT: 3,900,000
+[0:17:36] HALATENKO | Jc 9d 3h 3c | BET 900K | 8.45M ; MORRIS | Ac Kh 4h 2s | | 9M || BOARD: 8c 9s 4d 4s ; POT: 4,800,000
+[0:17:44] HALATENKO | Jc 9d 3h 3c | BET 900K | 8.45M ; MORRIS | Ac Kh 4h 2s | RAISE POT TO 6.6M | 2.4M || BOARD: 8c 9s 4d 4s ; POT: 11,400,000
+[0:17:48] HALATENKO | Jc 9d 3h 3c | FOLD | 8.45M ; MORRIS | Ac Kh 4h 2s | ✓ | 13.8M || BOARD: 8c 9s 4d 4s ; POT: 11,400,000
+[0:17:50] HALATENKO | Jc 9d 3h 3c | | 8.45M ; MORRIS | Ac Kh 4h 2s | ✓ | 13.8M || BOARD: 8c 9s 4d 4s ; POT: 11,400,000
+[0:17:52] -
+[0:17:54] TABLE: HEADER: BLINDS 300K/600K | BB ANTE 600K ; MORRIS 13,800,000 BB ; GARZA 21,500,000 D ; HALATENKO 8,450,000 SB ||  SPORTS & CASINO, PROU
+[0:18:20] GARZA | Kc Jc Ts Th || POT: 1,500,000
+[0:18:24] GARZA | Kc Jc Ts Th |  | 21.5M || POT: 1,500,000
+[0:18:30] GARZA | Kc Jc Ts Th | | 21.5M || POT: 1,500,000
+[0:18:42] HALATENKO | Jh 9d 7d 6h ; GARZA | Kc Jc Ts Th | RAISE TO 1.2M | 20.3M || POT: 2,700,000
+[0:18:44] HALATENKO | Jh 9d 7d 6h | | 8.15M ; GARZA | Kc Jc Ts Th | RAISE TO 1.2M | 20.3M || POT: 2,700,000
+[0:18:56] HALATENKO | Jh 9d 7d 6h |  | 8.15M ; GARZA | Kc Jc Ts Th | RAISE TO 1.2M | 20.3M || POT: 2,700,000
+[0:18:58] MORRIS | Js 8s 8d 2c ; HALATENKO | Jh 9d 7d 6h | 3-BET TO 4.2M | 4.25M ; GARZA | Kc Jc Ts Th | RAISE TO 1.2M | 20.3M || POT: 6,600,000
+[0:19:00] MORRIS | Js 8s 8d 2c |  | 12.6M ; HALATENKO | Jh 9d 7d 6h | 3-BET TO 4.2M | 4.25M ; GARZA | Kc Jc Ts Th |  RAISE TO 1.2M | 20.3M || POT: 6,600,000
+[0:19:02] HALATENKO | Jh 9d 7d 6h | 3-BET TO 4.2M | 4.25M ; GARZA | Kc Jc Ts Th | RAISE TO 1.2M | 20.3M || POT: 6,600,000
+[0:19:46] HALATENKO | Jh 9d 7d 6h | 3-BET TO 4.2M | 4.25M ; GARZA | Kc Jc Ts Th | CALL 3M | 17.3M || POT: 9,600,000
+[0:19:48] HALATENKO | Jh 9d 7d 6h || 4.25M ; GARZA | Kc Jc Ts Th || 17.3M || POT: 9,600,000
+[0:20:08] -
+[0:20:12] HALATENKO | Jh 9d 7d 6h | | 4.25M ; GARZA | Kc Jc Ts Th | | 17.3M || BOARD: 2s 3c Ad ; POT: 9,600,000
+[0:20:16] HALATENKO | Jh 9d 7d 6h || 4.25M ; GARZA | Kc Jc Ts Th || 17.3M || BOARD: 2s 3c Ad ; POT: 9,600,000
+[0:20:20] HALATENKO | Jh 9d 7d 6h | — | 4.25M ; GARZA | Kc Jc Ts Th | — | 17.3M || BOARD: 2s 3c Ad ; POT: 9,600,000
+[0:20:22] HALATENKO | Jh 9d 7d 6h | | 4.25M ; GARZA | Kc Jc Ts Th | | 17.3M || BOARD: 2s 3c Ad ; POT: 9,600,000
+[0:20:34] HALATENKO | Jh 9d 7d 6h || 4.25M ; GARZA | Kc Jc Ts Th || 17.3M || BOARD: 2s 3c Ad ; POT: 9,600,000
+[0:20:40] HALATENKO | Jh 9d 7d 6h | BET 1.8M | 2.45M ; GARZA | Kc Jc Ts Th | | 17.3M || BOARD: 2s 3c Ad ; POT: 11,400,000
+[0:20:44] HALATENKO | Jh 9d 7d 6h | +5.4M | 13.9M ; GARZA | Kc Jc Ts Th | FOLD | 17.3M || BOARD: 2s 3c Ad ; POT: 11,400,000
+[0:20:46] HALATENKO | Jh 9d 7d 6h | +5.4M | 13.9M ; GARZA | Kc Jc Ts Th | | 17.3M || BOARD: 2s 3c Ad ; POT: 11,400,000
+[0:20:50] -
+[0:22:18] TABLE: HEADER: BLINDS 300K/600K | BB ANTE 600K ; MORRIS 12,000,000 D ; GARZA 18,500,000 SB ; HALATENKO 13,250,000 BB ||  2023 WSOP - $10K POT-LIMIT OMAHA
+[0:22:18] HALATENKO | Ks 9d 4h 2h | | 12.1M ; MORRIS | Ah Tc 9c 8s | CALL 600K | 11.4M || POT: 2,100,000
+[0:22:20] HALATENKO | Ks 9d 4h 2h | CHECK | 12.1M ; MORRIS | Ah Tc 9c 8s | CALL 600K | 11.4M || POT: 2,100,000
+[0:22:22] HALATENKO | Ks 9d 4h 2h | | 12.1M ; MORRIS | Ah Tc 9c 8s | | 11.4M || POT: 2,100,000
+[0:22:24] -
+[0:22:26] HALATENKO | Ks 9d 4h 2h |  | 12.1M ; MORRIS | Ah Tc 9c 8s |  | 11.4M || BOARD: 9s 2d 7c ; POT: 2,100,000
+[0:22:28] HALATENKO | Ks 9d 4h 2h | | 12.1M ; MORRIS | Ah Tc 9c 8s | | 11.4M || BOARD: 9s 2d 7c ; POT: 2,100,000
+[0:22:30] HALATENKO | Ks 9d 4h 2h | CHECK | 12.1M ; MORRIS | Ah Tc 9c 8s | | 11.4M || BOARD: 9s 2d 7c ; POT: 2,100,000
+[0:22:34] HALATENKO | Ks 9d 4h 2h | CHECK | 12.1M ; MORRIS | Ah Tc 9c 8s | BET 1.5M || BOARD: 9s 2d 7c ; POT: 3,600,000
+[0:22:36] HALATENKO | Ks 9d 4h 2h | CHECK | 12.1M ; MORRIS | Ah Tc 9c 8s | BET 1.5M | 9.9M || BOARD: 9s 2d 7c ; POT: 3,600,000
+[0:22:38] HALATENKO | Ks 9d 4h 2h | RAISE POT TO 6.6M | 5.45M ; MORRIS | Ah Tc 9c 8s | RAISE ALL-IN 11.4M || BOARD: 9s 2d 7c ; POT: 20,100,000
+[0:22:40] HALATENKO | Ks 9d 4h 2h | CALL 4.8M | 650K ; MORRIS | Ah Tc 9c 8s | RAISE ALL-IN 11.4M || BOARD: 9s 2d 7c ; POT: 24,900,000
+[0:22:42] HALATENKO | Ks 9d 4h 2h | | 650K ; MORRIS | Ah Tc 9c 8s | ALL-IN || BOARD: 9s 2d 7c ; POT: 24,900,000
+[0:22:48] HALATENKO | Ks 9d 4h 2h | - | 650K ; MORRIS | Ah Tc 9c 8s | ALL-IN | - || BOARD: 9s 2d 7c ; POT: 24,900,000
+[0:22:52] HALATENKO | Ks 9d 4h 2h | | 650K ; MORRIS | Ah Tc 9c 8s | ALL-IN || BOARD: 9s 2d 7c ; POT: 24,900,000
+[0:22:58] HALATENKO | Ks 9d 4h 2h | - | 650K ; MORRIS | Ah Tc 9c 8s | ALL-IN | - || BOARD: 9s 2d 7c ; POT: 24,900,000
+[0:23:02] HALATENKO | Ks 9d 4h 2h | | 650K ; MORRIS | Ah Tc 9c 8s | ALL-IN || BOARD: 9s 2d 7c ; POT: 24,900,000
+[0:23:16] HALATENKO | Ks 9d 4h 2h | - | 650K ; MORRIS | Ah Tc 9c 8s | ALL-IN | - || BOARD: 9s 2d 7c ; POT: 24,900,000
+[0:23:20] HALATENKO | Ks 9d 4h 2h | | 650K ; MORRIS | Ah Tc 9c 8s | ALL-IN || BOARD: 9s 2d 7c ; POT: 24,900,000
+[0:23:22] -
+[0:23:24] HALATENKO | Ks 9d 4h 2h | | 650K ; MORRIS | Ah Tc 9c 8s | ALL-IN || BOARD: 9s 2d 7c 8d ; POT: 24,900,000
+[0:23:40] -
+[0:23:42] HALATENKO | Ks 9d 4h 2h | | 650K ; MORRIS | Ah Tc 9c 8s | ALL-IN || BOARD: 9s 2d 7c 8d 5c ; POT: 24,900,000
+[0:23:44] HALATENKO | Ks 9d 4h 2h |  | 650K ; MORRIS | Ah Tc 9c 8s |  ALL-IN || BOARD: 9s 2d 7c 8d 5c ; POT: 24,900,000
+[0:23:48] Halatenko | Ks 9d 4h 2h | | 650K ; Morris | Ah Tc 9c 8s | ALL-IN || BOARD: 9s 2d 7c 8d 5c ; POT: 24,900,000
+[0:23:50] HALATENKO | Ks 9d 4h 2h | | 650K ; MORRIS | Ah Tc 9c 8s | ALL-IN || BOARD: 9s 2d 7c 8d 5c ; POT: 24,900,000
+[0:23:52] HALATENKO | Ks 9d 4h 2h | | 650K ; MORRIS | Ah Tc 9c 8s | | 24.9M || BOARD: 9s 2d 7c 8d 5c ; POT: 24,900,000
+[0:24:08] -
+[0:24:18] TABLE: HEADER: BLINDS 300K/600K | BB ANTE 600K ; MORRIS 24,900,000 BB ; GARZA 18,200,000 D ; HALATENKO 650,000 SB ||  PokerGO Play, PokerGOPlay.com
+[0:24:54] GARZA | Ks Qc 8h 2s || POT: 1,500,000
+[0:24:56] GARZA | Ks Qc 8h 2s | ** | ** || POT: 1,500,000
+[0:24:58] GARZA | Ks Qc 8h 2s | | 18.2M || POT: 1,500,000
+[0:25:08] HALATENKO | Kh Qh 8d 4h ; GARZA | Ks Qc 8h 2s | CALL 600K || POT: 2,100,000
+[0:25:10] HALATENKO | Kh Qh 8d 4h ; GARZA | Ks Qc 8h 2s | CALL 600K | 17.6M || POT: 2,100,000
+[0:25:12] HALATENKO | Kh Qh 8d 4h |  | 350K ; GARZA | Ks Jc 8h 2s |  | 17.6M ; HALATENKO | Kh Qh 8d 4h |  | 350K ; GARZA | Ks Qc 8h 2s | CALL 600K | 17.6M || POT: 2,100,000
+[0:25:14] HALATENKO | Kh Qh 8d 4h | | 350K ; GARZA | Ks Qc 8h 2s | CALL 600K | 17.6M || POT: 2,100,000
+[0:25:16] MORRIS | Qs Qd Jc Th ; HALATENKO | Kh Qh 8d 4h | RAISE ALL-IN 650K ; GARZA | Ks Qc 8h 2s | CALL 600K | 17.6M || POT: 2,450,000
+[0:25:20] MORRIS | Qs Qd Jc Th | - | 23.7M ; HALATENKO | Kh Qh 8d 4h | RAISE ALL-IN 650K | - ; GARZA | Ks Qc 8h 2s | CALL 600K | 17.6M || POT: 2,450,000
+[0:25:22] MORRIS | Qs Qd Jc Th | CALL 50,000 | 23.7M ; HALATENKO | Kh Qh 8d 4h | RAISE ALL-IN 650K ; GARZA | Ks Qc 8h 2s | CALL 600K | 17.6M || POT: 2,500,000
+[0:25:28] HALATENKO | Kh Qh 8d 4h | RAISE ALL-IN 650K ; MORRIS | Qs Qd Jc Th | CALL 50,000 | 23.7M ; GARZA | Ks Qc 8h 2s | CALL 50,000 | 17.6M || POT: 2,550,000
+[0:25:30] HALATENKO | Kh Qh 8d 4h | ALL-IN ; MORRIS | Qs Qd Jc Th | | 23.7M ; GARZA | Ks Qc 8h 2s | | 17.6M || POT: 2,550,000
+[0:25:36] -
+[0:25:42] HALATENKO | Kh Qh 8d 4h | ALL-IN ; MORRIS | Qs Qd Jc Th | CHECK | 23.7M ; GARZA | Ks Qc 8h 2s | CHECK | 17.6M || BOARD: 9s 6h 3s 7c ; POT: 2,550,000
+[0:25:44] HALATENKO | Kh Qh 8d 4h | ALL-IN ; MORRIS | Qs Qd Jc Th | CHECK | 23.7M ; GARZA | Ks Qc 8h 2s | | 17.6M || BOARD: 9s 6h 3s 7c ; POT: 2,550,000
+[0:25:48] HALATENKO | Kh Qh 8d 4h | ALL-IN ; MORRIS | Qs Qd Jc Th | CHECK | 23.7M ; GARZA | Ks Qc 8h 2s | |  17.6M || BOARD: 9s 6h 3s 7c ; POT: 2,550,000
+[0:25:50] HALATENKO | Kh Qh 8d 4h | ALL-IN ; MORRIS | Qs Qd Jc Th | CHECK | 23.7M ; GARZA | Ks Qc 8h 2s | ` | 17.6M || BOARD: 9s 6h 3s 7c ; POT: 2,550,000
+[0:25:52] HALATENKO | Kh Qh 8d 4h | ALL-IN ; MORRIS | Qs Qd Jc Th | CHECK | 23.7M ; GARZA | Ks Qc 8h 2s | | 17.6M || BOARD: 9s 6h 3s 7c ; POT: 2,550,000
+[0:25:58] HALATENKO | Kh Qh 8d 4h | ALL-IN ; MORRIS | Qs Qd Jc Th | CHECK | 23.7M ; GARZA | Ks Qc 8h 2s || BOARD: 9s 6h 3s 7c ; POT: 2,550,000
+[0:26:00] HALATENKO | Kh Qh 8d 4h | ALL-IN ; MORRIS | Qs Qd Jc Th | CHECK | 23.7M ; GARZA | Ks Qc 8h 2s |  | 17.6M || BOARD: 9s 6h 3s 7c ; POT: 2,550,000
+[0:26:02] HALATENKO | Kh Qh 8d 4h | ALL-IN ; MORRIS | Qs Qd Jc Th | CHECK | 23.7M ; GARZA | Ks Qc 8h 2s | | 17.6M || BOARD: 9s 6h 3s 7c ; POT: 2,550,000
+[0:26:16] HALATENKO | Kh Qh 8d 4h | ALL-IN ; MORRIS | Qs Qd Jc Th | CHECK | 23.7M ; GARZA | Ks Qc 8h 2s | |  17.6M || BOARD: 9s 6h 3s 7c ; POT: 2,550,000
+[0:26:18] -
+[0:26:20] HALATENKO | Kh Qh 8d 4h | ALL-IN ; MORRIS | Qs Qd Jc Th | CHECK | 23.7M ; GARZA | Ks Qc 8h 2s | | 17.6M || BOARD: 9s 6h 3s 7c 5s ; POT: 2,550,000
+[0:26:24] HALATENKO | Kh Qh 8d 4h | ALL-IN ; MORRIS | Qs Qd Jc Th | CHECK | 23.7M ; GARZA | Ks Qc 8h 2s || BOARD: 9s 6h 3s 7c 5s ; POT:
+[0:26:26] HALATENKO | Kh Qh 8d 4h | ALL-IN ; MORRIS | Qs Qd Jc Th | FOLD | 23.7M ; GARZA | Ks Qc 8h 2s | BET 0 | 17.6M || BOARD: 9s 6h 3s 7c 5s ; POT: 2,550,000
+[0:26:28] HALATENKO | Kh Qh 8d 4h ; GARZA | Ks 9c 8h 2s | ✓ | 20.1M || BOARD: 9s 6h 3s 7c 5s ; POT: 2,550,000
+[0:26:30] HALATENKO | Kh Qh 8d 4h ; GARZA | Ks Qc 8h 2s | ✓ | 20.1M || BOARD: 9s 6h 3s 7c 5s ; POT: 2,550,000
+[0:26:32] HALATENKO | Kh Qh 8d 4h ; GARZA | Ks Qc 8h 2s | | 20.1M || BOARD: 9s 6h 3s 7c 5s ; POT: 2,550,000
+[0:26:34] -
+[0:26:54]  || POT: 124,243
+[0:26:56]  || POT: 24,243
+[0:27:00]  || POT: 224,243
+[0:27:02]  || POT: 124,243
+[0:27:04]  || POT: 24,243
+[0:27:08]  || POT: 124,243
+[0:27:12]  || POT: 24,243
+[0:27:14] -
+[0:28:30] TABLE: HEADER: BLINDS 300K / 600K | BB ANTE 600K ; MORRIS 23,650,000 D ; GARZA 20,100,000 BB ||  2023 WSOP - $10K POT-LIMIT OMAHA
+[0:28:30] MORRIS | Kh Td 3h 2c | - | - || POT: 1,500,000
+[0:28:32] MORRIS | Kh Td 3h 2c || POT: 1,500,000
+[0:28:34] MORRIS | Kh Td 3h 2c | | 23.4M || POT: 1,500,000
+[0:28:36] GARZA | Ac Ks Qc 8s ; MORRIS | Kh Td 3h 2c | CALL 300K | 23.1M || POT: 1,800,000
+[0:28:38] GARZA | Ac Ks Qc 8s | | 18.9M ; MORRIS | Kh Td 3h 2c | CALL 300K | 23.1M || POT: 1,800,000
+[0:28:52] GARZA | Ac Ks Qc 8s | RAISE TO 1.8M | 17.7 ; MORRIS | Kh Td 3h 2c | CALL 300K | 23.1M || POT: 3,000,000
+[0:28:54] GARZA | Ac Ks Qc 8s | +600K | 20 ; MORRIS | Kh Td 3h 2c | FOLD | 23.1M || POT: 3,000,000
+[0:28:56] GARZA | Ac Ks Qc 8s | | 20.7M ; MORRIS | Kh Td 3h 2c | | 23.1M || POT: 3,000,000
+[0:28:58] -
+[0:29:00] TABLE: HEADER: BLINDS 300K / 600K | BB ANTE 600K ; MORRIS 23,050,000 BB ; GARZA 20,700,000 D || 
+[0:29:18] GARZA | Kc 7h 2h 2d || POT: 1,500,000
+[0:29:20] GARZA | Kc 7h 2h 2d | | 20.4M || POT: 1,500,000
+[0:29:32] MORRIS | Ah 4s 4c 2s ; GARZA | Kc 7h 2h 2d | CALL 300K || POT: 1,800,000
+[0:29:34] MORRIS | Ah 4s 4c 2s ; GARZA | Kc 7h 2h 2d | CALL 300K | 20.1M || POT: 1,800,000
+[0:29:36] MORRIS | Ah 4s 4c 2s | | 21.9M ; GARZA | Kc 7h 2h 2d | CALL 300K | 20.1M || POT: 1,800,000
+[0:29:38] MORRIS | Ah 4s 4c 2s | CHECK | 21.9M ; GARZA | Kc 7h 2h 2d | CALL 300K | 20.1M || POT: 1,800,000
+[0:29:40] -
+[0:29:44] MORRIS | Ah 4s 4c 2s | | 21.9M ; GARZA | Kc 7h 2h 2d | | 20.1M || BOARD: Jh 2c As ; POT: 1,800,000
+[0:29:48] MORRIS | Ah 4s 4c 2s | BET 1M | 20.9M ; GARZA | Kc 7h 2h 2d | | 20.1M || BOARD: Jh 2c As ; POT: 2,800,000
+[0:30:30] MORRIS | Ah 4s 4c 2s | BET 1M | 20.9M ; GARZA | Kc 7h 2h 2d | RAISE TO 2.8M || BOARD: Jh 2c As ; POT: 5,600,000
+[0:30:32] MORRIS | Ah 4s 4c 2s | BET 1M | 20.9M ; GARZA | Kc 7h 2h 2d | RAISE TO 2.8M | 17.3M || BOARD: Jh 2c As ; POT: 5,600,000
+[0:30:42] MORRIS | Ah 4s 4c 2s | CALL 1.8M | 19 ; GARZA | Kc 7h 2h 2d | RAISE TO 2.8M | 17.3M || BOARD: Jh 2c As ; POT: 7,400,000
+[0:30:44] MORRIS | Ah 4c 4s 2s || 19.1M ; GARZA | Kc 7h 2h 2d || 17.3M || BOARD: Jh 2c As ; POT: 7,400,000
+[0:30:46] MORRIS | Ah 4s 4c 2s | | 19.1M ; GARZA | Kc 7h 2h 2d | | 17.3M || BOARD: Jh 2c As ; POT: 7,400,000
+[0:30:48] -
+[0:30:50] MORRIS | Ac 4s 4c 2s || 19.1M ; GARZA | Kc 7h 2h 2d || 17.3M || BOARD: Jh As 2c 9d ; POT: 7,400,000
+[0:30:52] MORRIS | Ah 4s 4c 2s || 19.1M ; GARZA | Kc 7h 2h 2d || 17.3M || BOARD: Jh As 2c 9d ; POT: 7,400,000
+[0:30:54] MORRIS | Ah 4s 4c 2s | CHECK | 19.1M ; GARZA | Kc 7h 2h 2d | GARZA's action box is blank | 17.3M || BOARD: Jh As 2c 9d ; POT: 7,400,000
+[0:30:56] MORRIS | Ah 4s 4c 2s | CHECK | 19.1M ; GARZA | Kc 7h 2h 2d | | 17.3M || BOARD: Jh As 2c 9d ; POT: 7,400,000
+[0:31:24] Morris | Ah 4s 4c 2s | CHECK | 19.1M ; Garza | Kc 7h 2h 2d | BET 4.5M || BOARD: Jh As 2c 9d ; POT: 11,900,000
+[0:31:26] MORRIS | Ah 4s 4c 2s | CHECK | 19.1M ; GARZA | Kc 7h 2h 2d | BET 4.5M | 12.8M || BOARD: Jh As 2c 9d ; POT: 11,900,000
+[0:31:28] MORRIS | Ah 4s 4c 2s | FOLD | 19.1M ; GARZA | Kc 7h 2h 2d | +4M | 24.7M || BOARD: Jh As 2c 9d ; POT: 11,900,000
+[0:31:30] -
+[0:31:36] TABLE: HEADER: BLINDS 300K / 600K | BB ANTE 600K ; MORRIS 19,050,000 D ; GARZA 24,700,000 BB ||  PokerGOPlay.com
+[0:31:50]  || POT: 1,500,000
+[0:31:52] MORRIS | Kd 6s 5s 3c || POT: 1,500,000
+[0:31:54] MORRIS | Kd 6s 5s 3c | | 18.8M || POT: 1,500,000
+[0:32:00] MORRIS | Kd 6s 5s 3c | | 18.8M || 
+[0:32:02] GARZA | As Qc 9s 5c ; MORRIS | Kd 6s 5s 3c | RAISE TO 1.5M | 17.6M || POT: 2,700,000
+[0:32:04] GARZA | As Qc 9s 5c | | 23.5M ; MORRIS | Kd 6s 5s 3c | RAISE TO 1.5M | 17.6M || POT: 2,700,000
+[0:32:18] GARZA | As 9s Qc 5c | 3-BET TO 4.5M | 19.6M ; MORRIS | Kd 6s 5s 3c | RAISE TO 1.5M | 17.6M || POT: 6,600,000
+[0:32:20] GARZA | As Qc 9s 5c | 3-BET TO 4.5M | 19.6M ; MORRIS | Kd 6s 5s 3c | RAISE TO 1.5M | 17.6M || POT: 6,600,000
+[0:32:24] GARZA | As Qc 9s 5c | +1.5M | 26.2M ; MORRIS | Kd 6s 5s 3c | FOLD | 17.6M || POT: 6,600,000
+[0:32:26] -
+[0:33:22] MORRIS | Tc 9h 7s 5c || 10.5M ; GARZA | Ad Ac Td 6s || 29.1M || BOARD: 2c 3s 4d ; POT: 4,200,000
+[0:33:24] TABLE: HEADER: BLINDS 300K/600K | BB ANTE 600K ; MORRIS 12,850,000 BB ; GARZA 30,900,000 D ||  2023 WSOP - $10K POT-LIMIT OMAHA
+[0:33:24] MORRIS | Tc 9h 7s 5c | | 10.5M ; GARZA | Ad Ac Td 6s | | 29.1M || BOARD: 2c 3s 4d ; POT: 4,200,000
+[0:33:26] MORRIS | Tc 9h 7s 5c | CHECK | 10.5M ; GARZA | Ad Ac Td 6s | | 29.1M || BOARD: 2c 3s 4d ; POT: 4,200,000
+[0:33:32] MORRIS | Tc 9h 7s 5c | CHECK | 10.5M ; GARZA | Ad Ac Td 6s | CHECK | 29.1M || BOARD: 2c 3s 4d ; POT: 4,200,000
+[0:33:34] -
+[0:33:36] MORRIS | Tc 9h 7s 5c | | 10.5M ; GARZA | Ad Ac Td 6s | | 29.1M || BOARD: 2c 3s 4d Jh ; POT: 4,200,000
+[0:33:38] MORRIS | Tc 9h 7s 5c || 10.5M ; GARZA | Ad Ac Td 6s || 29.1M || BOARD: 2c 3s 4d Jh ; POT: 4,200,000
+[0:33:46] MORRIS | Tc 9h 7s 5c | | 10.5M ; GARZA | Ad Ac Td 6s | | 29.1M || BOARD: 2c 3s 4d Jh ; POT: 4,200,000
+[0:33:54] MORRIS | Tc 9h 7s 5c | BET 2.2M | 8.25M ; GARZA | Ad Ac Td 6s | | 29.1M || BOARD: 2c 3s 4d Jh ; POT: 6,400,000
+[0:34:48] MORRIS | Tc 9h 7s 5c | BET 2.2M | 8.25M ; GARZA | Ad Ac Td 6s | CALL 2.2M | 26.9M || BOARD: 2c 3s 4d Jh ; POT: 8,600,000
+[0:34:50] MORRIS | Tc 9h 7s 5c | | 8.25M ; GARZA | Ad Ac Td 6s | | 26.9M || BOARD: 2c 3s 4d Jh ; POT: 8,600,000
+[0:34:52] MORRIS | Tc 9h 7s 5c || 8.25M ; GARZA | Ad Ac Td 6s || 26.9M || BOARD: 2c 3s 4d Jh ; POT: 8,600,000
+[0:34:56] -
+[0:35:00] MORRIS | Tc 9h 7s 5c || 8.25M ; GARZA | Ad Ac Td 6s || 26.9M || BOARD: 2c 3s 4d Jh 5h ; POT: 8,600,000
+[0:35:08] MORRIS | Tc 9h 7s 5c | ALL-IN 8.25M ; GARZA | Ad Ac Td 6s | | 26.9M || BOARD: 2c 3s 4d Jh 5h ; POT: 16,850,000
+[0:35:34] MORRIS | Tc 9h 7s 5c | ALL-IN 8.25M | - ; GARZA | Ad Ac Td 6s | | 26.9M || BOARD: 2c 3s 4d Jh 5h ; POT: 16,850,000
+[0:35:36] MORRIS | Tc 9h 7s 5c | ALL-IN 8.25M | - ; GARZA | Ad Ac Td 6s | - | 26.9M || BOARD: 2c 3s 4d Jh 5h ; POT: 16,850,000
+[0:35:38] MORRIS | Tc 9h 7s 5c | ALL-IN 8.25M ; GARZA | Ad Ac Td 6s | | 26.9M || BOARD: 2c 3s 4d Jh 5h ; POT: 16,850,000
+[0:36:54] MORRIS | Tc 9h 7s 5c | +4M | 16.9M ; GARZA | Ad Ac Td 6s | FOLD | 26.9M || BOARD: 2c 3s 4d Jh 5h ; POT: 16,850,000
+[0:36:56] MORRIS | Tc 9h 7s 5c | ✓ | 16.9M ; GARZA | Ad Ac Td 6s | | 26.9M || BOARD: 2c 3s 4d Jh 5h ; POT: 16,850,000
+[0:36:58] MORRIS | Tc 9h 7s 5c |  | 16.9M ; GARZA | Ad Ac Td 6s |  | 26.9M || BOARD: 2c 3s 4d Jh 5h ; POT: 16,850,000
+[0:37:00] TABLE: HEADER: BLINDS 300K/600K | BB ANTE 600K ; MORRIS 16,850,000 D ; GARZA 26,900,000 BB || 
+[0:37:00] -
+[0:38:08] MORRIS | Tc 9h 7s 5c | ALL-IN 8.25M ; GARZA | Ad Ac Td 6s | | 26.9M || BOARD: 2c 3s 4d Jh 5h ; POT: 16,850,000
+[0:38:12] TABLE: HEADER: BLINDS 300K / 600K | BB ANTE 600K ; MORRIS 12,850,000 BB ; GARZA 30,900,000 D ||  2023 WSOP - $10K POT-LIMIT OMAHA
+[0:38:16] MORRIS | Tc 9h 7s 5c ; GARZA | Ad Ac Td 6s | FOLD | 26.9M || BOARD: 2c 3s 4d Jh 5h ; POT: 16,850,000
+[0:38:18] -
+[0:38:26] MORRIS | Ad Qc 9d 9c | RAISE TO 2.4M | 14.2M ; GARZA | As 4s 3h 3d | CALL 400K | 25.6M || POT: 4,000,000
+[0:38:28] MORRIS | Ad Qc 9d 9c | RAISE TO 2.4M | 14.2M ; GARZA | As 4s 3h 3d | CALL 1.6M || POT: 5,600,000
+[0:38:30] TABLE: HEADER: BLINDS 400K / 800K | BB ANTE 800K ; MORRIS 17,350,000 BB ; GARZA 26,400,000 D ||  2023 WSOP - $10K POT-LIMIT OMAHA
+[0:38:30] MORRIS | Ad Qc 9d 9c | | 14.2M ; GARZA | As 4s 3h 3d | | 24M || POT: 5,600,000
+[0:38:44] MORRIS | Ad Qc 9d 9c | | 14.2M ; GARZA | As 4s 3h 3d | | 24M || BOARD: 4d 2s Qs ; POT: 5,600,000
+[0:38:48] MORRIS | Ad Qc 9d 9c | BET POT 5.6M | 8.55M ; GARZA | As 4s 3h 3d | | 24M || BOARD: 4d 2s Qs ; POT: 11,200,000
+[0:38:50] MORRIS | Ad Qc 9d 9c | CA | 8. ; GARZA | As 4s 3h 3d | RAISE TO 14.2M | 9.85M || BOARD: 4d 2s Qs ; POT: 3
+[0:38:52] MORRIS | Ad Qc 9d 9c | C ; GARZA | As 4s 3h 3d | R | 9.85M || BOARD: 4d 2s Qs ; POT: 33,900,000
+[0:38:54] MORRIS | Ad Qc 9d 9c | ALL-IN ; GARZA | As 4s 3h 3d | | 9.85M || BOARD: 4d 2s Qs ; POT: 33,900,000
+[0:39:22] MORRIS | Ad Qc 9d 9c | ALL-IN | - ; GARZA | As 4s 3h 3d | - | 9.85M || BOARD: 4d 2s Qs ; POT: 33,900,000
+[0:39:26] -
+[0:39:28] MORRIS | Ad Qc 9d 9c | ALL-IN ; GARZA | As 4s 3h 3d | | 9.85M || BOARD: 4d 2s Qs 8c ; POT: 33,900,000
+[0:39:30] MORRIS | Ad Qc 9d 9c | ALL-IN | - ; GARZA | As 4s 3h 3d | - | 9.85M || BOARD: 4d 2s Qs 8c ; POT: 33,900,000
+[0:39:32] MORRIS | Ad Qc 9d 9c | ALL-IN ; GARZA | As 4s 3h 3d || 9.85M || BOARD: 4d 2s Qs 8c ; POT: 33,900,000
+[0:39:34] MORRIS | Ad Qc 9d 9c | ALL-IN ; GARZA | As 4s 3h 3d | - | 9.85M || BOARD: 4d 2s Qs 8c ; POT: 33,900,000
+[0:39:36] MORRIS | Ad Qc 9d 9c | ALL-IN ; GARZA | As 4s 3h 3d | | 9.85M || BOARD: 4d 2s Qs 8c ; POT: 33,900,000
+[0:39:42] MORRIS | Ad Qc 9d 9c | ALL-IN ; GARZA | As 4s 3h 3d | - | 9.85M || BOARD: 4d 2s Qs 8c ; POT: 33,900,000
+[0:39:44] -
+[0:39:46] MORRIS | Ad Qc 9d 9c | ALL-IN ; GARZA | As 4s 3h 3d | | 9.85M || BOARD: 4d 2s Qs 8c ; POT: 33,900,000
+[0:39:48] MORRIS | Ad Qc 9d 9c | ALL-IN ; GARZA | As 4s 3h 3d | |9.85M || BOARD: 4d 2s Qs 8c 4c ; POT: 33,900,000
+[0:39:50] MORRIS | Ad 0c 9d 9c | ALL ; GARZA | As 4s 3h 3d | ✓ | 43.8M || BOARD: 4d 2s Qs 8c 4c ; POT: 33,900,000
+[0:39:52] -
+[0:41:40]  || POT: $124,243
+[0:41:44] Since the labels are truncated and this appears to be a navigation list rather than player boxes, I can't reliably produce the NAME | CARDS | ACTION | STACK lines. Result: NONE || POT: $124,243
+[0:41:46]  || POT: $124,243 ; POT: $95,980 ; POT: $124,243
+[0:41:48]  || POT: $124,243
+[0:42:10] -

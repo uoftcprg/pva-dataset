@@ -1,0 +1,4389 @@
+[
+ {
+  "time": "0:00:18",
+  "variant": "NT",
+  "players": [
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "FOUTTY",
+   "VU",
+   "LEVESQUE",
+   "HERRICK",
+   "BRITTON",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   134000000,
+   54800000,
+   38800000,
+   72900000,
+   82700000,
+   35600000,
+   55300000,
+   117400000,
+   28000000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Tc6d",
+   "d dh p2 9s2d",
+   "d dh p3 3h2c",
+   "d dh p4 Qd6h",
+   "d dh p5 Ks3d",
+   "d dh p6 Jh2s",
+   "d dh p7 AsAh",
+   "d dh p8 Qs8d",
+   "d dh p9 8c3s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 10000000",
+   "p8 f",
+   "p9 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 17500000,
+  "error": null
+ },
+ {
+  "time": "0:02:30",
+  "variant": "NT",
+  "players": [
+   "KIM",
+   "MORGAN",
+   "FOUTTY",
+   "VU",
+   "LEVESQUE",
+   "HERRICK",
+   "BRITTON",
+   "JOHNSON",
+   "WINTERS"
+  ],
+  "starting_stacks": [
+   48800000,
+   38800000,
+   72900000,
+   82700000,
+   35600000,
+   62800000,
+   117400000,
+   28000000,
+   132500000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Qd6d",
+   "d dh p2 AsQh",
+   "d dh p3 Ac9s",
+   "d dh p4 8h5d",
+   "d dh p5 9d2s",
+   "d dh p6 Ks2c",
+   "d dh p7 Jh5s",
+   "d dh p8 4c3s",
+   "d dh p9 Td6c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p9 f",
+   "p1 cc",
+   "p2 cbr 35800000",
+   "p1 f"
+  ],
+  "pot": 41800000,
+  "error": null
+ },
+ {
+  "time": "0:05:06",
+  "variant": "NT",
+  "players": [
+   "MORGAN",
+   "FOUTTY",
+   "VU",
+   "LEVESQUE",
+   "HERRICK",
+   "BRITTON",
+   "JOHNSON",
+   "WINTERS",
+   "KIM"
+  ],
+  "starting_stacks": [
+   41800000,
+   72900000,
+   82700000,
+   35600000,
+   62800000,
+   117400000,
+   28000000,
+   132500000,
+   45800000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Jh4s",
+   "d dh p2 9c8s",
+   "d dh p3 Js2h",
+   "d dh p4 As6c",
+   "d dh p5 5h3h",
+   "d dh p6 Qs6h",
+   "d dh p7 KcQd",
+   "d dh p8 Jd3d",
+   "d dh p9 Ac2s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 6200000",
+   "p8 f",
+   "p9 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 13700000,
+  "error": null
+ },
+ {
+  "time": "0:07:36",
+  "variant": "NT",
+  "players": [
+   "FOUTTY",
+   "VU",
+   "LEVESQUE",
+   "HERRICK",
+   "BRITTON",
+   "JOHNSON",
+   "WINTERS",
+   "KIM",
+   "MORGAN"
+  ],
+  "starting_stacks": [
+   66900000,
+   82700000,
+   35600000,
+   62800000,
+   117400000,
+   35500000,
+   132500000,
+   45800000,
+   40300000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Kh7d",
+   "d dh p2 Ts9h",
+   "d dh p3 Ks7s",
+   "d dh p4 Ah7h",
+   "d dh p5 3s2s",
+   "d dh p6 9d4c",
+   "d dh p7 9s9c",
+   "d dh p8 Ad2c",
+   "d dh p9 Jc2d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 7000000",
+   "p8 f",
+   "p9 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 14500000,
+  "error": null
+ },
+ {
+  "time": "0:09:36",
+  "variant": "NT",
+  "players": [
+   "VU",
+   "LEVESQUE",
+   "HERRICK",
+   "BRITTON",
+   "JOHNSON",
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "FOUTTY"
+  ],
+  "starting_stacks": [
+   76700000,
+   35600000,
+   62800000,
+   117400000,
+   35500000,
+   140000000,
+   45800000,
+   40300000,
+   65400000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 7h6d",
+   "d dh p2 KcQd",
+   "d dh p3 Ah8c",
+   "d dh p4 JdTd",
+   "d dh p5 8s3h",
+   "d dh p6 6h6c",
+   "d dh p7 7s5h",
+   "d dh p8 Th6s",
+   "d dh p9 Jc8d",
+   "p3 f",
+   "p4 cbr 6000000",
+   "p5 f",
+   "p6 cc",
+   "p7 f",
+   "p8 f",
+   "p9 f",
+   "p1 f",
+   "p2 cbr 32600000",
+   "p4 f",
+   "p6 cc",
+   "d db 3sJs2c",
+   "d db 9s",
+   "d db 9d"
+  ],
+  "pot": 75700000,
+  "error": null
+ },
+ {
+  "time": "0:13:30",
+  "variant": "NT",
+  "players": [
+   "HERRICK",
+   "BRITTON",
+   "JOHNSON",
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "FOUTTY",
+   "VU"
+  ],
+  "starting_stacks": [
+   62800000,
+   111400000,
+   35500000,
+   183100000,
+   45800000,
+   40300000,
+   65400000,
+   75200000
+  ],
+  "antes": [
+   3000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Ad9h",
+   "d dh p2 7h4d",
+   "d dh p3 Th2d",
+   "d dh p4 9s8h",
+   "d dh p5 Td6c",
+   "d dh p6 Ts5h",
+   "d dh p7 3d2c",
+   "d dh p8 QsQd",
+   "p2 f",
+   "p3 f",
+   "p4 cbr 7500000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 cbr 15800000",
+   "p1 f",
+   "p4 cc",
+   "d db JcQc6h",
+   "p4 cc",
+   "p8 cbr 5600000",
+   "p4 cc",
+   "d db Jh",
+   "p4 cc",
+   "p8 cbr 5000000",
+   "p4 f"
+  ],
+  "pot": 53800000,
+  "error": null
+ },
+ {
+  "time": "0:19:30",
+  "variant": "NT",
+  "players": [
+   "HERRICK",
+   "BRITTON",
+   "JOHNSON",
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "FOUTTY",
+   "VU"
+  ],
+  "starting_stacks": [
+   56800000,
+   111400000,
+   35500000,
+   161700000,
+   45800000,
+   40300000,
+   65400000,
+   102600000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Td8c",
+   "d dh p2 7c3d",
+   "d dh p3 Ad4h",
+   "d dh p4 Qs4d",
+   "d dh p5 QcJs",
+   "d dh p6 4s3c",
+   "d dh p7 Ks6c",
+   "d dh p8 QhTc",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 6dTh2c",
+   "p1 cbr 5500000",
+   "p2 f"
+  ],
+  "pot": 14500000,
+  "error": null
+ },
+ {
+  "time": "0:22:18",
+  "variant": "NT",
+  "players": [
+   "BRITTON",
+   "JOHNSON",
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "FOUTTY",
+   "VU",
+   "HERRICK"
+  ],
+  "starting_stacks": [
+   105400000,
+   35500000,
+   161700000,
+   45800000,
+   40300000,
+   65400000,
+   102600000,
+   62800000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 8d6c",
+   "d dh p2 Ac9s",
+   "d dh p3 Jc5h",
+   "d dh p4 Ad8c",
+   "d dh p5 6d3d",
+   "d dh p6 6s3h",
+   "d dh p7 Js4h",
+   "d dh p8 Qh4d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 cbr 32500000",
+   "p2 cc",
+   "d db 8h5cAs",
+   "d db Ah",
+   "d db Qc"
+  ],
+  "pot": 68000000,
+  "error": null
+ },
+ {
+  "time": "0:26:12",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "FOUTTY",
+   "VU",
+   "HERRICK",
+   "BRITTON"
+  ],
+  "starting_stacks": [
+   68000000,
+   161700000,
+   45800000,
+   40300000,
+   65400000,
+   102600000,
+   62800000,
+   72900000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 QdQc",
+   "d dh p2 9c6s",
+   "d dh p3 Tc2c",
+   "d dh p4 Ac3c",
+   "d dh p5 Ks4s",
+   "d dh p6 Jd6d",
+   "d dh p7 Ah7c",
+   "d dh p8 Kd6h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 9500000",
+   "p8 f",
+   "p1 cbr 68000000",
+   "p2 f",
+   "p7 f"
+  ],
+  "pot": 85500000,
+  "error": null
+ },
+ {
+  "time": "0:30:00",
+  "variant": "NT",
+  "players": [
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "FOUTTY",
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   153700000,
+   45800000,
+   40300000,
+   65400000,
+   102600000,
+   53300000,
+   72900000,
+   85500000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 5s4h",
+   "d dh p2 8c2c",
+   "d dh p3 4d2d",
+   "d dh p4 Js2h",
+   "d dh p5 AsKc",
+   "d dh p6 Td5d",
+   "d dh p7 9c7s",
+   "d dh p8 Ad7c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 9500000",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 19500000,
+  "error": null
+ },
+ {
+  "time": "0:32:12",
+  "variant": "NT",
+  "players": [
+   "KIM",
+   "MORGAN",
+   "FOUTTY",
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "JOHNSON",
+   "WINTERS"
+  ],
+  "starting_stacks": [
+   37800000,
+   40300000,
+   65400000,
+   112600000,
+   53300000,
+   72900000,
+   85500000,
+   151700000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 6h6d",
+   "d dh p2 7c5d",
+   "d dh p3 8h7d",
+   "d dh p4 8s4d",
+   "d dh p5 5c2h",
+   "d dh p6 Ah6s",
+   "d dh p7 9c7h",
+   "d dh p8 AcTs",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 cbr 9500000",
+   "p1 cbr 37800000",
+   "p2 f",
+   "p8 f"
+  ],
+  "pot": 55300000,
+  "error": null
+ },
+ {
+  "time": "0:35:30",
+  "variant": "NT",
+  "players": [
+   "MORGAN",
+   "FOUTTY",
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "JOHNSON",
+   "WINTERS",
+   "KIM"
+  ],
+  "starting_stacks": [
+   32300000,
+   65400000,
+   112600000,
+   53300000,
+   72900000,
+   85500000,
+   142200000,
+   55300000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 6h2s",
+   "d dh p2 5h2h",
+   "d dh p3 JsJh",
+   "d dh p4 Ac6d",
+   "d dh p5 Ks3c",
+   "d dh p6 8h3d",
+   "d dh p7 Kd4d",
+   "d dh p8 AhTh",
+   "p3 cbr 8000000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 18000000,
+  "error": null
+ },
+ {
+  "time": "0:39:00",
+  "variant": "NT",
+  "players": [
+   "FOUTTY",
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "JOHNSON",
+   "WINTERS",
+   "KIM",
+   "MORGAN"
+  ],
+  "starting_stacks": [
+   57400000,
+   122600000,
+   53300000,
+   72900000,
+   85500000,
+   142200000,
+   55300000,
+   30300000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 Qh5c",
+   "d dh p2 Qd5d",
+   "d dh p3 Ks7h",
+   "d dh p4 4h3c",
+   "d dh p5 AhAd",
+   "d dh p6 Js3s",
+   "d dh p7 3d2d",
+   "d dh p8 9c2c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 8000000",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 cc",
+   "d db As8c2s",
+   "p2 cc",
+   "p5 cc",
+   "d db 9h",
+   "p2 cc",
+   "p5 cbr 4900000",
+   "p2 f"
+  ],
+  "pot": 26900000,
+  "error": null
+ },
+ {
+  "time": "0:42:48",
+  "variant": "NT",
+  "players": [
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "JOHNSON",
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "FOUTTY"
+  ],
+  "starting_stacks": [
+   110600000,
+   53300000,
+   72900000,
+   99500000,
+   142200000,
+   55300000,
+   30300000,
+   55400000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 Ad7s",
+   "d dh p2 9c4d",
+   "d dh p3 Qc6c",
+   "d dh p4 Jc7c",
+   "d dh p5 Tc8s",
+   "d dh p6 7d5c",
+   "d dh p7 JhTh",
+   "d dh p8 9s4h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 20000000",
+   "p8 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 30000000,
+  "error": null
+ },
+ {
+  "time": "0:45:12",
+  "variant": "NT",
+  "players": [
+   "HERRICK",
+   "BRITTON",
+   "JOHNSON",
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "FOUTTY",
+   "VU"
+  ],
+  "starting_stacks": [
+   45300000,
+   72900000,
+   99500000,
+   142200000,
+   55300000,
+   40300000,
+   55400000,
+   108600000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 8d4h",
+   "d dh p2 Jh4s",
+   "d dh p3 7d2s",
+   "d dh p4 6c3s",
+   "d dh p5 5s2d",
+   "d dh p6 Ah2h",
+   "d dh p7 Ks7s",
+   "d dh p8 8s6h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f"
+  ],
+  "pot": 10000000,
+  "error": null
+ },
+ {
+  "time": "0:47:24",
+  "variant": "NT",
+  "players": [
+   "BRITTON",
+   "JOHNSON",
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "FOUTTY",
+   "VU",
+   "HERRICK"
+  ],
+  "starting_stacks": [
+   74900000,
+   99500000,
+   142200000,
+   55300000,
+   40300000,
+   55400000,
+   108600000,
+   43300000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 9s6h",
+   "d dh p2 Ts7s",
+   "d dh p3 Qc4s",
+   "d dh p4 Kc7h",
+   "d dh p5 Qh9c",
+   "d dh p6 Qd5d",
+   "d dh p7 7c3h",
+   "d dh p8 JhJd",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 cbr 9500000",
+   "p1 f",
+   "p2 cbr 43300000",
+   "p8 cc",
+   "d db 3sQs8d",
+   "d db 8c",
+   "d db 2c"
+  ],
+  "pot": 92600000,
+  "error": null
+ },
+ {
+  "time": "0:50:48",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "FOUTTY",
+   "VU",
+   "HERRICK",
+   "BRITTON"
+  ],
+  "starting_stacks": [
+   52200000,
+   142200000,
+   55300000,
+   40300000,
+   55400000,
+   108600000,
+   92600000,
+   72900000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 Qh8d",
+   "d dh p2 Jh7s",
+   "d dh p3 JsTd",
+   "d dh p4 6s4d",
+   "d dh p5 3h2s",
+   "d dh p6 7c2h",
+   "d dh p7 Qc7d",
+   "d dh p8 Ts4s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 cc",
+   "p2 cc",
+   "d db Jc3c9c",
+   "p1 cbr 4400000",
+   "p2 cc",
+   "d db 9s",
+   "p1 cc",
+   "p2 cc",
+   "d db Qs",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 20800000,
+  "error": null
+ },
+ {
+  "time": "0:55:12",
+  "variant": "NT",
+  "players": [
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "FOUTTY",
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   129800000,
+   55300000,
+   40300000,
+   55400000,
+   108600000,
+   92600000,
+   72900000,
+   64600000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 6c4h",
+   "d dh p2 Kd8d",
+   "d dh p3 7h6d",
+   "d dh p4 8s8c",
+   "d dh p5 5d3d",
+   "d dh p6 Ad5h",
+   "d dh p7 9d8h",
+   "d dh p8 KcJh",
+   "p3 f",
+   "p4 cbr 9000000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 19000000,
+  "error": null
+ },
+ {
+  "time": "0:57:48",
+  "variant": "NT",
+  "players": [
+   "KIM",
+   "MORGAN",
+   "FOUTTY",
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "JOHNSON",
+   "WINTERS"
+  ],
+  "starting_stacks": [
+   47300000,
+   40300000,
+   65400000,
+   108600000,
+   92600000,
+   72900000,
+   64600000,
+   127800000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 4c2c",
+   "d dh p2 AsTs",
+   "d dh p3 5d4s",
+   "d dh p4 Ks8c",
+   "d dh p5 8s7h",
+   "d dh p6 9c6d",
+   "d dh p7 7s2d",
+   "d dh p8 AcTd",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 cc",
+   "p1 cc",
+   "p2 cbr 36300000",
+   "p8 cc",
+   "p1 f",
+   "d db Ah9d3s",
+   "d db Qs",
+   "d db 9h"
+  ],
+  "pot": 80600000,
+  "error": null
+ },
+ {
+  "time": "1:02:00",
+  "variant": "NT",
+  "players": [
+   "MORGAN",
+   "FOUTTY",
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "JOHNSON",
+   "WINTERS",
+   "KIM"
+  ],
+  "starting_stacks": [
+   40300000,
+   65400000,
+   108600000,
+   92600000,
+   72900000,
+   64600000,
+   131800000,
+   43300000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 QsQh",
+   "d dh p2 9c7h",
+   "d dh p3 KcQd",
+   "d dh p4 Ac6c",
+   "d dh p5 8h5s",
+   "d dh p6 KsTc",
+   "d dh p7 Ah6h",
+   "d dh p8 8s6s",
+   "p3 cbr 8000000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cc",
+   "p8 f",
+   "p1 cbr 40300000",
+   "p2 f",
+   "p3 f",
+   "p7 f"
+  ],
+  "pot": 64300000,
+  "error": null
+ },
+ {
+  "time": "1:07:48",
+  "variant": "NT",
+  "players": [
+   "FOUTTY",
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "JOHNSON",
+   "WINTERS",
+   "KIM",
+   "MORGAN"
+  ],
+  "starting_stacks": [
+   57400000,
+   100600000,
+   92600000,
+   72900000,
+   64600000,
+   123800000,
+   43300000,
+   64300000
+  ],
+  "antes": [
+   0,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 Js2c",
+   "d dh p2 8h7s",
+   "d dh p3 AsKc",
+   "d dh p4 Kd3h",
+   "d dh p5 Ad2h",
+   "d dh p6 6s5h",
+   "d dh p7 Th6c",
+   "d dh p8 Jd7d",
+   "p3 cbr 10000000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 22500000,
+  "error": null
+ },
+ {
+  "time": "1:09:36",
+  "variant": "NT",
+  "players": [
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "JOHNSON",
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "FOUTTY"
+  ],
+  "starting_stacks": [
+   90600000,
+   105100000,
+   72900000,
+   64600000,
+   123800000,
+   43300000,
+   64300000,
+   54900000
+  ],
+  "antes": [
+   0,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 7h7d",
+   "d dh p2 9s2d",
+   "d dh p3 7s5h",
+   "d dh p4 Qd2c",
+   "d dh p5 As9d",
+   "d dh p6 Ad4h",
+   "d dh p7 Tc8c",
+   "d dh p8 Qs2s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 43300000",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 55800000,
+  "error": null
+ },
+ {
+  "time": "1:13:42",
+  "variant": "NT",
+  "players": [
+   "HERRICK",
+   "BRITTON",
+   "JOHNSON",
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "FOUTTY",
+   "VU"
+  ],
+  "starting_stacks": [
+   95100000,
+   72900000,
+   64600000,
+   123800000,
+   55800000,
+   64300000,
+   54900000,
+   88100000
+  ],
+  "antes": [
+   0,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 Jd4c",
+   "d dh p2 5s3s",
+   "d dh p3 Tc9h",
+   "d dh p4 Ks2h",
+   "d dh p5 7h5c",
+   "d dh p6 9d3d",
+   "d dh p7 Ac6s",
+   "d dh p8 Kh3c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 cbr 11000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 23500000,
+  "error": null
+ },
+ {
+  "time": "1:16:36",
+  "variant": "NT",
+  "players": [
+   "BRITTON",
+   "JOHNSON",
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "FOUTTY",
+   "VU",
+   "HERRICK"
+  ],
+  "starting_stacks": [
+   62900000,
+   64600000,
+   123800000,
+   55800000,
+   64300000,
+   54900000,
+   100600000,
+   92600000
+  ],
+  "antes": [
+   0,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 Ts5c",
+   "d dh p2 Ac9d",
+   "d dh p3 9c5h",
+   "d dh p4 9s7d",
+   "d dh p5 7h7c",
+   "d dh p6 AsTh",
+   "d dh p7 7s4d",
+   "d dh p8 4c2h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 10000000",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 cc",
+   "d db Js2c5s",
+   "p2 cc",
+   "p5 cbr 5000000",
+   "p2 f"
+  ],
+  "pot": 32500000,
+  "error": null
+ },
+ {
+  "time": "1:20:36",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "FOUTTY",
+   "VU",
+   "HERRICK",
+   "BRITTON"
+  ],
+  "starting_stacks": [
+   49600000,
+   123800000,
+   55800000,
+   81800000,
+   54900000,
+   100600000,
+   92600000,
+   60400000
+  ],
+  "antes": [
+   0,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 Jc5s",
+   "d dh p2 7s4s",
+   "d dh p3 9c8h",
+   "d dh p4 3s2s",
+   "d dh p5 7h4c",
+   "d dh p6 Td2c",
+   "d dh p7 6d5c",
+   "d dh p8 9s4d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f"
+  ],
+  "pot": 12500000,
+  "error": null
+ },
+ {
+  "time": "1:22:18",
+  "variant": "NT",
+  "players": [
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "FOUTTY",
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   126300000,
+   55800000,
+   81800000,
+   54900000,
+   100600000,
+   92600000,
+   60400000,
+   47100000
+  ],
+  "antes": [
+   0,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 AdQs",
+   "d dh p2 Td9d",
+   "d dh p3 Ah5c",
+   "d dh p4 As4d",
+   "d dh p5 6d3c",
+   "d dh p6 4s3s",
+   "d dh p7 4h2s",
+   "d dh p8 8h7h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 cc",
+   "p2 cbr 50800000",
+   "p1 cc",
+   "d db 3d3h6c",
+   "d db Kd",
+   "d db Tc"
+  ],
+  "pot": 106600000,
+  "error": null
+ },
+ {
+  "time": "1:26:36",
+  "variant": "NT",
+  "players": [
+   "KIM",
+   "MORGAN",
+   "FOUTTY",
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "JOHNSON",
+   "WINTERS"
+  ],
+  "starting_stacks": [
+   106600000,
+   81800000,
+   54900000,
+   100600000,
+   92600000,
+   60400000,
+   47100000,
+   75500000
+  ],
+  "antes": [
+   0,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 3c2d",
+   "d dh p2 5d2h",
+   "d dh p3 KcJd",
+   "d dh p4 7s3d",
+   "d dh p5 Kd6d",
+   "d dh p6 Jh5h",
+   "d dh p7 Qs6s",
+   "d dh p8 9c5c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f"
+  ],
+  "pot": 12500000,
+  "error": null
+ },
+ {
+  "time": "1:30:48",
+  "variant": "NT",
+  "players": [
+   "MORGAN",
+   "FOUTTY",
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "JOHNSON",
+   "WINTERS",
+   "KIM"
+  ],
+  "starting_stacks": [
+   84300000,
+   54900000,
+   100600000,
+   92600000,
+   60400000,
+   47100000,
+   75500000,
+   104100000
+  ],
+  "antes": [
+   0,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 Qc9h",
+   "d dh p2 Jc6c",
+   "d dh p3 6s3s",
+   "d dh p4 8d2s",
+   "d dh p5 5d5c",
+   "d dh p6 AcQh",
+   "d dh p7 Kd8h",
+   "d dh p8 Kc8s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 55000000",
+   "p6 cc",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 f",
+   "d db Th3h2h",
+   "d db Td",
+   "d db 6d"
+  ],
+  "pot": 114600000,
+  "error": null
+ },
+ {
+  "time": "1:35:06",
+  "variant": "NT",
+  "players": [
+   "FOUTTY",
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "WINTERS",
+   "KIM",
+   "MORGAN"
+  ],
+  "starting_stacks": [
+   44900000,
+   100600000,
+   92600000,
+   120000000,
+   75500000,
+   104100000,
+   81800000
+  ],
+  "antes": [
+   0,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 6c4d",
+   "d dh p2 Jd7c",
+   "d dh p3 AdAc",
+   "d dh p4 5c3s",
+   "d dh p5 Jh5h",
+   "d dh p6 8s8c",
+   "d dh p7 Th2s",
+   "p3 cbr 11000000",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 24000000",
+   "p7 f",
+   "p1 f",
+   "p2 f",
+   "p3 cbr 92600000",
+   "p6 f"
+  ],
+  "pot": 129100000,
+  "error": null
+ },
+ {
+  "time": "1:43:18",
+  "variant": "NT",
+  "players": [
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "FOUTTY"
+  ],
+  "starting_stacks": [
+   90600000,
+   129100000,
+   120000000,
+   75500000,
+   80100000,
+   81800000,
+   42400000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 Ah6c",
+   "d dh p2 9h6h",
+   "d dh p3 7h5s",
+   "d dh p4 Ts7c",
+   "d dh p5 4h4c",
+   "d dh p6 Kd3s",
+   "d dh p7 JcTc",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 80100000",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 95100000,
+  "error": null
+ },
+ {
+  "time": "1:45:00",
+  "variant": "NT",
+  "players": [
+   "HERRICK",
+   "BRITTON",
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "FOUTTY",
+   "VU"
+  ],
+  "starting_stacks": [
+   117100000,
+   120000000,
+   75500000,
+   95100000,
+   81800000,
+   42400000,
+   87600000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 Ad7d",
+   "d dh p2 5d4h",
+   "d dh p3 Jd9d",
+   "d dh p4 Ts8d",
+   "d dh p5 Kd5c",
+   "d dh p6 Jc7s",
+   "d dh p7 8h6s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 18000000",
+   "p2 f"
+  ],
+  "pot": 30000000,
+  "error": null
+ },
+ {
+  "time": "1:47:12",
+  "variant": "NT",
+  "players": [
+   "BRITTON",
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "FOUTTY",
+   "VU",
+   "HERRICK"
+  ],
+  "starting_stacks": [
+   108000000,
+   75500000,
+   95100000,
+   81800000,
+   42400000,
+   87600000,
+   129100000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 AsQd",
+   "d dh p2 7s2s",
+   "d dh p3 Ts9s",
+   "d dh p4 Jh5d",
+   "d dh p5 Qc6d",
+   "d dh p6 Kc5s",
+   "d dh p7 Th7d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 69500000",
+   "p2 f"
+  ],
+  "pot": 81500000,
+  "error": null
+ },
+ {
+  "time": "1:49:18",
+  "variant": "NT",
+  "players": [
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "FOUTTY",
+   "VU",
+   "HERRICK",
+   "BRITTON"
+  ],
+  "starting_stacks": [
+   63500000,
+   95100000,
+   81800000,
+   42400000,
+   87600000,
+   129100000,
+   120000000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 KdTh",
+   "d dh p2 6d5s",
+   "d dh p3 7d3h",
+   "d dh p4 Ac3d",
+   "d dh p5 5h2s",
+   "d dh p7 7c6h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 63500000",
+   "p2 f"
+  ],
+  "pot": 75500000,
+  "error": null
+ },
+ {
+  "time": "1:50:42",
+  "variant": "NT",
+  "players": [
+   "KIM",
+   "MORGAN",
+   "FOUTTY",
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "WINTERS"
+  ],
+  "starting_stacks": [
+   83100000,
+   81800000,
+   42400000,
+   87600000,
+   129100000,
+   120000000,
+   75500000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 As2s",
+   "d dh p2 Td6s",
+   "d dh p3 7h6d",
+   "d dh p4 Ah4d",
+   "d dh p5 Kd4c",
+   "d dh p6 Qs3s",
+   "d dh p7 Ks2h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 75800000",
+   "p2 f"
+  ],
+  "pot": 87800000,
+  "error": null
+ },
+ {
+  "time": "1:53:24",
+  "variant": "NT",
+  "players": [
+   "MORGAN",
+   "FOUTTY",
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "WINTERS",
+   "KIM"
+  ],
+  "starting_stacks": [
+   69800000,
+   42400000,
+   87600000,
+   129100000,
+   120000000,
+   75500000,
+   95100000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 9d2s",
+   "d dh p2 6h5c",
+   "d dh p3 Js9c",
+   "d dh p4 6c4c",
+   "d dh p5 7h6d",
+   "d dh p6 2h2c",
+   "d dh p7 Td3h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f"
+  ],
+  "pot": 15000000,
+  "error": null
+ },
+ {
+  "time": "1:55:00",
+  "variant": "NT",
+  "players": [
+   "FOUTTY",
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "WINTERS",
+   "KIM",
+   "MORGAN"
+  ],
+  "starting_stacks": [
+   45400000,
+   87600000,
+   129100000,
+   120000000,
+   75500000,
+   95100000,
+   66800000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 4c2s",
+   "d dh p2 Th3s",
+   "d dh p3 As4d",
+   "d dh p4 QhTc",
+   "d dh p5 KdTs",
+   "d dh p6 5d4h",
+   "d dh p7 Jc4s",
+   "p3 f",
+   "p4 cbr 12000000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 27000000,
+  "error": null
+ },
+ {
+  "time": "1:56:30",
+  "variant": "NT",
+  "players": [
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "FOUTTY"
+  ],
+  "starting_stacks": [
+   75600000,
+   129100000,
+   135000000,
+   75500000,
+   95100000,
+   66800000,
+   42400000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 Js4s",
+   "d dh p2 JhTh",
+   "d dh p3 Ks4h",
+   "d dh p4 Jc7h",
+   "d dh p5 9s3d",
+   "d dh p6 Kd6s",
+   "d dh p7 Ad8s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 42400000",
+   "p1 f",
+   "p2 cc",
+   "d db TsTd8h",
+   "d db 6d",
+   "d db 2s"
+  ],
+  "pot": 93800000,
+  "error": null
+ },
+ {
+  "time": "2:00:12",
+  "variant": "NT",
+  "players": [
+   "HERRICK",
+   "BRITTON",
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "VU"
+  ],
+  "starting_stacks": [
+   174500000,
+   135000000,
+   75500000,
+   95100000,
+   66800000,
+   72600000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 Ks5h",
+   "d dh p2 7c5c",
+   "d dh p3 9h9d",
+   "d dh p4 8c3c",
+   "d dh p5 AdTd",
+   "d dh p6 As2d",
+   "p3 cbr 75500000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 90500000,
+  "error": null
+ },
+ {
+  "time": "2:01:30",
+  "variant": "NT",
+  "players": [
+   "BRITTON",
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "VU",
+   "HERRICK"
+  ],
+  "starting_stacks": [
+   123000000,
+   90500000,
+   95100000,
+   66800000,
+   72600000,
+   171500000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 9c4c",
+   "d dh p2 7s7h",
+   "d dh p3 AcKs",
+   "d dh p4 8d6h",
+   "d dh p5 3h3d",
+   "d dh p6 6d2d",
+   "p3 cbr 12200000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 cbr 84500000",
+   "p3 cc",
+   "d db Ts6c6s",
+   "d db 9d",
+   "d db Tc"
+  ],
+  "pot": 178000000,
+  "error": null
+ },
+ {
+  "time": "2:05:30",
+  "variant": "NT",
+  "players": [
+   "WINTERS",
+   "KIM",
+   "MORGAN",
+   "VU",
+   "HERRICK",
+   "BRITTON"
+  ],
+  "starting_stacks": [
+   178000000,
+   10600000,
+   66800000,
+   72600000,
+   171500000,
+   120000000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 Qc6d",
+   "d dh p2 8c6c",
+   "d dh p3 9s3h",
+   "d dh p4 Kh6h",
+   "d dh p5 2h2d",
+   "d dh p6 Jc8s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cc",
+   "p1 cc",
+   "d db Kc4s4d",
+   "p1 cc",
+   "p6 cc",
+   "d db Ac",
+   "p1 cc",
+   "p6 cc",
+   "d db Qh",
+   "p1 cc",
+   "p6 cc"
+  ],
+  "pot": 22600000,
+  "error": "ValueError('the pot is 19800000, but 22600000 is shown')"
+ },
+ {
+  "time": "2:08:56",
+  "variant": "NT",
+  "players": [
+   "MORGAN",
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "WINTERS"
+  ],
+  "starting_stacks": [
+   66800000,
+   72600000,
+   171500000,
+   114000000,
+   194600000
+  ],
+  "antes": [
+   6000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 Td3c",
+   "d dh p2 6h6c",
+   "d dh p3 Tc3d",
+   "d dh p4 JdTh",
+   "d dh p5 7d4s",
+   "p2 cbr 13500000",
+   "p3 f",
+   "p4 cc",
+   "p5 f",
+   "p1 f",
+   "d db 7s6d8s",
+   "p2 cbr 11500000",
+   "p4 cc",
+   "d db Ts",
+   "p2 cc",
+   "p4 cbr 25000000",
+   "p2 cbr 47600000",
+   "p4 f"
+  ],
+  "pot": 134600000,
+  "error": null
+ },
+ {
+  "time": "2:17:06",
+  "variant": "NT",
+  "players": [
+   "MORGAN",
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "WINTERS"
+  ],
+  "starting_stacks": [
+   54800000,
+   134600000,
+   171500000,
+   64000000,
+   194600000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 Ts7d",
+   "d dh p2 Jh2d",
+   "d dh p3 Qh8c",
+   "d dh p4 Jd2h",
+   "d dh p5 8s7h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cbr 14500000",
+   "p1 f"
+  ],
+  "pot": 26500000,
+  "error": null
+ },
+ {
+  "time": "2:19:22",
+  "variant": "NT",
+  "players": [
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "WINTERS",
+   "MORGAN"
+  ],
+  "starting_stacks": [
+   140600000,
+   171500000,
+   64000000,
+   194600000,
+   48800000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 Ad4s",
+   "d dh p2 Qc9s",
+   "d dh p3 KdKc",
+   "d dh p4 AhJc",
+   "d dh p5 AcJs",
+   "p3 cbr 12000000",
+   "p4 cc",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 3hTd7d",
+   "p2 cc",
+   "p3 cbr 18000000",
+   "p4 f",
+   "p2 f"
+  ],
+  "pot": 63000000,
+  "error": null
+ },
+ {
+  "time": "2:23:36",
+  "variant": "NT",
+  "players": [
+   "HERRICK",
+   "BRITTON",
+   "WINTERS",
+   "MORGAN",
+   "VU"
+  ],
+  "starting_stacks": [
+   153500000,
+   97000000,
+   182600000,
+   48800000,
+   137600000
+  ],
+  "antes": [
+   0,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   4000000,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 8000000,
+  "actions": [
+   "d dh p1 9h4d",
+   "d dh p2 6c2d",
+   "d dh p3 Qc4c",
+   "d dh p4 9s3s",
+   "d dh p5 Td7h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 16000000",
+   "p2 f"
+  ],
+  "pot": 32000000,
+  "error": null
+ },
+ {
+  "time": "2:25:06",
+  "variant": "NT",
+  "players": [
+   "BRITTON",
+   "WINTERS",
+   "MORGAN",
+   "VU",
+   "HERRICK"
+  ],
+  "starting_stacks": [
+   81000000,
+   182600000,
+   48800000,
+   137600000,
+   169500000
+  ],
+  "antes": [
+   0,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   4000000,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 8000000,
+  "actions": [
+   "d dh p1 JdTs",
+   "d dh p2 Td9d",
+   "d dh p3 4c3h",
+   "d dh p4 6h2d",
+   "d dh p5 Qh3d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 81000000",
+   "p2 f"
+  ],
+  "pot": 97000000,
+  "error": null
+ },
+ {
+  "time": "2:27:06",
+  "variant": "NT",
+  "players": [
+   "WINTERS",
+   "MORGAN",
+   "VU",
+   "HERRICK",
+   "BRITTON"
+  ],
+  "starting_stacks": [
+   166600000,
+   48800000,
+   137600000,
+   169500000,
+   97000000
+  ],
+  "antes": [
+   0,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   4000000,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 8000000,
+  "actions": [
+   "d dh p1 QdTs",
+   "d dh p2 9s2h",
+   "d dh p3 QhTc",
+   "d dh p4 Ad7d",
+   "d dh p5 AhJd",
+   "p3 f",
+   "p4 cbr 18000000",
+   "p5 cbr 97000000",
+   "p1 f",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 135000000,
+  "error": null
+ },
+ {
+  "time": "2:30:06",
+  "variant": "NT",
+  "players": [
+   "MORGAN",
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "WINTERS"
+  ],
+  "starting_stacks": [
+   32800000,
+   137600000,
+   151500000,
+   135000000,
+   162600000
+  ],
+  "antes": [
+   0,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   4000000,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 8000000,
+  "actions": [
+   "d dh p1 Ad2d",
+   "d dh p2 Ks7s",
+   "d dh p4 Td6s",
+   "d dh p5 Kc8d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 32800000",
+   "p2 cc",
+   "d db Kd4d2c",
+   "d db 2s",
+   "d db 7d"
+  ],
+  "pot": 73600000,
+  "error": null
+ },
+ {
+  "time": "2:33:36",
+  "variant": "NT",
+  "players": [
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "WINTERS",
+   "MORGAN"
+  ],
+  "starting_stacks": [
+   96800000,
+   151500000,
+   135000000,
+   162600000,
+   73600000
+  ],
+  "antes": [
+   0,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   4000000,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 8000000,
+  "actions": [
+   "d dh p1 Jc3c",
+   "d dh p2 Kc9h",
+   "d dh p3 5s4h",
+   "d dh p4 7s4d",
+   "d dh p5 JsJd",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 73600000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 93600000,
+  "error": null
+ },
+ {
+  "time": "2:36:00",
+  "variant": "NT",
+  "players": [
+   "HERRICK",
+   "BRITTON",
+   "WINTERS",
+   "MORGAN",
+   "VU"
+  ],
+  "starting_stacks": [
+   135500000,
+   135000000,
+   162600000,
+   93600000,
+   92800000
+  ],
+  "antes": [
+   0,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   4000000,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 8000000,
+  "actions": [
+   "d dh p1 8h2s",
+   "d dh p2 7d7c",
+   "d dh p3 Kc5h",
+   "d dh p4 Jc3s",
+   "d dh p5 Jh2d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 20000000,
+  "error": null
+ },
+ {
+  "time": "2:37:30",
+  "variant": "NT",
+  "players": [
+   "BRITTON",
+   "WINTERS",
+   "MORGAN",
+   "VU",
+   "HERRICK"
+  ],
+  "starting_stacks": [
+   139000000,
+   162600000,
+   93600000,
+   92800000,
+   131500000
+  ],
+  "antes": [
+   0,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   4000000,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 8000000,
+  "actions": [
+   "d dh p1 6h3h",
+   "d dh p2 Kh8s",
+   "d dh p3 Ks4s",
+   "d dh p4 7c6c",
+   "d dh p5 AsTs",
+   "p3 f",
+   "p4 cbr 17000000",
+   "p5 cc",
+   "p1 f",
+   "p2 cc",
+   "d db 8hQs5s",
+   "p2 cc",
+   "p4 cbr 13500000",
+   "p5 cbr 40000000",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 116500000,
+  "error": null
+ },
+ {
+  "time": "2:43:06",
+  "variant": "NT",
+  "players": [
+   "WINTERS",
+   "MORGAN",
+   "VU",
+   "HERRICK",
+   "BRITTON"
+  ],
+  "starting_stacks": [
+   137600000,
+   93600000,
+   62300000,
+   191000000,
+   135000000
+  ],
+  "antes": [
+   0,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   4000000,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 8000000,
+  "actions": [
+   "d dh p1 Ks8h",
+   "d dh p2 As4h",
+   "d dh p3 AhKc",
+   "d dh p4 KdQc",
+   "d dh p5 Qh2h",
+   "p3 cbr 62300000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 82300000,
+  "error": null
+ },
+ {
+  "time": "2:45:18",
+  "variant": "NT",
+  "players": [
+   "MORGAN",
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "WINTERS"
+  ],
+  "starting_stacks": [
+   77600000,
+   82300000,
+   191000000,
+   135000000,
+   133600000
+  ],
+  "antes": [
+   0,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   4000000,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 8000000,
+  "actions": [
+   "d dh p1 Ks9s",
+   "d dh p2 5h4d",
+   "d dh p3 Jh6d",
+   "d dh p4 Jc7s",
+   "d dh p5 Ts8c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 74300000",
+   "p2 f"
+  ],
+  "pot": 90300000,
+  "error": null
+ },
+ {
+  "time": "2:47:18",
+  "variant": "NT",
+  "players": [
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "WINTERS",
+   "MORGAN"
+  ],
+  "starting_stacks": [
+   66300000,
+   191000000,
+   135000000,
+   133600000,
+   93600000
+  ],
+  "antes": [
+   0,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   4000000,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 8000000,
+  "actions": [
+   "d dh p1 QdJc",
+   "d dh p2 6s4d",
+   "d dh p3 Kh2d",
+   "d dh p4 8s6h",
+   "d dh p5 Jd8c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db Qs3c6d",
+   "p1 cbr 15000000",
+   "p2 cc",
+   "d db Tc",
+   "p1 cbr 43300000",
+   "p2 f"
+  ],
+  "pot": 97300000,
+  "error": null
+ },
+ {
+  "time": "2:51:24",
+  "variant": "NT",
+  "players": [
+   "HERRICK",
+   "BRITTON",
+   "WINTERS",
+   "MORGAN",
+   "VU"
+  ],
+  "starting_stacks": [
+   160000000,
+   135000000,
+   133600000,
+   93600000,
+   97300000
+  ],
+  "antes": [
+   0,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   4000000,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 8000000,
+  "actions": [
+   "d dh p1 Qs8s",
+   "d dh p2 KhJd",
+   "d dh p3 Ts5h",
+   "d dh p4 9d7c",
+   "d dh p5 Ac3c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 19000000",
+   "p1 f",
+   "p2 cbr 97300000",
+   "p5 cc",
+   "d db 6h5dQc",
+   "d db Ad",
+   "d db 6d"
+  ],
+  "pot": 206600000,
+  "error": null
+ },
+ {
+  "time": "2:56:54",
+  "variant": "NT",
+  "players": [
+   "BRITTON",
+   "WINTERS",
+   "MORGAN",
+   "VU",
+   "HERRICK"
+  ],
+  "starting_stacks": [
+   29700000,
+   133600000,
+   93600000,
+   206600000,
+   156000000
+  ],
+  "antes": [
+   0,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   4000000,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 8000000,
+  "actions": [
+   "d dh p1 Js2s",
+   "d dh p2 Jh8d",
+   "d dh p3 9c8h",
+   "d dh p4 Qd5s",
+   "d dh p5 Tc2c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 29700000",
+   "p2 cc",
+   "d db Ah4sKh",
+   "d db 2d",
+   "d db 5d"
+  ],
+  "pot": 67400000,
+  "error": null
+ },
+ {
+  "time": "3:03:56",
+  "variant": "NT",
+  "players": [
+   "WINTERS",
+   "MORGAN",
+   "VU",
+   "HERRICK",
+   "BRITTON"
+  ],
+  "starting_stacks": [
+   97000000,
+   93500000,
+   208500000,
+   157000000,
+   65500000
+  ],
+  "antes": [
+   0,
+   10000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   10000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 Qs6d",
+   "d dh p2 Kh6c",
+   "d dh p5 Ac8s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 65500000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 90500000,
+  "error": null
+ },
+ {
+  "time": "3:04:36",
+  "variant": "NT",
+  "players": [
+   "MORGAN",
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "WINTERS"
+  ],
+  "starting_stacks": [
+   73500000,
+   208500000,
+   157000000,
+   90500000,
+   92000000
+  ],
+  "antes": [
+   0,
+   10000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   10000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 Ts7s",
+   "d dh p2 9c3s",
+   "d dh p3 Qc5d",
+   "d dh p4 8s8h",
+   "d dh p5 Kd2h",
+   "p3 f",
+   "p4 cbr 90500000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 115500000,
+  "error": null
+ },
+ {
+  "time": "3:05:54",
+  "variant": "NT",
+  "players": [
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "WINTERS",
+   "MORGAN"
+  ],
+  "starting_stacks": [
+   188500000,
+   157000000,
+   115500000,
+   92000000,
+   68500000
+  ],
+  "antes": [
+   0,
+   10000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   10000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 Kc9d",
+   "d dh p2 6d6c",
+   "d dh p3 Qs7s",
+   "d dh p4 Js6s",
+   "d dh p5 Ad4s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 68500000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 93500000,
+  "error": null
+ },
+ {
+  "time": "3:07:54",
+  "variant": "NT",
+  "players": [
+   "HERRICK",
+   "BRITTON",
+   "WINTERS",
+   "MORGAN",
+   "VU"
+  ],
+  "starting_stacks": [
+   137000000,
+   115500000,
+   92000000,
+   93500000,
+   183500000
+  ],
+  "antes": [
+   0,
+   10000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   10000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 AsQh",
+   "d dh p2 7c3d",
+   "d dh p3 9s3s",
+   "d dh p4 KdQs",
+   "d dh p5 8s8d",
+   "p3 f",
+   "p4 cbr 93500000",
+   "p5 cbr 137000000",
+   "p1 f",
+   "p2 f",
+   "d db 4dTd5c",
+   "d db 6s",
+   "d db 6h"
+  ],
+  "pot": 255500000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "3:11:12",
+  "variant": "NT",
+  "players": [
+   "BRITTON",
+   "WINTERS",
+   "VU",
+   "HERRICK"
+  ],
+  "starting_stacks": [
+   95500000,
+   92000000,
+   302000000,
+   132000000
+  ],
+  "antes": [
+   0,
+   10000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   10000000,
+   0,
+   0
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 4s3s",
+   "d dh p3 9s5d",
+   "d dh p4 6s5h",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 25000000,
+  "error": null
+ },
+ {
+  "time": "3:12:36",
+  "variant": "NT",
+  "players": [
+   "WINTERS",
+   "VU",
+   "HERRICK",
+   "BRITTON"
+  ],
+  "starting_stacks": [
+   97000000,
+   302000000,
+   132000000,
+   90500000
+  ],
+  "antes": [
+   0,
+   10000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   10000000,
+   0,
+   0
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 Ks4s",
+   "d dh p2 TdTc",
+   "d dh p3 6s5c",
+   "d dh p4 Qs4c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 97000000",
+   "p2 cc",
+   "d db KdAs9c",
+   "d db 8d",
+   "d db 8h"
+  ],
+  "pot": 204000000,
+  "error": null
+ },
+ {
+  "time": "3:15:00",
+  "variant": "NT",
+  "players": [
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "WINTERS"
+  ],
+  "starting_stacks": [
+   195000000,
+   132000000,
+   90500000,
+   204000000
+  ],
+  "antes": [
+   0,
+   10000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   10000000,
+   0,
+   0
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 8c2h",
+   "d dh p2 8d7c",
+   "d dh p3 8h7h",
+   "d dh p4 Td2s",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 25000000,
+  "error": null
+ },
+ {
+  "time": "3:17:12",
+  "variant": "NT",
+  "players": [
+   "HERRICK",
+   "BRITTON",
+   "WINTERS",
+   "VU"
+  ],
+  "starting_stacks": [
+   137000000,
+   90500000,
+   204000000,
+   190000000
+  ],
+  "antes": [
+   0,
+   10000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   10000000,
+   0,
+   0
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 Qh9d",
+   "d dh p2 Jc2c",
+   "d dh p3 Qd6s",
+   "d dh p4 Ac8d",
+   "p3 f",
+   "p4 cbr 137000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 162000000,
+  "error": null
+ },
+ {
+  "time": "3:18:36",
+  "variant": "NT",
+  "players": [
+   "BRITTON",
+   "WINTERS",
+   "VU",
+   "HERRICK"
+  ],
+  "starting_stacks": [
+   70500000,
+   204000000,
+   215000000,
+   132000000
+  ],
+  "antes": [
+   0,
+   10000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   10000000,
+   0,
+   0
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 Kd2d",
+   "d dh p2 Jh3d",
+   "d dh p3 Tc3c",
+   "d dh p4 As2s",
+   "p3 f",
+   "p4 cbr 20000000",
+   "p1 cbr 70500000",
+   "p2 f",
+   "p4 cc",
+   "d db 8cKcJs",
+   "d db 8d",
+   "d db Qd"
+  ],
+  "pot": 161000000,
+  "error": null
+ },
+ {
+  "time": "3:21:42",
+  "variant": "NT",
+  "players": [
+   "WINTERS",
+   "VU",
+   "HERRICK",
+   "BRITTON"
+  ],
+  "starting_stacks": [
+   184000000,
+   215000000,
+   61500000,
+   161000000
+  ],
+  "antes": [
+   0,
+   10000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   10000000,
+   0,
+   0
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 Qc5h",
+   "d dh p2 KcQs",
+   "d dh p3 Ah2d",
+   "d dh p4 Qh6h",
+   "p3 cbr 61500000",
+   "p4 f",
+   "p1 f",
+   "p2 cc",
+   "d db Ks9cAs",
+   "d db 9s",
+   "d db 2c"
+  ],
+  "pot": 138000000,
+  "error": null
+ },
+ {
+  "time": "3:24:06",
+  "variant": "NT",
+  "players": [
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "WINTERS"
+  ],
+  "starting_stacks": [
+   143500000,
+   138000000,
+   161000000,
+   179000000
+  ],
+  "antes": [
+   0,
+   10000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   10000000,
+   0,
+   0
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 AhKh",
+   "d dh p2 Tc4h",
+   "d dh p3 4d2s",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 128000000",
+   "p2 f"
+  ],
+  "pot": 148000000,
+  "error": null
+ },
+ {
+  "time": "3:26:00",
+  "variant": "NT",
+  "players": [
+   "HERRICK",
+   "BRITTON",
+   "WINTERS",
+   "VU"
+  ],
+  "starting_stacks": [
+   118000000,
+   161000000,
+   179000000,
+   163500000
+  ],
+  "antes": [
+   0,
+   10000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   10000000,
+   0,
+   0
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 8d7s",
+   "d dh p2 7d4s",
+   "d dh p3 9c2c",
+   "d dh p4 As2s",
+   "p3 f",
+   "p4 cbr 151000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 176000000,
+  "error": null
+ },
+ {
+  "time": "3:27:00",
+  "variant": "NT",
+  "players": [
+   "BRITTON",
+   "WINTERS",
+   "VU",
+   "HERRICK"
+  ],
+  "starting_stacks": [
+   141000000,
+   179000000,
+   188500000,
+   113000000
+  ],
+  "antes": [
+   0,
+   10000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   10000000,
+   0,
+   0
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 6h6c",
+   "d dh p2 Qh3d",
+   "d dh p3 8c3s",
+   "d dh p4 Jd9s",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 141000000",
+   "p2 f"
+  ],
+  "pot": 161000000,
+  "error": null
+ },
+ {
+  "time": "3:28:18",
+  "variant": "NT",
+  "players": [
+   "WINTERS",
+   "VU",
+   "HERRICK",
+   "BRITTON"
+  ],
+  "starting_stacks": [
+   159000000,
+   188500000,
+   113000000,
+   161000000
+  ],
+  "antes": [
+   0,
+   10000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   10000000,
+   0,
+   0
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 Tc8h",
+   "d dh p2 Ad8d",
+   "d dh p3 9c3h",
+   "d dh p4 8c7h",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cbr 159000000",
+   "p1 f"
+  ],
+  "pot": 179000000,
+  "error": null
+ },
+ {
+  "time": "3:30:00",
+  "variant": "NT",
+  "players": [
+   "VU",
+   "HERRICK",
+   "BRITTON",
+   "WINTERS"
+  ],
+  "starting_stacks": [
+   198500000,
+   113000000,
+   161000000,
+   149000000
+  ],
+  "antes": [
+   0,
+   10000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   10000000,
+   0,
+   0
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 Qh8h",
+   "d dh p2 Th9c",
+   "d dh p3 Tc5s",
+   "d dh p4 9s3h",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 103000000",
+   "p2 f"
+  ],
+  "pot": 123000000,
+  "error": null
+ },
+ {
+  "time": "3:31:18",
+  "variant": "NT",
+  "players": [
+   "HERRICK",
+   "BRITTON",
+   "WINTERS",
+   "VU"
+  ],
+  "starting_stacks": [
+   93000000,
+   161000000,
+   149000000,
+   218500000
+  ],
+  "antes": [
+   0,
+   10000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   10000000,
+   0,
+   0
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 5d2d",
+   "d dh p2 Td9h",
+   "d dh p3 Kh4c",
+   "d dh p4 6s5h",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 25000000,
+  "error": null
+ },
+ {
+  "time": "3:32:06",
+  "variant": "NT",
+  "players": [
+   "BRITTON",
+   "WINTERS",
+   "VU",
+   "HERRICK"
+  ],
+  "starting_stacks": [
+   166000000,
+   149000000,
+   218500000,
+   88000000
+  ],
+  "antes": [
+   0,
+   10000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   10000000,
+   0,
+   0
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 Qc5c",
+   "d dh p2 AcQh",
+   "d dh p3 Ad5s",
+   "d dh p4 AhJc",
+   "p3 cbr 166000000",
+   "p4 cc",
+   "p1 f",
+   "p2 cc",
+   "d db 8h7d2c",
+   "d db 4d",
+   "d db 4c"
+  ],
+  "pot": 381000000,
+  "error": null
+ },
+ {
+  "time": "3:36:00",
+  "variant": "NT",
+  "players": [
+   "WINTERS",
+   "VU",
+   "BRITTON"
+  ],
+  "starting_stacks": [
+   381000000,
+   79500000,
+   161000000
+  ],
+  "antes": [
+   0,
+   10000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   10000000,
+   0
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 As3d",
+   "d dh p2 Kd9s",
+   "d dh p3 Qs7s",
+   "p3 f",
+   "p1 cc",
+   "p2 cbr 69500000",
+   "p1 cc",
+   "d db 9h2d8h",
+   "d db 6d",
+   "d db 3h"
+  ],
+  "pot": 149000000,
+  "error": null
+ },
+ {
+  "time": "3:39:00",
+  "variant": "NT",
+  "players": [
+   "VU",
+   "BRITTON",
+   "WINTERS"
+  ],
+  "starting_stacks": [
+   149000000,
+   161000000,
+   311500000
+  ],
+  "antes": [
+   0,
+   10000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   10000000,
+   0
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 Qc8d",
+   "d dh p2 9d5c",
+   "d dh p3 AdQs",
+   "p3 cbr 151000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 176000000,
+  "error": null
+ },
+ {
+  "time": "3:40:12",
+  "variant": "NT",
+  "players": [
+   "BRITTON",
+   "WINTERS",
+   "VU"
+  ],
+  "starting_stacks": [
+   141000000,
+   336500000,
+   144000000
+  ],
+  "antes": [
+   0,
+   10000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   10000000,
+   0
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 7s5d",
+   "d dh p2 Jh8c",
+   "d dh p3 9d4s",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 25000000,
+  "error": null
+ },
+ {
+  "time": "3:40:54",
+  "variant": "NT",
+  "players": [
+   "WINTERS",
+   "VU",
+   "BRITTON"
+  ],
+  "starting_stacks": [
+   341500000,
+   144000000,
+   136000000
+  ],
+  "antes": [
+   0,
+   10000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   5000000,
+   10000000,
+   0
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 QcJd",
+   "d dh p2 Kc4d",
+   "d dh p3 8d5d",
+   "p3 cbr 20000000",
+   "p1 cc",
+   "p2 f",
+   "d db 9d7s2c",
+   "p1 cc",
+   "p3 cc",
+   "d db Qd",
+   "p1 cc",
+   "p3 cbr 35000000",
+   "p1 cc",
+   "d db Tc",
+   "p1 cc",
+   "p3 cc"
+  ],
+  "pot": 130000000,
+  "error": null
+ },
+ {
+  "time": "3:44:30",
+  "variant": "NT",
+  "players": [
+   "VU",
+   "BRITTON",
+   "WINTERS"
+  ],
+  "starting_stacks": [
+   124000000,
+   81000000,
+   416500000
+  ],
+  "antes": [
+   0,
+   12000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000000,
+   12000000,
+   0
+  ],
+  "min_bet": 12000000,
+  "actions": [
+   "d dh p1 Tc4d",
+   "d dh p2 8d6d",
+   "d dh p3 AcJc",
+   "p3 cbr 124000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 154000000,
+  "error": null
+ },
+ {
+  "time": "3:46:06",
+  "variant": "NT",
+  "players": [
+   "BRITTON",
+   "WINTERS",
+   "VU"
+  ],
+  "starting_stacks": [
+   57000000,
+   446500000,
+   118000000
+  ],
+  "antes": [
+   0,
+   12000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000000,
+   12000000,
+   0
+  ],
+  "min_bet": 12000000,
+  "actions": [
+   "d dh p1 QhQd",
+   "d dh p2 Jc8h",
+   "d dh p3 Kc7d",
+   "p3 f",
+   "p1 cbr 57000000",
+   "p2 cc",
+   "d db 7cQs4c",
+   "d db 9d",
+   "d db Jh"
+  ],
+  "pot": 126000000,
+  "error": null
+ },
+ {
+  "time": "3:48:48",
+  "variant": "NT",
+  "players": [
+   "WINTERS",
+   "VU",
+   "BRITTON"
+  ],
+  "starting_stacks": [
+   377500000,
+   118000000,
+   126000000
+  ],
+  "antes": [
+   0,
+   12000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000000,
+   12000000,
+   0
+  ],
+  "min_bet": 12000000,
+  "actions": [
+   "d dh p1 Ad8d",
+   "d dh p2 5h5d",
+   "d dh p3 Kh7c",
+   "p3 cbr 24000000",
+   "p1 cc",
+   "p2 cbr 106000000",
+   "p3 f",
+   "p1 cc",
+   "d db 9sJc8s",
+   "d db Kc",
+   "d db Js"
+  ],
+  "pot": 248000000,
+  "error": null
+ },
+ {
+  "time": "3:53:30",
+  "variant": "NT",
+  "players": [
+   "BRITTON",
+   "WINTERS"
+  ],
+  "starting_stacks": [
+   102000000,
+   517500000
+  ],
+  "antes": [
+   0,
+   12000000
+  ],
+  "blinds_or_straddles": [
+   6000000,
+   12000000
+  ],
+  "min_bet": 12000000,
+  "actions": [
+   "d dh p1 JdTd",
+   "d dh p2 Kh9h",
+   "p2 cbr 34000000",
+   "p1 cc",
+   "d db Th9cQc",
+   "p1 cc",
+   "p2 cc",
+   "d db Js",
+   "p1 cc",
+   "p2 cbr 56000000",
+   "p1 cc",
+   "d db 8c"
+  ],
+  "pot": 192000000,
+  "error": null
+ }
+]

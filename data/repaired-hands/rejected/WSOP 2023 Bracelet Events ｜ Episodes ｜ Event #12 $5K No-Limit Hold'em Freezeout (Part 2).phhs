@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [20550000, 16300000]
+actions = ['d dh p1 3s2s', 'd dh p2 KhQd', 'p2 cbr 600000', 'p1 cbr 2150000', 'p2 cc', 'd db Kc8s5c', 'p1 cbr 1700000', 'p2 cc', 'd db Qh', 'p1 cbr 3300000', 'p2 cbr 12450000', 'p1 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #12 $5K No-Limit Hold'em Freezeout (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['RAMOS', 'EYER']
+finishing_stacks = [13100000, 23750000]
+_time = '0:34:22'
+_note = '''Eyer's turn all-in, shown rounded as RAISE ALL-IN 12.5M (0:37:40), is his exact remaining stack of 12.45M (16.3M - 2.15M - 1.7M); the shown pot of 23,750,000 (0:37:40) and the next TABLE line (0:37:54: Eyer 23,750,000, Ramos 13,100,000) confirm it.'''

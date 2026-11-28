@@ -1,0 +1,287 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [4050000, 6500000, 3925000, 25550000, 9400000]
+actions = ['d dh p1 8h6h', 'd dh p2 KhQd', 'd dh p3 ????', 'd dh p4 Kc8d', 'd dh p5 7s5d', 'p3 f', 'p4 cbr 500000', 'p5 f', 'p1 f', 'p2 cc', 'd db 9h6dJh', 'p2 cc', 'p4 cbr 350000', 'p2 cbr 5750000', 'p4 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #82 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 1
+players = ['DAVIES', 'HEATH', 'KINCAID', 'MATEOS', 'TILSTON']
+finishing_stacks = [3925000, 7475000, 3925000, 24700000, 9400000]
+_time = '0:02:16'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [7475000, 3925000, 24700000, 9400000, 3925000]
+actions = ['d dh p1 Jc4c', 'd dh p2 Ks3h', 'd dh p3 Qs5s', 'd dh p4 Tc6s', 'd dh p5 KdQh', 'p3 cbr 500000', 'p4 f', 'p5 cbr 3925000', 'p1 f', 'p2 f', 'p3 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #82 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 2
+players = ['HEATH', 'KINCAID', 'MATEOS', 'TILSTON', 'DAVIES']
+finishing_stacks = [7350000, 3425000, 24200000, 9400000, 5050000]
+_time = '0:03:54'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [3425000, 24200000, 9400000, 5050000, 7350000]
+actions = ['d dh p1 As3c', 'd dh p2 Jh4h', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db 7sAh4c', 'p1 cc', 'p2 cbr 250000', 'p1 cbr 3175000', 'p2 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #82 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 3
+players = ['KINCAID', 'MATEOS', 'TILSTON', 'DAVIES', 'HEATH']
+finishing_stacks = [4175000, 23450000, 9400000, 5050000, 7350000]
+_time = '0:05:30'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [23450000, 9400000, 5050000, 7350000, 4175000]
+actions = ['d dh p1 AsTd', 'd dh p2 Ah4s', 'd dh p3 9d8d', 'd dh p4 KsQd', 'd dh p5 Qc8s', 'p3 f', 'p4 cbr 625000', 'p5 f', 'p1 cbr 7350000', 'p2 f', 'p4 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #82 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 4
+players = ['MATEOS', 'TILSTON', 'DAVIES', 'HEATH', 'KINCAID']
+finishing_stacks = [24575000, 8900000, 5050000, 6725000, 4175000]
+_time = '0:06:54'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [6975000, 5275000, 24575000, 8300000, 4300000]
+actions = ['d dh p1 8h6c', 'd dh p2 8c4h', 'd dh p3 7h5h', 'd dh p4 Tc5c', 'd dh p5 Th8d', 'p3 cbr 500000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #82 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 5
+players = ['HEATH', 'KINCAID', 'MATEOS', 'TILSTON', 'DAVIES']
+finishing_stacks = [6850000, 4775000, 25200000, 8300000, 4300000]
+_time = '0:09:20'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [4775000, 25200000, 8300000, 4300000, 6850000]
+actions = ['d dh p1 AcJc', 'd dh p2 Tc6c', 'd dh p3 AsQc', 'd dh p4 Ks2d', 'd dh p5 8s5c', 'p3 cbr 600000', 'p4 f', 'p5 f', 'p1 cbr 4775000', 'p2 f', 'p3 cc', 'p1 sm AcJc', 'p3 sm AsQc', 'd db 7h3d3s', 'd db Ah', 'd db Jh']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #82 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 6
+players = ['KINCAID', 'MATEOS', 'TILSTON', 'DAVIES', 'HEATH']
+finishing_stacks = [10050000, 24700000, 3525000, 4300000, 6850000]
+_time = '0:10:00'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [24700000, 3525000, 4300000, 6850000, 10050000]
+actions = ['d dh p1 QsTd', 'd dh p2 Qc4d', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 5d3c', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 3275000', 'p2 cc', 'p1 sm QsTd', 'p2 sm Qc4d', 'd db QdKsKd', 'd db 3s', 'd db Ad']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #82 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 7
+players = ['MATEOS', 'TILSTON', 'DAVIES', 'HEATH', 'KINCAID']
+finishing_stacks = [24825000, 3400000, 4300000, 6850000, 10050000]
+_time = '0:12:36'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [9550000, 26625000, 3275000, 3675000, 6300000]
+actions = ['d dh p1 TdTc', 'd dh p2 AcJc', 'd dh p3 ????', 'd dh p4 AdKc', 'd dh p5 Qc8d', 'p3 f', 'p4 cbr 550000', 'p5 f', 'p1 cbr 2000000', 'p2 f', 'p4 cbr 3675000', 'p1 cc', 'p4 sm AdKc', 'p1 sm TdTc', 'd db 7cKs2h', 'd db 3c', 'd db 2d']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #82 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 8
+players = ['KINCAID', 'MATEOS', 'TILSTON', 'DAVIES', 'HEATH']
+finishing_stacks = [5875000, 26125000, 3275000, 7850000, 6300000]
+_time = '0:16:04'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [26125000, 3275000, 7850000, 6300000, 5875000]
+actions = ['d dh p1 9s5d', 'd dh p2 7d6s', 'd dh p3 ????', 'd dh p4 Qh5c', 'd dh p5 Ts7h', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db Ad4hQs', 'p1 cbr 250000', 'p2 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #82 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 9
+players = ['MATEOS', 'TILSTON', 'DAVIES', 'HEATH', 'KINCAID']
+finishing_stacks = [26625000, 2775000, 7850000, 6300000, 5875000]
+_time = '0:18:42'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [2775000, 7850000, 6300000, 5875000, 26625000]
+actions = ['d dh p1 As3s', 'd dh p2 Qd3c', 'd dh p3 6s6h', 'd dh p4 AdTs', 'd dh p5 Jh6c', 'p3 f', 'p4 cbr 550000', 'p5 f', 'p1 cbr 2775000', 'p2 f', 'p4 cc', 'p1 sm As3s', 'p4 sm AdTs', 'd db QhAhJd', 'd db 9s', 'd db 8s']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #82 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 10
+players = ['TILSTON', 'DAVIES', 'HEATH', 'KINCAID', 'MATEOS']
+finishing_stacks = [0, 7350000, 6300000, 9150000, 26625000]
+_time = '0:20:12'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [7350000, 6300000, 9150000, 26625000]
+actions = ['d dh p1 3s3h', 'd dh p2 QhJd', 'd dh p3 9h9c', 'd dh p4 Js9s', 'p3 cbr 550000', 'p4 cc', 'p1 f', 'p2 cc', 'd db Td4d6d', 'p2 cc', 'p3 cbr 550000', 'p4 f', 'p2 cc', 'd db 6s', 'p2 cc', 'p3 cc', 'd db 2h', 'p2 cbr 625000', 'p3 cc', 'p2 sm QhJd', 'p3 sm 9h9c']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #82 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 11
+players = ['DAVIES', 'HEATH', 'KINCAID', 'MATEOS']
+finishing_stacks = [7225000, 4325000, 11800000, 26075000]
+_time = '0:22:44'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0]
+min_bet = 300000
+starting_stacks = [11200000, 26825000, 7225000, 4175000]
+actions = ['d dh p1 AsTs', 'd dh p2 Th5s', 'd dh p3 Kc9h', 'd dh p4 4h4c', 'p3 f', 'p4 cbr 4175000', 'p1 cc', 'p2 f', 'p4 sm 4h4c', 'p1 sm AsTs', 'd db 9cQs7s', 'd db 6c', 'd db 7c']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #82 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 12
+players = ['KINCAID', 'MATEOS', 'DAVIES', 'HEATH']
+finishing_stacks = [7025000, 26225000, 7225000, 8950000]
+_time = '0:27:36'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0]
+min_bet = 300000
+starting_stacks = [6625000, 8950000, 7025000, 26825000]
+actions = ['d dh p1 ????', 'd dh p2 Ac7c', 'd dh p3 ????', 'd dh p4 Tc9h', 'p3 f', 'p4 cbr 600000', 'p1 f', 'p2 cc', 'd db 6d2h9c', 'p2 cc', 'p4 cbr 425000', 'p2 cc', 'd db 7s', 'p2 cc', 'p4 cbr 1550000', 'p2 cc', 'd db Js', 'p2 cc', 'p4 cc', 'p2 sm Ac7c', 'p4 sm Tc9h']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #82 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 13
+players = ['DAVIES', 'HEATH', 'KINCAID', 'MATEOS']
+finishing_stacks = [6475000, 6075000, 7025000, 29850000]
+_time = '0:30:36'
+
+[14]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0]
+min_bet = 300000
+starting_stacks = [6425000, 29850000, 6475000, 6675000]
+actions = ['d dh p1 6s6d', 'd dh p2 9c7d', 'd dh p3 Ad7s', 'd dh p4 8s2h', 'p3 cbr 675000', 'p4 f', 'p1 cc', 'p2 cc', 'd db 5hTh2d', 'p1 cc', 'p2 cc', 'p3 cc', 'd db Js', 'p1 cc', 'p2 cc', 'p3 cc', 'd db Jd', 'p1 cbr 675000', 'p2 f', 'p3 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #82 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 14
+players = ['KINCAID', 'MATEOS', 'DAVIES', 'HEATH']
+finishing_stacks = [8075000, 28875000, 5800000, 6675000]
+_time = '0:33:26'
+
+[15]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0]
+min_bet = 300000
+starting_stacks = [30375000, 5050000, 5775000, 8225000]
+actions = ['d dh p1 9s4d', 'd dh p2 Kc5c', 'd dh p3 ????', 'd dh p4 ????', 'p3 f', 'p4 f', 'p1 cc', 'p2 cc', 'd db AsJh2c', 'p1 cbr 300000', 'p2 cc', 'd db 9h', 'p1 cc', 'p2 cc', 'd db 5s', 'p1 cbr 1500000', 'p2 cc', 'p1 sm 9s4d', 'p2 sm']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #82 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 15
+players = ['MATEOS', 'DAVIES', 'HEATH', 'KINCAID']
+finishing_stacks = [32775000, 2650000, 5775000, 8225000]
+_time = '0:37:42'
+
+[16]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0]
+min_bet = 300000
+starting_stacks = [2650000, 5775000, 8225000, 32775000]
+actions = ['d dh p1 Ac7c', 'd dh p2 JsJd', 'd dh p3 8c3d', 'd dh p4 Qc4h', 'p3 f', 'p4 f', 'p1 cbr 2650000', 'p2 cc', 'p1 sm Ac7c', 'p2 sm JsJd', 'd db 2d4dTc', 'd db 8s', 'd db 5d']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #82 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 16
+players = ['DAVIES', 'HEATH', 'KINCAID', 'MATEOS']
+finishing_stacks = [0, 8425000, 8225000, 32775000]
+_time = '0:41:00'

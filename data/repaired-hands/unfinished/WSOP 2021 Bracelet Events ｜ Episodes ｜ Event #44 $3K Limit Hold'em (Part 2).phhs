@@ -1,0 +1,18 @@
+[1]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0]
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [3830000, 2240000, 440000]
+actions = ['d dh p1 AcKc', 'd dh p2 Tc7c', 'd dh p3 KsKh', 'p3 cbr 160000', 'p1 cbr 240000', 'p2 f', 'p3 cbr 320000', 'p1 cbr 400000', 'p3 cc', 'd db AhQcJc', 'p1 cc', 'p3 cbr 40000', 'p1 cc', 'p3 sm KsKh', 'p1 sm AcKc', 'd db 3d', 'd db 9s']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #44 $3K Limit Hold'em (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['ICHINOSE', 'HANSEN', 'ERICKSON']
+finishing_stacks = [4350000, 2160000, 0]
+_time = '0:19:00'
+_note = 'Added the river 9s, which is only on the overhead table shot at 0:21:33-0:21:34 (the graphics stop at the turn, 0:21:30); Erickson is then shown eliminated in 3rd at 0:21:42. The rest checks out against the frames (0:19:10-0:20:52).'

@@ -1,0 +1,35 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [9500000, 16100000, 575000, 3075000]
+actions = ['d dh p1 9d3s', 'd dh p2 Tc8d', 'd dh p3 Ah5c', 'd dh p4 QcTd', 'p3 cbr 500000', 'p4 f', 'p1 f', 'p2 cbr 750000', 'p3 cc', 'p2 sm Tc8d', 'p3 sm Ah5c', 'd db KdAd4s', 'd db Qh', 'd db 5h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #1 $5K Champions Reunion'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['CONNIFF', 'TASYUREK', 'YIN', 'PASTORE']
+finishing_stacks = [9375000, 15275000, 1525000, 3075000]
+_time = '3:06:30'
+_note = '''Tasyurek's 3-bet is shown as 3-BET TO 575K (3:07:36), Yin's all-in total, since Yin had only 75K left after raising to 500K; written as the minimum legal re-raise to 750K (the uncalled part is returned). Added the river 5h from the full-screen board at 3:08:42 and the box at 3:08:44, where Yin wins +950K.'''
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [8475000, 18225000, 2550000]
+actions = ['d dh p1 5h3h', 'd dh p2 Ah9c', 'd dh p3 Ac2h', 'p3 cbr 1500000', 'p1 f', 'p2 cbr 2750000', 'p3 cc', 'p2 sm Ah9c', 'p3 sm Ac2h', 'd db JsJc6c', 'd db 8s', 'd db 7c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #1 $5K Champions Reunion'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['CONNIFF', 'TASYUREK', 'YIN']
+finishing_stacks = [8350000, 20900000, 0]
+_time = '3:14:30'
+_note = '''Tasyurek's 3-bet is shown as 3-BET TO 2.55M (3:16:38), Yin's all-in total, since Yin had only 1.05M left after raising to 1.5M; written as the minimum legal re-raise to 2.75M (the uncalled part is returned). Yin ALL IN 2.55M, pot 5,475,000 (3:16:42); Tasyurek wins +2.675M to 20.9M on Js Jc 6c 8s 7c (3:17:54), matching the 3:19:48 header.'''

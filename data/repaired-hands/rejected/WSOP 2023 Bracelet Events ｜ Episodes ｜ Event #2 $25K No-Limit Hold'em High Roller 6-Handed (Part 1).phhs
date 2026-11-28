@@ -1,0 +1,35 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [16890000, 6805000, 2410000, 300000, 4655000]
+actions = ['d dh p1 As5h', 'd dh p2 8c4h', 'd dh p3 Jc8h', 'd dh p4 KhQd', 'd dh p5 AhTc', 'p3 f', 'p4 cc', 'p5 cbr 600000', 'p1 f', 'p2 f', 'p4 cc', 'p5 sm AhTc', 'p4 sm KhQd', 'd db Ac7s4s', 'd db Td', 'd db Jd']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #2 $25K No-Limit Hold'em High Roller 6-Handed (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['VUILLEUMIER', 'KORNUTH', 'LIN', 'WINTER', 'HALLAY']
+finishing_stacks = [16790000, 6405000, 2410000, 1100000, 4355000]
+_time = '0:36:42'
+_note = '''Hallay's raise was to 600K (RAISE TO 600K, stack 4.06M, pot 1,300,000 at 0:38:38-0:38:40); after the folds the graphic switched to the effective RAISE TO 300K against Winter's 300K stack (0:38:44), which is below the minimum raise. Winter's CALL ALL-IN 100K (0:38:48) leaves the shown pot of 1,100,000, which Winter wins with a straight (+800K at 0:39:52), and Hallay gets the uncalled 300K back (4.36M).'''
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [6405000, 2410000, 1100000, 4355000, 16790000]
+actions = ['d dh p1 Ac3c', 'd dh p2 8d6s', 'd dh p3 JsJc', 'd dh p4 4s2h', 'd dh p5 QsJd', 'p3 cbr 700000', 'p4 f', 'p5 f', 'p1 cbr 2210000', 'p2 f', 'p3 cc', 'p1 sm Ac3c', 'p3 sm JsJc', 'd db 8hJhTh', 'd db Kc', 'd db 6h']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #2 $25K No-Limit Hold'em High Roller 6-Handed (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['KORNUTH', 'LIN', 'WINTER', 'HALLAY', 'VUILLEUMIER']
+finishing_stacks = [5305000, 2010000, 2600000, 4355000, 16790000]
+_time = '0:40:00'
+_note = '''Kornuth's 3-bet was to 2.21M (3-BET TO 2.21M, stack 4.2M, pot 3,310,000 at 0:41:48); once Lin folded the graphic switched to the effective 3-BET TO 1.1M against Winter's 1.1M stack (0:41:50), which is below the minimum raise. Winter's CALL ALL-IN 400K (0:41:54) leaves the shown pot of 2,600,000, which Winter wins (+1.5M, 0:43:12); the finishing stacks match the TABLE at 0:43:18.'''

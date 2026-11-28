@@ -1,0 +1,179 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [12200000, 11575000, 6600000, 7550000, 11050000, 9900000]
+actions = ['d dh p1 QdJc', 'd dh p2 3s3d', 'd dh p3 ????', 'd dh p4 6d5d', 'd dh p5 AhTd', 'd dh p6 Jd2h', 'p3 f', 'p4 cbr 850000', 'p5 cbr 1950000', 'p6 f', 'p1 f', 'p2 f', 'p4 cc', 'd db 9h8d9s', 'p4 cc', 'p5 cbr 1150000', 'p4 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #37： $2K No-Limit Hold'em (Part 2)`'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 1
+players = ['CAMARA', 'TRUONG', 'JOSEPH', 'SEIF', 'SPIRINS', 'LI']
+finishing_stacks = [12000000, 10775000, 6600000, 5600000, 14000000, 9900000]
+_time = '0:01:36'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [13400000, 10575000, 6600000, 4600000, 14000000, 9700000]
+actions = ['d dh p1 Qd3c', 'd dh p2 Js5c', 'd dh p3 QsQh', 'd dh p4 Tc9c', 'd dh p5 8s8d', 'd dh p6 9d8h', 'p3 cbr 800000', 'p4 cc', 'p5 f', 'p6 f', 'p1 f', 'p2 f', 'd db 8c9h3d', 'p3 cc', 'p4 cbr 900000', 'p3 cbr 3800000', 'p4 cc', 'p3 sm QsQh', 'p4 sm Tc9c', 'd db 3h', 'd db Ks']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #37： $2K No-Limit Hold'em (Part 2)`'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 2
+players = ['CAMARA', 'TRUONG', 'JOSEPH', 'SEIF', 'SPIRINS', 'LI']
+finishing_stacks = [13200000, 9775000, 12200000, 0, 14000000, 9700000]
+_time = '0:05:12'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [9775000, 12200000, 14000000, 9700000, 13200000]
+actions = ['d dh p1 KhJh', 'd dh p2 Qh7d', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 Ac6h', 'p3 f', 'p4 f', 'p5 cbr 850000', 'p1 cc', 'p2 f', 'd db 4d7sAs', 'p1 cc', 'p5 cc', 'd db Th', 'p1 cc', 'p5 cbr 525000', 'p1 cc', 'd db 9h', 'p1 cc', 'p5 cc', 'p1 sm KhJh', 'p5 sm Ac6h']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #37： $2K No-Limit Hold'em (Part 2)`'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 3
+players = ['TRUONG', 'JOSEPH', 'SPIRINS', 'LI', 'CAMARA']
+finishing_stacks = [8400000, 11400000, 14000000, 9700000, 15375000]
+_time = '0:10:48'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [14575000, 10400000, 14800000, 19100000]
+actions = ['d dh p1 KsTs', 'd dh p2 4s2s', 'd dh p3 ????', 'd dh p4 AsTd', 'p3 f', 'p4 cbr 900000', 'p1 cbr 2300000', 'p2 f', 'p4 cc', 'd db 7d6cJc', 'p1 cbr 1850000', 'p4 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #37： $2K No-Limit Hold'em (Part 2)`'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 4
+players = ['CAMARA', 'JOSEPH', 'SPIRINS', 'LI']
+finishing_stacks = [17675000, 9600000, 14800000, 16800000]
+_time = '0:16:30'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [15200000, 16800000, 17675000, 9200000]
+actions = ['d dh p1 5d3c', 'd dh p2 Qs8s', 'd dh p3 Jd7c', 'd dh p4 QhQd', 'p3 f', 'p4 cbr 800000', 'p1 f', 'p2 cc', 'd db 9sJs2d', 'p2 cc', 'p4 cbr 1400000', 'p2 cbr 5500000', 'p4 cbr 8400000', 'p2 cc', 'p4 sm QhQd', 'p2 sm Qs8s', 'd db 4c', 'd db 6s']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #37： $2K No-Limit Hold'em (Part 2)`'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 5
+players = ['SPIRINS', 'LI', 'CAMARA', 'JOSEPH']
+finishing_stacks = [15000000, 26200000, 17675000, 0]
+_time = '0:19:00'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [16875000, 15000000, 27000000]
+actions = ['d dh p1 KdTs', 'd dh p2 Qs4h', 'd dh p3 Ac4c', 'p3 cbr 900000', 'p1 f', 'p2 cc', 'd db Tc4d2s', 'p2 cc', 'p3 cbr 600000', 'p2 cbr 1900000', 'p3 cc', 'd db 2h', 'p2 cbr 1900000', 'p3 cc', 'd db 8c', 'p2 cc', 'p3 cc', 'p2 sm Qs4h', 'p3 sm Ac4c']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #37： $2K No-Limit Hold'em (Part 2)`'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 6
+players = ['CAMARA', 'SPIRINS', 'LI']
+finishing_stacks = [16675000, 9900000, 32300000]
+_time = '0:23:18'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [18450000, 9700000, 30725000]
+actions = ['d dh p1 AsJh', 'd dh p2 AhTs', 'd dh p3 8s2s', 'p3 f', 'p1 cbr 900000', 'p2 cbr 9300000', 'p1 cc', 'p2 sm AhTs', 'p1 sm AsJh', 'd db 2c5s8c', 'd db 9h', 'd db 6h']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #37： $2K No-Limit Hold'em (Part 2)`'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 7
+players = ['CAMARA', 'SPIRINS', 'LI']
+finishing_stacks = [28150000, 0, 30725000]
+_time = '0:26:54'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [30725000, 28150000]
+actions = ['d dh p1 8s2d', 'd dh p2 Kh9s', 'p2 cc', 'p1 cc', 'd db 7cTc3s', 'p1 cc', 'p2 cc', 'd db 6h', 'p1 cc', 'p2 cbr 450000', 'p1 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #37： $2K No-Limit Hold'em (Part 2)`'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 8
+players = ['LI', 'CAMARA']
+finishing_stacks = [29925000, 28950000]
+_time = '0:31:36'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [28350000, 30525000]
+actions = ['d dh p1 KsJh', 'd dh p2 Qd3c', 'p2 cbr 1100000', 'p1 cc', 'd db 5d5h5s', 'p1 cc', 'p2 cbr 900000', 'p1 cc', 'd db 7s', 'p1 cc', 'p2 cc', 'd db Td', 'p1 cc', 'p2 cc', 'p1 sm KsJh', 'p2 sm']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #37： $2K No-Limit Hold'em (Part 2)`'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 9
+players = ['CAMARA', 'LI']
+finishing_stacks = [30350000, 28525000]
+_time = '0:33:42'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [29675000, 29200000]
+actions = ['d dh p1 JhJd', 'd dh p2 8s8d', 'p2 cbr 1100000', 'p1 cbr 4400000', 'p2 cbr 29175000', 'p1 cc', 'p2 sm 8s8d', 'p1 sm JhJd', 'd db Js3s4s', 'd db 3d', 'd db 5c']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #37： $2K No-Limit Hold'em (Part 2)`'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 10
+players = ['LI', 'CAMARA']
+finishing_stacks = [58850000, 25000]
+_time = '0:36:42'

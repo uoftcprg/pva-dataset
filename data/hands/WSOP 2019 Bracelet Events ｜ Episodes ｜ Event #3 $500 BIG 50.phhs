@@ -1,0 +1,233 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [4000000, 8000000, 0, 0, 0, 0, 0]
+min_bet = 8000000
+starting_stacks = [173000000, 201000000, 234000000, 135000000, 442000000, 122000000, 111000000]
+actions = ['d dh p1 JcTd', 'd dh p2 Qs5c', 'd dh p3 KsKd', 'd dh p4 Kh4d', 'd dh p5 AdQh', 'd dh p6 Ac8s', 'd dh p7 ThTc', 'p3 cbr 17000000', 'p4 f', 'p5 cbr 46000000', 'p6 f', 'p7 cbr 111000000', 'p1 f', 'p2 f', 'p3 cbr 234000000', 'p5 f', 'p3 sm KsKd', 'p7 sm ThTc', 'd db 6dJs4h', 'd db Qc', 'd db 2s']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #3 $500 BIG 50'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 1
+players = ['GHOBRIAL', 'ATWOOD', 'ELHARAR', 'CHOW', 'FASHAKIN', 'CULLEN', 'CURRY']
+finishing_stacks = [169000000, 185000000, 411000000, 135000000, 396000000, 122000000, 0]
+_time = '0:01:36'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 10000000, 0, 0, 0]
+blinds_or_straddles = [5000000, 10000000, 0, 0, 0]
+min_bet = 10000000
+starting_stacks = [97000000, 297000000, 174000000, 349000000, 501000000]
+actions = ['d dh p1 AdAc', 'd dh p2 KdJs', 'd dh p3 8c5s', 'd dh p4 Qc4c', 'd dh p5 JcTs', 'p3 f', 'p4 cbr 23000000', 'p5 f', 'p1 cc', 'p2 cc', 'd db 4h3dJd', 'p1 cc', 'p2 cc', 'p4 cbr 26000000', 'p1 cbr 74000000', 'p2 cc', 'p4 f', 'p1 sm AdAc', 'p2 sm KdJs', 'd db 5h', 'd db 2c']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #3 $500 BIG 50'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 2
+players = ['CULLEN', 'ATWOOD', 'ELHARAR', 'CHOW', 'FASHAKIN']
+finishing_stacks = [253000000, 190000000, 174000000, 300000000, 501000000]
+_time = '0:07:54'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 10000000, 0, 0, 0]
+blinds_or_straddles = [5000000, 10000000, 0, 0, 0]
+min_bet = 10000000
+starting_stacks = [190000000, 174000000, 300000000, 501000000, 253000000]
+actions = ['d dh p1 Kh7h', 'd dh p2 Jh8h', 'd dh p3 AcTs', 'd dh p4 As8c', 'd dh p5 9c3h', 'p3 cbr 23000000', 'p4 cbr 50000000', 'p5 f', 'p1 f', 'p2 f', 'p3 cc', 'd db KcKs5h', 'p3 cc', 'p4 cbr 35000000', 'p3 cbr 80000000', 'p4 f']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #3 $500 BIG 50'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 3
+players = ['ATWOOD', 'ELHARAR', 'CHOW', 'FASHAKIN', 'CULLEN']
+finishing_stacks = [185000000, 154000000, 410000000, 416000000, 253000000]
+_time = '0:12:12'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 20000000, 0, 0]
+blinds_or_straddles = [10000000, 20000000, 0, 0]
+min_bet = 20000000
+starting_stacks = [465000000, 595000000, 166000000, 192000000]
+actions = ['d dh p1 4s4h', 'd dh p2 QcTh', 'd dh p3 Ad9h', 'd dh p4 Jh9c', 'p3 cbr 166000000', 'p4 f', 'p1 cc', 'p2 f', 'p3 sm Ad9h', 'p1 sm 4s4h', 'd db Tc7s8d', 'd db 9s', 'd db Kd']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #3 $500 BIG 50'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 4
+players = ['CHOW', 'FASHAKIN', 'CULLEN', 'ELHARAR']
+finishing_stacks = [299000000, 555000000, 372000000, 192000000]
+_time = '0:18:18'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 20000000, 0, 0]
+blinds_or_straddles = [10000000, 20000000, 0, 0]
+min_bet = 20000000
+starting_stacks = [329000000, 413000000, 362000000, 314000000]
+actions = ['d dh p1 Qs5h', 'd dh p2 Ac2d', 'd dh p3 Qh7d', 'd dh p4 Jc8d', 'p3 f', 'p4 f', 'p1 cc', 'p2 cc', 'd db 3hJs2c', 'p1 cbr 20000000', 'p2 cc', 'd db Jh', 'p1 cbr 45000000', 'p2 cc', 'd db 8h', 'p1 cc', 'p2 cc', 'p1 sm Qs5h', 'p2 sm Ac2d']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #3 $500 BIG 50'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 5
+players = ['CHOW', 'FASHAKIN', 'CULLEN', 'ELHARAR']
+finishing_stacks = [244000000, 498000000, 362000000, 314000000]
+_time = '0:22:36'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 30000000, 0, 0]
+blinds_or_straddles = [15000000, 30000000, 0, 0]
+min_bet = 30000000
+starting_stacks = [143000000, 739000000, 246000000, 290000000]
+actions = ['d dh p1 Ad4s', 'd dh p2 QcTh', 'd dh p3 9h5c', 'd dh p4 6d4c', 'p3 f', 'p4 f', 'p1 cbr 143000000', 'p2 cc', 'p1 sm Ad4s', 'p2 sm QcTh', 'd db Qh2h5h', 'd db Js', 'd db 3h']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #3 $500 BIG 50'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 6
+players = ['CHOW', 'FASHAKIN', 'CULLEN', 'ELHARAR']
+finishing_stacks = [0, 882000000, 246000000, 290000000]
+_time = '0:26:00'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 30000000, 0]
+blinds_or_straddles = [15000000, 30000000, 0]
+min_bet = 30000000
+starting_stacks = [882000000, 246000000, 290000000]
+actions = ['d dh p1 JcTs', 'd dh p2 AsKh', 'd dh p3 7c4c', 'p3 f', 'p1 cbr 216000000', 'p2 cc', 'p1 sm JcTs', 'p2 sm AsKh', 'd db 2c8c2d', 'd db 3h', 'd db Kc']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #3 $500 BIG 50'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 7
+players = ['FASHAKIN', 'CULLEN', 'ELHARAR']
+finishing_stacks = [666000000, 462000000, 290000000]
+_time = '0:29:40'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 30000000, 0]
+blinds_or_straddles = [15000000, 30000000, 0]
+min_bet = 30000000
+starting_stacks = [155000000, 801000000, 462000000]
+actions = ['d dh p1 Kh6d', 'd dh p2 Ad3s', 'd dh p3 6c3c', 'p3 f', 'p1 cbr 155000000', 'p2 cc', 'p1 sm Kh6d', 'p2 sm Ad3s', 'd db 3dQd7d', 'd db 2h', 'd db 9c']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #3 $500 BIG 50'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 8
+players = ['ELHARAR', 'FASHAKIN', 'CULLEN']
+finishing_stacks = [0, 956000000, 462000000]
+_time = '0:31:50'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 30000000]
+blinds_or_straddles = [15000000, 30000000]
+min_bet = 30000000
+starting_stacks = [462000000, 956000000]
+actions = ['d dh p1 Th2s', 'd dh p2 AdQc', 'p2 cbr 80000000', 'p1 f']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #3 $500 BIG 50'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 9
+players = ['CULLEN', 'FASHAKIN']
+finishing_stacks = [402000000, 1016000000]
+_time = '0:36:30'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 30000000]
+blinds_or_straddles = [15000000, 30000000]
+min_bet = 30000000
+starting_stacks = [1031000000, 387000000]
+actions = ['d dh p1 AdJh', 'd dh p2 4c3s', 'p2 cbr 75000000', 'p1 cbr 387000000', 'p2 f']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #3 $500 BIG 50'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 10
+players = ['FASHAKIN', 'CULLEN']
+finishing_stacks = [1106000000, 312000000]
+_time = '0:37:30'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 30000000]
+blinds_or_straddles = [15000000, 30000000]
+min_bet = 30000000
+starting_stacks = [312000000, 1106000000]
+actions = ['d dh p1 9c2h', 'd dh p2 Kh8s', 'p2 cbr 282000000', 'p1 f']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #3 $500 BIG 50'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 11
+players = ['CULLEN', 'FASHAKIN']
+finishing_stacks = [252000000, 1166000000]
+_time = '0:38:30'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 30000000]
+blinds_or_straddles = [15000000, 30000000]
+min_bet = 30000000
+starting_stacks = [1166000000, 252000000]
+actions = ['d dh p1 9s4d', 'd dh p2 Jc3c', 'p2 cbr 252000000', 'p1 f']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #3 $500 BIG 50'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 12
+players = ['FASHAKIN', 'CULLEN']
+finishing_stacks = [1106000000, 312000000]
+_time = '0:39:48'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 30000000]
+blinds_or_straddles = [15000000, 30000000]
+min_bet = 30000000
+starting_stacks = [312000000, 1106000000]
+actions = ['d dh p1 QsJc', 'd dh p2 AhAd', 'p2 cc', 'p1 cbr 140000000', 'p2 cbr 282000000', 'p1 cc', 'p2 sm AhAd', 'p1 sm QsJc', 'd db 2cQh8c', 'd db 4s', 'd db Td']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #3 $500 BIG 50'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 13
+players = ['CULLEN', 'FASHAKIN']
+finishing_stacks = [0, 1418000000]
+_time = '0:40:18'

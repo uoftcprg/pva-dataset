@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [4240000, 2975000, 1545000, 1210000, 3460000]
+actions = ['d dh p1 9s9d', 'd dh p2 8s5s', 'd dh p3 QdQc', 'd dh p4 5h4s', 'd dh p5 Ks2c', 'p3 cbr 1545000', 'p4 f', 'p5 f', 'p1 cbr 2990000', 'p2 f', 'p1 sm 9s9d', 'p3 sm QdQc', 'd db 7dAhKc', 'd db Tc', 'd db 7s']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #79 $3K No-Limit Hold'em'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['NOLET', 'LEONARD', 'DEYRA', 'DIBERNARDI', 'GONZALEZ']
+finishing_stacks = [2695000, 2775000, 3290000, 1210000, 3460000]
+_time = '0:12:42'
+_note = '''Nolet's 3-BET TO 2.88M (0:14:42) is only Leonard's all-in total (Leonard shows 2.78M TO CALL, his whole stack) and is below the legal minimum re-raise over Deyra's 1,545,000 all-in, so it is written as the minimum raise to 2,990,000; Leonard folds and the uncalled part returns. Pot set to the 3,290,000 shown after Leonard's fold (0:14:48-0:16:24), and Deyra's +1.75M (0:16:24) matches; the next TABLE (0:17:24) comes after off-camera hands.'''

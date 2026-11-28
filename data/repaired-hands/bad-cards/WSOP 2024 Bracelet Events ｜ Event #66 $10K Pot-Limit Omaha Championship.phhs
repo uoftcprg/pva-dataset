@@ -1,0 +1,17 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [21750000, 8850000, 5675000, 11675000, 1150000]
+actions = ['d dh p1 8h6h3c2s', 'd dh p2 JcTc9s2c', 'd dh p3 ThTd9d6s', 'd dh p4 AhKc5h3d', 'd dh p5 AdKh9c3s', 'p3 f', 'p4 cbr 400000', 'p5 f', 'p1 f', 'p2 cc', 'd db Ac5d6d', 'p2 cc', 'p4 cbr 900000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['ADKINS', 'NAKACHE', 'NGUYEN', 'BOWERS', 'LAHMANI']
+finishing_stacks = [21650000, 8250000, 5675000, 12375000, 1150000]
+_time = '0:24:42'
+_note = '''NAKACHE's ten is the green Tc (J-10-9-2 shown as Jc Tc 9s 2c at 0:26:02-0:26:04), not Td, which NGUYEN holds (0:25:22). Added LAHMANI's hole cards Ad Kh 9c 3s, shown before his fold (0:25:34). The finishing stacks match the next TABLE line (0:26:48).'''

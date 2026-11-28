@@ -1,0 +1,179 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [4975000, 8740000, 3245000, 4795000, 2540000, 1110000]
+actions = ['d dh p1 As8h5d2h', 'd dh p2 KdQcJd6c', 'd dh p3 ????????', 'd dh p4 ????????', 'd dh p5 AcQsQd8c', 'd dh p6 KhJh6d5h', 'p3 f', 'p4 f', 'p5 cbr 420000', 'p6 f', 'p1 f', 'p2 cc', 'd db 7cJcTd', 'p2 cc', 'p5 cbr 300000', 'p2 cbr 1300000', 'p5 cbr 2120000', 'p2 cc', 'p5 sm AcQsQd8c', 'p2 sm KdQcJd6c', 'd db 7h', 'd db 3d']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #84 $50K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 1
+players = ['HELLMUTH', 'NEGREANU', 'PETERSEN', 'BUJTAS', 'AUSMUS', 'BLEZNICK']
+finishing_stacks = [4915000, 6080000, 3245000, 4795000, 5260000, 1110000]
+_time = '0:02:42'
+
+[2]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [7015000, 2790000, 3745000, 4900000, 810000, 6145000]
+actions = ['d dh p1 AhAcTd2s', 'd dh p2 Qd5d4h2h', 'd dh p3 QhJdTc6c', 'd dh p4 KsKdTsTh', 'd dh p5 Qs9d4d3s', 'd dh p6 Kc8h7h4c', 'p3 f', 'p4 cbr 400000', 'p5 f', 'p6 f', 'p1 cbr 1320000', 'p2 f', 'p4 cc', 'd db 9c5s9s', 'p1 cc', 'p4 cbr 800000', 'p1 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #84 $50K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 2
+players = ['NEGREANU', 'PETERSEN', 'BUJTAS', 'AUSMUS', 'BLEZNICK', 'HELLMUTH']
+finishing_stacks = [5695000, 2550000, 3745000, 6460000, 810000, 6145000]
+_time = '0:08:52'
+
+[3]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [3325000, 6460000, 810000, 6625000, 5695000, 2490000]
+actions = ['d dh p1 Jh9d6h2c', 'd dh p2 AcTh5h3d', 'd dh p3 KsKh8c4s', 'd dh p4 ????????', 'd dh p5 KdQdJsTs', 'd dh p6 9c7c3s2s', 'p3 cbr 420000', 'p4 f', 'p5 cbr 1000000', 'p6 f', 'p1 f', 'p2 f', 'p3 cc', 'p5 sm KdQdJsTs', 'p3 sm KsKh8c4s', 'd db 2d7d8h', 'd db Jd', 'd db 8d']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #84 $50K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 3
+players = ['BUJTAS', 'AUSMUS', 'BLEZNICK', 'HELLMUTH', 'NEGREANU', 'PETERSEN']
+finishing_stacks = [3265000, 6220000, 0, 6625000, 6805000, 2490000]
+_time = '0:12:36'
+
+[4]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [6865000, 6805000, 2370000, 3265000, 6100000]
+actions = ['d dh p1 KsKd5d4h', 'd dh p2 JsTh4c3c', 'd dh p3 AhTd4s2h', 'd dh p4 AcQhJh7c', 'd dh p5 QsQc6c5h', 'p3 f', 'p4 cbr 275000', 'p5 f', 'p1 cbr 945000', 'p2 f', 'p4 cc', 'd db Ts9d8d', 'p1 cbr 2130000', 'p4 cbr 2320000', 'p1 cc', 'p4 sm AcQhJh7c', 'p1 sm KsKd5d4h', 'd db 7s', 'd db 8s']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #84 $50K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 4
+players = ['HELLMUTH', 'NEGREANU', 'PETERSEN', 'BUJTAS', 'AUSMUS']
+finishing_stacks = [3600000, 6565000, 2370000, 6770000, 6100000]
+_time = '0:16:06'
+
+[5]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [4760000, 7145000, 1730000, 5830000, 5940000]
+actions = ['d dh p1 Ks9s8h5c', 'd dh p2 Th9h7d3d', 'd dh p3 QhJh4d2c', 'd dh p4 KhKcQd2s', 'd dh p5 KdJc7c4h', 'p3 f', 'p4 cbr 400000', 'p5 f', 'p1 f', 'p2 cc', 'd db Ac6dTd', 'p2 cc', 'p4 cc', 'd db 8d', 'p2 cc', 'p4 cc', 'd db 9d', 'p2 cbr 300000', 'p4 cbr 1550000', 'p2 cc', 'p4 sm KhKcQd2s', 'p2 sm Th9h7d3d']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #84 $50K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 5
+players = ['HELLMUTH', 'NEGREANU', 'PETERSEN', 'BUJTAS', 'AUSMUS']
+finishing_stacks = [4680000, 9175000, 1730000, 3880000, 5940000]
+_time = '0:20:02'
+
+[6]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [7300000, 10035000, 2670000, 5400000]
+actions = ['d dh p1 As8c5d3s', 'd dh p2 Kh9s9d8h', 'd dh p3 Jh8s6d5s', 'd dh p4 AhAdJd6s', 'p3 f', 'p4 cbr 700000', 'p1 f', 'p2 cc', 'd db 6h7c2s', 'p2 cbr 1200000', 'p4 cbr 4700000', 'p2 cc', 'p4 sm AhAdJd6s', 'p2 sm Kh9s9d8h', 'd db 4s', 'd db 3h']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #84 $50K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 6
+players = ['HELLMUTH', 'NEGREANU', 'PETERSEN', 'AUSMUS']
+finishing_stacks = [7200000, 4435000, 2670000, 11100000]
+_time = '0:24:52'
+
+[7]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [4435000, 2670000, 7200000, 11100000]
+actions = ['d dh p1 8h5h4d4c', 'd dh p2 QhQd6h2s', 'd dh p3 ????????', 'd dh p4 ????????', 'p3 f', 'p4 f', 'p1 cc', 'p2 cbr 600000', 'p1 cc', 'd db 2dTd4h', 'p1 cc', 'p2 cc', 'd db 6d', 'p1 cbr 600000', 'p2 cc', 'd db Tc', 'p1 cbr 1270000', 'p2 cc', 'p1 sm 8h5h4d4c', 'p2 sm QhQd6h2s']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #84 $50K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 7
+players = ['NEGREANU', 'PETERSEN', 'HELLMUTH', 'AUSMUS']
+finishing_stacks = [7105000, 0, 7200000, 11100000]
+_time = '0:29:34'
+
+[8]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [0, 200000, 0]
+min_bet = 200000
+starting_stacks = [7105000, 11100000, 7200000]
+actions = ['d dh p1 8s7s6s2h', 'd dh p2 AsAd9c8c', 'd dh p3 KsKc8h5c', 'p3 cc', 'p1 f', 'p2 cbr 600000', 'p3 cc', 'd db 3cJhAh', 'p2 cbr 900000', 'p3 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #84 $50K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 8
+players = ['NEGREANU', 'AUSMUS', 'HELLMUTH']
+finishing_stacks = [7105000, 11700000, 6600000]
+_time = '0:33:42'
+
+[9]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [11700000, 5900000, 7805000]
+actions = ['d dh p1 QdTc6h5d', 'd dh p2 Qs9d8h7s', 'd dh p3 Kd6s4s3d', 'p3 cbr 500000', 'p1 f', 'p2 cc', 'd db 6cAs2h', 'p2 cc', 'p3 cc', 'd db 5h', 'p2 cbr 700000', 'p3 cbr 2700000', 'p2 cc', 'd db 7d', 'p2 cbr 2500000', 'p3 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #84 $50K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 9
+players = ['AUSMUS', 'HELLMUTH', 'NEGREANU']
+finishing_stacks = [11600000, 9200000, 4605000]
+_time = '0:35:44'
+
+[10]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 240000, 0]
+blinds_or_straddles = [120000, 240000, 0]
+min_bet = 240000
+starting_stacks = [11670000, 9495000, 4335000]
+actions = ['d dh p1 AhKsQc8h', 'd dh p2 TsTd7s3h', 'd dh p3 QhJs8s7h', 'p3 cbr 600000', 'p1 cbr 2040000', 'p2 f', 'p3 cc', 'd db 9d7c4h', 'p1 cbr 2295000', 'p3 cc', 'p1 sm AhKsQc8h', 'p3 sm QhJs8s7h', 'd db 6s', 'd db Jc']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #84 $50K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 10
+players = ['AUSMUS', 'HELLMUTH', 'NEGREANU']
+finishing_stacks = [7335000, 9015000, 9150000]
+_time = '0:40:46'

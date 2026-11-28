@@ -1,0 +1,1529 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [68700000, 22600000, 25100000, 63900000, 9800000, 83600000]
+actions = ['d dh p1 AsJd', 'd dh p2 8d4h', 'd dh p3 ????', 'd dh p4 9d2h', 'd dh p5 Jc6d', 'd dh p6 ????', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 4200000', 'p1 cbr 13500000', 'p2 f', 'p6 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 1
+players = ['DAUPHINAIS', 'SASO', 'JACKSON', 'CAREY', 'KERSEY', 'SPITALE']
+finishing_stacks = [76900000, 18600000, 25100000, 63900000, 9800000, 79400000]
+_time = '0:01:58'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [18600000, 25100000, 63900000, 9800000, 79400000, 76900000]
+actions = ['d dh p1 Qs7d', 'd dh p2 Jh2s', 'd dh p3 9h2c', 'd dh p4 9c4s', 'd dh p5 8s6c', 'd dh p6 Kh3d', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 23100000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 2
+players = ['SASO', 'JACKSON', 'CAREY', 'KERSEY', 'SPITALE', 'DAUPHINAIS']
+finishing_stacks = [17600000, 21100000, 63900000, 9800000, 79400000, 81900000]
+_time = '0:03:24'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [21100000, 63900000, 9800000, 79400000, 81900000, 17600000]
+actions = ['d dh p1 7s5c', 'd dh p2 Qd4s', 'd dh p3 AsQc', 'd dh p4 8s6s', 'd dh p5 5h4h', 'd dh p6 Ts5d', 'p3 cbr 9300000', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 3
+players = ['JACKSON', 'CAREY', 'KERSEY', 'SPITALE', 'DAUPHINAIS', 'SASO']
+finishing_stacks = [20100000, 59900000, 14800000, 79400000, 81900000, 17600000]
+_time = '0:05:06'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [59900000, 14800000, 79400000, 81900000, 17600000, 20100000]
+actions = ['d dh p1 Qd4h', 'd dh p2 4d2h', 'd dh p3 8d4s', 'd dh p4 QsQh', 'd dh p5 6s5h', 'd dh p6 8s7c', 'p3 f', 'p4 cbr 4000000', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 4
+players = ['CAREY', 'KERSEY', 'SPITALE', 'DAUPHINAIS', 'SASO', 'JACKSON']
+finishing_stacks = [58900000, 10800000, 79400000, 86900000, 17600000, 20100000]
+_time = '0:06:30'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [10800000, 79400000, 86900000, 17600000, 20100000, 58900000]
+actions = ['d dh p1 Ks5s', 'd dh p2 Ts4d', 'd dh p3 ????', 'd dh p4 8s7s', 'd dh p5 8d8c', 'd dh p6 Tc7c', 'p3 f', 'p4 f', 'p5 cbr 4400000', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 5
+players = ['KERSEY', 'SPITALE', 'DAUPHINAIS', 'SASO', 'JACKSON', 'CAREY']
+finishing_stacks = [9800000, 75400000, 86900000, 17600000, 25100000, 58900000]
+_time = '0:07:36'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [97700000, 17600000, 25100000, 58900000, 74400000]
+actions = ['d dh p1 ????', 'd dh p2 Qs4d', 'd dh p3 9s6s', 'd dh p4 JcTs', 'd dh p5 TdTc', 'p3 f', 'p4 f', 'p5 cbr 4200000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 6
+players = ['DAUPHINAIS', 'SASO', 'JACKSON', 'CAREY', 'SPITALE']
+finishing_stacks = [96700000, 13600000, 25100000, 58900000, 79400000]
+_time = '0:11:54'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [13600000, 25100000, 58900000, 79400000, 96700000]
+actions = ['d dh p1 5c3c', 'd dh p2 AsKd', 'd dh p3 Jh8h', 'd dh p4 TdTc', 'd dh p5 Qh7h', 'p3 f', 'p4 cbr 4200000', 'p5 cbr 12500000', 'p1 f', 'p2 cbr 23100000', 'p4 f', 'p5 cc', 'p2 sm AsKd', 'p5 sm Qh7h', 'd db 6h9hKh', 'd db 4s', 'd db 2d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 7
+players = ['SASO', 'JACKSON', 'CAREY', 'SPITALE', 'DAUPHINAIS']
+finishing_stacks = [12600000, 0, 58900000, 75200000, 127000000]
+_time = '0:13:30'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0]
+blinds_or_straddles = [0, 2000000, 0, 0]
+min_bet = 2000000
+starting_stacks = [12600000, 58900000, 75200000, 127000000]
+actions = ['d dh p1 Ac4c', 'd dh p2 ????', 'd dh p3 9h9d', 'd dh p4 Qh6h', 'p3 cbr 4000000', 'p4 cbr 12500000', 'p1 f', 'p2 f', 'p3 cbr 75200000', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 8
+players = ['SASO', 'CAREY', 'SPITALE', 'DAUPHINAIS']
+finishing_stacks = [12600000, 54900000, 91700000, 114500000]
+_time = '0:17:36'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0]
+min_bet = 2000000
+starting_stacks = [54900000, 91700000, 114500000, 12600000]
+actions = ['d dh p1 Jc7d', 'd dh p2 6d3s', 'd dh p3 Js3h', 'd dh p4 As2c', 'p3 f', 'p4 cbr 12600000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 9
+players = ['CAREY', 'SPITALE', 'DAUPHINAIS', 'SASO']
+finishing_stacks = [53900000, 87700000, 114500000, 17600000]
+_time = '0:19:30'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0]
+min_bet = 2000000
+starting_stacks = [87700000, 114500000, 17600000, 53900000]
+actions = ['d dh p1 Qd2h', 'd dh p2 Ac4c', 'd dh p3 6d3h', 'd dh p4 9d6c', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 10
+players = ['SPITALE', 'DAUPHINAIS', 'SASO', 'CAREY']
+finishing_stacks = [86700000, 115500000, 17600000, 53900000]
+_time = '0:20:30'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0]
+min_bet = 2000000
+starting_stacks = [115500000, 17600000, 53900000, 86700000]
+actions = ['d dh p1 Jd8d', 'd dh p2 4c2h', 'd dh p3 Ah6d', 'd dh p4 QcJh', 'p3 f', 'p4 cbr 4200000', 'p1 cbr 12500000', 'p2 f', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 11
+players = ['DAUPHINAIS', 'SASO', 'CAREY', 'SPITALE']
+finishing_stacks = [123700000, 13600000, 53900000, 82500000]
+_time = '0:21:36'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0]
+min_bet = 2000000
+starting_stacks = [13600000, 53900000, 82500000, 123700000]
+actions = ['d dh p1 7c5s', 'd dh p2 KsJd', 'd dh p3 ????', 'd dh p4 Jc9d', 'p3 f', 'p4 cbr 4200000', 'p1 f', 'p2 cc', 'd db Qh5hTs', 'p2 cc', 'p4 cbr 5000000', 'p2 cc', 'd db 6c', 'p2 cc', 'p4 cc', 'd db Ad', 'p2 cc', 'p4 cbr 15000000', 'p2 cbr 42700000', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 12
+players = ['SASO', 'CAREY', 'SPITALE', 'DAUPHINAIS']
+finishing_stacks = [12600000, 79100000, 82500000, 99500000]
+_time = '0:23:12'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0]
+min_bet = 2000000
+starting_stacks = [79100000, 82500000, 99500000, 12600000]
+actions = ['d dh p1 AdQh', 'd dh p2 9h8c', 'd dh p3 KhTd', 'd dh p4 5c4c', 'p3 cbr 4200000', 'p4 f', 'p1 cbr 14000000', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 13
+players = ['CAREY', 'SPITALE', 'DAUPHINAIS', 'SASO']
+finishing_stacks = [87300000, 78500000, 95300000, 12600000]
+_time = '0:27:30'
+
+[14]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0]
+min_bet = 2000000
+starting_stacks = [78500000, 95300000, 12600000, 87300000]
+actions = ['d dh p1 9c7d', 'd dh p2 ????', 'd dh p3 ????', 'd dh p4 5d4s', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 14
+players = ['SPITALE', 'DAUPHINAIS', 'SASO', 'CAREY']
+finishing_stacks = [77500000, 96300000, 12600000, 87300000]
+_time = '0:30:18'
+
+[15]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0]
+min_bet = 2000000
+starting_stacks = [96300000, 12600000, 87300000, 77500000]
+actions = ['d dh p1 Ks3h', 'd dh p2 5s3c', 'd dh p3 Jc2c', 'd dh p4 9h6c', 'p3 f', 'p4 f', 'p1 cbr 10600000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 15
+players = ['DAUPHINAIS', 'SASO', 'CAREY', 'SPITALE']
+finishing_stacks = [100300000, 8600000, 87300000, 77500000]
+_time = '0:31:24'
+
+[16]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0]
+min_bet = 2000000
+starting_stacks = [8600000, 87300000, 77500000, 100300000]
+actions = ['d dh p1 Jd3c', 'd dh p2 JsTs', 'd dh p3 Kh9c', 'd dh p4 8d6s', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 16
+players = ['SASO', 'CAREY', 'SPITALE', 'DAUPHINAIS']
+finishing_stacks = [7600000, 88300000, 77500000, 100300000]
+_time = '0:32:36'
+
+[17]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0]
+min_bet = 2000000
+starting_stacks = [88300000, 77500000, 100300000, 7600000]
+actions = ['d dh p1 KcQc', 'd dh p2 QsTs', 'd dh p3 Qh3h', 'd dh p4 8h6c', 'p3 cbr 4200000', 'p4 f', 'p1 cc', 'p2 cc', 'd db Tc7d5s', 'p1 cc', 'p2 cc', 'p3 cc', 'd db 2c', 'p1 cc', 'p2 cbr 6500000', 'p3 f', 'p1 cc', 'd db 9s', 'p1 cc', 'p2 cc', 'p1 sm KcQc', 'p2 sm QsTs']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 17
+players = ['CAREY', 'SPITALE', 'DAUPHINAIS', 'SASO']
+finishing_stacks = [77600000, 92400000, 96100000, 7600000]
+_time = '0:33:30'
+
+[18]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0]
+min_bet = 2000000
+starting_stacks = [92400000, 96100000, 7600000, 77600000]
+actions = ['d dh p1 8d6s', 'd dh p2 Th5s', 'd dh p3 Td9h', 'd dh p4 6c3c', 'p3 cbr 7600000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 18
+players = ['SPITALE', 'DAUPHINAIS', 'SASO', 'CAREY']
+finishing_stacks = [91400000, 92100000, 12600000, 77600000]
+_time = '0:37:06'
+
+[19]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0]
+min_bet = 2000000
+starting_stacks = [92100000, 12600000, 77600000, 91400000]
+actions = ['d dh p1 As9d', 'd dh p2 Ad8h', 'd dh p3 Tc8c', 'd dh p4 9s4d', 'p3 cbr 4000000', 'p4 f', 'p1 f', 'p2 cbr 10600000', 'p3 cc', 'p2 sm Ad8h', 'p3 sm Tc8c', 'd db 2d2hTh', 'd db 2s', 'd db 3d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 19
+players = ['DAUPHINAIS', 'SASO', 'CAREY', 'SPITALE']
+finishing_stacks = [91100000, 0, 91200000, 91400000]
+_time = '0:38:36'
+
+[20]
+variant = 'NT'
+ante_trimming_status = false
+antes = [2000000, 0, 0]
+blinds_or_straddles = [2000000, 0, 0]
+min_bet = 2000000
+starting_stacks = [91200000, 91400000, 91100000]
+actions = ['d dh p1 Kc2h', 'd dh p2 Ad6h', 'd dh p3 7s6d', 'p2 f', 'p3 cbr 4500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 20
+players = ['CAREY', 'SPITALE', 'DAUPHINAIS']
+finishing_stacks = [87200000, 91400000, 95100000]
+_time = '0:41:18'
+
+[21]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0]
+blinds_or_straddles = [1000000, 2000000, 0]
+min_bet = 2000000
+starting_stacks = [87200000, 91400000, 95100000]
+actions = ['d dh p1 Qc5h', 'd dh p2 8d4c', 'd dh p3 5s4d', 'p3 f', 'p1 cc', 'p2 cc', 'd db ThAh8s', 'p1 cc', 'p2 cc', 'd db Ks', 'p1 cc', 'p2 cc', 'd db 6s', 'p1 cc', 'p2 cc', 'p1 sm Qc5h', 'p2 sm 8d4c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 21
+players = ['CAREY', 'SPITALE', 'DAUPHINAIS']
+finishing_stacks = [85200000, 93400000, 95100000]
+_time = '0:42:30'
+
+[22]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0]
+blinds_or_straddles = [1000000, 2000000, 0]
+min_bet = 2000000
+starting_stacks = [93400000, 95100000, 85200000]
+actions = ['d dh p1 8d2s', 'd dh p2 9s4c', 'd dh p3 Ks6c', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 22
+players = ['SPITALE', 'DAUPHINAIS', 'CAREY']
+finishing_stacks = [92400000, 96100000, 85200000]
+_time = '0:44:36'
+
+[23]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0]
+blinds_or_straddles = [1000000, 2000000, 0]
+min_bet = 2000000
+starting_stacks = [96100000, 85200000, 92400000]
+actions = ['d dh p1 Ts4s', 'd dh p2 7c4h', 'd dh p3 9s5c', 'p3 f', 'p1 cc', 'p2 cc', 'd db 7h5hAh', 'p1 cc', 'p2 cc', 'd db Jc', 'p1 cbr 3000000', 'p2 cc', 'd db 8s', 'p1 cc', 'p2 cc', 'p1 sm Ts4s', 'p2 sm 7c4h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 23
+players = ['DAUPHINAIS', 'CAREY', 'SPITALE']
+finishing_stacks = [91100000, 90200000, 92400000]
+_time = '0:45:24'
+
+[24]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0]
+blinds_or_straddles = [1000000, 2000000, 0]
+min_bet = 2000000
+starting_stacks = [90200000, 92400000, 91100000]
+actions = ['d dh p1 3d2s', 'd dh p2 5c4s', 'd dh p3 Qd9h', 'p3 cbr 4500000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 24
+players = ['CAREY', 'SPITALE', 'DAUPHINAIS']
+finishing_stacks = [89200000, 88400000, 96100000]
+_time = '0:47:18'
+
+[25]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0]
+blinds_or_straddles = [1000000, 2000000, 0]
+min_bet = 2000000
+starting_stacks = [88400000, 96100000, 89200000]
+actions = ['d dh p1 7h2s', 'd dh p2 Qh3s', 'd dh p3 Ts9c', 'p3 cbr 4000000', 'p1 f', 'p2 cc', 'd db 2dJd9d', 'p2 cc', 'p3 cc', 'd db 6s', 'p2 cbr 4500000', 'p3 cc', 'd db 3h', 'p2 cc', 'p3 cc', 'p2 sm Qh3s', 'p3 sm Ts9c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 25
+players = ['SPITALE', 'DAUPHINAIS', 'CAREY']
+finishing_stacks = [87400000, 85600000, 100700000]
+_time = '0:48:24'
+
+[26]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [85600000, 100700000, 87400000]
+actions = ['d dh p1 Th3s', 'd dh p2 Jd5h', 'd dh p3 ????', 'p3 cbr 5000000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 26
+players = ['DAUPHINAIS', 'CAREY', 'SPITALE']
+finishing_stacks = [84300000, 95700000, 93700000]
+_time = '0:52:18'
+
+[27]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [95700000, 93700000, 84300000]
+actions = ['d dh p1 9h6d', 'd dh p2 5d4h', 'd dh p3 8s6s', 'p3 cbr 5500000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 27
+players = ['CAREY', 'SPITALE', 'DAUPHINAIS']
+finishing_stacks = [94400000, 88700000, 90600000]
+_time = '0:52:48'
+
+[28]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [88700000, 90600000, 94400000]
+actions = ['d dh p1 7d4d', 'd dh p2 Td4s', 'd dh p3 ????', 'p3 cbr 5000000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 28
+players = ['SPITALE', 'DAUPHINAIS', 'CAREY']
+finishing_stacks = [87400000, 85600000, 100700000]
+_time = '0:54:00'
+
+[29]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [85600000, 100700000, 87400000]
+actions = ['d dh p1 ????', 'd dh p2 Jh4s', 'd dh p3 Kh6c', 'p3 f', 'p1 cc', 'p2 cbr 8000000', 'p1 cbr 20000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 29
+players = ['DAUPHINAIS', 'CAREY', 'SPITALE']
+finishing_stacks = [96100000, 90200000, 87400000]
+_time = '0:54:48'
+
+[30]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [90200000, 87400000, 96100000]
+actions = ['d dh p1 Ks2d', 'd dh p2 Tc9h', 'd dh p3 Ah2h', 'p3 cbr 5500000', 'p1 f', 'p2 cc', 'd db 6d6hKh', 'p2 cc', 'p3 cbr 4000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 30
+players = ['CAREY', 'SPITALE', 'DAUPHINAIS']
+finishing_stacks = [88900000, 79400000, 105400000]
+_time = '0:56:36'
+
+[31]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [79400000, 105400000, 88900000]
+actions = ['d dh p1 Kd3h', 'd dh p2 7s3s', 'd dh p3 Qd9h', 'p3 cbr 5000000', 'p1 f', 'p2 cc', 'd db 3d9cAd', 'p2 cc', 'p3 cbr 3000000', 'p2 cc', 'd db Jc', 'p2 cc', 'p3 cc', 'd db Ks', 'p2 cc', 'p3 cc', 'p2 sm 7s3s', 'p3 sm Qd9h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 31
+players = ['SPITALE', 'DAUPHINAIS', 'CAREY']
+finishing_stacks = [78100000, 94900000, 100700000]
+_time = '0:58:12'
+
+[32]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [94900000, 100700000, 78100000]
+actions = ['d dh p1 Ad2s', 'd dh p2 Ah9c', 'd dh p3 Jd7h', 'p3 f', 'p1 cc', 'p2 cc', 'd db 6d3dJs', 'p1 cc', 'p2 cc', 'd db Qd', 'p1 cbr 3500000', 'p2 cc', 'd db 7c', 'p1 cc', 'p2 cc', 'p1 sm Ad2s', 'p2 sm Ah9c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 32
+players = ['DAUPHINAIS', 'CAREY', 'SPITALE']
+finishing_stacks = [88900000, 106700000, 78100000]
+_time = '1:01:06'
+
+[33]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [106700000, 78100000, 88900000]
+actions = ['d dh p1 Ah3c', 'd dh p2 Kd8d', 'd dh p3 Ac5d', 'p3 cbr 5500000', 'p1 f', 'p2 cc', 'd db Tc7h9s', 'p2 cc', 'p3 cbr 6500000', 'p2 cc', 'd db 6s', 'p2 cc', 'p3 cbr 8500000', 'p2 cc', 'd db 4d', 'p2 cc', 'p3 cc', 'p2 sm Kd8d', 'p3 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 33
+players = ['CAREY', 'SPITALE', 'DAUPHINAIS']
+finishing_stacks = [105400000, 99900000, 68400000]
+_time = '1:04:00'
+
+[34]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [99900000, 68400000, 105400000]
+actions = ['d dh p1 AcTs', 'd dh p2 ????', 'd dh p3 4s4h', 'p3 cbr 5000000', 'p1 cbr 17500000', 'p2 f', 'p3 cc', 'd db Qs7s8d', 'p1 cc', 'p3 cc', 'd db Ad', 'p1 cc', 'p3 cc', 'd db Ks', 'p1 cc', 'p3 cbr 23000000', 'p1 cc', 'p3 sm 4s4h', 'p1 sm AcTs']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 34
+players = ['SPITALE', 'DAUPHINAIS', 'CAREY']
+finishing_stacks = [145400000, 63400000, 64900000]
+_time = '1:07:48'
+
+[35]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [63400000, 64900000, 145400000]
+actions = ['d dh p1 Tc2c', 'd dh p2 Kd5d', 'd dh p3 Th4c', 'p3 f', 'p1 cbr 7300000', 'p2 cc', 'd db 5s9dAd', 'p1 cbr 5500000', 'p2 cc', 'd db 9c', 'p1 cc', 'p2 cc', 'd db Js', 'p1 cc', 'p2 cc', 'p1 sm Tc2c', 'p2 sm Kd5d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 35
+players = ['DAUPHINAIS', 'CAREY', 'SPITALE']
+finishing_stacks = [50600000, 77700000, 145400000]
+_time = '1:13:36'
+
+[36]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [77700000, 145400000, 50600000]
+actions = ['d dh p1 AhJs', 'd dh p2 Jd6s', 'd dh p3 9h5c', 'p3 f', 'p1 cbr 7500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 36
+players = ['CAREY', 'SPITALE', 'DAUPHINAIS']
+finishing_stacks = [82700000, 140400000, 50600000]
+_time = '1:18:12'
+
+[37]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [140400000, 50600000, 82700000]
+actions = ['d dh p1 Kd7c', 'd dh p2 Ts6c', 'd dh p3 9d4h', 'p3 f', 'p1 cc', 'p2 cc', 'd db Jh4s5s', 'p1 cc', 'p2 cbr 3000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 37
+players = ['SPITALE', 'DAUPHINAIS', 'CAREY']
+finishing_stacks = [137900000, 53100000, 82700000]
+_time = '1:19:54'
+
+[38]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [53100000, 82700000, 137900000]
+actions = ['d dh p1 8s3s', 'd dh p2 KsTd', 'd dh p3 9s7d', 'p3 f', 'p1 cbr 7300000', 'p2 cc', 'd db 9h8cAh', 'p1 cbr 8000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 38
+players = ['DAUPHINAIS', 'CAREY', 'SPITALE']
+finishing_stacks = [62900000, 72900000, 137900000]
+_time = '1:21:54'
+
+[39]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [72900000, 137900000, 62900000]
+actions = ['d dh p1 AsQs', 'd dh p2 9s4s', 'd dh p3 Jh6c', 'p3 f', 'p1 cc', 'p2 cbr 8000000', 'p1 cbr 22000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 39
+players = ['CAREY', 'SPITALE', 'DAUPHINAIS']
+finishing_stacks = [83400000, 127400000, 62900000]
+_time = '1:23:54'
+
+[40]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [127400000, 62900000, 83400000]
+actions = ['d dh p1 9h8s', 'd dh p2 Qh8c', 'd dh p3 4d2c', 'p3 f', 'p1 cc', 'p2 cc', 'd db Kc6c4c', 'p1 cc', 'p2 cbr 2500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 40
+players = ['SPITALE', 'DAUPHINAIS', 'CAREY']
+finishing_stacks = [124900000, 65400000, 83400000]
+_time = '1:26:30'
+
+[41]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [65400000, 83400000, 124900000]
+actions = ['d dh p1 5h2d', 'd dh p2 QsTc', 'd dh p3 7c5c', 'p3 cbr 5000000', 'p1 f', 'p2 cc', 'd db 4d3cQc', 'p2 cc', 'p3 cbr 3500000', 'p2 cc', 'd db 2h', 'p2 cc', 'p3 cbr 11500000', 'p2 cc', 'd db 8h', 'p2 cc', 'p3 cc', 'p2 sm QsTc', 'p3 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 41
+players = ['DAUPHINAIS', 'CAREY', 'SPITALE']
+finishing_stacks = [64100000, 104700000, 104900000]
+_time = '1:28:12'
+
+[42]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [104700000, 104900000, 64100000]
+actions = ['d dh p1 8s5c', 'd dh p2 Tc3d', 'd dh p3 7s6s', 'p3 cbr 5500000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 42
+players = ['CAREY', 'SPITALE', 'DAUPHINAIS']
+finishing_stacks = [103400000, 99900000, 70400000]
+_time = '1:31:42'
+
+[43]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [99900000, 70400000, 103400000]
+actions = ['d dh p1 ????', 'd dh p2 Ad9s', 'd dh p3 6h3c', 'p3 f', 'p1 cc', 'p2 cbr 8500000', 'p1 cbr 67900000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 43
+players = ['SPITALE', 'DAUPHINAIS', 'CAREY']
+finishing_stacks = [110900000, 59400000, 103400000]
+_time = '1:33:18'
+
+[44]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [59400000, 103400000, 110900000]
+actions = ['d dh p1 9h3c', 'd dh p2 9d3d', 'd dh p3 6c5h', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 44
+players = ['DAUPHINAIS', 'CAREY', 'SPITALE']
+finishing_stacks = [58100000, 104700000, 110900000]
+_time = '1:34:54'
+
+[45]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [104700000, 110900000, 58100000]
+actions = ['d dh p1 Kc5d', 'd dh p2 8h2h', 'd dh p3 Ad7c', 'p3 cbr 5500000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 45
+players = ['CAREY', 'SPITALE', 'DAUPHINAIS']
+finishing_stacks = [103400000, 105900000, 64400000]
+_time = '1:35:42'
+
+[46]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [105900000, 64400000, 103400000]
+actions = ['d dh p1 QcTd', 'd dh p2 Js9s', 'd dh p3 Th6s', 'p3 f', 'p1 cc', 'p2 cc', 'd db 3hKd9d', 'p1 cbr 3000000', 'p2 cc', 'd db Jd', 'p1 cbr 10000000', 'p2 cc', 'd db 3d', 'p1 cc', 'p2 cc', 'p1 sm QcTd', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 46
+players = ['SPITALE', 'DAUPHINAIS', 'CAREY']
+finishing_stacks = [123900000, 46400000, 103400000]
+_time = '1:37:00'
+
+[47]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [46400000, 103400000, 123900000]
+actions = ['d dh p1 Th2s', 'd dh p2 7s7d', 'd dh p3 9c3s', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 47
+players = ['DAUPHINAIS', 'CAREY', 'SPITALE']
+finishing_stacks = [45100000, 104700000, 123900000]
+_time = '1:40:24'
+
+[48]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [104700000, 123900000, 45100000]
+actions = ['d dh p1 9s8c', 'd dh p2 3h2s', 'd dh p3 7d4c', 'p3 f', 'p1 cc', 'p2 cc', 'd db 6sAd6d', 'p1 cbr 2500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 48
+players = ['CAREY', 'SPITALE', 'DAUPHINAIS']
+finishing_stacks = [109700000, 118900000, 45100000]
+_time = '1:41:30'
+
+[49]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [118900000, 45100000, 109700000]
+actions = ['d dh p1 8d5d', 'd dh p2 KhQc', 'd dh p3 7d2h', 'p3 f', 'p1 cc', 'p2 cbr 42600000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 49
+players = ['SPITALE', 'DAUPHINAIS', 'CAREY']
+finishing_stacks = [116400000, 47600000, 109700000]
+_time = '1:43:12'
+
+[50]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [47600000, 109700000, 116400000]
+actions = ['d dh p1 KdTc', 'd dh p2 Jd5c', 'd dh p3 Ks8d', 'p3 cbr 5000000', 'p1 cc', 'p2 f', 'd db Kh3d7d', 'p1 cc', 'p3 cc', 'd db 3s', 'p1 cbr 6000000', 'p3 cc', 'd db Td', 'p1 cc', 'p3 cc', 'p1 sm KdTc', 'p3 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 50
+players = ['DAUPHINAIS', 'CAREY', 'SPITALE']
+finishing_stacks = [63600000, 104700000, 105400000]
+_time = '1:44:24'
+
+[51]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [104700000, 105400000, 63600000]
+actions = ['d dh p1 Td2s', 'd dh p2 9h6s', 'd dh p3 8s6c', 'p3 f', 'p1 cc', 'p2 cc', 'd db QcQs7c', 'p1 cc', 'p2 cc', 'd db 5s', 'p1 cc', 'p2 cbr 7500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 51
+players = ['CAREY', 'SPITALE', 'DAUPHINAIS']
+finishing_stacks = [102200000, 107900000, 63600000]
+_time = '1:47:42'
+
+[52]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0]
+blinds_or_straddles = [1300000, 2500000, 0]
+min_bet = 2500000
+starting_stacks = [107900000, 63600000, 102200000]
+actions = ['d dh p1 9c3d', 'd dh p2 7s5s', 'd dh p3 AdKd', 'p3 cbr 5000000', 'p1 f', 'p2 cc', 'd db 8d4dJc', 'p2 cc', 'p3 cbr 5000000', 'p2 cbr 16000000', 'p3 cbr 56100000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 52
+players = ['SPITALE', 'DAUPHINAIS', 'CAREY']
+finishing_stacks = [106600000, 40100000, 127000000]
+_time = '1:50:18'
+
+[53]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0]
+blinds_or_straddles = [1500000, 3000000, 0]
+min_bet = 3000000
+starting_stacks = [40000000, 127000000, 107000000]
+actions = ['d dh p1 6c5d', 'd dh p2 6s6h', 'd dh p3 ????', 'p3 f', 'p1 cc', 'p2 cbr 40000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 53
+players = ['DAUPHINAIS', 'CAREY', 'SPITALE']
+finishing_stacks = [37000000, 130000000, 107000000]
+_time = '1:54:42'
+
+[54]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0]
+blinds_or_straddles = [1500000, 3000000, 0]
+min_bet = 3000000
+starting_stacks = [130000000, 107000000, 37000000]
+actions = ['d dh p1 AcTd', 'd dh p2 Jd5d', 'd dh p3 Th6c', 'p3 f', 'p1 cc', 'p2 cc', 'd db 4s2s3d', 'p1 cc', 'p2 cbr 3000000', 'p1 cc', 'd db Qs', 'p1 cc', 'p2 cc', 'd db 8d', 'p1 cc', 'p2 cc', 'p1 sm AcTd', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 54
+players = ['CAREY', 'SPITALE', 'DAUPHINAIS']
+finishing_stacks = [139000000, 98000000, 37000000]
+_time = '1:55:12'
+
+[55]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0]
+blinds_or_straddles = [1500000, 3000000, 0]
+min_bet = 3000000
+starting_stacks = [98000000, 37000000, 139000000]
+actions = ['d dh p1 8s5c', 'd dh p2 8d6h', 'd dh p3 5s2h', 'p3 f', 'p1 cc', 'p2 cc', 'd db Tc8h9s', 'p1 cc', 'p2 cc', 'd db Js', 'p1 cc', 'p2 cc', 'd db 7s', 'p1 cbr 31000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 55
+players = ['SPITALE', 'DAUPHINAIS', 'CAREY']
+finishing_stacks = [104000000, 31000000, 139000000]
+_time = '1:57:12'
+
+[56]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0]
+blinds_or_straddles = [1500000, 3000000, 0]
+min_bet = 3000000
+starting_stacks = [31000000, 139000000, 104000000]
+actions = ['d dh p1 Td6h', 'd dh p2 Qh8h', 'd dh p3 9c5d', 'p3 f', 'p1 cc', 'p2 cc', 'd db 4hQd2d', 'p1 cc', 'p2 cbr 6500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 56
+players = ['DAUPHINAIS', 'CAREY', 'SPITALE']
+finishing_stacks = [28000000, 142000000, 104000000]
+_time = '1:59:06'
+
+[57]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0]
+blinds_or_straddles = [1500000, 3000000, 0]
+min_bet = 3000000
+starting_stacks = [142000000, 104000000, 28000000]
+actions = ['d dh p1 Jc3s', 'd dh p2 Tc5s', 'd dh p3 Kh6d', 'p3 cbr 6000000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 57
+players = ['CAREY', 'SPITALE', 'DAUPHINAIS']
+finishing_stacks = [140500000, 98000000, 35500000]
+_time = '2:00:54'
+
+[58]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0]
+blinds_or_straddles = [1500000, 3000000, 0]
+min_bet = 3000000
+starting_stacks = [98000000, 35500000, 140500000]
+actions = ['d dh p1 5h3h', 'd dh p2 9c8h', 'd dh p3 9s4h', 'p3 f', 'p1 cc', 'p2 cc', 'd db 7s3cAs', 'p1 cbr 4000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 58
+players = ['SPITALE', 'DAUPHINAIS', 'CAREY']
+finishing_stacks = [104000000, 29500000, 140500000]
+_time = '2:01:54'
+
+[59]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0]
+blinds_or_straddles = [1500000, 3000000, 0]
+min_bet = 3000000
+starting_stacks = [29500000, 140500000, 104000000]
+actions = ['d dh p1 Kh9d', 'd dh p2 Jd2c', 'd dh p3 7s4c', 'p3 f', 'p1 cbr 29500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 59
+players = ['DAUPHINAIS', 'CAREY', 'SPITALE']
+finishing_stacks = [35500000, 134500000, 104000000]
+_time = '2:03:42'
+
+[60]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0]
+blinds_or_straddles = [1500000, 3000000, 0]
+min_bet = 3000000
+starting_stacks = [134500000, 104000000, 35500000]
+actions = ['d dh p1 ????', 'd dh p2 7d2d', 'd dh p3 Ts9c', 'p3 cbr 6000000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 60
+players = ['CAREY', 'SPITALE', 'DAUPHINAIS']
+finishing_stacks = [133000000, 98000000, 43000000]
+_time = '2:04:36'
+
+[61]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0]
+blinds_or_straddles = [1500000, 3000000, 0]
+min_bet = 3000000
+starting_stacks = [98000000, 43000000, 133000000]
+actions = ['d dh p1 Ks5s', 'd dh p2 8d4h', 'd dh p3 Tc7h', 'p3 f', 'p1 cbr 40000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 61
+players = ['SPITALE', 'DAUPHINAIS', 'CAREY']
+finishing_stacks = [104000000, 37000000, 133000000]
+_time = '2:06:00'
+
+[62]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0]
+blinds_or_straddles = [1500000, 3000000, 0]
+min_bet = 3000000
+starting_stacks = [37000000, 133000000, 104000000]
+actions = ['d dh p1 KsJs', 'd dh p2 Tc7s', 'd dh p3 AsQd', 'p3 cc', 'p1 cbr 37000000', 'p2 f', 'p3 cc', 'p1 sm KsJs', 'p3 sm AsQd', 'd db 5h8dTs', 'd db 7h', 'd db Qs']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 62
+players = ['DAUPHINAIS', 'CAREY', 'SPITALE']
+finishing_stacks = [0, 127000000, 147000000]
+_time = '2:06:54'
+
+[63]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000]
+blinds_or_straddles = [1500000, 3000000]
+min_bet = 3000000
+starting_stacks = [146500000, 127000000]
+actions = ['d dh p1 Ad2s', 'd dh p2 Td3s', 'p2 cc', 'p1 cc', 'd db 7cKdQc', 'p1 cc', 'p2 cbr 3500000', 'p1 cc', 'd db 5c', 'p1 cc', 'p2 cc', 'd db 4s', 'p1 cc', 'p2 cc', 'p1 sm Ad2s', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 63
+players = ['SPITALE', 'CAREY']
+finishing_stacks = [153000000, 120500000]
+_time = '2:12:20'
+
+[64]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000]
+blinds_or_straddles = [1500000, 3000000]
+min_bet = 3000000
+starting_stacks = [120500000, 153000000]
+actions = ['d dh p1 Jh2c', 'd dh p2 KdKc', 'p2 cbr 6000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 64
+players = ['CAREY', 'SPITALE']
+finishing_stacks = [114500000, 159000000]
+_time = '2:15:12'
+
+[65]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000]
+blinds_or_straddles = [1500000, 3000000]
+min_bet = 3000000
+starting_stacks = [159000000, 114500000]
+actions = ['d dh p1 8d4s', 'd dh p2 Jd4d', 'p2 cbr 6000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 65
+players = ['SPITALE', 'CAREY']
+finishing_stacks = [153000000, 120500000]
+_time = '2:16:10'
+
+[66]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000]
+blinds_or_straddles = [1500000, 3000000]
+min_bet = 3000000
+starting_stacks = [120500000, 153000000]
+actions = ['d dh p1 Jc9h', 'd dh p2 9d3c', 'p2 cc', 'p1 cc', 'd db 4s7sAc', 'p1 cc', 'p2 cbr 4500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 66
+players = ['CAREY', 'SPITALE']
+finishing_stacks = [114500000, 159000000]
+_time = '2:17:20'
+
+[67]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000]
+blinds_or_straddles = [1500000, 3000000]
+min_bet = 3000000
+starting_stacks = [159000000, 114500000]
+actions = ['d dh p1 AcJc', 'd dh p2 2h2c', 'p2 cc', 'p1 cbr 10500000', 'p2 cc', 'd db Ts9h3h', 'p1 cc', 'p2 cbr 9000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 67
+players = ['SPITALE', 'CAREY']
+finishing_stacks = [145500000, 128000000]
+_time = '2:18:48'
+
+[68]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000]
+blinds_or_straddles = [1500000, 3000000]
+min_bet = 3000000
+starting_stacks = [128000000, 145500000]
+actions = ['d dh p1 Kh2s', 'd dh p2 8h6c', 'p2 cbr 6000000', 'p1 cc', 'd db JcQh9s', 'p1 cc', 'p2 cbr 5500000', 'p1 cc', 'd db 2d', 'p1 cc', 'p2 cc', 'd db 5c', 'p1 cc', 'p2 cc', 'p1 sm Kh2s', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 68
+players = ['CAREY', 'SPITALE']
+finishing_stacks = [139500000, 134000000]
+_time = '2:21:30'
+
+[69]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000]
+blinds_or_straddles = [1500000, 3000000]
+min_bet = 3000000
+starting_stacks = [134000000, 139500000]
+actions = ['d dh p1 8c5h', 'd dh p2 KsQs', 'p2 cbr 6000000', 'p1 cc', 'd db TsQh3d', 'p1 cc', 'p2 cbr 5000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 69
+players = ['SPITALE', 'CAREY']
+finishing_stacks = [125000000, 148500000]
+_time = '2:24:06'
+
+[70]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000]
+blinds_or_straddles = [1500000, 3000000]
+min_bet = 3000000
+starting_stacks = [148500000, 125000000]
+actions = ['d dh p1 As9d', 'd dh p2 Jc7s', 'p2 cbr 6000000', 'p1 cc', 'd db 6h5h8s', 'p1 cc', 'p2 cc', 'd db Kh', 'p1 cc', 'p2 cbr 6500000', 'p1 cc', 'd db Ts', 'p1 cc', 'p2 cc', 'p1 sm As9d', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 70
+players = ['CAREY', 'SPITALE']
+finishing_stacks = [161000000, 112500000]
+_time = '2:25:16'
+
+[71]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000]
+blinds_or_straddles = [1500000, 3000000]
+min_bet = 3000000
+starting_stacks = [112500000, 161000000]
+actions = ['d dh p1 QdTs', 'd dh p2 Jd2h', 'p2 cc', 'p1 cc', 'd db 2cAsKc', 'p1 cc', 'p2 cc', 'd db Th', 'p1 cc', 'p2 cc', 'd db 3d', 'p1 cbr 4000000', 'p2 cc', 'p1 sm QdTs', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 71
+players = ['SPITALE', 'CAREY']
+finishing_stacks = [119500000, 154000000]
+_time = '2:27:28'
+
+[72]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000]
+blinds_or_straddles = [1500000, 3000000]
+min_bet = 3000000
+starting_stacks = [154000000, 119500000]
+actions = ['d dh p1 Jd6c', 'd dh p2 Td9s', 'p2 cbr 6000000', 'p1 cc', 'd db Ah5h2d', 'p1 cc', 'p2 cbr 4500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 72
+players = ['CAREY', 'SPITALE']
+finishing_stacks = [145000000, 128500000]
+_time = '2:30:00'
+
+[73]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000]
+blinds_or_straddles = [1500000, 3000000]
+min_bet = 3000000
+starting_stacks = [128500000, 145000000]
+actions = ['d dh p1 As2c', 'd dh p2 9c3s', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 73
+players = ['SPITALE', 'CAREY']
+finishing_stacks = [130000000, 143500000]
+_time = '2:31:24'
+
+[74]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000]
+blinds_or_straddles = [1500000, 3000000]
+min_bet = 3000000
+starting_stacks = [143500000, 130000000]
+actions = ['d dh p1 Ah5s', 'd dh p2 Js3d', 'p2 cc', 'p1 cc', 'd db 9h2hKd', 'p1 cc', 'p2 cbr 3500000', 'p1 cc', 'd db Ac', 'p1 cc', 'p2 cc', 'd db 8h', 'p1 cbr 9500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 74
+players = ['CAREY', 'SPITALE']
+finishing_stacks = [150000000, 123500000]
+_time = '2:32:04'
+
+[75]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000]
+blinds_or_straddles = [1500000, 3000000]
+min_bet = 3000000
+starting_stacks = [123500000, 150000000]
+actions = ['d dh p1 Td5d', 'd dh p2 8h6h', 'p2 cc', 'p1 cc', 'd db QdAh9c', 'p1 cc', 'p2 cbr 3000000', 'p1 cbr 9000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 75
+players = ['SPITALE', 'CAREY']
+finishing_stacks = [129500000, 144000000]
+_time = '2:34:18'
+
+[76]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000]
+blinds_or_straddles = [1500000, 3000000]
+min_bet = 3000000
+starting_stacks = [144000000, 129500000]
+actions = ['d dh p1 6h5c', 'd dh p2 Qs3h', 'p2 cc', 'p1 cc', 'd db 7d9sKh', 'p1 cc', 'p2 cbr 3000000', 'p1 cbr 9000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 76
+players = ['CAREY', 'SPITALE']
+finishing_stacks = [150000000, 123500000]
+_time = '2:36:38'
+
+[77]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000]
+blinds_or_straddles = [1500000, 3000000]
+min_bet = 3000000
+starting_stacks = [123500000, 150000000]
+actions = ['d dh p1 Qs4s', 'd dh p2 Qh5d', 'p2 cbr 6000000', 'p1 cc', 'd db 5h6c6s', 'p1 cc', 'p2 cc', 'd db 2s', 'p1 cbr 17500000', 'p2 cc', 'd db 8c', 'p1 cc', 'p2 cc', 'p1 sm Qs4s', 'p2 sm Qh5d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 77
+players = ['SPITALE', 'CAREY']
+finishing_stacks = [97000000, 176500000]
+_time = '2:38:26'
+
+[78]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000]
+blinds_or_straddles = [1500000, 3000000]
+min_bet = 3000000
+starting_stacks = [176500000, 97000000]
+actions = ['d dh p1 Kd6d', 'd dh p2 Ts2s', 'p2 cc', 'p1 cc', 'd db 3d9d3s', 'p1 cc', 'p2 cbr 3000000', 'p1 cc', 'd db 4s', 'p1 cc', 'p2 cbr 12000000', 'p1 cc', 'd db 8s', 'p1 cc', 'p2 cbr 79000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 78
+players = ['CAREY', 'SPITALE']
+finishing_stacks = [155500000, 118000000]
+_time = '2:41:52'
+
+[79]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000]
+blinds_or_straddles = [1500000, 3000000]
+min_bet = 3000000
+starting_stacks = [118000000, 155500000]
+actions = ['d dh p1 9h4s', 'd dh p2 Js2s', 'p2 cc', 'p1 cc', 'd db 7sAc6c', 'p1 cc', 'p2 cc', 'd db Qc', 'p1 cc', 'p2 cc', 'd db 4h', 'p1 cbr 4500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 79
+players = ['SPITALE', 'CAREY']
+finishing_stacks = [121000000, 152500000]
+_time = '2:45:10'
+
+[80]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000]
+blinds_or_straddles = [1500000, 3000000]
+min_bet = 3000000
+starting_stacks = [152500000, 121000000]
+actions = ['d dh p1 6c4c', 'd dh p2 Qc8s', 'p2 cc', 'p1 cc', 'd db 3dKdQh', 'p1 cc', 'p2 cbr 3000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 80
+players = ['CAREY', 'SPITALE']
+finishing_stacks = [146500000, 127000000]
+_time = '2:47:34'
+
+[81]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000]
+blinds_or_straddles = [1500000, 3000000]
+min_bet = 3000000
+starting_stacks = [127000000, 146500000]
+actions = ['d dh p1 QsTc', 'd dh p2 Ac7d', 'p2 cbr 6000000', 'p1 cc', 'd db JsJc9s', 'p1 cc', 'p2 cc', 'd db Qc', 'p1 cbr 9000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 81
+players = ['SPITALE', 'CAREY']
+finishing_stacks = [133000000, 140500000]
+_time = '2:49:02'
+
+[82]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000]
+blinds_or_straddles = [1500000, 3000000]
+min_bet = 3000000
+starting_stacks = [140500000, 133000000]
+actions = ['d dh p1 Jh7d', 'd dh p2 8c5s', 'p2 cbr 6000000', 'p1 cc', 'd db 2cAs2h', 'p1 cc', 'p2 cbr 4000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 82
+players = ['CAREY', 'SPITALE']
+finishing_stacks = [131500000, 142000000]
+_time = '2:51:20'
+
+[83]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000]
+blinds_or_straddles = [1500000, 3000000]
+min_bet = 3000000
+starting_stacks = [142000000, 131500000]
+actions = ['d dh p1 As5c', 'd dh p2 9s5s', 'p2 cbr 6000000', 'p1 cc', 'd db Ah6sQh', 'p1 cc', 'p2 cbr 5500000', 'p1 cc', 'd db 9c', 'p1 cc', 'p2 cc', 'd db 2s', 'p1 cbr 19000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 83
+players = ['SPITALE', 'CAREY']
+finishing_stacks = [153500000, 120000000]
+_time = '2:52:56'
+
+[84]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000]
+blinds_or_straddles = [2000000, 4000000]
+min_bet = 4000000
+starting_stacks = [120000000, 153500000]
+actions = ['d dh p1 Kh8d', 'd dh p2 2s2h', 'p2 cc', 'p1 cc', 'd db 4h6s6c', 'p1 cc', 'p2 cc', 'd db 3s', 'p1 cc', 'p2 cbr 5500000', 'p1 cc', 'd db Ah', 'p1 cc', 'p2 cbr 8500000', 'p1 cc', 'p2 sm 2s2h', 'p1 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 84
+players = ['CAREY', 'SPITALE']
+finishing_stacks = [98000000, 175500000]
+_time = '2:56:58'
+
+[85]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 4000000]
+blinds_or_straddles = [2000000, 4000000]
+min_bet = 4000000
+starting_stacks = [175500000, 98000000]
+actions = ['d dh p1 AcTs', 'd dh p2 2h2c', 'p2 cc', 'p1 cbr 14000000', 'p2 cbr 98000000', 'p1 cc', 'p2 sm 2h2c', 'p1 sm AcTs', 'd db Th2d5h', 'd db Ah', 'd db Ad']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 85
+players = ['SPITALE', 'CAREY']
+finishing_stacks = [273500000, 0]
+_time = '3:00:30'

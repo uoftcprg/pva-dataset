@@ -1,0 +1,323 @@
+{"frame": 1001, "corner": "NONE", "players": "NONE"}
+{"frame": 1002, "corner": "NONE", "players": "NONE"}
+{"frame": 1003, "table": "NONE", "players": "NONE", "corner": "NONE"}
+{"frame": 1004, "corner": "OTHER: GGPOKER, ClubGG", "players": "NONE"}
+{"frame": 1005, "players": "NONE", "corner": "OTHER: GGPOKER, Club GG"}
+{"frame": 1006, "corner": "NONE", "players": "NONE", "table": "HEADER: BLINDS 400K/800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D"}
+{"frame": 1007, "players": "NONE", "corner": "NONE"}
+{"frame": 1008, "corner": "NONE", "players": "NONE"}
+{"frame": 1009, "players": "DZIVIELEVSKI | Jc 8s 5h 4s 3h |  | \nCATES | ?? ?? ?? ?? ?? | RAISE TO 1.6M |", "corner": "POT: 2,400,000\nOTHER: WSOP EVENT #56 - $50K PPC / LIMIT 2-7 TRIPLE DRAW", "table": "HEADER: BLINDS 400K/800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D"}
+{"frame": 1010, "corner": "POT: 2,400,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | Jc 8s 5h 4s 3h | | 7.3M\nCATES | ?? ?? ?? ?? ?? | RAISE TO 1.6M | 23.9M"}
+{"frame": 1011, "corner": "POT: 4,000,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | Jc 8s 5h 4s 3h | RE-RAISE TO 2.4M | 5.7M\nCATES | ?? ?? ?? ?? ?? | RAISE TO 1.6M | 23.9M"}
+{"frame": 1012, "corner": "POT: 4,000,000\nOTHER: WSOP EVENT #56 - $50K PPC / LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | Jc 8s 5h 4s 3h | RE-RAISE TO 2.4M | 5.7M\nCATES | ?? ?? ?? ?? ?? | RAISE TO 1.6M | 23.9M", "table": "HEADER: BLINDS 400K/800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D"}
+{"frame": 1013, "players": "Dzivielevski | Jc 8s 5h 4s 3h | RE-RAISE TO 2.4M | 5.7M\nCates | As Ad 7c 6c 2h | RAISE TO 1.6M | 23.9M", "corner": "POT: 4,000,000\nOTHER: WSOP EVENT #56 - $50K PPC; LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1014, "corner": "POT: 4,800,000\nOTHER: WSOP EVENT #56 - $50K PPC; LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | Jc 8s 5h 4s 3h | RE-RAISE TO 2.4M | 5.7M\nCATES | As Ad 7c 6c 2h | CALL 800K | 23.1M"}
+{"frame": 1015, "table": "HEADER: BLINDS 400K / 800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D", "players": "DZIVIELEVSKI | Jc 8s 5h 4s 3h | | 5.7M\nCATES | As Ad 7c 6c 2h | | 23.1M", "corner": "POT: 4,800,000\nOTHER: WSOP EVENT #56 - $50K PPC LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1016, "players": "DZIVIELEVSKI | ?? ?? ?? ?? Jc |  | 5.7M\nCATES | As Ad 7c 6c 2h |  | 23.1M", "corner": "POT: 4,800,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1017, "players": "DZIVIELEVSKI | 8s 5h 4s 3h Jc | | 5.7M\nCATES | As Ad 7c 6c 2h | | 23.1M", "corner": "POT: 4,800,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1018, "table": "HEADER: BLINDS 400K / 800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D", "players": "DZIVIELEVSKI | 8s 5h 4s 3h Jc | DRAWS 1 | 5.7M\nCATES | As Ad 7c 6c 2h | | 23.1M", "corner": "POT: 4,800,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1019, "players": "DZIVIELEVSKI | 8s 5h 4s 3h Jc | DRAWS 1 | 5.7M\nCATES | As Ad 7c 6c 2h | | 23.1M", "corner": "POT: 4,800,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1020, "players": "DZIVIELEVSKI | 8s 5h 4s 3h Jc | DRAWS 1 | 5.7M\nCATES | As Ad 7c 6c 2h | | 23.1M", "corner": "POT: 4,800,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1021, "table": "HEADER: BLINDS 400K/800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D", "players": "DZIVIELEVSKI | 8s 5h 4s 3h Jc | DRAWS 1 | 5.7M\nCATES | As Ad 7c 6c 2h | | 23.1M", "corner": "POT: 4,800,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1022, "players": "DZIVIELEVSKI | 8s 5h 4s 3h Jc | | 5.7M\nCATES | 7c 6c 2h As Ad | | 23.1M", "corner": "POT: 4,800,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1023, "players": "DZIVIELEVSKI | 8s 5h 4s 3h Jc | | 5.7M\nCATES | 7c 6c 2h As Ad | | 23.1M", "corner": "POT: 4,800,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1024, "corner": "POT: 4,800,000\nOTHER: WSOP EVENT #56 - $50K PPC LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 5h 4s 3h Jc | | 5.7M\nCATES | 7c 6c 2h As Ad | | 23.1M", "table": "HEADER: BLINDS 400K / 800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D"}
+{"frame": 1025, "players": "DZIVIELEVSKI | 8s 5h 4s 3h | | 5.7M\nCATES | 7c 6c | | 23.1M", "corner": "POT: 4,800,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1026, "players": "DZIVIELEVSKI | 8s 5h 4s 3h 3d | | 5.7M\nCATES | 9s 7c 6c 3s 2h | | 23.1M", "corner": "POT: 4,800,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1027, "table": "HEADER: BLINDS 400K/800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D", "corner": "POT: 4,800,000\nOTHER: WSOP EVENT #56 - $50K PPC; LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 5h 4s 3h 3d | | 5.7M\nCATES | 9s 7c 6c 3s 2h | | 23.1M"}
+{"frame": 1028, "corner": "POT: 4,800,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 5h 4s 3h 3d |  | 5.7M\nCATES | 9s 7c 6c 3s 2h |  | 23.1M"}
+{"frame": 1029, "players": "DZIVIELEVSKI | 8s 5h 4s 3h 3d | | 5.7M\nCATES | 9s 7c 6c 3s 2h | | 23.1M", "corner": "POT: 4,800,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1030, "table": "HEADER: BLINDS 400K / 800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D", "players": "DZIVIELEVSKI | 8s 5h 4s 3h 3d | | 5.7M\nCATES | 9s 7c 6c 3s 2h | | 23.1M", "corner": "POT: 4,800,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1031, "corner": "POT: 5,600,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 5h 4s 3h 3d | BET 800K | 4.9M\nCATES | 9s 7c 6c 3s 2h | | 23.1M"}
+{"frame": 1032, "players": "DZIVIELEVSKI | 8s 5h 4s 3h 3d | BET 800K | 4.9M\nCATES | 9s 7c 6c 3s 2h | | 23.1M", "corner": "POT: 5,600,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1033, "corner": "POT: 5,600\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 5h 4s 3h 3d | BET 800K | 4.9M\nCATES | 9s 7c 6c 3s 2h | | 23.1M", "table": "HEADER: BLINDS 400K / 800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D"}
+{"frame": 1034, "players": "DZIVIELEVSKI | 8s 5h 4s 3h 3d | BET 800K | 4.9M\nCATES | 9s 7c 6c 3s 2h | CALL 800K | 22.3M", "corner": "POT: 6,400,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1035, "corner": "POT: 6,400,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 5h 4s ?? 3h | | 4.9M\nCATES | 9s 7c 6c 3s 2h | | 22.3M"}
+{"frame": 1036, "table": "HEADER: BLINDS 400K/800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D", "players": "DZIVIELEVSKI | 8s 5h 4s 3d 3h | | 4.9M\nCATES | 9s 7c 6c 3s 2h | | 22.3M", "corner": "POT: 6,400,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1037, "corner": "POT: 6,400,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 5h 4s 3d 3h | DRAWS 1 | 4.9M\nCATES | 9s 7c 6c 3s 2h | | 22.3M"}
+{"frame": 1038, "corner": "POT: 6,400,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 5h 4s 3d 3h | DRAWS 1 | 4.9M\nCATES | 7c 6c 3s 2h 9s | | 22.3M"}
+{"frame": 1039, "players": "DZIVIELEVSKI | 8s 5h 4s 3d 3h | | 4.9M\nCATES | 7c 6c 3s 2h 9s | | 22.3M", "corner": "POT: 6,400,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "table": "HEADER: BLINDS 400K/800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D"}
+{"frame": 1040, "players": "DZIVIELEVSKI | 8s 5h 4s 3d 3h | | 4.9M\nCATES | 7c 6c 4h 3s 2h | | 22.3M", "corner": "POT: 6,400,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1041, "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 4.9M\nCATES | 7c 6c 4h 3s 2h | | 22.3M", "corner": "POT: 6,400,000\nOTHER: WSOP EVENT #56 - $50K PPC; LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1042, "table": "HEADER: BLINDS 400K / 800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D", "corner": "POT: 6,400,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 4.9M\nCATES | 7c 6c 4h 3s 2h | | 22.3M"}
+{"frame": 1043, "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 4.9M\nCATES | 7c 6c 4h 3s 2h | | 22.3M", "corner": "POT: 6,400,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1044, "corner": "POT: 6,400,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 4.9M\nCATES | 7c 6c 4h 3s 2h | | 22.3M"}
+{"frame": 1045, "table": "HEADER: BLINDS 400K/800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D", "corner": "POT: 6,400,000\nOTHER: WSOP EVENT #56 - $50K PPC / LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 4.9M\nCATES | 7c 6c 4h 3s 2h | | 22.3M"}
+{"frame": 1046, "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 4.9M\nCATES | 7c 6c 4h 3s 2h | | 22.3M", "corner": "POT: 6,400,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1047, "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 4.9M\nCATES | 7c 6c 4h 3s 2h | | 22.3M", "corner": "POT: 6,400,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1048, "table": "HEADER: BLINDS 400K / 800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D", "corner": "POT: 6,400,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 4.9M\nCATES | 7c 6c 4h 3s 2h | | 22.3M"}
+{"frame": 1049, "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | BET 1.6M | 3.3M\nCATES | 7c 6c 4h 3s 2h | | 22.3M", "corner": "POT: 8,000,000\nOTHER: WSOP EVENT #56 - $50K PPC; LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1050, "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | BET 1.6M | 3.3M\nCATES | 7c 6c 4h 3s 2h | | 22.3M", "corner": "POT: 8,000,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1051, "table": "HEADER: BLINDS 400K/800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D", "corner": "POT: 8,000,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | BET 1.6M | 3.3M\nCATES | 7c 6c 4h 3s 2h | | 22.3M"}
+{"frame": 1052, "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | BET 1.6M | 3.3M\nCATES | 7c 6c 4h 3s 2h | | 22.3M", "corner": "POT: 8,000,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1053, "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | BET 1.6M | 3.3M\nCATES | 7c 6c 4h 3s 2h | | 22.3M", "corner": "POT: 8,000,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1054, "table": "HEADER: BLINDS 400K / 800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | BET 1.6M | 3.3M\nCATES | 7c 6c 4h 3s 2h | RAISE TO 3.2M | 19.1M", "corner": "POT: 11,200,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1055, "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | BET 1.6M | 3.3M\nCATES | 7c 6c 4h 3s 2h | RAISE TO 3.2M | 19.1M", "corner": "POT: 11,200,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1056, "corner": "POT: 11,200,000\nOTHER: WSOP EVENT #56 - $50K PPC; LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | BET 1.6M | 3.3M\nCATES | 7c 6c 4h 3s 2h | RAISE TO 3.2M | 19.1M"}
+{"frame": 1057, "corner": "POT: 11,200,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | BET 1.6M | 3.3M\nCATES | 7c 6c 4h 3s 2h | RAISE TO 3.2M | 19.1M", "table": "HEADER: BLINDS 400K/800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D"}
+{"frame": 1058, "corner": "POT: 11,200,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | BET 1.6M | 3.3M\nCATES | 7c 6c 4h 3s 2h | RAISE TO 3.2M | 19.1M"}
+{"frame": 1059, "corner": "POT: 11,200,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | BET 1.6M | 3.3M\nCATES | 7c 6c 4h 3s 2h | RAISE TO 3.2M | 19.1M"}
+{"frame": 1060, "corner": "POT: 11,200,000\nOTHER: WSOP EVENT #56 - $50K PPC / LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | BET 1.6M | 3.3M\nCATES | 7c 6c 4h 3s 2h | RAISE TO 3.2M | 19.1M", "table": "HEADER: BLINDS 400K / 800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D"}
+{"frame": 1061, "corner": "POT: 11,200,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | BET 1.6M | 3.3M\nCATES | 7c 6c 4h 3s 2h | RAISE TO 3.2M | 19.1M"}
+{"frame": 1062, "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | BET 1.6M | 3.3M\nCATES | 7c 6c 4h 3s 2h | RAISE TO 3.2M | 19.1M", "corner": "POT: 11,200,000\nOTHER: WSOP EVENT #56 - $50K PPC / LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1063, "corner": "POT: 11,200,000\nOTHER: WSOP EVENT #56 - $50K PPC, LIMIT 2-7 TRIPLE DRAW", "table": "HEADER: BLINDS 400K / 800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | BET 1.6M | 3.3M\nCATES | 7c 6c 4h 3s 2h | RAISE TO 3.2M | 19.1M"}
+{"frame": 1064, "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | BET 1.6M | 3.3M\nCATES | 7c 6c 4h 3s 2h | RAISE TO 3.2M | 19.1M", "corner": "POT: 11,200,000\nOTHER: WSOP EVENT #56 - $50K PPC / LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1065, "corner": "POT: 11,200,000\nOTHER: WSOP EVENT #56 - $50K PPC LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | BET 1.6M | 3.3M\nCATES | 7c 6c 4h 3s 2h | RAISE TO 3.2M | 19.1M"}
+{"frame": 1066, "corner": "POT: 11,200,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "table": "HEADER: BLINDS 400K/800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | BET 1.6M | 3.3M\nCATES | 7c 6c 4h 3s 2h | RAISE TO 3.2M | 19.1M"}
+{"frame": 1067, "corner": "POT: 11,200,000\nOTHER: WSOP EVENT #56 - $50K PPC; LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | BET 1.6M | 3.3M\nCATES | 7c 6c 4h 3s 2h | RAISE TO 3.2M | 19.1M"}
+{"frame": 1068, "corner": "POT: 11,200,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | BET 1.6M | 3.3M\nCATES | 7c 6c 4h 3s 2h | RAISE TO 3.2M | 19.1M"}
+{"frame": 1069, "table": "HEADER: BLINDS 400K/800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | BET 1.6M | 3.3M\nCATES | 7c 6c 4h 3s 2h | RAISE TO 3.2M | 19.1M", "corner": "POT: 11,200,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1070, "corner": "POT: 12,800,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | CALL 1.6M |\nCATES | 7c 6c 4h 3s 2h | RAISE TO 3.2M | 19.1M"}
+{"frame": 1071, "corner": "POT: 12,800,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 1.7M\nCATES | 7c 6c 4h 3s 2h | | 19.1M"}
+{"frame": 1072, "table": "HEADER: BLINDS 400K/800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 1.7M\nCATES | 7c 6c 4h 3s 2h | | 19.1M", "corner": "POT: 12,800,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1073, "corner": "POT: 12,800,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 1.7M\nCATES | 7c 6c 4h 3s 2h | | 19.1M"}
+{"frame": 1074, "corner": "POT: 12,800,000\nOTHER: WSOP EVENT #56 - $50K PPC; LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d |  | 1.7M\nCATES | 7c 6c 4h 3s 2h |  | 19.1M"}
+{"frame": 1075, "corner": "POT: 12,800,000\nOTHER: WSOP EVENT #56 - $50K PPC; LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 1.7M\nCATES | 7c 6c 4h 3s 2h | | 19.1M", "table": "HEADER: BLINDS 400K/800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D"}
+{"frame": 1076, "corner": "POT: 12,800,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | STANDS PAT | 1.7M\nCATES | 7c 6c 4h 3s 2h | | 19.1M"}
+{"frame": 1077, "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | STANDS PAT | 1.7M\nCATES | 7c 6c 4h 3s 2h | | 19.1M", "corner": "POT: 12,800,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1078, "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | STANDS PAT | 1.7M\nCATES | 7c 6c 4h 3s 2h | STANDS PAT | 19.1M", "table": "HEADER: BLINDS 400K/800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D", "corner": "POT: 12,800,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1079, "corner": "POT: 12,800,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 1.7M\nCATES | 7c 6c 4h 3s 2h | | 19.1M"}
+{"frame": 1080, "corner": "POT: 12,800,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 1.7M\nCATES | 7c 6c 4h 3s 2h | | 19.1M"}
+{"frame": 1081, "corner": "POT: 12,800,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | CHECK | 1.7M\nCATES | 7c 6c 4h 3s 2h | | 19.1M", "table": "HEADER: BLINDS 400K / 800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D"}
+{"frame": 1082, "corner": "POT: 14,400,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | CHECK | 1.7M\nCATES | 7c 6c 4h 3s 2h | BET 1.6M |"}
+{"frame": 1083, "corner": "POT: 14,400,000\nOTHER: WSOP EVENT #56 - $50K PPC / LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | CHECK | 1.7M\nCATES | 7c 6c 4h 3s 2h | BET 1.6M | 17.5M"}
+{"frame": 1084, "table": "HEADER: BLINDS 400K/800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D", "corner": "POT: 14,400,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | CHECK | 1.7M\nCATES | 7c 6c 4h 3s 2h | BET 1.6M | 17.5M"}
+{"frame": 1085, "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | CALL 1.6M | 100K\nCATES | 7c 6c 4h 3s 2h | +8M |", "corner": "POT: 16,000,000\nOTHER: WSOP EVENT #56 - $50K PPC / LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1086, "corner": "POT: 16,000,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 100K\nCATES | 7c 6c 4h 3s 2h | | 33.5M"}
+{"frame": 1087, "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 100K\nCATES | 7c 6c 4h 3s 2h | +8M | 33.5M", "table": "HEADER: BLINDS 400K / 800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D", "corner": "POT: 16,000,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1088, "corner": "POT: 16,000,000\nOTHER: WSOP EVENT #56 - $50K PPC LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 100K\nCATES | 7c 6c 4h 3s 2h | +8M | 33.5M"}
+{"frame": 1089, "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 100K\nCATES | 7c 6c 4h 3s 2h | +8M | 33.5M", "corner": "POT: 16,000,000\nOTHER: WSOP EVENT #56 - $50K PPC / LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1090, "corner": "POT: 16,000,000\nOTHER: WSOP EVENT #56 - $50K PPC / LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 100K\nCATES | 7c 6c 4h 3s 2h | +8M | 33.5M", "table": "HEADER: BLINDS 400K/800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D"}
+{"frame": 1091, "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 100K\nCATES | 7c 6c 4h 3s 2h | +8M | 33.5M", "corner": "POT: 16,000,000\nOTHER: WSOP EVENT #56 - $50K PPC; LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1092, "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 100K\nCATES | 7c 6c 4h 3s 2h | +8M | 33.5M", "corner": "POT: 16,000,000\nOTHER: WSOP EVENT #56 - $50K PPC LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1093, "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 100K\nCATES | 7c 6c 4h 3s 2h | +8M | 33.5M", "corner": "POT: 16,000,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "table": "HEADER: BLINDS 400K / 800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D"}
+{"frame": 1094, "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 100K\nCATES | 7c 6c 4h 3s 2h | +8M | 33.5M", "corner": "POT: 16,000,000\nOTHER: WSOP EVENT #56 - $50K PPC / LIMIT 2-7 TRIPLE DRAW"}
+{"frame": 1095, "corner": "POT: 16,000,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 100K\nCATES | 7c 6c 4h 3s 2h | | 33.5M"}
+{"frame": 1096, "corner": "POT: 16,000,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: LIMIT 2-7 TRIPLE DRAW", "table": "HEADER: BLINDS 400K / 800K\nDZIVIELEVSKI 8,100,000 BB\nCATES 25,500,000 D", "players": "DZIVIELEVSKI | 8s 7d 5h 4s 3d | | 100K\nCATES | 7c 6c 4h 3s 2h | | 33.5M"}
+{"frame": 1097, "players": "NONE", "corner": "NONE"}
+{"frame": 1098, "corner": "NONE", "players": "The visible portion shows only a partial overlay at the bottom edge reading \"#1 FREE POKER\" (cut off), with no player boxes, names, cards, actions, or stack counts visible in this frame.\n\nNONE"}
+{"frame": 1099, "players": "The visible portion of the frame shows no player boxes, only the back of a seated person's head and shoulders, a dark jacket with partial text reading \"...REE POKER AN...\", and part of the broadcast table and background. There are no player name, card, action, or stack boxes in this lower-left region.\n\nNONE", "corner": "OTHER: Stor (partially visible, cut off at frame edge)", "table": "HEADER: BLINDS 400K/800K\nDZIVIELEVSKI 100,000 D\nCATES 33,500,000 BB"}
+{"frame": 1100, "corner": "NONE", "players": "NONE"}
+{"frame": 1101, "players": "NONE", "corner": "NONE"}
+{"frame": 1102, "players": "The visible portion shows a person's clasped hands resting on a desk, a red illuminated ledge, and a pink-lettered banner reading partially \"GOP...\" with a striped-shirted figure at the right edge. There are no player boxes, cards, actions, or stack counts visible in this frame.\n\nNONE", "corner": "NONE", "table": "HEADER: BLINDS 400K/800K\nDZIVIELEVSKI 100,000 D\nCATES 33,500,000 BB"}
+{"frame": 1103, "corner": "NONE", "players": "NONE"}
+{"frame": 1104, "players": "NONE", "corner": "NONE"}
+{"frame": 1105, "players": "NONE", "table": "NONE", "corner": "NONE"}
+{"frame": 1106, "corner": "NONE", "players": "NONE"}
+{"frame": 1107, "corner": "NONE", "players": "NONE"}
+{"frame": 1108, "table": "NONE", "corner": "NONE", "players": "NONE"}
+{"frame": 1109, "players": "NONE", "corner": "NONE"}
+{"frame": 1110, "players": "NONE", "corner": "OTHER: Club GG\nOTHER: PokerStars (partial logo, text not fully legible)"}
+{"frame": 1111, "corner": "OTHER: Club G", "players": "NONE", "table": "NONE"}
+{"frame": 1112, "players": "NONE", "corner": "NONE"}
+{"frame": 1113, "players": "NONE", "corner": "NONE"}
+{"frame": 1114, "table": "NONE", "corner": "NONE", "players": "NONE"}
+{"frame": 1115, "corner": "NONE", "players": "NONE"}
+{"frame": 1116, "corner": "NONE", "players": "NONE"}
+{"frame": 1117, "players": "NONE", "corner": "NONE", "table": "NONE"}
+{"frame": 1118, "corner": "NONE", "players": "NONE"}
+{"frame": 1119, "players": "NONE", "corner": "NONE"}
+{"frame": 1120, "corner": "NONE", "table": "NONE", "players": "NONE"}
+{"frame": 1121, "players": "NONE", "corner": "NONE"}
+{"frame": 1122, "players": "NONE", "corner": "NONE"}
+{"frame": 1123, "corner": "NONE", "table": "NONE", "players": "NONE"}
+{"frame": 1124, "players": "NONE", "corner": "NONE"}
+{"frame": 1125, "corner": "OTHER: GGPOKER / ClubGG", "players": "NONE"}
+{"frame": 1126, "corner": "NONE", "players": "NONE", "table": "NONE"}
+{"frame": 1127, "players": "NONE", "corner": "NONE"}
+{"frame": 1128, "corner": "OTHER: GGPOKER, ClubGG", "players": "NONE"}
+{"frame": 1129, "table": "NONE", "corner": "NONE", "players": "NONE"}
+{"frame": 1130, "players": "NONE", "corner": "NONE"}
+{"frame": 1131, "corner": "OTHER: GGPOKER, ClubGG", "players": "NONE"}
+{"frame": 1132, "corner": "NONE", "players": "NONE", "table": "NONE"}
+{"frame": 1133, "corner": "NONE", "players": "NONE"}
+{"frame": 1134, "players": "NONE", "corner": "NONE"}
+{"frame": 1135, "players": "NONE", "corner": "NONE", "table": "HEADER: BLINDS 200K/400K | BB ANTE 600K\nDZIVIELEVSKI 2,200,000 D\nCATES 31,400,000 BB"}
+{"frame": 1136, "corner": "NONE", "players": "NONE"}
+{"frame": 1137, "corner": "NONE", "players": "NONE"}
+{"frame": 1138, "players": "NONE", "corner": "OTHER: #", "table": "HEADER: BLINDS 200K / 400K | BB ANTE 600K\nDZIVIELEVSKI D 2,200,000\nCATES BB 31,400,000"}
+{"frame": 1139, "corner": "NONE", "players": "NONE"}
+{"frame": 1140, "corner": "OTHER: #", "players": "NONE"}
+{"frame": 1141, "table": "HEADER: BLINDS 200K / 400K | BB ANTE 600K\nDZIVIELEVSKI 2,200,000 D\nCATES 31,400,000 BB", "corner": "I can't make out any poker graphics in this frame. The visible area shows a person in a white shirt and a dark-clothed figure in the foreground, with a blurred background and a small green \"#\" mark at the right edge. No community cards, pot amount, or event text are legible.\n\nNONE", "players": "NONE"}
+{"frame": 1142, "players": "NONE", "corner": "OTHER: #1 FE..."}
+{"frame": 1143, "corner": "OTHER: #1 FREE POKER", "players": "NONE"}
+{"frame": 1144, "corner": "OTHER: #1 F", "players": "The visible portion of this frame is the lower-left corner, and it shows no player boxes, cards, action text, or stack counts. What's visible is a man in a grey hoodie and glasses standing behind a red-lit desk with a monitor, the top of a table with \"ClubGG\" and \"GGPOKER\" logos at the bottom, and a partial figure at the far left edge. No player name plates or card graphics appear in this crop.\n\nNONE", "table": "HEADER: BLINDS 200K / 400K | BB ANTE 600K\nDZIVIELEVSKI 2,200,000 D\nCATES 31,400,000 BB"}
+{"frame": 1145, "players": "NONE", "corner": "NONE"}
+{"frame": 1146, "corner": "NONE", "players": "NONE"}
+{"frame": 1147, "players": "NONE", "table": "HEADER: BLINDS 200K / 400K | BB ANTE 600K\nDZIVIELEVSKI 2,200,000 D\nCATES 31,400,000 BB", "corner": "NONE"}
+{"frame": 1148, "corner": "NONE", "players": "NONE"}
+{"frame": 1149, "players": "NONE", "corner": "OTHER: GGPOKER, ClubGG"}
+{"frame": 1150, "corner": "POT: 1,200,000\nOTHER: WSOP EVENT #56 - $50K PPC / NO LIMIT HOLD'EM", "table": "HEADER: BLINDS 200K/400K | BB ANTE 600K\nDZIVIELEVSKI 2,200,000 D\nCATES 31,400,000 BB", "players": "DZIVIELEVSKI | Qd 5c | |"}
+{"frame": 1151, "players": "DZIVIELEVSKI | Qd 5c | | 2M", "corner": "POT: 1,200,000\nOTHER: WSOP EVENT #56 - $50K PPC NO LIMIT HOLD'EM"}
+{"frame": 1152, "players": "DZIVIELEVSKI | Qd 5c | | 2M", "corner": "POT: 1,200,000\nOTHER: WSOP EVENT #56 - $50K PPC / NO LIMIT HOLD'EM"}
+{"frame": 1153, "corner": "POT: 1,200,000\nOTHER: POT, WSOP EVENT #56 - $50K PPC, NO LIMIT HOLD'EM", "players": "DZIVIELEVSKI | Qd 5c | D | 2M", "table": "HEADER: BLINDS 200K / 400K | BB ANTE 600K\nDZIVIELEVSKI 2,200,000 D\nCATES 31,400,000 BB"}
+{"frame": 1154, "corner": "POT: 3,200,000\nOTHER: WSOP EVENT #56 - $50K PPC NO LIMIT HOLD'EM", "players": "CATES | Jd 4d | - | -\nDZIVIELEVSKI | Qd 5c | RAISE ALL-IN 2.2M | -"}
+{"frame": 1155, "corner": "POT: 3,200,000\nOTHER: WSOP EVENT #56 - $50K PPC NO LIMIT HOLD'EM", "players": "CATES | Jd 4d | (none) | 30.4M\nDZIVIELEVSKI | Qd 5c | RAISE ALL-IN 2.2M |"}
+{"frame": 1156, "table": "HEADER: BLINDS 200K / 400K | BB ANTE 600K\nDZIVIELEVSKI 2,200,000 D\nCATES 31,400,000 BB", "players": "CATES | Jd 4d | | 30.4M\nDZIVIELEVSKI | Qd 5c | RAISE ALL-IN 2.2M |", "corner": "POT: 3,200,000\nOTHER: WSOP EVENT #56 - $50K PPC / NO LIMIT HOLD'EM"}
+{"frame": 1157, "corner": "POT: 3,200,000\nOTHER: WSOP EVENT #56 - $50K PPC / NO LIMIT HOLD'EM", "players": "CATES | Jd 4d | - | 30.4M\nDZIVIELEVSKI | Qd 5c | RAISE ALL-IN 2.2M |"}
+{"frame": 1158, "players": "CATES | Jd 4d | - | 30.4M\nDZIVIELEVSKI | Qd 5c | RAISE ALL-IN 2.2M |", "corner": "POT: 3,200,000\nOTHER: POT | WSOP EVENT #56 - $50K PPC | NO LIMIT HOLD'EM"}
+{"frame": 1159, "table": "HEADER: BLINDS 200K / 400K | BB ANTE 600K\nDZIVIELEVSKI 2,200,000 D\nCATES 31,400,000 BB", "players": "CATES | Jd 4d | - | 30.4M\nDZIVIELEVSKI | Qd 5c | RAISE ALL-IN 2.2M |", "corner": "POT: 3,200,000\nOTHER: WSOP EVENT #56 - $50K PPC / NO LIMIT HOLD'EM"}
+{"frame": 1160, "players": "CATES | Jd 4d | | 30.4M\nDZIVIELEVSKI | Qd 5c | RAISE ALL-IN 2.2M |", "corner": "POT: 3,200,000\nOTHER: WSOP EVENT #56 - $50K PPC / NO LIMIT HOLD'EM"}
+{"frame": 1161, "corner": "POT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC NO LIMIT HOLD'EM", "players": "CATES | Jd 4d | CALL 1.8M | 28.6M\nDZIVIELEVSKI | Qd 5c | RAISE ALL-IN 2.2M |"}
+{"frame": 1162, "corner": "POT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC / NO LIMIT HOLD'EM", "players": "CATES | Jd 4d | | 28.6M\nDZIVIELEVSKI | Qd 5c | ALL-IN |", "table": "HEADER: BLINDS 200K / 400K | BB ANTE 600K\nDZIVIELEVSKI 2,200,000 D\nCATES 31,400,000 BB"}
+{"frame": 1163, "players": "CATES | Jd 4d | 38% | 28.6M\nDZIVIELEVSKI | Qd 5c | 61% | ALL-IN |", "corner": "POT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC / NO LIMIT HOLD'EM"}
+{"frame": 1164, "players": "CATES | Jd 4d | (none) | 28.6M\nDZIVIELEVSKI | Qd 5c | ALL-IN | -", "corner": "POT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC NO LIMIT HOLD'EM"}
+{"frame": 1165, "players": "CATES | Jd 4d | - | 28.6M\nDZIVIELEVSKI | Qd 5c | ALL-IN | -", "corner": "POT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC / NO LIMIT HOLD'EM", "table": "HEADER: BLINDS 200K / 400K | BB ANTE 600K\nDZIVIELEVSKI 2,200,000 D\nCATES 31,400,000 BB"}
+{"frame": 1166, "players": "CATES | Jd 4d | | 28.6M\nDZIVIELEVSKI | Qd 5c | ALL-IN |", "corner": "POT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC NO LIMIT HOLD'EM"}
+{"frame": 1167, "players": "CATES | Jd 4d | 38% | 28.6M\nDZIVIELEVSKI | Qd 5c | 61% | ALL-IN |", "corner": "POT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC / NO LIMIT HOLD'EM"}
+{"frame": 1168, "table": "HEADER: BLINDS 200K / 400K | BB ANTE 600K\nDZIVIELEVSKI 2,200,000 D\nCATES 31,400,000 BB", "corner": "POT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC / NO LIMIT HOLD'EM", "players": "CATES | Jd 4d | BB | 28.6M\nDZIVIELEVSKI | Qd 5c | ALL-IN |"}
+{"frame": 1169, "players": "CATES | Jd 4d | | 28.6M\nDZIVIELEVSKI | Qd 5c | ALL-IN |", "corner": "POT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC NO LIMIT HOLD'EM"}
+{"frame": 1170, "players": "CATES | Jd 4d | (empty) | 28.6M\nDZIVIELEVSKI | Qd 5c | ALL-IN | -", "corner": "POT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC / NO LIMIT HOLD'EM"}
+{"frame": 1171, "table": "HEADER: BLINDS 200K/400K | BB ANTE 600K\nDZIVIELEVSKI 2,200,000 D\nCATES 31,400,000 BB", "players": "CATES | Jd 4d | | 28.6M\nDZIVIELEVSKI | Qd 5c | ALL-IN | -", "corner": "POT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC / NO LIMIT HOLD'EM"}
+{"frame": 1172, "corner": "POT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC / NO LIMIT HOLD'EM", "players": "CATES | Jd 4d | 38% | 28.6M\nDZIVIELEVSKI | Qd 5c | 61% | ALL-IN |"}
+{"frame": 1173, "players": "CATES | Jd 4d | - | 28.6M\nDZIVIELEVSKI | Qd 5c | ALL-IN | -", "corner": "POT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC NO LIMIT HOLD'EM"}
+{"frame": 1174, "table": "NONE", "players": "NONE", "corner": "NONE"}
+{"frame": 1175, "players": "CATES | Jd 4d | | 28.6M\nDZIVIELEVSKI | Qd 5c | ALL-IN | -", "corner": "POT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC / NO LIMIT HOLD'EM"}
+{"frame": 1176, "players": "CATES | Jd 4d | (empty) | 28.6M\nDZIVIELEVSKI | Qd 5c | ALL-IN | -", "corner": "POT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC / NO LIMIT HOLD'EM"}
+{"frame": 1177, "corner": "BOARD: 4h 8s 8c\nPOT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC / NO LIMIT HOLD'EM", "table": "NONE", "players": "CATES | Jd 4d | - | 28.6M\nDZIVIELEVSKI | Qd 5c | ALL-IN | -"}
+{"frame": 1178, "corner": "BOARD: 4h 8s 8c\nPOT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC; NO LIMIT HOLD'EM", "players": "CATES | Jd 4d | 71% | 28.6M\nDZIVIELEVSKI | Qd 5c | 28% | ALL-IN"}
+{"frame": 1179, "corner": "BOARD: 4h 8s 8c\nPOT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC / NO LIMIT HOLD'EM", "players": "CATES | Jd 4d | | 28.6M\nDZIVIELEVSKI | Qd 5c | ALL-IN | -"}
+{"frame": 1180, "table": "NONE", "players": "CATES | Jd 4d | - | 28.6M\nDZIVIELEVSKI | Qd 5c | ALL-IN |", "corner": "BOARD: 4h 8s 8c\nPOT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC / NO LIMIT HOLD'EM"}
+{"frame": 1181, "corner": "BOARD: 4h 8s 8c\nPOT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC; NO LIMIT HOLD'EM", "players": "CATES | Jd 4d | | 28.6M\nDZIVIELEVSKI | Qd 5c | ALL-IN |"}
+{"frame": 1182, "players": "NONE", "corner": "NONE"}
+{"frame": 1183, "table": "NONE", "players": "CATES | Jd 4d | - | 28.6M\nDZIVIELEVSKI | Qd 5c | ALL-IN | -", "corner": "BOARD: 4h 8s 8c 9c\nPOT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC / NO LIMIT HOLD'EM"}
+{"frame": 1184, "corner": "BOARD: 4h 8s 8c 9c\nPOT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC NO LIMIT HOLD'EM", "players": "CATES | Jd 4d | | 28.6M\nDZIVIELEVSKI | Qd 5c | ALL-IN | -"}
+{"frame": 1185, "corner": "BOARD: 4h 8s 8c 9c\nPOT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC / NO LIMIT HOLD'EM", "players": "CATES | Jd 4d | 80% | 28.6M\nDZIVIELEVSKI | Qd 5c | ALL-IN | -"}
+{"frame": 1186, "table": "NONE", "players": "CATES | Jd 4d | 80% | 28.6M\nDZIVIELEVSKI | Qd 5c | 20% ALL-IN | -", "corner": "BOARD: 4h 8s 8c 9c\nPOT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC NO LIMIT HOLD'EM"}
+{"frame": 1187, "players": "CATES | Jd 4d | 80% | 28.6M\nDZIVIELEVSKI | Qd 5c | 20% ALL-IN |", "corner": "BOARD: 4h 8s 8c 9c\nPOT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC NO LIMIT HOLD'EM"}
+{"frame": 1188, "corner": "BOARD: 4h 8s 8c 9c\nPOT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC, NO LIMIT HOLD'EM", "players": "CATES | Jd 4d | 80% | 28.6M\nDZIVIELEVSKI | Qd 5c | 20% | ALL-IN |"}
+{"frame": 1189, "table": "NONE", "players": "CATES | Jd 4d | 80% | 28.6M\nDZIVIELEVSKI | Qd 5c | 20% | ALL-IN |", "corner": "BOARD: 4h 8s 8c 9c\nPOT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC NO LIMIT HOLD'EM"}
+{"frame": 1190, "corner": "BOARD: 4h 8s 8c 9c\nPOT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC NO LIMIT HOLD'EM", "players": "CATES | Jd 4d | - | 28.6M\nDZIVIELEVSKI | Qd 5c | ALL-IN | -"}
+{"frame": 1191, "players": "NONE", "corner": "NONE"}
+{"frame": 1192, "table": "NONE", "corner": "BOARD: 4h 8s 8c 9c 6h\nPOT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC / NO LIMIT HOLD'EM", "players": "CATES | Jd 4d | - | 28.6M\nDZIVIELEVSKI | Qd 5c | ALL-IN | -"}
+{"frame": 1193, "corner": "BOARD: 4h 8s 8c 9c 6h\nPOT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC\nOTHER: NO LIMIT HOLD'EM", "players": "CATES | Jd 4d | \u2713 | 33.6M\nDZIVIELEVSKI | Qd 5c | ALL-IN |"}
+{"frame": 1194, "corner": "BOARD: 4h 8s 8c 9c 6h\nPOT: 5,000,000\nOTHER: WSOP EVENT #56 - $50K PPC / NO LIMIT HOLD'EM", "players": "CATES | Jd 4d | \u2713 | 33.6M\nDZIVIELEVSKI | Qd 5c | ALL-IN | -"}
+{"frame": 1195, "table": "NONE", "corner": "OTHER: CAESARS SPORTSBOOK & CASINO, AN OFFICIAL SPORTSBOOK PARTNER", "players": "NONE"}
+{"frame": 1196, "corner": "OTHER: NFL CASINO PARTNER / CAESARS SPORTSBOOK & CASINO / AN OFFICIAL ...", "players": "NONE"}
+{"frame": 1197, "corner": "NONE", "players": "NONE"}
+{"frame": 1198, "corner": "NONE", "players": "The visible portion shows no player boxes. The lower-left corner contains only a red-and-blue overlay bar with partial \"CAESARS\" sponsor text, and the upper area shows two people (one in a dark shirt and cap, one in a patterned shirt) standing in a studio set, with no name, card, action, or stack graphics visible.\n\nNONE", "table": "NONE"}
+{"frame": 1199, "players": "NONE", "corner": "NONE"}
+{"frame": 1200, "corner": "NONE", "players": "NONE"}
+{"frame": 1201, "players": "NONE", "table": "NONE", "corner": "NONE"}
+{"frame": 1202, "players": "NONE", "corner": "NONE"}
+{"frame": 1203, "corner": "NONE", "players": "NONE"}
+{"frame": 1204, "table": "NONE", "players": "NONE", "corner": "NONE"}
+{"frame": 1205, "players": "NONE", "corner": "I can see a partial graphic in the upper right of this crop showing \"#1\" and a player/chip-style badge with what appears to be a logo, but the text is cut off and largely illegible. No community cards or pot amount are visible.\n\nOTHER: #1 (partial, illegible)"}
+{"frame": 1206, "corner": "NONE", "players": "NONE"}
+{"frame": 1207, "table": "NONE", "players": "NONE", "corner": "OTHER: 888 (logo, top-left)"}
+{"frame": 1208, "players": "NONE", "corner": "OTHER: 888poker"}
+{"frame": 1209, "corner": "OTHER: \"...E TO PLAY\", \"...R SLAMS ...OKER\" (partially cropped poker chip logo)", "players": "NONE"}
+{"frame": 1210, "corner": "OTHER: #1 FREE TO PLAY", "table": "NONE", "players": "NONE"}
+{"frame": 1211, "players": "NONE", "corner": "OTHER: #1 FREE TO PLAY"}
+{"frame": 1212, "players": "NONE", "corner": "OTHER: #1 FREE TO PLAY"}
+{"frame": 1213, "table": "NONE", "corner": "OTHER: StormX", "players": "NONE"}
+{"frame": 1214, "corner": "OTHER: #1 FREE TO PLAY, WORLD SERIES", "players": "NONE"}
+{"frame": 1215, "corner": "NONE", "players": "NONE"}
+{"frame": 1216, "players": "NONE", "table": "NONE", "corner": "OTHER: #4 FREE TO PLAY"}
+{"frame": 1217, "corner": "NONE", "players": "NONE"}
+{"frame": 1218, "corner": "NONE", "players": "NONE"}
+{"frame": 1219, "corner": "OTHER: 888poker", "table": "NONE", "players": "NONE"}
+{"frame": 1220, "corner": "NONE", "players": "NONE"}
+{"frame": 1221, "players": "NONE", "corner": "NONE"}
+{"frame": 1222, "table": "NONE", "players": "The image shows only a close-up of dark vertical and angled shapes against a white background, with no visible text, player names, cards, actions, or stack counts. There are no player boxes visible in this crop.\n\nNONE", "corner": "NONE"}
+{"frame": 1223, "players": "NONE", "corner": "NONE"}
+{"frame": 1224, "corner": "NONE", "players": "NONE"}
+{"frame": 1225, "table": "NONE", "players": "NONE", "corner": "NONE"}
+{"frame": 1226, "players": "NONE", "corner": "NONE"}
+{"frame": 1227, "corner": "NONE", "players": "NONE"}
+{"frame": 1228, "table": "NONE", "players": "NONE", "corner": "NONE"}
+{"frame": 1229, "players": "NONE", "corner": "NONE"}
+{"frame": 1230, "players": "NONE", "corner": "NONE"}
+{"frame": 1231, "players": "NONE", "table": "NONE", "corner": "NONE"}
+{"frame": 1232, "players": "NONE", "corner": "NONE"}
+{"frame": 1233, "players": "NONE", "corner": "NONE"}
+{"frame": 1234, "players": "NONE", "corner": "NONE", "table": "NONE"}
+{"frame": 1235, "players": "NONE", "corner": "NONE"}
+{"frame": 1236, "corner": "NONE", "players": "The image doesn't show any poker player boxes. It appears to be a photo of people in a bar or venue: a couple embracing, a man in a black \"eg.life\" t-shirt holding a drink, a partially visible Brazilian flag, and a red-lit counter with a \"stormX\"-style logo on a screen. There are no player names, cards, actions, or stack counts visible.\n\nNONE"}
+{"frame": 1237, "table": "NONE", "corner": "NONE", "players": "NONE"}
+{"frame": 1238, "corner": "NONE", "players": "NONE"}
+{"frame": 1239, "players": "NONE", "corner": "OTHER: CA... (partially obscured text, likely \"CAS...\" \u2014 not fully legible)"}
+{"frame": 1240, "table": "NONE", "corner": "OTHER: CAESARS SPORTSBOOK & CASINO, AN OFFICIAL SPONSOR", "players": "NONE"}
+{"frame": 1241, "players": "NONE", "corner": "OTHER: CAESARS SPORTSBOOK & CASINO - AN OFFICIAL SP..."}
+{"frame": 1242, "players": "NONE", "corner": "OTHER: NFL PARTNER, CAESARS SPORTSBOOK & CASINO AN OFFICIAL"}
+{"frame": 1243, "players": "The visible text is cut off at the left edge of the frame, and the image shows a \"SPORTSBOOK & CASINO\" sponsor banner with a list of names, but no cards, actions, or stack counts are visible.\n\nPartially visible names (truncated):\nDAN\nYURI\nNAO\nBEN\nJOHA\nKOR\nTAYL\nMAT\nDAN\n\nBecause the boxes contain only truncated names with no card, action, or stack information, I can't fill in those fields. Lines in the requested format would look like:\n\nDAN | | |\nYURI | | |\nNAO | | |\nBEN | | |\nJOHA | | |\nKOR | | |\nTAYL | | |\nMAT | | |\nDAN | | |", "table": "NONE", "corner": "POT: $155,421\nPOT: $155,421"}
+{"frame": 1244, "corner": "POT: $155,421\nPOT: $155,421", "players": "The visible player boxes show only truncated names, with no cards, action text, or stack counts visible in this frame:\n\nDAN | | |\nYURI | | |\nNAO | | |\nBEN | | |\nJOHA | | |\nKOR | | |\nTAYL | | |\nMAT | | |\nDAN | | |"}
+{"frame": 1245, "players": "DAN\nYUR\nNAO\nBEN\nJOH\nKOR\nTAY\nMAT\nDAN", "corner": "POT: $155,421\nPOT: $155,421"}
+{"frame": 1246, "corner": "POT: $155,421\nPOT: $155,421", "table": "NONE", "players": "The visible boxes show only names, truncated at the frame edge, with no cards, action text, or stack counts visible:\n\nDAN | | |\nYUR | | |\nNAO | | |\nBEN | | |\nJOH | | |\nKOR | | |\nTAY | | |\nMAT | | |\nDAN | | |"}
+{"frame": 1247, "players": "The visible portion shows a list of names, but the boxes are cropped on the right, so the full names are cut off. Here is what can be read:\n\nDAN | | |\nYUR | | |\nNAO | | |\nBEN | | |\nJOH | | |\nKOR | | |\nTAY | | |\nMAT | | |\nDAN | | |\n\nNo cards, actions, or stack counts are visible in this frame.", "corner": "POT: $155,421\nPOT: $155,421"}
+{"frame": 1248, "corner": "POT: $155,421", "players": "DANI\nYURI\nNAO\nBENJ\nJOHA\nKORY\nTAYL\nMATT\nDANI"}
+{"frame": 1249, "corner": "POT: $155,421\nPOT: $155,421", "table": "NONE", "players": "DANI\nYURI\nNAO\nBENI\nJOHA\nKORI\nTAYL\nMATT\nDANI"}
+{"frame": 1250, "corner": "POT: $155,421", "players": "The visible names are cut off at the frame edge, and no cards, actions, or stack counts are shown in the visible portion. The image shows a \"SPORTSBOOK & CASINO\" logo and a vertical list of nine name boxes, each truncated:\n\nDAN | | |\nYUR | | |\nNAO | | |\nBEN | | |\nJOH | | |\nKOR | | |\nTAY | | |\nMAT | | |\nDAN | | |"}
+{"frame": 1251, "players": "The visible portion shows a player list panel, not a poker table overlay. The names are cut off at the left edge of the frame, and the panel has the header \"SPORTSBOOK & CASINO / AN OFFICIAL SPORTS BETTING & ...\" with no cards, action text, or chip counts visible.\n\nPartial names visible (truncated):\nDAN...\nYUR...\nNAO...\nBEN...\nJOH...\nKOR...\nTAYL...\nMAT...\nDAN...\n\nBecause this panel lists names only, with no card, action, or stack fields in view, I can't fill those in. If you can share a frame showing the full player boxes, I can transcribe them in the requested format.", "corner": "POT: $155,421"}
+{"frame": 1252, "corner": "POT: $155,421", "table": "NONE", "players": "The visible portion shows only the name column of player boxes, truncated at the frame edge. Reading top to bottom:\n\nDAN | | |\nYURI | | |\nNAO | | |\nBEN | | |\nJOHA | | |\nKOR | | |\nTAYL | | |\nMAT | | |\nDAN | | |"}
+{"frame": 1253, "players": "The visible text is cut off at the left edge of the frame, so I can only partially read the names:\n\nDAN... | | |\nYURI... | | |\nNAO... | | |\nBEN... | | |\nJOHA... | | |\nKOR... | | |\nTAYL... | | |\nMAT... | | |\nDAN... | | |\n\nNo cards, actions, or stack counts are visible in this crop. The names are truncated, and the boxes show no card faces or chip figures.", "corner": "POT: $155,421\nPOT: $155,421"}
+{"frame": 1254, "players": "NONE", "corner": "OTHER: StormX"}
+{"frame": 1255, "players": "The lower-left corner of this frame shows no player boxes. The visible content is the broadcast set: a red \"WSOP\"-branded backdrop, a light tower, a desk with a \"stormX\" logo, and a few seated people in the background. No names, cards, actions, or stack counts appear in the lower-left corner.\n\nNONE", "corner": "OTHER: StormX", "table": "NONE"}
+{"frame": 1256, "players": "NONE", "corner": "NONE"}
+{"frame": 1257, "corner": "OTHER: GGPoker, Club GG, 888poker", "players": "NONE"}
+{"frame": 1258, "table": "NONE", "players": "NONE", "corner": "OTHER: Club GG"}
+{"frame": 1259, "players": "NONE", "corner": "OTHER: GG POKER, Club GG"}
+{"frame": 1260, "players": "NONE", "corner": "OTHER: GGPoker, Club GG"}
+{"frame": 1261, "players": "NONE", "table": "NONE", "corner": "NONE"}
+{"frame": 1262, "corner": "NONE", "players": "NONE"}
+{"frame": 1263, "corner": "NONE", "players": "NONE"}
+{"frame": 1264, "table": "NONE", "corner": "NONE", "players": "NONE"}
+{"frame": 1265, "corner": "NONE", "players": "NONE"}
+{"frame": 1266, "players": "NONE", "corner": "OTHER: Club GG POKER (partial logo \"GG POKER\" and \"Club GG\")"}
+{"frame": 1267, "table": "NONE", "players": "NONE", "corner": "OTHER: GG Poker, Club GG, 888poker"}
+{"frame": 1268, "corner": "OTHER: GG Poker, Club GG, 888poker", "players": "NONE"}
+{"frame": 1269, "players": "NONE", "corner": "OTHER: Club GG, 888poker, PokerGO-style logo partially visible"}
+{"frame": 1270, "corner": "OTHER: Club GG, GG Poker, 888 poker", "table": "NONE", "players": "NONE"}
+{"frame": 1271, "corner": "OTHER: PokerNews, 888poker", "players": "NONE"}
+{"frame": 1272, "corner": "OTHER: pokernews, 888poker", "players": "NONE"}
+{"frame": 1273, "table": "NONE", "corner": "NONE", "players": "I can't identify the person in this image from their face, and the frame shows only a close crop of a man's face and striped shirt. The visible sponsor logos are \"partypoker\" and a partial yellow logo at the bottom left, but no player boxes, names, cards, actions, or stack counts are visible in this crop.\n\nNONE"}
+{"frame": 1274, "players": "NONE", "corner": "NONE"}
+{"frame": 1275, "players": "NONE", "corner": "NONE"}
+{"frame": 1276, "corner": "NONE", "players": "NONE", "table": "NONE"}
+{"frame": 1277, "players": "NONE", "corner": "NONE"}
+{"frame": 1278, "players": "NONE", "corner": "OTHER: GGPoker, Club GG, 888poker"}
+{"frame": 1279, "players": "NONE", "table": "NONE", "corner": "OTHER: GG Poker, Club GG, 888poker"}
+{"frame": 1280, "players": "NONE", "corner": "OTHER: GGPoker, ClubGG, 888poker"}
+{"frame": 1281, "players": "NONE", "corner": "OTHER: CA... SP... & ... (partially cropped, \"AN ... \" text visible at top right; event name not fully legible)"}
+{"frame": 1282, "corner": "OTHER: Club GG, 888poker", "table": "NONE", "players": "NONE"}
+{"frame": 1283, "corner": "NONE", "players": "NONE"}
+{"frame": 1284, "corner": "NONE", "players": "NONE"}
+{"frame": 1285, "players": "NONE", "table": "NONE", "corner": "OTHER: Club GG, 88 Poker"}
+{"frame": 1286, "players": "NONE", "corner": "OTHER: Club GG, 888poker"}
+{"frame": 1287, "players": "NONE", "corner": "OTHER: GG Poker, Club GG, 888poker"}
+{"frame": 1288, "players": "NONE", "table": "NONE", "corner": "OTHER: Caesars Sports & Casino (partial), GGPoker, Club GG, 888poker"}
+{"frame": 1289, "players": "NONE", "corner": "OTHER: Caesars Sportsbook & Casino, 888poker, GGPoker, Club GG"}
+{"frame": 1290, "corner": "OTHER: CAESARS SPORTSBOOK & CASINO, GGPoker, Club GG, 888poker", "players": "NONE"}
+{"frame": 1291, "players": "NONE", "corner": "OTHER: Club GG, 888poker, NFL, OOK (partially visible sponsor text)", "table": "NONE"}
+{"frame": 1292, "players": "NONE", "corner": "OTHER: GG POKER, Club GG, 888 poker"}
+{"frame": 1293, "corner": "OTHER: GGPoker, Club GG", "players": "NONE"}
+{"frame": 1294, "table": "NONE", "players": "NONE", "corner": "NONE"}
+{"frame": 1295, "players": "NONE", "corner": "NONE"}
+{"frame": 1296, "players": "NONE", "corner": "NONE"}
+{"frame": 1297, "players": "NONE", "table": "NONE", "corner": "NONE"}
+{"frame": 1298, "corner": "NONE", "players": "NONE"}
+{"frame": 1299, "corner": "NONE", "players": "NONE"}
+{"frame": 1300, "corner": "POT: 88", "players": "NONE", "table": "NONE"}
+{"frame": 1301, "corner": "OTHER: 888poker", "players": "NONE"}
+{"frame": 1302, "corner": "OTHER: 888poker", "players": "NONE"}
+{"frame": 1303, "corner": "NONE", "table": "NONE", "players": "NONE"}
+{"frame": 1304, "corner": "NONE", "players": "NONE"}
+{"frame": 1305, "players": "NONE", "corner": "NONE"}
+{"frame": 1306, "table": "NONE", "corner": "NONE", "players": "NONE"}
+{"frame": 1307, "corner": "NONE", "players": "NONE"}
+{"frame": 1308, "players": "NONE", "corner": "OTHER: StormX"}
+{"frame": 1309, "corner": "OTHER: 88 (partially visible text on a dark cap/hat on the table; no legible game or event name)", "table": "NONE", "players": "NONE"}
+{"frame": 1310, "corner": "NONE", "players": "NONE"}
+{"frame": 1311, "players": "NONE", "corner": "NONE"}
+{"frame": 1312, "players": "NONE", "table": "NONE", "corner": "NONE"}
+{"frame": 1313, "corner": "NONE", "players": "NONE"}
+{"frame": 1314, "corner": "NONE", "players": "NONE"}
+{"frame": 1315, "corner": "NONE", "table": "NONE", "players": "NONE"}
+{"frame": 1316, "players": "NONE", "corner": "NONE"}
+{"frame": 1317, "corner": "NONE", "players": "NONE"}
+{"frame": 1318, "corner": "NONE", "table": "NONE", "players": "NONE"}
+{"frame": 1319, "corner": "OTHER: GGPOKER", "players": "NONE"}
+{"frame": 1320, "players": "NONE", "corner": "OTHER: rmX"}
+{"frame": 1321, "table": "NONE", "players": "NONE", "corner": "NONE"}
+{"frame": 1322, "corner": "OTHER: StormX, Club Ga(?)", "players": "NONE"}
+{"frame": 1323, "corner": "NONE", "players": "NONE"}

@@ -1,0 +1,233 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0]
+min_bet = 160000
+starting_stacks = [6680000, 9160000, 5445000, 8930000]
+actions = ['d dh p1 AdQh', 'd dh p2 8c5h', 'd dh p3 AhKd', 'd dh p4 9s4h', 'p3 cbr 350000', 'p4 f', 'p1 cbr 1170000', 'p2 f', 'p3 cbr 5445000', 'p1 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #25 $5K No-Limit Hold'em 6-Handed (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 1
+players = ['TSAI', 'BALL', 'HALL', 'JAFFE']
+finishing_stacks = [5510000, 8840000, 6935000, 8930000]
+_time = '0:01:20'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0]
+min_bet = 160000
+starting_stacks = [8840000, 6935000, 8930000, 5510000]
+actions = ['d dh p1 QsJh', 'd dh p2 AdKd', 'd dh p3 Jc5d', 'd dh p4 7d4h', 'p3 f', 'p4 f', 'p1 cbr 350000', 'p2 cbr 1300000', 'p1 cbr 3250000', 'p2 cbr 6775000', 'p1 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #25 $5K No-Limit Hold'em 6-Handed (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 2
+players = ['BALL', 'HALL', 'JAFFE', 'TSAI']
+finishing_stacks = [5590000, 10185000, 8930000, 5510000]
+_time = '0:03:24'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0]
+min_bet = 160000
+starting_stacks = [10185000, 8930000, 5510000, 5590000]
+actions = ['d dh p1 8s5h', 'd dh p2 Ac7c', 'd dh p3 QhQc', 'd dh p4 KhKc', 'p3 cbr 360000', 'p4 cbr 1200000', 'p1 f', 'p2 f', 'p3 cbr 5510000', 'p4 cc', 'p3 sm QhQc', 'p4 sm KhKc', 'd db 5d7sJd', 'd db 8h', 'd db 3s']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #25 $5K No-Limit Hold'em 6-Handed (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 3
+players = ['HALL', 'JAFFE', 'TSAI', 'BALL']
+finishing_stacks = [10105000, 8610000, 0, 11500000]
+_time = '0:07:12'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [10200000, 9600000, 10425000]
+actions = ['d dh p1 ????', 'd dh p2 KsQs', 'd dh p3 KdTh', 'p3 cbr 400000', 'p1 f', 'p2 cc', 'd db 7cAdQh', 'p2 cc', 'p3 cbr 300000', 'p2 cc', 'd db 9h', 'p2 cc', 'p3 cbr 1200000', 'p2 cc', 'd db 5s', 'p2 cc', 'p3 cbr 3300000', 'p2 cc', 'p3 sm KdTh', 'p2 sm KsQs']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #25 $5K No-Limit Hold'em 6-Handed (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 4
+players = ['HALL', 'JAFFE', 'BALL']
+finishing_stacks = [10100000, 14900000, 5225000]
+_time = '0:12:48'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [9950000, 15550000, 4725000]
+actions = ['d dh p1 AdQh', 'd dh p2 Qc9d', 'd dh p3 TsTc', 'p3 cbr 400000', 'p1 cbr 1400000', 'p2 f', 'p3 cbr 4725000', 'p1 cc', 'p3 sm TsTc', 'p1 sm AdQh', 'd db Ks4s6h', 'd db 2s', 'd db 7s']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #25 $5K No-Limit Hold'em 6-Handed (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 5
+players = ['HALL', 'JAFFE', 'BALL']
+finishing_stacks = [5225000, 15150000, 9850000]
+_time = '0:16:36'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [12900000, 8700000, 8625000]
+actions = ['d dh p1 As6h', 'd dh p2 Ad6d', 'd dh p3 7h5h', 'p3 cbr 500000', 'p1 f', 'p2 cc', 'd db 3h9s5c', 'p2 cc', 'p3 cc', 'd db 2h', 'p2 cbr 900000', 'p3 cc', 'd db 8s', 'p2 cbr 2600000', 'p3 cc', 'p2 sm Ad6d', 'p3 sm 7h5h']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #25 $5K No-Limit Hold'em 6-Handed (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 6
+players = ['JAFFE', 'BALL', 'HALL']
+finishing_stacks = [12775000, 4450000, 13000000]
+_time = '0:20:04'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [12875000, 12775000, 4575000]
+actions = ['d dh p1 Tc3c', 'd dh p2 AhQc', 'd dh p3 Ac8c', 'p3 cbr 4575000', 'p1 f', 'p2 cc', 'p3 sm Ac8c', 'p2 sm AhQc', 'd db 5h8h6h', 'd db 6c', 'd db 2d']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #25 $5K No-Limit Hold'em 6-Handed (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 7
+players = ['HALL', 'JAFFE', 'BALL']
+finishing_stacks = [12750000, 7950000, 9525000]
+_time = '0:23:12'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [11600000, 12250000, 6375000]
+actions = ['d dh p1 5d3h', 'd dh p2 Ac2c', 'd dh p3 AdTd', 'p3 cbr 500000', 'p1 f', 'p2 cbr 6375000', 'p3 cc', 'p2 sm Ac2c', 'p3 sm AdTd', 'd db 3c4s6h', 'd db 6s', 'd db 9s']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #25 $5K No-Limit Hold'em 6-Handed (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 8
+players = ['HALL', 'JAFFE', 'BALL']
+finishing_stacks = [11475000, 5625000, 13125000]
+_time = '0:25:42'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [7925000, 12625000, 9675000]
+actions = ['d dh p1 AcTs', 'd dh p2 Qs7d', 'd dh p3 8h8d', 'p3 cbr 600000', 'p1 cbr 7925000', 'p2 f', 'p3 cc', 'p1 sm AcTs', 'p3 sm 8h8d', 'd db 7s8c2d', 'd db 2s', 'd db 4s']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #25 $5K No-Limit Hold'em 6-Handed (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 9
+players = ['JAFFE', 'BALL', 'HALL']
+finishing_stacks = [0, 12025000, 18200000]
+_time = '0:28:48'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [15575000, 14650000]
+actions = ['d dh p1 9d4s', 'd dh p2 Qd6c', 'p2 cbr 600000', 'p1 cc', 'd db Kh6d4h', 'p1 cc', 'p2 cbr 500000', 'p1 cc', 'd db 2c', 'p1 cc', 'p2 cc', 'd db Tc', 'p1 cc', 'p2 cc', 'p1 sm 9d4s', 'p2 sm Qd6c']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #25 $5K No-Limit Hold'em 6-Handed (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 10
+players = ['HALL', 'BALL']
+finishing_stacks = [14175000, 16050000]
+_time = '0:32:00'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [16050000, 14175000]
+actions = ['d dh p1 9h4h', 'd dh p2 Ac2c', 'p2 cbr 650000', 'p1 cc', 'd db Kd8h2h', 'p1 cc', 'p2 cc', 'd db Js', 'p1 cbr 1600000', 'p2 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #25 $5K No-Limit Hold'em 6-Handed (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 11
+players = ['BALL', 'HALL']
+finishing_stacks = [16700000, 13525000]
+_time = '0:33:54'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [11975000, 18250000]
+actions = ['d dh p1 KsJs', 'd dh p2 KhQh', 'p2 cbr 600000', 'p1 cc', 'd db JhTh9h', 'p1 cc', 'p2 cc', 'd db 2h', 'p1 cc', 'p2 cbr 500000', 'p1 cc', 'd db Kd', 'p1 cc', 'p2 cbr 3800000', 'p1 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #25 $5K No-Limit Hold'em 6-Handed (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 12
+players = ['HALL', 'BALL']
+finishing_stacks = [10575000, 19650000]
+_time = '0:36:18'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [22200000, 8025000]
+actions = ['d dh p1 Ad2d', 'd dh p2 KdTd', 'p2 cc', 'p1 cc', 'd db 6d7hJd', 'p1 cc', 'p2 cbr 400000', 'p1 cbr 1600000', 'p2 cbr 7625000', 'p1 cc', 'p2 sm KdTd', 'p1 sm Ad2d', 'd db 4d', 'd db Th']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #25 $5K No-Limit Hold'em 6-Handed (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 13
+players = ['BALL', 'HALL']
+finishing_stacks = [30225000, 0]
+_time = '0:40:18'

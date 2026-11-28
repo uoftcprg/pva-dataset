@@ -1,0 +1,732 @@
+[
+ {
+  "time": "0:01:28",
+  "variant": "NT",
+  "players": [
+   "STEVEN",
+   "MATEOS",
+   "FOXEN",
+   "HUNICHEN",
+   "SOVEREL"
+  ],
+  "starting_stacks": [
+   24150000,
+   5925000,
+   41425000,
+   7550000,
+   4950000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 QcJs",
+   "d dh p2 Ac5c",
+   "d dh p3 Qs5h",
+   "d dh p4 Qd7c",
+   "d dh p5 Td6d",
+   "p3 cbr 1000000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cbr 5425000",
+   "p3 f"
+  ],
+  "pot": 7175000,
+  "error": null
+ },
+ {
+  "time": "0:02:36",
+  "variant": "NT",
+  "players": [
+   "MATEOS",
+   "FOXEN",
+   "HUNICHEN",
+   "SOVEREL",
+   "STEVEN"
+  ],
+  "starting_stacks": [
+   7175000,
+   40425000,
+   7550000,
+   4950000,
+   23900000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ah5c",
+   "d dh p2 Qh3c",
+   "d dh p3 Kc2d",
+   "d dh p4 Qd7d",
+   "d dh p5 7s4c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 7175000",
+   "p2 f"
+  ],
+  "pot": 8175000,
+  "error": null
+ },
+ {
+  "time": "0:03:36",
+  "variant": "NT",
+  "players": [
+   "FOXEN",
+   "HUNICHEN",
+   "SOVEREL",
+   "STEVEN",
+   "MATEOS"
+  ],
+  "starting_stacks": [
+   39425000,
+   7550000,
+   4950000,
+   23900000,
+   8175000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 QhTs",
+   "d dh p2 Jd4h",
+   "d dh p3 9h7c",
+   "d dh p4 Jh5c",
+   "d dh p5 Jc7d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 7050000",
+   "p2 f"
+  ],
+  "pot": 8050000,
+  "error": null
+ },
+ {
+  "time": "0:05:06",
+  "variant": "NT",
+  "players": [
+   "HUNICHEN",
+   "SOVEREL",
+   "STEVEN",
+   "MATEOS",
+   "FOXEN"
+  ],
+  "starting_stacks": [
+   6550000,
+   4950000,
+   23900000,
+   8175000,
+   40425000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ac2d",
+   "d dh p2 Qc8c",
+   "d dh p3 6s2s",
+   "d dh p4 9h4d",
+   "d dh p5 KsTh",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 4450000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 5700000,
+  "error": null
+ },
+ {
+  "time": "0:06:18",
+  "variant": "NT",
+  "players": [
+   "SOVEREL",
+   "STEVEN",
+   "MATEOS",
+   "FOXEN",
+   "HUNICHEN"
+  ],
+  "starting_stacks": [
+   3950000,
+   23900000,
+   8175000,
+   41675000,
+   6300000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 KsKc",
+   "d dh p2 Ah7d",
+   "d dh p3 Jh9c",
+   "d dh p4 4h3s",
+   "d dh p5 Jc2s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cbr 3950000",
+   "p1 cc",
+   "d db Ad9sQd",
+   "d db 3c",
+   "d db 8d"
+  ],
+  "pot": 8400000,
+  "error": null
+ },
+ {
+  "time": "0:09:28",
+  "variant": "NT",
+  "players": [
+   "STEVEN",
+   "MATEOS",
+   "FOXEN",
+   "HUNICHEN"
+  ],
+  "starting_stacks": [
+   25500000,
+   8175000,
+   44025000,
+   6300000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 QhJd",
+   "d dh p2 KcTc",
+   "d dh p3 3h2d",
+   "d dh p4 KhJs",
+   "p3 f",
+   "p4 cbr 6300000",
+   "p1 f",
+   "p2 cc",
+   "d db 8dQc9h",
+   "d db 6h",
+   "d db 5c"
+  ],
+  "pot": 13350000,
+  "error": null
+ },
+ {
+  "time": "0:11:36",
+  "variant": "NT",
+  "players": [
+   "MATEOS",
+   "FOXEN",
+   "HUNICHEN",
+   "STEVEN"
+  ],
+  "starting_stacks": [
+   1375000,
+   44025000,
+   13350000,
+   25250000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Qd4h",
+   "d dh p2 Qs9d",
+   "d dh p3 Jd6d",
+   "d dh p4 Kc2c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 1375000",
+   "p2 cc",
+   "d db QcAs4d",
+   "d db Td",
+   "d db Jh"
+  ],
+  "pot": 3250000,
+  "error": null
+ },
+ {
+  "time": "0:15:30",
+  "variant": "NT",
+  "players": [
+   "STEVEN",
+   "MATEOS",
+   "FOXEN",
+   "HUNICHEN"
+  ],
+  "starting_stacks": [
+   30350000,
+   3250000,
+   40600000,
+   9800000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 8s2h",
+   "d dh p2 9d7c",
+   "d dh p3 5d3d",
+   "d dh p4 AdQc",
+   "p3 f",
+   "p4 cbr 2750000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 4000000,
+  "error": null
+ },
+ {
+  "time": "0:16:54",
+  "variant": "NT",
+  "players": [
+   "MATEOS",
+   "FOXEN",
+   "HUNICHEN",
+   "STEVEN"
+  ],
+  "starting_stacks": [
+   2250000,
+   40600000,
+   11050000,
+   30100000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 As3d",
+   "d dh p2 6h2c",
+   "d dh p3 AcKh",
+   "d dh p4 Kc7s",
+   "p3 cbr 11050000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 12300000,
+  "error": null
+ },
+ {
+  "time": "0:17:24",
+  "variant": "NT",
+  "players": [
+   "FOXEN",
+   "HUNICHEN",
+   "STEVEN",
+   "MATEOS"
+  ],
+  "starting_stacks": [
+   39600000,
+   12300000,
+   30100000,
+   2000000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Js9d",
+   "d dh p2 Ad6d",
+   "d dh p3 4d2h",
+   "d dh p4 KdTh",
+   "p3 f",
+   "p4 cbr 1500000",
+   "p1 f",
+   "p2 cbr 2000000",
+   "p4 cc",
+   "d db 7dJc6h",
+   "d db Ah"
+  ],
+  "pot": 4750000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:21:04",
+  "variant": "NT",
+  "players": [
+   "HUNICHEN",
+   "STEVEN",
+   "FOXEN"
+  ],
+  "starting_stacks": [
+   17250000,
+   28250000,
+   38500000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Kh5s",
+   "d dh p2 7h2d",
+   "d dh p3 8h6s",
+   "p3 cbr 1100000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2350000,
+  "error": null
+ },
+ {
+  "time": "0:21:40",
+  "variant": "NT",
+  "players": [
+   "FOXEN",
+   "HUNICHEN",
+   "STEVEN"
+  ],
+  "starting_stacks": [
+   41900000,
+   11100000,
+   31000000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 9d8d",
+   "d dh p2 Js8h",
+   "d dh p3 AdJd",
+   "p3 cbr 1100000",
+   "p1 cbr 3800000",
+   "p2 f",
+   "p3 cc",
+   "d db Ts6h2d",
+   "p1 cbr 2850000",
+   "p3 cc",
+   "d db Td",
+   "p1 cbr 4800000",
+   "p3 cc",
+   "d db 9s",
+   "p1 cc",
+   "p3 cbr 7700000",
+   "p1 cc"
+  ],
+  "pot": 39300000,
+  "error": null
+ },
+ {
+  "time": "0:27:00",
+  "variant": "NT",
+  "players": [
+   "STEVEN",
+   "FOXEN",
+   "HUNICHEN"
+  ],
+  "starting_stacks": [
+   12350000,
+   61800000,
+   9850000
+  ],
+  "antes": [
+   0,
+   600000,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Jd9s",
+   "d dh p2 8d2c",
+   "d dh p3 6h2d",
+   "p3 f",
+   "p1 cc",
+   "p2 cbr 1600000",
+   "p1 cc",
+   "d db 7c9dKh",
+   "p1 cc",
+   "p2 cbr 1000000",
+   "p1 cc",
+   "d db Qd",
+   "p1 cc",
+   "p2 cbr 2100000",
+   "p1 f"
+  ],
+  "pot": 7900000,
+  "error": null
+ },
+ {
+  "time": "0:29:30",
+  "variant": "NT",
+  "players": [
+   "FOXEN",
+   "HUNICHEN",
+   "STEVEN"
+  ],
+  "starting_stacks": [
+   64400000,
+   9850000,
+   9750000
+  ],
+  "antes": [
+   0,
+   600000,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Qd3s",
+   "d dh p2 Ac7c",
+   "d dh p3 9c5h",
+   "p3 f",
+   "p1 cbr 9250000",
+   "p2 cc",
+   "d db 2s3cAh",
+   "d db Qc"
+  ],
+  "pot": 19100000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "0:34:10",
+  "variant": "NT",
+  "players": [
+   "STEVEN",
+   "FOXEN"
+  ],
+  "starting_stacks": [
+   8250000,
+   75750000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 5c3d",
+   "d dh p2 7c2d",
+   "p2 cc",
+   "p1 cc",
+   "d db Jc4c5h",
+   "p1 cc",
+   "p2 cbr 600000",
+   "p1 cc",
+   "d db Jh",
+   "p1 cc",
+   "p2 cc",
+   "d db Ad",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 3000000,
+  "error": null
+ },
+ {
+  "time": "0:36:24",
+  "variant": "NT",
+  "players": [
+   "STEVEN",
+   "FOXEN"
+  ],
+  "starting_stacks": [
+   9150000,
+   74850000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 6c2c",
+   "d dh p2 Qc9d",
+   "p2 cc",
+   "p1 cc",
+   "d db 3c8sAs",
+   "p1 cc",
+   "p2 cc",
+   "d db Ac",
+   "p1 cc",
+   "p2 cc",
+   "d db 7c",
+   "p1 cbr 7950000",
+   "p2 f"
+  ],
+  "pot": 9750000,
+  "error": null
+ },
+ {
+  "time": "0:38:46",
+  "variant": "NT",
+  "players": [
+   "STEVEN",
+   "FOXEN"
+  ],
+  "starting_stacks": [
+   9450000,
+   74550000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 5s2d",
+   "d dh p2 QdTh",
+   "p2 cc",
+   "p1 cc",
+   "d db Qh5h2s",
+   "p1 cc",
+   "p2 cbr 600000",
+   "p1 cbr 2400000",
+   "p2 cbr 8250000",
+   "p1 cc",
+   "d db Kh",
+   "d db Tc"
+  ],
+  "pot": 18300000,
+  "error": null
+ }
+]

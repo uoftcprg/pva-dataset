@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0, 0]
+min_bet = 600000
+starting_stacks = [37400000, 7300000, 20500000, 35500000, 11700000]
+actions = ['d dh p1 8h5s', 'd dh p2 Td9h', 'd dh p3 KdJs', 'd dh p4 7h5c', 'd dh p5 Jc4s', 'p3 cc', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db JdKcKh', 'p1 cc', 'p2 cc', 'p3 cc', 'd db Qc', 'p1 cc', 'p2 cbr 900000', 'p3 cc', 'p1 f', 'd db 6s', 'p2 cbr 3000000', 'p3 cbr 6000000', 'p2 cc', 'p3 sm KdJs', 'p2 sm Td9h']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #37 $800 No-Limit Hold'em Deepstack (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['MITCHELL', 'UNDERWOOD', 'BOGNANNI', 'HALLAY', 'EVARD']
+finishing_stacks = [36800000, 0, 28400000, 35500000, 11700000]
+_time = '0:26:24'
+_note = '''Bognanni's river raise is shown as RAISE TO 5.2M, Underwood's all-in total (CALL ALL-IN 2.2M, 0:31:02); written as the minimum legal raise to 6M, of which the uncallable 0.8M goes back.'''

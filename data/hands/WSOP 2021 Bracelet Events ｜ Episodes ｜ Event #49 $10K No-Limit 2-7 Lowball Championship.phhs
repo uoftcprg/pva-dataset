@@ -1,0 +1,287 @@
+[1]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 24000, 0, 0, 0]
+blinds_or_straddles = [8000, 16000, 0, 0, 0]
+min_bet = 16000
+starting_stacks = [697000, 1791000, 1287000, 1978000, 1567000]
+actions = ['d dh p1 QhQd7s7h3d', 'd dh p2 Jh9s9c7d6c', 'd dh p3 Ts9d5d4h3c', 'd dh p4 QcTh6d4s3s', 'd dh p5 TdTc8d2d2c', 'p3 cbr 34000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #49 $10K No-Limit 2-7 Lowball Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 1
+players = ['SCHWARTZ', 'GLASER', 'BONYADI', 'BECKER', 'DIRKSEN']
+finishing_stacks = [689000, 1751000, 1335000, 1978000, 1567000]
+_time = '0:02:36'
+
+[2]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 24000, 0, 0, 0]
+blinds_or_straddles = [8000, 16000, 0, 0, 0]
+min_bet = 16000
+starting_stacks = [1295000, 1978000, 1567000, 689000, 1791000]
+actions = ['d dh p1 9d7d6h4s3d', 'd dh p2 AsJs9c5h4h', 'd dh p3 AcKdTc9h8s', 'd dh p4 7c5s3h3c2s', 'd dh p5 TsTd6d6c5c', 'p3 f', 'p4 cbr 33000', 'p5 f', 'p1 cbr 133000', 'p2 f', 'p4 cc', 'p1 sd', 'p4 sd 3h', 'd dh p4 Ad', 'p1 cc', 'p4 cc', 'p1 sm 9d7d6h4s3d', 'p4 sm']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #49 $10K No-Limit 2-7 Lowball Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 2
+players = ['BONYADI', 'BECKER', 'DIRKSEN', 'SCHWARTZ', 'GLASER']
+finishing_stacks = [1468000, 1938000, 1567000, 556000, 1791000]
+_time = '0:03:30'
+
+[3]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 24000, 0, 0, 0]
+blinds_or_straddles = [8000, 16000, 0, 0, 0]
+min_bet = 16000
+starting_stacks = [1428000, 1930000, 1647000, 323000, 1992000]
+actions = ['d dh p1 Qh8d6c4c3h', 'd dh p2 KhKcJc6d3s', 'd dh p3 AsQc9s3c2s', 'd dh p4 Th8c7h6h5h', 'd dh p5 AhJsJh5d2c', 'p3 f', 'p4 cbr 323000', 'p5 f', 'p1 cc', 'p2 f', 'p1 sd Qh', 'p4 sd', 'd dh p1 4s', 'p1 sm 8d6c4c3h4s', 'p4 sm Th8c7h6h5h']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #49 $10K No-Limit 2-7 Lowball Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 3
+players = ['BONYADI', 'BECKER', 'DIRKSEN', 'SCHWARTZ', 'GLASER']
+finishing_stacks = [1105000, 1890000, 1647000, 686000, 1992000]
+_time = '0:06:22'
+
+[4]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 30000, 0, 0, 0]
+blinds_or_straddles = [10000, 20000, 0, 0, 0]
+min_bet = 20000
+starting_stacks = [690000, 2070000, 1615000, 445000, 2500000]
+actions = ['d dh p1 ??????????', 'd dh p2 JdTc6c5h4h', 'd dh p3 ??????????', 'd dh p4 ??????????', 'd dh p5 Jh9c8h6s4c', 'p3 f', 'p4 f', 'p5 cbr 50000', 'p1 f', 'p2 cbr 250000', 'p5 cc', 'p2 sd', 'p5 sd Jh', 'd dh p5 7c', 'p2 cc', 'p5 cbr 330000', 'p2 cc', 'p5 sm 9c8h6s4c7c', 'p2 sm']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #49 $10K No-Limit 2-7 Lowball Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 4
+players = ['BONYADI', 'BECKER', 'DIRKSEN', 'SCHWARTZ', 'GLASER']
+finishing_stacks = [680000, 1460000, 1615000, 445000, 3120000]
+_time = '0:09:20'
+
+[5]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 30000, 0, 0, 0]
+blinds_or_straddles = [10000, 20000, 0, 0, 0]
+min_bet = 20000
+starting_stacks = [2990000, 640000, 1720000, 1645000, 325000]
+actions = ['d dh p1 As8c7c5h2s', 'd dh p2 Jh8s7h3h3d', 'd dh p3 JdTs9c6c4h', 'd dh p4 KsKd8d7s4c', 'd dh p5 Ad9h5d3c2d', 'p3 cbr 40000', 'p4 f', 'p5 cbr 325000', 'p1 f', 'p2 f', 'p3 cc', 'p3 sd', 'p5 sd Ad', 'd dh p5 9s', 'p3 sm JdTs9c6c4h', 'p5 sm 9h5d3c2d9s']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #49 $10K No-Limit 2-7 Lowball Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 5
+players = ['GLASER', 'BONYADI', 'BECKER', 'DIRKSEN', 'SCHWARTZ']
+finishing_stacks = [2980000, 590000, 2105000, 1645000, 0]
+_time = '0:12:34'
+
+[6]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 30000, 0, 0]
+blinds_or_straddles = [10000, 20000, 0, 0]
+min_bet = 20000
+starting_stacks = [2245000, 1625000, 640000, 2810000]
+actions = ['d dh p1 ??????????', 'd dh p2 QhJh8s7c4h', 'd dh p3 Ac9h6d4s2c', 'd dh p4 ??????????', 'p3 cbr 50000', 'p4 f', 'p1 f', 'p2 cbr 175000', 'p3 cc', 'p2 sd', 'p3 sd Ac', 'd dh p3 Kd', 'p2 cc', 'p3 cbr 465000', 'p2 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #49 $10K No-Limit 2-7 Lowball Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 6
+players = ['BECKER', 'DIRKSEN', 'BONYADI', 'GLASER']
+finishing_stacks = [2235000, 1420000, 855000, 2810000]
+_time = '0:15:32'
+
+[7]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 30000, 0, 0]
+blinds_or_straddles = [10000, 20000, 0, 0]
+min_bet = 20000
+starting_stacks = [1020000, 2065000, 1295000, 2940000]
+actions = ['d dh p1 QsJh9d5s2c', 'd dh p2 AsQc8s8c5d', 'd dh p3 Td7s6d5c3h', 'd dh p4 9h8d7h5h4h', 'p3 cbr 50000', 'p4 cbr 175000', 'p1 f', 'p2 f', 'p3 cbr 375000', 'p4 cc', 'p3 sd', 'p4 sd', 'p3 cc', 'p4 cc', 'p3 sm Td7s6d5c3h', 'p4 sm 9h8d7h5h4h']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #49 $10K No-Limit 2-7 Lowball Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 7
+players = ['BONYADI', 'BECKER', 'DIRKSEN', 'GLASER']
+finishing_stacks = [1010000, 2015000, 920000, 3375000]
+_time = '0:17:30'
+
+[8]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 35000, 0, 0]
+blinds_or_straddles = [10000, 25000, 0, 0]
+min_bet = 25000
+starting_stacks = [1870000, 785000, 990000, 3675000]
+actions = ['d dh p1 KsQhJh9s7h', 'd dh p2 AcTc2s2h2d', 'd dh p3 Js9c7s5h4h', 'd dh p4 KhJd8s8d4c', 'p3 cbr 60000', 'p4 f', 'p1 f', 'p2 cbr 225000', 'p3 cbr 750000', 'p2 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #49 $10K No-Limit 2-7 Lowball Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 8
+players = ['BECKER', 'DIRKSEN', 'BONYADI', 'GLASER']
+finishing_stacks = [1860000, 525000, 1260000, 3675000]
+_time = '0:20:46'
+
+[9]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 35000, 0, 0]
+blinds_or_straddles = [10000, 25000, 0, 0]
+min_bet = 25000
+starting_stacks = [525000, 3675000, 1260000, 1860000]
+actions = ['d dh p1 AdTs8d5h2s', 'd dh p2 Jc5d4h4c2d', 'd dh p3 QsQhJdTd9d', 'd dh p4 AsKc9c6d2c', 'p3 f', 'p4 f', 'p1 cbr 525000', 'p2 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #49 $10K No-Limit 2-7 Lowball Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 9
+players = ['DIRKSEN', 'GLASER', 'BONYADI', 'BECKER']
+finishing_stacks = [585000, 3615000, 1260000, 1860000]
+_time = '0:22:12'
+
+[10]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 35000, 0, 0]
+blinds_or_straddles = [10000, 25000, 0, 0]
+min_bet = 25000
+starting_stacks = [1920000, 780000, 1685000, 2935000]
+actions = ['d dh p1 AcQh8s4c3d', 'd dh p2 JsJd9s8c4s', 'd dh p3 ??????????', 'd dh p4 ??????????', 'p3 f', 'p4 f', 'p1 cbr 50000', 'p2 cc', 'p1 sd AcQh', 'p2 sd Jd', 'd dh p1 5h2s', 'd dh p2 2c', 'p1 cc', 'p2 cbr 55000', 'p1 cbr 325000', 'p2 cc', 'p1 sm 8s4c3d5h2s', 'p2 sm']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #49 $10K No-Limit 2-7 Lowball Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 10
+players = ['BECKER', 'DIRKSEN', 'BONYADI', 'GLASER']
+finishing_stacks = [2330000, 370000, 1685000, 2935000]
+_time = '0:26:02'
+
+[11]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 45000, 0, 0]
+blinds_or_straddles = [15000, 30000, 0, 0]
+min_bet = 30000
+starting_stacks = [3175000, 1550000, 2275000, 320000]
+actions = ['d dh p1 Qh9c6s6h3d', 'd dh p2 JsTs8h4d2c', 'd dh p3 KdTh8d5h3s', 'd dh p4 8s8c7d4h3h', 'p3 cbr 60000', 'p4 cbr 320000', 'p1 f', 'p2 cc', 'p3 f', 'p2 sd', 'p4 sd 8c', 'd dh p4 As', 'p2 sm JsTs8h4d2c', 'p4 sm 8s7d4h3hAs']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #49 $10K No-Limit 2-7 Lowball Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 11
+players = ['GLASER', 'BONYADI', 'BECKER', 'DIRKSEN']
+finishing_stacks = [3160000, 1945000, 2215000, 0]
+_time = '0:28:36'
+
+[12]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 45000, 0]
+blinds_or_straddles = [15000, 30000, 0]
+min_bet = 30000
+starting_stacks = [1805000, 2705000, 2810000]
+actions = ['d dh p1 Th8c7s5c4h', 'd dh p2 AdAcTc6s3h', 'd dh p3 Jc7d5d4c3s', 'p3 cbr 80000', 'p1 cbr 265000', 'p2 f', 'p3 cbr 1810000', 'p1 cc', 'p1 sd', 'p3 sd Jc', 'd dh p3 As', 'p1 sm Th8c7s5c4h', 'p3 sm 7d5d4c3sAs']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #49 $10K No-Limit 2-7 Lowball Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 12
+players = ['BONYADI', 'BECKER', 'GLASER']
+finishing_stacks = [3685000, 2630000, 1005000]
+_time = '0:31:44'
+
+[13]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 45000, 0]
+blinds_or_straddles = [15000, 30000, 0]
+min_bet = 30000
+starting_stacks = [2630000, 1005000, 3685000]
+actions = ['d dh p1 AsJd9s7c2h', 'd dh p2 Js9d8c7d6h', 'd dh p3 Qc9c6s3h2c', 'p3 cbr 80000', 'p1 f', 'p2 cbr 270000', 'p3 cc', 'p2 sd', 'p3 sd Qc', 'd dh p3 5s', 'p2 cc', 'p3 cbr 690000', 'p2 cc', 'p3 sm 9c6s3h2c5s', 'p2 sm Js9d8c7d6h']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #49 $10K No-Limit 2-7 Lowball Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 13
+players = ['BECKER', 'GLASER', 'BONYADI']
+finishing_stacks = [2615000, 0, 4705000]
+_time = '0:34:18'
+
+[14]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 45000]
+blinds_or_straddles = [15000, 30000]
+min_bet = 30000
+starting_stacks = [2435000, 4885000]
+actions = ['d dh p1 Qc7s6s6d2s', 'd dh p2 7d7c5h5d2h', 'p2 cbr 60000', 'p1 cbr 270000', 'p2 cbr 760000', 'p1 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #49 $10K No-Limit 2-7 Lowball Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 14
+players = ['BECKER', 'BONYADI']
+finishing_stacks = [2120000, 5200000]
+_time = '0:38:54'
+
+[15]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 45000]
+blinds_or_straddles = [15000, 30000]
+min_bet = 30000
+starting_stacks = [5200000, 2120000]
+actions = ['d dh p1 Jh8c6d4h2s', 'd dh p2 Ah8s8h7s5s', 'p2 cbr 60000', 'p1 cbr 275000', 'p2 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #49 $10K No-Limit 2-7 Lowball Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 15
+players = ['BONYADI', 'BECKER']
+finishing_stacks = [5260000, 2060000]
+_time = '0:39:54'
+
+[16]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 60000]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [5665000, 1655000]
+actions = ['d dh p1 9d8s7h5d4h', 'd dh p2 Kc8d6s5s3d', 'p2 cbr 80000', 'p1 cbr 275000', 'p2 cbr 1655000', 'p1 cc', 'p1 sd', 'p2 sd Kc', 'd dh p2 Jd', 'p1 sm 9d8s7h5d4h', 'p2 sm 8d6s5s3dJd']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #49 $10K No-Limit 2-7 Lowball Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 16
+players = ['BONYADI', 'BECKER']
+finishing_stacks = [7320000, 0]
+_time = '0:41:18'

@@ -1,0 +1,35 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [1725000, 7800000, 7625000, 4275000, 1475000, 4050000, 14200000]
+actions = ['d dh p1 Ad9s', 'd dh p2 Ks4s', 'd dh p3 ????', 'd dh p4 Qd9c', 'd dh p5 As8s', 'd dh p6 Td3c', 'd dh p7 5h4d', 'p3 f', 'p4 f', 'p5 cbr 1475000', 'p6 f', 'p7 f', 'p1 cc', 'p2 f', 'p5 sm As8s', 'p1 sm Ad9s', 'd db 9hQh4c', 'd db 6s', 'd db 5c']
+event = '''WSOP 2024 Bracelet Events ｜ Event #16 $5K No-Limit Hold'em'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['MARASHLIAN', 'QUEEN', 'HART', 'GHEBA', 'BLACK', 'VED', 'OCHANA']
+finishing_stacks = [3600000, 7400000, 7625000, 4275000, 0, 4050000, 14200000]
+_time = '0:22:12'
+_note = '''Added the river 5c, which is only on the full-screen GGPoker board graphic at 0:26:00-0:26:02 and the board box at 0:26:04 (9h Qh 4c 6s 5c); Black is then shown ELIMINATED and Marashlian at 3.6M. Marashlian's SB action is labeled RAISE TO 1.475M (0:23:26) but it only matches Black's all-in and leaves him 250K, so it stays a call.'''
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [300000, 0, 0, 0]
+blinds_or_straddles = [300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [8525000, 5825000, 2825000, 23975000]
+actions = ['d dh p1 KsQh', 'd dh p2 Qc9d', 'd dh p3 Ad4h', 'd dh p4 Tc3d', 'p2 f', 'p3 cbr 2825000', 'p4 f', 'p1 cc', 'p3 sm Ad4h', 'p1 sm KsQh', 'd db 2h2s6c', 'd db 9h', 'd db 4s']
+event = '''WSOP 2024 Bracelet Events ｜ Event #16 $5K No-Limit Hold'em'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['QUEEN', 'HART', 'VED', 'OCHANA']
+finishing_stacks = [5400000, 5825000, 5950000, 23975000]
+_time = '2:34:00'
+_note = 'Added the river 4s, shown on the full-screen GGPoker board graphic at 2:35:54 and in the board box at 2:35:56 (2h 2s 6c 9h 4s), where Ved is shown at 6M with 100%; the 2:36:02 TABLE shows Ved 5,950,000 and Queen 5,400,000. Kept the dead small blind layout: the 2:34:00 TABLE marks only D (Ochana) and BB (Queen) and the opening pot is 600,000.'

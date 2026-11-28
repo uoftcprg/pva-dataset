@@ -1,0 +1,251 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0, 0, 0, 0]
+min_bet = 500000
+starting_stacks = [38900000, 4600000, 9700000, 14350000, 9725000, 7775000, 34300000]
+actions = ['d dh p1 AdQd', 'd dh p2 Ts9c', 'd dh p3 Qc8d', 'd dh p4 Kd2h', 'd dh p5 AhTh', 'd dh p6 6d3c', 'd dh p7 Jc2c', 'p3 f', 'p4 f', 'p5 cbr 9725000', 'p6 f', 'p7 f', 'p1 cc', 'p2 f', 'p5 sm AhTh', 'p1 sm AdQd', 'd db TdJs2d', 'd db 7s', 'd db 9h']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #32 $1K Seniors Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 1
+players = ['RICHARDSON', 'HUSAYNUE', 'JAMASI', 'MASH', 'FONTAINE', 'MATUSOW', 'MCNURLAN']
+finishing_stacks = [29175000, 3600000, 9700000, 14350000, 20450000, 7775000, 34300000]
+_time = '0:01:36'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0, 0, 0, 0]
+min_bet = 500000
+starting_stacks = [3600000, 9700000, 14350000, 20400000, 7775000, 34300000, 29200000]
+actions = ['d dh p1 Ac3h', 'd dh p2 Kh9h', 'd dh p3 Kd5s', 'd dh p4 Jd6s', 'd dh p5 8s7h', 'd dh p6 5c4d', 'd dh p7 Qh6c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 1100000', 'p1 cbr 3600000', 'p2 f', 'p7 cc', 'p1 sm Ac3h', 'p7 sm Qh6c', 'd db Qs3s7d', 'd db Tc', 'd db Qd']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #32 $1K Seniors Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 2
+players = ['HUSAYNUE', 'JAMASI', 'MASH', 'FONTAINE', 'MATUSOW', 'MCNURLAN', 'RICHARDSON']
+finishing_stacks = [0, 8700000, 14350000, 20400000, 7775000, 34300000, 33800000]
+_time = '0:05:24'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0, 0]
+min_bet = 600000
+starting_stacks = [25050000, 14000000, 5925000, 43000000, 31350000]
+actions = ['d dh p1 Ts7s', 'd dh p2 Kc3c', 'd dh p3 Ac5c', 'd dh p4 5h5d', 'd dh p5 6d2h', 'p3 cbr 5925000', 'p4 cc', 'p5 f', 'p1 f', 'p2 f', 'p3 sm Ac5c', 'p4 sm 5h5d', 'd db 8dJc4d', 'd db Td', 'd db 9s']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #32 $1K Seniors Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 3
+players = ['MASH', 'FONTAINE', 'MATUSOW', 'MCNURLAN', 'RICHARDSON']
+finishing_stacks = [24750000, 12800000, 0, 50425000, 31350000]
+_time = '0:12:54'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000, 0, 0]
+blinds_or_straddles = [500000, 1000000, 0, 0]
+min_bet = 1000000
+starting_stacks = [22000000, 18325000, 46625000, 32200000]
+actions = ['d dh p1 TdTc', 'd dh p2 7h7d', 'd dh p3 ????', 'd dh p4 JsJd', 'p3 f', 'p4 cbr 2000000', 'p1 cbr 22000000', 'p2 f', 'p4 cc', 'p1 sm TdTc', 'p4 sm JsJd', 'd db 3cTs4h', 'd db 6s', 'd db 8d']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #32 $1K Seniors Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 4
+players = ['MASH', 'FONTAINE', 'MCNURLAN', 'RICHARDSON']
+finishing_stacks = [46000000, 16325000, 46625000, 10200000]
+_time = '0:16:28'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000, 0, 0]
+blinds_or_straddles = [500000, 1000000, 0, 0]
+min_bet = 1000000
+starting_stacks = [28650000, 30300000, 18775000, 40500000]
+actions = ['d dh p1 Kc3d', 'd dh p2 Qs4d', 'd dh p3 4s3s', 'd dh p4 AcQh', 'p3 f', 'p4 cbr 3000000', 'p1 f', 'p2 cc', 'd db 5hKdQd', 'p2 cc', 'p4 cc', 'd db 6h', 'p2 cbr 3500000', 'p4 cc', 'd db 2c', 'p2 cbr 3500000', 'p4 cc', 'p2 sm Qs4d', 'p4 sm AcQh']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #32 $1K Seniors Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 5
+players = ['FONTAINE', 'MCNURLAN', 'RICHARDSON', 'MASH']
+finishing_stacks = [28150000, 19300000, 18775000, 52000000]
+_time = '0:18:30'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000, 0, 0]
+blinds_or_straddles = [500000, 1000000, 0, 0]
+min_bet = 1000000
+starting_stacks = [19300000, 18775000, 52000000, 28150000]
+actions = ['d dh p1 Qd5d', 'd dh p2 Ad8s', 'd dh p3 AsJh', 'd dh p4 9h8c', 'p3 cbr 3000000', 'p4 f', 'p1 f', 'p2 cbr 17775000', 'p3 cc', 'p2 sm Ad8s', 'p3 sm AsJh', 'd db 2h6c2s', 'd db 7s', 'd db Qs']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #32 $1K Seniors Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 6
+players = ['MCNURLAN', 'RICHARDSON', 'MASH', 'FONTAINE']
+finishing_stacks = [18800000, 0, 71275000, 28150000]
+_time = '0:21:18'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [1000000, 0, 0]
+blinds_or_straddles = [1000000, 0, 0]
+min_bet = 1000000
+starting_stacks = [71275000, 28150000, 18800000]
+actions = ['d dh p1 9h9d', 'd dh p2 ????', 'd dh p3 AcQc', 'p2 f', 'p3 cbr 18800000', 'p1 cc', 'p3 sm AcQc', 'p1 sm 9h9d', 'd db 4hQdAd', 'd db 5d', 'd db 6d']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #32 $1K Seniors Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 7
+players = ['MASH', 'FONTAINE', 'MCNURLAN']
+finishing_stacks = [90075000, 28150000, 0]
+_time = '0:24:24'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000]
+blinds_or_straddles = [500000, 1000000]
+min_bet = 1000000
+starting_stacks = [30150000, 88200000]
+actions = ['d dh p1 Ad8s', 'd dh p2 As2s', 'p2 cbr 3000000', 'p1 cbr 7500000', 'p2 cbr 29150000', 'p1 cc', 'p2 sm As2s', 'p1 sm Ad8s', 'd db JdKhQc', 'd db 9h', 'd db 8c']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #32 $1K Seniors Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 8
+players = ['FONTAINE', 'MASH']
+finishing_stacks = [59300000, 59050000]
+_time = '0:27:36'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1200000]
+blinds_or_straddles = [600000, 1200000]
+min_bet = 1200000
+starting_stacks = [78500000, 39850000]
+actions = ['d dh p1 9h6s', 'd dh p2 6c4c', 'p2 cc', 'p1 cc', 'd db 7h8d5h', 'p1 cc', 'p2 cc', 'd db Th', 'p1 cbr 3000000', 'p2 cbr 9000000', 'p1 cc', 'd db 5c', 'p1 cc', 'p2 cc', 'p1 sm 9h6s', 'p2 sm']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #32 $1K Seniors Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 9
+players = ['MASH', 'FONTAINE']
+finishing_stacks = [88700000, 29650000]
+_time = '0:31:18'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000]
+blinds_or_straddles = [800000, 1600000]
+min_bet = 1600000
+starting_stacks = [31950000, 86400000]
+actions = ['d dh p1 8c3c', 'd dh p2 Js2d', 'p2 f']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #32 $1K Seniors Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 10
+players = ['FONTAINE', 'MASH']
+finishing_stacks = [32750000, 85600000]
+_time = '0:34:12'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000]
+blinds_or_straddles = [800000, 1600000]
+min_bet = 1600000
+starting_stacks = [85600000, 32750000]
+actions = ['d dh p1 QdJc', 'd dh p2 AsKh', 'p2 cbr 3400000', 'p1 cbr 32750000', 'p2 cc', 'p1 sm QdJc', 'p2 sm AsKh', 'd db 5d7d6h', 'd db 6d', 'd db Tc']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #32 $1K Seniors Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 11
+players = ['MASH', 'FONTAINE']
+finishing_stacks = [51250000, 67100000]
+_time = '0:34:24'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000]
+blinds_or_straddles = [800000, 1600000]
+min_bet = 1600000
+starting_stacks = [67100000, 51250000]
+actions = ['d dh p1 7c6c', 'd dh p2 Ah7h', 'p2 cbr 4000000', 'p1 cc', 'd db 7d2d8d', 'p1 cc', 'p2 cc', 'd db 2s', 'p1 cbr 3500000', 'p2 cc', 'd db 5s', 'p1 cc', 'p2 cbr 5000000', 'p1 f']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #32 $1K Seniors Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 12
+players = ['FONTAINE', 'MASH']
+finishing_stacks = [58000000, 60350000]
+_time = '0:36:42'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000]
+blinds_or_straddles = [800000, 1600000]
+min_bet = 1600000
+starting_stacks = [49900000, 68450000]
+actions = ['d dh p1 Ts3s', 'd dh p2 Jd3h', 'p2 f']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #32 $1K Seniors Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 13
+players = ['FONTAINE', 'MASH']
+finishing_stacks = [50700000, 67650000]
+_time = '0:40:34'
+
+[14]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000]
+blinds_or_straddles = [800000, 1600000]
+min_bet = 1600000
+starting_stacks = [67650000, 50700000]
+actions = ['d dh p1 QsQc', 'd dh p2 AhJh', 'p2 cbr 4500000', 'p1 cbr 11000000', 'p2 cbr 50700000', 'p1 cc', 'p2 sm AhJh', 'p1 sm QsQc', 'd db 3s7h6c', 'd db 3d', 'd db 8c']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #32 $1K Seniors Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 14
+players = ['MASH', 'FONTAINE']
+finishing_stacks = [118350000, 0]
+_time = '0:40:48'

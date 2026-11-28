@@ -1,0 +1,18 @@
+[1]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [60000, 120000]
+small_bet = 120000
+big_bet = 240000
+starting_stacks = [685000, 10585000]
+actions = ['d dh p1 AcKs9h4d', 'd dh p2 7d5d4s2h', 'p2 cbr 240000', 'p1 cc', 'd db 5c9d7s', 'p1 cbr 120000', 'p2 cbr 240000', 'p1 cbr 360000', 'p2 cbr 480000', 'p1 cc', 'p2 sm 7d5d4s2h', 'p1 sm AcKs9h4d', 'd db 6c', 'd db 2c']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #32 $3K H.O.R.S.E. (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['MOHAMED', 'COLLOPY']
+finishing_stacks = [685000, 10585000]
+_time = '0:36:54'
+_note = '''Collopy's flop cap is shown as RE-RAISE TO 445K (0:38:12), Mohamed's all-in total, with Mohamed calling all-in for 85,000; in limit it is the full raise to 480K, and PokerKit returns the uncalled 35K. The 1,370,000 pot is split, and Mohamed shows 685K and Collopy 10.6M (0:39:02).'''

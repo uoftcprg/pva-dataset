@@ -1,0 +1,405 @@
+[0:00:00] -
+[0:01:26]  || POT: $152,091
+[0:01:40] -
+[0:02:20] LI | Jh Tc 8d 3s | | 6.4M || POT: 400,000
+[0:02:24] TABLE: HEADER: BLINDS 100K / 200K | BB ANTE 200K ; BRANDES 13,175,000 D ; BALL 5,300,000 BB ; LI 6,350,000 ; ARIEH 8,900,000 ; STEIN 5,875,000 ||  WSOP EVENT #19 - $25K POT-LIMIT OMAHA
+[0:02:32] ARIEH | Qs 7h 7c 4s || POT: 400,000
+[0:02:34] ARIEH | Qs 7h 7c 4s | | 8.9M || POT: 400,000
+[0:02:36] STEIN | As Ks Js 4h ; ARIEH | Qs 7h 7c 4s | FOLD | 8.9M || POT: 400,000
+[0:02:38] STEIN | As Ks Js 4h Ad? || POT: 400,000
+[0:02:40] STEIN | As Ks Js 4h | | 5.9M || POT: 400,000
+[0:02:48] BRANDES | 9c 8c 5s 3h ; STEIN | As Ks Js 4h | RAISE TO 450K || POT: 850,000
+[0:02:50] BALL | Kh Qd Ts 5h ; BRANDES | 9c 8c 5s 3h | FOLD ; STEIN | As Ks Js 4h | RAISE TO 450K | 5.4M || POT: 850,000
+[0:02:52] BALL | Kh Qd Ts 5h ; STEIN | As Ks Js 4h | RAISE TO 450K | 5.4M || POT: 850,000
+[0:02:54] BALL | Kh Qd Ts 5h | FOLD | 4.9M ; STEIN | As Ks Js 4h | +400K | 6.3M || POT: 850,000
+[0:02:56] -
+[0:04:26] ARIEH | 3s 3c 2h 2d || 8.4M ; BRANDES | Ad Qc Jd 2s || 12.7M || BOARD: Ac 4d 6h ; POT: 1,550,000
+[0:04:28] ARIEH | 3s 3c 2h 2d | | 8.4M ; BRANDES | Ad Qc Jd 2s | | 12.7M || BOARD: Ac 4d 6h ; POT: 1,550,000
+[0:04:30] TABLE: HEADER: BLINDS 100K/200K | BB ANTE 200K ; BRANDES 13,175,000 D ; BALL 4,900,000 SB ; LI 6,350,000 BB ; ARIEH 8,900,000 ; STEIN 6,275,000 ||  WSOP EVENT #19 - $25K POT-LIMIT OMAHA
+[0:04:30] ARIEH | 3s 3c 2h 2d | | 8.4M ; BRANDES | Ad Qc Jd 2s | | 12.7M || BOARD: Ac 4d 6h ; POT: 1
+[0:04:32] ARIEH | 3s 3c 2h 2d | BET 600K | 7.8M ; BRANDES | Ad Qc Jd 2s | | 12.7M || BOARD: Ac 4d 6h ; POT: 2,150,000
+[0:04:40] ARIEH | 3s 3c 2h 2d | BET 600K | 7.8M ; BRANDES | Ad Qc Jd 2s | CALL 600K | 12.1M || BOARD: Ac 4d 6h ; POT: 2,750,000
+[0:04:42] -
+[0:04:44] ARIEH | 3s 3c 2h 2d | | 7.8M ; BRANDES | Ad Qc Jd 2s | | 12.1M || BOARD: As 4d 6h 9d ; POT: 2,750,000
+[0:04:46] ARIEH | 3s 3c 2h 2d | | 7.8M ; BRANDES | Ad Qc Jd 2s | | 12.1M || BOARD: Ac 4d 6h 9d ; POT: 2,750,000
+[0:05:06] ARIEH | 3s 3c 2h 2d | CHECK | 7.8M ; BRANDES | Ad Qc Jd 2s | | 12.1M || BOARD: Ac 4d 6h 9d ; POT: 2,750,000
+[0:05:32] ARIEH | 3s 3c 2h 2d | CHECK | 7.8M ; BRANDES | Ad Qc Jd 2s | BET 1.6M | 10.5M || BOARD: Ac 4d 6h 9d ; POT: 4,350,000
+[0:05:34] ARIEH | 3s 3c 2h 2d | FOLD | 7.8M ; BRANDES | Ad Qc Jd 2s | +1.63M | 14.8M || BOARD: Ac 4d 6h 9d ; POT: 4,350,000
+[0:05:36] ARIEH | 3s 3c 2h 2d | | 7.8M ; BRANDES | Ad Qc Jd 2s | | 14.8M || BOARD: Ac 4d 6h 9d ; POT: 4,350,000
+[0:05:38] -
+[0:06:00] TABLE: HEADER: BLINDS 100K / 200K | BB ANTE 200K ; BRANDES 14,800,000 D ; BALL 4,800,000 ; LI 5,950,000 SB ; ARIEH 7,775,000 BB ; STEIN 6,275,000 || 
+[0:06:06] STEIN | As 7h 5s 3c | - | - || POT: 500,000
+[0:06:08] STEIN | As 7h 5s 3c | | 6.3M || POT: 500,000
+[0:06:14] BRANDES | Qh 9d 7d 3d || POT: 500,000
+[0:06:16] BRANDES | Qh 9d 7d 3d | | 14.8M || POT: 500,000
+[0:06:18] BALL | Ks Jh 3s 2d ; BRANDES | Qh 9d 7d 3d | FOLD | 14.8M || POT: 500,000
+[0:06:20] BALL | Ks Jh 3s 2d || POT: 500,000
+[0:06:22] LI | 6s 6d 6c 2c ; BALL | Ks Jh 3s 2d | FOLD | 4.8M || POT: 500,000
+[0:06:24] LI | 6s 6d 6c 2c || POT: 500,000
+[0:06:26] ARIEH | Qc 9c 5c 4h | ✓ | +100K ; LI | 6s 6d 6c 2c | FOLD | 5.9M || POT: 500,000
+[0:06:28] ARIEH | Qc 9c 5c 4h | +100K | 7.9M ; LI | 6s 6d 6c 2c | | 5.9M || POT: 500,000
+[0:06:30] -
+[0:06:54] TABLE: HEADER: BLINDS 100K/200K | BB ANTE 200K ; BRANDES 14,800,000 ; BALL 4,800,000 ; LI 5,850,000 D ; ARIEH 7,875,000 SB ; STEIN 6,275,000 BB ||  WSOP EVENT #19 - $25K POT-LIMIT OMAHA
+[0:06:54] BRANDES | Qh 6s 5d 4h || POT: 500,000
+[0:06:56] BRANDES | Qh 6s 5d 4h | | 14.8M || POT: 500,000
+[0:07:02] Brandes | Qh 4h 5d 6s | | 14.8M || POT: 500,000
+[0:07:04] BALL | ?? ?? ; BRANDES | Qh 6s 5d 4h | | 14.8M || POT: 500,000
+[0:07:06] BALL | Jh 9d 4s 3c || POT: 500,000
+[0:07:08] LI | Kh Jd 5h 2h ; BALL | Jh 9d 4s 3c | FOLD | 4.8M || POT: 500,000
+[0:07:10] LI | Kh Jd 5h 2h | | 5.9M || POT: 500,000
+[0:07:12] ARIEH | Ah 6d 5s 4d || POT: 500,000
+[0:07:14] ARIEH | Ah 6d 5s 4d | | 7.8M || POT: 500,000
+[0:07:18] STEIN | ?? ?? ; ARIEH | Ah 6d 5s 4d || POT: 1,
+[0:07:20] STEIN | As Kd 8c 7c ; ARIEH | Ah 6d 5s 4d | RAISE TO 600K | 7.3M || POT: 1,000,000
+[0:07:22] STEIN | As Kd 8c 7c | | 5.9M ; ARIEH | Ah 6d 5s 4d | RAISE TO 600K | 7.3M || POT: 1,000,000
+[0:07:26] STEIN | As Ks 8c 7c | | 5.9M ; ARIEH | Ah 6d 5s 4d | RAISE TO 600K | 7.3M || POT: 1,000,000
+[0:07:28] STEIN | As Kd 8c 7c | | 5 ; ARIEH | Ah 6d 5s 4d | RAISE TO 600K | 7.3M || POT: 1
+[0:07:30] ARIEH | Ah 6d 5s 4d | | 7.3M ; STEIN | As Kd 8c 7c | | 5.5M || POT: 1,400,000
+[0:07:32]  || BOARD: unreadable
+[0:07:34] ARIEH | Ah 6d 5s 4d || 7.3M ; STEIN | As Kd 8c 7c || 5.5M || BOARD: 4c 8h Td ; POT: 1,400,000
+[0:07:42] ARIEH | Ah 6d 5s 4d | BET 400K ; STEIN | As Kd 8c 7c | | 5.5M || BOARD: 4c 8h Td ; POT: 1,800,000
+[0:07:44] ARIEH | Ah 6d 5s 4d | BET 400K | 6.9M ; STEIN | As Kd 8c 7c | | 5.5M || BOARD: 4c 8h Td ; POT: 1,800,000
+[0:08:02] ARIEH | Ah 6d 5s 4d | BET 400K | 6.9M ; STEIN | As Kd 8c 7c | | 5.5M || BOARD: 4c 8h Td ; POT:
+[0:08:04] ARIEH | Ah 6d 5s 4d | BET 400K | 6.9M ; STEIN | As Kd 8c 7c | CALL 400K | 5.1M || BOARD: 4c 8h Td ; POT: 2,200,000
+[0:08:06] -
+[0:08:08] ARIEH | Ah 6d 5s 4d || 6.9M ; STEIN | As Kd 8c 7c || 5.1M || BOARD: 4c 8h Td 2d ; POT: 2,200,000
+[0:08:16] ARIEH | Ah 6d 5s 4d | BET 1.8M | 5.1M ; STEIN | As Kd 8c 7c | | 5.1M || BOARD: 4c 8h Td 2d ; POT: 4,000,000
+[0:08:24] ARIEH | Ah 6d 5s 4d | +1.2M | 9.1M ; STEIN | As Kd 8c 7c | FOLD | 5.1M || BOARD: 4c 8h Td 2d ; POT: 4,000,000
+[0:08:26] ARIEH | Ah 6d 5s 4d | ✓ | 9.1M ; STEIN | As Kd 8c 7c | | 5.1M || BOARD: 4c 8h Td 2d ; POT: 4,000,000
+[0:08:28] -
+[0:08:30] TABLE: HEADER: BLINDS 100K / 200K | BB ANTE 200K ; BRANDES 14,800,000 BB ; BALL 4,800,000 ; LI 5,850,000 ; ARIEH 9,075,000 D ; STEIN 5,075,000 SB || 
+[0:09:40] ARIEH | Jh 8d 8c 7s || POT: 500,000
+[0:09:42] TABLE: HEADER: BLINDS 100K/200K | BB ANTE 200K ; BRANDES 15,300,000 D ; BALL 4,400,000 SB ; LI 5,850,000 BB ; ARIEH 9,575,000 ; STEIN 4,475,000 ||  WSOP EVENT #19 - $25K POT-LIMIT OMAHA
+[0:09:42] ARIEH | Jh 8d 8c 7s | | 9.6M || POT: 500,000
+[0:09:48] STEIN | As Ac 7h 4s ; ARIEH | Jh 8d 8c 7s | FOLD | 9.6M || POT: 500,000
+[0:09:50] STEIN | As 4s Ah... ; STEIN | As Ac 7h 4s | | 4.5M || POT: 500,000
+[0:09:52] STEIN | As Ac 7h 4s | | 4.5M || POT: 500,000
+[0:10:02] BRANDES | Jc 9h 6s 6h ; STEIN | As Ac 7h 4s | RAISE TO 450K | 4M || POT: 950,000
+[0:10:04] BALL | 5h 5d 4h 2h ; BRANDES | Jc 9h 6s 6h | FOLD | 15.3M ; STEIN | As Ac 7h 4s | RAISE TO 450K | 4M || POT: 950,000
+[0:10:06] LI | ?? ?? ; BALL | 5h 5d 4h 2h | | 4.3M ; STEIN | As Ac 7h 4s | RAISE TO 450K | 4M || POT: 950,000
+[0:10:08] LI | Ks Ts 6c 5s ; STEIN | As Ac 7h 4s | RAISE TO 450K | 4M || POT: 950,000
+[0:10:10] LI | Ks Ts 6c 5s | | 5.5M ; STEIN | As Ac 7h 4s | RAISE TO 450K | 4M || POT: 950,000
+[0:10:18] LI | Ks Ts 6c 5s | CALL 250K | 5.2M ; STEIN | As Ac 7h 4s | RAISE TO 450K | 4M || POT: 1,200,000
+[0:10:20] LI | Ks Ts 6c 5s | | 5.2M ; STEIN | As Ac 7h 4s | | 4M || POT: 1,200,000
+[0:10:26] LI | Ks Ts 6c 5s || 5.2M ; STEIN | As Ac 7h 4s || 4M || BOARD: Kh Qc Ad ; POT: 1,200,000
+[0:10:28] LI | Ks Ts 6c 5s | | 5.2M ; STEIN | As Ac 7h 4s | | 4M || BOARD: Kh Qc Ad ; POT: 1,200,000
+[0:10:30] LI | Ks Ts 6c 5s | CHECK | 5.2M ; STEIN | As Ac 7h 4s | | 4M || BOARD: Kh Qc Ad ; POT: 1,200,000
+[0:10:40] -
+[0:10:42] LI | Ks Ts 6c 5s | CHECK | 5.2M ; STEIN | As Ac 7h 4s | CHECK | 4M || BOARD: Kh Qc Ad Kc ; POT: 1,200,000
+[0:10:44] LI | Ks Ts 6c 5s || 5.2M ; STEIN | As Ac 7h 4s || 4M || BOARD: Kh Qc Ad Kc ; POT: 1,200,000
+[0:10:52] LI | Ks Ts 6c 5s | CHECK | 5.2M ; STEIN | As Ac 7h 4s | | 4M || BOARD: Kh Qc Ad Kc ; POT: 1,200,000
+[0:11:00] -
+[0:11:02] LI | Ks Ts 6c 5s || 5.2M ; STEIN | As Ac 7h 4s || 4M || BOARD: Kh Qc Ad Kc 6d ; POT: 1,200,000
+[0:11:08] LI | Ks Ts 6c 5s | 5.2M ; STEIN | As Ac 7h 4s | 4M || BOARD: Kh Qc Ad Kc 6d ; POT: 1,200,000
+[0:11:10] LI | Ks Ts 6c 5s | CHECK | 5.2M ; STEIN | As Ac 7h 4s | | 4M || BOARD: Kh Qc Ad Kc 6d ; POT: 1,200,000
+[0:11:32] LI | Kс Ts 6c 5s | CHECK | 5.2M ; STEIN | As Ac 7h 4s | | 4M || BOARD: Kh Qc Ad Kc 6d ; POT: 1,200,000
+[0:11:34] LI | Ks Ts 6c 5s | CHECK | 5.2M ; STEIN | As Ac 7h 4s | BET 700K | 3.3M || BOARD: Kh Qc Ad Kc 6d ; POT: 1,900,000
+[0:11:46] LI | Ks Ts 6c 5s | RAISE TO 2M | 3.2M ; STEIN | As Ac 7h 4s | BET 700K | 3.3M || BOARD: Kh Qc Ad Kc 6d ; POT: 3,900,000
+[0:12:20] LI | Ks Ts 6c 5s | RAISE TO 2M | 3.2M ; STEIN | As Ac 7h 4s | RAISE ALL-IN 4.03M || BOARD: Kh Qc Ad Kc 6d ; POT: 7,225,000
+[0:13:18] LI | Ks Ts 6c 5s | FOLD | 3.2M ; STEIN | As Ac 7h 4s | +2.75M | 7.2M || BOARD: Kh Qc Ad Kc 6d ; POT: 7,225,000
+[0:13:20] LI | Ks Ts 6c 5s | | 3.2M ; STEIN | As Ac 7h 4s | ✓ | 7.2M || BOARD: Kh Qc Ad Kc 6d ; POT: 7,225,000
+[0:13:22] LI | Ks Ts 6c 5s | | 3.2M ; STEIN | As Ac 7h 4s | | 7.2M || BOARD: Kh Qc Ad Kc 6d ; POT: 7,225,000
+[0:13:24] TABLE: HEADER: BLINDS 100K/200K | BB ANTE 200K ; BRANDES 15,300,000 D ; BALL 4,300,000 ; LI 3,200,000 SB ; ARIEH 9,575,000 BB ; STEIN 7,225,000 ||  SERIOUSLY ... XAL
+[0:13:24] -
+[0:13:58] STEIN | Kc Qh 8d 2d || POT: 500,000
+[0:14:00] STEIN | Kc Qh 8d 2d | | 7.2M || POT: 500,000
+[0:14:06] BRANDES | Ks Td 5h 3c || POT: 500,000
+[0:14:08] BRANDES | Ks Td 5h 3c | | 15.3M || POT: 500,000
+[0:14:10] BALL | 8h 7s 7h 2h ; BRANDES | Ks Td 5h 3c | FOLD | 15.3M || POT: 500,000
+[0:14:12] BALL | 8h 7s 7h 2h || POT: 500,000
+[0:14:14] LI | As Jh Tc 8s ; BALL | 8h 7s 7h 2h | FOLD | 4.3M || POT: 500,000
+[0:14:16] LI | As Jh Tc 8s || POT: 500,000
+[0:14:18] LI | As Jh Tc 8s | | 3.1M || POT: 500,000
+[0:14:26] ARIEH | 9d 5s 4s 3h ; LI | As Jh Tc 8s | RAISE TO 600K | 2.6M || POT: 1,000,000
+[0:14:28] ARIEH | 9d 5s 4s 3h | | 9.2M ; LI | As Jh Tc 8s | RAISE TO 600K | 2.6M || POT: 1,000,000
+[0:14:34] LI | As Jh Tc 8s | RAISE TO 600K | 2.6M ; ARIEH | 9d 5s 4s 3h | CALL 400K | 8.8M || POT: 1,400,000
+[0:14:36] -
+[0:14:40] LI | As Js Th 8s || 2.6M ; ARIEH | 9d 5s 4s 3h || 8.8M || BOARD: Ts 9c 3s ; POT: 1,400,000
+[0:14:42] LI | As Jh Tc 8s || 2.6M ; ARIEH | 9d 5s 4s 3h || 8.8M || BOARD: Ts 9c 3s ; POT: 1,400,000
+[0:14:56] LI | As Jh Tc 8s | | 2.6M ; ARIEH | 9d 5s 4s 3h | | 8.8M || BOARD: Ts 9c 3s ; POT: 1,400,000
+[0:14:58] LI | As Jh Td 8s | | 2.6M ; ARIEH | 9d 5s 4s 3h | | 8.8M || BOARD: Ts 9c 3s ; POT: 1,400,000
+[0:15:00] LI | As Jh Tc 8s | BET POT 1.4M ; ARIEH | 9d 5s 4s 3h | | 8.8M || BOARD: Ts 9c 3s ; POT: 2,800,000
+[0:15:02] LI | As Jh Tc 8s | BET POT 1.4M | 1.2M ; ARIEH | 9d 5s 4s 3h | | 8.8M || BOARD: Ts 9c 3s ; POT: 2,800,000
+[0:15:04] LI | As Jh Tc 8s | BET POT 1.4M | 1.2M ; ARIEH | 9d 5s 4s 3h | RAISE TO 2.6M | 6.2M || BOARD: Ts 9c 3s ; POT: 5,400,000
+[0:15:06] LI | As Jh Tc 8s | CALL ALL-IN 1.2M ; ARIEH | 9d 5s 4s 3h | RAISE TO 2.6M | 6.2M || BOARD: Ts 9c 3s ; POT: 6,600,000
+[0:15:08] LI | As Jh Tc 8s | ALL-IN | - ; ARIEH | 9d 5s 4s 3h | - | 6.2M || BOARD: Ts 9c 3s ; POT: 6,600,000
+[0:15:32] LI | As Jh Tc 8s | ALL-IN ; ARIEH | 9d 5s 4s 3h | | 6.2M || BOARD: Ts 9c 3s ; POT: 6,600,000
+[0:15:46] LI | As Js Th 8s | ALL-IN | - ; ARIEH | 9d 5s 4s 3h | - | 6.2M || BOARD: Ts 9c 3s ; POT: 6,600,000
+[0:15:48] LI | As Jh Tc 8s | ALL-IN | - ; ARIEH | 9d 5s 4s 3h | | 6.2M || BOARD: Ts 9c 3s ; POT: 6,600,000
+[0:15:50] LI | As Jh Tc 8s | ALL-IN ; ARIEH | 9d 5s 4s 3h | | 6.2M || BOARD: Ts 9c 3s ; POT: 6,600,000
+[0:15:52] LI | As Jh Tc 8s | ALL-IN | - ; ARIEH | 9d 5s 4s 3h | - | 6.2M || BOARD: Ts 9c 3s ; POT: 6,600,000
+[0:15:54] LI | As Jh Th 8s | ALL-IN | - ; ARIEH | 9d 5s 4s 3h | - | 6.2M || BOARD: Ts 9c 3s ; POT: 6,600,000
+[0:15:56] -
+[0:16:08] LI | As Jh Tc 8s | ALL-IN ; ARIEH | 9d 5s 4s 3h | | 6.2M || BOARD: Ts 9c 3s Ac ; POT: 6,600,000
+[0:16:12] LI | As Jh Tc 8s | ALL-IN | - ; ARIEH | 9d 5s 4s 3h | - | 6.2M || BOARD: Ts 9c 3s Ac ; POT: 6,600,000
+[0:16:18] LI | As Jh Tc 8s | ALL-IN | - ; ARIEH | 9d 5s 4s 3h | - | 6.2M || BOARD: Ts 9c 3s Ac Qd ; POT: 6,600,000
+[0:16:20] LI | As 8s Jh Tc | +3.4M | 6.6M ; ARIEH | 9d 5s 4s 3h | | 6.2M || BOARD: Ts 9c 3s Ac Qd ; POT: 6,600,000
+[0:16:22] LI | As Jh Tc 8s | +3.4M | 6.6M ; ARIEH | 9d 5s 4s 3h | | 6.2M || BOARD: Tc 9c 3s Ad Qd ; POT: 6,600,000
+[0:16:24] -
+[0:17:08] STEIN | Ks Qc 3s 3c | | 9.4M || POT: 500,000
+[0:17:12] TABLE: HEADER: BLINDS 100K / 200K | BB ANTE 200K ; BRANDES 14,400,000 D ; BALL 3,550,000 ; LI 6,200,000 SB ; ARIEH 6,075,000 BB ; STEIN 9,375,000 ||  WSOP EVENT #19 - $25K POT-LIMIT OMAHA
+[0:17:12] BRANDES | ?? ?? ; STEIN | Ks Qc 3s 3c | FOLD | 9.4M || POT: 500,000
+[0:17:14] BRANDES | Tc 9s 8h 8c || POT: 500,000
+[0:17:16] BRANDES | Tc 9s 8h 8c | | 14.4M || POT: 500,000
+[0:17:18] BALL | ?? ?? ; BRANDES | Tc 9s 8h 8c | RAISE TO 500K || POT: 1,000,000
+[0:17:20] BALL | Ah Ac Qs 5h ; BRANDES | Tc 9s 8h 8c | RAISE TO 500K | 13.9M || POT: 1,000,000
+[0:17:22] BALL | Ah Ac Qs 5h | | 3.6M ; BRANDES | Tc 9s 8h 8c | RAISE TO 500K | 13.9M || POT: 1,000,000
+[0:17:36] BALL | Ah Ad Qs 5h | | 3.6M ; BRANDES | Tc 9s 8h 8c | RAISE TO 500K | 13.9M || POT: 1,000,000
+[0:17:38] LI | Kc Th 7h 4d ; BALL | Ah Ac Qs 5h | 3-BET TO 1.8M | 1.8M ; BRANDES | Tc 9s 8h 8c | RAISE TO 500K | 13.9M || POT: 2,800,000
+[0:17:40] LI | Kc Th 7h 4d | | 6.1M ; BALL | Ah Ac Qs 5h | 3-BET TO 1.8M | 1.8M ; BRANDES | Tc 9s 8h 8c | RAISE TO 500K | 13.9M || POT: 2,800,000
+[0:17:42] ARIEH | Jc 7c 6c 2h ; LI | | FOLD ; BALL | Ah Ac Qs 5h | 3-BET TO 1.8M | 1.8M ; BRANDES | Tc 9s 8h 8c | RAISE TO 500K | 13.9M || POT: 2,800,000
+[0:17:44] ARIEH | Jc 7c 6c 2h | F | 5.7M ; BALL | Ah Ac Qs 5h | 3-BET TO 1.8M | 1.8M ; BRANDES | Tc 9s 8h 8c | RAISE TO 500K | 13.9M || POT: 2,800,000
+[0:17:46] BALL | Ah Ac Qs 5h | 3-BET TO 1.8M | 1.8M ; BRANDES | Tc 9s 8h 8c | RAISE TO 500K | 13.9M || POT: 2,800,000
+[0:17:52] BALL | Ah Ac Qs 5h | 3-BET TO 1.8M | 1.8M ; BRANDES | Tc 9s 8h 8c | | 13 || POT:
+[0:17:54] BRANDES | Tc 9s 8h 8c || 12.6M ; BALL | Ah Ac Qs 5h || 1.8M || POT: 4,100,000
+[0:18:02] -
+[0:18:04] BRANDES | Tc 9s 8h 8c | | 12.6M ; BALL | Ah Ac Qs 5h | | 1.8M || BOARD: Qd Td 7s ; POT: 4,100,000
+[0:18:06] BRANDES | Ts 9s 8h 8c | | 12.6M ; BALL | Ah Ac Qs 5h | | 1.8M || BOARD: Qd Td 7s ; POT: 4,100,000
+[0:18:08] BRANDES | Tc 9s 8h 8c || 12.6M ; BALL | Ah Ac Qs 5h || 1.8M || BOARD: Qd Td 7s ; POT: 4,100,000
+[0:18:10] BRANDES | Tc 9s 8h 8c | BET 1.75M | 10.9M ; BALL | Ah Ac Qs 5h | | 1.8M || BOARD: Qd Td 7s ; POT: 5,850,000
+[0:18:12] BRANDES | Tc 9s 8h 8c | BET 1.75M | 10.9M ; BALL | Ah Ac Qs 5h | CALL ALL-IN 1.75M || BOARD: Qd Td 7s ; POT: 7,600,000
+[0:18:14] BRANDES | Tc 9s 8h 8c | | 10.9M ; BALL | Ah Ac Qs 5h | ALL-IN || BOARD: Qd Td 7s ; POT: 7,600,000
+[0:18:22] BRANDES | Tc 9s 8h 8c | - | 10.9M ; BALL | Ah Ac Qs 5h | ALL-IN | - || BOARD: Qd Td 7s ; POT: 7,600,000
+[0:18:36] BRANDES | Tc 9s 8h 8c | | 10.9M ; BALL | Ah Ac Qs 5h | ALL-IN || BOARD: Qd Td 7s ; POT: 7,600,000
+[0:18:42] -
+[0:18:46] BRANDES | Tc 9s 8h 8c | | 10.9M ; BALL | Ah Ac Qs 5h | ALL-IN | - || BOARD: Qd Td 7s ; POT: 7,600,000
+[0:18:48] BRANDES | Tc 9s 8h 8c | - | 10.9M ; BALL | Ah Ac Qs 5h | ALL-IN || BOARD: Qd Td 7s ; POT: 7,600,000
+[0:18:50] BRANDES | Tc 9s 8h 8c | - | 10.9M ; BALL | Ah Ac Qs 5h | ALL-IN | - || BOARD: Qd Td 7s ; POT: 7,600,000
+[0:18:58] BRANDES | Tc 9s 8h 8c | | 10.9M ; BALL | Ah Ac Qs 5h | ALL-IN || BOARD: Qd Td 7s 4s ; POT: 7,600,000
+[0:19:00] BRANDES | Tc 9s 8h 8c | - | 10.9M ; BALL | Ah Ac Qs 5h | ALL-IN | - || BOARD: Qd Td 7s 4s ; POT: 7,600,000
+[0:19:04] BRANDES | Tc 9s 8h 8c | | 10.9M ; BALL | Ah Ac Qs 5h | ALL-IN || BOARD: Qd Td 7s 4s ; POT: 7,600,000
+[0:19:12] BRANDES | Tc 9s 8h 8c | - | 10.9M ; BALL | Ah Ac Qs 5h | ALL-IN | - || BOARD: Qd Td 7s 4s ; POT: 7,600,000
+[0:19:14] -
+[0:19:16] BRANDES | Tc 9s 8h 8c | - | 10.9M ; BALL | Ah Ac Qs 5h | ALL-IN | - || BOARD: Qd Td 7s 4s 9h ; POT: 7,600,000
+[0:19:18] BRANDES | Tc 9s 8h 8c | +4.05M | 18.5M ; BALL | Ah Ac Qs 5h | ALL-IN || BOARD: Qd Td 7s 4s 9h ; POT: 7,600,000
+[0:19:24] -
+[0:20:00]  || POT: $152,091
+[0:20:14] -
+[0:20:16] BRANDES | Kc Qs 2s 2h || POT: 500,000
+[0:20:18] TABLE: HEADER: BLINDS 100K/200K | BB ANTE 200K ; BRANDES 18,450,000 D ; LI 6,100,000 ; ARIEH 5,675,000 SB ; STEIN 9,375,000 BB ||  WSOP EVENT #19 - $25K POT-LIMIT OMAHA
+[0:20:18] BRANDES | Kc Qs 2s 2h | | 18.5M || POT: 500,000
+[0:20:24] LI | Ks Qh ; BRANDES | Kc Qs 2s 2h | FOLD | 18.5M || POT: 500,000
+[0:20:26] LI | Ks Qh Jc 6d || POT: 500,000
+[0:20:28] LI | Ks Qh Jc 6d | LI | 6.1M || POT: 500,000
+[0:20:36] LI | Ks Qh Jc 6d | | 6.1M || POT: 500,000
+[0:20:46] LI | Ks Qh Jc 6d | RAISE TO 450K || POT: 950,000
+[0:20:48] ARIEH | Qd Td Tc 4s ; LI | Ks Qh Jc 6d | RAISE TO 450K | 5.7M || POT: 950,000
+[0:20:50] STEIN | As Ad Jc 2s... ; STEIN | As Ah Js 2c ; LI | Ks Qh Jc 6d | RAISE TO 450K | 5.7M || POT: 950,000
+[0:20:52] STEIN | As Ah Js 2c | | 9M ; LI | Ks Qh Jc 6d | RAISE TO 450K | 5.7M || POT: 950,000
+[0:20:54] STEIN | As Ad Jc 2s | | 9M ; LI | Ks Qh Jc 6d | RAISE TO 450K | 5.7M || POT: 950,000
+[0:20:56] STEIN | As Ad Js 2c | | 9M ; LI | Ks Qh Jc 6d | RAISE TO 450K | 5.7M || POT: 950,000
+[0:20:58] STEIN | As Ad 2c | | 9M ; LI | Ks Qh Jc 6d | RAISE TO 450K | 5.7M || POT: 950,000
+[0:21:00] STEIN | As Ad Jc 2c | | 9M ; LI | Ks Qh Jc 6d | RAISE TO 450K | 5.7M || POT: 950,000
+[0:21:02] STEIN | As Ah Js 2c |  | 9M ; LI | Ks Qh Jc 6d | RAISE TO 450K | 5.7M || POT: 950,000
+[0:21:04] STEIN | As Ah Js 2c | | 9M ; LI | Ks Qh Jc 6d | RAISE TO 450K | 5.7M || POT: 950,000
+[0:21:06] STEIN | As Ah Jс 2c | | 9M ; LI | Ks Qh Jc 6d | RAISE TO 450K | 5.7M ; STEIN | As Ah Js 2c | | 9M ; LI | Ks Qh Jc 6d | RAISE TO 450K | 5.7M || POT: 950,000
+[0:21:08] STEIN | As Ah 2c | | 9M ; Li | Ks Qh Jc 6d | RAISE TO 450K | 5.7M ; STEIN | As Ah Js 2c | | 9M ; LI | Ks Qh Jc 6d | RAISE TO 450K | 5.7M || POT: 950,000
+[0:21:10] STEIN | As Ah Jс... ; STEIN | As Ah Js 2c | | 9M ; LI | Ks Qh Jc 6d | RAISE TO 450K | 5.7M || POT: 950,000
+[0:21:12] STEIN | As Ah Js 2c | 3-BET TO 1.45M | 7.7M ; LI | Ks Qh Jc 6d | RAISE TO 450K | 5.7M || POT: 2,200,000
+[0:21:18] STEIN | As Ad Js 2c | 3-BET TO 1.45M | 7.7M ; LI | Ks Qh Jc 6d | RAISE TO 450K | 5.7M || POT: 2,200,000
+[0:21:20] STEIN | As Ad Js 2c | 3-BET TO 1.45M | 7.7M ; LI | Ks Qh Jc 6d | CALL 1M | 4.7M || POT: 3,200,000
+[0:21:22] STEIN | As Ah Js 2c || 7.7M ; LI | Ks Qh Jc 6d || 4.7M || POT: 3,200,000
+[0:21:28] STEIN | As Ks Jd 2c... ; STEIN | As Ah Js 2c | | 7.7M ; LI | Ks Qh Jc 6d | | 4.7M || POT: 3,200,000
+[0:21:30] STEIN | As Ah Js 2c | | 7.7M ; LI | Ks Qh Jc 6d | | 4.7M || POT: 3,200,000
+[0:21:32] -
+[0:21:36] STEIN | As Ah Js 2c | | 7.7M ; LI | Ks Qh Jc 6d | | 4.7M || BOARD: 7d 6h 5s ; POT: 3,200,000
+[0:21:38] STEIN | As Ah Js 2c || 7.7M ; LI | Ks Qh Jc 6d || 4.7M || BOARD: 7d 6h 5s ; POT: 3,200,000
+[0:21:44] STEIN | As Ah Js 2c | | 7.7M ; LI | Ks Qh Jc 6d | | 4.7M || BOARD: 7d 6h 5s ; POT: 3,200,000
+[0:21:46] STEIN | As Ah Jc 2s | | 7 ; LI | Ks Qh Jc 6d | | 4.7M || BOARD: 7d 6h 5s ; POT: 6
+[0:21:48] STEIN | As Ah Js 2c | BET POT 3.2M | 4.5M ; LI | Ks Qh Jc 6d | | 4.7M || BOARD: 7d 6h 5s ; POT: 6,400,000
+[0:21:58] STEIN | As Ad 2c 2... — correction for accuracy: ; STEIN | As Ah Js 2c | BET POT 3.2M | 4.5M ; LI | Ks Qh Jc 6d | | 4.7M || BOARD: 7d 6h 5s ; POT: 6,400,000
+[0:22:00] STEIN | As Ad Jc 2c | BET POT 3.2M | 4.5M ; LI | Ks Qh Jc 6d | | 4.7M || BOARD: 7d 6h 5s ; POT: 6,400,000
+[0:22:02] STEIN | As Ah Js 2c | BET POT 3.2M | 4.5M ; LI | Ks Qh Jc 6d | | 4.7M || BOARD: 7d 6h 5s ; POT: 6,400,000
+[0:22:06] STEIN | As Ah Jс 2c | BET POT 3.2M | 4.5M ; LI | Ks Qh Jc 6d | | 4.7M ; Correction to the first line's cards for accuracy: STEIN | As Ah Js 2c | BET POT 3.2M | 4.5M ; LI | Ks Qh Jc 6d | | 4.7M || BOARD: 7d 6h 5s ; POT: 6,400,000
+[0:22:08] STEIN | As Ks 2c | Bet Pot 3.2M | 4.5M ; LI | Ks Qh Jc 6d | | 4.7M || BOARD: 7d 6h 5s ; POT: 6,400,000
+[0:22:10] STEIN | As Ad 2c | BET POT 3.2M | 4.5M ; LI | Ks Qh Jc 6d | | 4.7M || BOARD: 7d 6h 5s ; POT: 6,400,000
+[0:22:12] STEIN | As Ah Js 2c | BET POT 3.2M | 4.5M ; LI | Ks Qh Jc 6d | | 4.7M || BOARD: 7d 6h 5s ; POT: 6,400,000
+[0:22:14] STEIN | As Ah Jh 2c | +1.55M | 10.9M ; LI | Ks Qh Jc 6d | FOLD | 4.7M || BOARD: 7d 6h 5s ; POT: 6,400,000
+[0:22:16] STEIN | As Ad Jc 2c | | 10.9M ; LI | Ks Qh Jc 6d | | 4.7M || BOARD: 7d 6h 5s ; POT: 6,400,000
+[0:22:18] -
+[0:23:20] ARIEH | Qs 6s 6d 5d || 4.9M ; BRANDES | Kh Qh 6c 5s || 19.8M || BOARD: 6h 7h Kc ; POT: 1,300,000
+[0:23:22] ARIEH | Qs 6s 6d 5d | CHECK | 4.9M ; BRANDES | Kh Qh 6c 5s | | 19.8M || BOARD: 6h 7h Kc ; POT: 1,300,000
+[0:23:24] TABLE: HEADER: BLINDS 100K/200K | BB ANTE 200K ; BRANDES 20,300,000 D ; LI 4,250,000 SB ; ARIEH 5,575,000 BB ; STEIN 9,475,000 ||  WSOP EVENT #19 - $25K POT-LIMIT OMAHA
+[0:23:40] ARIEH | Qs 6s 6d 5d | CHECK | 4.9M ; BRANDES | Kh Qh 6c 5s | BET 600K | 19 || BOARD: 6h 7h Kc ; POT: 1,900,000
+[0:23:42] ARIEH | Qs 6s 6d 5d | CHECK | 4.9M ; BRANDES | Kh Qh 6c 5s | BET 600K | 19.2M || BOARD: 6h 7h Kc ; POT: 1,900,000
+[0:23:56] ARIEH | Qs 6s 6d 5d | RAISE POT TO 3.1M | 1.8M ; BRANDES | Kh Qh 6c 5s | BET 600K | 19.2M || BOARD: 6h 7h Kc ; POT: 5,000,000
+[0:23:58] ARIEH | Qs 6s 6d 5d | RAISE POT TO 3.1M | 1.8M ; BRANDES | Kh Qh 6c 5s | 3-BET TO 4.88M | 14.9M || BOARD: 6h 7h Kc ; POT: 9,275,000
+[0:24:00] ARIEH | Qs 6s 6d 5d | CALL ALL-IN 1.78M ; BRANDES | Kh Qh 6c 5s | 3-BET TO 4.88M | 14.9M || BOARD: 6h 7h Kc ; POT: 11,050,000
+[0:24:02] ARIEH | Qs 6s 6d 5d | ALL-IN ; BRANDES | Kh Qh 6c 5s | | 14.9M || BOARD: 6h 7h Kc ; POT: 11,050,000
+[0:24:20] -
+[0:24:24] ARIEH | Qs 6s 6d 5d | ALL-IN ; BRANDES | Kh Qh 6c 5s | | 14.9M || BOARD: 6h 7h Kc 3c ; POT: 11,050,000
+[0:24:36] -
+[0:24:42] TABLE: HEADER: BLINDS 100K/200K | BB ANTE 20... ; BRANDES 20,300,000 D ; LI 4,250,000 SB ; ARIEH 5,575,000 BB ; STEIN 9,475,000 ||  WSOP EVENT #19 - $25K POT-LIMIT OMAHA
+[0:24:42] ARIEH | Qs 6s 6d 5d | ✓ | +5.48M ; BRANDES | Kh Qh 6c 5s | | 14.9M || BOARD: 6h 7h Kc 3c Ad ; POT: 11,050,000
+[0:24:44] ARIEH | Qs 6s 6d 5d | ✓ | 11.1M ; BRANDES | Kh Qh 6c 5s | | 14.9M || BOARD: 6h 7h Kc 3c Ad ; POT: 11,050,000
+[0:24:48] TABLE: HEADER: BLINDS 100K/200K | BB ANTE 200K ; BRANDES 20,300,000 D ; LI 4,250,000 SB ; ARIEH 5,575,000 BB ; STEIN 9,475,000 ||  WSOP EVENT #19 - $25K POT-LIMIT OMAHA
+[0:24:50] -
+[0:24:54] TABLE: HEADER: NONE || 
+[0:25:58] BRANDES | Tc 5d 5c 3c || POT: 500,000
+[0:26:00] TABLE: HEADER: BLINDS 100K / 200K | BB ANTE 200K ; BRANDES 14,925,000 D ; LI 4,150,000 ; ARIEH 11,050,000 SB ; STEIN 9,475,000 BB ||  WSOP EVENT #19 - $25K POT-LIMIT OMAHA
+[0:26:00] BRANDES | Tc 5d 5c 3c | | 14.9M || POT: 500,000
+[0:26:04] LI | ?? ?? ; BRANDES | Tc 5d 5c 3c | | 14.9M || POT: 500,000
+[0:26:06] LI | Qh Ts 9c 7s || POT: 500,000
+[0:26:08] LI | Qh Ts 9c 7s | | 4.2M || POT: 500,000
+[0:26:18] ARIEH | Kc Qc Jh 5s ; LI | Qh Ts 9c 7s | RAISE TO 450K | 3.7M || POT: 950,000
+[0:26:20] ARIEH | Kc Qc Jh 5s | | 11M ; LI | Qh Ts 9c 7s | RAISE TO 450K | 3.7M || POT: 950,000
+[0:26:30] ARIEH | Kc Qc Jh 5s | | 11M ; LI | Qh Ts 9c 7s | RAISE TO 450K | 3.7M || POT: 95
+[0:26:32] STEIN | Jc 7c 6d 2c ; ARIEH | Kc Qc Jh 5s | CALL 350K | 10.6M ; LI | Qh Ts 9c 7s | RAISE TO 450K | 3.7M || POT: 1,300,000
+[0:26:34] STEIN | ?? ?? | FOLD ; ARIEH | Kc Qc Jh 5s | CALL 350K | 10.6M ; LI | Qh Ts 9c 7s | RAISE TO 450K | 3.7M || POT: 1,300,000
+[0:26:36] ARIEH | Kc Qc Jh 5s || 10.6M ; LI | Qh Ts 9c 7s || 3.7M || POT: 1,300,000
+[0:26:38] ARIEH | Kc Qc Jh 5s | | 10.6M ; LI | Qh Ts 9c 7s | | 3.7M || POT: 1,300,000
+[0:26:40] -
+[0:26:42] ARIEH | Kc Qc Jh 5s | | 10.6M ; LI | Qh Ts 9c 7s | | 3.7M || BOARD: Qs Kh 1d ; POT: 1,300,000
+[0:26:44] ARIEH | Kc Qc Jh 5s || 10.6M ; LI | Qh Ts 9c 7s || 3.7M || BOARD: 9s Ks Js ; POT: 1,300,000
+[0:26:56] ARIEH | Kc Qc Jh 5s | BET 400K | 10.2M ; LI | Qh Ts 9c 7s | | 3.7M || BOARD: 9s Ks Js ; POT: 1,700,000
+[0:27:08] ARIEH | Kc Qc Js 5s | BET 400K | 10.2M ; LI | Qh Ts 9c 7s | | 3.7M || BOARD: 9s Ks Js ; POT: 1,700,000
+[0:27:10] ARIEH | Kc Qc Jh 5s | BET 400K | 10.2M ; LI | Qh Ts 9c 7s | RAISE TO 1.3M | 2.4M || BOARD: 9s Ks Js ; POT: 3,000,000
+[0:27:44] ARIEH | Kc Qc Jh 5s | CALL 900K ; LI | Qh Ts 9c 7s | RAISE TO 1.3M | 2.4M || BOARD: 9s Ks Js ; POT: 3,900,000
+[0:27:46] ARIEH | Kc Qc Jh 5s || 9.3M ; LI | Qh Ts 9c 7s || 2.4M || BOARD: 9s Ks Js ; POT: 3,900,000
+[0:27:52] -
+[0:27:54] ARIEH | Kc Qc Jh 5s | | 9.3M ; LI | Qh Ts 9c 7s | | 2.4M || BOARD: 9s Ks Js 2h ; POT: 3,900,000
+[0:27:56] ARIEH | Kc Qc Js 5s || 9.3M ; LI | Qh Ts 9c 7s || 2.4M || BOARD: 9s Ks Js 2h ; POT: 3,900,000
+[0:27:58] ARIEH | Kc Qc Jh 5s | CHECK | 9.3M ; LI | Qh Ts 9c 7s | | 2.4M || BOARD: 9s Ks Js 2h ; POT: 3,900,000
+[0:28:24] ARIEH | Kc Qc Jh 5s | CHECK | 9.3M ; LI | Qh Ts 9c 7s | ALL-IN 2.4M || BOARD: 9s Ks Js 2h ; POT: 6,300,000
+[0:29:06] ARIEH | Kc Qc Jh 5s || 9.3M ; CHE | ?? ?? | ? | ? ; LI | Qh Ts 9c 7s ; ARIEH | Kc Qc Jh 5s || 9.3M ; LI | Qh Ts 9c 7s || ALL-IN 2.4M || BOARD: 9s Ks Js 2h ; POT: 6,300
+[0:29:08] ARIEH | Kc Qc Jh 5s | CALL 2.4M | 6.9M ; LI | Qh Ts 9c 7s | ALL-IN 2.4M || BOARD: 9s Ks Js 2h ; POT: 8,700,000
+[0:29:10] ARIEH | Kc Qc Jh 5s || 6.9M ; LI | Qh Ts 9c 7s || ALL-IN | - || BOARD: 9s Ks Js 2h ; POT: 8,700,000
+[0:29:12] ARIEH | Kc Qc Jh 5s | - | 6.9M ; LI | Qh Ts 9c 7s | ALL-IN | - || BOARD: 9s Ks Js 2h ; POT: 8,700,000
+[0:29:16] ARIEH | Kc Qc Jh 5s | | 6.9M ; LI | Qh Ts 9c 7s | ALL-IN || BOARD: 9s Ks Js 2h ; POT: 8,700,000
+[0:29:18] ARIEH | Kc Qc Jh 5s || 6.9M ; LI | Qh Ts 9c 7s || ALL-IN || BOARD: 9s Ks Js 2h ; POT: 8,700,000
+[0:29:20] ARIEH | Kc Qc Jh 5s | - | 6.9M ; LI | Qh Ts 9c 7s | ALL-IN | - || BOARD: 9s Ks Js 2h ; POT: 8,700,000
+[0:29:22] ARIEH | Kc Qc Jh 5s | | 6.9M ; LI | Qh Ts 9c 7s | ALL-IN || BOARD: 9s Ks Js 2h ; POT: 8,700,000
+[0:29:26] ARIEH | Kc Qc Jh 5s | | 6.9M ; LI | Qh Ts 9c 7s | ALL-IN | - || BOARD: 9s Ks Js 2h ; POT: 8,700,000
+[0:29:28] ARIEH | Kc Qc Jh 5s | - | 6.9M ; LI | Qh Ts 9c 7s | ALL-IN | - || BOARD: 9s Ks Js 2h ; POT: 8,700,000
+[0:29:32] ARIEH | Kc Qc Jh 5s | | 6.9M ; LI | Qh Ts 9c 7s | ALL-IN || BOARD: 9s Ks Js 2h ; POT: 8,700,000
+[0:29:36] -
+[0:29:40] ARIEH | Kc Qc Jh 5s | | 6.9M ; LI | Qh Ts 9c 7s | ✓ | 8.7M || BOARD: 9s Ks Js 2h 6h ; POT: 8,700,000
+[0:29:48] -
+[0:29:56] STEIN | Kh Kc Jc 4d | | 7M || POT: 625,000
+[0:30:00] TABLE: HEADER: BLINDS 125K / 250K | BB ANTE 250K ; BRANDES 10,650,000 D ; LI 6,100,000 SB ; ARIEH 15,900,000 BB ; STEIN 6,950,000 ||  WSOP EVENT #19 - $25K POT-LIMIT OMAHA
+[0:30:00] ARIEH | Js Ts 9s 6c | | 15.4M ; STEIN | Kh Kc Jc 4d | RAISE TO 550K | 6.4M || POT: 1,175,000
+[0:30:04] -
+[0:30:06] ARIEH | Js Ts 9s 6c | CHECK | 15.1M ; STEIN | Kh Kc Jc 4d | | 6.4M || BOARD: 4c Th Qs ; POT: 1,475,000
+[0:30:10] ARIEH | Js Ts 9s 6c | CHECK | 15.1M ; STEIN | Kh Kc Jc 4d | BET 700K | 5.7M || BOARD: 4c Th Qs ; POT: 2,175,000
+[0:30:16] -
+[0:30:18] ARIEH | Js Ts 9s 6c || 14.4M ; STEIN | Kh Kc Jc 4d || 5.7M || BOARD: 4c Th Qs 5d ; POT: 2,875,000
+[0:30:20] ARIEH | Js Ts 9s 6c | CHECK | 14.4M ; STEIN | Kh Kc Jc 4d | | 5.7M || BOARD: 4c Th Qs 5d ; POT: 2,875,000
+[0:30:22] -
+[0:30:24] ARIEH | Js Ts 9s 6c || 14.4M ; STEIN | Kh Kc Jc 4d || 5.7M || BOARD: 4c Th Qs 5d 8d ; POT: 2,875,000
+[0:30:26] ARIEH | Js Ts 9s 6c | BET 2M | 12.4M ; STEIN | Kh Kc Jc 4d | | 5.7M || BOARD: 4c Th Qs 5d 8d ; POT: 4,875,000
+[0:30:30] ARIEH | Js Ts 9s 6c | +1.38M | 17.3M ; STEIN | Kh Kc Jc 4d | FOLD | 5.7M || BOARD: 4c Th Qs 5d 8d ; POT: 4,875,000
+[0:30:32] -
+[0:30:48] TABLE: HEADER: BLINDS 125K / 250K | BB ANTE 250K ; BRANDES 10,650,000 BB ; LI 6,600,000 ; ARIEH 17,150,000 D ; STEIN 5,200,000 SB ||  St
+[0:31:14] NAME | CARDS | ACTION | STACK || POT:
+[0:31:16] LI | Qs Qh 6s 4d || POT: 625,000
+[0:31:18] LI | Qs Qh 6s 4d | | 6.6M || POT: 625,000
+[0:31:26] ARIEH | 7s 5h 4s 2h ; LI | Qs Qh 6s 4d | FOLD | 6.6M || POT: 625,000
+[0:31:28] ARIEH | 7s 5h 4s 2h | | 17.2M || POT: 625,000
+[0:31:40] STEIN | Kh Kd Qd 8h ; ARIEH | 7s 5h 4s 2h | RAISE TO 600K | 16.6M || POT: 1,225,000
+[0:31:42] STEIN | Kh Kd Qd 8h | | 5.1M ; ARIEH | 7s 5h 4s 2h | RAISE TO 600K | 16.6M || POT: 1,225,000
+[0:31:52] BRANDES | Ac Kc 9s 5c ; STEIN | Kh Kd Qd 8h | 3-BET TO 2.05M | 3.2M ; ARIEH | 7s 5h 4s 2h | RAISE TO 600K | 16.6M || POT: 3,150,000
+[0:31:54] BRANDES | Ac Kc 9s 5c | FOLD | 10.2M ; STEIN | Kh Kd Qd 8h | 3-BET TO 2.05M | 3.2M ; ARIEH | 7s 5h 4s 2h | RAISE TO 600K | 16.6M || POT: 3,150,000
+[0:31:56] STEIN | Kh Kd Qd 8h | 3-BET TO 2.05M | 3.2M ; ARIEH | 7s 5h 4s 2h | RAISE TO 600K | 16.6M || POT: 3,150,000
+[0:32:00] STEIN | Kh Kd Qd 8h | 3-BET TO 2.05M | 3.2M ; ARIEH | 7s 5h 4s 2h | CALL 1.45M | 15.1M || POT: 4,600,000
+[0:32:02] STEIN | Kh Kd Qd 8h || 3.2M ; ARIEH | 7s 5h 4s 2h || 15.1M || POT: 4,600,000
+[0:32:04] STEIN | Kh Kd Qd 8h | | 3.2M ; ARIEH | 7s 5h 4s 2h | | 15.1M || POT: 4,600,000
+[0:32:08] STEIN | Kh Kd Qd 8h || 3.2M ; ARIEH | 7s 5h 4s 2h || 15.1M || POT: 4,600,000
+[0:32:18] -
+[0:32:22] STEIN | Kh Kd Qd 8h || 3.2M ; ARIEH | 7s 5h 4s 2h || 15.1M || POT: 4,600,000
+[0:32:24] STEIN | Kh Kd Qd 8h || 3.2M ; ARIEH | 7s 5h 4s 2h || 15.1M || BOARD: 2c 7h Th ; POT: 4,600,000
+[0:32:32] STEIN | Kh Kd Qd 8h | ALL-IN 3.15M ; ARIEH | 7s 5h 4s 2h | | 15.1M || BOARD: 2c 7h Th ; POT: 7,750,000
+[0:32:34] STEIN | Kh Kd Qd 8h | ALL-IN 3.15M ; ARIEH | 7s 5h 4s 2h | CALL 3.15M | 12M || BOARD: 2c 7h Th ; POT: 10,900,000
+[0:32:36] STEIN | Kh Kd Qd 8h | ALL-IN | - ; ARIEH | 7s 5h 4s 2h | - | 12M || BOARD: 2c 7h Th ; POT: 10,900,000
+[0:32:38] STEIN | Kh Kd Qd 8h | ALL-IN | - ; ARIEH | 7s 5h 4s 2h | | 12M || BOARD: 2c 7h Th ; POT: 10,900,000
+[0:32:44] STEIN | Kh Kd Qd 8h | ALL-IN ; ARIEH | 7s 5h 4s 2h | | 12M || BOARD: 2c 7h Th ; POT: 10,900,000
+[0:32:48] STEIN | Kh Kd Qd 8h | ALL-IN | - ; ARIEH | 7s 5h 4s 2h | | 12M || BOARD: 2c 7h Th ; POT: 10,900,000
+[0:32:56] STEIN | Kh Kd Qd 8h | ALL-IN ; ARIEH | 7s 5h 4s 2h | | 12M || BOARD: 2c 7h Th ; POT: 10,900,000
+[0:33:00] STEIN | Kh Kd Qd 8h | ALL-IN | - ; ARIEH | 7s 5h 4s 2h | | 12M || BOARD: 2c 7h Th ; POT: 10,900,000
+[0:33:10] -
+[0:33:14] STEIN | Kh Kd Qd 8h | ALL-IN | - ; ARIEH | 7s 5h 4s 2h | - | 12M || BOARD: 2c 7h Th 8c ; POT: 10,900,000
+[0:33:18] STEIN | Kh Kd Qd 8h | ALL-IN | - ; ARIEH | 7s 5h 4s 2h | | 12M || BOARD: 2c 7h Th 8c ; POT: 10,900,000
+[0:33:24] STEIN | Kh Kd Qd 8h | ALL-IN ; ARIEH | 7s 5h 4s 2h | | 12M || BOARD: 2c 7h Th 8c ; POT: 10,900,000
+[0:33:26] -
+[0:33:30] STEIN | Kh Kd Qd 8h | ALL-IN | - ; ARIEH | 7s 5h 4s 2h | | 12M || BOARD: 2c 7h Th 8c 3d ; POT: 10,900,000
+[0:33:32] STEIN | Kh Kd Qd 8h | ALL-IN ; ARIEH | 7s 5h 4s 2h | ✓ |  22 +5.7M || BOARD: 2c 7h Th 8c 3d ; POT: 10,900,000
+[0:33:34] STEIN | Kh Kd Qd 8h | ALL-IN ; ARIEH | 7s 5h 4s 2h | ✓ | 22.9M || BOARD: 2c 7h Th 8c 3d ; POT: 10,900,000
+[0:33:36] -
+[0:34:00] These appear to be place/name entries from a standings list, with the names truncated. No cards, action text, or chip counts are visible, so the requested "NAME | CARDS | ACTION | STACK" fields cannot be filled from this frame. || POT: $152,091
+[0:34:02]  || POT: $152,091
+[0:34:26] -
+[0:34:54] TABLE: HEADER: BLINDS 125K / 250K | BB ANTE 250K ; BRANDES 10,025,000 D ; LI 6,100,000 SB ; ARIEH 23,475,000 BB || 
+[0:34:58] BRANDES | Ad Ac ; BRANDES | Ad Ac || POT: 625,000
+[0:35:00] BRANDES | Ad Ac Kc 5d || POT: 625,000
+[0:35:02] BRANDES | Ad Ac Kc 5d | | 10M || POT: 625,000
+[0:35:12] LI | Kh Td 6c 5h ; BRANDES | Ad Ac Kc 5d | CALL 250K | 9.8M || POT: 875,000
+[0:35:14] LI | Kh Td 6c 5h | F | 6M ; BRANDES | Ad Ac Kc 5d | CALL 250K | 9.8M || POT: 875,000
+[0:35:16] ARIEH | Ah Qc 6d 4s ; BRANDES | Ad Ac Kc 5d | CALL 250K | 9.8M || POT: 875,000
+[0:35:18] ARIEH | Ah Qc 6d 4s | CHECK | 23M ; BRANDES | Ad Ac Kc 5d | CALL 250K | 9.8M || POT: 875,000
+[0:35:20] ARIEH | Ah Qc 6d 4s | | 23M ; BRANDES | Ad Ac Kc 5d | | 9.8M || POT: 875,000
+[0:35:24] ARIEH | Ah Qc 6d 4s || 23M ; BRANDES | Ad Ac Kc 5d || 9.8M || POT: 875,000
+[0:35:26] -
+[0:35:28] ARIEH | Ah Qc 6d 4s | | 23M ; BRANDES | Ad Ac Kc 5d | | 9.8M || POT: 875,000
+[0:35:30] ARIEH | Ah Qc 6d 4s | | 23M ; BRANDES | Ad Ac Kc 5d | | 9.8M || BOARD: 7d Qd 6s ; POT: 875,000
+[0:35:40] ARIEH | Ah Qc 6d 4s | BET 500K | 22.5M ; BRANDES | Ad Ac Kc 5d | | 9.8M || BOARD: 7d Qd 6s ; POT: 1,375,000
+[0:35:48] ARIEH | Ah Qc 6d 4s | BET 500K | 22.5M ; BRANDES | Ad Ac Kc 5d | CALL 500K | 9.3M || BOARD: 7d Qd 6s ; POT: 1,875,000
+[0:35:50] ARIEH | Ah Qc 6d 4s | | 22.5M ; BRANDES | Ad Ac Kc 5d | | 9.3M || BOARD: 7d Qd 6s ; POT: 1,875,000
+[0:35:52] ARIEH | Ah Qc 6d 4s || 22.5M ; BRANDES | Ad Ac Kc 5d || 9.3M || BOARD: 7d Qd 6s ; POT: 1,875,000
+[0:35:54] -
+[0:35:56] ARIEH | Ah Qc 6d 4s || 22.5M ; BRANDES | Ad Ac Kc 5d || 9.3M || BOARD: 7d Qd 6s 4c ; POT: 1,875,000
+[0:35:58] ARIEH | Ah Qc 6d 4s | | 22.5M ; BRANDES | Ad Ac Kc 5d | | 9.3M || BOARD: 7d Qd 6s 4c ; POT: 1,875,000
+[0:36:10] ARIEH | Ah Qc 6d 4s | BET 1.2M | 21.3M ; BRANDES | Ad Ac Kc 5d | | 9.3M || BOARD: 7d Qd 6s 4c ; POT: 3,075,000
+[0:36:30] ARIEH | Ah Qc 6d 4s | BET 1.2M | 21.3M ; BRANDES | Ad Ac Kc 5d | CALL 1.2M | 8.1M || BOARD: 7d Qd 6s 4c ; POT: 4,275,000
+[0:36:32] ARIEH | Ah Qc 6d 4s | | 21.3M ; BRANDES | Ad Ac Kc 5d | | 8.1M || BOARD: 7d Qd 6s 4c ; POT: 4,275,000
+[0:36:40] -
+[0:36:44] ARIEH | Ah Qc 6d 4s || 21.3M ; BRANDES | Ad Ac Kc 5d || 8.1M || BOARD: 7d Qd 6s 4c As ; POT: 4,275,000
+[0:37:16] ARIEH | Ah Qc 6d 4s | BET 700K | 20.6M ; BRANDES | Ad Ac Kc 5d | | 8.1M || BOARD: 7d Qd 6s 4c As ; POT: 4,975,000
+[0:37:38] ARIEH | Ah Qc 6d 4s | BET 700K | 20.6M ; BRANDES | Ad Ac Kc 5d || 8.1M || BOARD: 7d Qd 6s 4c As ; POT: 4,975,000
+[0:37:42] ARIEH | Ah Qc 6d 4s | BET 700K | 20.6M ; BRANDES | Ad Ac Kc 5d | | 8.1M || BOARD: 7d Qd 6s 4c As ; POT: 4,975,000
+[0:37:46] ARIEH | Ah Qc 6d 4s | BET 700K | 20.6M ; BRANDES | Ad Ac Kc 5d || 8.1M || BOARD: 7d Qd 6s 4c As ; POT: 4,975,000
+[0:37:52] ARIEH | Ah Qc 6d 4s | BET 700K | 20.6M ; BRANDES | Ad Ac Kc 5d | | 8.1M || BOARD: 7d Qd 6s 4c As ; POT: 4,975,000
+[0:38:00] ARIEH | Ah Qc 6d 4s | BET 700K | 20.6M ; BRANDES | Ad Ac Kc 5d | RAISE TO 5M || BOARD: 7d Qd 6s 4c As ; POT: 9,975,000
+[0:38:02] ARIEH | Ah Qc 6d 4s | BET 700K | 20.6M ; BRANDES | Ad Ac Kc 5d | RAISE TO 5M | 3.1M || BOARD: 7d Qd 6s 4c As ; POT: 9,975,000
+[0:38:14] ARIEH | Ah Qc 6d 4s | CALL 4.3M | 16.3M ; BRANDES | Ad Ac Kc 5d | RAISE TO 5M | 3.1M || BOARD: 7d Qd 6s 4c As ; POT: 14,275,000
+[0:38:16] ARIEH | Ah Qc 6d 4s | | 16.3M ; BRANDES | Ad Ac Kc 5d | | +7.33M || BOARD: 7d Qd 6s 4c As ; POT: 14,275,000
+[0:38:18] ARIEH | Ah Qc 6d 4s | | 16.3M ; BRANDES | Ad Ac Kc 5d | | 17.4M || BOARD: 7d Qd 6s 4c As ; POT: 14,275,000
+[0:38:20] ARIEH | Ah Qc 6d 4s | | 16.3M ; BRANDES | Ad Ac Kc 5d | ✓ | 17.4M +7.33M || BOARD: 7d Qd 6s 4c As ; POT: 14,275,000
+[0:38:22] ARIEH | Ah 0c 6d 4s | | 16.3M ; BRANDES | Ad Ac Kc 5d | | 17.4M || BOARD: 7d Qd 6s 4c As ; POT: 14,275,000
+[0:38:24] ARIEH | Ah 0c 6d 4s | | 16.3M ; BRANDES | Ad Ac Kc 5d | ✓ | 17.4M || BOARD: 7d Qd 6s 4c As ; POT: 14,275,000
+[0:38:28] ARIEH | Ah Qc 6d 4s | | 16.3M ; BRANDES | Ad Ac Kc 5d | ✓ | 17.4M || BOARD: 7d Qd 6s 4c As ; POT: 14,275,000
+[0:38:30] ARIEH | Ah Qc 6d 4s | | 16.3M ; BRANDES | Ad Ac Kc 5d | | 17.4M || BOARD: 7d Qd 6s 4c As ; POT: 14,275,000
+[0:38:32] -
+[0:38:36] TABLE: HEADER: BLINDS 125K / 250K | BB ANTE 250K ; BRANDES 17,350,000 BB ; LI 5,975,000 D ; ARIEH 16,275,000 SB || 
+[0:40:56] LI | Ah Ac Ts 6s || 4.3M ; ARIEH | Th 8s 5c 4h || 16.3M || BOARD: Ks 8d Jh ; POT: 3,175,000
+[0:40:58] LI | Ah Ac Ts 6s | | 4.3M ; ARIEH | Th 8s 5c 4h | | 16.3M || BOARD: Ks 8d Jh 7h ; POT: 3,175,000
+[0:41:00] TABLE: HEADER: BLINDS 125K / 250K | BB ANTE 250K ; BRANDES 15,975,000 SB ; LI 5,975,000 BB ; ARIEH 17,650,000 D ||  WSOP EVENT #19 - $25K POT-LIMIT OMAHA
+[0:41:00] LI | Ah Ac Ts 6s || 4.3M ; ARIEH | Th 8s 5c 4h || 16.3M || BOARD: Ks 8d Jh 7h ; POT: 3,175,000
+[0:41:04] LI | Ah Ac Ts 6s | | 4.3M ; ARIEH | Th 8s 5c 4h | | 16.3M || BOARD: Ks 8d Jh 7h ; POT: 3,175,000
+[0:41:06] LI | Ah Ac Ts 6s | CHECK | 4.3M ; ARIEH | Th 8s 5c 4h | | 16.3M || BOARD: Ks 8d Jh 7h ; POT: 3,175,000
+[0:41:22] LI | Ah Ac Ts 6s | CHECK | 4.3M ; ARIEH | Th 8s 5c 4h | BET POT 3.18M | 13.1M || BOARD: Ks 8d Jh 7h ; POT: 6,350,000
+[0:41:54] LI | Ah Ac Td 6s | CHECK | 4.3M ; ARIEH | Th 8s 5c 4h | BET POT 3.18M | 13.1M || BOARD: Ks 8d Jh 7h ; POT: 6,350,000
+[0:41:56] LI | Ac Ah 6s Ts | CHECK | 4.3M ; ARIEH | Th 8s 5c 4h | BET POT 3.18M | 13.1M || BOARD: Ks 8d Jh 7h ; POT: 6,350,000
+[0:41:58] LI | Ah Ac Ts 6s | CHECK | 4.3M ; ARIEH | Th 8s 5c 4h | BET POT 3.18M | 13.1M || BOARD: Ks 8d Jh 7h ; POT: 6,350,000
+[0:42:08] LI | Ah Ac Ts 6s | RAISE ALL-IN 4.33M | - ; ARIEH | Th 8s 5c 4h | BET POT 3.18M | 13.1M || BOARD: Ks 8d Jh 7h ; POT: 10,675,000
+[0:42:10] LI | Ah Ac Ts 6s | RAISE ALL-IN 4.33M ; ARIEH | Th 8s 5c 4h | CALL 1.15M | 11.9M || BOARD: Ks 8d Jh 7h ; POT: 11,825,000
+[0:42:12] LI | Ah Ac Ts 6s | ALL-IN ; ARIEH | Th 8s 5c 4h | |11.9M || BOARD: Ks 8d Jh 7h ; POT: 11,825,000
+[0:42:14] LI | Ac Ah Ad... ; LI | Ah Ac Ts 6s | ALL-IN ; ARIEH | Th 8s 5c 4h | | 11.9M || BOARD: Ks 8d Jh 7h ; POT: 11,825,000
+[0:42:16] LI | Ah Ac Td 6s | ALL-IN | - ; ARIEH | Th 8s 5c 4h | - | 11.9M || BOARD: Ks 8d Jh 7h ; POT: 11,825,000
+[0:42:18] LI | Ah Ac Td 6s | ALL-IN ; ARIEH | Th 8s 5c 4h | | 11.9M || BOARD: Ks 8d Jh 7h ; POT: 11,825,000
+[0:42:20] LI | Ah Ac Ts 6s | ALL-IN ; ARIEH | Th 8s 5c 4h | |11.9M || BOARD: Ks 8d Jh 7h ; POT: 11,825,000
+[0:42:22] LI | Ad Ac Ts 6s | ALL-IN ; ARIEH | Th 8s 5c 4h | | 11.9M || BOARD: Ks 8d Jh 7h ; POT: 11,825,000
+[0:42:24] LI | Ah Ac Ts 6s | ALL-IN | - ; ARIEH | Th 8s 5c 4h | | 11.9M || BOARD: Ks 8d Jh 7h ; POT: 11,825,000
+[0:42:26] LI | Ac Ad Ts 6s | ALL-IN | - ; ARIEH | Th 8s 5c 4h | | 11.9M || BOARD: Ks 8d Jh 7h ; POT: 11,825,000
+[0:42:28] LI | Ah Ac Ts 6s | ALL-IN ; ARIEH | Th 8s 5c 4h | | 11.9M || BOARD: Ks 8d Jh 7h ; POT: 11,825,000
+[0:42:30] LI | Ah Ac Ts 6s | ALL-IN | - ; ARIEH | Th 8s 5c 4h | | 11.9M || BOARD: Ks 8d Jh 7h ; POT: 11,825,000
+[0:42:32] LI | Ah Ac Ts 6s | ALL-IN | - ; ARIEH | Th 8s 5c 4h | - | 11.9M || BOARD: Ks 8d Jh 7h ; POT: 11,825,000
+[0:42:40] LI | Ah Ac Ts 6s | ALL-IN ; ARIEH | Th 8s 5c 4h || BOARD: Ks 8d Jh 7h ; POT: 11,825,000
+[0:42:42] LI | Ah Ac Ts 6s | ALL-IN ; ARIEH | Th 8s 5c 4h | | 11.9M || BOARD: Ks 8d Jh 7h ; POT: 11,825,000
+[0:42:44] LI | Ac Ah Ts 6s? ; LI | Ah Ac Ts 6s | ALL-IN ; ARIEH | Th 8s 5c 4h | | 11.9M || BOARD: Ks 8d Jh 7h ; POT: 11,825,000
+[0:42:46] LI | Ah Ac Ts 6s | ALL-IN | - ; ARIEH | Th 8s 5c 4h | - | 11.9M || BOARD: Ks 8d Jh 7h ; POT: 11,825,000
+[0:42:48] -
+[0:42:52] LI | Ah Ac Ts 6s | ALL-IN | - ; ARIEH | Tc 8s 5c 4h || 11.9M || BOARD: Ks 8d Jh 7h Ad ; POT: 11,825,000
+[0:42:54] LI | Ah Ac Ts 6s | +5.85M | 11.8M ; ARIEH | Th 8s 5c 4h | | 11.9M || BOARD: Ks 8d Jh 7h Ad ; POT: 11,825,000
+[0:43:02] -
+[0:43:06] TABLE: HEADER: BLINDS 125K / 250K | BB ANTE 250K ; BRANDES 15,850,000 D ; LI 11,825,000 SB ; ARIEH 11,925,000 BB ||  PokerGO
+[0:43:24]  || POT: $152,091
+[0:43:38] -

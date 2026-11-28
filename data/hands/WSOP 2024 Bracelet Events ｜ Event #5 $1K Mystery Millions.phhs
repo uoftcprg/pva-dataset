@@ -1,0 +1,1223 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [2000000, 5000000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 5000000
+starting_stacks = [10700000, 76200000, 46000000, 88300000, 75000000, 38800000, 147800000, 40000000, 213100000]
+actions = ['d dh p1 Jh9d', 'd dh p2 AhQd', 'd dh p3 6s5s', 'd dh p4 8s4h', 'd dh p5 6c3c', 'd dh p6 8h3h', 'd dh p7 2d2c', 'd dh p8 KcTd', 'd dh p9 QsTh', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 40000000', 'p8 f', 'p9 f', 'p1 f', 'p2 cc', 'd db 9sQhAd', 'p2 cc', 'p7 cbr 16000000', 'p2 cbr 31200000', 'p7 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 1
+players = ['BROWN', 'MIRRASOULI', 'TITO', 'RICHARDS', 'AZRAN', 'MILLER', 'CASTELLAN', 'SONG', 'TRAYNER']
+finishing_stacks = [8700000, 134200000, 46000000, 88300000, 75000000, 38800000, 91800000, 40000000, 213100000]
+_time = '0:01:58'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [2000000, 5000000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 5000000
+starting_stacks = [134200000, 46000000, 88300000, 75000000, 38800000, 91800000, 40000000, 213100000, 8700000]
+actions = ['d dh p1 Kh6d', 'd dh p2 9c4d', 'd dh p3 9h2h', 'd dh p4 Qc4h', 'd dh p5 6s5h', 'd dh p6 8d3d', 'd dh p7 Qs9d', 'd dh p8 9s7h', 'd dh p9 Jc6h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 10000000', 'p9 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 2
+players = ['MIRRASOULI', 'TITO', 'RICHARDS', 'AZRAN', 'MILLER', 'CASTELLAN', 'SONG', 'TRAYNER', 'BROWN']
+finishing_stacks = [132200000, 36000000, 88300000, 75000000, 38800000, 91800000, 40000000, 225100000, 8700000]
+_time = '0:05:24'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [2000000, 5000000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 5000000
+starting_stacks = [36000000, 88300000, 75000000, 38800000, 91800000, 40000000, 225100000, 8700000, 132200000]
+actions = ['d dh p1 AsAh', 'd dh p2 ????', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 AdQh', 'd dh p6 ????', 'd dh p7 ????', 'd dh p8 ????', 'd dh p9 ????', 'p3 f', 'p4 f', 'p5 cbr 12000000', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 cbr 36000000', 'p2 f', 'p5 cc', 'p1 sm AsAh', 'p5 sm AdQh', 'd db 6dKc8c', 'd db Th', 'd db 6c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 3
+players = ['TITO', 'RICHARDS', 'AZRAN', 'MILLER', 'CASTELLAN', 'SONG', 'TRAYNER', 'BROWN', 'MIRRASOULI']
+finishing_stacks = [82000000, 78300000, 75000000, 38800000, 55800000, 40000000, 225100000, 8700000, 132200000]
+_time = '0:07:48'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [2500000, 5000000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 5000000
+starting_stacks = [78300000, 75000000, 38800000, 55800000, 40000000, 225100000, 8700000, 132200000, 82000000]
+actions = ['d dh p1 KhQs', 'd dh p2 Ad9d', 'd dh p3 Js6s', 'd dh p4 KsQh', 'd dh p5 7c4s', 'd dh p6 9h3h', 'd dh p7 9s5d', 'd dh p8 7d3d', 'd dh p9 AsAc', 'p3 f', 'p4 cbr 12000000', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 cbr 78300000', 'p1 f', 'p2 f', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 4
+players = ['RICHARDS', 'AZRAN', 'MILLER', 'CASTELLAN', 'SONG', 'TRAYNER', 'BROWN', 'MIRRASOULI', 'TITO']
+finishing_stacks = [75800000, 65000000, 38800000, 43800000, 40000000, 225100000, 8700000, 132200000, 106500000]
+_time = '0:10:20'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [2500000, 5000000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 5000000
+starting_stacks = [65000000, 38800000, 43800000, 40000000, 225100000, 8700000, 132200000, 106500000, 75800000]
+actions = ['d dh p1 7c4d', 'd dh p2 Ah5s', 'd dh p3 9s6c', 'd dh p4 Qs8s', 'd dh p5 8h5d', 'd dh p6 3s2h', 'd dh p7 9h2s', 'd dh p8 QhTh', 'd dh p9 Ts2d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 10500000', 'p9 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 5
+players = ['AZRAN', 'MILLER', 'CASTELLAN', 'SONG', 'TRAYNER', 'BROWN', 'MIRRASOULI', 'TITO', 'RICHARDS']
+finishing_stacks = [62500000, 28800000, 43800000, 40000000, 225100000, 8700000, 132200000, 119000000, 75800000]
+_time = '0:12:38'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [2500000, 5000000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 5000000
+starting_stacks = [28800000, 43800000, 40000000, 225100000, 8700000, 132200000, 119000000, 75800000, 62500000]
+actions = ['d dh p1 5c3c', 'd dh p2 Jh4d', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 9s7c', 'd dh p7 7s6s', 'd dh p8 5h4c', 'd dh p9 8h2h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 10500000', 'p8 f', 'p9 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 6
+players = ['MILLER', 'CASTELLAN', 'SONG', 'TRAYNER', 'BROWN', 'MIRRASOULI', 'TITO', 'RICHARDS', 'AZRAN']
+finishing_stacks = [26300000, 33800000, 40000000, 225100000, 8700000, 132200000, 131500000, 75800000, 62500000]
+_time = '0:14:34'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [2500000, 5000000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 5000000
+starting_stacks = [33800000, 40000000, 225100000, 8700000, 132200000, 131500000, 75800000, 62500000, 26300000]
+actions = ['d dh p1 Qc7h', 'd dh p2 4c3d', 'd dh p3 JcTd', 'd dh p4 7d5c', 'd dh p5 4s2d', 'd dh p6 Jd9c', 'd dh p7 AsQh', 'd dh p8 Kh6s', 'd dh p9 ????', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 11500000', 'p8 f', 'p9 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 7
+players = ['CASTELLAN', 'SONG', 'TRAYNER', 'BROWN', 'MIRRASOULI', 'TITO', 'RICHARDS', 'AZRAN', 'MILLER']
+finishing_stacks = [31300000, 30000000, 225100000, 8700000, 132200000, 131500000, 88300000, 62500000, 26300000]
+_time = '0:15:58'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [2500000, 5000000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 5000000
+starting_stacks = [30000000, 225100000, 8700000, 132200000, 131500000, 88300000, 62500000, 26300000, 31300000]
+actions = ['d dh p1 KsTs', 'd dh p2 9d8h', 'd dh p3 Th9h', 'd dh p4 6s6h', 'd dh p5 JdTc', 'd dh p6 8s3c', 'd dh p7 Kd4c', 'd dh p8 As4s', 'd dh p9 ????', 'p3 cbr 8700000', 'p4 cc', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 cc', 'p1 cc', 'p2 f', 'd db KcAdTd', 'p1 cbr 21300000', 'p4 f', 'p9 f', 'p1 sm KsTs', 'p3 sm Th9h', 'd db Ac', 'd db Qs']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 8
+players = ['SONG', 'TRAYNER', 'BROWN', 'MIRRASOULI', 'TITO', 'RICHARDS', 'AZRAN', 'MILLER', 'CASTELLAN']
+finishing_stacks = [66100000, 215100000, 0, 123500000, 131500000, 88300000, 62500000, 26300000, 22600000]
+_time = '0:17:58'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [2500000, 5000000, 0, 0, 0, 0, 0, 0]
+min_bet = 5000000
+starting_stacks = [215100000, 123500000, 131500000, 88300000, 62500000, 26300000, 22600000, 66100000]
+actions = ['d dh p1 6c4c', 'd dh p2 7c2h', 'd dh p3 KdJd', 'd dh p4 Qd9s', 'd dh p5 Th3d', 'd dh p6 Ah5d', 'd dh p7 9d6s', 'd dh p8 Kc3c', 'p3 cbr 10500000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 9
+players = ['TRAYNER', 'MIRRASOULI', 'TITO', 'RICHARDS', 'AZRAN', 'MILLER', 'CASTELLAN', 'SONG']
+finishing_stacks = [212600000, 113500000, 144000000, 88300000, 62500000, 26300000, 22600000, 66100000]
+_time = '0:22:28'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [2500000, 5000000, 0, 0, 0, 0, 0, 0]
+min_bet = 5000000
+starting_stacks = [113500000, 144000000, 88300000, 62500000, 26300000, 22600000, 66100000, 212600000]
+actions = ['d dh p1 Td4c', 'd dh p2 Qd5d', 'd dh p3 AhKh', 'd dh p4 9h3h', 'd dh p5 Qc6s', 'd dh p6 8h8c', 'd dh p7 Qh9s', 'd dh p8 Jd3d', 'p3 cbr 11500000', 'p4 f', 'p5 f', 'p6 cbr 22600000', 'p7 f', 'p8 f', 'p1 f', 'p2 f', 'p3 cc', 'p6 sm 8h8c', 'p3 sm AhKh', 'd db 3s7c5c', 'd db Tc', 'd db Ad']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 10
+players = ['MIRRASOULI', 'TITO', 'RICHARDS', 'AZRAN', 'MILLER', 'CASTELLAN', 'SONG', 'TRAYNER']
+finishing_stacks = [111000000, 134000000, 123400000, 62500000, 26300000, 0, 66100000, 212600000]
+_time = '0:23:46'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [2500000, 5000000, 0, 0, 0, 0, 0]
+min_bet = 5000000
+starting_stacks = [134000000, 123400000, 62500000, 26300000, 66100000, 212600000, 111000000]
+actions = ['d dh p1 8c6c', 'd dh p2 9h7h', 'd dh p3 Ac6s', 'd dh p4 Jc4c', 'd dh p5 8d5s', 'd dh p6 Td6h', 'd dh p7 Th5d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 cc', 'p2 cc', 'd db QhTs9d', 'p1 cbr 5500000', 'p2 cc', 'd db 4s', 'p1 cbr 13500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 11
+players = ['TITO', 'RICHARDS', 'AZRAN', 'MILLER', 'SONG', 'TRAYNER', 'MIRRASOULI']
+finishing_stacks = [149500000, 107900000, 62500000, 26300000, 66100000, 212600000, 111000000]
+_time = '0:27:48'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [2500000, 5000000, 0, 0, 0, 0, 0]
+min_bet = 5000000
+starting_stacks = [107900000, 62500000, 26300000, 66100000, 212600000, 111000000, 149500000]
+actions = ['d dh p1 Qh3c', 'd dh p2 Jh9h', 'd dh p3 8h5h', 'd dh p4 KsKd', 'd dh p5 Qs7h', 'd dh p6 9s4c', 'd dh p7 9c2h', 'p3 cbr 26300000', 'p4 cc', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 f', 'p3 sm 8h5h', 'p4 sm KsKd', 'd db Ts3s2s', 'd db Ac', 'd db Jd']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 12
+players = ['RICHARDS', 'AZRAN', 'MILLER', 'SONG', 'TRAYNER', 'MIRRASOULI', 'TITO']
+finishing_stacks = [105400000, 52500000, 0, 104900000, 212600000, 111000000, 149500000]
+_time = '0:31:36'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000, 0, 0, 0, 0]
+blinds_or_straddles = [2500000, 5000000, 0, 0, 0, 0]
+min_bet = 5000000
+starting_stacks = [52500000, 104900000, 212600000, 111000000, 149500000, 105400000]
+actions = ['d dh p1 ????', 'd dh p2 Jc5s', 'd dh p3 9c8c', 'd dh p4 5h5c', 'd dh p5 9h4h', 'd dh p6 Qd8s', 'p3 cbr 10000000', 'p4 cc', 'p5 f', 'p6 f', 'p1 f', 'p2 f', 'd db Kh9dAd', 'p3 cbr 10000000', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 13
+players = ['AZRAN', 'SONG', 'TRAYNER', 'MIRRASOULI', 'TITO', 'RICHARDS']
+finishing_stacks = [50000000, 94900000, 235100000, 101000000, 149500000, 105400000]
+_time = '0:34:50'
+
+[14]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000, 0, 0, 0, 0]
+blinds_or_straddles = [2500000, 5000000, 0, 0, 0, 0]
+min_bet = 5000000
+starting_stacks = [94900000, 235100000, 101000000, 149500000, 105400000, 50000000]
+actions = ['d dh p1 5c3c', 'd dh p2 Js7s', 'd dh p3 ????', 'd dh p4 As8c', 'd dh p5 ????', 'd dh p6 Th7h', 'p3 f', 'p4 cbr 10500000', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db TcTd2c', 'p2 cc', 'p4 cbr 7000000', 'p2 cbr 20000000', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 14
+players = ['SONG', 'TRAYNER', 'MIRRASOULI', 'TITO', 'RICHARDS', 'AZRAN']
+finishing_stacks = [92400000, 255100000, 101000000, 132000000, 105400000, 50000000]
+_time = '0:36:54'
+
+[15]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000, 0, 0, 0, 0]
+blinds_or_straddles = [2500000, 5000000, 0, 0, 0, 0]
+min_bet = 5000000
+starting_stacks = [255100000, 101000000, 132000000, 105400000, 50000000, 92400000]
+actions = ['d dh p1 Qc9c', 'd dh p2 Qd9s', 'd dh p3 AdKc', 'd dh p4 7d5h', 'd dh p5 Td4d', 'd dh p6 Js4h', 'p3 cbr 10500000', 'p4 f', 'p5 f', 'p6 f', 'p1 cc', 'p2 cc', 'd db 6d7c6c', 'p1 cc', 'p2 cbr 10000000', 'p3 f', 'p1 cbr 85500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 15
+players = ['TRAYNER', 'MIRRASOULI', 'TITO', 'RICHARDS', 'AZRAN', 'SONG']
+finishing_stacks = [291100000, 75500000, 121500000, 105400000, 50000000, 92400000]
+_time = '0:38:38'
+
+[16]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0, 0, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0, 0, 0]
+min_bet = 6000000
+starting_stacks = [75500000, 121500000, 105400000, 50000000, 92400000, 291100000]
+actions = ['d dh p1 AhTs', 'd dh p2 KcTh', 'd dh p3 9c3d', 'd dh p4 5d3c', 'd dh p5 4h2d', 'd dh p6 6h6c', 'p3 f', 'p4 f', 'p5 f', 'p6 cc', 'p1 cbr 75500000', 'p2 f', 'p6 cc', 'p1 sm AhTs', 'p6 sm 6h6c', 'd db 3hJh4s', 'd db Jc', 'd db 5c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 16
+players = ['MIRRASOULI', 'TITO', 'RICHARDS', 'AZRAN', 'SONG', 'TRAYNER']
+finishing_stacks = [0, 109500000, 105400000, 50000000, 92400000, 378600000]
+_time = '0:41:14'
+
+[17]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0, 0]
+min_bet = 6000000
+starting_stacks = [109500000, 105400000, 50000000, 92400000, 378600000]
+actions = ['d dh p1 9c3h', 'd dh p2 Qd4c', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 As5c', 'p3 f', 'p4 f', 'p5 cbr 12000000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 17
+players = ['TITO', 'RICHARDS', 'AZRAN', 'SONG', 'TRAYNER']
+finishing_stacks = [106500000, 93400000, 50000000, 92400000, 393600000]
+_time = '0:45:58'
+
+[18]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0, 0]
+min_bet = 6000000
+starting_stacks = [93400000, 50000000, 92400000, 393600000, 106500000]
+actions = ['d dh p1 3s2h', 'd dh p2 AcQc', 'd dh p3 Ts8s', 'd dh p4 Jc8c', 'd dh p5 Ad5h', 'p3 f', 'p4 cbr 106500000', 'p5 f', 'p1 f', 'p2 cc', 'p4 sm Jc8c', 'p2 sm AcQc', 'd db 7hKd7d', 'd db 8d', 'd db 4s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 18
+players = ['RICHARDS', 'AZRAN', 'SONG', 'TRAYNER', 'TITO']
+finishing_stacks = [90400000, 0, 92400000, 446600000, 106500000]
+_time = '0:46:56'
+
+[19]
+variant = 'NT'
+ante_trimming_status = false
+antes = [6000000, 0, 0, 0]
+blinds_or_straddles = [6000000, 0, 0, 0]
+min_bet = 6000000
+starting_stacks = [92400000, 446600000, 106500000, 90400000]
+actions = ['d dh p1 8s3h', 'd dh p2 JhTd', 'd dh p3 4c3s', 'd dh p4 Ad4s', 'p2 cbr 12000000', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 19
+players = ['SONG', 'TRAYNER', 'TITO', 'RICHARDS']
+finishing_stacks = [80400000, 458600000, 106500000, 90400000]
+_time = '0:50:12'
+
+[20]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0]
+min_bet = 6000000
+starting_stacks = [80400000, 458600000, 106500000, 90400000]
+actions = ['d dh p1 ????', 'd dh p2 7c5s', 'd dh p3 9h3h', 'd dh p4 Ks6s', 'p3 f', 'p4 cbr 12000000', 'p1 f', 'p2 cc', 'd db Kd4c5d', 'p2 cc', 'p4 cbr 17000000', 'p2 cc', 'd db 2s', 'p2 cc', 'p4 cbr 25000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 20
+players = ['SONG', 'TRAYNER', 'TITO', 'RICHARDS']
+finishing_stacks = [77400000, 423600000, 106500000, 128400000]
+_time = '0:51:22'
+
+[21]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0]
+min_bet = 6000000
+starting_stacks = [423600000, 106500000, 128400000, 77400000]
+actions = ['d dh p1 ????', 'd dh p2 Jh6c', 'd dh p3 KsJs', 'd dh p4 ????', 'p3 cbr 12000000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 21
+players = ['TRAYNER', 'TITO', 'RICHARDS', 'SONG']
+finishing_stacks = [420600000, 94500000, 143400000, 77400000]
+_time = '0:54:26'
+
+[22]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0]
+min_bet = 6000000
+starting_stacks = [94500000, 143400000, 77400000, 420600000]
+actions = ['d dh p1 Ks7c', 'd dh p2 7d4d', 'd dh p3 ????', 'd dh p4 Qd9s', 'p3 f', 'p4 cbr 12000000', 'p1 f', 'p2 cc', 'd db 5s9c6s', 'p2 cc', 'p4 cbr 12000000', 'p2 cc', 'd db Td', 'p2 cc', 'p4 cc', 'd db Qs', 'p2 cbr 50000000', 'p4 cc', 'p2 sm 7d4d', 'p4 sm Qd9s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 22
+players = ['TITO', 'RICHARDS', 'SONG', 'TRAYNER']
+finishing_stacks = [91500000, 63400000, 77400000, 503600000]
+_time = '0:55:04'
+
+[23]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0]
+min_bet = 6000000
+starting_stacks = [63400000, 77400000, 503600000, 91500000]
+actions = ['d dh p1 Kd7c', 'd dh p2 Ah5d', 'd dh p3 9d3c', 'd dh p4 Ac2d', 'p3 f', 'p4 cbr 13000000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 23
+players = ['RICHARDS', 'SONG', 'TRAYNER', 'TITO']
+finishing_stacks = [60400000, 65400000, 503600000, 106500000]
+_time = '0:57:30'
+
+[24]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0]
+min_bet = 6000000
+starting_stacks = [65400000, 503600000, 106500000, 60400000]
+actions = ['d dh p1 Tc7c', 'd dh p2 QdQc', 'd dh p3 Ac2c', 'd dh p4 Jc3s', 'p3 cbr 13000000', 'p4 f', 'p1 f', 'p2 cbr 39000000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 24
+players = ['SONG', 'TRAYNER', 'TITO', 'RICHARDS']
+finishing_stacks = [62400000, 519600000, 93500000, 60400000]
+_time = '0:58:50'
+
+[25]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0]
+min_bet = 6000000
+starting_stacks = [519600000, 93500000, 60400000, 62400000]
+actions = ['d dh p1 Qd2d', 'd dh p2 As5h', 'd dh p3 Jh5s', 'd dh p4 Kc6s', 'p3 f', 'p4 f', 'p1 cbr 13000000', 'p2 cc', 'd db Js8sQc', 'p1 cc', 'p2 cc', 'd db 8h', 'p1 cc', 'p2 cbr 11000000', 'p1 cc', 'd db Qh', 'p1 cc', 'p2 cc', 'p1 sm Qd2d', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 25
+players = ['TRAYNER', 'TITO', 'RICHARDS', 'SONG']
+finishing_stacks = [549600000, 63500000, 60400000, 62400000]
+_time = '1:00:26'
+
+[26]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0]
+min_bet = 6000000
+starting_stacks = [63500000, 60400000, 62400000, 549600000]
+actions = ['d dh p1 Th5d', 'd dh p2 QhJh', 'd dh p3 ????', 'd dh p4 As5c', 'p3 f', 'p4 cbr 63500000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 26
+players = ['TITO', 'RICHARDS', 'SONG', 'TRAYNER']
+finishing_stacks = [60500000, 48400000, 62400000, 564600000]
+_time = '1:02:06'
+
+[27]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0]
+min_bet = 6000000
+starting_stacks = [48400000, 62400000, 564600000, 60500000]
+actions = ['d dh p1 9s5d', 'd dh p2 7s2h', 'd dh p3 QhJd', 'd dh p4 Qc6c', 'p3 cbr 12000000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 27
+players = ['RICHARDS', 'SONG', 'TRAYNER', 'TITO']
+finishing_stacks = [45400000, 50400000, 579600000, 60500000]
+_time = '1:03:06'
+
+[28]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0]
+min_bet = 6000000
+starting_stacks = [50400000, 579600000, 60500000, 45400000]
+actions = ['d dh p1 AsKc', 'd dh p2 Qh3d', 'd dh p3 Ah6s', 'd dh p4 7h5h', 'p3 cbr 12500000', 'p4 f', 'p1 cbr 50400000', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 28
+players = ['SONG', 'TRAYNER', 'TITO', 'RICHARDS']
+finishing_stacks = [74900000, 567600000, 48000000, 45400000]
+_time = '1:03:48'
+
+[29]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0]
+min_bet = 6000000
+starting_stacks = [567600000, 48000000, 45400000, 74900000]
+actions = ['d dh p1 9d6s', 'd dh p2 4d3c', 'd dh p3 ????', 'd dh p4 KcTs', 'p3 f', 'p4 f', 'p1 cbr 13000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 29
+players = ['TRAYNER', 'TITO', 'RICHARDS', 'SONG']
+finishing_stacks = [579600000, 36000000, 45400000, 74900000]
+_time = '1:06:12'
+
+[30]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0]
+min_bet = 6000000
+starting_stacks = [36000000, 45400000, 74900000, 579600000]
+actions = ['d dh p1 Tc2d', 'd dh p2 Ks4c', 'd dh p3 ????', 'd dh p4 Ac4d', 'p3 f', 'p4 cbr 39400000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 30
+players = ['TITO', 'RICHARDS', 'SONG', 'TRAYNER']
+finishing_stacks = [33000000, 33400000, 74900000, 594600000]
+_time = '1:07:12'
+
+[31]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0]
+min_bet = 6000000
+starting_stacks = [33400000, 74900000, 594600000, 33000000]
+actions = ['d dh p1 6d3c', 'd dh p2 Th8c', 'd dh p3 Jh5s', 'd dh p4 Ad9h', 'p3 f', 'p4 cbr 32000000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 31
+players = ['RICHARDS', 'SONG', 'TRAYNER', 'TITO']
+finishing_stacks = [30400000, 62900000, 594600000, 48000000]
+_time = '1:08:24'
+
+[32]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0]
+min_bet = 6000000
+starting_stacks = [62900000, 594600000, 48000000, 30400000]
+actions = ['d dh p1 Qh9c', 'd dh p2 JsJh', 'd dh p3 8h5s', 'd dh p4 6c3s', 'p3 f', 'p4 f', 'p1 cbr 13000000', 'p2 cbr 62900000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 32
+players = ['SONG', 'TRAYNER', 'TITO', 'RICHARDS']
+finishing_stacks = [49900000, 607600000, 48000000, 30400000]
+_time = '1:09:36'
+
+[33]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0]
+min_bet = 6000000
+starting_stacks = [607600000, 48000000, 30400000, 49900000]
+actions = ['d dh p1 Th8h', 'd dh p2 Jd3d', 'd dh p3 Js6h', 'd dh p4 Td9s', 'p3 f', 'p4 f', 'p1 cbr 42000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 33
+players = ['TRAYNER', 'TITO', 'RICHARDS', 'SONG']
+finishing_stacks = [619600000, 36000000, 30400000, 49900000]
+_time = '1:11:06'
+
+[34]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0]
+min_bet = 6000000
+starting_stacks = [36000000, 30400000, 49900000, 619600000]
+actions = ['d dh p1 Jd7s', 'd dh p2 Th5h', 'd dh p3 7d5s', 'd dh p4 3h3c', 'p3 f', 'p4 cbr 36000000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 34
+players = ['TITO', 'RICHARDS', 'SONG', 'TRAYNER']
+finishing_stacks = [33000000, 18400000, 49900000, 634600000]
+_time = '1:12:12'
+
+[35]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0]
+min_bet = 6000000
+starting_stacks = [18400000, 49900000, 634600000, 33000000]
+actions = ['d dh p1 Tc3s', 'd dh p2 6s4d', 'd dh p3 Jd9d', 'd dh p4 Ah8h', 'p3 cbr 43900000', 'p4 cc', 'p1 f', 'p2 f', 'p3 sm Jd9d', 'p4 sm Ah8h', 'd db 3d5c7h', 'd db 5s', 'd db Td']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 35
+players = ['RICHARDS', 'SONG', 'TRAYNER', 'TITO']
+finishing_stacks = [15400000, 37900000, 601600000, 81000000]
+_time = '1:13:18'
+
+[36]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0]
+min_bet = 6000000
+starting_stacks = [37900000, 601600000, 81000000, 15400000]
+actions = ['d dh p1 Tc7d', 'd dh p2 6c4c', 'd dh p3 6s6h', 'd dh p4 6d3h', 'p3 cbr 13200000', 'p4 f', 'p1 f', 'p2 cc', 'd db TsAdQc', 'p2 cc', 'p3 cbr 10000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 36
+players = ['SONG', 'TRAYNER', 'TITO', 'RICHARDS']
+finishing_stacks = [34900000, 582400000, 103200000, 15400000]
+_time = '1:15:42'
+
+[37]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0]
+min_bet = 6000000
+starting_stacks = [582400000, 103200000, 15400000, 34900000]
+actions = ['d dh p1 Jh6d', 'd dh p2 8d3h', 'd dh p3 Qd6h', 'd dh p4 Kc2d', 'p3 f', 'p4 f', 'p1 cbr 15000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 37
+players = ['TRAYNER', 'TITO', 'RICHARDS', 'SONG']
+finishing_stacks = [594400000, 91200000, 15400000, 34900000]
+_time = '1:17:54'
+
+[38]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0]
+min_bet = 6000000
+starting_stacks = [91200000, 15400000, 34900000, 594400000]
+actions = ['d dh p1 8s6h', 'd dh p2 QdJd', 'd dh p3 ????', 'd dh p4 ????', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 38
+players = ['TITO', 'RICHARDS', 'SONG', 'TRAYNER']
+finishing_stacks = [88200000, 18400000, 34900000, 594400000]
+_time = '1:18:48'
+
+[39]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0, 0]
+blinds_or_straddles = [3000000, 6000000, 0, 0]
+min_bet = 6000000
+starting_stacks = [18400000, 34900000, 594400000, 88200000]
+actions = ['d dh p1 AcKh', 'd dh p2 Jc8h', 'd dh p3 9s2h', 'd dh p4 4d3s', 'p3 f', 'p4 f', 'p1 cbr 12000000', 'p2 cbr 18400000', 'p1 cc', 'p2 sm Jc8h', 'p1 sm AcKh', 'd db 3d3cTh', 'd db 7h', 'd db Tc']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 39
+players = ['RICHARDS', 'SONG', 'TRAYNER', 'TITO']
+finishing_stacks = [42800000, 10500000, 594400000, 88200000]
+_time = '1:19:42'
+
+[40]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000, 0]
+blinds_or_straddles = [4000000, 8000000, 0]
+min_bet = 8000000
+starting_stacks = [9000000, 106600000, 570400000]
+actions = ['d dh p1 8h7c', 'd dh p2 Ks6d', 'd dh p3 Kh6c', 'p3 cbr 20000000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 40
+players = ['TITO', 'RICHARDS', 'TRAYNER']
+finishing_stacks = [5000000, 90600000, 590400000]
+_time = '1:29:54'
+
+[41]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000, 0]
+blinds_or_straddles = [4000000, 8000000, 0]
+min_bet = 8000000
+starting_stacks = [154000000, 590400000, 5000000]
+actions = ['d dh p1 Ac7h', 'd dh p2 8h7s', 'd dh p3 QcJh', 'p3 cc', 'p1 cc', 'p2 cbr 26000000', 'p1 f', 'p2 sm 8h7s', 'p3 sm QcJh', 'd db 6d9c5s', 'd db Ah', 'd db 6h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 41
+players = ['RICHARDS', 'TRAYNER', 'TITO']
+finishing_stacks = [146000000, 603400000, 0]
+_time = '1:30:48'
+
+[42]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000]
+blinds_or_straddles = [4000000, 8000000]
+min_bet = 8000000
+starting_stacks = [162000000, 574000000]
+actions = ['d dh p1 7s6s', 'd dh p2 AsKc', 'p2 cbr 17000000', 'p1 cbr 154000000', 'p2 cc', 'p1 sm 7s6s', 'p2 sm AsKc', 'd db 8sAcJs', 'd db 5d', 'd db 2s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 42
+players = ['RICHARDS', 'TRAYNER']
+finishing_stacks = [316000000, 420000000]
+_time = '1:35:48'
+
+[43]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000]
+blinds_or_straddles = [4000000, 8000000]
+min_bet = 8000000
+starting_stacks = [420000000, 316000000]
+actions = ['d dh p1 7h7c', 'd dh p2 ????', 'p2 cc', 'p1 cbr 16000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 43
+players = ['TRAYNER', 'RICHARDS']
+finishing_stacks = [428000000, 308000000]
+_time = '1:37:36'
+
+[44]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000]
+blinds_or_straddles = [4000000, 8000000]
+min_bet = 8000000
+starting_stacks = [308000000, 428000000]
+actions = ['d dh p1 4d3c', 'd dh p2 Kd8d', 'p2 cbr 18000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 44
+players = ['RICHARDS', 'TRAYNER']
+finishing_stacks = [292000000, 444000000]
+_time = '1:39:54'
+
+[45]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000]
+blinds_or_straddles = [4000000, 8000000]
+min_bet = 8000000
+starting_stacks = [444000000, 292000000]
+actions = ['d dh p1 Kd8s', 'd dh p2 9d6h', 'p2 cbr 18000000', 'p1 cc', 'd db 6d9h4c', 'p1 cc', 'p2 cbr 8000000', 'p1 cc', 'd db 9c', 'p1 cc', 'p2 cc', 'd db Ts', 'p1 cc', 'p2 cbr 75000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 45
+players = ['TRAYNER', 'RICHARDS']
+finishing_stacks = [410000000, 326000000]
+_time = '1:40:30'
+
+[46]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000]
+blinds_or_straddles = [4000000, 8000000]
+min_bet = 8000000
+starting_stacks = [326000000, 410000000]
+actions = ['d dh p1 Ah4s', 'd dh p2 7h2h', 'p2 cbr 18000000', 'p1 cc', 'd db 3hJd3s', 'p1 cc', 'p2 cbr 12000000', 'p1 cc', 'd db Jc', 'p1 cc', 'p2 cc', 'd db 2d', 'p1 cc', 'p2 cc', 'p1 sm Ah4s', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 46
+players = ['RICHARDS', 'TRAYNER']
+finishing_stacks = [356000000, 380000000]
+_time = '1:42:36'
+
+[47]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000]
+blinds_or_straddles = [4000000, 8000000]
+min_bet = 8000000
+starting_stacks = [380000000, 356000000]
+actions = ['d dh p1 8d6d', 'd dh p2 ????', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 47
+players = ['TRAYNER', 'RICHARDS']
+finishing_stacks = [384000000, 352000000]
+_time = '1:44:36'
+
+[48]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000]
+blinds_or_straddles = [4000000, 8000000]
+min_bet = 8000000
+starting_stacks = [366000000, 370000000]
+actions = ['d dh p1 9h5s', 'd dh p2 Ks4s', 'p2 cbr 19000000', 'p1 cbr 64000000', 'p2 cc', 'd db 8h3dJd', 'p1 cbr 52000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 48
+players = ['TRAYNER', 'RICHARDS']
+finishing_stacks = [430000000, 306000000]
+_time = '1:46:18'
+
+[49]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000]
+blinds_or_straddles = [4000000, 8000000]
+min_bet = 8000000
+starting_stacks = [306000000, 430000000]
+actions = ['d dh p1 Ad9s', 'd dh p2 3d2s', 'p2 cbr 18000000', 'p1 cbr 50000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 49
+players = ['RICHARDS', 'TRAYNER']
+finishing_stacks = [324000000, 412000000]
+_time = '1:48:30'
+
+[50]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000]
+blinds_or_straddles = [4000000, 8000000]
+min_bet = 8000000
+starting_stacks = [412000000, 324000000]
+actions = ['d dh p1 Ac5d', 'd dh p2 As8d', 'p2 cbr 18000000', 'p1 cc', 'd db Kc4c3s', 'p1 cc', 'p2 cc', 'd db 4d', 'p1 cc', 'p2 cbr 15000000', 'p1 cc', 'd db 7h', 'p1 cc', 'p2 cc', 'p1 sm Ac5d', 'p2 sm As8d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 50
+players = ['TRAYNER', 'RICHARDS']
+finishing_stacks = [371000000, 365000000]
+_time = '1:49:30'
+
+[51]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000]
+blinds_or_straddles = [4000000, 8000000]
+min_bet = 8000000
+starting_stacks = [365000000, 371000000]
+actions = ['d dh p1 5h3s', 'd dh p2 As3h', 'p2 cbr 18000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 51
+players = ['RICHARDS', 'TRAYNER']
+finishing_stacks = [349000000, 387000000]
+_time = '1:51:18'
+
+[52]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000]
+blinds_or_straddles = [4000000, 8000000]
+min_bet = 8000000
+starting_stacks = [387000000, 349000000]
+actions = ['d dh p1 8d4c', 'd dh p2 Js7s', 'p2 cbr 18000000', 'p1 cbr 64000000', 'p2 cbr 349000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 52
+players = ['TRAYNER', 'RICHARDS']
+finishing_stacks = [315000000, 421000000]
+_time = '1:51:48'
+
+[53]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000]
+blinds_or_straddles = [4000000, 8000000]
+min_bet = 8000000
+starting_stacks = [421000000, 315000000]
+actions = ['d dh p1 Jc9c', 'd dh p2 7h5s', 'p2 cbr 18000000', 'p1 cc', 'd db 3h7sQs', 'p1 cc', 'p2 cbr 15000000', 'p1 cbr 65000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 53
+players = ['RICHARDS', 'TRAYNER']
+finishing_stacks = [454000000, 282000000]
+_time = '1:53:12'
+
+[54]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000]
+blinds_or_straddles = [4000000, 8000000]
+min_bet = 8000000
+starting_stacks = [282000000, 454000000]
+actions = ['d dh p1 QcJh', 'd dh p2 9d3d', 'p2 cc', 'p1 cbr 32000000', 'p2 cc', 'd db JsTd3h', 'p1 cbr 24000000', 'p2 cc', 'd db 4c', 'p1 cbr 52000000', 'p2 cc', 'd db Ad', 'p1 cbr 26000000', 'p2 cc', 'p1 sm QcJh', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 54
+players = ['TRAYNER', 'RICHARDS']
+finishing_stacks = [416000000, 320000000]
+_time = '1:54:48'
+
+[55]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000]
+blinds_or_straddles = [4000000, 8000000]
+min_bet = 8000000
+starting_stacks = [320000000, 416000000]
+actions = ['d dh p1 Qh3c', 'd dh p2 9c4h', 'p2 cc', 'p1 cc', 'd db 4d5d9h', 'p1 cc', 'p2 cbr 12000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 55
+players = ['RICHARDS', 'TRAYNER']
+finishing_stacks = [304000000, 432000000]
+_time = '1:58:30'
+
+[56]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000]
+blinds_or_straddles = [4000000, 8000000]
+min_bet = 8000000
+starting_stacks = [432000000, 304000000]
+actions = ['d dh p1 Kh7d', 'd dh p2 7s2h', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 56
+players = ['TRAYNER', 'RICHARDS']
+finishing_stacks = [436000000, 300000000]
+_time = '1:59:30'
+
+[57]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000]
+blinds_or_straddles = [4000000, 8000000]
+min_bet = 8000000
+starting_stacks = [300000000, 436000000]
+actions = ['d dh p1 Kc5h', 'd dh p2 Ts8s', 'p2 cbr 18000000', 'p1 cbr 54000000', 'p2 cc', 'd db 3c7c2c', 'p1 cbr 20000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 57
+players = ['RICHARDS', 'TRAYNER']
+finishing_stacks = [354000000, 382000000]
+_time = '1:59:54'
+
+[58]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000]
+blinds_or_straddles = [4000000, 8000000]
+min_bet = 8000000
+starting_stacks = [382000000, 354000000]
+actions = ['d dh p1 8h7d', 'd dh p2 QhJd', 'p2 cbr 18000000', 'p1 cc', 'd db 5cAh7c', 'p1 cc', 'p2 cbr 15000000', 'p1 cc', 'd db Ac', 'p1 cc', 'p2 cc', 'd db 9s', 'p1 cc', 'p2 cc', 'p1 sm 8h7d', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 58
+players = ['TRAYNER', 'RICHARDS']
+finishing_stacks = [415000000, 321000000]
+_time = '2:01:30'
+
+[59]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 10000000]
+blinds_or_straddles = [5000000, 10000000]
+min_bet = 10000000
+starting_stacks = [321000000, 415000000]
+actions = ['d dh p1 5c4s', 'd dh p2 Jc8d', 'p2 cbr 20000000', 'p1 cc', 'd db 5hQd6h', 'p1 cc', 'p2 cbr 20000000', 'p1 cbr 80000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 59
+players = ['RICHARDS', 'TRAYNER']
+finishing_stacks = [361000000, 375000000]
+_time = '2:03:06'
+
+[60]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 10000000]
+blinds_or_straddles = [5000000, 10000000]
+min_bet = 10000000
+starting_stacks = [356000000, 380000000]
+actions = ['d dh p1 AsKh', 'd dh p2 6s4s', 'p2 cbr 20000000', 'p1 cbr 70000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 60
+players = ['RICHARDS', 'TRAYNER']
+finishing_stacks = [376000000, 360000000]
+_time = '2:05:12'
+
+[61]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 10000000]
+blinds_or_straddles = [5000000, 10000000]
+min_bet = 10000000
+starting_stacks = [360000000, 376000000]
+actions = ['d dh p1 8d5c', 'd dh p2 9c6s', 'p2 cc', 'p1 cc', 'd db 7c9hTs', 'p1 cc', 'p2 cbr 10000000', 'p1 cbr 35000000', 'p2 cc', 'd db 6d', 'p1 cbr 45000000', 'p2 cc', 'd db 5h', 'p1 cbr 13500000', 'p2 cc', 'p1 sm 8d5c', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 61
+players = ['TRAYNER', 'RICHARDS']
+finishing_stacks = [463500000, 272500000]
+_time = '2:06:06'
+
+[62]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 10000000]
+blinds_or_straddles = [5000000, 10000000]
+min_bet = 10000000
+starting_stacks = [272500000, 463500000]
+actions = ['d dh p1 9d5h', 'd dh p2 Qs5d', 'p2 cc', 'p1 cc', 'd db KdTdKc', 'p1 cc', 'p2 cbr 10000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 62
+players = ['RICHARDS', 'TRAYNER']
+finishing_stacks = [252500000, 483500000]
+_time = '2:10:08'
+
+[63]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 10000000]
+blinds_or_straddles = [5000000, 10000000]
+min_bet = 10000000
+starting_stacks = [483500000, 252500000]
+actions = ['d dh p1 7c2d', 'd dh p2 5s4c', 'p2 cbr 20000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 63
+players = ['TRAYNER', 'RICHARDS']
+finishing_stacks = [463500000, 272500000]
+_time = '2:10:48'
+
+[64]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 10000000]
+blinds_or_straddles = [5000000, 10000000]
+min_bet = 10000000
+starting_stacks = [272500000, 463500000]
+actions = ['d dh p1 AsQh', 'd dh p2 Js3h', 'p2 cc', 'p1 cbr 30000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 64
+players = ['RICHARDS', 'TRAYNER']
+finishing_stacks = [282500000, 453500000]
+_time = '2:11:18'
+
+[65]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 10000000]
+blinds_or_straddles = [5000000, 10000000]
+min_bet = 10000000
+starting_stacks = [453500000, 282500000]
+actions = ['d dh p1 8s5s', 'd dh p2 AcTd', 'p2 cbr 282500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 65
+players = ['TRAYNER', 'RICHARDS']
+finishing_stacks = [433500000, 302500000]
+_time = '2:12:06'
+
+[66]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 10000000]
+blinds_or_straddles = [5000000, 10000000]
+min_bet = 10000000
+starting_stacks = [302500000, 433500000]
+actions = ['d dh p1 Tc3h', 'd dh p2 8c6d', 'p2 cc', 'p1 cc', 'd db 4cAd2s', 'p1 cbr 10000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 66
+players = ['RICHARDS', 'TRAYNER']
+finishing_stacks = [312500000, 423500000]
+_time = '2:12:36'
+
+[67]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 10000000]
+blinds_or_straddles = [5000000, 10000000]
+min_bet = 10000000
+starting_stacks = [423500000, 141000000]
+actions = ['d dh p1 KsQs', 'd dh p2 9s3d', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 67
+players = ['TRAYNER', 'RICHARDS']
+finishing_stacks = [428500000, 136000000]
+_time = '2:14:00'
+
+[68]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 10000000]
+blinds_or_straddles = [5000000, 10000000]
+min_bet = 10000000
+starting_stacks = [136000000, 600000000]
+actions = ['d dh p1 QsTh', 'd dh p2 KdJh', 'p2 cc', 'p1 cbr 126000000', 'p2 cc', 'p1 sm QsTh', 'p2 sm KdJh', 'd db 6c3c5c', 'd db Kh', 'd db Ah']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 68
+players = ['RICHARDS', 'TRAYNER']
+finishing_stacks = [0, 736000000]
+_time = '2:15:12'

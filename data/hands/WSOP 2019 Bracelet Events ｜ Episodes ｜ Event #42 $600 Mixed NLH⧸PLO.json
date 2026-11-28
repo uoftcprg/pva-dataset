@@ -1,0 +1,608 @@
+[
+ {
+  "time": "0:01:12",
+  "variant": "NT",
+  "players": [
+   "MATSUZUKI",
+   "KEMPE",
+   "MOSCHONAS",
+   "BANSAL",
+   "MORAVEC",
+   "MA",
+   "LAMPHERE",
+   "AHUJA"
+  ],
+  "starting_stacks": [
+   13050000,
+   9525000,
+   6675000,
+   5750000,
+   9150000,
+   6525000,
+   14100000,
+   7300000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 QdJd",
+   "d dh p2 Ac7c",
+   "d dh p3 Qh3h",
+   "d dh p4 6s5c",
+   "d dh p5 Ad7s",
+   "d dh p6 9c4c",
+   "d dh p7 3s3c",
+   "d dh p8 Td3d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 1150000",
+   "p8 f",
+   "p1 cc",
+   "p2 cc",
+   "d db ThJc5h",
+   "p1 cc",
+   "p2 cc",
+   "p7 cc",
+   "d db 6c",
+   "p1 cc",
+   "p2 cc",
+   "p7 cc",
+   "d db 8s",
+   "p1 cc",
+   "p2 cbr 2250000",
+   "p7 f",
+   "p1 cc"
+  ],
+  "pot": 8450000,
+  "error": null
+ },
+ {
+  "time": "0:06:06",
+  "variant": "PO",
+  "players": [
+   "MATSUZUKI",
+   "KEMPE",
+   "MOSCHONAS",
+   "BANSAL",
+   "MORAVEC",
+   "MA",
+   "LAMPHERE",
+   "AHUJA"
+  ],
+  "starting_stacks": [
+   19100000,
+   6625000,
+   5425000,
+   8300000,
+   9150000,
+   6525000,
+   11450000,
+   5500000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 As9s3h2d",
+   "d dh p2 KdQdJc9c",
+   "d dh p3 Ks7s5h4d",
+   "d dh p4 Ac7h4c2c",
+   "d dh p5 AdQhJsTd",
+   "d dh p6 JhTc6h3c",
+   "d dh p7 Kh8h3d2h",
+   "d dh p8 AhQc6s4h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 2100000",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 cc",
+   "d db 5cKcJd",
+   "p2 cc",
+   "p5 cbr 4500000",
+   "p2 cbr 4525000",
+   "p5 cc",
+   "d db 8c",
+   "d db Th"
+  ],
+  "pot": 13550000,
+  "error": null
+ },
+ {
+  "time": "0:09:48",
+  "variant": "PO",
+  "players": [
+   "LAMPHERE",
+   "AHUJA",
+   "MATSUZUKI",
+   "KEMPE",
+   "MOSCHONAS",
+   "BANSAL",
+   "MA"
+  ],
+  "starting_stacks": [
+   14250000,
+   5500000,
+   19975000,
+   14200000,
+   5125000,
+   7400000,
+   5625000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 AhQsJs6h",
+   "d dh p2 QhJh8d3c",
+   "d dh p6 KhKd5d2c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 1500000",
+   "p7 f",
+   "p1 cc",
+   "p2 f",
+   "d db 2h4h7d",
+   "p1 cbr 3600000",
+   "p6 cbr 5900000",
+   "p1 cc",
+   "d db 5c",
+   "d db 4c"
+  ],
+  "pot": 15400000,
+  "error": null
+ },
+ {
+  "time": "0:14:00",
+  "variant": "PO",
+  "players": [
+   "MATSUZUKI",
+   "KEMPE",
+   "MOSCHONAS",
+   "BANSAL",
+   "MA",
+   "LAMPHERE",
+   "AHUJA"
+  ],
+  "starting_stacks": [
+   18550000,
+   12900000,
+   3125000,
+   21100000,
+   950000,
+   4850000,
+   11000000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 8c5h5d3d",
+   "d dh p2 AhJsJh9c",
+   "d dh p3 Th9h6c4c",
+   "d dh p4 KcQs8s7d",
+   "d dh p5 AcJc5c3h",
+   "d dh p6 AsKsQdTs",
+   "d dh p7 Td5s3s3c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 2800000",
+   "p7 f",
+   "p1 f",
+   "p2 cbr 4850000",
+   "p6 cc",
+   "d db 9d9s6d",
+   "d db Qc",
+   "d db 8d"
+  ],
+  "pot": 10100000,
+  "error": null
+ },
+ {
+  "time": "0:18:12",
+  "variant": "NT",
+  "players": [
+   "KEMPE",
+   "MOSCHONAS",
+   "BANSAL",
+   "MATSUZUKI"
+  ],
+  "starting_stacks": [
+   24450000,
+   4350000,
+   17675000,
+   25600000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p2 9c2h",
+   "d dh p3 Ad7d",
+   "d dh p4 Jd3c",
+   "p3 cbr 2250000",
+   "p4 f",
+   "p1 f",
+   "p2 cc",
+   "d db Js4hTh",
+   "p2 cc",
+   "p3 cbr 1000000",
+   "p2 f"
+  ],
+  "pot": 7000000,
+  "error": null
+ },
+ {
+  "time": "0:20:16",
+  "variant": "NT",
+  "players": [
+   "MOSCHONAS",
+   "BANSAL",
+   "MATSUZUKI",
+   "KEMPE"
+  ],
+  "starting_stacks": [
+   1100000,
+   21425000,
+   25600000,
+   23950000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 QsTh",
+   "d dh p2 5s3h",
+   "d dh p3 7d4c",
+   "d dh p4 9c4h",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 1100000",
+   "p2 cc",
+   "d db JsAdAh",
+   "d db 9d",
+   "d db 4s"
+  ],
+  "pot": 3200000,
+  "error": null
+ },
+ {
+  "time": "0:22:06",
+  "variant": "NT",
+  "players": [
+   "BANSAL",
+   "MATSUZUKI",
+   "KEMPE",
+   "MOSCHONAS"
+  ],
+  "starting_stacks": [
+   19325000,
+   25600000,
+   23950000,
+   3200000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 5c4c",
+   "d dh p2 9s3d",
+   "d dh p3 Kd5h",
+   "d dh p4 Ah9h",
+   "p3 cbr 2000000",
+   "p4 cbr 3200000",
+   "p1 f",
+   "p2 f",
+   "p3 cc",
+   "d db 9c8d3c",
+   "d db Ac",
+   "d db Kc"
+  ],
+  "pot": 8900000,
+  "error": null
+ },
+ {
+  "time": "0:25:06",
+  "variant": "NT",
+  "players": [
+   "KEMPE",
+   "MOSCHONAS",
+   "BANSAL",
+   "MATSUZUKI"
+  ],
+  "starting_stacks": [
+   18750000,
+   8900000,
+   21325000,
+   23100000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Th8d",
+   "d dh p2 Ad6c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 7900000",
+   "p2 cc",
+   "d db Qc5h2h",
+   "d db 3c",
+   "d db 9c"
+  ],
+  "pot": 16800000,
+  "error": null
+ },
+ {
+  "time": "0:26:42",
+  "variant": "NT",
+  "players": [
+   "MOSCHONAS",
+   "BANSAL",
+   "MATSUZUKI",
+   "KEMPE"
+  ],
+  "starting_stacks": [
+   16800000,
+   21325000,
+   23100000,
+   10850000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p2 AhQh",
+   "d dh p4 KhTc",
+   "p3 f",
+   "p4 cbr 4500000",
+   "p1 f",
+   "p2 cbr 10850000",
+   "p4 cc",
+   "d db 3cJc6h",
+   "d db 8c",
+   "d db 9s"
+  ],
+  "pot": 23200000,
+  "error": null
+ },
+ {
+  "time": "0:29:54",
+  "variant": "NT",
+  "players": [
+   "BANSAL",
+   "MATSUZUKI",
+   "MOSCHONAS"
+  ],
+  "starting_stacks": [
+   32575000,
+   26400000,
+   13100000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 QcJd",
+   "d dh p2 AsJs",
+   "d dh p3 JhJc",
+   "p3 cbr 2200000",
+   "p1 cbr 25400000",
+   "p2 cc",
+   "p3 cc",
+   "d db Td8d3s",
+   "d db 8h",
+   "d db 3c"
+  ],
+  "pot": 64900000,
+  "error": null
+ },
+ {
+  "time": "0:36:04",
+  "variant": "NT",
+  "players": [
+   "MOSCHONAS",
+   "BANSAL",
+   "MATSUZUKI"
+  ],
+  "starting_stacks": [
+   41500000,
+   7175000,
+   23400000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 Ad5h",
+   "d dh p2 Jc8c",
+   "d dh p3 JdTh",
+   "p3 cbr 3600000",
+   "p1 cbr 23400000",
+   "p2 cc",
+   "p3 f",
+   "d db 6sKd4h",
+   "d db Qc",
+   "d db 4s"
+  ],
+  "pot": 34175000,
+  "error": null
+ },
+ {
+  "time": "0:40:48",
+  "variant": "PO",
+  "players": [
+   "MOSCHONAS",
+   "MATSUZUKI"
+  ],
+  "starting_stacks": [
+   55875000,
+   16100000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1200000,
+   600000
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 As9d4d4c",
+   "d dh p2 AdQs9h8c",
+   "p2 cbr 3600000",
+   "p1 cc",
+   "d db 4s9s5d",
+   "p1 cc",
+   "p2 cbr 7000000",
+   "p1 cbr 12500000",
+   "p2 cc",
+   "d db 7s",
+   "d db 3h"
+  ],
+  "pot": 32200000,
+  "error": "ValueError('Unable to repair the hand history')"
+ }
+]

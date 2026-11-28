@@ -1,0 +1,4757 @@
+[
+ {
+  "time": "0:01:08",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "HELPPI",
+   "CAHN",
+   "WANG",
+   "RAST"
+  ],
+  "starting_stacks": [
+   23400000,
+   8775000,
+   17550000,
+   12275000,
+   9450000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p2 KsQh9s5h",
+   "d dh p4 AhAcTh9d",
+   "d dh p5 Ts9h4d3c",
+   "p3 f",
+   "p4 cbr 875000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db Kh4cJc",
+   "p2 cc",
+   "p4 cc",
+   "d db 5s",
+   "p2 cbr 1500000",
+   "p4 cc",
+   "d db 3h",
+   "p2 cc",
+   "p4 cc"
+  ],
+  "pot": 5125000,
+  "error": null
+ },
+ {
+  "time": "0:03:48",
+  "variant": "PO",
+  "players": [
+   "HELPPI",
+   "CAHN",
+   "WANG",
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   11275000,
+   17550000,
+   9900000,
+   9450000,
+   23275000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Kc9s9c3c",
+   "d dh p2 AsKd9d4h",
+   "d dh p3 AcQsJc6s",
+   "d dh p4 QdJd7h5h",
+   "d dh p5 Qh8d7d2c",
+   "p3 cbr 800000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db Ad3sJs",
+   "p2 cc",
+   "p3 cbr 1600000",
+   "p2 cc",
+   "d db 6h",
+   "p2 cc",
+   "p3 cbr 5175000",
+   "p2 f"
+  ],
+  "pot": 10350000,
+  "error": null
+ },
+ {
+  "time": "0:09:00",
+  "variant": "PO",
+  "players": [
+   "CAHN",
+   "WANG",
+   "RAST",
+   "ELDRIDGE",
+   "HELPPI"
+  ],
+  "starting_stacks": [
+   14900000,
+   12675000,
+   9450000,
+   23275000,
+   11150000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Qh5s4d3h",
+   "d dh p2 Jd6c5h2h",
+   "d dh p4 AsAh7d4s",
+   "p3 f",
+   "p4 cbr 900000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1650000,
+  "error": null
+ },
+ {
+  "time": "0:09:54",
+  "variant": "PO",
+  "players": [
+   "WANG",
+   "RAST",
+   "ELDRIDGE",
+   "HELPPI",
+   "CAHN"
+  ],
+  "starting_stacks": [
+   12075000,
+   9450000,
+   24025000,
+   11150000,
+   14750000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 QdTsTh8d",
+   "d dh p2 9c6s3s2c",
+   "d dh p3 9d8c6d2h",
+   "d dh p4 Qc9h7h7c",
+   "d dh p5 8s5s5c2d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db JsKs8h",
+   "p1 cc",
+   "p2 cc",
+   "d db 7s",
+   "p1 cc",
+   "p2 cc",
+   "d db 6h",
+   "p1 cc",
+   "p2 cbr 500000",
+   "p1 f"
+  ],
+  "pot": 1400000,
+  "error": null
+ },
+ {
+  "time": "0:12:54",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE",
+   "HELPPI",
+   "CAHN",
+   "WANG"
+  ],
+  "starting_stacks": [
+   9750000,
+   24025000,
+   11150000,
+   14750000,
+   11775000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Ad9h7c5h",
+   "d dh p2 Qc8d6h4s",
+   "d dh p5 6c5d4h2d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cbr 900000",
+   "p1 f"
+  ],
+  "pot": 1500000,
+  "error": null
+ },
+ {
+  "time": "0:14:36",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "HELPPI",
+   "CAHN",
+   "WANG",
+   "RAST"
+  ],
+  "starting_stacks": [
+   24325000,
+   11150000,
+   14750000,
+   11775000,
+   9450000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Td9s9h3h",
+   "d dh p2 Qs8d5c3d",
+   "d dh p3 Js8s8h5s",
+   "p3 f",
+   "p4 cbr 1000000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1750000,
+  "error": null
+ },
+ {
+  "time": "0:15:48",
+  "variant": "PO",
+  "players": [
+   "HELPPI",
+   "CAHN",
+   "WANG",
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   10550000,
+   14750000,
+   12525000,
+   9450000,
+   24175000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 5d4h4c2c",
+   "d dh p2 Kd8s8c7h",
+   "d dh p3 Td9c8h4s",
+   "d dh p4 Jd9d3s2d",
+   "d dh p5 AhKsQd2s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 900000",
+   "p1 f",
+   "p2 cc",
+   "d db 4d6dQc",
+   "p2 cc",
+   "p5 cc",
+   "d db 7d",
+   "p2 cc",
+   "p5 cc",
+   "d db Jh",
+   "p2 cbr 2500000",
+   "p5 f"
+  ],
+  "pot": 4750000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:18:42",
+  "variant": "PO",
+  "players": [
+   "CAHN",
+   "WANG",
+   "RAST",
+   "ELDRIDGE",
+   "HELPPI"
+  ],
+  "starting_stacks": [
+   15800000,
+   12525000,
+   9450000,
+   23275000,
+   10400000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Tc6h5s5d",
+   "d dh p2 As9s6d2d",
+   "d dh p3 KcJh8c3h",
+   "d dh p4 Js9h9c7c",
+   "d dh p5 9d4h3c2s",
+   "p3 f",
+   "p4 cbr 900000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 4dAdKs",
+   "p2 cc",
+   "p4 cbr 1800000",
+   "p2 cc",
+   "d db Ts",
+   "p2 cc",
+   "p4 cc",
+   "d db 2h",
+   "p2 cc",
+   "p4 cbr 4500000",
+   "p2 f"
+  ],
+  "pot": 10350000,
+  "error": null
+ },
+ {
+  "time": "0:22:48",
+  "variant": "PO",
+  "players": [
+   "WANG",
+   "RAST",
+   "ELDRIDGE",
+   "HELPPI",
+   "CAHN"
+  ],
+  "starting_stacks": [
+   9525000,
+   9450000,
+   26425000,
+   10400000,
+   15650000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 QcThTc5s",
+   "d dh p2 AcKhJd3h",
+   "d dh p3 9d8h6h5h",
+   "d dh p4 Ks7h4c2c",
+   "p3 cbr 1000000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 2s4s3d",
+   "p2 cc",
+   "p3 cbr 1100000",
+   "p2 cc",
+   "d db Qh",
+   "p2 cc",
+   "p3 cbr 4000000",
+   "p2 f"
+  ],
+  "pot": 8650000,
+  "error": null
+ },
+ {
+  "time": "0:27:30",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE",
+   "HELPPI",
+   "CAHN",
+   "WANG"
+  ],
+  "starting_stacks": [
+   7050000,
+   28975000,
+   10400000,
+   15650000,
+   9375000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 KdQs6s2d",
+   "d dh p2 AhAd2s2h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cbr 900000",
+   "p1 cc",
+   "d db 6hKs2c",
+   "p1 cc",
+   "p2 cbr 1000000",
+   "p1 cbr 2500000",
+   "p2 cbr 6150000",
+   "p1 cc",
+   "d db Js",
+   "d db 3s"
+  ],
+  "pot": 14400000,
+  "error": null
+ },
+ {
+  "time": "0:32:12",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "HELPPI",
+   "CAHN",
+   "WANG",
+   "RAST"
+  ],
+  "starting_stacks": [
+   21625000,
+   10400000,
+   15650000,
+   9375000,
+   14400000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 AcQc4c3d",
+   "d dh p2 8d5s3s3h",
+   "d dh p3 Ts9c4s2c",
+   "d dh p5 Jh8c6d5d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 900000",
+   "p2 cc",
+   "d db Th9sJs",
+   "p1 cbr 1600000",
+   "p2 f"
+  ],
+  "pot": 3700000,
+  "error": null
+ },
+ {
+  "time": "0:35:42",
+  "variant": "PO",
+  "players": [
+   "HELPPI",
+   "CAHN",
+   "WANG",
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   9200000,
+   15650000,
+   9375000,
+   14400000,
+   22825000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 AhKc5h5d",
+   "d dh p2 AcKs7c6h",
+   "d dh p4 JcThTc4c",
+   "d dh p5 KdQh9c6s",
+   "p3 f",
+   "p4 f",
+   "p5 cc",
+   "p1 cc",
+   "p2 cc",
+   "d db 3s8s2c",
+   "p1 cc",
+   "p2 cc",
+   "p5 cc",
+   "d db 4d",
+   "p1 cc",
+   "p2 cbr 900000",
+   "p5 f",
+   "p1 cc",
+   "d db 7s",
+   "p1 cc",
+   "p2 cbr 2500000",
+   "p1 f"
+  ],
+  "pot": 5500000,
+  "error": null
+ },
+ {
+  "time": "0:40:36",
+  "variant": "PO",
+  "players": [
+   "CAHN",
+   "WANG",
+   "RAST",
+   "ELDRIDGE",
+   "HELPPI"
+  ],
+  "starting_stacks": [
+   17150000,
+   9375000,
+   14400000,
+   22525000,
+   8000000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 AhAc6c4d",
+   "d dh p2 Th8c6d5c",
+   "d dh p3 Ad7h7d4s",
+   "d dh p5 Qh6h5s3d",
+   "p3 cc",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db QdJsKc",
+   "p1 cc",
+   "p2 cc",
+   "p3 cbr 400000",
+   "p1 cc",
+   "p2 f",
+   "d db Qs",
+   "p1 cc",
+   "p3 cc",
+   "d db 5d",
+   "p1 cc",
+   "p3 cc"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "0:44:36",
+  "variant": "PO",
+  "players": [
+   "WANG",
+   "RAST",
+   "ELDRIDGE",
+   "HELPPI",
+   "CAHN"
+  ],
+  "starting_stacks": [
+   8775000,
+   13700000,
+   22525000,
+   8000000,
+   18450000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 KsJd9h6h",
+   "d dh p2 Td8s5h4c",
+   "d dh p3 Ah9d6s4d",
+   "d dh p4 KhTs7d4s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db As5c2h",
+   "p1 cbr 700000",
+   "p2 cc",
+   "d db 8d",
+   "p1 cc",
+   "p2 cc",
+   "d db Kc",
+   "p1 cc",
+   "p2 cbr 1250000",
+   "p1 f"
+  ],
+  "pot": 3550000,
+  "error": null
+ },
+ {
+  "time": "0:48:18",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE",
+   "HELPPI",
+   "CAHN",
+   "WANG"
+  ],
+  "starting_stacks": [
+   14700000,
+   22525000,
+   8000000,
+   18450000,
+   7775000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 AsKdTh8c",
+   "d dh p2 QhJd8h6h",
+   "d dh p3 7c4h4d2d",
+   "d dh p4 Js9d7h4s",
+   "d dh p5 Kc8s6c3s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 1000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1750000,
+  "error": null
+ },
+ {
+  "time": "0:49:54",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "HELPPI",
+   "CAHN",
+   "WANG",
+   "RAST"
+  ],
+  "starting_stacks": [
+   21925000,
+   8000000,
+   18450000,
+   8525000,
+   14550000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 KcJh8d2h",
+   "d dh p2 AdTs7d2c",
+   "d dh p5 9h6d4c3h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 9s4d7s",
+   "p1 cbr 500000",
+   "p2 cc",
+   "d db Qh",
+   "p1 cc",
+   "p2 cbr 1200000",
+   "p1 cc",
+   "d db 2s",
+   "p1 cbr 3500000",
+   "p2 cc"
+  ],
+  "pot": 11300000,
+  "error": null
+ },
+ {
+  "time": "0:55:54",
+  "variant": "PO",
+  "players": [
+   "HELPPI",
+   "CAHN",
+   "WANG",
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   13500000,
+   18450000,
+   8525000,
+   14550000,
+   16425000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 KcTs5c2d",
+   "d dh p2 TdTc7d4d",
+   "d dh p3 As9d8c3h",
+   "d dh p4 8d6s5d2h",
+   "d dh p5 Ac6h6c3c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 9hKsQh",
+   "p1 cbr 400000",
+   "p2 f"
+  ],
+  "pot": 1300000,
+  "error": null
+ },
+ {
+  "time": "0:57:54",
+  "variant": "PO",
+  "players": [
+   "CAHN",
+   "WANG",
+   "RAST",
+   "ELDRIDGE",
+   "HELPPI"
+  ],
+  "starting_stacks": [
+   17850000,
+   8525000,
+   14550000,
+   16425000,
+   14100000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 KsTsTh7s",
+   "d dh p2 AsAcJsJc",
+   "d dh p3 AdQs4c2d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cbr 900000",
+   "p1 cc",
+   "d db Kd8d5c",
+   "p1 cc"
+  ],
+  "pot": 2100000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "1:00:42",
+  "variant": "PO",
+  "players": [
+   "WANG",
+   "RAST",
+   "ELDRIDGE",
+   "HELPPI",
+   "CAHN"
+  ],
+  "starting_stacks": [
+   9425000,
+   14550000,
+   16425000,
+   14100000,
+   16950000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Kc9c7s5d",
+   "d dh p2 KhJd3d2h",
+   "d dh p3 Qs8d4d2c",
+   "d dh p4 KdJsThTd",
+   "d dh p5 Qh7h6c4c",
+   "p3 f",
+   "p4 cbr 1000000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 4hAhTs",
+   "p2 cc",
+   "p4 cbr 1000000",
+   "p2 cbr 5450000",
+   "p4 cbr 13100000",
+   "p2 cc",
+   "d db 9s",
+   "d db 5c"
+  ],
+  "pot": 28650000,
+  "error": null
+ },
+ {
+  "time": "1:04:42",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE",
+   "CAHN",
+   "WANG"
+  ],
+  "starting_stacks": [
+   28800000,
+   16425000,
+   16950000,
+   9275000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 QdJhJdTc",
+   "d dh p2 7s7h7c5s",
+   "d dh p3 Js9s9h4h",
+   "d dh p4 Ks9d8d5c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 900000",
+   "p2 f"
+  ],
+  "pot": 1500000,
+  "error": null
+ },
+ {
+  "time": "1:08:12",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "CAHN",
+   "WANG",
+   "RAST"
+  ],
+  "starting_stacks": [
+   15825000,
+   16950000,
+   9275000,
+   29400000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 AdKhQc6h",
+   "d dh p2 QsTs3s2h",
+   "d dh p4 AcTd9h7d",
+   "p3 f",
+   "p4 cbr 1050000",
+   "p1 cc",
+   "p2 f",
+   "d db 9cJh3c",
+   "p1 cc",
+   "p4 cbr 1350000",
+   "p1 f"
+  ],
+  "pot": 4050000,
+  "error": null
+ },
+ {
+  "time": "1:11:18",
+  "variant": "PO",
+  "players": [
+   "CAHN",
+   "WANG",
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   16350000,
+   9275000,
+   31050000,
+   14775000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Qs7s7d3s",
+   "d dh p2 JsJh4h2c",
+   "d dh p3 KdTc9d8c",
+   "d dh p4 KcQhJd8h",
+   "p3 cbr 1400000",
+   "p4 cc",
+   "p1 f",
+   "p2 f",
+   "d db 2dKh5c",
+   "p3 cc",
+   "p4 cc",
+   "d db 7c",
+   "p3 cc",
+   "p4 cc",
+   "d db Ks",
+   "p3 cbr 2600000",
+   "p4 cc"
+  ],
+  "pot": 9000000,
+  "error": null
+ },
+ {
+  "time": "1:15:14",
+  "variant": "PO",
+  "players": [
+   "WANG",
+   "RAST",
+   "ELDRIDGE",
+   "CAHN"
+  ],
+  "starting_stacks": [
+   8475000,
+   27050000,
+   19775000,
+   16150000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 KdJc4h3d",
+   "d dh p2 AcKsKh7h",
+   "d dh p3 AdQdTsTc",
+   "d dh p4 Qh6d5d3h",
+   "p3 cbr 1200000",
+   "p4 f",
+   "p1 f",
+   "p2 cc",
+   "d db 8dJd7d",
+   "p2 cc",
+   "p3 cc",
+   "d db 8h",
+   "p2 cc",
+   "p3 cc",
+   "d db 9d",
+   "p2 cc",
+   "p3 cbr 1100000",
+   "p2 f"
+  ],
+  "pot": 4100000,
+  "error": null
+ },
+ {
+  "time": "1:18:48",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE",
+   "CAHN",
+   "WANG"
+  ],
+  "starting_stacks": [
+   25450000,
+   21575000,
+   16150000,
+   8275000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p2 AsAh8h4s",
+   "d dh p4 Tc9c7h5h",
+   "p3 f",
+   "p4 cbr 1300000",
+   "p1 f",
+   "p2 cbr 4100000",
+   "p4 f"
+  ],
+  "pot": 6000000,
+  "error": null
+ },
+ {
+  "time": "1:21:12",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "CAHN",
+   "WANG",
+   "RAST"
+  ],
+  "starting_stacks": [
+   23075000,
+   16150000,
+   6975000,
+   25250000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 AdJd6d4s",
+   "d dh p2 Tc9h5d3c",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db Qd3s7d",
+   "p1 cbr 1000000",
+   "p2 f"
+  ],
+  "pot": 2200000,
+  "error": null
+ },
+ {
+  "time": "1:23:06",
+  "variant": "PO",
+  "players": [
+   "CAHN",
+   "WANG",
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   15350000,
+   6975000,
+   25250000,
+   23875000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 AcKdJd8c",
+   "d dh p2 9d8d6c3c",
+   "d dh p3 KsKh9s7d",
+   "d dh p4 AdKc6d4s",
+   "p3 cbr 1000000",
+   "p4 cc",
+   "p1 cc",
+   "p2 cc",
+   "d db 2cTh7h",
+   "p1 cc",
+   "p2 cbr 4400000",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 8800000,
+  "error": null
+ },
+ {
+  "time": "1:25:00",
+  "variant": "PO",
+  "players": [
+   "WANG",
+   "RAST",
+   "ELDRIDGE",
+   "CAHN"
+  ],
+  "starting_stacks": [
+   9975000,
+   24250000,
+   22875000,
+   14350000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 AsKdJc7c",
+   "d dh p2 Td7s4s2s",
+   "d dh p3 AhQsJs6c",
+   "d dh p4 9h6h4h2d",
+   "p3 cbr 1200000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2200000,
+  "error": null
+ },
+ {
+  "time": "1:26:06",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE",
+   "CAHN",
+   "WANG"
+  ],
+  "starting_stacks": [
+   23450000,
+   23875000,
+   14350000,
+   9775000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 AsAh8s3d",
+   "d dh p2 Qh8c7h5d",
+   "d dh p3 QdTdTc5c",
+   "d dh p4 AdKd8h3s",
+   "p3 cc",
+   "p4 cc",
+   "p1 cbr 2000000",
+   "p2 f",
+   "p3 f",
+   "p4 f"
+  ],
+  "pot": 3600000,
+  "error": null
+ },
+ {
+  "time": "1:28:24",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "CAHN",
+   "WANG",
+   "RAST"
+  ],
+  "starting_stacks": [
+   23075000,
+   13950000,
+   9375000,
+   25050000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Qc7d6d2s",
+   "d dh p2 AsTc5h5c",
+   "d dh p3 AdQh8d8c",
+   "d dh p4 KhQdJh3h",
+   "p3 cbr 1400000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2400000,
+  "error": null
+ },
+ {
+  "time": "1:29:30",
+  "variant": "PO",
+  "players": [
+   "CAHN",
+   "WANG",
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   13150000,
+   10375000,
+   25050000,
+   22875000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 9s6s3s2d",
+   "d dh p2 Qs9h9c3d",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "1:30:48",
+  "variant": "PO",
+  "players": [
+   "WANG",
+   "RAST",
+   "ELDRIDGE",
+   "CAHN"
+  ],
+  "starting_stacks": [
+   10575000,
+   25050000,
+   22875000,
+   12950000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p2 AcKd9d6s",
+   "d dh p3 JsJc4h4d",
+   "d dh p4 Ad8d7h3h",
+   "p3 cbr 1200000",
+   "p4 cc",
+   "p1 f",
+   "p2 f",
+   "d db 2c8c4c",
+   "p3 cc",
+   "p4 cc",
+   "d db Th",
+   "p3 cbr 1500000",
+   "p4 f"
+  ],
+  "pot": 4900000,
+  "error": null
+ },
+ {
+  "time": "1:33:06",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE",
+   "CAHN",
+   "WANG"
+  ],
+  "starting_stacks": [
+   24250000,
+   25075000,
+   11750000,
+   10375000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 AsKdQd9h",
+   "d dh p2 8c7d5s3d",
+   "d dh p3 8h5d4h2d",
+   "d dh p4 JsTsTh3h",
+   "p3 f",
+   "p4 cbr 800000",
+   "p1 cbr 2800000",
+   "p2 f",
+   "p4 cc",
+   "d db 5h7cQh",
+   "p1 cbr 6200000",
+   "p4 f"
+  ],
+  "pot": 12600000,
+  "error": null
+ },
+ {
+  "time": "1:35:54",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "CAHN",
+   "WANG",
+   "RAST"
+  ],
+  "starting_stacks": [
+   24275000,
+   11750000,
+   7575000,
+   27850000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Qs9c7h6d",
+   "d dh p2 Ks8h4d4c",
+   "d dh p3 Js9s3s2s",
+   "d dh p4 9h7c5c4s",
+   "p3 f",
+   "p4 cbr 1000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "1:37:12",
+  "variant": "PO",
+  "players": [
+   "CAHN",
+   "WANG",
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   10950000,
+   7575000,
+   28850000,
+   24075000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p2 QcJc7d2d",
+   "d dh p4 Ts7s3c2s",
+   "p3 f",
+   "p4 cbr 1200000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2200000,
+  "error": null
+ },
+ {
+  "time": "1:38:18",
+  "variant": "PO",
+  "players": [
+   "WANG",
+   "RAST",
+   "ELDRIDGE",
+   "CAHN"
+  ],
+  "starting_stacks": [
+   6775000,
+   28850000,
+   25075000,
+   10750000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Js9s9c8d",
+   "d dh p2 8h5c4c3c",
+   "d dh p3 7s4h3s2d",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db Qc4dAh",
+   "p1 cc",
+   "p2 cc",
+   "d db 2c",
+   "p1 cc",
+   "p2 cbr 600000",
+   "p1 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "1:40:42",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE",
+   "CAHN",
+   "WANG"
+  ],
+  "starting_stacks": [
+   29250000,
+   25075000,
+   10750000,
+   6375000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Js4d3d2d",
+   "d dh p2 7s3s2s2c",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "1:41:30",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "CAHN",
+   "WANG",
+   "RAST"
+  ],
+  "starting_stacks": [
+   25275000,
+   10750000,
+   6375000,
+   29050000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 9d4d3h2d",
+   "d dh p2 Kd9c8c7c",
+   "d dh p4 Td9h5s4h",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db Jd8dJs",
+   "p1 cc",
+   "p2 cbr 400000",
+   "p1 cc",
+   "d db Qc",
+   "p1 cc",
+   "p2 cbr 1250000",
+   "p1 f"
+  ],
+  "pot": 3250000,
+  "error": null
+ },
+ {
+  "time": "1:44:18",
+  "variant": "PO",
+  "players": [
+   "CAHN",
+   "WANG",
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   11550000,
+   6375000,
+   29050000,
+   24475000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p2 AcKsQh5h",
+   "d dh p4 JsTd7s7d",
+   "p3 f",
+   "p4 cbr 1200000",
+   "p1 f",
+   "p2 cbr 3800000",
+   "p4 cc",
+   "d db 6sJdTh",
+   "p2 cbr 2175000",
+   "p4 cc",
+   "d db Jh",
+   "d db 6c"
+  ],
+  "pot": 12550000,
+  "error": null
+ },
+ {
+  "time": "1:47:48",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE",
+   "CAHN"
+  ],
+  "starting_stacks": [
+   29050000,
+   31050000,
+   11350000
+  ],
+  "antes": [
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 AcKcJsJh",
+   "d dh p3 Th9d5c4s",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 800000,
+  "error": null
+ },
+ {
+  "time": "1:49:18",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE",
+   "CAHN"
+  ],
+  "starting_stacks": [
+   29050000,
+   31050000,
+   11350000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Ac9s9c6c",
+   "d dh p2 QdJd8c4s",
+   "d dh p3 AsTs3c2c",
+   "p3 cc",
+   "p1 cc",
+   "p2 cc",
+   "d db 9h7d3h",
+   "p1 cbr 600000",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 2200000,
+  "error": null
+ },
+ {
+  "time": "1:51:06",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "CAHN",
+   "RAST"
+  ],
+  "starting_stacks": [
+   30250000,
+   10950000,
+   30250000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 AcJs5h3d",
+   "d dh p2 Kc9h8s2h",
+   "d dh p3 JhJc8d6d",
+   "p3 cbr 800000",
+   "p1 f",
+   "p2 cc",
+   "d db 3s7sAd",
+   "p2 cc",
+   "p3 cbr 850000",
+   "p2 f"
+  ],
+  "pot": 3050000,
+  "error": null
+ },
+ {
+  "time": "1:53:30",
+  "variant": "PO",
+  "players": [
+   "CAHN",
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   9750000,
+   31650000,
+   30050000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 AhJs9s9h",
+   "d dh p2 AdQh8h7s",
+   "d dh p3 AsAc8s2d",
+   "p3 cbr 1300000",
+   "p1 cbr 4300000",
+   "p2 f",
+   "p3 cbr 9750000",
+   "p1 cc"
+  ],
+  "pot": 20300000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "1:56:18",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE",
+   "CAHN"
+  ],
+  "starting_stacks": [
+   30850000,
+   20300000,
+   20300000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 QsJd7c4h",
+   "d dh p2 Jh9s5h4s",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 9dQd2h",
+   "p1 cbr 500000",
+   "p2 f"
+  ],
+  "pot": 1700000,
+  "error": null
+ },
+ {
+  "time": "1:59:24",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "CAHN",
+   "RAST"
+  ],
+  "starting_stacks": [
+   19500000,
+   20300000,
+   31650000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 QdTd6s4h",
+   "d dh p2 Kh6h5h2c",
+   "d dh p3 Tc9d8s7h",
+   "p3 cbr 1200000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2200000,
+  "error": null
+ },
+ {
+  "time": "2:00:36",
+  "variant": "PO",
+  "players": [
+   "CAHN",
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   19500000,
+   32650000,
+   19300000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Kd6h6c5h",
+   "d dh p2 Kc7h3c2s",
+   "d dh p3 QdJc8s3h",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 6dJhTd",
+   "p1 cc",
+   "p2 cc",
+   "d db 2h",
+   "p1 cbr 1200000",
+   "p2 f"
+  ],
+  "pot": 2400000,
+  "error": null
+ },
+ {
+  "time": "2:02:54",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE",
+   "CAHN"
+  ],
+  "starting_stacks": [
+   31850000,
+   19300000,
+   20300000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 JsJh6s2h",
+   "d dh p2 As7s6d2d",
+   "p3 f",
+   "p1 cc",
+   "p2 cbr 1200000",
+   "p1 cc",
+   "d db AdKh3h",
+   "p1 cc",
+   "p2 cbr 1200000",
+   "p1 cc",
+   "d db Ah",
+   "p1 cc",
+   "p2 cc",
+   "d db 3c",
+   "p1 cbr 400000",
+   "p2 cc"
+  ],
+  "pot": 6000000,
+  "error": null
+ },
+ {
+  "time": "2:07:06",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "CAHN",
+   "RAST"
+  ],
+  "starting_stacks": [
+   16100000,
+   20300000,
+   35050000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Kh7h4c2h",
+   "d dh p2 8s6s2d2c",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db Qc3hJs",
+   "p1 cbr 700000",
+   "p2 f"
+  ],
+  "pot": 1900000,
+  "error": null
+ },
+ {
+  "time": "2:09:42",
+  "variant": "PO",
+  "players": [
+   "CAHN",
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   19500000,
+   35050000,
+   16875000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 AcKh4d2d",
+   "d dh p2 Jd8s5s4h",
+   "d dh p3 JhTh6s2s",
+   "p3 f",
+   "p1 cc",
+   "p2 cbr 1500000",
+   "p1 f"
+  ],
+  "pot": 2500000,
+  "error": null
+ },
+ {
+  "time": "2:11:24",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE",
+   "CAHN"
+  ],
+  "starting_stacks": [
+   35550000,
+   16875000,
+   19000000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 AsQs6s3s",
+   "d dh p3 Ks4s3d2h",
+   "p3 f",
+   "p1 cbr 1500000",
+   "p2 f"
+  ],
+  "pot": 2500000,
+  "error": null
+ },
+ {
+  "time": "2:12:42",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "CAHN",
+   "RAST"
+  ],
+  "starting_stacks": [
+   15875000,
+   19000000,
+   36550000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 KhTs8s4s",
+   "d dh p2 9c8c7h6c",
+   "d dh p3 QhJcTc7c",
+   "p3 cbr 1400000",
+   "p1 f",
+   "p2 cc",
+   "d db Ah3dTh",
+   "p2 cc",
+   "p3 cbr 1250000",
+   "p2 f"
+  ],
+  "pot": 4800000,
+  "error": null
+ },
+ {
+  "time": "2:14:54",
+  "variant": "PO",
+  "players": [
+   "CAHN",
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   17100000,
+   38700000,
+   15625000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 As8d3s3h",
+   "d dh p2 KsJh5h4c",
+   "p3 cbr 1300000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2550000,
+  "error": null
+ },
+ {
+  "time": "2:16:12",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE",
+   "CAHN"
+  ],
+  "starting_stacks": [
+   37700000,
+   16875000,
+   16850000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 AcKhJcTh",
+   "d dh p2 Qh9s7s4s",
+   "d dh p3 Kd4h3s3c",
+   "p3 f",
+   "p1 cbr 1500000",
+   "p2 f"
+  ],
+  "pot": 2500000,
+  "error": null
+ },
+ {
+  "time": "2:17:36",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "CAHN",
+   "RAST"
+  ],
+  "starting_stacks": [
+   15875000,
+   16850000,
+   38700000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p2 AcKhJc2d",
+   "d dh p3 AhTc5s3c",
+   "p3 cbr 1750000",
+   "p1 f",
+   "p2 cc",
+   "d db Qs7sAs",
+   "p2 cc",
+   "p3 cc",
+   "d db 7c",
+   "p2 cc",
+   "p3 cbr 800000",
+   "p2 f"
+  ],
+  "pot": 5050000,
+  "error": null
+ },
+ {
+  "time": "2:20:48",
+  "variant": "PO",
+  "players": [
+   "CAHN",
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   14600000,
+   41200000,
+   15625000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p2 KhKdTd2s",
+   "d dh p3 AsTs9c3c",
+   "p3 cc",
+   "p1 f",
+   "p2 cc",
+   "d db 4c5d6c",
+   "p2 cc",
+   "p3 cc",
+   "d db 8c",
+   "p2 cc",
+   "p3 cbr 1000000",
+   "p2 f"
+  ],
+  "pot": 2750000,
+  "error": null
+ },
+ {
+  "time": "2:23:42",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE",
+   "CAHN"
+  ],
+  "starting_stacks": [
+   40200000,
+   16875000,
+   14350000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 KhTc5c3s",
+   "d dh p2 AsAcTd8c",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 1250000,
+  "error": null
+ },
+ {
+  "time": "2:24:54",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "CAHN",
+   "RAST"
+  ],
+  "starting_stacks": [
+   17125000,
+   14350000,
+   39950000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p2 AhKs7d4s",
+   "d dh p3 QdTd5h3h",
+   "p3 cbr 1250000",
+   "p1 f",
+   "p2 cc",
+   "d db KhJh6d",
+   "p2 cc",
+   "p3 cc",
+   "d db Ad",
+   "p2 cc",
+   "p3 cbr 2000000",
+   "p2 cc",
+   "d db 8c",
+   "p2 cc",
+   "p3 cbr 5400000",
+   "p2 cc"
+  ],
+  "pot": 18050000,
+  "error": null
+ },
+ {
+  "time": "2:30:06",
+  "variant": "PO",
+  "players": [
+   "CAHN",
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   5200000,
+   49350000,
+   16875000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 AhAc9d7c",
+   "d dh p2 ThTd8d5s",
+   "p3 f",
+   "p1 cbr 1500000",
+   "p2 cbr 5200000",
+   "p1 cc",
+   "d db 6c5d3c",
+   "d db 3d",
+   "d db 7h"
+  ],
+  "pot": 10900000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "2:33:36",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE",
+   "CAHN"
+  ],
+  "starting_stacks": [
+   43650000,
+   16875000,
+   10900000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 KsKdQd2h",
+   "d dh p2 QcTd5c4c",
+   "p3 f",
+   "p1 cbr 1500000",
+   "p2 f"
+  ],
+  "pot": 2500000,
+  "error": null
+ },
+ {
+  "time": "2:35:42",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "CAHN",
+   "RAST"
+  ],
+  "starting_stacks": [
+   15875000,
+   10900000,
+   44650000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p2 9d8s6d2s",
+   "d dh p3 Td9h8c7c",
+   "p3 cbr 1300000",
+   "p1 f",
+   "p2 cc",
+   "d db ThAsAd",
+   "p2 cc",
+   "p3 cbr 1100000",
+   "p2 f"
+  ],
+  "pot": 4450000,
+  "error": null
+ },
+ {
+  "time": "2:37:18",
+  "variant": "PO",
+  "players": [
+   "CAHN",
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   9100000,
+   46700000,
+   15625000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p2 AhJc8h6d",
+   "d dh p3 QsQh6c5d",
+   "p3 cc",
+   "p1 f",
+   "p2 cc",
+   "d db 5s6s8s",
+   "p2 cc",
+   "p3 cc",
+   "d db Qc",
+   "p2 cbr 875000",
+   "p3 cc",
+   "d db Ac",
+   "p2 cc",
+   "p3 cc"
+  ],
+  "pot": 3500000,
+  "error": null
+ },
+ {
+  "time": "2:40:36",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE",
+   "CAHN"
+  ],
+  "starting_stacks": [
+   44825000,
+   17750000,
+   8850000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Jh8h7c6s",
+   "d dh p2 Ac9c3h2c",
+   "d dh p3 Js5s2h2d",
+   "p3 f",
+   "p1 cbr 1500000",
+   "p2 cbr 4500000",
+   "p1 cc",
+   "d db 8d3dTc",
+   "p1 cbr 9500000",
+   "p2 f"
+  ],
+  "pot": 19000000,
+  "error": null
+ },
+ {
+  "time": "2:43:12",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "CAHN",
+   "RAST"
+  ],
+  "starting_stacks": [
+   12750000,
+   8850000,
+   49825000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 KhJs9d5d",
+   "d dh p2 Jc9c7h5s",
+   "d dh p3 QhTc4h2d",
+   "p3 cbr 1300000",
+   "p1 f",
+   "p2 cc",
+   "d db 8hKs4c",
+   "p2 cc",
+   "p3 cc",
+   "d db 6c",
+   "p2 cc",
+   "p3 cbr 2000000",
+   "p2 cbr 7050000",
+   "p3 f"
+  ],
+  "pot": 12400000,
+  "error": null
+ },
+ {
+  "time": "2:46:06",
+  "variant": "PO",
+  "players": [
+   "CAHN",
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   12400000,
+   46525000,
+   12500000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 9d7s6s5s",
+   "d dh p2 AcQcJs5d",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 1250000,
+  "error": null
+ },
+ {
+  "time": "2:47:18",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE",
+   "CAHN"
+  ],
+  "starting_stacks": [
+   46775000,
+   12500000,
+   12150000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 9c7d5h2c",
+   "d dh p2 AsKcQs7c",
+   "d dh p3 KsQd9d7h",
+   "p3 cbr 1750000",
+   "p1 f",
+   "p2 cc",
+   "d db Jc8dQc",
+   "p2 cc",
+   "p3 cbr 2100000",
+   "p2 cbr 10000000",
+   "p3 f"
+  ],
+  "pot": 16350000,
+  "error": null
+ },
+ {
+  "time": "2:50:42",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "CAHN",
+   "RAST"
+  ],
+  "starting_stacks": [
+   16600000,
+   8300000,
+   46525000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 AhQhQdJs",
+   "d dh p2 9c7s6s2d",
+   "d dh p3 AdAc9h7c",
+   "p3 cbr 1750000",
+   "p1 cc",
+   "p2 f",
+   "d db Kc2h8c",
+   "p1 cc",
+   "p3 cbr 2400000",
+   "p1 f"
+  ],
+  "pot": 6900000,
+  "error": null
+ },
+ {
+  "time": "2:53:12",
+  "variant": "PO",
+  "players": [
+   "CAHN",
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   7300000,
+   49275000,
+   14850000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 AdTs6s4d",
+   "d dh p2 Ks8c7d6h",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 8sKhKd",
+   "p1 cc",
+   "p2 cc",
+   "d db 8d",
+   "p1 cc",
+   "p2 cc",
+   "d db 2c",
+   "p1 cc",
+   "p2 cbr 1500000",
+   "p1 f"
+  ],
+  "pot": 3000000,
+  "error": null
+ },
+ {
+  "time": "2:55:48",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE",
+   "CAHN"
+  ],
+  "starting_stacks": [
+   49775000,
+   14850000,
+   6800000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Qd9c2d2c",
+   "d dh p2 AhAcTd5c",
+   "d dh p3 Js7c3s3c",
+   "p3 f",
+   "p1 cbr 1500000",
+   "p2 cc",
+   "d db 9s8h6s",
+   "p1 cc",
+   "p2 cbr 1500000",
+   "p1 f"
+  ],
+  "pot": 5000000,
+  "error": null
+ },
+ {
+  "time": "2:58:00",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "CAHN",
+   "RAST"
+  ],
+  "starting_stacks": [
+   16350000,
+   6800000,
+   48275000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Td9h5c3h",
+   "d dh p2 AdKsQd2d",
+   "d dh p3 AsQc6s5s",
+   "p3 cbr 1750000",
+   "p1 f",
+   "p2 cbr 6300000",
+   "p3 cc",
+   "d db 8h5h9c",
+   "d db 7h",
+   "d db 4d"
+  ],
+  "pot": 13350000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "3:02:18",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   16100000,
+   55325000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 QhTh9h2h",
+   "d dh p2 AsKhJsTd",
+   "p2 cbr 1500000",
+   "p1 cc",
+   "d db Qs7d4h",
+   "p1 cc",
+   "p2 cc",
+   "d db Jc",
+   "p1 cc",
+   "p2 cbr 2300000",
+   "p1 cc",
+   "d db 7s",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 8100000,
+  "error": null
+ },
+ {
+  "time": "3:05:24",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   51525000,
+   19900000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ad9d8h7s",
+   "d dh p2 9s8s6s4h",
+   "p2 cc",
+   "p1 cbr 1500000",
+   "p2 cc",
+   "d db Ts2sQh",
+   "p1 cbr 1800000",
+   "p2 cc",
+   "d db Ac",
+   "p1 cbr 3500000",
+   "p2 f"
+  ],
+  "pot": 10600000,
+  "error": null
+ },
+ {
+  "time": "3:08:54",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   16600000,
+   54825000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 AdTd9d7d",
+   "d dh p2 AsKhKd6c",
+   "p2 cbr 1500000",
+   "p1 cc",
+   "d db 5h9h5c",
+   "p1 cc",
+   "p2 cc",
+   "d db 7s",
+   "p1 cc",
+   "p2 cc",
+   "d db 3c",
+   "p1 cc",
+   "p2 cbr 2200000",
+   "p1 cc"
+  ],
+  "pot": 7900000,
+  "error": null
+ },
+ {
+  "time": "3:12:24",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   59025000,
+   12400000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 AsQd7c4d",
+   "d dh p2 Jh6c3s3c",
+   "p2 f"
+  ],
+  "pot": 1250000,
+  "error": null
+ },
+ {
+  "time": "3:13:18",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   12150000,
+   59275000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 JdJcTs3d",
+   "d dh p2 AdKc9h3h",
+   "p2 cbr 1800000",
+   "p1 cc",
+   "d db 4c5sJs",
+   "p1 cc",
+   "p2 cbr 1400000",
+   "p1 cbr 4000000",
+   "p2 f"
+  ],
+  "pot": 9600000,
+  "error": null
+ },
+ {
+  "time": "3:16:00",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   56075000,
+   15350000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 As6c4c2d",
+   "d dh p2 Qs8h8d7c",
+   "p2 cbr 1800000",
+   "p1 cc",
+   "d db QhJsQd",
+   "p1 cc",
+   "p2 cc",
+   "d db 6h",
+   "p1 cc",
+   "p2 cbr 1500000",
+   "p1 f"
+  ],
+  "pot": 5700000,
+  "error": null
+ },
+ {
+  "time": "3:18:54",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   17750000,
+   53675000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Ks6c5s5h",
+   "d dh p2 Qc8s7d4h",
+   "p2 cc",
+   "p1 cc",
+   "d db 6dAd3s",
+   "p1 cc",
+   "p2 cbr 900000",
+   "p1 cbr 3000000",
+   "p2 f"
+  ],
+  "pot": 5700000,
+  "error": null
+ },
+ {
+  "time": "3:21:36",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   52175000,
+   19250000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Ks6s6c2c",
+   "d dh p2 AdJh9c6h",
+   "p2 cc",
+   "p1 cc",
+   "d db Js4hQd",
+   "p1 cc",
+   "p2 cc",
+   "d db 7c",
+   "p1 cc",
+   "p2 cc",
+   "d db 5c",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "3:24:24",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   20450000,
+   50975000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 7d4s3c2d",
+   "d dh p2 AsKcQc6h",
+   "p2 cc",
+   "p1 cc",
+   "d db 5h4c9d",
+   "p1 cbr 1200000",
+   "p2 f"
+  ],
+  "pot": 3000000,
+  "error": null
+ },
+ {
+  "time": "3:26:30",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   50375000,
+   21050000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Qh7h7d6s",
+   "d dh p2 Js6h5c3h",
+   "p2 cc",
+   "p1 cc",
+   "d db 5dThTs",
+   "p1 cc",
+   "p2 cc",
+   "d db 3c",
+   "p1 cbr 750000",
+   "p2 cc",
+   "d db Td",
+   "p1 cbr 1600000",
+   "p2 f"
+  ],
+  "pot": 4900000,
+  "error": null
+ },
+ {
+  "time": "3:29:48",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   19700000,
+   51725000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 AcKdJh8d",
+   "d dh p2 9c8c4h4c",
+   "p2 cc",
+   "p1 cbr 1800000",
+   "p2 cc",
+   "d db Jd9d2s",
+   "p1 cbr 2600000",
+   "p2 f"
+  ],
+  "pot": 6800000,
+  "error": null
+ },
+ {
+  "time": "3:32:40",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   49925000,
+   21500000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Ts4h3s3d",
+   "d dh p2 KsJsJh6s",
+   "p2 cbr 1800000",
+   "p1 cc",
+   "d db 3hThJc",
+   "p1 cc",
+   "p2 cbr 2200000",
+   "p1 cbr 10800000",
+   "p2 cbr 19700000",
+   "p1 cc",
+   "d db 7h",
+   "d db 5s"
+  ],
+  "pot": 43600000,
+  "error": null
+ },
+ {
+  "time": "3:36:06",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   43600000,
+   27825000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 AsJd5c2s",
+   "d dh p2 Ac8d8c5h",
+   "p2 cbr 1800000",
+   "p1 cc",
+   "d db Ts5sTh",
+   "p1 cc",
+   "p2 cbr 1400000",
+   "p1 cc",
+   "d db 3s",
+   "p1 cc",
+   "p2 cc",
+   "d db 7d",
+   "p1 cbr 3500000",
+   "p2 f"
+  ],
+  "pot": 10500000,
+  "error": null
+ },
+ {
+  "time": "3:41:54",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   24625000,
+   46800000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 AdTh7d3d",
+   "d dh p2 AhAc9c5d",
+   "p2 cbr 1800000",
+   "p1 cc",
+   "d db 9h3sQc",
+   "p1 cc",
+   "p2 cbr 2500000",
+   "p1 f"
+  ],
+  "pot": 6700000,
+  "error": null
+ },
+ {
+  "time": "3:44:24",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   49200000,
+   22225000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Td9h7s3c",
+   "d dh p2 JhJdTh4c",
+   "p2 cc",
+   "p1 cc",
+   "d db 5s3hKh",
+   "p1 cc",
+   "p2 cbr 750000",
+   "p1 cc",
+   "d db Qh",
+   "p1 cc",
+   "p2 cbr 2000000",
+   "p1 f"
+  ],
+  "pot": 5300000,
+  "error": null
+ },
+ {
+  "time": "3:47:42",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   24175000,
+   47250000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Ks9h6h5s",
+   "d dh p2 KcJsJc6c",
+   "p2 cbr 1800000",
+   "p1 cbr 5400000",
+   "p2 f"
+  ],
+  "pot": 7800000,
+  "error": null
+ },
+ {
+  "time": "3:49:48",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   45450000,
+   25975000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Jd6s6h4s",
+   "d dh p2 AsJcTd5c",
+   "p2 cc",
+   "p1 cc",
+   "d db 3c4c9c",
+   "p1 cc",
+   "p2 cbr 750000",
+   "p1 f"
+  ],
+  "pot": 2550000,
+  "error": null
+ },
+ {
+  "time": "3:51:24",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   27175000,
+   44250000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Jd9c4h2d",
+   "d dh p2 AsKcQh2s",
+   "p2 cbr 1800000",
+   "p1 f"
+  ],
+  "pot": 3000000,
+  "error": null
+ },
+ {
+  "time": "3:52:36",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   45450000,
+   25975000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 AhJhJd3c",
+   "d dh p2 Qd9d8d3h",
+   "p2 cbr 1800000",
+   "p1 cc",
+   "d db 4s8s8h",
+   "p1 cc",
+   "p2 cbr 1300000",
+   "p1 cc",
+   "d db 9h",
+   "p1 cc",
+   "p2 cbr 3400000",
+   "p1 cc",
+   "d db Td",
+   "p1 cc",
+   "p2 cbr 10800000",
+   "p1 f"
+  ],
+  "pot": 24400000,
+  "error": null
+ },
+ {
+  "time": "3:56:54",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   33075000,
+   38350000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 KhTd8h4d",
+   "d dh p2 AdJc9s7c",
+   "p2 cbr 1800000",
+   "p1 cc",
+   "d db 6c3cTh",
+   "p1 cc",
+   "p2 cbr 1500000",
+   "p1 cbr 6000000",
+   "p2 f"
+  ],
+  "pot": 11700000,
+  "error": null
+ },
+ {
+  "time": "3:59:48",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   35050000,
+   36375000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Ks6c4h2d",
+   "d dh p2 AdQs8h8d",
+   "p2 cbr 1800000",
+   "p1 f"
+  ],
+  "pot": 3000000,
+  "error": null
+ },
+ {
+  "time": "4:01:02",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   37575000,
+   33850000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p2 Qh4d3c2d",
+   "p2 cc",
+   "p1 cc",
+   "d db 9cKs7h",
+   "p1 cc",
+   "p2 cbr 1000000",
+   "p1 f"
+  ],
+  "pot": 2800000,
+  "error": null
+ },
+ {
+  "time": "4:02:24",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   35050000,
+   36375000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 JsTh8c3h",
+   "d dh p2 Td6s3d2c",
+   "p2 cc",
+   "p1 cc",
+   "d db 3sAh8s",
+   "p1 cc",
+   "p2 cbr 750000",
+   "p1 cc",
+   "d db 2d",
+   "p1 cc",
+   "p2 cbr 2200000",
+   "p1 cc",
+   "d db 5s",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 7700000,
+  "error": null
+ },
+ {
+  "time": "4:05:48",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   32825000,
+   38600000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 QdJd9d8c",
+   "d dh p2 KhTd7h5h",
+   "p2 cbr 1600000",
+   "p1 cc",
+   "d db 5dJc6d",
+   "p1 cbr 2100000",
+   "p2 f"
+  ],
+  "pot": 5900000,
+  "error": null
+ },
+ {
+  "time": "4:07:54",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   37000000,
+   34425000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 KsJh8s4h",
+   "d dh p2 8d6c5s2h",
+   "p2 cc",
+   "p1 cbr 1800000",
+   "p2 f"
+  ],
+  "pot": 3000000,
+  "error": null
+ },
+ {
+  "time": "4:09:00",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   33825000,
+   37600000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Kh9h7s4h",
+   "d dh p2 ThTd3h2h",
+   "p2 cc",
+   "p1 cc",
+   "d db 6cJs4s",
+   "p1 cbr 1000000",
+   "p2 f"
+  ],
+  "pot": 2800000,
+  "error": null
+ },
+ {
+  "time": "4:10:36",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   37000000,
+   34425000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Qh7s5h4s",
+   "d dh p2 8d7h6s3c",
+   "p2 cc",
+   "p1 cc",
+   "d db 3hTd3d",
+   "p1 cbr 1000000",
+   "p2 cc",
+   "d db Js",
+   "p1 cc",
+   "p2 cc",
+   "d db Kc",
+   "p1 cc",
+   "p2 cbr 2100000",
+   "p1 f"
+  ],
+  "pot": 6500000,
+  "error": null
+ },
+ {
+  "time": "4:14:24",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   37025000,
+   34400000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Kh9h8c7c",
+   "d dh p2 Jd9d7h5d",
+   "p2 cbr 2000000",
+   "p1 cc",
+   "d db 8s6sAc",
+   "p1 cc",
+   "p2 cbr 1800000",
+   "p1 cc",
+   "d db Td",
+   "p1 cc",
+   "p2 cbr 4300000",
+   "p1 cbr 21300000",
+   "p2 cbr 30600000",
+   "p1 cc",
+   "d db 5s"
+  ],
+  "pot": 69600000,
+  "error": null
+ },
+ {
+  "time": "4:20:18",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   34800000,
+   36625000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 9h4s3h2h",
+   "d dh p2 QdJc5d2c",
+   "p2 cc",
+   "p1 cc",
+   "d db 4d3s9s",
+   "p1 cbr 1000000",
+   "p2 cc",
+   "d db 6d",
+   "p1 cc",
+   "p2 cbr 3300000",
+   "p1 cc",
+   "d db Ks",
+   "p1 cbr 6300000",
+   "p2 f"
+  ],
+  "pot": 17300000,
+  "error": null
+ },
+ {
+  "time": "4:25:00",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   31525000,
+   39900000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Jd8d7d7c",
+   "d dh p2 Ac8c4d3s",
+   "p2 cbr 1800000",
+   "p1 cc",
+   "d db 3h9cJs",
+   "p1 cc",
+   "p2 cc",
+   "d db 3d",
+   "p1 cbr 1400000",
+   "p2 cc",
+   "d db 2s",
+   "p1 cc",
+   "p2 cbr 5500000",
+   "p1 cc"
+  ],
+  "pot": 18200000,
+  "error": null
+ },
+ {
+  "time": "4:30:42",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   49400000,
+   22025000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 AdKd8d3c",
+   "d dh p2 7s5d4c2s",
+   "p2 cc",
+   "p1 cbr 2400000",
+   "p2 cc",
+   "d db QsAc4s",
+   "p1 cbr 3500000",
+   "p2 cc",
+   "d db 7h",
+   "p1 cc",
+   "p2 cbr 11500000",
+   "p1 f"
+  ],
+  "pot": 24100000,
+  "error": null
+ },
+ {
+  "time": "4:36:06",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   28725000,
+   42700000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 KsQd8s6s",
+   "d dh p2 Jh4c3c2d",
+   "p2 cc",
+   "p1 cc",
+   "d db 3sQc8d",
+   "p1 cc",
+   "p2 cc",
+   "d db Ac",
+   "p1 cc",
+   "p2 cbr 1500000",
+   "p1 cc",
+   "d db As",
+   "p1 cc",
+   "p2 cbr 5400000",
+   "p1 f"
+  ],
+  "pot": 10800000,
+  "error": null
+ },
+ {
+  "time": "4:41:42",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   45800000,
+   25625000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 5h5d4h3c",
+   "d dh p2 KdTsTd5s",
+   "p2 cbr 2400000",
+   "p1 cc",
+   "d db 3h3sJs",
+   "p1 cc",
+   "p2 cc",
+   "d db 9s",
+   "p1 cc",
+   "p2 cc",
+   "d db 7d",
+   "p1 cbr 2000000",
+   "p2 cc"
+  ],
+  "pot": 9600000,
+  "error": null
+ },
+ {
+  "time": "4:44:42",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   30825000,
+   40600000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 AhKh6d4d",
+   "d dh p2 Td6s5d2h",
+   "p2 cbr 2400000",
+   "p1 cc",
+   "d db Qh5cKc",
+   "p1 cc",
+   "p2 cbr 3500000",
+   "p1 cc",
+   "d db 4s",
+   "p1 cc",
+   "p2 cbr 12600000",
+   "p1 cbr 24125000",
+   "p2 f"
+  ],
+  "pot": 49325000,
+  "error": null
+ },
+ {
+  "time": "4:49:06",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   22100000,
+   49325000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 AdQdTs5s",
+   "d dh p2 KcJsTc2c",
+   "p2 cc",
+   "p1 cbr 2400000",
+   "p2 cc",
+   "d db 6c2d4h",
+   "p1 cc",
+   "p2 cbr 2200000",
+   "p1 f"
+  ],
+  "pot": 7800000,
+  "error": null
+ },
+ {
+  "time": "4:52:00",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   52525000,
+   18900000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 KcJsTc5d",
+   "d dh p2 Ad3s3c2d",
+   "p2 cc",
+   "p1 cc",
+   "d db Ah4cJc",
+   "p1 cc",
+   "p2 cbr 1500000",
+   "p1 cc",
+   "d db 4s",
+   "p1 cc",
+   "p2 cc",
+   "d db Ts",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 5400000,
+  "error": null
+ },
+ {
+  "time": "4:55:12",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   22000000,
+   49425000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Th8h8c3d",
+   "d dh p2 KsTd9d2h",
+   "p2 cc",
+   "p1 cc",
+   "d db Kc3s4s",
+   "p1 cc",
+   "p2 cbr 1000000",
+   "p1 cc",
+   "d db Qd",
+   "p1 cc",
+   "p2 cbr 2700000",
+   "p1 f"
+  ],
+  "pot": 7100000,
+  "error": null
+ },
+ {
+  "time": "4:57:48",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   52025000,
+   19400000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Ts9d9c4d",
+   "d dh p2 9s8c7c5d",
+   "p2 cbr 2400000",
+   "p1 cc",
+   "d db QhAdKc",
+   "p1 cc",
+   "p2 cbr 2500000",
+   "p1 f"
+  ],
+  "pot": 8100000,
+  "error": null
+ },
+ {
+  "time": "4:59:48",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   22600000,
+   48825000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 KcQsQh6h",
+   "d dh p2 Qd5h3s2s",
+   "p2 cc",
+   "p1 cbr 2400000",
+   "p2 f"
+  ],
+  "pot": 4000000,
+  "error": null
+ },
+ {
+  "time": "5:00:54",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   48025000,
+   23400000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p2 Ah7d5c2h",
+   "p2 cbr 2400000",
+   "p1 f"
+  ],
+  "pot": 4000000,
+  "error": null
+ },
+ {
+  "time": "5:02:00",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   25000000,
+   46425000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Ac7c6c5d",
+   "d dh p2 AhKs9h3h",
+   "p2 cc",
+   "p1 cc",
+   "d db As6d7h",
+   "p1 cc",
+   "p2 cbr 1200000",
+   "p1 cbr 4000000",
+   "p2 cc",
+   "d db 2h",
+   "p1 cbr 10400000",
+   "p2 cbr 19400000",
+   "p1 cc",
+   "d db Td"
+  ],
+  "pot": 49200000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "5:07:06",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   22225000,
+   49200000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Kd9c8s5d",
+   "d dh p2 AdJhJc6h",
+   "p2 cbr 2400000",
+   "p1 cc",
+   "d db As5h9d",
+   "p1 cc",
+   "p2 cc",
+   "d db 3c",
+   "p1 cbr 3800000",
+   "p2 f"
+  ],
+  "pot": 9400000,
+  "error": null
+ },
+ {
+  "time": "5:10:48",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   46800000,
+   24625000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Jd6s3h2c",
+   "d dh p2 Kh7h5c4s",
+   "p2 cbr 2400000",
+   "p1 f"
+  ],
+  "pot": 4000000,
+  "error": null
+ },
+ {
+  "time": "5:11:36",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   26225000,
+   45200000
+  ],
+  "antes": [
+   0,
+   1000000
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 KcTc6s3s",
+   "d dh p2 AdTs7s7d",
+   "p2 cbr 3000000",
+   "p1 cc",
+   "d db 6h2c9d",
+   "p1 cc",
+   "p2 cc",
+   "d db 4s",
+   "p1 cbr 2500000",
+   "p2 cc",
+   "d db 5d",
+   "p1 cbr 7000000",
+   "p2 cbr 19725000",
+   "p1 f"
+  ],
+  "pot": 38725000,
+  "error": null
+ },
+ {
+  "time": "5:17:34",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   58700000,
+   12725000
+  ],
+  "antes": [
+   0,
+   1000000
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p2 KsQsQhJc",
+   "p2 cbr 3000000",
+   "p1 f"
+  ],
+  "pot": 5000000,
+  "error": null
+ },
+ {
+  "time": "5:18:12",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   14725000,
+   56700000
+  ],
+  "antes": [
+   0,
+   1000000
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 9h8c7c4h",
+   "d dh p2 Qs7d5c3c",
+   "p2 cc",
+   "p1 cc",
+   "d db 8d4dJc",
+   "p1 cbr 3000000",
+   "p2 f"
+  ],
+  "pot": 6000000,
+  "error": null
+ },
+ {
+  "time": "5:19:36",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   55700000,
+   15725000
+  ],
+  "antes": [
+   0,
+   1000000
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 KhJh8c5d",
+   "d dh p2 TsTh9h3s",
+   "p2 cc",
+   "p1 cc",
+   "d db 5sKcAc",
+   "p1 cc",
+   "p2 cc",
+   "d db 8d",
+   "p1 cbr 3000000",
+   "p2 f"
+  ],
+  "pot": 6000000,
+  "error": null
+ },
+ {
+  "time": "5:21:18",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   14725000,
+   56700000
+  ],
+  "antes": [
+   0,
+   1000000
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Tc8s5h5d",
+   "d dh p2 Jh5c4d2c",
+   "p2 cbr 3000000",
+   "p1 f"
+  ],
+  "pot": 5000000,
+  "error": null
+ },
+ {
+  "time": "5:22:30",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   58700000,
+   12725000
+  ],
+  "antes": [
+   0,
+   1000000
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Jh9s8d3c",
+   "d dh p2 AsQcTsTh",
+   "p2 cbr 3000000",
+   "p1 cc",
+   "d db 7h2sKh",
+   "p1 cc",
+   "p2 cbr 5000000",
+   "p1 f"
+  ],
+  "pot": 12000000,
+  "error": null
+ },
+ {
+  "time": "5:24:24",
+  "variant": "PO",
+  "players": [
+   "RAST",
+   "ELDRIDGE"
+  ],
+  "starting_stacks": [
+   16725000,
+   54700000
+  ],
+  "antes": [
+   0,
+   1000000
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 QsJs4h3h",
+   "d dh p2 KdKc5c2d",
+   "p2 cbr 3000000",
+   "p1 cc",
+   "d db QcKs7c",
+   "p1 cc",
+   "p2 cbr 2000000",
+   "p1 cc",
+   "d db Kh",
+   "p1 cc",
+   "p2 cc",
+   "d db 7s",
+   "p1 cc",
+   "p2 cbr 6000000",
+   "p1 cc"
+  ],
+  "pot": 23000000,
+  "error": null
+ },
+ {
+  "time": "5:28:24",
+  "variant": "PO",
+  "players": [
+   "ELDRIDGE",
+   "RAST"
+  ],
+  "starting_stacks": [
+   66700000,
+   4725000
+  ],
+  "antes": [
+   0,
+   1000000
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 AcQd9c7d",
+   "d dh p2 AhTs8s6c",
+   "p2 cbr 3000000",
+   "p1 cbr 4725000",
+   "p2 cc",
+   "d db Kc2d7c",
+   "d db Kd",
+   "d db 7s"
+  ],
+  "pot": 10450000,
+  "error": "ValueError('Unable to repair the hand history')"
+ }
+]

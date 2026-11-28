@@ -1,0 +1,233 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [6450000, 17225000, 13525000]
+actions = ['d dh p1 8d2c', 'd dh p2 7c4s', 'd dh p3 As7s', 'p3 cc', 'p1 f', 'p2 cc', 'd db 8s5s3c', 'p2 cc', 'p3 cbr 650000', 'p2 f']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #42 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 1
+players = ['HEATH', 'IVEY', 'PONAKOVS']
+finishing_stacks = [6325000, 16725000, 14150000]
+_time = '0:01:16'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [14250000, 6575000, 16375000]
+actions = ['d dh p1 6h5h', 'd dh p2 8c7c', 'd dh p3 Td9h', 'p3 cbr 550000', 'p1 cbr 1850000', 'p2 f', 'p3 f']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #42 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 2
+players = ['PONAKOVS', 'HEATH', 'IVEY']
+finishing_stacks = [15300000, 6075000, 15825000]
+_time = '0:03:28'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [6075000, 15825000, 15300000]
+actions = ['d dh p1 9s4h', 'd dh p2 Kd2c', 'd dh p3 Qh8d', 'p3 cbr 500000', 'p1 f', 'p2 f']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #42 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 3
+players = ['HEATH', 'IVEY', 'PONAKOVS']
+finishing_stacks = [5950000, 15325000, 15925000]
+_time = '0:04:54'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [15325000, 15925000, 5950000]
+actions = ['d dh p1 9h9c', 'd dh p2 Kh4d', 'd dh p3 Kc5s', 'p3 f', 'p1 cc', 'p2 cc', 'd db Ah2s5h', 'p1 cc', 'p2 cbr 250000', 'p1 cc', 'd db 9s', 'p1 cc', 'p2 cbr 775000', 'p1 cbr 2500000', 'p2 f']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #42 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 4
+players = ['IVEY', 'PONAKOVS', 'HEATH']
+finishing_stacks = [16850000, 14400000, 5950000]
+_time = '0:05:36'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [15300000, 14700000, 7200000]
+actions = ['d dh p1 Jh9h', 'd dh p2 Kd5s', 'd dh p3 Kh2d', 'p3 f', 'p1 cc', 'p2 cc', 'd db 5h3sQh', 'p1 cc', 'p2 cc', 'd db Ks', 'p1 cbr 400000', 'p2 cbr 1300000', 'p1 cc', 'd db Js', 'p1 cc', 'p2 cbr 2000000', 'p1 f']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #42 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 5
+players = ['IVEY', 'PONAKOVS', 'HEATH']
+finishing_stacks = [13700000, 16300000, 7200000]
+_time = '0:09:42'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [6600000, 13075000, 17525000]
+actions = ['d dh p1 Th7d', 'd dh p2 4s2s', 'd dh p3 KcJh', 'p3 cbr 600000', 'p1 f', 'p2 cc', 'd db 7hTdQd', 'p2 cc', 'p3 cbr 550000', 'p2 f']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #42 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 6
+players = ['HEATH', 'IVEY', 'PONAKOVS']
+finishing_stacks = [6450000, 12175000, 18575000]
+_time = '0:13:06'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [12175000, 18575000, 6450000]
+actions = ['d dh p1 7c6h', 'd dh p2 QdTd', 'd dh p3 Ac3h', 'p3 cbr 700000', 'p1 f', 'p2 cc', 'd db 8d2d5c', 'p2 cc', 'p3 cbr 1400000', 'p2 cbr 5750000', 'p3 f']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #42 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 7
+players = ['IVEY', 'PONAKOVS', 'HEATH']
+finishing_stacks = [12025000, 20825000, 4350000]
+_time = '0:14:54'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [15925000, 21275000]
+actions = ['d dh p1 7h5s', 'd dh p2 JcTd', 'p2 cbr 750000', 'p1 cc', 'd db 5h8h3c', 'p1 cc', 'p2 cc', 'd db 4s', 'p1 cbr 800000', 'p2 f']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #42 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 8
+players = ['IVEY', 'PONAKOVS']
+finishing_stacks = [16675000, 20525000]
+_time = '0:22:12'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [19025000, 18175000]
+actions = ['d dh p1 6s4c', 'd dh p2 6d2c', 'p2 cc', 'p1 cc', 'd db 3hKc6c', 'p1 cc', 'p2 cbr 300000', 'p1 cc', 'd db Kd', 'p1 cc', 'p2 cbr 900000', 'p1 cc', 'd db 5h', 'p1 cc', 'p2 cc', 'p1 sm 6s4c', 'p2 sm 6d2c']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #42 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 9
+players = ['IVEY', 'PONAKOVS']
+finishing_stacks = [18875000, 18325000]
+_time = '0:23:42'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [18325000, 18875000]
+actions = ['d dh p1 Ac4h', 'd dh p2 Qc9d', 'p2 cbr 700000', 'p1 cc', 'd db 6c9h2h', 'p1 cc', 'p2 cbr 500000', 'p1 cbr 1600000', 'p2 cc', 'd db 7h', 'p1 cc', 'p2 cc', 'd db 2s', 'p1 cbr 2750000', 'p2 cc', 'p1 sm Ac4h', 'p2 sm Qc9d']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #42 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 10
+players = ['PONAKOVS', 'IVEY']
+finishing_stacks = [12975000, 24225000]
+_time = '0:26:16'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [24225000, 12975000]
+actions = ['d dh p1 Ts9s', 'd dh p2 7s4d', 'p2 cbr 700000', 'p1 cc', 'd db Jh7cKh', 'p1 cc', 'p2 cc', 'd db 4h', 'p1 cbr 900000', 'p2 cc', 'd db Jd', 'p1 cbr 2000000', 'p2 cbr 11375000', 'p1 f']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #42 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 11
+players = ['IVEY', 'PONAKOVS']
+finishing_stacks = [20325000, 16875000]
+_time = '0:29:30'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [16875000, 20325000]
+actions = ['d dh p1 Kh7h', 'd dh p2 QsJd', 'p2 cbr 1000000', 'p1 cc', 'd db 8dKd6d', 'p1 cc', 'p2 cbr 1200000', 'p1 cc', 'd db 9s', 'p1 cc', 'p2 cbr 2600000', 'p1 cc', 'd db Ks', 'p1 cc', 'p2 cc', 'p1 sm Kh7h', 'p2 sm']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #42 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 12
+players = ['PONAKOVS', 'IVEY']
+finishing_stacks = [21675000, 15525000]
+_time = '0:33:40'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [14225000, 22975000]
+actions = ['d dh p1 8d6s', 'd dh p2 Ad9s', 'p2 cbr 800000', 'p1 cbr 2800000', 'p2 cc', 'd db Jh3h7s', 'p1 cc', 'p2 cc', 'd db 9c', 'p1 cc', 'p2 cbr 3000000', 'p1 cbr 11025000', 'p2 cc', 'p1 sm 8d6s', 'p2 sm Ad9s', 'd db 8h']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #42 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 13
+players = ['IVEY', 'PONAKOVS']
+finishing_stacks = [0, 37200000]
+_time = '0:37:58'

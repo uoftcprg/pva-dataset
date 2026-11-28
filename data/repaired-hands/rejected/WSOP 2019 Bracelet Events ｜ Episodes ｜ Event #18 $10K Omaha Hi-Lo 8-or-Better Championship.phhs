@@ -1,0 +1,94 @@
+[1]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [30000, 60000, 0, 0, 0, 0]
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [2360000, 1145000, 760000, 2690000, 3725000, 250000]
+actions = ['d dh p1 QhJd9s8s', 'd dh p2 Ks8d5s2c', 'd dh p3 Qs6s3c2s', 'd dh p4 Th7d5d2h', 'd dh p5 8h8c7s3h', 'd dh p6 AcJsTc5h', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 120000', 'p1 f', 'p2 cc', 'd db 7hKd9d', 'p2 cbr 60000', 'p6 cbr 120000', 'p2 cbr 180000', 'p6 cc', 'p2 sm Ks8d5s2c', 'p6 sm AcJsTc5h', 'd db Kh', 'd db 6h']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #18 $10K Omaha Hi-Lo 8-or-Better Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['AHMED', 'CAMPBELL', '''O'DELL''', 'GUAGENTI', 'MIZRACHI', 'SCHWARTZ']
+finishing_stacks = [2330000, 1425000, 760000, 2690000, 3725000, 0]
+_time = '0:02:00'
+_note = '''Campbell's flop re-raise is shown as RE-RAISE TO 130K because Schwartz had only 10K left (CALL ALL-IN 10,000, 0:03:16); in limit it is a full raise to 180K, and the 50K that Schwartz can't call goes back. The river 6h is only on the full-screen board graphic at 0:04:40; Schwartz finished 6th (0:04:46).'''
+
+[2]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0]
+small_bet = 100000
+big_bet = 200000
+starting_stacks = [6205000, 275000, 4535000]
+actions = ['d dh p1 QsTd5d2c', 'd dh p2 Qh7c4c2s', 'd dh p3 KdJhJc6d', 'p3 cc', 'p1 cc', 'p2 cc', 'd db Ah3hKs', 'p1 cc', 'p2 cbr 100000', 'p3 f', 'p1 cbr 200000', 'p2 cc', 'p1 sm QsTd5d2c', 'p2 sm Qh7c4c2s', 'd db 7d', 'd db As']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #18 $10K Omaha Hi-Lo 8-or-Better Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['AHMED', '''O'DELL''', 'MIZRACHI']
+finishing_stacks = [5930000, 650000, 4435000]
+_time = '0:16:30'
+_note = '''Ahmed's flop raise is shown as RAISE TO 175K (0:17:12), O'Dell's all-in total, after O'Dell bet 100K with 75K behind (0:17:06); in limit it is a full raise to 200K and the uncalled 25K is returned. Board Ah 3h Ks 7d As and all hole cards checked on the frames (0:17:58, 0:18:02).'''
+
+[3]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0]
+small_bet = 100000
+big_bet = 200000
+starting_stacks = [5730000, 590000, 4685000]
+actions = ['d dh p1 ????????', 'd dh p2 KdTc5h2h', 'd dh p3 AsAh7d5c', 'p3 cbr 200000', 'p1 f', 'p2 cc', 'd db 4dJsQd', 'p2 cbr 100000', 'p3 cc', 'd db 9s', 'p2 cbr 200000', 'p3 cbr 400000', 'p2 cc', 'p3 sm AsAh7d5c', 'p2 sm KdTc5h2h', 'd db Kh']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #18 $10K Omaha Hi-Lo 8-or-Better Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['AHMED', '''O'DELL''', 'MIZRACHI']
+finishing_stacks = [5680000, 1230000, 4095000]
+_time = '0:18:42'
+_note = '''Mizrachi's turn raise is shown as RAISE TO 290K (0:19:22), O'Dell's all-in total, after O'Dell bet 200K with 90K behind (0:19:20); in limit it is a full raise to 400K and the uncalled 110K is returned (pot 1,230,000). Cards and board checked on the frames (0:19:22, 0:19:44); the end boxes (0:19:46) show O'Dell 1.2M (+640K) and Mizrachi 4.1M as computed, while the next TABLE (0:20:18) differs by 100-200K per player, apparently after hands off camera.'''
+
+[4]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [75000, 150000, 0]
+small_bet = 150000
+big_bet = 300000
+starting_stacks = [1105000, 2040000, 7870000]
+actions = ['d dh p1 9c7c3d2d', 'd dh p2 KdTs4s4d', 'd dh p3 8s6d5h2h', 'p3 cbr 300000', 'p1 cc', 'p2 f', 'd db 5cTh5s', 'p1 cc', 'p3 cc', 'd db 8c', 'p1 cc', 'p3 cbr 300000', 'p1 cc', 'd db Td', 'p1 cbr 300000', 'p3 cbr 600000', 'p1 f']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #18 $10K Omaha Hi-Lo 8-or-Better Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['MIZRACHI', 'AHMED', '''O'DELL''']
+finishing_stacks = [205000, 1890000, 8920000]
+_time = '0:34:30'
+_note = '''O'Dell's river raise is shown as RAISE TO 505K (0:36:08), Mizrachi's all-in total after his 300K bet left him 205K (205K TO CALL); in limit it is a full raise to 600K, and Mizrachi folds (0:36:24), so the raise is returned. The pot is the 1,650,000 shown before the raise (0:36:04), because the 2,155,000 shown at 0:36:08 includes the uncalled raise; the board 5c Th 5s 8c Td, the checked flop (0:35:46) and all cards were checked on the frames, and the next TABLE (0:36:36) matches.'''
+
+[5]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [75000, 150000]
+small_bet = 150000
+big_bet = 300000
+starting_stacks = [775000, 10250000]
+actions = ['d dh p1 QhJc5d2c', 'd dh p2 Ah9s8d2s', 'p2 cbr 300000', 'p1 cc', 'd db 8s7hQs', 'p1 cc', 'p2 cbr 150000', 'p1 cc', 'd db Qd', 'p1 cbr 300000', 'p2 cbr 600000', 'p1 cc', 'p2 sm Ah9s8d2s', 'p1 sm QhJc5d2c', 'd db 7s']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #18 $10K Omaha Hi-Lo 8-or-Better Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['AHMED', '''O'DELL''']
+finishing_stacks = [0, 11025000]
+_time = '0:41:18'
+_note = '''O'Dell's turn raise is shown as RAISE TO 325K (0:41:48), Ahmed's all-in total after his 300K bet left him 25K; in limit it is a full raise to 600K, Ahmed calls all-in and the uncalled 275K is returned (pot 1,550,000). River 7s (0:42:22) gives O'Dell the spade flush and the title (0:42:40); blinds written in the heads-up convention [SB, BB].'''

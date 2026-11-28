@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [75400000, 86900000, 17600000, 25100000, 58900000, 9800000]
+actions = ['d dh p1 Kc3h', 'd dh p2 TsTh', 'd dh p3 Qd6d', 'd dh p4 4c2s', 'd dh p5 Jc8d', 'd dh p6 AsJh', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 9300000', 'p1 f', 'p2 cc', 'd db 9s9d6h', 'p2 cbr 2000000', 'p6 cc', 'p2 sm TsTh', 'p6 sm AsJh', 'd db 6s', 'd db 5s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #54 $1.5K MILLIONAIRE MAKER'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['SPITALE', 'DAUPHINAIS', 'SASO', 'JACKSON', 'CAREY', 'KERSEY']
+finishing_stacks = [74400000, 97700000, 17600000, 25100000, 58900000, 0]
+_time = '0:09:12'
+_note = '''Dauphinais's flop bet is shown as BET 500K (0:10:58), the amount Kersey had left, and Kersey calls ALL IN 500K (0:11:02); it is written as the minimum legal bet of 2M (one big blind), and PokerKit returns the uncalled part. Board 9s 9d 6h 6s 5s and Dauphinais +10.8M to 98M with Kersey ELIMINATED at 0:11:44.'''

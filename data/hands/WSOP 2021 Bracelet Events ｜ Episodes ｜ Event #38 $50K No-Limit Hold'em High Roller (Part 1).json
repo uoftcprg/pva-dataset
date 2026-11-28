@@ -1,0 +1,584 @@
+[
+ {
+  "time": "0:02:50",
+  "variant": "NT",
+  "players": [
+   "BONOMO",
+   "HUNICHEN",
+   "YIFRACH",
+   "SEIDEL",
+   "ADDAMO"
+  ],
+  "starting_stacks": [
+   4975000,
+   405000,
+   3160000,
+   4335000,
+   11425000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 6h5d",
+   "d dh p2 Jd9d",
+   "d dh p3 9h3h",
+   "d dh p4 7s4s",
+   "d dh p5 8s7c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 305000",
+   "p2 cc",
+   "d db 7hQsTd",
+   "d db Qc",
+   "d db Jh"
+  ],
+  "pot": 710000,
+  "error": null
+ },
+ {
+  "time": "0:04:54",
+  "variant": "NT",
+  "players": [
+   "HUNICHEN",
+   "YIFRACH",
+   "SEIDEL",
+   "ADDAMO",
+   "BONOMO"
+  ],
+  "starting_stacks": [
+   710000,
+   3160000,
+   4335000,
+   11425000,
+   4670000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 6c2d",
+   "d dh p2 AsTh",
+   "d dh p3 AhTs",
+   "d dh p4 8s6d",
+   "d dh p5 Qh8c",
+   "p3 cbr 250000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 5d3d4c",
+   "p2 cc",
+   "p3 cbr 300000",
+   "p2 f"
+  ],
+  "pot": 950000,
+  "error": null
+ },
+ {
+  "time": "0:07:08",
+  "variant": "NT",
+  "players": [
+   "SEIDEL",
+   "ADDAMO",
+   "BONOMO",
+   "HUNICHEN",
+   "YIFRACH"
+  ],
+  "starting_stacks": [
+   4405000,
+   11425000,
+   5050000,
+   660000,
+   2760000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 AhJd",
+   "d dh p2 Jc5h",
+   "d dh p3 AdKs",
+   "d dh p4 Jh6s",
+   "d dh p5 Kh3c",
+   "p3 cbr 230000",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 1000000",
+   "p2 f",
+   "p3 cbr 4405000",
+   "p1 f"
+  ],
+  "pot": 5605000,
+  "error": null
+ },
+ {
+  "time": "0:09:22",
+  "variant": "NT",
+  "players": [
+   "ADDAMO",
+   "BONOMO",
+   "HUNICHEN",
+   "YIFRACH",
+   "SEIDEL"
+  ],
+  "starting_stacks": [
+   11225000,
+   6250000,
+   660000,
+   2760000,
+   3405000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 KhJs",
+   "d dh p2 8s2c",
+   "d dh p3 QhQd",
+   "d dh p4 9c2h",
+   "d dh p5 7s6s",
+   "p3 cbr 660000",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 f",
+   "d db 3c3s5s",
+   "d db Qc",
+   "d db 8d"
+  ],
+  "pot": 1520000,
+  "error": null
+ },
+ {
+  "time": "0:11:12",
+  "variant": "NT",
+  "players": [
+   "BONOMO",
+   "HUNICHEN",
+   "YIFRACH",
+   "SEIDEL",
+   "ADDAMO"
+  ],
+  "starting_stacks": [
+   6050000,
+   1520000,
+   2760000,
+   3405000,
+   10565000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Qd7s",
+   "d dh p2 Qh9h",
+   "d dh p3 8s4c",
+   "d dh p4 6c5s",
+   "d dh p5 JhTc",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 200000",
+   "p1 f",
+   "p2 cc",
+   "d db 7h6sJs",
+   "p2 cc",
+   "p5 cbr 100000",
+   "p2 cc",
+   "d db 8h",
+   "p2 cbr 1120000",
+   "p5 cc",
+   "d db Jd"
+  ],
+  "pot": 2990000,
+  "error": null
+ },
+ {
+  "time": "0:14:48",
+  "variant": "NT",
+  "players": [
+   "BONOMO",
+   "YIFRACH",
+   "SEIDEL",
+   "ADDAMO"
+  ],
+  "starting_stacks": [
+   5700000,
+   2410000,
+   3655000,
+   12535000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Jc9c",
+   "d dh p2 Kc2s",
+   "d dh p4 QcTs",
+   "p3 f",
+   "p4 cbr 240000",
+   "p1 cc",
+   "p2 f",
+   "d db Ac3sTd",
+   "p1 cc",
+   "p4 cbr 120000",
+   "p1 cc",
+   "d db Tc",
+   "p1 cc",
+   "p4 cbr 1200000",
+   "p1 f"
+  ],
+  "pot": 2120000,
+  "error": null
+ },
+ {
+  "time": "0:17:54",
+  "variant": "NT",
+  "players": [
+   "BONOMO",
+   "YIFRACH",
+   "SEIDEL",
+   "ADDAMO"
+  ],
+  "starting_stacks": [
+   5520000,
+   2110000,
+   4315000,
+   12355000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Ah9c",
+   "d dh p2 AdJd",
+   "d dh p4 Jc5h",
+   "p3 f",
+   "p4 cbr 240000",
+   "p1 f",
+   "p2 cc",
+   "d db AcKc4c",
+   "p2 cc",
+   "p4 cbr 120000",
+   "p2 cc",
+   "d db 8c",
+   "p2 cc",
+   "p4 cbr 300000",
+   "p2 cc",
+   "d db 9s",
+   "p2 cc",
+   "p4 cbr 1330000",
+   "p2 f"
+  ],
+  "pot": 2830000,
+  "error": null
+ },
+ {
+  "time": "0:22:50",
+  "variant": "NT",
+  "players": [
+   "YIFRACH",
+   "SEIDEL",
+   "ADDAMO",
+   "BONOMO"
+  ],
+  "starting_stacks": [
+   1330000,
+   4315000,
+   13195000,
+   5460000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 9s5c",
+   "d dh p2 KhQs",
+   "d dh p3 7d5d",
+   "d dh p4 Ah5h",
+   "p3 cbr 240000",
+   "p4 f",
+   "p1 f",
+   "p2 cc",
+   "d db TdTsTh",
+   "p2 cc",
+   "p3 cbr 220000",
+   "p2 cc",
+   "d db 8s",
+   "p2 cc",
+   "p3 cc",
+   "d db As",
+   "p2 cc",
+   "p3 cc"
+  ],
+  "pot": 1100000,
+  "error": null
+ },
+ {
+  "time": "0:24:54",
+  "variant": "NT",
+  "players": [
+   "SEIDEL",
+   "ADDAMO",
+   "BONOMO",
+   "YIFRACH"
+  ],
+  "starting_stacks": [
+   4835000,
+   12735000,
+   5460000,
+   1270000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 8h8d",
+   "d dh p2 AhKs",
+   "d dh p3 As3d",
+   "d dh p4 8s5c",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cbr 480000",
+   "p1 cbr 4835000",
+   "p2 cc",
+   "d db 3sJsKh",
+   "d db 2h",
+   "d db Qs"
+  ],
+  "pot": 9790000,
+  "error": null
+ },
+ {
+  "time": "0:28:22",
+  "variant": "NT",
+  "players": [
+   "ADDAMO",
+   "BONOMO",
+   "YIFRACH"
+  ],
+  "starting_stacks": [
+   16720000,
+   5160000,
+   2420000
+  ],
+  "antes": [
+   0,
+   120000,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 9s2c",
+   "d dh p2 KsTh",
+   "p3 f",
+   "p1 cbr 480000",
+   "p2 cc",
+   "d db Jc3hTd",
+   "p1 cc",
+   "p2 cc",
+   "d db Qc",
+   "p1 cbr 1160000",
+   "p2 cc",
+   "d db Jh",
+   "p1 cbr 3400000",
+   "p2 cc"
+  ],
+  "pot": 10200000,
+  "error": null
+ },
+ {
+  "time": "0:35:48",
+  "variant": "NT",
+  "players": [
+   "BONOMO",
+   "YIFRACH",
+   "ADDAMO"
+  ],
+  "starting_stacks": [
+   10200000,
+   2420000,
+   11680000
+  ],
+  "antes": [
+   0,
+   120000,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Jc4c",
+   "d dh p2 KhJh",
+   "d dh p3 Kd8c",
+   "p3 cbr 240000",
+   "p1 f",
+   "p2 cc",
+   "d db 6h8h7s",
+   "p2 cc",
+   "p3 cbr 660000",
+   "p2 cbr 2060000",
+   "p3 cc",
+   "d db As",
+   "d db 7h"
+  ],
+  "pot": 4780000,
+  "error": null
+ },
+ {
+  "time": "0:40:10",
+  "variant": "NT",
+  "players": [
+   "YIFRACH",
+   "ADDAMO",
+   "BONOMO"
+  ],
+  "starting_stacks": [
+   4210000,
+   9590000,
+   10500000
+  ],
+  "antes": [
+   0,
+   120000,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 KcTs",
+   "d dh p2 5h5c",
+   "d dh p3 6h6d",
+   "p3 cbr 275000",
+   "p1 f",
+   "p2 cc",
+   "d db 8h7c9s",
+   "p2 cc",
+   "p3 cbr 225000",
+   "p2 cc",
+   "d db 2h",
+   "p2 cc",
+   "p3 cc",
+   "d db Qh",
+   "p2 cc",
+   "p3 cc"
+  ],
+  "pot": 1180000,
+  "error": null
+ }
+]

@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 55000, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0]
+min_bet = 100000
+starting_stacks = [6530000, 155000, 16205000, 2020000]
+actions = ['d dh p1 9d2s', 'd dh p2 6h3s', 'd dh p3 Qh2h', 'd dh p4 As5d', 'p3 f', 'p4 cbr 210000', 'p1 f', 'p4 sm As5d', 'p2 sm 6h3s', 'd db 7h9cQc', 'd db 3c', 'd db Ks']
+event = 'WSOP 2024 Bracelet Events ｜ Event #71 $1K Ladies Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['OKAMOTO', 'DURDEN', 'KERSTETTER', 'LIAO']
+finishing_stacks = [6480000, 305000, 16205000, 1920000]
+_time = '1:11:18'
+_note = '''DURDEN (155K) posted the full 100K big blind and only 55K of the BB ante: the pot after LIAO's raise is 305,000 and DURDEN wins 305K (✓ 150K, 1:12:30-1:13:50), which a full ante would make 260K. LIAO raised to 210K (RAISE TO 210K, pot 415,000 at 1:12:28) and OKAMOTO folded, after which the graphic showed the effective RAISE TO 100K (1:12:29-1:12:30); the finishing stacks match the next TABLE line (1:14:00).'''

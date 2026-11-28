@@ -1,0 +1,246 @@
+[1]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [15000, 25000, 0, 0, 0, 0, 0]
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [465000, 1050000, 1240000, 475000, 585000, 910000, 795000]
+actions = ['d dh p1 9s8s', 'd dh p2 Jh4d', 'd dh p3 6h6c', 'd dh p4 7s3h', 'd dh p5 QsQd', 'd dh p6 Th2d', 'd dh p7 Jc8c', 'p3 cbr 50000', 'p4 f', 'p5 cbr 75000', 'p6 f', 'p7 f', 'p1 f', 'p2 f', 'p3 cc', 'd db 3s7h4c', 'p3 cc', 'p5 cbr 25000', 'p3 cc', 'd db 7d', 'p3 cc', 'p5 cbr 50000', 'p3 cc', 'd db 6d', 'p3 cbr 50000', 'p5 cc', 'p3 sm 6h6c', 'p5 sm']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #16 $10K Limit Hold'em Championship (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 1
+players = ['SOMERVILLE', 'KURTZMAN', 'CHAN', 'RACENER', 'TUTTLE', 'MONNETTE', 'SILVER']
+finishing_stacks = [450000, 1025000, 1480000, 475000, 385000, 910000, 795000]
+_time = '0:02:18'
+
+[2]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [15000, 30000, 0, 0, 0, 0, 0]
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [240000, 1100000, 1550000, 630000, 235000, 1075000, 690000]
+actions = ['d dh p1 9s4d', 'd dh p2 4h2h', 'd dh p3 Ks7c', 'd dh p4 JsJc', 'd dh p5 7h5s', 'd dh p6 Ac4c', 'd dh p7 AdTd', 'p3 f', 'p4 cbr 60000', 'p5 f', 'p6 f', 'p7 cbr 90000', 'p1 f', 'p2 f', 'p4 cc', 'd db 5d8c2d', 'p4 cc', 'p7 cbr 30000', 'p4 cc', 'd db 2c', 'p4 cc', 'p7 cbr 60000', 'p4 cc', 'd db Qd', 'p4 cc', 'p7 cbr 60000', 'p4 cc', 'p7 sm AdTd', 'p4 sm']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #16 $10K Limit Hold'em Championship (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 2
+players = ['SOMERVILLE', 'KURTZMAN', 'CHAN', 'RACENER', 'TUTTLE', 'MONNETTE', 'SILVER']
+finishing_stacks = [225000, 1070000, 1550000, 390000, 235000, 1075000, 975000]
+_time = '0:04:00'
+
+[3]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [15000, 30000, 0, 0, 0, 0]
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [1545000, 1520000, 480000, 1045000, 750000, 180000]
+actions = ['d dh p1 Ks8h', 'd dh p2 ThTd', 'd dh p3 9h9c', 'd dh p4 6c5s', 'd dh p5 8c2c', 'd dh p6 9d2d', 'p3 cbr 60000', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db 3h2hQh', 'p2 cc', 'p3 cbr 30000', 'p2 cbr 60000', 'p3 cc', 'd db 4c', 'p2 cbr 60000', 'p3 cc', 'd db Kd', 'p2 cc', 'p3 cc', 'p2 sm ThTd', 'p3 sm']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #16 $10K Limit Hold'em Championship (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 3
+players = ['KURTZMAN', 'CHAN', 'RACENER', 'MONNETTE', 'SILVER', 'SOMERVILLE']
+finishing_stacks = [1530000, 1715000, 300000, 1045000, 750000, 180000]
+_time = '0:08:30'
+
+[4]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [15000, 30000, 0, 0, 0]
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [150000, 1830000, 1970000, 970000, 600000]
+actions = ['d dh p1 Ac9c', 'd dh p2 KsJs', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 KcQc', 'p3 f', 'p4 f', 'p5 cbr 60000', 'p1 cbr 90000', 'p2 f', 'p5 cbr 120000', 'p1 cbr 150000', 'p5 cc', 'p1 sm Ac9c', 'p5 sm KcQc', 'd db 5d3h3d', 'd db 5h', 'd db 6s']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #16 $10K Limit Hold'em Championship (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 4
+players = ['SOMERVILLE', 'KURTZMAN', 'CHAN', 'MONNETTE', 'SILVER']
+finishing_stacks = [330000, 1800000, 1970000, 970000, 450000]
+_time = '0:14:06'
+
+[5]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [15000, 30000, 0, 0, 0]
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [585000, 1710000, 1670000, 970000, 585000]
+actions = ['d dh p1 AhJh', 'd dh p2 As8s', 'd dh p3 4d2s', 'd dh p4 Ac5s', 'd dh p5 5c2h', 'p3 f', 'p4 cbr 60000', 'p5 f', 'p1 cbr 90000', 'p2 f', 'p4 cc', 'd db 4cJs7s', 'p1 cbr 30000', 'p4 cc', 'd db Ks', 'p1 cc', 'p4 cc', 'd db 9s', 'p1 cc', 'p4 cbr 60000', 'p1 cc', 'p4 sm Ac5s', 'p1 sm']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #16 $10K Limit Hold'em Championship (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 5
+players = ['SOMERVILLE', 'KURTZMAN', 'CHAN', 'MONNETTE', 'SILVER']
+finishing_stacks = [405000, 1680000, 1670000, 1180000, 585000]
+_time = '0:19:06'
+
+[6]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0, 0]
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [935000, 465000, 1620000, 1200000, 1300000]
+actions = ['d dh p1 Jd6c', 'd dh p2 AsAd', 'd dh p3 ????', 'd dh p4 Js5h', 'd dh p5 3h3c', 'p3 f', 'p4 f', 'p5 cbr 80000', 'p1 f', 'p2 cbr 120000', 'p5 cc', 'd db 6hAh5s', 'p2 cbr 40000', 'p5 cc', 'd db Qh', 'p2 cbr 80000', 'p5 cc', 'd db Ks', 'p2 cbr 80000', 'p5 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #16 $10K Limit Hold'em Championship (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 6
+players = ['SILVER', 'SOMERVILLE', 'KURTZMAN', 'CHAN', 'MONNETTE']
+finishing_stacks = [915000, 725000, 1620000, 1200000, 1060000]
+_time = '0:22:40'
+
+[7]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0, 0]
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [725000, 1620000, 1200000, 1060000, 915000]
+actions = ['d dh p1 9h4c', 'd dh p2 Ah9s', 'd dh p3 Tc6c', 'd dh p4 4s3c', 'd dh p5 Td9d', 'p3 f', 'p4 f', 'p5 cbr 80000', 'p1 f', 'p2 cc', 'd db 8hTs8s', 'p2 cbr 40000', 'p5 cc', 'd db 8d', 'p2 cbr 80000', 'p5 cc', 'd db 6h', 'p2 cbr 80000', 'p5 cbr 160000', 'p2 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #16 $10K Limit Hold'em Championship (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 7
+players = ['SOMERVILLE', 'KURTZMAN', 'CHAN', 'MONNETTE', 'SILVER']
+finishing_stacks = [705000, 1340000, 1200000, 1060000, 1215000]
+_time = '0:24:36'
+
+[8]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0, 0]
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [245000, 1900000, 860000, 1120000, 1395000]
+actions = ['d dh p1 Tc3s', 'd dh p2 QhTs', 'd dh p3 ????', 'd dh p4 Ac8d', 'd dh p5 Kc5h', 'p3 f', 'p4 cbr 80000', 'p5 f', 'p1 f', 'p2 cbr 120000', 'p4 cc', 'd db 6c2dAs', 'p2 cc', 'p4 cc', 'd db 2h', 'p2 cbr 80000', 'p4 cc', 'd db Qd', 'p2 cc', 'p4 cbr 80000', 'p2 cc', 'p4 sm Ac8d', 'p2 sm']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #16 $10K Limit Hold'em Championship (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 8
+players = ['SOMERVILLE', 'KURTZMAN', 'CHAN', 'MONNETTE', 'SILVER']
+finishing_stacks = [225000, 1620000, 860000, 1420000, 1395000]
+_time = '0:27:54'
+
+[9]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0, 0]
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [780000, 1420000, 1395000, 325000, 1600000]
+actions = ['d dh p1 9c4c', 'd dh p2 Jh6d', 'd dh p3 Ks8d', 'd dh p4 KcJs', 'd dh p5 KhTd', 'p3 f', 'p4 cbr 80000', 'p5 cbr 120000', 'p1 f', 'p2 f', 'p4 cc', 'd db 4s8s5h', 'p4 cc', 'p5 cc', 'd db 3h', 'p4 cc', 'p5 cbr 80000', 'p4 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #16 $10K Limit Hold'em Championship (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 9
+players = ['CHAN', 'MONNETTE', 'SILVER', 'SOMERVILLE', 'KURTZMAN']
+finishing_stacks = [760000, 1380000, 1395000, 205000, 1780000]
+_time = '0:30:04'
+
+[10]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0, 0]
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [165000, 1900000, 760000, 1360000, 1335000]
+actions = ['d dh p1 6d3h', 'd dh p2 AdQc', 'd dh p3 2s2d', 'd dh p4 Ah5s', 'd dh p5 JcTc', 'p3 f', 'p4 cbr 80000', 'p5 cbr 120000', 'p1 f', 'p2 cbr 160000', 'p4 f', 'p5 cc', 'd db 9h7h3c', 'p2 cbr 40000', 'p5 cc', 'd db 5d', 'p2 cbr 80000', 'p5 cc', 'd db 8h', 'p2 cc', 'p5 cbr 80000', 'p2 cc', 'p5 sm JcTc', 'p2 sm']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #16 $10K Limit Hold'em Championship (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 10
+players = ['SOMERVILLE', 'KURTZMAN', 'CHAN', 'MONNETTE', 'SILVER']
+finishing_stacks = [145000, 1540000, 760000, 1280000, 1795000]
+_time = '0:31:38'
+
+[11]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0, 0]
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [1755000, 205000, 1520000, 600000, 1440000]
+actions = ['d dh p1 9s5d', 'd dh p2 Jd2d', 'd dh p3 5s3s', 'd dh p4 AcJh', 'd dh p5 Th2s', 'p3 cbr 80000', 'p4 cbr 120000', 'p5 f', 'p1 f', 'p2 f', 'p3 cc', 'd db 4c8sAs', 'p3 cbr 40000', 'p4 cc', 'd db Kc', 'p3 cbr 80000', 'p4 cc', 'd db 2h', 'p3 cbr 80000', 'p4 cc', 'p3 sm 5s3s', 'p4 sm']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #16 $10K Limit Hold'em Championship (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 11
+players = ['SILVER', 'SOMERVILLE', 'KURTZMAN', 'CHAN', 'MONNETTE']
+finishing_stacks = [1735000, 165000, 1900000, 280000, 1440000]
+_time = '0:34:06'
+
+[12]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0, 0]
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [165000, 1900000, 280000, 1440000, 1735000]
+actions = ['d dh p1 AsKs', 'd dh p2 Ad5s', 'd dh p3 ????', 'd dh p4 Js8h', 'd dh p5 7h7d', 'p3 f', 'p4 f', 'p5 cbr 80000', 'p1 cbr 120000', 'p2 f', 'p5 cbr 160000', 'p1 cbr 165000', 'p5 cc', 'p1 sm AsKs', 'p5 sm 7h7d', 'd db QsJhTs', 'd db 7c', 'd db Tc']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #16 $10K Limit Hold'em Championship (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 12
+players = ['SOMERVILLE', 'KURTZMAN', 'CHAN', 'MONNETTE', 'SILVER']
+finishing_stacks = [0, 1860000, 280000, 1440000, 1940000]
+_time = '0:36:06'
+
+[13]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [20000, 40000, 0]
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [1580000, 1980000, 1960000]
+actions = ['d dh p1 AcKd', 'd dh p2 4h4d', 'd dh p3 Jd6s', 'p3 f', 'p1 cbr 80000', 'p2 cbr 120000', 'p1 cc', 'd db 3d9sTh', 'p1 cc', 'p2 cbr 40000', 'p1 cc', 'd db 5d', 'p1 cc', 'p2 cbr 80000', 'p1 cc', 'd db Kh', 'p1 cbr 80000', 'p2 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #16 $10K Limit Hold'em Championship (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 13
+players = ['MONNETTE', 'SILVER', 'KURTZMAN']
+finishing_stacks = [1820000, 1740000, 1960000]
+_time = '0:42:06'

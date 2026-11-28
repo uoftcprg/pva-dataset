@@ -1,0 +1,511 @@
+[0:00:00] -
+[0:01:10]  || POT: $38,035
+[0:01:24] -
+[0:02:24] TABLE: HEADER: BLINDS 30,000/60,000 ; SHACK-HARRIS 540,000 D ; BLUMENTHAL 2,400,000 SB ; YOCKEY 1,445,000 BB ; JOHNSON 1,840,000 ; GERHART 2,720,000 ||  WSOP EVENT #40 - $10K H.O.R.S.E.  LIMIT HOLD'EM
+[0:02:24] JOHNSON | 8c 4c |  | 1.8M || POT: 90,000
+[0:02:26] JOHNSON | 8c 4c | | 1.8M || POT: 90,000
+[0:02:28] GERHART | 7h 6s || POT: 90,000
+[0:02:30] GERHART | 7h 6s | | 2.7M || POT: 90,000
+[0:02:32] SHACK-HARRIS | Jh 9c ; GERHART | | FOLD || POT: 90,000
+[0:02:34] SHACK-HARRIS | Jh 9c | D | 540K || POT: 90,000
+[0:02:36] SHACK-HARRIS | Jh 9c | | 540K || POT: 90,000
+[0:02:40] SHACK-HARRIS | Jh 9c | FOLD | 540K || POT: 90,000
+[0:02:42] BLUMENTHAL | 7c 3h || POT: 90,000
+[0:02:46] Blumenthal | 7c 3h | | 2.4M || POT: 90,000
+[0:02:48] YOCKEY | Qd Qc | ✓ | +30,000 ; BLUMENTHAL | 7c 3h | FOLD | 2.4M || POT: 90,000
+[0:02:50] YOCKEY | Qd Qc | ✓ | 1.5M ; BLUMENTHAL | 7c 3h | | 2.4M || POT: 90,000
+[0:02:52]  || POT: 90,000
+[0:02:54] -
+[0:02:56] Bryce Yocke | ?? ?? || 
+[0:02:58] Bryce Yocke | ?? | ? || 
+[0:03:00] -
+[0:03:40] BLUMENTHAL | Kc 9c 3c 2h || POT: 90,000
+[0:03:42] TABLE: HEADER: BLINDS 30,000/60,000 ; SHACK-HARRIS 630,000 BB ; BLUMENTHAL 2,370,000 ; YOCKEY 1,445,000 ; JOHNSON 1,750,000 D ; GERHART 2,750,000 SB ||  WSOP EVENT #40 - $10K H.O.R.S.E.  OMAHA HI/LO 8 OR BETTER
+[0:03:42] BLUMENTHAL | Kc 9c 3c 2h | | 2.4M || POT: 90,000
+[0:03:50] YOCKEY | Ts Td 6d 2c || POT: 90,000
+[0:03:52] YOCKEY | Ts Td 6d 2c | | 1.4M || POT: 90,000
+[0:03:54] JOHNSON | Qh Qd 8c 2d || POT: 90,000
+[0:03:56] JOHNSON | Qh Qd 8c 2d | | 1.8M || POT: 90,000
+[0:03:58] GERHART | ?? ?? ; JOHNSON | Qh Qd 8c 2d | FOLD | 1.8M || POT: 90,000
+[0:04:00] GERHART | Jh Th 9s 7s | ? | ? || POT: 90,000
+[0:04:02] GERHART | Jh Th 9s 7s | | 2.7M || POT: 90,000
+[0:04:10] GERHART | Jh Th 9s 7s | | 2.7M || 
+[0:04:12] SHACK-HARRIS | Qs 7d 6c 3d ; GERHART | Jh Th 9s 7s | RAISE TO 120K | 2.6M || POT: 180,000
+[0:04:14] SHACK-HARRIS | Qs 7d 6c 3d |  | 570K ; GERHART | Jh Th 9s 7s |  RAISE TO 120K | 2.6M || POT: 180,000
+[0:04:16] SHACK-HARRIS | Qs 7d 6c 3d | | 570K ; GERHART | Jh Th 9s 7s | RAISE TO 120K | 2.6M || POT: 180,000
+[0:04:24] -
+[0:04:30] SHACK-HARRIS | Qs 7d 6c 3d | | 570K ; GERHART | Jh Th 9s 7s | RAISE TO 120K | 2.6M || POT: 180,000
+[0:04:36] SHACK-HARRIS | Qs 7d 6c 3d | | 570K ; GERHART | Jh Th 9s 7s | RAISE TO 120K | 2.6M || 
+[0:04:38] GERHART | Jh Th 9s 7s | RAISE TO 120K | 2.6M ; SHACK-HARRIS | Qs 7d 6c 3d | CALL 60,000 | 510K || POT: 240,000
+[0:04:40] -
+[0:04:42] GERHART | Jh Ts 9s 7s | | 2.6M ; SHACK-HARRIS | Qs 7d 6c 3d | | 510K || POT: 240,000
+[0:04:44] GERHART | Jh Th 9s 7s || 2.6M ; SHACK-HARRIS | Qs 7d 6c 3d || 510K || BOARD: Tc 9h Jd ; POT: 240,000
+[0:04:50] GERHART | Jh Th 9s 7s | 2.6M ; SHACK-HARRIS | Qs 7d 6c 3d | 510K || BOARD: Tc 9h Jd ; POT: 240,000
+[0:04:52] GERHART | Jh Ts 9s 7s || 2.6M ; SHACK-HARRIS | Qs 7d 6c 3d || 510K || BOARD: Tc 9h Jd ; POT: 240,000
+[0:04:54] GERHART | Jh Th 9s 7s | BET 60,000 | 2.6M ; SHACK-HARRIS | Qs 7d 6c 3d | | 510K || BOARD: Tc 9h Jd ; POT: 300,000
+[0:05:12] GERHART | Jh Th 9s 7s | BET 60,000 | 2.6M ; SHACK-HARRIS | Qs 7d 6c 3d | | 510K || POT: 300,000
+[0:05:14] GERHART | Jh Ts 9s 7s | BET 60,000 | 2.6M ; SHACK-HARRIS | Qs 7d 6c 3d | | 510K || BOARD: Tc 9h Jd ; POT: 300,000
+[0:05:16] GERHART | Jh Th 9s 7s | BET 60,000 | 2.6M ; SHACK-HARRIS | Qs 7d 6c 3d | RAISE TO 120K | 390K || BOARD: Tc 9h Jd ; POT: 420,000
+[0:05:30] GERHART | Jh Td 9s 7s | BET 60,000 | 2.6M ; SHACK-HARRIS | Qs 7d 6c 3d | RAISE TO 120K | 390K || BOARD: Tc 9h Jd ; POT: 420,000
+[0:05:32] -
+[0:05:36] GERHART | Jh Th 9s 7s | 2.5M ; SHACK-HARRIS | Qs 7d 6c 3d | 390K || BOARD: Tc 9h Jd 2s ; POT: 480,000
+[0:05:38] GERHART | Jh Th 9s 7s || 2.5M ; SHACK-HARRIS | Qs 7d 6c 3d || 390K || BOARD: Tc 9h Jd 2s ; POT: 480,000
+[0:05:40] GERHART | Jh Th 9s 7s | CHECK | 2.5M ; SHACK-HARRIS | Qs 7d 6c 3d | | 390K || BOARD: Tc 9h Jd 2s ; POT: 480,000
+[0:05:52] GERHART | Jh Th 9s 7s | CHECK | 2.5M ; SHACK-HARRIS | Qs 7d 6c 3d | BET 120K | 270K || BOARD: Tc 9h Jd 2s ; POT: 600,000
+[0:06:00] GERHART | Jh Td 9s 7s | CHECK | 2.5M ; SHACK-HARRIS | Qs 7d 6c 3d | BET 120K | 270K || BOARD: Tc 9h Jd 2s ; POT: 600,000
+[0:06:02] -
+[0:06:12] GERHART | Jh Th 9s 7s || 2.4M ; SHACK-HARRIS | Qs 7d 6c 3d || 270K || BOARD: Tc 9h Jd 2s ; POT: 720,000
+[0:06:14] GERHART | Jh Th 9s 7s || 2.4M ; SHACK-HARRIS | Qs 7d 6c 3d || 270K || BOARD: Tc 9h Jd 2s 5h ; POT: 720,000
+[0:06:16] GERHART | Jh Th 9s 7s | CHECK | 2.4M ; SHACK-HARRIS | Qs 7d 6c 3d | | 270K || BOARD: Tc 9h Jd 2s 5h ; POT: 720,000
+[0:06:22] -
+[0:06:26] GERHARD | ?? ?? | | 2.7M ; SERHAT HARTIG | | | 2.7M || POT: 770,000
+[0:06:28] GERHART | Jh Ts 9s 7s | CHECK | 2.4M ; SHACK-HARRIS | Qs 7d 6c 3d | | 270K || BOARD: Tc 9h Jd 2s 5h ; POT: 720,000
+[0:06:30] GERHART | Jh Th 9s 7s | CHECK | 2.4M ; SHACK-HARRIS | Qs 7d 6c 3d | CHECK | 270K || BOARD: Tc 9h Jd 2s 5h ; POT: 720,000
+[0:06:32] GERHART | Jh Th 9s 7s | ✓ | 3.1M +360K ; SHACK-HARRIS | Qs 7d 6c 3d | | 270K || BOARD: Tc 9h Jd 2s 5h ; POT: 720,000
+[0:06:34] GERHART | Jh Th 9s 7s | ✓ | 3.1M ; SHACK-HARRIS | Qs 7d 6c 3d | | 270K || BOARD: Tc 9h Jd 2s 5h ; POT: 720,000
+[0:06:40] GERHART | Jh Th 9s 7s | +360K | 3.1M ; SHACK-HARRIS | 0s 7d 6c 3d | | 270K || BOARD: Tc 9h Jd 2s 5h ; POT: 720,000
+[0:06:42] -
+[0:07:36] TABLE: HEADER: BLINDS 30,000/60,000 ; SHACK-HARRIS 270,000 SB ; BLUMENTHAL 2,370,000 BB ; YOCKEY 1,445,000 ; JOHNSON 1,750,000 ; GERHART 3,110,000 D ||  WSOP EVENT #40 - $10K H.O.R.S.E.  OMAHA HI/LO 8 OR BETTER
+[0:07:36] GERHART | As Ks Qs Tc | | 3.1M ; JOHNSON | Ad Kc 5d 4c | RAISE TO 120K | 1.6M || POT: 210,000
+[0:07:40] GERHART | As Kd Qs Tc | | 3.1M ; JOHNSON | Ad Kc 5d 4c | RAISE TO 120K | 1.6M || POT: 210,000
+[0:07:42] GERHART | As Qs Kd Qs... ; GERHART | As Kd Qs Tc | | 3.1M ; JOHNSON | Ad Kc 5d 4c | RAISE TO 120K | 1.6M || POT: 210,000
+[0:07:44] SHACK-HARRIS | Jh Jc 6h 2h ; GERHART | As Kd Qs Tc | CALL 120K | 3M ; JOHNSON | Ad Kc 5d 4c | RAISE TO 120K | 1.6M || POT: 330,000
+[0:07:46] SHACK-HARRIS | Jh Jc 6h 2h |  | 240K ; GERHART | As Kd Qs Tc | CALL 120K | 3M ; JOHNSON | Ad Kc 5d 4c | RAISE TO 120K | 1.6M || POT: 330,000
+[0:07:50] SHACK-HARRIS | Jh Jc 6h 2h | FOLD | 240K ; GERHART | As Kd Qs Tc | CALL 120K | 3M ; JOHNSON | Ad Kc 5d 4c | RAISE TO 120K | 1.6M || POT: 330,000
+[0:07:52] BLUMENTHAL | Qc Ts 6c 2c ; GERHART | As Kd Qs Tc | CALL 120K | 3M ; JOHNSON | Ad Kc 5d 4c | RAISE TO 120K | 1.6M || POT: 330,000
+[0:07:54] BLUMENTHAL | Qc Ts 6c 2c | | 2.3M ; GERHART | As Kd Qs Tc | CALL 120K | 3M ; JOHNSON | Ad Kc 5d 4c | RAISE TO 120K | 1.6M || POT: 330,000
+[0:07:58] BLUMENTHAL | Qc Ts 6c 2c |  | 2.3M ; GERHART | As Kd Qs Tc |  CALL 120K | 3M ; JOHNSON | Ad Kc 5d 4c | RAISE TO 120K | 1.6M || POT: 330,000
+[0:08:00] BLUMENTHAL | Qc Tс 6c 2c | | 2.3M ; GERHART | As Kd Qs Tc | CALL 120K | 3M ; JOHNSON | Ad Kc 5d 4c | RAISE TO 120K | 1.6M ; Note: The Blumenthal box shows Qc Ts 6c 2c, so the first line should read: BLUMENTHAL | Qc Ts 6c 2c | | 2.3M || POT: 330,000
+[0:08:02] BLUMENTHAL | Qc Tc? — no, reading exactly: Qc Ts 6c 2c | | 2.3M ; GERHART | As Kd Qs Tc | CALL 120K | 3M ; JOHNSON | Ad Kc 5d 4c | RAISE TO 120K | 1.6M || POT: 330,000
+[0:08:04] BLUMENTHAL | Qc Ts 6c 2c | | 2.3M ; GERHART | As Kd Qs Tc | CALL 120K | 3M ; JOHNSON | Ad Kc 5d 4c | RAISE TO 120K | 1.6M || POT: 330,000
+[0:08:10] -
+[0:08:20] BLUMENTHAL | Qc Ts 6c 2c || 2.3M ; JOHNSON | Ad Kc 5d 4c || 1.6M ; GERHART | As Kd Qs Tc || 3M || POT: 390,000
+[0:08:22] BLUMENTHAL | Qc Tс 6c 2c || 2.3M ; JOHNSON | Ad Kc 5d 4c || 1.6M ; GERHART | As Kd Qs Tc || 3M || POT: 390,000
+[0:08:24] BLUMENTHAL | Qc Ts 6c 2c || 2.3M ; JOHNSON | Ad Kc 5d 4c || 1.6M ; GERHART | As Kd Qs Tc || 3M || BOARD: 3c 6d 3d ; POT: 390,000
+[0:08:30] BLUMENTHAL | Qc Ts 6c 2c | | 2.3M ; JOHNSON | Ad Kc 5d 4c | | 1.6M ; GERHART | As Kd Qs Tc | | 3M || BOARD: 3c 6d 3d ; POT: 390,000
+[0:08:32] BLUMENTHAL | Qc Ts 6c 2c | CHECK | 2.3M ; JOHNSON | Ad Kc 5d 4c | | 1.6M ; GERHART | As Kd Qs Tc | | 3M || BOARD: 3c 6d 3d ; POT: 390,000
+[0:08:40] BLUMENTHAL | Qc Ts 6c 2c | CHECK | 2.3M ; JOHNSON | Ad Kc 5d 4c | BET 60,000 | 1.6M ; GERHART | As Kd Qs Tc | | 3M || BOARD: 3c 6d 3d ; POT: 450,000
+[0:08:44] BLUMENTHAL | Qc Ts 6c 2c | CHECK | 2.3M ; JOHNSON | Ad Kc 5d 4c | BET 60,000 | 1.6M || BOARD: 3c 6d 3d ; POT: 450,000
+[0:08:50] BLUMENTHAL | Qc Ts 6c 2c | | 2.3M ; JOHNSON | Ad Kc 5d 4c | | 1.6M || BOARD: 3c 6d 3d ; POT: 450,000
+[0:08:52] -
+[0:10:04] JOHNSON | Kd Jc Tc 5d || POT: 90,000
+[0:10:06] TABLE: HEADER: BLINDS 30,000/60,000 ; SHACK-HARRIS 240,000 D ; BLUMENTHAL 2,250,000 SB ; YOCKEY 1,445,000 BB ; JOHNSON 2,020,000 ; GERHART 2,990,000 ||  WSOP EVENT #40 - $10K H.O.R.S.E.  OMAHA HI/LO 8 OR BETTER
+[0:10:06] JOHNSON | Kd Jc Tc 5d | | 2M || POT: 90,000
+[0:10:12] GERHART | Ah 5h 4c 3s || POT: 90,000
+[0:10:14] GERHART | Ah 5h 4c 3s |  | 3M || POT: 90,000
+[0:10:16] GERHART | Ah 5h 4c 3s | | 3M || POT: 90,000
+[0:10:20] GERHART | Ah 5h 4c 3s |  | 3M || POT: 90,000
+[0:10:22] GERHART | Ac 5h 4c 3s | | 3M || POT: 90,000
+[0:10:24] SHACK-HARRIS | Ad Ac Ks Kc ; GERHART | Ah 5h 4c 3s | RAISE TO 120K | 2.9M || POT: 210,000
+[0:10:26] SHACK-HARRIS | Ad Ac Ks Kc | | 240K ; GERHART | Ah 5h 4c 3s | RAISE TO 120K | 2.9M || POT: 210,000
+[0:10:28] SHACK-HARRIS | Ad Ac Ks Kc | | 240K ; GERHART | Ah 5h 4c 3s | RAISE TO 120K | 2.9M || 
+[0:10:30] BLUMENTHAL | As Js 6h 2h ; SHACK-HARRIS | Ad Ac Ks Kc | RE-RAISE TO 180K | 60K ; GERHART | Ah 5h 4c 3s | RAISE TO 120K | 2.9M || POT: 390,000
+[0:10:32] BLUMENTHAL | As Js 6h 2h | | 2.2M ; SHACK-HARRIS | Ad Ac Ks Kc | RE-RAISE TO 180K | 60K ; GERHART | Ah 5h 4c 3s | RAISE TO 120K | 2.9M || POT: 390,000
+[0:10:48] YOCKEY | Qd Jh 8c 3d | — ; BLUMENTHAL | As Js 6h 2h | CALL 150K | 2.1M ; SHACK-HARRIS | Ad Ac Ks Kc | RE-RAISE TO 180K | 60K ; GERHART | Ah 5h 4c 3s | RAISE TO 120K | 2.9M || POT: 540,000
+[0:10:50] BLUMENTHAL | As Js 6h 2h | CALL 150K | 2.1M ; SHACK-HARRIS | Ad Ac Ks Kc | RE-RAISE TO 180K | 60K ; GERHART | Ah 5h 4c 3s | RAISE TO 120K | 2.9M || POT: 540,000
+[0:10:52] Blumenthal | As Js 6h 2h | CALL 150K | 2.1M ; Shack-Harris | Ad Ac Ks Kc | RE-RAISE TO 180K | 60K ; Gerhart | Ah 5h 4c 3s | RAISE TO 120K | 2.9M || POT: 540,000
+[0:10:54] BLUMENTHAL | As Js 6h 2h | CALL 150K | 2.1M ; SHACK-HARRIS | Ah 5h 4c 3s | RE-RAISE TO 180K | 2.8M || POT: 600,000
+[0:10:56] BLUMENTHAL | As Js 6h 2h | | 2.1M ; GERHART | Ah 5h 4c 3s | | 2.8M ; SHACK-HARRIS | Ad Ac Ks Kc | | 60K || POT: 600,000
+[0:11:02] -
+[0:11:06] BLUMENTHAL | As Js 6h 2h | | 2.1M ; GERHART | Ah 5h 4c 3s | | 2.8M ; SHACK-HARRIS | Ad Ac Ks Kc | | 60K || POT: 600,000
+[0:11:08] BLUMENTHAL | As Js 6h 2h | | 2.1M ; GERHART | Ah 5h 4c 3s | | 2.8M ; SHACK-HARRIS | Ad Ac Ks Kc | | 60K || BOARD: 4d 7h Qs ; POT: 600,000
+[0:11:14] BLUMENTHAL | As Js 6h 2h | CHECK | 2.1M ; GERHART | Ah 5h 4c 3s | | 2.8M ; SHACK-HARRIS | Ad Ac Ks Kc | | 60K || BOARD: 4d 7h Qs ; POT: 600,000
+[0:11:20] BLUMENTHAL | As Js 6h 2h | CHECK | 2.1M ; GERHART | Ah 5h 4c 3s | BET 60,000 | 2.8M ; SHACK-HARRIS | Ad Ac Ks Kc | | 60K || BOARD: 4d 7h Qs ; POT: 660,000
+[0:11:22] BLUMENTHAL | As Js 6h 2h | CHECK | 2.1M ; GERHART | Ah 5h 4c 3s | BET 60,000 | 2.8M ; SHACK-HARRIS | Ad Ac Ks Kc | CALL ALL-IN 60,000 || BOARD: 4d 7h Qs ; POT: 720,000
+[0:11:40] BLUMENTHAL | As Js 6h 2h | CALL 60,000 | 2M ; GERHART | Ah 5h 4c 3s | BET 60,000 | 2.8M ; SHACK-HARRIS | Ad Ac Ks Kc | CALL ALL-IN 60,000 || BOARD: 4d 7h Qs ; POT: 780,000
+[0:11:42] BLUMENTHAL | As Js 6h 2h || 2M ; GERHART | Ah 5h 4c 3s || 2.8M ; SHACK-HARRIS | Ad Ac Ks Kc | ALL-IN || BOARD: 4d 7h Qs ; POT: 780,000
+[0:11:44] -
+[0:11:46] BLUMENTHAL | As Js 6h 2h | | 2M ; GERHART | Ah 5h 4c 3s | | 2.8M ; SHACK-HARRIS | Ad Ac Ks Kc | ALL-IN || BOARD: 4d 7h Qs 8d ; POT: 780,000
+[0:11:56] -
+[0:12:00] BLUMENTHAL | As Js 6h 2h | | 2M ; GERHART | Ah 5h 4c 3s | | 2.8M ; SHACK-HARRIS | Ad Ac Ks Kc | ALL-IN || BOARD: 4d 7h Qs 8d Td ; POT: 780,000
+[0:12:12] BLUMENTHAL | As Js 6h 2h | CHECK | 2M ; GERHART | Ah 5h 4c 3s | | 2.8M ; SHACK-HARRIS | Ad Ac Ks Kc | ALL-IN || BOARD: 4d 7h Qs 8d Td ; POT: 780,000
+[0:12:14] BLUMENTHAL | As Js 6h 2h | CHECK | 2M ; GERHART | Ah 5h 4c 3s | CHECK | 2.8M ; SHACK-HARRIS | Ad Ac Ks Kc | ALL-IN || BOARD: 4d 7h Qs 8d Td ; POT: 780,000
+[0:12:16] BLUMENTHAL | As Js 6h 2h | WINS LOW +150K | 2.4M ; GERHART | Ah 5h 4c 3s | | 2.8M ; SHACK-HARRIS | Ad Ac Ks Kc | WINS HIGH +150K | 390K || BOARD: 4d 7h Qs 8d Td ; POT: 780,000
+[0:12:30] -
+[0:12:34] Brandon Shack-H... | ?? || 
+[0:12:36] BRANDON SHACK-HARLAN | ?? ?? || 
+[0:12:38] -
+[0:13:18] TABLE: HEADER: BLINDS 30,000/60,000 ; SHACK-HARRIS 420,000 SB ; BLUMENTHAL 2,400,000 BB ; YOCKEY 1,715,000 ; JOHNSON 1,930,000 ; GERHART 2,480,000 D ||  Cuervo
+[0:13:24] TABLE: HEADER: LIMITS 60K / 120K ; SHACK-HARRIS 420,000 ; BLUMENTHAL 2,400,000 ; YOCKEY 1,715,000 ; JOHNSON 1,930,000 ; GERHART 2,480,000 || 
+[0:13:42] Blumenthal | Kc 8d / 8c ?? ?? ?? ; Blumenthal | TOP ROW: Kc ?? ?? ?? / BOTTOM ROW: 8d 8c ?? ?? | BRINGS IN 20,000 || POT: 95,000
+[0:13:44] YOCKEY | Ad 4d 3s ?? ?? | COMPLETES 60,000 ; BLUMENTHAL | Kc 8d 8c ?? ?? | BRINGS IN 20,000 | 2.4M || POT: 155,000
+[0:13:46] YOCKEY | 3s / Ad 4d | COMPLETES 60,000 | 1.6M ; BLUMENTHAL | Kc / 8d 8c | BRINGS IN 20,000 | 2.4M || POT: 155,000
+[0:13:56] YOCKEY | 3s ?? ?? ?? / Ad 4d ?? ?? ?? | ?? | 1.8M +80,000 ; BLUMENTHAL | Kc ?? ?? ?? / 8d 8c ?? ?? | FOLD | 2.4M || POT: 155,000
+[0:13:58] YOCKEY | 3s / Ac 4d | ✓ | 1.8M ; BLUMENTHAL | Kc 8d 8c | | 2.4M || POT: 155,000
+[0:14:00] YOCKEY | 3s / Ad 4d | | 1.8M ; BLUMENTHAL | Kc / 8d 8c | | 2.4M || POT: 155,000
+[0:14:02] -
+[0:14:12] TABLE: HEADER: LIMITS 60K / 120K ; SHACK-HARRIS 335,000 ; BLUMENTHAL 2,335,000 ; YOCKEY 1,705,000 ; JOHNSON 1,980,000 ; GERHART 2,590,000 || 
+[0:14:26] JOHNSON | Kd Kc 8d | BRINGS IN 20,000 || POT: 95,000
+[0:14:28] JOHNSON | Kd Kc / 8d ?? ?? | BRINGS IN 20,000 | 1.9M || POT: 95,000
+[0:14:30] JOHNSON | Kd Kc 8d | BRINGS IN 20,000 | 1.9M || POT: 95,000
+[0:14:32] GERHART | 7s ?? ?? / 9s 4d ?? ?? | COMPLETES 60,000 ; JOHNSON | Kd ?? ?? ?? / Kc 8d ?? ?? | BRINGS IN 20,000 | 1.9M || POT: 155,000
+[0:14:34] GERHART | 7s 9s 4d | COMPLETES 60,000 | 2.5M ; JOHNSON | Kd Kc 8d | BRINGS IN 20,000 | 1.9M || POT: 155,000
+[0:14:38] GERHART | 7s 4d / 9s ?? ?? ?? ?? | COMPLETES 60,000 | 2.5M ; JOHNSON | Kd ?? ?? ?? / Kc 8d ?? ?? | BRINGS IN 20,000 | 1.9M || POT: 155,000
+[0:14:40] SHACK-HARRIS | 7c ?? ?? | RAISE TO 120K ; GERHART | 7s 9h 4d ?? ?? | COMPLETES 60,000 | 2.5M ; JOHNSON | Kd Kc 8d ?? ?? | BRINGS IN 20,000 | 1.9M || POT: 275,000
+[0:14:42] SHACK-HARRIS | 7c / As 9h | RAISE TO 120K | 200K ; GERHART | 7s / 9s 4d | COMPLETES 60,000 | 2.5M ; JOHNSON | Kd / Kc 8d | BRINGS IN 20,000 | 1.9M || POT: 275,000
+[0:14:44] SHACK-HARRIS | 7c As 9h | RAISE TO 120K | 200K ; GERHART | 7s 9s 4d | COMPLETES 60,000 | 2.5M ; JOHNSON | Kd Kc 8d | BRINGS IN 20,000 | 1.9M || POT: 275,000
+[0:14:46] SHACK-HARRIS | As 9h | RAISE TO 120K | 200K ; GERHART | 7s 9s 4d | COMPLETES 60,000 | 2.5M ; JOHNSON | Kd Kc 8d | BRINGS IN 20,000 | 1.9M || POT: 275,000
+[0:14:48] SHACK-HARRIS | 7c ?? / As 9h | RAISE TO 120K | 200K ; GERHART | 7s ?? / 9s 4d | COMPLETES 60,000 | 2.5M ; JOHNSON | Kd ?? / Kc 8d | BRINGS IN 20,000 | 1.9M || POT: 275,000
+[0:14:50] SHACK-HARRIS | As 9h | RAISE TO 120K | 200K ; GERHART | 7s 9s 4d | COMPLETES 60,000 | 2.5M ; JOHNSON | Kd Kc 8d | FOLD | 1.9M || POT: 275,000
+[0:14:52] SHACK-HARRIS | As 9h 7c | RAISE TO 120K | 200K ; GERHART | 9s 4d 7s | CALL 60,000 | 2.5M || POT: 335,000
+[0:14:54] SHACK-HARRIS | Ac 7s 9h ?? | | 200K ; GERHART | 9s 7s 4d ?? | | 2.5M ; SHACK-HARRIS | As 9h 7c ?? | | 200K ; GERHART | 9s 4d 7s ?? | | 2.5M || POT: 335,000
+[0:14:56] SHACK-HARRIS | Ac 7c 9h ?? ?? | | 200K ; GERHART | 7s 9s 4d ?? ?? | | 2.5M || POT: 335,000
+[0:14:58] SHACK-HARRIS | 7c Jd / As 9h | | 200K ; GERHART | 7s ?? ?? ?? / 9s 4d | | 2.5M || POT: 335,000
+[0:15:00] SHACK-HARRIS | 7c Jd / As 9h || 200K ; GERHART | 7s Qh / 9s 4d || 2.5M || POT: 335,000
+[0:15:02] SHACK-HARRIS | As 9h / 7c Jd | | 200K ; GERHART | 7s Qh / 9s 4d | | 2.5M || POT: 335,000
+[0:15:04] SHACK-HARRIS | 7c Jd / Ah 9h | BET 60,000 | 140K ; GERHART | 7s Qh / 9s 4d | | 2.5M || POT: 395,000
+[0:15:06] SHACK-HARRIS | As 9h / 7c Jd ?? ?? | BET 60,000 | 140K ; GERHART | 9s 4d / 7s Qh ?? ?? | | 2.5M || POT: 395,000
+[0:15:08] SHACK-HARRIS | 7c Jd / As 9h | BET 60,000 | 140K ; GERHART | 7s Qh / 9s 4d | CALL 60,000 | 2.4M || POT: 455,000
+[0:15:10] SHACK-HARRIS | 7c Jd / As 9h || 140K ; GERHART | 7s Qh / 9s 4d || 2.4M || POT: 455,000
+[0:15:12] SHACK-HARRIS | 7c Jd / As 9h | | 140K ; GERHART | 7s Qh / 9s 4d | | 2.4M || POT: 455,000
+[0:15:14] SHACK-HARRIS | Ac 9h 7c Jd | | 140K ; GERHART | 9s 4d 7s Qh | | 2.4M || POT: 455,000
+[0:15:16] SHACK-HARRIS | Ac 9h | | 140K ; GERHART | 9s 4d | | 2.4M || POT: 455,000
+[0:15:18] SHACK-HARRIS | 7c Jd Ad / As 9h | | 140K ; GERHART | 7s Qh Th / 9s 4d | | 2.4M || POT: 455,000
+[0:15:22] SHACK-HARRIS | As 9h | | 140K ; GERHART | 9s 4d | | 2.4M || POT: 455,000
+[0:15:24] SHACK-HARRIS | 7c Jd Ad ?? / As 9h ?? ?? | BET 120K | 20K ; GERHART | 7s Qh Th ?? / 9s 4d ?? ?? | | 2.4M || POT: 575,000
+[0:15:26] SHACK-HARRIS | Ac 9h ?? | BET 120K | 20K ; GERHART | 7s Qh Th / 9s 4d ?? | | 2.4M || POT: 575,000
+[0:15:28] SHACK-HARRIS | As 9h | BET 120K | 20K ; GERHART | 7s Qh Th 9s 4d | | 2.4M || POT: 575,000
+[0:15:30] SHACK-HARRIS | Ac 7c | Js Ad | Ah 9s | BET 120K | 20K ; GERHART | 7s 9c | Qh 4d | Th | 2.4M || POT: 575,000
+[0:15:32] SHACK-HARRIS | As 9h / 7c Jd Ad | BET 120K | 20K ; GERHART | 9s 4d | 7s Qh Th | 2.4M || POT: 575,000
+[0:15:34] SHACK-HARRIS | Ac 7c? ... ; SHACK-HARRIS | TOP ROW: 7c Jd Ad / BOTTOM ROW: As 9h | BET 120K | 20K ; GERHART | TOP ROW: 7s Qh Th / BOTTOM ROW: 9s 4d | | 2.4M || POT: 575,000
+[0:15:36] SHACK-HARRIS | 7c Jd Ad / As 9h ?? | BET 120K | 20K ; GERHART | 7s Qh Th / 9s 4d ?? | | 2.4M || POT: 575,000
+[0:15:38] SHACK-HARRIS | Ac 9h ?? ?? | BET 120K | 20K ; GERHART | 7s Qh Th ?? | RAISE TO 140K | 2.3M ; SHACK-HARRIS | As 9h | BET 120K | 20K ; GERHART | 9s 4d | RAISE TO 140K | 2.3M || POT: 715,000
+[0:15:40] SHACK-HARRIS | As 9h / 7c Js Ad | CALL ALL-IN 20,000 ; GERHART | 9s 4d / 7s Qh Th | RAISE TO 140K | 2.3M || POT: 735,000
+[0:15:42] SHACK-HARRIS | As 9h / 7c Jd Ad | ALL-IN ; GERHART | 9s 4d / 7s Qh Th | | 2.3M || POT: 735,000
+[0:15:44] -
+[0:15:46] SHACK-HARRIS | Ac 7c Jd Ad 9h / As 9h | ALL-IN ; GERHART | 7s Qh Th / 9s 4d | | 2.3M || POT: 735,000
+[0:15:48] SHACK-HARRIS | 7c Jd Ad / As 9h | ALL-IN ; GERHART | 7s Qh Th / 9s 4d | | 2.3M || POT: 735,000
+[0:15:50] SHACK-HARRIS | TOP ROW: 7c Jd Ad ?? / BOTTOM ROW: As 9h ?? | ALL-IN ; GERHART | TOP ROW: 7s Qh Th ?? / BOTTOM ROW: 9s 4d ?? | | 2.3M || POT: 735,000
+[0:15:52] SHACK-HARRIS | TOP ROW: 7c Jd Ad / BOTTOM ROW: As 9h | ALL-IN ; GERHART | TOP ROW: 7s Qh Th / BOTTOM ROW: 9s 4d | | 2.3M || POT: 735,000
+[0:15:54] SHACK-HARRIS | Ac Jd 7c / As 9h | ALL-IN ; GERHART | 7s Qh Th / 9s 4d | | 2.3M || POT: 735,000
+[0:15:56] -
+[0:16:00] SHACK-HARRIS | Ac 9h Jd Td / 7c Js Ad Td | ALL-IN ; GERHART | 9s 4d / 7s Qh Th | | 2.3M || POT: 735,000
+[0:16:02] SHACK-HARRIS | Ac 7c 9h Jd Ad Td | ALL-IN ; GERHART | 7s Qh Th Ts 9s 4d | | 2.3M || POT: 735,000
+[0:16:04] SHACK-HARRIS | As 9h ?? 7c Jd Ad Td | ALL-IN ; GERHART | 9s 4d ?? 7s Qh Th Ts | | 2.3M || POT: 735,000
+[0:16:06] SHACK-HARRIS | As 9h / 7c Jd Ad Td | ALL-IN ; GERHART | 9s 4d / 7s Qh Th Ts | | 2.3M || POT: 735,000
+[0:16:08] SHACK-HARRIS | 7c Jd Ad Td / As 9h ?? | ALL-IN | - ; GERHART | 7s Qh Th Ts / 9s 4d ?? | | 2.3M || POT: 735,000
+[0:16:16] SHACK-HARRIS | As 9h | ALL-IN | - ; GERHART | 9s 4d | - | 2.3M || POT: 735,000
+[0:16:18] -
+[0:16:22] SHACK-HARRIS | TOP ROW: 7c Jd Ad Td / BOTTOM ROW: As 9h 9d | ALL-IN ; GERHART | TOP ROW: 7s Qh Th Ts / BOTTOM ROW: 9s 4d 8s | | 2.3M || POT: 735,000
+[0:16:24] SHACK-HARRIS | TOP ROW: 7c Jd Ad Ts / BOTTOM ROW: As 9h 9d | ALL-IN ; GERHART | TOP ROW: 7s Qh Th Ts / BOTTOM ROW: 9s 4d 8s | | 2.3M || POT: 735,000
+[0:16:26] SHACK-HARRIS | 7c Jd Ad Td / As 9h 9d | ALL-IN ; GERHART | 7s ?? ?? Ts / 9s 4d 8s | +400K | 3M || POT: 735,000
+[0:16:28] SHACK-HARRIS | 7c Jd Ad Th / As 9h 9d | ALL-IN ; GERHART | 7s Qh Th Ts / 9s 4d 8s | ✓ |  3M +400K || POT: 735,000
+[0:16:30] SHACK-HARRIS | 7c Jd As Td / As 9h 9d ?? | ALL-IN ; GERHART | 7s Qh Th Ts / 9s 4d 8s ?? | ✓ | 3M +400K || POT: 735,000
+[0:16:32] SHACK-HARRIS | 7c Jd Ad Td / As Ah... ; SHACK-HARRIS | 7c Jd Ad Td / As 9h 9d | ALL-IN ; GERHART | 7s Qh Th Ts / 9s 4d 8s | ✓ | 3M +400K || POT: 735,000
+[0:16:34] SHACK-HARRIS | 7c Jd Ad Td / As 9h 9d ?? | ALL-IN ; GERHART | 7s Qh Th Ts / 9s 4d 8s | ✓ | 3M +400K || POT: 735,000
+[0:16:36] SHACK-HARRIS | 7c Jd Ad Td / As 9h 9d | ALL-IN ; GERHART | 7s Th Th Ts... ; GERHART | 7s Th Th Ts / 9s 4d 8s | | +400K || POT: 735,000
+[0:16:38] SHACK-HARRIS | 7c Jd Ad Th / As 9h 9d | ALL-IN | - ; GERHART | 7s Qh Th / 9s 4d 8s | | 3M +400K || POT: 735,000
+[0:16:40] -
+[0:17:58] BLUMENTHAL |  | BRINGS IN 20,000 || POT: 100,000
+[0:18:00] TABLE: HEADER: LIMITS 80K/160K | ANTE 20K ; BLUMENTHAL 2,270,000 ; YOCKEY 1,900,000 ; JOHNSON 1,755,000 ; GERHART 3,020,000 ||  WSOP EVENT #40 - $10K H.O.R.S.E. / SEVEN CARD STUD
+[0:18:00] BLUMENTHAL | 3c ?? | BRINGS IN 20,000 ; BLUMENTHAL | 3c ?? / Qs Jh | BRINGS IN 20,000 || POT: 100,000
+[0:18:02] BLUMENTHAL | Qs Jh | BRINGS IN 20,000 | 2.2M || POT: 100,000
+[0:18:06] BLUMENTHAL | 3c ?? ?? ?? / Qs Jh ?? ?? | BRINGS IN 20,000 | 2.2M || POT: 100,000
+[0:18:08] YOCKEY | Ad Qd / 3h ?? | COMPLETES 80,000 ; BLUMENTHAL | 3c Js / Jh ?? | BRINGS IN 20,000 | 2.2M || POT: 180,000
+[0:18:10] YOCKEY | Ac? 3h | COMPLETES 80,000 | 1.8M ; BLUMENTHAL | 3c Qs Jh | BRINGS IN 20,000 | 2.2M || POT: 180,000
+[0:18:12] YOCKEY | Ad 3h ?? ?? | COMPLETES 80,000 | 1.8M ; BLUMENTHAL | Jd Qs | BRINGS IN 20,000 | 2.2M ; YOCKEY | Ad 3h | COMPLETES 80,000 | 1.8M ; BLUMENTHAL | Qs Jh | BRINGS IN 20,000 | 2.2M || POT: 180,000
+[0:18:14] YOCKEY | Ad 3h | COMPLETES 80,000 | 1.8M ; BLUMENTHAL | 3c Qs Jh | BRINGS IN 20,000 | 2.2M || POT: 180,000
+[0:18:16] YOCKEY | As 3h ?? ?? ?? | COMPLETES 80,000 | 1.8M ; BLUMENTHAL | Qs Jh ?? ?? ?? | BRINGS IN 20,000 | 2.2M || POT: 180,000
+[0:18:18] YOCKEY | Ad 3h ?? ?? ?? | COMPLETES 80,000 | 1.8M ; BLUMENTHAL | 3c ?? ?? ?? ?? | BRINGS IN 20,000 | 2.2M || POT: 180,000
+[0:18:20] YOCKEY | Ad 3h | COMPLETES 80,000 | 1.8M ; BLUMENTHAL | 3c, Qs Jh | BRINGS IN 20,000 | 2.2M || POT: 180,000
+[0:18:22] JOHNSON | ?? ?? ; YOCKEY | As 3h | COMPLETES 80,000 | 1.8M ; BLUMENTHAL | Qs Jh | BRINGS IN 20,000 | 2.2M || POT:
+[0:18:24] JOHNSON | Ad 6d 2d ?? ?? | RAISE TO 160K ; YOCKEY | Qd As 3h ?? ?? | COMPLETES 80,000 | 1.8M ; BLUMENTHAL | 3c Qs Jh ?? ?? | BRINGS IN 20,000 | 2.2M || POT: 340,000
+[0:18:26] JOHNSON | Ad 6d 2d | RAISE TO 160K | 1.6M ; YOCKEY | Qd Ad 3h | COMPLETES 80,000 | 1.8M ; BLUMENTHAL | 3c Qs Jh | BRINGS IN 20,000 | 2.2M || POT: 340,000
+[0:18:28] JOHNSON | Ad 6d 2d | RAISE TO 160K | 1.6M ; YOCKEY | Qs Ad 3h | COMPLETES 80,000 | 1.8M ; BLUMENTHAL | 3c Qs Jh | | 2.2M || POT: 340,000
+[0:18:30] JOHNSON | 6d 2d | RAISE TO 160K | 1.6M ; YOCKEY | Qd ?? | COMPLETES 80,000 | 1.8M || POT: 340,000
+[0:18:32] JOHNSON | Ad 6d 2d | RAISE TO 160K | 1.6M ; YOCKEY | Qd As 3h | COMPLETES 80,000 | 1.8M || POT: 340,000
+[0:18:34] JOHNSON | 6d 2d... ; JOHNSON | 6d 2d | RAISE TO 160K | 1.6M ; YOCKEY | As 3h | COMPLETES 80,000 | 1.8M || POT: 340,000
+[0:18:36] JOHNSON | 6d 2d / Ad ?? ?? ?? | +160K | 1.9M ; YOCKEY | Qd ?? ?? ?? / As 3h ?? | FOLD | 1.8M || POT: 340,000
+[0:18:38] JOHNSON | TOP ROW: Ad ?? ?? ?? / BOTTOM ROW: 6d 2d ?? ?? | | 1.9M ; YOCKEY | TOP ROW: Qd ?? ?? ?? / BOTTOM ROW: As 3h ?? ?? | | 1.8M || POT: 340,000
+[0:18:40] -
+[0:18:42] TABLE: HEADER: LIMITS 80K/160K | ANTE 20K ; BLUMENTHAL 2,230,000 ; YOCKEY 1,800,000 ; JOHNSON 1,915,000 ; GERHART 3,000,000 ||  GGPoker
+[0:19:14] BLUMENTHAL | TOP ROW: 3c ?? ?? ?? / BOTTOM ROW: Qh 6h ?? | BRINGS IN 20,000 || POT: 100,000
+[0:19:16] BLUMENTHAL | 3c ?? / Qh 6h | BRINGS IN 20,000 | 2.2M || POT: 100,000
+[0:19:18] YOCKEY | Ah Ad Kd ?? ?? | COMPLETES 80,000 ; BLUMENTHAL | 3c Qh 6h ?? ?? | BRINGS IN 20,000 | 2.2M || POT: 180,000
+[0:19:20] YOCKEY | Ah Kd / Ad ?? ... ; YOCKEY | TOP ROW: Ah ?? ?? ?? / BOTTOM ROW: Ad Kd ?? ?? | COMPLETES 80,000 | 1.7M ; BLUMENTHAL | TOP ROW: 3c ?? ?? ?? / BOTTOM ROW: Qh 6h ?? | BRINGS IN 20,000 | 2.2M || POT: 180,000
+[0:19:22] YOCKEY | Ah Kd / Ad?? | COMPLETES 80,000 | 1.7M ; BLUMENTHAL | 3c 6h / Qh?? | BRINGS IN 20,000 | 2.2M || POT: 180,000
+[0:19:24] YOCKEY | Ah Kd / ?? | COMPLETES 80,000 | 1.7M ; BLUMENTHAL | 3c / Qh 6h | BRINGS IN 20,000 | 2.2M || POT: 180,000
+[0:19:26] YOCKEY | Ad Kd / Ah ?? | COMPLETES 80,000 | 1.7M ; BLUMENTHAL | Qh 6h / 3c ?? | BRINGS IN 20,000 | 2.2M || POT: 180,000
+[0:19:28] YOCKEY | Ah Ad Kd ?? ?? | COMPLETES 80,000 | 1.7M ; BLUMENTHAL | 3c Qh 6h ?? ?? | BRINGS IN 20,000 | 2.2M || POT: 180,000
+[0:19:30] YOCKEY | Ah Ad Kd | COMPLETES 80,000 | 1.7M ; BLUMENTHAL | 3c Qh 6h | BRINGS IN 20,000 | 2.2M || POT: 180,000
+[0:19:32] GERHART | 8c 7h 7c | RAISE TO 160K ; YOCKEY | Ah Ad Kd | COMPLETES 80,000 | 1.7M ; BLUMENTHAL | 3c Qh 6h | BRINGS IN 20,000 | 2.2M || POT: 340,000
+[0:19:34] GERHART | 8c 7h / 7c ?? | RAISE TO 160K | 2.8M ; YOCKEY | Ah / Ad Kd | COMPLETES 80,000 | 1.7M || POT: 340,000
+[0:19:36] GERHART | 7h 7c / 8c 7h | RAISE TO 160K | 2.8M ; YOCKEY | Ah Kd Ad | COMPLETES 80,000 | 1.7M || POT: 340,000
+[0:19:38] GERHART | 8c 7h 7c ?? ?? | RAISE TO 160K | 2.8M ; YOCKEY | Ah Ad Kd ?? ?? | COMPLETES 80,000 | 1.7M || POT: 340,000
+[0:19:42] GERHART | TOP ROW: 8c ?? ?? ??; BOTTOM ROW: 7h 7c ?? ?? | RAISE TO 160K | 2.8M ; YOCKEY | TOP ROW: Ah ?? ?? ??; BOTTOM ROW: Ad Kd ?? ?? | COMPLETES 80,000 | 1.7M || POT: 340,000
+[0:19:44] GERHART | 7h 7c / 8c 7h ?? ?? ?? | RAISE TO 160K | 2.8M ; YOCKEY | Ad Kd / Ah Ad Kd ?? ?? | COMPLETES 80,000 | 1.7M || POT: 340,000
+[0:19:46] GERHART | 7h 7c / 8c ?? | RAISE TO 160K | 2.8M ; YOCKEY | Ah Kd Ad ?? | COMPLETES 80,000 | 1.7M || POT: 340,000
+[0:19:48] GERHART | 8c 7h 7c ?? ?? | RAISE TO 160K | 2.8M ; YOCKEY | Ah Ad Kd ?? ?? | COMPLETES 80,000 | 1.7M || POT: 340,000
+[0:19:50] GERHART | 8c 7h 7c ?? ?? / ?? ?? ?? ?? ?? | RAISE TO 160K | 2.8M ; YOCKEY | Ah Kd ?? ?? ?? / ?? ?? ?? ?? ?? | COMPLETES 80,000 | 1.7M || POT: 340,000
+[0:19:52] GERHART | 7h 7c | RAISE TO 160K | 2.8M ; YOCKEY | Ah Ad Kd | CALL 80,000 | 1.6M || POT: 420,000
+[0:19:54] GERHART | 8c 7h / 7c ?? || 2.8M ; YOCKEY | Ah / Ad Kd || 1.6M || POT: 420,000
+[0:19:56] -
+[0:20:00] GERHART | TOP ROW: 8c Td ?? ?? / BOTTOM ROW: 7h 7c ?? | | 2.8M ; YOCKEY | TOP ROW: Ah 9d ?? ?? / BOTTOM ROW: Ac Kd ?? | | 1.6M || POT: 420,000
+[0:20:02] GERHART | 8c 7h / Td 7c | | 2.8M ; YOCKEY | Ad Kd / Ah 9d | CHECK | 1.6M || POT: 420,000
+[0:20:04] GERHART | TOP ROW: 8c Td ?? ??  / BOTTOM ROW: 7h 7c ?? | | 2.8M ; YOCKEY | TOP ROW: Ah 9d ?? ??  / BOTTOM ROW: Ad Kd ?? | CHECK | 1.6M || POT: 420,000
+[0:20:06] GERHART | 7h 7c / 8c Td | | 2.8M ; YOCKEY | Ad Kd / Ah 9d | CHECK | 1.6M || POT: 420,000
+[0:20:08] GERHART | 8c Td / 7h 7c | | 2.8M ; YOCKEY | Ah 9d / Ad Kd | CHECK | 1.6M || POT: 420,000
+[0:20:10] GERHART | 8c Td / 7h 7c | BET 80,000 | 2.7M ; YOCKEY | Ah 9d / Ad Kd | CHECK | 1.6M || POT: 500,000
+[0:20:12] GERHART | TOP ROW: 8c Td ?? ?? / BOTTOM ROW: 7h 7c ?? | BET 80,000 | 2.7M ; YOCKEY | TOP ROW: Ah 9d ?? ?? / BOTTOM ROW: Ad Kd ?? | CHECK | 1.6M || POT: 500,000
+[0:20:14] GERHART | TOP ROW: 8c Td ?? ?? / BOTTOM ROW: 7h 7c ?? | BET 80,000 | 2.7M ; YOCKEY | TOP ROW: Ah 9d ?? ?? / BOTTOM ROW: Ad Kd ?? | CALL 80,000 | 1.5M || POT: 580,000
+[0:20:16] GERHART | 8c Td 7h 7c || 2.7M ; YOCKEY | Ah 9d Ad Kd || 1.5M || POT: 580,000
+[0:20:18] GERHART | 7h 7c / 8c Td | | 2.7M ; YOCKEY | Ah 9d Qd / Ad Kd | | 1.5M || POT: 580,000
+[0:20:22] GERHART | 7h 7c | TOP ROW: 8c Td 4d ?? / BOTTOM ROW: 7h 7c ?? || 2.7M ; YOCKEY | Ah Kd | TOP ROW: Ah 9d Qd ?? / BOTTOM ROW: Ad Kd ?? || 1.5M || POT: 580,000
+[0:20:24] GERHART | 7h 7c / 8c Th 4d | | 2.7M ; YOCKEY | Ad Kd / Ah 9d Qd | | 1.5M || POT: 580,000
+[0:20:26] GERHART | 7h 7c / 8c Th 4d / ?? || 2.7M ; YOCKEY | Ah Kd / 9d Qd Ad ... || 1.5M ; GERHART | 7h 7c / 8c Td 4d || 2.7M ; YOCKEY | Ah 9d Qd / Ad Kd || 1.5M || POT: 580,000
+[0:20:28] GERHART | 7h 7c / 8c Tc 4d || 2.7M ; YOCKEY | Ah 9d Qd / Ad Kd || 1.5M || POT: 580,000
+[0:20:30] GERHART | 7h 7c / 8c Td 4d || 2.7M ; YOCKEY | Ah 9d Qd / Ad Kd || 1.5M || POT: 580,000
+[0:20:32] GERHART | 8c Td 4d / 7h 7c ?? || 2.7M ; YOCKEY | Ah 9d Qd / Ad Kd ?? || 1.5M || POT: 580,000
+[0:20:34] GERHART | 8c Td 4d / 7h 7c ?? || 2.7M ; YOCKEY | Ad 9d Qd / Ah Kd ?? || 1.5M || POT: 580,000
+[0:20:36] GERHART | TOP ROW: 8c Td 4d ?? / BOTTOM ROW: 7h 7c ?? | | 2.7M ; YOCKEY | TOP ROW: Ah 9d Qd ?? / BOTTOM ROW: Ad Kd ?? | BET 160K | 1.4M || POT: 740,000
+[0:20:38] GERHART | 8c Td 4d ?? / 7h 7c ?? | ?? | 2.7M ; YOCKEY | Ah 9d Qd ?? / Ad Kd ?? | BET 160K | 1.4M || POT: 740,000
+[0:20:40] GERHART | 8c Td 4d / 7h 7c || 2.7M ; YOCKEY | Ah 9d Qd / Ad Kd | BET 160K | 1.4M || POT: 740,000
+[0:20:42] GERHART | 8c Td 4d ?? / 7h 7c ?? ?? | | 2.7M ; YOCKEY | Ah 9d Qd ?? / Ad Kd ?? ?? | BET 160K | 1.4M || POT: 740,000
+[0:20:44] GERHART | 8c Td 4d / 7h 7c ?? || 2.7M ; YOCKEY | Ah 9d Qd / Ad Kd ?? | BET 160K | 1.4M || POT: 740,000
+[0:20:46] GERHART | 8c Td 4d / 7h 7c ?? | ?? | 2.7M ; YOCKEY | Ah 9d Qd / Ad Kd ?? | BET 160K | 1.4M || POT: 740,000
+[0:20:48] GERHART | TOP ROW: 8c Td 4d ?? / BOTTOM ROW: 7h 7c ?? | | 2.7M ; YOCKEY | TOP ROW: Ah 9d Qd ?? / BOTTOM ROW: Ad Kd ?? | BET 160K | 1.4M || POT: 740,000
+[0:20:50] GERHART | 8c Td 4d ?? / 7h 7c ?? | ?? | 2.7M ; YOCKEY | Ah 9d Qd ?? / Ad Kd ?? | BET 160K | 1.4M || POT: 740,000
+[0:20:52] GERHART | 7h 7c / 8c Td 4d || 2.7M ; YOCKEY | Ah 9d Qd / Ad Kd | 79% BET 160K | 1.4M || POT: 740,000
+[0:20:54] GERHART | 7h 7c / 8c Td 4d | CALL 160K | 2 ; YOCKEY | Ah 9d Qd / Ad Kd | BET 160K | 1.4M || POT: 900,000
+[0:20:56] GERHART | 7h 7c || 2.6M ; YOCKEY | Ah Kd || 1.4M || POT: 900,000
+[0:20:58] GERHART | 7h 7c / 8c Td 4d || 2.6M ; YOCKEY | Ah Ad Kd / 9d Qd || 1.4M || POT: 900,000
+[0:21:00] GERHART | 8c Td 4d / 7h 7c ?? ?? | | 2.6M ; YOCKEY | Ah 9d Qd 2s / Ad Kd ?? ?? | | 1.4M || POT: 900,000
+[0:21:02] -
+[0:21:04] GERHART | 8c Td 4d Jd / 7h 7c ?? || 2.6M ; YOCKEY | Ah 9d Qd 2s / Ad Kd ?? || 1.4M || POT: 900,000
+[0:21:14] GERHART | 7h 7c ?? ?? | | 2.6M ; YOCKEY | Ah Kd ?? ?? | CHECK | 1.4M ; GERHART | TOP ROW: 8c Td 4d Jd / BOTTOM ROW: 7h 7c ?? ?? | | 2.6M ; YOCKEY | TOP ROW: Ah 9d Qd 2s / BOTTOM ROW: Ad Kd ?? ?? | CHECK | 1.4M || POT: 900,000
+[0:21:16] GERHART | 8c Td 4d Jd / 7h 7c ?? | CHECK | 2.6M ; YOCKEY | Ah 9d Qd 2s / Ad Kd ?? | CHECK | 1.4M || POT: 900,000
+[0:21:18] GERHART | 7h 7c / 8c Td 4d Jd || 2.6M ; YOCKEY | Ah 9d Qd 2s / Ad Kd || 1.4M || POT: 900,000
+[0:21:20] GERHART | 8c Td 4d Jd / 7h 7c 9c | | 2.6M ; YOCKEY | Ah 9d Qd 2s / Ad Kd As | | 1.4M || POT: 900,000
+[0:21:22] GERHART | 8c Ts 4d Jd / 7h 7c 9c || 2.6M ; YOCKEY | Ah 9d Qd 2s / Ad Kd As || 1.4M || POT: 900,000
+[0:21:24] GERHART | 8c Td 4d Jd / 7h 7c 9c || 2.6M ; YOCKEY | Ah 9d Qd 2s / Ad Kd As || 1.4M || POT: 900,000
+[0:21:32] GERHART | 7h 7c || 2.6M ; YOCKEY | Ah 9d Qd 2s / Ad Kd As || 1.4M || POT: 900,000
+[0:21:34] GERHART | 8c Ts 4d Jd / 7h 7c 9c || 2.6M ; YOCKEY | Ah 9d Qd 2s / Ad Kd As || 1.4M || POT: 900,000
+[0:21:40] GERHART | TOP ROW: 8c Td 4d Jd / BOTTOM ROW: 7h 7c 9c | | 2.6M ; YOCKEY | TOP ROW: Ah 9d Qd 2s / BOTTOM ROW: Ad Kd As | | 1.4M || POT: 900,000
+[0:21:42] GERHART | TOP ROW: 8c Td 4d Jd / BOTTOM ROW: 7h 7c 9c, 100% | | 2.6M ; YOCKEY | TOP ROW: Ah 9d Qd 2s / BOTTOM ROW: Ad Kd As, 0% | | 1.4M || POT: 900,000
+[0:21:44] GERHART | 8c Td 4d Jd / 7h 7c 9c 100% | | 2.6M ; YOCKEY | Ah 9d Qd 2s / Ad Kd As 0% | | 1.4M || POT:
+[0:21:46] GERHART | 8c Td 4d Jd / 7h 7c 9c | | 2.6M ; YOCKEY | Ah 9d Qd 2s / Ad Kd As | BET 160K | 1.2M || POT: 1,060,000
+[0:21:52] GERHART | 8c Td 4d Jd / 7h 7c 9c || 2.6M ; YOCKEY | Ah 9d Qd 2s / Ad Kd As | 0% BET 160K | 1.2M || POT: 1,060,000
+[0:21:54] GERHART | 8c Td 4d Jd / 7h 7c 9c || 2.6M ; YOCKEY | Ah 9d Qd 2s / Ad Kd As | BET 160K | 1.2M || POT: 1,060,000
+[0:21:58] -
+[0:22:00] GERHART | 8c Td 4d Jd / 7h 7c 9c || 2.6M ; YOCKEY | Ah 9d Qd 2s / Ad Kd As | 0% BET 160K | 1.2M || POT: 1,060,000
+[0:22:02] GERHART | 8c Td 4d Jd / 7h 7c 9c | RAISE TO 320K | 2.3M ; YOCKEY | Ah 9d Qd 2s / Ad Kd As | BET 160K | 1.2M || POT: 1,380,000
+[0:22:04] GERHART | 8c Td 4d Jd / 7h 7c 9c | ✓ | +80 ; YOCKEY | Ah 9d Qd 2s / Ad Kd As | | 1.1M || POT: 1,540,000
+[0:22:06] GERHART | 8c Td Ac Jd / 7h 7c 9c | ✓ | 3.8M ; YOCKEY | Ah 9d Qd 2s / Ad Kd As | | 1.1M || POT: 1,540,000
+[0:22:08] GERHART | TOP ROW: 8c Td Ad Jd / BOTTOM ROW: 7h 7c 9c | ✓ | 3.8M +800K ; YOCKEY | TOP ROW: Ah 9d Qd 2s / BOTTOM ROW: Ad Kd As | | 1.1M || POT: 1,540,000
+[0:22:10] -
+[0:23:24] TABLE: HEADER: LIMITS 80K/160K | ANTE 20K ; BLUMENTHAL 2,140,000 ; YOCKEY 970,000 ; JOHNSON 1,945,000 ; GERHART 3,890,000 ||  WSOP EVENT #40 - $10K H.O.R.S.E.  STUD HI/LO 8 OR BETTER
+[0:23:24] JOHNSON | 3h Jh / Jd ?? ?? | BRINGS IN 20,000 | 1.9M || POT: 100,000
+[0:23:26] JOHNSON | TOP ROW: 3h ?? ?? ?? / BOTTOM ROW: Jh Jd ?? ?? | BRINGS IN 20,000 | 1.9M || POT: 100,000
+[0:23:30] JOHNSON | 3h Jh / Jd ?? ?? ?? | BRINGS IN 20,000 | 1.9M ; JOHNSON | TOP ROW: 3h ?? ?? ?? / BOTTOM ROW: Jh Jd ?? | BRINGS IN 20,000 | 1.9M || POT: 100,000
+[0:23:32] JOHNSON | 3h Jh / Jd ?? | BRINGS IN 20,000 | 1.9M || POT: 100,000
+[0:23:34] JOHNSON | TOP ROW: 3h ?? ?? ?? / BOTTOM ROW: Jh Jd ?? ?? | BRINGS IN 20,000 | 1.9M || POT: 100,000
+[0:23:36] JOHNSON | 3h Jh / Jd ?? ?? | BRINGS IN 20,000 | 1.9M || POT: 100,000
+[0:23:38] JOHNSON | TOP ROW: 3h ??  ??  ?? / BOTTOM ROW: Jh Jd ?? | BRINGS IN 20,000 | 1.9M || POT: 100,000
+[0:23:40] YOCKEY | 7s 7c / Ts ?? ?? | COMPLETES 80,000 ; JOHNSON | Jh Jd / 3h ?? ?? | BRINGS IN 20,000 | 1.9M || POT: 180,000
+[0:23:42] YOCKEY | Ts 7s / 7c ?? ?? | COMPLETES 80,000 | 870K ; JOHNSON | 3h ?? ?? / Jh Jd ?? | BRINGS IN 20,000 | 1.9M || POT: 180,000
+[0:23:44] YOCKEY | 7s 7c / Ts ?? ?? ?? ?? | COMPLETES 80,000 | 870K ; JOHNSON | Js Jd / 3h ?? ?? ?? ?? | BRINGS IN 20,000 | 1.9M || POT: 180,000
+[0:23:46] -
+[0:23:50] YOCKEY | Ts 7s 7c ?? ?? | COMPLETES 80,000 | 870K ; JOHNSON | 3h Jh Jd ?? ?? | RAISE TO 160K | 1.8M || POT: 320,000
+[0:23:58] YOCKEY | Ts 7s 7c | COMPLETES 80,000 | 870K ; JOHNSON | 3h Jh Jd | RAISE TO 160K | 1.8M || POT: 320,000
+[0:24:00] YOCKEY | Ts 7s / 7c ?? | COMPLETES 80,000 | 870K ; JOHNSON | 3h Jh / Jd ?? | RAISE TO 160K | 1.8M || POT: 320,000
+[0:24:02] YOCKEY | 7s Ts / 7c 7h... ; YOCKEY | Ts 7s 7c ?? ?? | CALL 80,000 | 790K ; JOHNSON | 3h Jh Jd ?? ?? | RAISE TO 160K | 1.8M || POT: 400,000
+[0:24:04] YOCKEY | Ts 7s 7c ?? ?? || 790K ; JOHNSON | 3h Jh Jd ?? ?? || 1.8M || POT: 400,000
+[0:24:06] -
+[0:24:10] YOCKEY | Ts Th / 7s 7c || 790K ; JOHNSON | 3h 9s / Jh Jd || 1.8M || POT: 400,000
+[0:24:12] YOCKEY | Ts Th ?? ?? / 7s 7c ?? | BET 80,000 | 710K ; JOHNSON | 3h 9s ?? ?? / Jh Jd ?? | | 1.8M || POT: 480,000
+[0:24:14] YOCKEY | TOP ROW: Ts Th ?? ??  / BOTTOM ROW: 7s 7c ?? | BET 80,000 | 710K ; JOHNSON | TOP ROW: 3h 9s ?? ??  / BOTTOM ROW: Jh Jd ?? | | 1.8M || POT: 480,000
+[0:24:16] YOCKEY | Ts Th / 7s 7c | BET 80,000 | 710K ; JOHNSON | 3h 9s / Jh Jd | | 1.8M || POT: 480,000
+[0:24:36] -
+[0:24:44] YOCKEY | Ts Th / 7s 7c | BET 80,000 | 710K ; JOHNSON | 3h 9s / Jh Jd | | 1.8M || POT: 480,000
+[0:25:04] YOCKEY | Ts Th / 7s 7c | +220K | 1.2M ; JOHNSON | 3h 9s / Jh Jd | FOLD | 1.8M || POT: 480,000
+[0:25:06] YOCKEY | TOP ROW: Ts Th ?? ?? / BOTTOM ROW: 7s 7c ?? | 1.2M ; JOHNSON | TOP ROW: 3h 9s ?? ?? / BOTTOM ROW: Jh Jd ?? | 1.8M || POT: 480,000
+[0:25:08] -
+[0:25:14]  || POT: $38,035
+[0:25:28] -
+[0:25:30] TABLE: HEADER: LIMITS 80K/160K | ANTE 20K ; BLUMENTHAL 2,070,000 ; YOCKEY 1,160,000 ; JOHNSON 1,605,000 ; GERHART 4,110,000 ||  WSOP EVENT #40 - $10K H.O.R.S.E.
+[0:25:30] JOHNSON | 3c Qs 6d | BRINGS IN 20,000 || POT: 100,000
+[0:25:32] JOHNSON | 3c Qs 6d ?? ?? | BRINGS IN 20,000 || POT: 100,000
+[0:25:34] JOHNSON | 3c ?? ?? ?? / Qs 6d ?? ?? | BRINGS IN 20,000 | 1.6M || POT: 100,000
+[0:25:36] JOHNSON | 3c ?? ?? ?? / Qs 6d ?? | BRINGS IN 20,000 | 1.6M || POT: 100,000
+[0:25:38] JOHNSON | Qs 6d | BRINGS IN 20,000 | 1.6M || POT: 100,000
+[0:25:40] GERHART | Qc Ks... ; GERHART | Qs ?? | COMPLETES 80,000 ; JOHNSON | Qs 6d | BRINGS IN 20,000 | 1.6M || POT: 180,000
+[0:25:42] GERHART | Ac Qc 2d | COMPLETES 80,000 ; JOHNSON | 3c Qs 6d | BRINGS IN 20,000 | 1.6M || POT: 180,000
+[0:25:44] GERHART | Ac Qc 2d... ; GERHART | Ac Qc 2d | COMPLETES 80,000 | 4M ; JOHNSON | 3c Qs 6d | BRINGS IN 20,000 | 1.6M || POT: 180,000
+[0:25:48] GERHART | Ac Qc 2d | COMPLETES 80,000 | 4M ; JOHNSON | 3c Qs 6d | BRINGS IN 20,000 | 1.6M || POT: 180,000
+[0:25:50] BLUMENTHAL | 7d 6c | CALL 80,000 ; GERHART | Ac Qc 2d | COMPLETES 80,000 | 4M ; JOHNSON | 3c Qs 6d | BRINGS IN 20,000 | 1.6M || POT: 260,000
+[0:25:52] BLUMENTHAL | 7d 6c / 3s ?? | CALL 80,000 | 2M ; GERHART | Ac Qc 2d | COMPLETES 80,000 | 4M ; JOHNSON | 3c Qs 6d | BRINGS IN 20,000 | 1.6M || POT: 260,000
+[0:25:54] BLUMENTHAL | 3s ?? 7d 6c ?? | CALL 80,000 | 2M ; GERHART | Ac ?? Qc 2d ?? | COMPLETES 80,000 | 4M ; JOHNSON | 3c ?? Qs 6d ?? | FOLD | 1.6M || POT: 260,000
+[0:25:56] BLUMENTHAL | 7d 6c | | 2M ; GERHART | Ac Qc | | 4M || POT: 260,000
+[0:25:58] -
+[0:26:04] BLUMENTHAL | TOP ROW: 3s 8h / BOTTOM ROW: 7d 6c || 2M ; GERHART | TOP ROW: Ac 3h / BOTTOM ROW: Qc 2d || 4M || POT: 260,000
+[0:26:06] BLUMENTHAL | 3s 8h / 7d 6c | | 2M ; GERHART | Ac 3h / Qc 2d | | 4M || POT: 260,000
+[0:26:08] BLUMENTHAL | 3s 8h / 7d 6c | | 2M ; GERHART | Ac 3h / Qc 2d | BET 80,000 || POT: 340,000
+[0:26:10] BLUMENTHAL | 7d 6c | | 2M ; GERHART | Qc 2d | BET 80,000 | 3.9M || POT: 340,000
+[0:26:12] BLUMENTHAL | 3s 8h / 7d 6c | 2.1M ; GERHART | Ac 3h / Qc 2d | BET 80,000 | 3.9M || 
+[0:26:14] -
+[0:26:18] BLUMENTHAL | 3s 8h 9d / 7d 6c ?? | | 1.9M ; GERHART | Ac 3h Js / Qc 2d ?? | | 3.9M || POT: 420,000
+[0:26:20] BLUMENTHAL | TOP ROW: 3s 8h 9d ?? / BOTTOM ROW: 7d 6c ?? ?? | | 1.9M ; GERHART | TOP ROW: Ac 3h Js ?? / BOTTOM ROW: Qc 2d ?? ?? | | 3.9M || POT: 420,000
+[0:26:22] BLUMENTHAL | 3s 8h 9d ?? / 7d 6c ?? || 1.9M ; GERHART | Ac 3h Js ?? / Qc 2d ?? || 3.9M || POT: 420,000
+[0:26:24] BLUMENTHAL | 3s 8h 9d ?? / 7d 6c ?? || 1.9M ; GERHART | Ac 3h Js ?? / Qc 2d ?? || 3 || POT:
+[0:26:26] BLUMENTHAL | 3s 8h 9d / 7d 6c ?? | | 1.9M ; GERHART | Ac 3h Js / Qc 2d ?? | BET 160K | 3.8M || POT: 580,000
+[0:26:34] BLUMENTHAL | 7d 6c / 3s 8h 9d | | 1.9M ; GERHART | Qc 2d / Ac 3h Js | BET 160K | 3.8M || POT: 580,000
+[0:26:36] BLUMENTHAL | 7d 6c / 3s 8h 9d | 69% equity | 1.9M ; GERHART | Ac 3h Js / Qc 2d | BET 160K | 3.8M || POT: 580,000
+[0:26:38] BLUMENTHAL | 3s 8h 9d / 7d 6c ?? | CALL 160K | 1.7M ; GERHART | Ac 3h Js / Qc 2d ?? | BET 160K | 3.8M || POT: 740,000
+[0:26:40] BLUMENTHAL | TOP ROW: 3s 8h 9d / BOTTOM ROW: 7d 6c | | 1.7M ; GERHART | TOP ROW: Ac 3h Js / BOTTOM ROW: Qc 2d | | 3.8M || POT: 740,000
+[0:26:42] BLUMENTHAL | TOP ROW: 3s 8h 9d ?? / BOTTOM ROW: 7d 6c ?? | | 1.7M ; GERHART | TOP ROW: Ac 3h Js Td / BOTTOM ROW: Qc 2d ?? | | 3.8M || POT: 740,000
+[0:26:44] BLUMENTHAL | 3s 8h 9d / 7d 6c ?? || 1.7M ; GERHART | Ac 3h Js Td / Qc 2d ?? || 3.8M || POT: 740,000
+[0:26:46] BLUMENTHAL | 3s 8h 9d 9h / 7d 6c ?? || 1.7M ; GERHART | Ac 3h Js Td / Qc 2d ?? || 3.8M || POT: 740,000
+[0:26:52] BLUMENTHAL | TOP ROW: 3s 8h 9d 9h / BOTTOM ROW: 7d 6c ?? || 1.7M ; GERHART | TOP ROW: Ac 3h Js Td / BOTTOM ROW: Qc 2d ?? || 3.8M || POT: 740,000
+[0:26:54] BLUMENTHAL | TOP ROW: 3s 8h 9d 9h / BOTTOM ROW: 7d 6c ?? | | 1.7M ; GERHART | TOP ROW: Ac 3h Js Td / BOTTOM ROW: Qc 2d ?? | | 3.8M || POT: 740,000
+[0:26:56] BLUMENTHAL | 3s 8h 9d 9h / 7d 6c ?? Td | | 1.7M ; GERHART | Ac 3h Js Td / Qc 2d ?? ?? | | 3.8M || POT: 740,000
+[0:26:58] BLUMENTHAL | 3s 8h 9d 9h / 7d 6c ?? | | 1.7M ; GERHART | Ac 3h Js Td / Qc 2d ?? | | 3.8M || POT: 740,000
+[0:27:04] BLUMENTHAL | 3s 8h 9d 9h / 7d 6c ?? | BET 160K | 1.6M ; GERHART | Ac 3h Js Td / Qc 2d ?? | | 3.8M || POT: 900,000
+[0:27:18] BLUMENTHAL | 3s 8h 9d 9h / 7d 6c ?? ?? | BET 160K | 1.6M ; GERHART | Ac 3h Js Td / Qc 2d ?? ?? | | 3.8M || POT: 900,000
+[0:27:20] BLUMENTHAL | TOP ROW: 3s 8h 9d 9h / BOTTOM ROW: 7d 6c ?? | BET 160K | 1.6M ; GERHART | TOP ROW: Ac 3h Js Td / BOTTOM ROW: Qc 2d ?? | | 3.8M || POT: 900,000
+[0:27:24] BLUMENTHAL | 3s 8h 9d 9h / 7d 6c ?? | BET 160K | 1.6M ; GERHART | Ac 3h Js Td / Qc 2d ?? | | 3.8M || POT: 900,000
+[0:27:46] BLUMENTHAL | 3s 8h 9d 9h / 7d 6c ?? | BET 160K | 1.6M ; GERHART | As 3h Js Td / Qc 2d ?? | CALL 160K | 3.6M || POT: 1,060,000
+[0:27:48] BLUMENTHAL | 7d 6c 7h ?? | | 1.6M ; GERHART | Ac 3h Js Td | | 3.6M || POT: 1,060,000
+[0:27:50] BLUMENTHAL | 3s 8h 9d 9h / 7d 6c 7h || 1.6M ; GERHART | Ac 3h Js Td / Qc 2d 5s || 3.6M || POT: 1,060,000
+[0:27:58] BLUMENTHAL | TOP ROW: 3s 8h 9d 9h / BOTTOM ROW: 7d 6c 7h || 1.6M ; GERHART | TOP ROW: Ac 3h Js Td / BOTTOM ROW: Qc 2d 5s || 3.6M || POT: 1,060,000
+[0:28:06] BLUMENTHAL | 3s 8h 9d 9h / 7d 6c 7h || 1.6M ; GERHART | Ac 3h Js Td / Qc 2d 5s || 3.6M || POT: 1,060,000
+[0:28:12] BLUMENTHAL | TOP ROW: 3s 8h 9d 9h / BOTTOM ROW: 7d 6c 7h | | 1.6M ; GERHART | TOP ROW: Ac 3h Jс... ; GERHART | TOP ROW: Ac 3h Js Td / BOTTOM ROW: Qc 2d 5s | | 3.6M || POT: 1,060,000
+[0:28:14] BLUMENTHAL | 3s 8h 9d 9h / 7d 6c 7h | CHECK | 1.6M ; GERHART | Ac 3h Jს Td / Qc 2d 5s | | 3.6M || POT: 1,060,000
+[0:28:16] BLUMENTHAL | TOP ROW: 3s 8h 9d 9h / BOTTOM ROW: 7d 6c 7h | CHECK | 1.6M ; GERHART | TOP ROW: Ac 3h Js Td / BOTTOM ROW: Qc 2d 5s | | 3.6M || POT: 1,060,000
+[0:28:20] BLUMENTHAL | 3s 8h 9d 9h / 7d 6c 7h | CHECK | 1.6M ; GERHART | Ac 3h Js Td / Qc 2d 5s | | 3.6M || POT: 1,060,000
+[0:28:26] BLUMENTHAL | 3s 8h 9d 9h / 7d 6c 7h | CHECK | 1.6M ; GERHART | Ac 3h Jd Td / Qc 2d 5s | | 3.6M || POT: 1,060,000
+[0:28:28] BLUMENTHAL | 3s 8h 9d 9h / 7d 6c 7h | ✓ | +560K ; GERHART | Ac 3h Js Td / 0c 2d 5s | CHECK | 3.6M || POT: 1,060,000
+[0:28:30] BLUMENTHAL | TOP ROW: 3s 8h 9d 9h / BOTTOM ROW: 7d 6c 7h | | 2.6M ; GERHART | TOP ROW: Ac 3h Js Td / BOTTOM ROW: 0c 2d 5s | | 3.6M || POT: 1,060,000
+[0:28:36] -
+[0:28:58] YOCKEY | Ac 2c | | 1.4M || POT: 120,000
+[0:29:00] TABLE: HEADER: BLINDS 40,000/80,000 ; BLUMENTHAL 2,710,000 BB ; YOCKEY 1,380,000 ; JOHNSON 1,085,000 D ; GERHART 3,770,000 SB ||  WSOP EVENT #40 - $10K H.O.R.S.E. | LIMIT HOLD'EM
+[0:29:04] Lower box: YOCKEY | Ac 2c | | 1.4M || POT: 120
+[0:29:06] JOHNSON | 5c 3s ; YOCKEY | Ac 2c | RAISE TO 160K | 1.2M || POT: 280,000
+[0:29:08] JOHNSON | 5c 3s | | 1.1M ; YOCKEY | Ac 2c | RAISE TO 160K | 1.2M || POT: 280,000
+[0:29:10] GERHART | Kh 5h ; JOHNSON | 5c 3s | FOLD | 1.1M ; YOCKEY | Ac 2c | RAISE TO 160K | 1.2M || POT: 280,000
+[0:29:12] GERHART | Kh 5h | | 3.7M ; YOCKEY | Ac 2c | RAISE TO 160K | 1.2M || POT: 280,000
+[0:29:16] BLUMENTHAL | Td 8c ; YOCKEY | Ac 2c | RAISE TO 160K | 1.2M || POT: 280,000
+[0:29:18] BLUMENTHAL | Td 8c | | 2.6M ; YOCKEY | Ac 2c | RAISE TO 160K | 1.2M || POT: 280,000
+[0:29:24] BLUMENTHAL | Td 8c | CALL 80,000 | 2.6M ; YOCKEY | Ac 2c | RAISE TO 160K | 1.2M || POT: 360,000
+[0:29:26] BLUMENTHAL | Td 8c || 2.6M ; YOCKEY | Ac 2c || 1.2M || POT: 360,000
+[0:29:32] BLUMENTHAL | Td 8c || 2.6M ; YOCKEY | Ac 2c || 1.2M || BOARD: 4d Js 5d ; POT: 360,000
+[0:29:34] BLUMENTHAL | Td 8c | CHECK | 2.6M ; YOCKEY | Ac 2c | | 1.2M || BOARD: 4d Js 5d ; POT: 360,000
+[0:29:42] -
+[0:29:46] BLUMENTHAL | Td 8c || 2.6M ; YOCKEY | Ac 2c || 1.2M || BOARD: 4d Js 5d 9d ; POT: 360,000
+[0:29:54] BLUMENTHAL | Td 8c | | 2.6M ; YOCKEY | Ac 2c | | 1.2M || BOARD: 4d Js 5d 9d ; POT: 360,000
+[0:29:56] BLUMENTHAL | Td 8c | BET 160K | 2.4M ; YOCKEY | Ac 2c | | 1.2M || BOARD: 4d Jс 5d 9d ; POT: 520,000
+[0:29:58] BLUMENTHAL | Td 8c | BET 160K | 2.4M ; YOCKEY | Ac 2c | | 1.2M || BOARD: 4d Js 5d 9d ; POT: 520,000
+[0:30:18] BLUMENTHAL | Td 8c | BET 160K | 2.4M ; YOCKEY | Ac 2c | CALL 160K | 1.1 || BOARD: 4d Js 5d 9d ; POT: 680,000
+[0:30:20] BLUMENTHAL | Td 8c || 2.4M ; YOCKEY | Ac 2c || 1.1M || BOARD: 4d Js 5d 9d ; POT: 680,000
+[0:30:22] -
+[0:30:26] BLUENTHAL | Td 8c || 2.4M ; YOCKEY | Ac 2c || 1.1M || BOARD: 4d Js 5d 9d Qd ; POT: 680,000
+[0:30:28] BLUMENTHAL | Td 8c || 2.4M ; YOCKEY | Ac 2c || 1.1M || BOARD: 4d Js 5d 9d Qd ; POT: 680,000
+[0:30:36] BLUMENTHAL | Td 8c | CHECK | 2.4M ; YOCKEY | Ac 2c | | 1.1M || BOARD: 4d Js 5d 9d Qd ; POT: 680,000
+[0:30:44] BLUMENTHAL | Td 8c | CHECK | 2.4M ; YOCKEY | Ac 2c | BET 160K | 900K || BOARD: 4d Js 5d 9d Qd ; POT: 840,000
+[0:30:48] BLUMENTHAL | Td 8c | ✓ | +520K ; YOCKEY | Ac 2c | BET 160K | 900K || BOARD: 4d Jd 5d 9d Qd ; POT: 1,000,000
+[0:30:50] BLUMENTHAL | Td 8c | ✓ | 3.2M ; YOCKEY | Ac 2c | | 900K || BOARD: 4d Js 5d 9d Qd ; POT: 1,000,000
+[0:30:52] BLUMENTHAL | Td 8c | | 3.2M ; YOCKEY | Ac 2c | | 900K || BOARD: 4d Jc 5d 9d Qd ; POT: 1,000,000
+[0:30:54] BLUMENTHAL | Td 8c | +520K | 3.2M ; YOCKEY | Ac 2c | | 900K || BOARD: 4d Jx 5d 9d Qd ; POT: 1,000,000
+[0:30:56] BLUMENTHAL | Td 8c | +520K | 3.2M ; YOCKEY | Ac 2c | | 900K || BOARD: 4d Js 5d 9d Qd ; POT: 1,000,000
+[0:30:58] BLUMENTHAL | Td 8c | BB | 3.2M ; YOCKEY | Ac 2c | | 900K || BOARD: 4d Jd 5d 9d Qd ; POT: 1,000,000
+[0:31:00] TABLE: HEADER: BLINDS 40,000/80,000 ; JOHNSON 1,085,000 D ||  GGPOKER
+[0:31:00] -
+[0:31:22] JOHNSON | Qs 8c 4s 3s | | 1.4M || POT: 120,000
+[0:31:24] TABLE: HEADER: BLINDS 40,000/80,000 ; BLUMENTHAL 3,230,000 SB ; YOCKEY 780,000 BB ; JOHNSON 1,365,000 ; GERHART 3,570,000 D ||  WSOP EVENT #40 - $10K H.O.R.S.E.  OMAHA HI/LO 8 OR BETTER
+[0:31:26] JOHNSON | Qs 8c 4s 3s |  | 1.4M || POT: 120,000
+[0:31:28] GERHART | Qh 9s 9h 6c ; JOHNSON | Qs 8c 4s 3s | FOLD | 1.4M || POT: 120,000
+[0:31:30] GERHART | Qh 9s 9h 6c | - | - || POT: 120,000
+[0:31:32] GERHART | Qh 9s 9h 6c | | 3.6M || POT: 120,000
+[0:31:34] BLUMENTHAL | Jd 7c 6s 3d ; GERHART | Qh 9s 9h 6c | FOLD | 3.6M || POT: 120,000
+[0:31:36] BLUMENTHAL | Jd 7c 6s 3d || POT: 120,000
+[0:31:38] BLUMENTHAL | Jd 7c 6s 3d | | 3.2M || POT: 120,000
+[0:31:46] YOCKEY | Js 5c 2s 2c ; BLUMENTHAL | Jd 7c 6s 3d | RAISE TO 160K | 3.1M || POT: 240,000
+[0:31:48] YOCKEY | Js 5c 2s 2c | | 700K ; BLUMENTHAL | Jd 7c 6s 3d | RAISE TO 160K | 3.1M || POT: 240,000
+[0:31:52] YOCKEY | Js 5c 2s 2c |  | 700K ; BLUMENTHAL | Jd 7c 6s 3d | RAISE TO 160K | 3.1M || POT: 240,000
+[0:31:54] -
+[0:31:56] BLUMENTHAL | Jd 7c 6s 3d | | 3.1M ; YOCKEY | Js 5c 2s 2c | | 620K || POT: 320,000
+[0:32:00] BLUMENTHAL | Jd 7c 6s 3d | | 3.1M ; YOCKEY | Js 5c 2s 2c | | 620K || BOARD: 2h Th Qd ; POT: 320,000
+[0:32:12] BLUMENTHAL | Jd 7c 6s 3d | BET 80,000 ; YOCKEY | Js 5c 2s 2c | | 620K || BOARD: 2h Th Qd ; POT: 400,000
+[0:32:14] BLUMENTHAL | Jd 7c 6s 3d | BET 80,000 | 3M ; YOCKEY | Js 5c 2s 2c | | 620K || BOARD: 2h Th Qd ; POT: 400,000
+[0:32:22] BLUMENTHAL | Jd 7c 6s 3d | BET 80,000 | 3M ; YOCKEY | Js 5c 2s 2c | RAISE TO 160K || BOARD: 2h Th Qd ; POT: 560,000
+[0:32:24] BLUMENTHAL | Jd 7c 6s 3d | BET 80,000 | 3M ; YOCKEY | Js 5c 2s 2c | RAISE TO 160K | 460K || BOARD: 2h Th Qd ; POT: 560,000
+[0:32:32] BLUMENTHAL | Jd 7c 6s 3d | CALL 80,000 ; YOCKEY | Js 5c 2s 2c | RAISE TO 160K | 460K || BOARD: 2h Th Qd ; POT: 640,000
+[0:32:34] ?? | ?? || 
+[0:32:36] BLUMENTHAL | Jd 7c 6s 3d || 2.9M ; YOCKEY | Js 5c 2s 2c || 460K || BOARD: 2h Th Qd Jh ; POT: 640,000
+[0:32:42] BLUMENTHAL | Jd 7c 6s 3d | CHECK | 2.9M ; YOCKEY | Js 5c 2s 2c | | 460K || BOARD: 2h Th Qd Jh ; POT: 640,000
+[0:32:52] BLUMENTHAL | Jd 7c 6s 3d | CHECK | 2.9M ; YOCKEY | Js 5c 2s 2c | CHECK | 460K || BOARD: 2h Th Qd Jh ; POT: 640,000
+[0:32:54] -
+[0:33:02] BLUMENTHAL | Jd 7c 6s 3d || 2.9M ; YOCKEY | Js 5c 2s 2c || 460K || BOARD: 2h Th Qd Jh 6d ; POT: 640,000
+[0:33:06] BLUMENTHAL | Jd 7c 6s 3d | | 2.9M ; YOCKEY | Js 5c 2s 2c | | 460K || BOARD: 2h Th Qd Jh 6d ; POT: 640,000
+[0:33:08] BLUMENTHAL | Jd 7c 6s 3d | CHECK | 2.9M ; YOCKEY | Js 5c 2s 2c | CHECK | 460K || BOARD: 2h Th Qd Jh 6d ; POT: 640,000
+[0:33:10] BLUMENTHAL | Jd 7c 6s 3d | | 2.9M ; YOCKEY | Js 5c 2s 2c | | 1.1M || BOARD: 2h Th Qd Jh 6d ; POT: 640,000
+[0:33:16] BLUMENTHAL | Jd 7c 6s 3d | | 2.9M ; YOCKEY | Js 5c 2s 2c | ✓ | 1.1M || BOARD: 2h Th Qd Jh 6d ; POT: 640,000
+[0:33:20] BLUMENTHAL | Jd 7c 6s 3d | | 2.9M ; YOCKEY | Js 5c 2s 2c | | 1.1M || BOARD: 2h Th Qd Jh 6d ; POT: 640,000
+[0:33:22]  || BOARD: 2h Th ; POT:
+[0:33:24] -
+[0:33:56] JOHNSON | 5c 4c 3d 2c | CHECK | 1M ; GERHART | As Kh Qd 9h | CHECK | 3.6M ; YOCKEY | Ah Jc 6c 3s | | 900K || BOARD: Js 3c Ac ; POT: 480,000
+[0:34:00] TABLE: HEADER: BLINDS 40,000/80,000 ; BLUMENTHAL 2,910,000 D ; YOCKEY 1,060,000 ; JOHNSON 1,205,000 SB ; GERHART 3,770,000 BB ||  WSOP EVENT #40 - $10K H.O.R.S.E. / OMAHA HI/LO 8 OR BETTER
+[0:34:04] JOHNSON | 5c 4c 3d 2c | CHECK | 1M ; GERHART | As Kh Qd 9h | CHECK | 3.6M ; YOCKEY | Ah Jc 6c 3s | BET 80,000 | 820K || BOARD: Js 3c Ac ; POT: 560,000
+[0:34:26] JOHNSON | 5c 4c 3d 2c | RAISE TO 160K | 885K ; GERHART | As Kh Qd 9h | CHECK | 3.6M ; YOCKEY | Ah Jc 6c 3s | BET 80,000 | 820K || BOARD: Js 3c Ac ; POT: 720,000
+[0:35:12] JOHNSON | 5c 4c 3d 2c | RAISE TO 160K | 885K ; YOCKEY | Ah Jc 6c 3s | BET 80,000 | 820K || BOARD: Js 3c Ac ; POT: 720,000
+[0:35:56] JOHNSON | 5c 4c 3d 2c | RAISE TO 160K | 885K ; YOCKEY | Ah Jc 6c 3s | CALL 80,000 | 740K || BOARD: Js 3c Ac ; POT: 800,000
+[0:35:58] -
+[0:36:00] JOHNSON | 5c 4c 3d 2c || 885K ; YOCKEY | Ah Jc 6c 3s || 740K || BOARD: Js 3c Ac Qs ; POT: 800,000
+[0:36:02] JOHNSON | 5c 4c 3d 2c | | 885K ; YOCKEY | Ah Jc 6c 3s | | 740K || BOARD: Js 3c Ac Qs ; POT: 800,000
+[0:36:18] -
+[0:36:26] JOHNSON | 5c 4c 3d 2c | | 885K ; YOCKEY | Ah Jc 6c 3s | | 740K || BOARD: Js 3c Ac Qs ; POT: 800,000
+[0:36:28] JOHNSON | 5c 4c 3d 2c | CHECK | 885K ; YOCKEY | Ah Jc 6c 3s | | 740K || BOARD: Js 3c Ac Qs ; POT: 800,000
+[0:36:40] JOHNSON | 5c 4c 3d 2c | CHECK | 885K ; YOCKEY | Ah Jc 6c 3s | BET 160K | 580K || BOARD: Js 3c Ac Qs ; POT: 960,000
+[0:37:04] JOHNSON | 5c 4c 3d 2c | CALL 160K | 725K ; YOCKEY | Ah Jc 6c 3s | BET 160K | 580K || BOARD: Js 3c Ac Qs ; POT: 1,120,000
+[0:37:06] -
+[0:37:08] JOHNSON | 5c 4c 3d 2c | | 725K ; YOCKEY | Ah Jc 6c 3s | | 580K || BOARD: Js 3c Ac Qs 5s ; POT: 1,120,000
+[0:37:12] JOHNSON | 5c 4c 3d 2c || 725K ; YOCKEY | Ah Jc 6c 3s || 580K || BOARD: Js 3c Ac Qs 5s ; POT: 1,120,000
+[0:37:28] JOHNSON | 5c 4c 3d 2c | BET 160K | 565K ; YOCKEY | Ah Jc 6c 3s | | 580K || BOARD: Js 3c Ac Qs 5s ; POT: 1,280,000
+[0:39:02] JOHNSON | 5c 4c 3d 2c | +640K | 1.8M ; YOCKEY | Ah Jc 6c 3s | FOLD | 580K || BOARD: Js 3c Ac Qs 5s ; POT: 1,280,000
+[0:39:04] -
+[0:40:06] TABLE: HEADER: LIMITS 80K/160K | ANTE 20K ; BLUMENTHAL 2,270,000 ; YOCKEY 140,000 ; JOHNSON 1,925,000 ; GERHART 4,610,000 ||  WSOP EVENT #40 - $10K H.O.R.S.E.  RAZZ
+[0:40:06] GERHART | 8c Ac / 6s ?? | BRINGS IN 20,000 || POT: 100,000
+[0:40:08] GERHART | 8c Ac / 6s ?? | BRINGS IN 20,000 | 4.6M || POT: 100,000
+[0:40:12] GERHART | TOP ROW: 8c ?? ?? ?? / BOTTOM ROW: Ac 6s ?? ?? | BRINGS IN 20,000 | 4.6M || POT: 100,000
+[0:40:16] BLUMENTHAL | 4h 2d / 7h ?? ... ; BLUMENTHAL | 4h 7h / 2d ?? | COMPLETES 80,000 ; GERHART | 8c Ac 6s | BRINGS IN 20,000 | 4.6M || POT: 180,000
+[0:40:18] BLUMENTHAL | 4h 7h / 2d ?? ?? ?? | COMPLETES 80,000 | 2.2M ; GERHART | 8c Ac / 6s ?? ?? ?? | BRINGS IN 20,000 | 4.6M || POT: 180,000
+[0:40:20] YOCKEY | 6c 5d 4c ?? ?? | RAISE ALL-IN 120K ; BLUMENTHAL | 4h 7h 2d ?? ?? | COMPLETES 80,000 | 2.2M ; GERHART | 8c Ac 6s ?? ?? | BRINGS IN 20,000 | 4.6M || POT: 300,000
+[0:40:22] YOCKEY | 6c 4c / 5d | RAISE ALL-IN 120K ; BLUMENTHAL | 4h 2d / 7h | COMPLETES 80,000 | 2.2M ; GERHART | Ac 8c / 6s | BRINGS IN 20,000 | 4.6M || POT: 300,000
+[0:40:24] YOCKEY | 6c 5d | RAISE ALL-IN 120K ; BLUMENTHAL | 4h 7h 2d | COMPLETES 80,000 | 2.2M ; GERHART | 8c Ac 6s | BRINGS IN 20,000 | 4.6M || POT: 300,000
+[0:40:26] YOCKEY | 6c 5d 4c | RAISE ALL-IN 120K ; BLUMENTHAL | 4h 7h 2d | COMPLETES 80,000 | 2.2M ; GERHART | 8c Ac 6s | BRINGS IN 20,000 | 4.6M || POT: 300,000
+[0:40:28] YOCKEY | 5d 4c 6c | RAISE ALL-IN 120K ; BLUMENTHAL | 4h 7h 2d | COMPLETES 80,000 | 2.2M ; GERHART | 8c Ac 6s | BRINGS IN 20,000 | 4.6M || POT: 300,000
+[0:40:30] YOCKEY | 6c 5d 4c | RAISE ALL-IN 120K ; BLUMENTHAL | 4h 7h 2d | COMPLETES 80,000 | 2.2M ; GERHART | 8c Ac 6s | CALL 100K | 4.5M || POT: 400,000
+[0:40:32] YOCKEY | 5d 4c 6c ?? | RAISE ALL-IN 120K ; BLUMENTHAL | 7h 2d 4h ?? | COMPLETES 80,000 | 2.2M ; GERHART | Ac 6s 8c ?? | CALL 100K | 4.5M || POT: 400,000
+[0:40:34] YOCKEY | 6c 5d 4c ?? ?? | RAISE ALL-IN 120K ; BLUMENTHAL | 4h 7h 2d ?? ?? | COMPLETES 80,000 | 2.2M ; GERHART | 8c Ac 6s ?? ?? | CALL 100K | 4.5M || POT: 400,000
+[0:40:36] YOCKEY | 5d 4c | RAISE ALL-IN 120K ; BLUMENTHAL | 7h 2d | COMPLETES 80,000 | 2.2M ; GERHART | Ac 6s | CALL 100K | 4.5M || POT: 400,000
+[0:40:38] YOCKEY | 6c 5d / 4c ?? | RAISE ALL-IN 120K ; BLUMENTHAL | 4h 7h / 2d ?? | COMPLETES 80,000 | 2.2M ; GERHART | 8c Ac / 6s ?? | CALL 100K | 4.5M || POT: 400,000
+[0:40:40] YOCKEY | 6c 5d 4c | RAISE ALL-IN 120K ; BLUMENTHAL | 4h 7h 2d | CALL 40,000 | 2.1M ; GERHART | 8c Ac 6s | CALL 100K | 4.5M || POT: 440,000
+[0:40:42] YOCKEY | 5d 4c 6c | ALL-IN | - ; BLUMENTHAL | 4h 7h 2d | | 2.1M ; GERHART | 8c Ac 6s | | 4.5M || POT: 440,000
+[0:40:44] -
+[0:40:56] YOCKEY | 6c 9h / 5d 4c | ALL-IN | - ; BLUMENTHAL | 4h 8s / 7h 2d | | 2.1M ; GERHART | 8c Ts / Ac 6s | | 4.5M || POT: 440,000
+[0:41:02] YOCKEY | 6c 9h / 5d 4c | ALL-IN | - ; BLUMENTHAL | 4h 8s / 7h 2d | BET 80,000 | 2.1M ; GERHART | 8c Ts / Ac 6s | | 4.5M || POT: 520,000
+[0:41:06] YOCKEY | 6c 9h 5d 4c | ALL-IN | - ; BLUMENTHAL | 4h 8s 7h 2d | BET 80,000 | 2.1M ; GERHART | 8c Ts Ac 6s | CALL 80,000 | 4.4M || POT: 440K / 160K
+[0:41:08] YOCKEY | 6c 9h / 5d 4c | ALL-IN ; BLUMENTHAL | 4h 8s / 7h 2d | | 2.1M ; GERHART | 8c Ts / Ac 6s | | 4.4M || POT: 440K / 160K
+[0:41:10] YOCKEY | 6c 9h / 5d 4c | ALL-IN | - ; BLUMENTHAL | 4h 8s 6h / 7h 2d | | 2.1M ; GERHART | 8c Ts / Ac 6s | | 4.4M || POT: 440K / 160K
+[0:41:12] YOCKEY | 6c 9h 8h / 5d 4c | ALL-IN ; BLUMENTHAL | 4h 8s 6h / 7h 2d | | 2.1M ; GERHART | 8c Ts / Ac 6s | | 4.4M || POT: 440K / 160K
+[0:41:14] YOCKEY | 6c 9h 8h / 5d 4c | ALL-IN ; BLUMENTHAL | 4h 8s 6h / 7h 2d | | 2.1M ; GERHART | 8c Ts 4s / Ac 6s | | 4.4M || POT: 440K / 160K
+[0:41:24] YOCKEY | 6c 9h 8h / 5d 4c | ALL-IN | - ; BLUMENTHAL | 4h 8s 6h / 7h 2d | BET 160K ; GERHART | 8c Ts 4s / Ac 6s | | 4.4M || POT: 440K / 320K
+[0:41:26] YOCKEY | 6c 9h 8h / 5d 4c | ALL-IN ; BLUMENTHAL | 4h 8s 6h / 7h 2d | BET 160K | 1.9M ; GERHART | 8c Ts 4s / Ac 6s | | 4.4M || POT: 440K / 320K
+[0:41:28] YOCKEY | 6c 9h 8h / 5d 4c | ALL-IN ; BLUMENTHAL | 4h 8s 6h / 7h 2d | BET 160K | 1.9M ; GERHART | 8c Ts 4s / Ac 6s | CALL 160K || POT: 440K / 480K
+[0:41:30] YOCKEY | 6c 9h 8h / 5d 4c ?? | ALL-IN ; BLUMENTHAL | 4h 8s 6h / 7h 2d ?? | | 1.9M ; GERHART | 8c Ts 4s / Ac 6s ?? | | 4.2M || POT: 440K / 480K
+[0:41:32] YOCKEY | 6c 9h 8h / 5d 4c | ALL-IN ; BLUMENTHAL | 4h 8s 6h / 7h 2d | | 1.9M ; GERHART | 8c Ts 4s / Ac 6s | | 4.2M || POT: 440K / 480K
+[0:41:34] YOCKEY | 6c 9h 8h / 5d 4c | ALL-IN ; BLUMENTHAL | 4h 8s 6h 5h / 7h 2d | |1.9M ; GERHART | 8c Ts 4s / Ac 6s | | 4.2M || POT: 440K / 480K
+[0:41:36] YOCKEY | 6c 9h 8h 6d / 5d 4c ?? ?? | ALL-IN ; BLUMENTHAL | 4h 8s 6h 5h / 7h 2d ?? ?? | | 1.9M ; GERHART | 8c Ts 4s ?? / Ac 6s ?? ?? | | 4.2M || POT: 440K / 480K
+[0:41:38] YOCKEY | 6c 9h 8h 6s / 5d 4c ?? | ALL-IN ; BLUMENTHAL | 4h 8s 6h 5h / 7h 2d ?? | | 1.9M ; GERHART | 8c Ts 4s 9c / Ac 6s ?? | | 4.2M || POT: 440K / 480K
+[0:41:40] YOCKEY | 6c 9h 8h 6d / 5d 4c ?? | ALL-IN ; BLUMENTHAL | 4h 8s 6h 5h / 7h 2d ?? || 1.9M ; GERHART | 8c Ts 4s 9c / Ac 6s ?? || 4.2M || POT: 440K / 480K
+[0:41:42] YOCKEY | 6c 9h 8h 6d / 5d 4c ?? ?? | ALL-IN ; BLUMENTHAL | 4h 8s 6h 5h / 7h 2d ?? ?? | | 1.9M ; GERHART | 8c Ts 4s 9c / Ac 6s ?? ?? | | 4.2M || POT: 440K / 480K
+[0:41:44] YOCKEY | 6c 9h 8h 6d / 5d 4c | ALL-IN | - ; BLUMENTHAL | 4h 8s 6h 5h / 7h 2d | | 1.9M ; GERHART | 8c Ts 4s 9c / Ac 6s | | 4.2M || POT: 440K / 480K
+[0:41:46] YOCKEY | 6c 9h 8h 6d / 5d 4c ?? | ALL-IN ; BLUMENTHAL | 4h 8s 6h 5h / 7h 2d ?? | BET 160K ; GERHART | 8c Ts 4s 9c / Ac 6s ?? | | 4.2M || POT: 440K / 640K
+[0:41:48] YOCKEY | 6c 9h 8h 6d / 5d 4c ?? | ALL-IN ; BLUMENTHAL | 4h 8s 6h 5h / 7h 2d ?? | BET 160K | 1.7M ; GERHART | 8c Ts 4s 9c / Ac 6s ?? | | 4.2M || POT: 440K / 640K
+[0:41:50] YOCKEY | 6c 9h 8h 6d / 5d 4c ?? | ALL-IN ; BLUMENTHAL | 4h 8s 6h 5h / 7h 2d ?? | BET 160K | 1.7M || POT: 440K / 480K
+[0:41:52] YOCKEY | 6c 9h 8h 6d / 5d 4c ?? ?? | ALL-IN ; BLUMENTHAL | 4h 8s 6h 5h / 7h 2d ?? ?? | | 1.9M || POT: 440K / 480K
+[0:41:54] YOCKEY | 6c 9h 8h 6d / 5d 4c ?? | ALL-IN ; BLUMENTHAL | 4h 8s 6h 5h / 7h 2d ?? ||  | 1.9M || POT: 440K / 480K
+[0:41:56] YOCKEY | 6c 9h 8h 6d / 5d 4c ?? | ALL-IN ; BLUMENTHAL | 4h 8s 6h 5h / 7h 2d ?? || 1.9M || POT: 440K / 480K
+[0:41:58] YOCKEY | 6c 9h 8h 6d / 5d 4c ?? | ALL-IN ; BLUMENTHAL | 4h 8s 6h 5h / 7h 2d ?? | | 1.9M || POT: 440K / 480K
+[0:42:06] -
+[0:42:44]  || POT: $38,035
+[0:43:10] -

@@ -1,0 +1,37 @@
+[1]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [30000, 60000, 0, 0]
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [275000, 2640000, 2605000, 990000]
+actions = ['d dh p1 QsJd', 'd dh p2 Kc5s', 'd dh p3 AhJs', 'd dh p4 6d3d', 'p3 cbr 120000', 'p4 f', 'p1 cc', 'p2 cc', 'd db 8h7s7h', 'p1 cc', 'p2 cc', 'p3 cbr 60000', 'p1 cc', 'p2 f', 'd db Th', 'p1 cc', 'p3 cbr 120000', 'p1 cc', 'p3 sm AhJs', 'p1 sm QsJd', 'd db Jh']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #44 $3K Limit Hold'em (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['DENG', 'ICHINOSE', 'HANSEN', 'ERICKSON']
+finishing_stacks = [0, 2520000, 3000000, 990000]
+_time = '0:11:36'
+_note = '''Erickson, not Hansen, has the button (D on Erickson's box at 0:12:34; Hansen raises first at 0:12:32, then Erickson folds), so Hansen is p3 and Erickson p4. Hansen's turn bet is shown as BET 95,000 (0:14:14) because Deng had only 95K left (CALL ALL-IN, 0:14:16); in limit it is the full 120K bet. The river Jh is only on the overhead table shot at 0:15:00, and Deng is shown eliminated in 4th at 0:15:10.'''
+
+[2]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [60000, 120000]
+small_bet = 120000
+big_bet = 240000
+starting_stacks = [135000, 6375000]
+actions = ['d dh p1 JsTs', 'd dh p2 Kd4h', 'p2 cbr 240000', 'p1 cc', 'p2 sm Kd4h', 'p1 sm JsTs', 'd db Ad3s6d', 'd db Qd', 'd db 9c']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #44 $3K Limit Hold'em (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['ICHINOSE', 'HANSEN']
+finishing_stacks = [0, 6510000]
+_time = '0:41:22'
+_note = '''Hansen's preflop raise is shown as RAISE TO 135K (0:41:22-0:41:24) because Ichinose had only 135K in all (CALL ALL-IN 15,000, 0:41:26); in limit it is a full raise to 240K, and the uncalled 105K goes back. Board Ad 3s 6d Qd 9c read at 0:42:52; Hansen wins +135K to 6.5M (0:42:58).'''

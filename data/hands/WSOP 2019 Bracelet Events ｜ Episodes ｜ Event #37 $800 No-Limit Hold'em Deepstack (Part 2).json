@@ -1,0 +1,455 @@
+[
+ {
+  "time": "0:01:36",
+  "variant": "NT",
+  "players": [
+   "MITCHELL",
+   "BOGNANNI",
+   "HALLAY"
+  ],
+  "starting_stacks": [
+   43800000,
+   35700000,
+   32900000
+  ],
+  "antes": [
+   0,
+   600000,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Kd2s",
+   "d dh p2 Ks6h",
+   "d dh p3 Qc6s",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 2hTcJs",
+   "p1 cbr 600000",
+   "p2 cc",
+   "d db 5d",
+   "p1 cc",
+   "p2 cbr 1500000",
+   "p1 cc",
+   "d db Td",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 6000000,
+  "error": null
+ },
+ {
+  "time": "0:04:58",
+  "variant": "NT",
+  "players": [
+   "MITCHELL",
+   "BOGNANNI",
+   "HALLAY"
+  ],
+  "starting_stacks": [
+   53900000,
+   31100000,
+   27400000
+  ],
+  "antes": [
+   0,
+   800000,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 8h7s",
+   "d dh p2 Qs8c",
+   "d dh p3 Qh7h",
+   "p3 cbr 1600000",
+   "p1 f",
+   "p2 cc",
+   "d db 2d5d8s",
+   "p2 cc",
+   "p3 cbr 3000000",
+   "p2 cc",
+   "d db 9d",
+   "p2 cc",
+   "p3 cc",
+   "d db Ks",
+   "p2 cc",
+   "p3 cbr 6000000",
+   "p2 cbr 22800000",
+   "p3 f"
+  ],
+  "pot": 39200000,
+  "error": null
+ },
+ {
+  "time": "0:09:54",
+  "variant": "NT",
+  "players": [
+   "BOGNANNI",
+   "HALLAY",
+   "MITCHELL"
+  ],
+  "starting_stacks": [
+   42100000,
+   16800000,
+   53500000
+  ],
+  "antes": [
+   0,
+   800000,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Ah6h",
+   "d dh p2 Jd9h",
+   "d dh p3 Ac5s",
+   "p3 cbr 2000000",
+   "p1 cc",
+   "p2 f",
+   "d db 5h2s4c",
+   "p1 cc",
+   "p3 cbr 1500000",
+   "p1 cc",
+   "d db 3d",
+   "p1 cc",
+   "p3 cc",
+   "d db Qc",
+   "p1 cc",
+   "p3 cbr 3000000",
+   "p1 cbr 13000000",
+   "p3 f"
+  ],
+  "pot": 24600000,
+  "error": null
+ },
+ {
+  "time": "0:15:18",
+  "variant": "NT",
+  "players": [
+   "MITCHELL",
+   "BOGNANNI",
+   "HALLAY"
+  ],
+  "starting_stacks": [
+   43100000,
+   54000000,
+   15300000
+  ],
+  "antes": [
+   0,
+   800000,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Jh6h",
+   "d dh p2 Kc6s",
+   "d dh p3 AdTd",
+   "p3 cbr 1600000",
+   "p1 f",
+   "p2 cc",
+   "d db 8sQdTc",
+   "p2 cc",
+   "p3 cc",
+   "d db Qc",
+   "p2 cbr 2600000",
+   "p3 cc",
+   "d db 9s",
+   "p2 cbr 4800000",
+   "p3 f"
+  ],
+  "pot": 14400000,
+  "error": null
+ },
+ {
+  "time": "0:20:00",
+  "variant": "NT",
+  "players": [
+   "BOGNANNI",
+   "HALLAY",
+   "MITCHELL"
+  ],
+  "starting_stacks": [
+   56600000,
+   9100000,
+   46700000
+  ],
+  "antes": [
+   0,
+   800000,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Ac2s",
+   "d dh p2 KcJs",
+   "d dh p3 Qh3s",
+   "p3 f",
+   "p1 cbr 8300000",
+   "p2 cc",
+   "d db JcJh4d",
+   "d db Th",
+   "d db 8h"
+  ],
+  "pot": 17400000,
+  "error": null
+ },
+ {
+  "time": "0:22:48",
+  "variant": "NT",
+  "players": [
+   "BOGNANNI",
+   "HALLAY",
+   "MITCHELL"
+  ],
+  "starting_stacks": [
+   52500000,
+   17900000,
+   42000000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 AdTc",
+   "d dh p2 AsAc",
+   "d dh p3 5h3h",
+   "p3 f",
+   "p1 cc",
+   "p2 cbr 3000000",
+   "p1 cbr 16900000",
+   "p2 cc",
+   "d db 4sJc3s",
+   "d db 4h"
+  ],
+  "pot": 34800000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "0:25:44",
+  "variant": "NT",
+  "players": [
+   "HALLAY",
+   "MITCHELL",
+   "BOGNANNI"
+  ],
+  "starting_stacks": [
+   32800000,
+   52500000,
+   27100000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Qd5c",
+   "d dh p2 QcTh",
+   "d dh p3 JsTs",
+   "p3 cc",
+   "p1 f",
+   "p2 cc",
+   "d db Qh8d3d",
+   "p2 cbr 1000000",
+   "p3 cbr 3000000",
+   "p2 cc",
+   "d db Jh",
+   "p2 cc",
+   "p3 cc",
+   "d db 2s",
+   "p2 cbr 3900000",
+   "p3 cc"
+  ],
+  "pot": 17300000,
+  "error": null
+ },
+ {
+  "time": "0:28:54",
+  "variant": "NT",
+  "players": [
+   "BOGNANNI",
+   "HALLAY",
+   "MITCHELL"
+  ],
+  "starting_stacks": [
+   24900000,
+   26800000,
+   60700000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 AdQd",
+   "d dh p2 Kh4h",
+   "d dh p3 3s3h",
+   "p3 cc",
+   "p1 cc",
+   "p2 cbr 4500000",
+   "p3 cc",
+   "p1 cbr 24900000",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 34900000,
+  "error": null
+ },
+ {
+  "time": "0:33:54",
+  "variant": "NT",
+  "players": [
+   "BOGNANNI",
+   "HALLAY",
+   "MITCHELL"
+  ],
+  "starting_stacks": [
+   40400000,
+   19300000,
+   52700000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Qs5d",
+   "d dh p2 AsJd",
+   "d dh p3 AcKh",
+   "p3 cbr 2000000",
+   "p1 f",
+   "p2 cbr 18300000",
+   "p3 cc",
+   "d db 3h3sAd",
+   "d db 2s",
+   "d db Qc"
+  ],
+  "pot": 38100000,
+  "error": null
+ },
+ {
+  "time": "0:37:42",
+  "variant": "NT",
+  "players": [
+   "MITCHELL",
+   "BOGNANNI"
+  ],
+  "starting_stacks": [
+   72500000,
+   39900000
+  ],
+  "antes": [
+   1000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   500000
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 5h3c",
+   "d dh p2 Qs7s",
+   "p2 cc",
+   "p1 cc",
+   "d db JcKd3s",
+   "p1 cbr 1000000",
+   "p2 cc",
+   "d db Tc",
+   "p1 cc",
+   "p2 cbr 2500000",
+   "p1 f"
+  ],
+  "pot": 7500000,
+  "error": null
+ },
+ {
+  "time": "0:39:40",
+  "variant": "NT",
+  "players": [
+   "MITCHELL",
+   "BOGNANNI"
+  ],
+  "starting_stacks": [
+   59400000,
+   53000000
+  ],
+  "antes": [
+   1200000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1200000,
+   600000
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 AsAh",
+   "d dh p2 3h3d",
+   "p2 cbr 3000000",
+   "p1 cbr 10000000",
+   "p2 cbr 53000000",
+   "p1 cc",
+   "d db 9cJd9s",
+   "d db 5d",
+   "d db 2d"
+  ],
+  "pot": 107200000,
+  "error": null
+ }
+]

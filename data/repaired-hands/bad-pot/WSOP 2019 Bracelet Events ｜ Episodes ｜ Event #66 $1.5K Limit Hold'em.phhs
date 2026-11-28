@@ -1,0 +1,75 @@
+[1]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [13000, 25000, 0, 0, 0, 0]
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [2418000, 1219000, 1576000, 1050000, 114000, 121000]
+actions = ['d dh p1 Qd7h', 'd dh p2 Ah6s', 'd dh p3 ????', 'd dh p4 8d7c', 'd dh p5 Kc7d', 'd dh p6 7s6c', 'p3 f', 'p4 f', 'p5 cbr 50000', 'p6 f', 'p1 f', 'p2 cbr 75000', 'p5 cc', 'd db Th4s2s', 'p2 cbr 25000', 'p5 cc', 'd db 6h', 'p2 cbr 50000', 'p5 cc', 'p2 sm Ah6s', 'p5 sm Kc7d', 'd db Jd']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #66 $1.5K Limit Hold'em'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['BAKER', 'KIM', 'MAMIYA', 'LOVE', 'NGUYEN', 'FERGUSON']
+finishing_stacks = [2405000, 1346000, 1576000, 1050000, 0, 121000]
+_time = '0:04:22'
+_note = '''No change to the hand: Kim's turn bet is shown as BET 14,000 (0:05:32-0:05:34), the all-in amount of Nguyen, who shows CALL ALL-IN 14,000, and stays the full 50,000 limit bet; the pot shown, 241,000 (0:05:34-0:06:08), is the pot won after the uncalled 36,000 returns. Cards, board Th4s2s 6h Jd and stacks checked at 0:04:22-0:06:08 (Kim ends with 1.3M, +127K).'''
+
+[2]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [13000, 25000, 0, 0, 0]
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [2631000, 1371000, 1451000, 987000, 58000]
+actions = ['d dh p1 9h3d', 'd dh p2 Qs5d', 'd dh p3 Qd7c', 'd dh p4 9s5h', 'd dh p5 AcJh', 'p3 f', 'p4 f', 'p5 cbr 50000', 'p1 f', 'p2 cbr 75000', 'p5 cc', 'p2 sm Qs5d', 'p5 sm AcJh', 'd db Tc2s3c', 'd db As', 'd db 3h']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #66 $1.5K Limit Hold'em'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['BAKER', 'KIM', 'MAMIYA', 'LOVE', 'FERGUSON']
+finishing_stacks = [2618000, 1313000, 1451000, 987000, 129000]
+_time = '0:08:24'
+_note = '''No change to the hand: Kim's 3-bet is shown as RE-RAISE TO 58,000 (0:09:02), the all-in total of Ferguson, who shows CALL ALL-IN 8,000 (0:09:04), and stays the full limit raise to 75,000; the pot shown, 129,000 (0:09:04-0:10:12), is the pot won after the uncalled 17,000 returns. Cards, board Tc2s3c As 3h and stacks checked at 0:08:24-0:10:08 (Ferguson +71,000).'''
+
+[3]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [13000, 25000, 0, 0, 0]
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [1313000, 1451000, 987000, 129000, 2618000]
+actions = ['d dh p1 KhQs', 'd dh p2 Tc4h', 'd dh p3 ????', 'd dh p4 As2d', 'd dh p5 3s2c', 'p3 f', 'p4 cbr 50000', 'p5 f', 'p1 cbr 75000', 'p2 f', 'p4 cbr 100000', 'p1 cbr 125000', 'p4 cc', 'd db 6h6c5s', 'p1 cbr 25000', 'p4 cc', 'p1 sm KhQs', 'p4 sm As2d', 'd db 7c', 'd db Ac']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #66 $1.5K Limit Hold'em'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['KIM', 'MAMIYA', 'LOVE', 'FERGUSON', 'BAKER']
+finishing_stacks = [1184000, 1426000, 987000, 283000, 2618000]
+_time = '0:10:18'
+_note = '''No change to the hand: after Kim's CAPPED 125K, Ferguson's box briefly reads RAISE ALL-IN 129K (0:11:38-0:11:40), but at 0:11:48 he has 4K behind and the pot is 275,000, so he called 125K; Kim's flop bet is shown as BET 4,000 (0:11:54), Ferguson's all-in, and stays the full 25,000 limit bet, so the 283,000 pot shown (0:11:54-0:12:36) is the pot won. Cards, board 6h6c5s 7c Ac and Ferguson's 283K (+154K) checked at 0:10:48-0:12:32.'''
+
+[4]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [25000, 50000, 0]
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [515000, 4530000, 1455000]
+actions = ['d dh p1 KsTd', 'd dh p2 Jd5h', 'd dh p3 TsTc', 'p3 cbr 100000', 'p1 cbr 150000', 'p2 f', 'p3 cc', 'd db 3c3h8d', 'p1 cbr 50000', 'p3 cc', 'd db 3d', 'p1 cbr 100000', 'p3 cbr 200000', 'p1 cc', 'd db 6d', 'p1 cbr 100000', 'p3 cbr 200000', 'p1 f']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #66 $1.5K Limit Hold'em'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['LOVE', 'BAKER', 'KIM']
+finishing_stacks = [15000, 4480000, 2005000]
+_time = '0:25:24'
+_note = '''Kim's river raise is shown as RAISE TO 115K (0:26:34), Love's all-in total (Love: 15,000 TO CALL with 15K left), and stays the full limit raise to 200K; Love then folds (FOLD, 0:26:36), so the raise is uncalled. Pot set to the 950,000 shown at 0:26:26 (the pot Kim takes; the 1,065,000 at 0:26:34 counts the uncalled 115K). Cards, board 3c3h8d 3d 6d and Kim's 2M (+550K) checked at 0:25:34-0:26:38.'''

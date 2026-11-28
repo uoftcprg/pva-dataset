@@ -1,0 +1,197 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [17475000, 28200000, 3425000, 6400000, 11850000]
+actions = ['d dh p1 Td8s5s4s', 'd dh p2 JdTh7h6s', 'd dh p3 AhQh8c2c', 'd dh p4 Tc8h7d3h', 'd dh p5 KsKhTs4c', 'p3 f', 'p4 f', 'p5 cc', 'p1 f', 'p2 cc', 'd db 6cQc2d', 'p2 cc', 'p5 cc', 'd db Kd', 'p2 cc', 'p5 cbr 500000', 'p2 cc', 'd db Qd', 'p2 cc', 'p5 cbr 1700000', 'p2 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #57 $25K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 1
+players = ['MARTINEZ', 'LAU', 'ANDREJEVIC', 'TESKA', 'AMOT']
+finishing_stacks = [17375000, 27300000, 3425000, 6400000, 12850000]
+_time = '0:02:42'
+
+[2]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [27300000, 3425000, 6400000, 12850000, 17375000]
+actions = ['d dh p1 Jh8c3c2h', 'd dh p2 QhQcJs2s', 'd dh p3 As8d7c6s', 'd dh p4 Kh8s7d6c', 'd dh p5 AdJcTh7h', 'p3 cbr 500000', 'p4 f', 'p5 f', 'p1 f', 'p2 cc', 'd db 5h8h5s', 'p2 cc', 'p3 cbr 500000', 'p2 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #57 $25K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 2
+players = ['LAU', 'ANDREJEVIC', 'TESKA', 'AMOT', 'MARTINEZ']
+finishing_stacks = [27200000, 2725000, 7200000, 12850000, 17375000]
+_time = '0:05:24'
+
+[3]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [2725000, 7200000, 12850000, 17375000, 27200000]
+actions = ['d dh p1 AhAcJh7s', 'd dh p2 AsKcQh6s', 'd dh p3 Qs9s8d2c', 'd dh p4 KhJc9c4c', 'd dh p5 9d5s3c2d', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cbr 600000', 'p1 cbr 1800000', 'p2 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #57 $25K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 3
+players = ['ANDREJEVIC', 'TESKA', 'AMOT', 'MARTINEZ', 'LAU']
+finishing_stacks = [3525000, 6400000, 12850000, 17375000, 27200000]
+_time = '0:07:12'
+
+[4]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [6400000, 12850000, 17375000, 27200000, 3525000]
+actions = ['d dh p1 KdKcTc7c', 'd dh p2 Ah9s8s5h', 'd dh p3 3s3d3c2c', 'd dh p4 QsJd8h7d', 'd dh p5 6c4d4c2h', 'p3 f', 'p4 cbr 550000', 'p5 f', 'p1 cc', 'p2 cc', 'd db 4hTsJh', 'p1 cc', 'p2 cc', 'p4 cc', 'd db Ks', 'p1 cc', 'p2 cc', 'p4 cc', 'd db 6d', 'p1 cbr 700000', 'p2 f', 'p4 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #57 $25K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 4
+players = ['TESKA', 'AMOT', 'MARTINEZ', 'LAU', 'ANDREJEVIC']
+finishing_stacks = [7700000, 12100000, 17375000, 26650000, 3525000]
+_time = '0:10:42'
+
+[5]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [26850000, 3525000, 7100000, 12000000, 17875000]
+actions = ['d dh p1 AhJh9s2c', 'd dh p2 QsQh9c6d', 'd dh p3 Jc5d4d4c', 'd dh p4 KhKdTs5s', 'd dh p5 Tc8h3c2s', 'p3 f', 'p4 cc', 'p5 f', 'p1 cc', 'p2 cc', 'd db QcAc3h', 'p1 cc', 'p2 cc', 'p4 cc', 'd db 2d', 'p1 cc', 'p2 cbr 575000', 'p4 f', 'p1 cc', 'd db 3d', 'p1 cc', 'p2 cbr 1600000', 'p1 cc', 'p2 sm QsQh9c6d', 'p1 sm']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #57 $25K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 5
+players = ['LAU', 'ANDREJEVIC', 'TESKA', 'AMOT', 'MARTINEZ']
+finishing_stacks = [24425000, 6200000, 7100000, 11750000, 17875000]
+_time = '0:14:12'
+
+[6]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [17125000, 38300000, 5325000, 6600000]
+actions = ['d dh p1 AcKhKd6h', 'd dh p2 Ad7s7c5c', 'd dh p3 QcTc8h3h', 'd dh p4 KcTh5s3c', 'p3 f', 'p4 f', 'p1 cc', 'p2 cc', 'd db 4h9s2c', 'p1 cc', 'p2 cc', 'd db 9h', 'p1 cbr 250000', 'p2 cc', 'd db 7h', 'p1 cbr 750000', 'p2 cc', 'p1 sm AcKhKd6h', 'p2 sm Ad7s7c5c']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #57 $25K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 6
+players = ['MARTINEZ', 'LAU', 'ANDREJEVIC', 'TESKA']
+finishing_stacks = [15875000, 39550000, 5325000, 6600000]
+_time = '0:23:42'
+
+[7]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [16250000, 41000000, 4625000, 5475000]
+actions = ['d dh p1 ????????', 'd dh p2 AsAdQd8s', 'd dh p3 ????????', 'd dh p4 KsKd7s5c', 'p3 f', 'p4 cbr 850000', 'p1 f', 'p2 cbr 2675000', 'p4 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #57 $25K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 7
+players = ['MARTINEZ', 'LAU', 'ANDREJEVIC', 'TESKA']
+finishing_stacks = [16125000, 41975000, 4625000, 4625000]
+_time = '0:27:38'
+
+[8]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [5300000, 15275000, 43525000, 3250000]
+actions = ['d dh p1 AhQhTh3h', 'd dh p2 Kh7h5c3s', 'd dh p3 Qs6h2h2c', 'd dh p4 9h9d9c3d', 'p3 f', 'p4 f', 'p1 cc', 'p2 cc', 'd db 2dAs4s', 'p1 cbr 300000', 'p2 cc', 'd db Tc', 'p1 cbr 900000', 'p2 cbr 4050000', 'p1 cbr 4750000', 'p2 cc', 'p1 sm AhQhTh3h', 'p2 sm Kh7h5c3s', 'd db 7s']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #57 $25K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 8
+players = ['TESKA', 'MARTINEZ', 'LAU', 'ANDREJEVIC']
+finishing_stacks = [0, 20575000, 43525000, 3250000]
+_time = '0:29:22'
+
+[9]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [2950000, 20450000, 43950000]
+actions = ['d dh p1 KhKd2h2c', 'd dh p2 AhTd8c3s', 'd dh p3 8h8d6h4s', 'p3 cbr 1050000', 'p1 cbr 2950000', 'p2 f', 'p3 cc', 'p1 sm KhKd2h2c', 'p3 sm 8h8d6h4s', 'd db AsQdQs', 'd db 4h', 'd db Qh']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #57 $25K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 9
+players = ['ANDREJEVIC', 'MARTINEZ', 'LAU']
+finishing_stacks = [6500000, 19850000, 41000000]
+_time = '0:33:44'
+
+[10]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [41150000, 6500000, 19700000]
+actions = ['d dh p1 AhKd5h4c', 'd dh p2 AdQh9d7h', 'd dh p3 KsTs7c6d', 'p3 f', 'p1 cbr 900000', 'p2 cc', 'd db 4dJdTc', 'p1 cbr 1000000', 'p2 cbr 5100000', 'p1 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #57 $25K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 10
+players = ['LAU', 'ANDREJEVIC', 'MARTINEZ']
+finishing_stacks = [39250000, 8400000, 19700000]
+_time = '0:36:54'
+
+[11]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [8400000, 19700000, 39250000]
+actions = ['d dh p1 ????????', 'd dh p2 AcQcJc6d', 'd dh p3 AsQd6s3c', 'p3 cbr 775000', 'p1 f', 'p2 cc', 'd db 3s6c6h', 'p2 cc', 'p3 cbr 550000', 'p2 cc', 'd db Jh', 'p2 cc', 'p3 cbr 2100000', 'p2 cc', 'd db 2s', 'p2 cc', 'p3 cbr 5500000', 'p2 cc', 'p3 sm AsQd6s3c', 'p2 sm AcQcJc6d']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #57 $25K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 11
+players = ['ANDREJEVIC', 'MARTINEZ', 'LAU']
+finishing_stacks = [8250000, 28775000, 30325000]
+_time = '0:40:02'

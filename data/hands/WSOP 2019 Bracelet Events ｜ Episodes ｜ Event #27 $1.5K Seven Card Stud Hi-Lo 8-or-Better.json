@@ -1,0 +1,726 @@
+[
+ {
+  "time": "0:02:14",
+  "variant": "F7S/8",
+  "players": [
+   "STEIN",
+   "HOURANI",
+   "MIZRACHI",
+   "PAZ-GUTIERREZ",
+   "SOPKO",
+   "GRAY"
+  ],
+  "starting_stacks": [
+   264000,
+   425000,
+   1355000,
+   350000,
+   1184000,
+   1028000
+  ],
+  "antes": [
+   7000,
+   7000,
+   7000,
+   7000,
+   7000,
+   7000
+  ],
+  "small_bet": 30000,
+  "big_bet": 60000,
+  "bring_in": 10000,
+  "actions": [
+   "d dh p5 9s3h2c",
+   "d dh p6 8s2sAh",
+   "p5 pb 10000",
+   "p6 cbr 30000",
+   "p1 f",
+   "p2 f",
+   "p3 f",
+   "p4 f",
+   "p5 f"
+  ],
+  "pot": 82000,
+  "error": null
+ },
+ {
+  "time": "0:03:36",
+  "variant": "F7S/8",
+  "players": [
+   "STEIN",
+   "HOURANI",
+   "MIZRACHI",
+   "PAZ-GUTIERREZ",
+   "SOPKO",
+   "GRAY"
+  ],
+  "starting_stacks": [
+   493000,
+   390000,
+   1372000,
+   125000,
+   1191000,
+   1035000
+  ],
+  "antes": [
+   7000,
+   7000,
+   7000,
+   7000,
+   7000,
+   7000
+  ],
+  "small_bet": 30000,
+  "big_bet": 60000,
+  "bring_in": 10000,
+  "actions": [
+   "d dh p3 9h6h4h",
+   "d dh p6 Ac6c5c",
+   "p3 pb 10000",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 30000",
+   "p1 f",
+   "p2 f",
+   "p3 cc",
+   "d dh p3 3h",
+   "d dh p6 5s",
+   "p6 cbr 30000",
+   "p3 cc",
+   "d dh p3 3d",
+   "d dh p6 Kh",
+   "p6 cbr 60000",
+   "p3 cc",
+   "d dh p3 Qs",
+   "d dh p6 3c",
+   "p6 cbr 60000",
+   "p3 cc",
+   "d dh p3 Jc",
+   "d dh p6 Ah",
+   "p6 cbr 60000",
+   "p3 f"
+  ],
+  "pot": 462000,
+  "error": null
+ },
+ {
+  "time": "0:06:36",
+  "variant": "F7S/8",
+  "players": [
+   "STEIN",
+   "HOURANI",
+   "MIZRACHI",
+   "PAZ-GUTIERREZ",
+   "SOPKO",
+   "GRAY"
+  ],
+  "starting_stacks": [
+   390000,
+   485000,
+   1363000,
+   78000,
+   1028000,
+   1262000
+  ],
+  "antes": [
+   7000,
+   7000,
+   7000,
+   7000,
+   7000,
+   7000
+  ],
+  "small_bet": 30000,
+  "big_bet": 60000,
+  "bring_in": 10000,
+  "actions": [
+   "d dh p1 Kh7d3h",
+   "d dh p4 Ad4h8s",
+   "d dh p5 Ac7c3s",
+   "p1 pb 10000",
+   "p2 f",
+   "p3 f",
+   "p4 cbr 30000",
+   "p5 cbr 60000",
+   "p6 f",
+   "p1 f",
+   "p4 cbr 71000",
+   "p5 cc",
+   "d dh p4 4c",
+   "d dh p5 Qh",
+   "d dh p4 Qd",
+   "d dh p5 Ah",
+   "d dh p4 6h",
+   "d dh p5 3c",
+   "d dh p4 Qs",
+   "d dh p5 Td"
+  ],
+  "pot": 194000,
+  "error": null
+ },
+ {
+  "time": "0:09:48",
+  "variant": "F7S/8",
+  "players": [
+   "STEIN",
+   "HOURANI",
+   "MIZRACHI",
+   "SOPKO",
+   "GRAY"
+  ],
+  "starting_stacks": [
+   365000,
+   470000,
+   1405000,
+   1130000,
+   1235000
+  ],
+  "antes": [
+   10000,
+   10000,
+   10000,
+   10000,
+   10000
+  ],
+  "small_bet": 40000,
+  "big_bet": 80000,
+  "bring_in": 10000,
+  "actions": [
+   "d dh p1 Kd2d6d",
+   "d dh p3 Kc2c3h",
+   "d dh p5 8d4c4h",
+   "p3 pb 10000",
+   "p4 f",
+   "p5 cbr 40000",
+   "p1 cc",
+   "p2 f",
+   "p3 f",
+   "d dh p1 Jd",
+   "d dh p5 8s",
+   "p1 cc",
+   "p5 cbr 40000",
+   "p1 cc",
+   "d dh p1 5s",
+   "d dh p5 Tc",
+   "p1 cc",
+   "p5 cbr 80000",
+   "p1 cc",
+   "d dh p1 Td",
+   "d dh p5 3d",
+   "p1 cbr 80000",
+   "p5 cc",
+   "d dh p1 6s",
+   "d dh p5 8c",
+   "p1 cbr 80000",
+   "p5 cbr 115000",
+   "p1 cc"
+  ],
+  "pot": 770000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:12:26",
+  "variant": "F7S/8",
+  "players": [
+   "HOURANI",
+   "MIZRACHI",
+   "SOPKO",
+   "GRAY"
+  ],
+  "starting_stacks": [
+   170000,
+   1355000,
+   1100000,
+   1980000
+  ],
+  "antes": [
+   10000,
+   10000,
+   10000,
+   10000
+  ],
+  "small_bet": 40000,
+  "big_bet": 80000,
+  "bring_in": 10000,
+  "actions": [
+   "d dh p2 Jd3hJh",
+   "d dh p3 Qs2s7d",
+   "p3 pb 10000",
+   "p4 f",
+   "p1 f",
+   "p2 cbr 40000",
+   "p3 cc",
+   "d dh p2 2d",
+   "d dh p3 3s",
+   "p2 cc",
+   "p3 cc",
+   "d dh p2 Td",
+   "d dh p3 Qh",
+   "p3 cbr 80000",
+   "p2 cbr 160000",
+   "p3 cc",
+   "d dh p2 Ks",
+   "d dh p3 4d",
+   "p2 cbr 80000",
+   "p3 cc",
+   "d dh p2 9d",
+   "d dh p3 Kh",
+   "p2 cc",
+   "p3 cc"
+  ],
+  "pot": 600000,
+  "error": null
+ },
+ {
+  "time": "0:15:40",
+  "variant": "F7S/8",
+  "players": [
+   "HOURANI",
+   "MIZRACHI",
+   "SOPKO",
+   "GRAY"
+  ],
+  "starting_stacks": [
+   325000,
+   955000,
+   1380000,
+   1945000
+  ],
+  "antes": [
+   10000,
+   10000,
+   10000,
+   10000
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "bring_in": 20000,
+  "actions": [
+   "d dh p1 5c3h6s",
+   "d dh p3 Ks4d2d",
+   "d dh p4 As4c5d",
+   "p3 pb 20000",
+   "p4 cbr 50000",
+   "p1 cc",
+   "p2 f",
+   "p3 f",
+   "d dh p1 4h",
+   "d dh p4 7c",
+   "p4 cc",
+   "p1 cbr 50000",
+   "p4 cc",
+   "d dh p1 Qd",
+   "d dh p4 Kc",
+   "p4 cbr 100000",
+   "p1 cbr 200000",
+   "p4 cbr 215000",
+   "p1 cc",
+   "d dh p1 4s",
+   "d dh p4 8d",
+   "d dh p1 Ts",
+   "d dh p4 8h"
+  ],
+  "pot": 690000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:18:46",
+  "variant": "F7S/8",
+  "players": [
+   "MIZRACHI",
+   "SOPKO",
+   "GRAY"
+  ],
+  "starting_stacks": [
+   1095000,
+   1540000,
+   1970000
+  ],
+  "antes": [
+   10000,
+   10000,
+   10000
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "bring_in": 20000,
+  "actions": [
+   "d dh p1 9s5d5h",
+   "d dh p2 6s2h3d",
+   "d dh p3 4d3c8s",
+   "p2 pb 20000",
+   "p3 cbr 50000",
+   "p1 cc",
+   "p2 cc",
+   "d dh p1 4c",
+   "d dh p2 9c",
+   "d dh p3 Tc",
+   "p3 cc",
+   "p1 cbr 50000",
+   "p2 cc",
+   "p3 f",
+   "d dh p1 Th",
+   "d dh p2 5c",
+   "p1 cbr 100000",
+   "p2 cc",
+   "d dh p1 5s",
+   "d dh p2 Qd",
+   "p1 cbr 100000",
+   "p2 cc",
+   "d dh p1 Js",
+   "d dh p2 Kd",
+   "p1 cbr 100000",
+   "p2 f"
+  ],
+  "pot": 780000,
+  "error": null
+ },
+ {
+  "time": "0:21:46",
+  "variant": "F7S/8",
+  "players": [
+   "MIZRACHI",
+   "SOPKO",
+   "GRAY"
+  ],
+  "starting_stacks": [
+   1525000,
+   1190000,
+   1890000
+  ],
+  "antes": [
+   10000,
+   10000,
+   10000
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "bring_in": 20000,
+  "actions": [
+   "d dh p1 Qc2c2h",
+   "d dh p2 4d3cAc",
+   "p1 pb 20000",
+   "p2 cbr 50000",
+   "p3 f",
+   "p1 cc",
+   "d dh p1 4c",
+   "d dh p2 9s",
+   "p2 cbr 50000",
+   "p1 cc",
+   "d dh p1 6d",
+   "d dh p2 3s",
+   "p2 cc",
+   "p1 cbr 100000",
+   "p2 cc",
+   "d dh p1 Ah",
+   "d dh p2 Kh",
+   "p2 cc",
+   "p1 cbr 100000",
+   "p2 f"
+  ],
+  "pot": 530000,
+  "error": null
+ },
+ {
+  "time": "0:23:26",
+  "variant": "F7S/8",
+  "players": [
+   "MIZRACHI",
+   "SOPKO",
+   "GRAY"
+  ],
+  "starting_stacks": [
+   1725000,
+   940000,
+   1940000
+  ],
+  "antes": [
+   10000,
+   10000,
+   10000
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "bring_in": 20000,
+  "actions": [
+   "d dh p1 9d8cAs",
+   "d dh p2 5s4h2s",
+   "p2 pb 20000",
+   "p3 f",
+   "p1 cbr 50000",
+   "p2 cc",
+   "d dh p1 Kh",
+   "d dh p2 Jc",
+   "p1 cbr 50000",
+   "p2 cc",
+   "d dh p1 8h",
+   "d dh p2 5h",
+   "p1 cbr 100000",
+   "p2 cc",
+   "d dh p1 6c",
+   "d dh p2 4c",
+   "p1 cbr 100000",
+   "p2 cc",
+   "d dh p1 9s",
+   "d dh p2 Kd",
+   "p1 cbr 100000",
+   "p2 cc"
+  ],
+  "pot": 830000,
+  "error": null
+ },
+ {
+  "time": "0:26:16",
+  "variant": "F7S/8",
+  "players": [
+   "MIZRACHI",
+   "SOPKO",
+   "GRAY"
+  ],
+  "starting_stacks": [
+   2280000,
+   400000,
+   1925000
+  ],
+  "antes": [
+   20000,
+   20000,
+   20000
+  ],
+  "small_bet": 80000,
+  "big_bet": 160000,
+  "bring_in": 20000,
+  "actions": [
+   "d dh p1 2s2dTd",
+   "d dh p3 Tc5s7c",
+   "p3 pb 20000",
+   "p1 cbr 80000",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 160000,
+  "error": null
+ },
+ {
+  "time": "0:26:56",
+  "variant": "F7S/8",
+  "players": [
+   "MIZRACHI",
+   "SOPKO",
+   "GRAY"
+  ],
+  "starting_stacks": [
+   2340000,
+   380000,
+   1885000
+  ],
+  "antes": [
+   20000,
+   20000,
+   20000
+  ],
+  "small_bet": 80000,
+  "big_bet": 160000,
+  "bring_in": 20000,
+  "actions": [
+   "d dh p1 QdQcTd",
+   "d dh p2 8d5s2h",
+   "p2 pb 20000",
+   "p3 f",
+   "p1 cbr 80000",
+   "p2 cc",
+   "d dh p1 2d",
+   "d dh p2 Ad",
+   "p2 cbr 80000",
+   "p1 cbr 160000",
+   "p2 cbr 240000",
+   "p1 cbr 320000",
+   "p2 cc",
+   "d dh p1 2s",
+   "d dh p2 Jh",
+   "d dh p1 Ks",
+   "d dh p2 Js",
+   "d dh p1 2c",
+   "d dh p2 9h"
+  ],
+  "pot": 780000,
+  "error": null
+ },
+ {
+  "time": "0:31:04",
+  "variant": "F7S/8",
+  "players": [
+   "MIZRACHI",
+   "GRAY"
+  ],
+  "starting_stacks": [
+   2770000,
+   1835000
+  ],
+  "antes": [
+   20000,
+   20000
+  ],
+  "small_bet": 100000,
+  "big_bet": 200000,
+  "bring_in": 30000,
+  "actions": [
+   "d dh p1 Ks9s9h",
+   "d dh p2 Ah5s4c",
+   "p2 pb 30000",
+   "p1 cbr 100000",
+   "p2 cc",
+   "d dh p1 7h",
+   "d dh p2 8c",
+   "p1 cbr 100000",
+   "p2 cbr 200000",
+   "p1 cc",
+   "d dh p1 2c",
+   "d dh p2 Qd",
+   "p2 cc",
+   "p1 cbr 200000",
+   "p2 cc",
+   "d dh p1 2d",
+   "d dh p2 8s",
+   "p2 cbr 200000",
+   "p1 cc",
+   "d dh p1 7c",
+   "d dh p2 Qc",
+   "p2 cbr 200000",
+   "p1 cc"
+  ],
+  "pot": 1840000,
+  "error": null
+ },
+ {
+  "time": "0:34:38",
+  "variant": "F7S/8",
+  "players": [
+   "MIZRACHI",
+   "GRAY"
+  ],
+  "starting_stacks": [
+   2110000,
+   2495000
+  ],
+  "antes": [
+   20000,
+   20000
+  ],
+  "small_bet": 100000,
+  "big_bet": 200000,
+  "bring_in": 30000,
+  "actions": [
+   "d dh p1 Kh6c6h",
+   "d dh p2 Jc9dJs",
+   "p1 pb 30000",
+   "p2 cbr 100000",
+   "p1 cbr 200000",
+   "p2 cc",
+   "d dh p1 4s",
+   "d dh p2 Td",
+   "p2 cc",
+   "p1 cbr 100000",
+   "p2 cc",
+   "d dh p1 4c",
+   "d dh p2 7d",
+   "p1 cbr 200000",
+   "p2 cc",
+   "d dh p1 5c",
+   "d dh p2 Ks",
+   "p1 cbr 200000",
+   "p2 cc",
+   "d dh p1 6s",
+   "d dh p2 Tc",
+   "p1 cbr 200000",
+   "p2 cc"
+  ],
+  "pot": 1840000,
+  "error": null
+ },
+ {
+  "time": "0:37:28",
+  "variant": "F7S/8",
+  "players": [
+   "MIZRACHI",
+   "GRAY"
+  ],
+  "starting_stacks": [
+   3100000,
+   1505000
+  ],
+  "antes": [
+   30000,
+   30000
+  ],
+  "small_bet": 120000,
+  "big_bet": 240000,
+  "bring_in": 30000,
+  "actions": [
+   "d dh p1 As9sQh",
+   "d dh p2 Qd6d9d",
+   "p2 pb 30000",
+   "p1 cbr 120000",
+   "p2 cc",
+   "d dh p1 6s",
+   "d dh p2 Ac",
+   "p2 cc",
+   "p1 cbr 120000",
+   "p2 cc",
+   "d dh p1 Ks",
+   "d dh p2 Td",
+   "p2 cbr 240000",
+   "p1 cc",
+   "d dh p1 5c",
+   "d dh p2 3c",
+   "p2 cbr 240000",
+   "p1 cc",
+   "d dh p1 9c",
+   "d dh p2 Jh",
+   "p2 cc",
+   "p1 cc"
+  ],
+  "pot": 1500000,
+  "error": null
+ },
+ {
+  "time": "0:40:36",
+  "variant": "F7S/8",
+  "players": [
+   "MIZRACHI",
+   "GRAY"
+  ],
+  "starting_stacks": [
+   4115000,
+   490000
+  ],
+  "antes": [
+   30000,
+   30000
+  ],
+  "small_bet": 120000,
+  "big_bet": 240000,
+  "bring_in": 30000,
+  "actions": [
+   "d dh p1 9d3d8d",
+   "d dh p2 AdKs6h",
+   "p2 pb 30000",
+   "p1 cbr 120000",
+   "p2 cc",
+   "d dh p1 9h",
+   "d dh p2 Kh",
+   "p2 cbr 120000",
+   "p1 cbr 240000",
+   "p2 cbr 340000",
+   "p1 cc",
+   "d dh p1 2h",
+   "d dh p2 Td",
+   "d dh p1 3s",
+   "d dh p2 4h",
+   "d dh p1 Ts",
+   "d dh p2 Jc"
+  ],
+  "pot": 980000,
+  "error": null
+ }
+]

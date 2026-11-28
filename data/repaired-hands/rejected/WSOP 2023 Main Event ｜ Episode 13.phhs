@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [134100000, 51400000, 32500000, 24800000, 101500000, 106400000, 117900000, 17500000, 16400000]
+actions = ['d dh p1 9s5c', 'd dh p2 5s3c', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 ????', 'd dh p7 TsTh', 'd dh p8 7h4c', 'd dh p9 AdJc', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 3200000', 'p8 f', 'p9 cbr 16300000', 'p1 f', 'p2 f', 'p7 cbr 29400000', 'p9 cc', 'p7 sm TsTh', 'p9 sm AdJc', 'd db Qc3hQs', 'd db 2h', 'd db 4s']
+event = 'WSOP 2023 Main Event ｜ Episode 13'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['WALTON', 'PRYDRYK', 'HUTCHISON', 'LEWIS', 'WEINMAN', 'JACHTMANN', 'JONES', 'MACEIRAS', 'HOLZNER']
+finishing_stacks = [133300000, 48200000, 32500000, 24800000, 101500000, 106400000, 138300000, 17500000, 0]
+_time = '0:30:32'
+_note = '''Jones's preflop 4-BET TO 16.4M (0:31:16) is Holzner's all-in total (Holzner had 100K behind after 3-BET TO 16.3M at 0:31:02 and shows CALL ALL-IN 100K at 0:31:34), below the 29.4M minimum re-raise, so it is written as the minimum raise to 29.4M and PokerKit returns the uncalled 13M. Cards and board Qc 3h Qs 2h 4s confirmed; Jones finishes with 138M (+20.4M) at 0:32:32.'''

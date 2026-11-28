@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0, 0]
+min_bet = 600000
+starting_stacks = [41650000, 26250000, 14000000, 5925000, 31500000]
+actions = ['d dh p1 QhJs', 'd dh p2 4h4d', 'd dh p3 Tc2h', 'd dh p4 Jh3h', 'd dh p5 9s8s', 'p3 f', 'p4 f', 'p5 cbr 1800000', 'p1 cbr 4600000', 'p2 f', 'p5 cbr 10300000', 'p1 cc', 'd db 3dKdAh', 'p1 cc', 'p5 cbr 21200000', 'p1 f']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #32 $1K Seniors Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['RICHARDSON', 'MASH', 'FONTAINE', 'MATUSOW', 'MCNURLAN']
+finishing_stacks = [31350000, 25050000, 14000000, 5925000, 43000000]
+_time = '0:09:42'
+_note = '''Matusow's hole cards were Jd3d, which clashes with the 3d on the flop; his box clearly shows J♥ 3♥ (0:10:06-0:10:10) and the flop is 3♦ K♦ A♥ (0:12:32). Changed his cards to Jh3h; finishing stacks match the next table graphic (0:12:50: Mash 25.05M, McNurlan 43M, Richardson 31.35M).'''

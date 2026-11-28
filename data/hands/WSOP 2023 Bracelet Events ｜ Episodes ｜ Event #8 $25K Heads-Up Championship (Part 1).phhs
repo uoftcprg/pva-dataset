@@ -1,0 +1,341 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [6000, 12000]
+min_bet = 12000
+starting_stacks = [2400000, 2400000]
+actions = ['d dh p1 As9c', 'd dh p2 Kh2s', 'p2 cbr 30000', 'p1 cbr 100000', 'p2 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #8 $25K Heads-Up Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 1
+players = ['POLK', 'BREWER']
+finishing_stacks = [2430000, 2370000]
+_time = '0:02:42'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [6000, 12000]
+min_bet = 12000
+starting_stacks = [2370000, 2430000]
+actions = ['d dh p1 Th5s', 'd dh p2 Qd2d', 'p2 cbr 28000', 'p1 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #8 $25K Heads-Up Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 2
+players = ['BREWER', 'POLK']
+finishing_stacks = [2358000, 2442000]
+_time = '0:03:52'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [6000, 12000]
+min_bet = 12000
+starting_stacks = [2442000, 2358000]
+actions = ['d dh p1 Tc3d', 'd dh p2 Qs2c', 'p2 cbr 30000', 'p1 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #8 $25K Heads-Up Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 3
+players = ['POLK', 'BREWER']
+finishing_stacks = [2430000, 2370000]
+_time = '0:04:34'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [6000, 12000]
+min_bet = 12000
+starting_stacks = [2370000, 2430000]
+actions = ['d dh p1 Ac4d', 'd dh p2 9s2c', 'p2 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #8 $25K Heads-Up Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 4
+players = ['BREWER', 'POLK']
+finishing_stacks = [2376000, 2424000]
+_time = '0:05:06'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [6000, 12000]
+min_bet = 12000
+starting_stacks = [2424000, 2376000]
+actions = ['d dh p1 6d4s', 'd dh p2 Jh5c', 'p2 cbr 30000', 'p1 cc', 'd db 6hTs4d', 'p1 cc', 'p2 cc', 'd db 9d', 'p1 cbr 40000', 'p2 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #8 $25K Heads-Up Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 5
+players = ['POLK', 'BREWER']
+finishing_stacks = [2454000, 2346000]
+_time = '0:05:24'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [6000, 12000]
+min_bet = 12000
+starting_stacks = [2346000, 2454000]
+actions = ['d dh p1 KhTc', 'd dh p2 Qd9s', 'p2 cbr 28000', 'p1 cc', 'd db KsQs5s', 'p1 cc', 'p2 cbr 12000', 'p1 cc', 'd db Jd', 'p1 cc', 'p2 cc', 'd db 7c', 'p1 cbr 60000', 'p2 cc', 'p1 sm KhTc', 'p2 sm']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #8 $25K Heads-Up Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 6
+players = ['BREWER', 'POLK']
+finishing_stacks = [2446000, 2354000]
+_time = '0:07:00'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [6000, 12000]
+min_bet = 12000
+starting_stacks = [2372000, 2428000]
+actions = ['d dh p1 8d6h', 'd dh p2 Jc9s', 'p2 cbr 30000', 'p1 cc', 'd db 3h3c8c', 'p1 cc', 'p2 cbr 25000', 'p1 cc', 'd db 6s', 'p1 cc', 'p2 cbr 80000', 'p1 cc', 'd db Js', 'p1 cc', 'p2 cbr 270000', 'p1 cc', 'p2 sm Jc9s', 'p1 sm']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #8 $25K Heads-Up Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 7
+players = ['POLK', 'BREWER']
+finishing_stacks = [1967000, 2833000]
+_time = '0:09:24'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [6000, 12000]
+min_bet = 12000
+starting_stacks = [2833000, 1967000]
+actions = ['d dh p1 Jh4s', 'd dh p2 7d2d', 'p2 cbr 28000', 'p1 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #8 $25K Heads-Up Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 8
+players = ['BREWER', 'POLK']
+finishing_stacks = [2821000, 1979000]
+_time = '0:11:36'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [6000, 12000]
+min_bet = 12000
+starting_stacks = [2833000, 1967000]
+actions = ['d dh p1 Kd4h', 'd dh p2 9h5c', 'p2 cbr 28000', 'p1 cc', 'd db 2c5s5h', 'p1 cc', 'p2 cbr 18000', 'p1 cc', 'd db 9c', 'p1 cc', 'p2 cbr 92000', 'p1 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #8 $25K Heads-Up Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 9
+players = ['BREWER', 'POLK']
+finishing_stacks = [2787000, 2013000]
+_time = '0:13:02'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [8000, 16000]
+min_bet = 16000
+starting_stacks = [2534000, 2266000]
+actions = ['d dh p1 7c2h', 'd dh p2 Jd9s', 'p2 cbr 38000', 'p1 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #8 $25K Heads-Up Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 10
+players = ['POLK', 'BREWER']
+finishing_stacks = [2518000, 2282000]
+_time = '0:26:24'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [8000, 16000]
+min_bet = 16000
+starting_stacks = [2282000, 2518000]
+actions = ['d dh p1 Ah6d', 'd dh p2 Tc6s', 'p2 cbr 36000', 'p1 cc', 'd db 7dQd7c', 'p1 cc', 'p2 cbr 22000', 'p1 cc', 'd db 5h', 'p1 cc', 'p2 cc', 'd db Jh', 'p1 cc', 'p2 cbr 80000', 'p1 cc', 'p2 sm Tc6s', 'p1 sm Ah6d']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #8 $25K Heads-Up Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 11
+players = ['BREWER', 'POLK']
+finishing_stacks = [2420000, 2380000]
+_time = '0:26:42'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [2380000, 2420000]
+actions = ['d dh p1 Kc6h', 'd dh p2 Qd9h', 'p2 cbr 45000', 'p1 cbr 180000', 'p2 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #8 $25K Heads-Up Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 12
+players = ['POLK', 'BREWER']
+finishing_stacks = [2425000, 2375000]
+_time = '0:29:12'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [2375000, 2425000]
+actions = ['d dh p1 9s8s', 'd dh p2 6c5d', 'p2 cbr 45000', 'p1 cbr 180000', 'p2 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #8 $25K Heads-Up Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 13
+players = ['BREWER', 'POLK']
+finishing_stacks = [2420000, 2380000]
+_time = '0:29:54'
+
+[14]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [2460000, 2340000]
+actions = ['d dh p1 KsKh', 'd dh p2 QsQh', 'p2 cbr 45000', 'p1 cbr 180000', 'p2 cbr 490000', 'p1 cbr 2340000', 'p2 cc', 'p1 sm KsKh', 'p2 sm QsQh', 'd db 6s8h5c', 'd db 5s', 'd db Qd']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #8 $25K Heads-Up Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 14
+players = ['BREWER', 'POLK']
+finishing_stacks = [120000, 4680000]
+_time = '0:31:10'
+
+[15]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [4676000, 124000]
+actions = ['d dh p1 Td8c', 'd dh p2 8s6h', 'p2 cbr 124000', 'p1 cc', 'p2 sm 8s6h', 'p1 sm Td8c', 'd db 4s6dJh', 'd db 5d', 'd db Qs']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #8 $25K Heads-Up Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 15
+players = ['POLK', 'BREWER']
+finishing_stacks = [4552000, 248000]
+_time = '0:35:36'
+
+[16]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [4542000, 258000]
+actions = ['d dh p1 4c3d', 'd dh p2 Ts4s', 'p2 cc', 'p1 cc', 'd db AhKhQh', 'p1 cc', 'p2 cbr 25000', 'p1 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #8 $25K Heads-Up Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 16
+players = ['POLK', 'BREWER']
+finishing_stacks = [4517000, 283000]
+_time = '0:38:54'
+
+[17]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [283000, 4517000]
+actions = ['d dh p1 Kd2c', 'd dh p2 5h3d', 'p2 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #8 $25K Heads-Up Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 17
+players = ['BREWER', 'POLK']
+finishing_stacks = [293000, 4507000]
+_time = '0:39:36'
+
+[18]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [4507000, 293000]
+actions = ['d dh p1 9d7c', 'd dh p2 Ah8s', 'p2 cbr 293000', 'p1 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #8 $25K Heads-Up Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 18
+players = ['POLK', 'BREWER']
+finishing_stacks = [4482000, 318000]
+_time = '0:40:06'
+
+[19]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [318000, 4482000]
+actions = ['d dh p1 8s8c', 'd dh p2 KdJd', 'p2 cbr 50000', 'p1 cbr 318000', 'p2 cc', 'p1 sm 8s8c', 'p2 sm KdJd', 'd db Ks9cAc', 'd db 6d', 'd db Jc']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #8 $25K Heads-Up Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 19
+players = ['BREWER', 'POLK']
+finishing_stacks = [0, 4800000]
+_time = '0:40:42'

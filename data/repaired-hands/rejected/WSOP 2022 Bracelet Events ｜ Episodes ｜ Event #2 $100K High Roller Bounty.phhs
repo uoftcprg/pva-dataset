@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 150000, 0]
+blinds_or_straddles = [100000, 150000, 0]
+min_bet = 150000
+starting_stacks = [2600000, 11150000, 13850000]
+actions = ['d dh p1 Ac8c', 'd dh p2 9h6d', 'd dh p3 JsJc', 'p3 cbr 350000', 'p1 cbr 2400000', 'p2 f', 'p3 cbr 4450000', 'p1 cc', 'p3 sm JsJc', 'p1 sm Ac8c', 'd db Qd3sKh', 'd db Kc', 'd db 5d']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #2 $100K High Roller Bounty'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['SAMMARTINO', 'KORNUTH', 'PETERS']
+finishing_stacks = [0, 10850000, 16750000]
+_time = '0:27:54'
+_note = '''Peters's 4-bet is shown as 4-BET TO 2.6M (0:28:40), Sammartino's all-in total after Sammartino's 3-bet to 2.4M left him 200K, which is below the 4.45M minimum re-raise; it is written as a raise to 4.45M and PokerKit returns the uncalled 1.85M. Sammartino calls all-in 200K (0:28:44, pot 5,500,000), the board Qd3sKh Kc 5d (0:29:14-0:29:56) holds for Peters's jacks, and Peters ends with 16.8M (+2.9M at 0:29:58).'''

@@ -1,0 +1,35 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [9075000, 18450000, 6225000, 3550000, 24025000, 1875000]
+actions = ['d dh p1 8s3h', 'd dh p2 AcQh', 'd dh p3 Kh5s', 'd dh p4 9h9d', 'd dh p5 5d2d', 'd dh p6 6h2s', 'p3 f', 'p4 cbr 2000000', 'p5 f', 'p6 f', 'p1 f', 'p2 cbr 3600000', 'p4 cc', 'p2 sm AcQh', 'p4 sm 9h9d', 'd db 6d7sAs', 'd db Kd', 'd db Ks']
+event = '''WSOP 2024 Bracelet Events ｜ Event #12 $1.5K No-Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['FAN', 'SPASOV', 'DUBE', 'PALAU', 'GORDON', 'YEA']
+finishing_stacks = [8875000, 22200000, 6225000, 0, 24025000, 1875000]
+_time = '1:59:30'
+_note = '''Spasov's 3-bet is shown as 3-BET TO 3.55M (2:01:14), Palau's all-in total, since Palau had only 1.55M left after raising to 2M; written as the minimum legal re-raise to 3.6M (the uncalled part is returned). Positions follow the corrected header at 2:00:30 (Yea D, Fan SB, Spasov BB); Spasov wins +3.75M to 22M on 6d 7s As Kd Ks (2:02:20), matching the 2:02:24 header. Caution: the blinds are as broadcast (200K/400K-400K), but that level, shown only from 1:56:24 to 2:07:52 between 125K/250K and 150K/300K (2:08:24-2:56:54), is probably a graphics error for 150K/300K-300K.'''
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0]
+min_bet = 500000
+starting_stacks = [14025000, 29875000, 18050000, 1250000]
+actions = ['d dh p1 Qc2c', 'd dh p2 7h7c', 'd dh p3 5s4d', 'd dh p4 Ks8d', 'p3 f', 'p4 cbr 1200000', 'p1 f', 'p2 cbr 1900000', 'p4 cc', 'p2 sm 7h7c', 'p4 sm Ks8d', 'd db 4c2h9d', 'd db Ts', 'd db 4h']
+event = '''WSOP 2024 Bracelet Events ｜ Event #12 $1.5K No-Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['SPASOV', 'GORDON', 'YEA', 'FAN']
+finishing_stacks = [13775000, 31375000, 18050000, 0]
+_time = '4:15:30'
+_note = '''Gordon's 3-bet is shown as 3-BET TO 1.25M (4:16:36), Fan's all-in total, since Fan had only 50K left after raising to 1.2M; written as the minimum legal re-raise to 1.9M (the uncalled part is returned). Fan ALL IN 1.25M, pot 3,250,000 (4:16:38); Gordon wins +1.5M on 4c 2h 9d Ts 4h (4:17:44), matching the 4:18:18 header (Gordon 31,375,000).'''

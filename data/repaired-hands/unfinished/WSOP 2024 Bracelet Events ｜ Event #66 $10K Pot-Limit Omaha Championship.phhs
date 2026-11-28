@@ -1,0 +1,17 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [750000, 23550000, 8150000, 4775000, 11875000]
+actions = ['d dh p1 Kd8c6s3c', 'd dh p2 KcQh9c8d', 'd dh p3 AcJd2d2c', 'd dh p4 KhTd5d4s', 'd dh p5 AsQsJs5h', 'p3 cc', 'p4 f', 'p5 cc', 'p1 f', 'p2 cc', 'd db 4hAh4c', 'p2 cc', 'p3 cc', 'p5 cbr 200000', 'p2 f', 'p3 cc', 'd db Ks', 'p3 cc', 'p5 cc', 'd db Jc', 'p3 cc', 'p5 cc', 'p3 sm AcJd2d2c', 'p5 sm AsQsJs5h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #66 $10K Pot-Limit Omaha Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['LAHMANI', 'ADKINS', 'NAKACHE', 'NGUYEN', 'BOWERS']
+finishing_stacks = [650000, 23150000, 8400000, 4775000, 12125000]
+_time = '0:32:42'
+_note = '''Added the river checks: NAKACHE's CHECK is shown at 0:35:07-0:35:08 (clip), BOWERS's check behind is not shown but the pot stays 1,300,000 and both players get back their share of the chopped pot (✓ 250K each, 0:35:09-0:35:10). The finishing stacks match the next TABLE line (0:35:24).'''

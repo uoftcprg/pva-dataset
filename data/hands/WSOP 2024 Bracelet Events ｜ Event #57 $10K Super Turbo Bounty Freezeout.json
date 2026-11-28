@@ -1,0 +1,3332 @@
+[
+ {
+  "time": "0:00:30",
+  "variant": "NT",
+  "players": [
+   "SAOUT",
+   "BOIKA",
+   "JOHNSON",
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI",
+   "GEILICH",
+   "ROCCO",
+   "BUELL"
+  ],
+  "starting_stacks": [
+   4085000,
+   5360000,
+   1605000,
+   4500000,
+   2670000,
+   2100000,
+   1250000,
+   3180000,
+   4225000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 9s2d",
+   "d dh p2 Qd5c",
+   "d dh p3 9d4d",
+   "d dh p4 Jd8d",
+   "d dh p5 Jc8h",
+   "d dh p6 Ks7h",
+   "d dh p7 5h3c",
+   "d dh p8 Th5s",
+   "d dh p9 Ad2c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p9 f",
+   "p1 f"
+  ],
+  "pot": 400000,
+  "error": null
+ },
+ {
+  "time": "0:02:00",
+  "variant": "NT",
+  "players": [
+   "BOIKA",
+   "JOHNSON",
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI",
+   "GEILICH",
+   "ROCCO",
+   "BUELL",
+   "SAOUT"
+  ],
+  "starting_stacks": [
+   5440000,
+   1605000,
+   4500000,
+   2670000,
+   2100000,
+   1250000,
+   3180000,
+   4225000,
+   4005000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 5d2c",
+   "d dh p2 Td2s",
+   "d dh p3 3h2h",
+   "d dh p4 Jc9d",
+   "d dh p5 7c5c",
+   "d dh p6 Qc4h",
+   "d dh p7 8d6c",
+   "d dh p8 Kc7s",
+   "d dh p9 Ah2d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p9 f",
+   "p1 cbr 320000",
+   "p2 f"
+  ],
+  "pot": 640000,
+  "error": null
+ },
+ {
+  "time": "0:04:00",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI",
+   "GEILICH",
+   "ROCCO",
+   "BUELL",
+   "SAOUT",
+   "BOIKA"
+  ],
+  "starting_stacks": [
+   1285000,
+   4500000,
+   2670000,
+   2100000,
+   1250000,
+   3180000,
+   4225000,
+   4005000,
+   5760000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 3s2s",
+   "d dh p2 Kc8s",
+   "d dh p3 AcTs",
+   "d dh p4 Kh8c",
+   "d dh p5 9h6h",
+   "d dh p6 5h4h",
+   "d dh p7 Tc6c",
+   "d dh p8 Qc2d",
+   "d dh p9 8d3h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p9 f",
+   "p1 cc",
+   "p2 cbr 1285000",
+   "p1 f"
+  ],
+  "pot": 1605000,
+  "error": null
+ },
+ {
+  "time": "0:05:24",
+  "variant": "NT",
+  "players": [
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI",
+   "GEILICH",
+   "ROCCO",
+   "BUELL",
+   "SAOUT",
+   "BOIKA",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   4660000,
+   2670000,
+   2100000,
+   1250000,
+   3180000,
+   4225000,
+   4005000,
+   5760000,
+   1125000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 KsKd",
+   "d dh p2 9h5s",
+   "d dh p3 Ah3h",
+   "d dh p4 9d3c",
+   "d dh p5 Js2s",
+   "d dh p6 Qs4c",
+   "d dh p7 Jh9s",
+   "d dh p8 Tc7s",
+   "d dh p9 8s4d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p9 f",
+   "p1 cbr 400000",
+   "p2 f"
+  ],
+  "pot": 720000,
+  "error": null
+ },
+ {
+  "time": "0:07:42",
+  "variant": "NT",
+  "players": [
+   "FUNARO",
+   "NAKANISHI",
+   "GEILICH",
+   "ROCCO",
+   "BUELL",
+   "SAOUT",
+   "BOIKA",
+   "JOHNSON",
+   "WEIS"
+  ],
+  "starting_stacks": [
+   2350000,
+   2100000,
+   1250000,
+   3180000,
+   4225000,
+   4005000,
+   5760000,
+   1125000,
+   4980000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 7c3d",
+   "d dh p2 Tc9h",
+   "d dh p3 Ad4h",
+   "d dh p4 As3s",
+   "d dh p5 8d3c",
+   "d dh p6 Kc4s",
+   "d dh p8 8s2s",
+   "d dh p9 KhJs",
+   "p3 f",
+   "p4 cbr 320000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p9 f",
+   "p1 f",
+   "p2 cc",
+   "d db 6cTh5s",
+   "p2 cc",
+   "p4 cbr 160000",
+   "p2 cbr 510000",
+   "p4 cbr 860000",
+   "p2 cbr 1620000",
+   "p4 f"
+  ],
+  "pot": 3360000,
+  "error": null
+ },
+ {
+  "time": "0:15:24",
+  "variant": "NT",
+  "players": [
+   "NAKANISHI",
+   "GEILICH",
+   "ROCCO",
+   "BUELL",
+   "SAOUT",
+   "BOIKA",
+   "JOHNSON",
+   "WEIS",
+   "FUNARO"
+  ],
+  "starting_stacks": [
+   3360000,
+   1250000,
+   2000000,
+   4225000,
+   4005000,
+   5760000,
+   1125000,
+   4980000,
+   2270000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Qs8c",
+   "d dh p2 8h6c",
+   "d dh p3 KsKd",
+   "d dh p4 Td5h",
+   "d dh p5 Js2c",
+   "d dh p6 Ah4h",
+   "d dh p7 QhJh",
+   "d dh p8 6h6d",
+   "d dh p9 4s2s",
+   "p3 cbr 400000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p9 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "0:16:54",
+  "variant": "NT",
+  "players": [
+   "GEILICH",
+   "ROCCO",
+   "BUELL",
+   "SAOUT",
+   "BOIKA",
+   "JOHNSON",
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI"
+  ],
+  "starting_stacks": [
+   850000,
+   2500000,
+   4225000,
+   4005000,
+   5760000,
+   1125000,
+   4980000,
+   2270000,
+   3260000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 8h2s",
+   "d dh p2 5c3h",
+   "d dh p3 Qd7d",
+   "d dh p4 8d2c",
+   "d dh p5 KcJh",
+   "d dh p6 Qc6s",
+   "d dh p7 5h2h",
+   "d dh p8 Ks9h",
+   "d dh p9 Ah3c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 400000",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p9 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "0:18:24",
+  "variant": "NT",
+  "players": [
+   "ROCCO",
+   "BUELL",
+   "SAOUT",
+   "BOIKA",
+   "JOHNSON",
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI",
+   "GEILICH"
+  ],
+  "starting_stacks": [
+   2100000,
+   4225000,
+   4005000,
+   6260000,
+   1125000,
+   4980000,
+   2270000,
+   3260000,
+   750000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 9d6h",
+   "d dh p2 Tc3s",
+   "d dh p3 9c5s",
+   "d dh p4 8s4s",
+   "d dh p5 Qs5c",
+   "d dh p6 6s5h",
+   "d dh p7 Td8d",
+   "d dh p8 Kd2d",
+   "d dh p9 Qc9s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p9 cbr 650000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1150000,
+  "error": null
+ },
+ {
+  "time": "0:20:30",
+  "variant": "NT",
+  "players": [
+   "BUELL",
+   "SAOUT",
+   "BOIKA",
+   "JOHNSON",
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI",
+   "GEILICH",
+   "ROCCO"
+  ],
+  "starting_stacks": [
+   3825000,
+   4005000,
+   6260000,
+   1125000,
+   4980000,
+   2270000,
+   3260000,
+   1250000,
+   2000000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Ks5c",
+   "d dh p2 6s2s",
+   "d dh p3 8s7s",
+   "d dh p4 6h6d",
+   "d dh p5 Qc5s",
+   "d dh p6 QsJc",
+   "d dh p7 4s4c",
+   "d dh p8 Qh8h",
+   "d dh p9 AdQd",
+   "p3 f",
+   "p4 cbr 1125000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p9 cc",
+   "p1 f",
+   "p2 f",
+   "d db 3hJhJd",
+   "d db As",
+   "d db Js"
+  ],
+  "pot": 2750000,
+  "error": null
+ },
+ {
+  "time": "0:23:18",
+  "variant": "NT",
+  "players": [
+   "SAOUT",
+   "BOIKA",
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI",
+   "GEILICH",
+   "ROCCO",
+   "BUELL"
+  ],
+  "starting_stacks": [
+   3605000,
+   6260000,
+   4980000,
+   2270000,
+   3260000,
+   1250000,
+   3625000,
+   3725000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Td9h",
+   "d dh p2 KhQs",
+   "d dh p3 Js8d",
+   "d dh p4 9d4h",
+   "d dh p5 Ac2c",
+   "d dh p6 Ah4d",
+   "d dh p8 6d3d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 1050000",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 cbr 1250000",
+   "p6 cc",
+   "d db 6cKd8h",
+   "d db Th",
+   "d db 5d"
+  ],
+  "pot": 2800000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:26:00",
+  "variant": "NT",
+  "players": [
+   "BOIKA",
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO",
+   "BUELL",
+   "SAOUT"
+  ],
+  "starting_stacks": [
+   7610000,
+   4980000,
+   2270000,
+   3260000,
+   3625000,
+   3725000,
+   3505000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 6c5d",
+   "d dh p2 QsJh",
+   "d dh p3 Ac7s",
+   "d dh p4 Kh9d",
+   "d dh p5 AsAd",
+   "d dh p6 Td8d",
+   "d dh p7 8s8c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 400000",
+   "p6 f",
+   "p7 cbr 3505000",
+   "p1 f",
+   "p2 f",
+   "p5 cc",
+   "d db Th9h4d",
+   "d db 5h",
+   "d db 9s"
+  ],
+  "pot": 7510000,
+  "error": null
+ },
+ {
+  "time": "0:32:00",
+  "variant": "NT",
+  "players": [
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO",
+   "BUELL",
+   "SAOUT",
+   "BOIKA"
+  ],
+  "starting_stacks": [
+   4580000,
+   2270000,
+   3260000,
+   7630000,
+   3725000,
+   70000,
+   7510000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 KdQd",
+   "d dh p2 7c4s",
+   "d dh p3 5h3s",
+   "d dh p4 9h7h",
+   "d dh p5 Tc6h",
+   "d dh p6 Qs9c",
+   "d dh p7 Jh6s",
+   "p3 f",
+   "p4 cbr 500000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 4580000",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 5580000,
+  "error": null
+ },
+ {
+  "time": "0:33:42",
+  "variant": "NT",
+  "players": [
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO",
+   "BUELL",
+   "SAOUT",
+   "BOIKA",
+   "WEIS"
+  ],
+  "starting_stacks": [
+   1770000,
+   3260000,
+   7130000,
+   3725000,
+   70000,
+   7510000,
+   5580000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Qd8s",
+   "d dh p2 7h7c",
+   "d dh p3 6s3d",
+   "d dh p4 6h5h",
+   "d dh p5 4s2c",
+   "d dh p6 Kh5c",
+   "d dh p7 9h4d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 500000",
+   "p7 f",
+   "p1 f",
+   "p2 cbr 3010000",
+   "p6 f"
+  ],
+  "pot": 3885000,
+  "error": null
+ },
+ {
+  "time": "0:35:36",
+  "variant": "NT",
+  "players": [
+   "NAKANISHI",
+   "ROCCO",
+   "BUELL",
+   "SAOUT",
+   "BOIKA",
+   "WEIS",
+   "FUNARO"
+  ],
+  "starting_stacks": [
+   3885000,
+   7130000,
+   3725000,
+   70000,
+   7010000,
+   5580000,
+   1645000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 4d2d",
+   "d dh p2 Kd4c",
+   "d dh p3 8s7c",
+   "d dh p4 Td3h",
+   "d dh p5 6h6c",
+   "d dh p6 Jc7s",
+   "d dh p7 AhQd",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 500000",
+   "p6 f",
+   "p7 cbr 1645000",
+   "p1 f",
+   "p2 f",
+   "p5 cc",
+   "d db 4sAs5c",
+   "d db Jh",
+   "d db 7d"
+  ],
+  "pot": 3915000,
+  "error": null
+ },
+ {
+  "time": "0:38:48",
+  "variant": "NT",
+  "players": [
+   "ROCCO",
+   "BUELL",
+   "SAOUT",
+   "BOIKA",
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI"
+  ],
+  "starting_stacks": [
+   6630000,
+   3725000,
+   70000,
+   5365000,
+   5580000,
+   3915000,
+   3760000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Ks4d",
+   "d dh p2 AhAd",
+   "d dh p3 Tc5d",
+   "d dh p4 KhJd",
+   "d dh p5 Jh5c",
+   "d dh p7 Th7c",
+   "p3 cbr 70000",
+   "p4 cbr 500000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 cc",
+   "d db 3s2h5s",
+   "p2 cc",
+   "p4 cc",
+   "d db 9c",
+   "p2 cbr 350000",
+   "p4 f",
+   "d db 2d"
+  ],
+  "pot": 1795000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:43:18",
+  "variant": "NT",
+  "players": [
+   "BUELL",
+   "BOIKA",
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO"
+  ],
+  "starting_stacks": [
+   4420000,
+   4865000,
+   5580000,
+   3915000,
+   3760000,
+   6505000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 AhJd",
+   "d dh p2 6s2d",
+   "d dh p3 8h2h",
+   "d dh p4 6h5c",
+   "d dh p5 Th3h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 500000",
+   "p1 cbr 4420000",
+   "p2 f",
+   "p6 f"
+  ],
+  "pot": 5420000,
+  "error": null
+ },
+ {
+  "time": "0:45:06",
+  "variant": "NT",
+  "players": [
+   "BOIKA",
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO",
+   "BUELL"
+  ],
+  "starting_stacks": [
+   4365000,
+   5580000,
+   3915000,
+   3760000,
+   6005000,
+   5420000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 5s2s",
+   "d dh p2 Ts7d",
+   "d dh p3 Ah2c",
+   "d dh p4 9s9c",
+   "d dh p5 6d3h",
+   "d dh p6 KhTc",
+   "p3 f",
+   "p4 cbr 500000",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1125000,
+  "error": null
+ },
+ {
+  "time": "0:46:30",
+  "variant": "NT",
+  "players": [
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO",
+   "BUELL",
+   "BOIKA"
+  ],
+  "starting_stacks": [
+   5080000,
+   3915000,
+   4385000,
+   6005000,
+   5420000,
+   4240000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Jd9h",
+   "d dh p2 Js9d",
+   "d dh p3 5s2h",
+   "d dh p4 7h5h",
+   "d dh p5 Ac6h",
+   "d dh p6 6c2s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 3665000",
+   "p2 f"
+  ],
+  "pot": 4165000,
+  "error": null
+ },
+ {
+  "time": "0:48:12",
+  "variant": "NT",
+  "players": [
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO",
+   "BUELL",
+   "BOIKA",
+   "WEIS"
+  ],
+  "starting_stacks": [
+   3415000,
+   4385000,
+   6005000,
+   5420000,
+   4240000,
+   5580000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Ad2d",
+   "d dh p2 9c3d",
+   "d dh p3 5s4c",
+   "d dh p4 Js8c",
+   "d dh p5 6c2s",
+   "d dh p6 Jc5d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 3415000",
+   "p2 f"
+  ],
+  "pot": 3915000,
+  "error": null
+ },
+ {
+  "time": "0:49:30",
+  "variant": "NT",
+  "players": [
+   "NAKANISHI",
+   "ROCCO",
+   "BUELL",
+   "BOIKA",
+   "WEIS",
+   "FUNARO"
+  ],
+  "starting_stacks": [
+   3885000,
+   6005000,
+   5420000,
+   4240000,
+   5580000,
+   3915000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 9d4c",
+   "d dh p2 Jh8s",
+   "d dh p3 ThTc",
+   "d dh p4 Ad4s",
+   "d dh p5 AsKc",
+   "d dh p6 KdJc",
+   "p3 cbr 675000",
+   "p4 f",
+   "p5 cbr 5420000",
+   "p6 f",
+   "p1 f",
+   "p2 f",
+   "p3 cc",
+   "d db 7h7c9c",
+   "d db Ks",
+   "d db 3c"
+  ],
+  "pot": 11590000,
+  "error": null
+ },
+ {
+  "time": "0:52:18",
+  "variant": "NT",
+  "players": [
+   "ROCCO",
+   "BOIKA",
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI"
+  ],
+  "starting_stacks": [
+   5405000,
+   4240000,
+   11750000,
+   3915000,
+   3735000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p2 7c6h",
+   "d dh p3 KcJh",
+   "d dh p4 Ts3c",
+   "d dh p5 Kd2s",
+   "p3 cbr 600000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "0:55:30",
+  "variant": "NT",
+  "players": [
+   "BOIKA",
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO"
+  ],
+  "starting_stacks": [
+   3640000,
+   12500000,
+   3915000,
+   3735000,
+   5255000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Ah7s",
+   "d dh p2 Ts5c",
+   "d dh p3 9c7c",
+   "d dh p4 Qd7h",
+   "d dh p5 Jd8c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 3000000",
+   "p2 f"
+  ],
+  "pot": 3600000,
+  "error": null
+ },
+ {
+  "time": "0:56:36",
+  "variant": "NT",
+  "players": [
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO",
+   "BOIKA"
+  ],
+  "starting_stacks": [
+   11900000,
+   3915000,
+   3735000,
+   5255000,
+   4240000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 4d3d",
+   "d dh p2 Jh2d",
+   "d dh p3 7c2s",
+   "d dh p4 Ac5c",
+   "d dh p5 Ks5d",
+   "p3 f",
+   "p4 cbr 5255000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 6005000,
+  "error": null
+ },
+ {
+  "time": "0:57:42",
+  "variant": "NT",
+  "players": [
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO",
+   "BOIKA",
+   "WEIS"
+  ],
+  "starting_stacks": [
+   3315000,
+   3735000,
+   6005000,
+   4240000,
+   11750000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 7s3d",
+   "d dh p2 Jh7h",
+   "d dh p3 Qh5d",
+   "d dh p4 9s8c",
+   "d dh p5 6h5c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 750000,
+  "error": null
+ },
+ {
+  "time": "0:59:00",
+  "variant": "NT",
+  "players": [
+   "NAKANISHI",
+   "ROCCO",
+   "BOIKA",
+   "WEIS",
+   "FUNARO"
+  ],
+  "starting_stacks": [
+   3885000,
+   6005000,
+   4240000,
+   11750000,
+   3165000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Td9s",
+   "d dh p2 8d7d",
+   "d dh p3 9h9c",
+   "d dh p4 Jc4c",
+   "d dh p5 Th7s",
+   "p3 cbr 600000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 5d4d5h",
+   "p2 cbr 350000",
+   "p3 cbr 850000",
+   "p2 cbr 1350000",
+   "p3 cbr 3640000",
+   "p2 cc",
+   "d db Qc"
+  ],
+  "pot": 8930000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "1:04:54",
+  "variant": "NT",
+  "players": [
+   "ROCCO",
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI"
+  ],
+  "starting_stacks": [
+   10395000,
+   11750000,
+   3165000,
+   3735000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Ks4c",
+   "d dh p2 AhAd",
+   "d dh p3 Jh8d",
+   "d dh p4 Jd2d",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cbr 950000",
+   "p1 f"
+  ],
+  "pot": 1550000,
+  "error": null
+ },
+ {
+  "time": "1:08:06",
+  "variant": "NT",
+  "players": [
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO"
+  ],
+  "starting_stacks": [
+   12050000,
+   3165000,
+   3735000,
+   10095000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 5s4d",
+   "d dh p2 Jd3c",
+   "d dh p3 8d6h",
+   "d dh p4 Jh7h",
+   "p3 f",
+   "p4 cbr 600000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "1:09:24",
+  "variant": "NT",
+  "players": [
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO",
+   "WEIS"
+  ],
+  "starting_stacks": [
+   2565000,
+   3735000,
+   10845000,
+   11900000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 9d6s",
+   "d dh p2 9s4d",
+   "d dh p3 Qc7c",
+   "d dh p4 7d3d",
+   "p3 cbr 800000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "1:10:24",
+  "variant": "NT",
+  "players": [
+   "NAKANISHI",
+   "ROCCO",
+   "WEIS",
+   "FUNARO"
+  ],
+  "starting_stacks": [
+   2935000,
+   11845000,
+   11900000,
+   2365000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 9s5s",
+   "d dh p2 Kh8c",
+   "d dh p3 AdJs",
+   "d dh p4 Qh7c",
+   "p3 cbr 800000",
+   "p4 f",
+   "p1 f",
+   "p2 cc",
+   "d db 9cQc4d",
+   "p2 cc",
+   "p3 cbr 650000",
+   "p2 f"
+  ],
+  "pot": 2850000,
+  "error": null
+ },
+ {
+  "time": "1:12:54",
+  "variant": "NT",
+  "players": [
+   "ROCCO",
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI"
+  ],
+  "starting_stacks": [
+   10645000,
+   13300000,
+   2365000,
+   2735000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Jc9s",
+   "d dh p2 Qh5s",
+   "d dh p3 8s2s",
+   "d dh p4 KcJs",
+   "p3 f",
+   "p4 cbr 2735000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 3735000,
+  "error": null
+ },
+ {
+  "time": "1:14:18",
+  "variant": "NT",
+  "players": [
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO"
+  ],
+  "starting_stacks": [
+   12500000,
+   2365000,
+   3735000,
+   10445000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 4d2s",
+   "d dh p2 7c3d",
+   "d dh p3 7s5s",
+   "d dh p4 Kc3h",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "1:15:24",
+  "variant": "NT",
+  "players": [
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO",
+   "WEIS"
+  ],
+  "starting_stacks": [
+   2565000,
+   3735000,
+   10445000,
+   12300000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 KhJs",
+   "d dh p2 Jc7d",
+   "d dh p3 9d6s",
+   "d dh p4 QhJd",
+   "p3 f",
+   "p4 cbr 3335000",
+   "p1 cbr 2565000",
+   "p2 f",
+   "d db Ts5s7c",
+   "d db 8s",
+   "d db Qs"
+  ],
+  "pot": 6700000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "1:18:06",
+  "variant": "NT",
+  "players": [
+   "NAKANISHI",
+   "ROCCO",
+   "WEIS",
+   "FUNARO"
+  ],
+  "starting_stacks": [
+   2935000,
+   10445000,
+   9735000,
+   5930000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 3s2h",
+   "d dh p2 Qd8c",
+   "d dh p3 7h2s",
+   "d dh p4 Qc9c",
+   "p3 f",
+   "p4 cbr 4000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 5000000,
+  "error": null
+ },
+ {
+  "time": "1:20:12",
+  "variant": "NT",
+  "players": [
+   "ROCCO",
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI"
+  ],
+  "starting_stacks": [
+   9645000,
+   9735000,
+   6930000,
+   2735000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Jd8c",
+   "d dh p2 8s7d",
+   "d dh p3 QdTd",
+   "d dh p4 As9c",
+   "p3 cbr 800000",
+   "p4 cbr 2735000",
+   "p1 f",
+   "p2 f",
+   "p3 cc",
+   "d db 4cKd9d",
+   "d db 8h",
+   "d db 3c"
+  ],
+  "pot": 6470000,
+  "error": null
+ },
+ {
+  "time": "1:23:36",
+  "variant": "NT",
+  "players": [
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO"
+  ],
+  "starting_stacks": [
+   8935000,
+   4195000,
+   6470000,
+   9445000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Ks4c",
+   "d dh p2 As4d",
+   "d dh p3 QsTs",
+   "d dh p4 9d3h",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 3795000",
+   "p2 cc",
+   "d db 8d3c7h",
+   "d db Qd",
+   "d db 6d"
+  ],
+  "pot": 7990000,
+  "error": null
+ },
+ {
+  "time": "1:26:42",
+  "variant": "NT",
+  "players": [
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO",
+   "WEIS"
+  ],
+  "starting_stacks": [
+   7990000,
+   6470000,
+   9445000,
+   5140000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 8s8d",
+   "d dh p2 KdKc",
+   "d dh p3 8h5d",
+   "d dh p4 TsTd",
+   "p3 f",
+   "p4 cbr 800000",
+   "p1 cbr 6070000",
+   "p2 cc",
+   "p4 f",
+   "d db ThAd6c",
+   "d db 6h",
+   "d db 2s"
+  ],
+  "pot": 13340000,
+  "error": null
+ },
+ {
+  "time": "1:32:40",
+  "variant": "NT",
+  "players": [
+   "NAKANISHI",
+   "ROCCO",
+   "WEIS",
+   "FUNARO"
+  ],
+  "starting_stacks": [
+   13350000,
+   9600000,
+   4325000,
+   1900000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p3 AhKd",
+   "d dh p4 QhQc",
+   "p3 cbr 4325000",
+   "p4 cc",
+   "p1 f",
+   "p2 f",
+   "d db 6s6h8h",
+   "d db 8c",
+   "d db 5h"
+  ],
+  "pot": 7475000,
+  "error": null
+ },
+ {
+  "time": "1:34:42",
+  "variant": "NT",
+  "players": [
+   "ROCCO",
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI"
+  ],
+  "starting_stacks": [
+   8600000,
+   2425000,
+   5050000,
+   13100000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 AhQs",
+   "d dh p2 As9d",
+   "d dh p3 6s3h",
+   "d dh p4 6h5c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 1925000",
+   "p2 cc",
+   "d db AdJh9h",
+   "d db 7h",
+   "d db 3s"
+  ],
+  "pot": 4350000,
+  "error": null
+ },
+ {
+  "time": "1:37:06",
+  "variant": "NT",
+  "players": [
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO"
+  ],
+  "starting_stacks": [
+   4350000,
+   5050000,
+   13100000,
+   6675000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 QdJc",
+   "d dh p2 QcTd",
+   "d dh p3 Qs8c",
+   "d dh p4 9s6h",
+   "p3 cbr 4550000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 5800000,
+  "error": null
+ },
+ {
+  "time": "1:38:42",
+  "variant": "NT",
+  "players": [
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO",
+   "WEIS"
+  ],
+  "starting_stacks": [
+   4050000,
+   14350000,
+   6675000,
+   4100000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 9s3d",
+   "d dh p2 KsKc",
+   "d dh p3 Jh6h",
+   "d dh p4 Tc4h",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 1250000,
+  "error": null
+ },
+ {
+  "time": "1:39:30",
+  "variant": "NT",
+  "players": [
+   "NAKANISHI",
+   "ROCCO",
+   "WEIS",
+   "FUNARO"
+  ],
+  "starting_stacks": [
+   14600000,
+   6675000,
+   4100000,
+   3800000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 QcJs",
+   "d dh p2 7d4s",
+   "d dh p3 7h5c",
+   "d dh p4 8s6h",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 6175000",
+   "p2 f"
+  ],
+  "pot": 7175000,
+  "error": null
+ },
+ {
+  "time": "1:40:18",
+  "variant": "NT",
+  "players": [
+   "ROCCO",
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI"
+  ],
+  "starting_stacks": [
+   5675000,
+   4100000,
+   3800000,
+   15600000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 As8s",
+   "d dh p2 Qs5s",
+   "d dh p3 Ac5h",
+   "d dh p4 6c2s",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 3600000",
+   "p2 f"
+  ],
+  "pot": 4600000,
+  "error": null
+ },
+ {
+  "time": "1:42:24",
+  "variant": "NT",
+  "players": [
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO"
+  ],
+  "starting_stacks": [
+   3100000,
+   3800000,
+   15600000,
+   6675000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p2 8d3s",
+   "d dh p3 Qs9s",
+   "d dh p4 AdQd",
+   "p3 f",
+   "p4 cbr 3300000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 4550000,
+  "error": null
+ },
+ {
+  "time": "1:43:42",
+  "variant": "NT",
+  "players": [
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO",
+   "WEIS"
+  ],
+  "starting_stacks": [
+   2800000,
+   15600000,
+   7925000,
+   2850000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Jh6c",
+   "d dh p2 As9s",
+   "d dh p3 9d3c",
+   "d dh p4 6h5d",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 1250000,
+  "error": null
+ },
+ {
+  "time": "1:44:30",
+  "variant": "NT",
+  "players": [
+   "NAKANISHI",
+   "ROCCO",
+   "WEIS",
+   "FUNARO"
+  ],
+  "starting_stacks": [
+   15850000,
+   7925000,
+   2850000,
+   2550000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ac5d",
+   "d dh p2 9h7c",
+   "d dh p4 Ah2h",
+   "p3 f",
+   "p4 cbr 2550000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 3800000,
+  "error": null
+ },
+ {
+  "time": "1:46:00",
+  "variant": "NT",
+  "players": [
+   "ROCCO",
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI"
+  ],
+  "starting_stacks": [
+   6925000,
+   2850000,
+   3800000,
+   15600000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Td6s",
+   "d dh p2 Js5h",
+   "d dh p3 Qs7c",
+   "d dh p4 Tc8h",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 2350000",
+   "p2 f"
+  ],
+  "pot": 3350000,
+  "error": null
+ },
+ {
+  "time": "1:47:42",
+  "variant": "NT",
+  "players": [
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO"
+  ],
+  "starting_stacks": [
+   1850000,
+   3800000,
+   15600000,
+   7925000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ts2s",
+   "d dh p2 9d5d",
+   "d dh p3 Qs9c",
+   "d dh p4 Jc6h",
+   "p3 cbr 3300000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 4550000,
+  "error": null
+ },
+ {
+  "time": "1:48:36",
+  "variant": "NT",
+  "players": [
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO",
+   "WEIS"
+  ],
+  "starting_stacks": [
+   2800000,
+   16850000,
+   7925000,
+   1600000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 AhQs",
+   "d dh p2 Qd8c",
+   "d dh p3 Ad3h",
+   "d dh p4 Js5c",
+   "p3 cbr 1000000",
+   "p4 f",
+   "p1 cbr 2800000",
+   "p2 f",
+   "p3 cc",
+   "d db 9cJd7h",
+   "d db 5s",
+   "d db 9h"
+  ],
+  "pot": 6600000,
+  "error": null
+ },
+ {
+  "time": "1:52:30",
+  "variant": "NT",
+  "players": [
+   "NAKANISHI",
+   "ROCCO",
+   "WEIS",
+   "FUNARO"
+  ],
+  "starting_stacks": [
+   15850000,
+   5125000,
+   1600000,
+   6600000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Kd9c",
+   "d dh p2 4s4d",
+   "d dh p3 7h7c",
+   "d dh p4 Ac6d",
+   "p3 cbr 1350000",
+   "p4 f",
+   "p1 f",
+   "p2 cbr 1600000",
+   "p3 cc",
+   "d db AhJhQs",
+   "d db 5d",
+   "d db 9h"
+  ],
+  "pot": 4100000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "1:54:54",
+  "variant": "NT",
+  "players": [
+   "ROCCO",
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI"
+  ],
+  "starting_stacks": [
+   2925000,
+   4100000,
+   6600000,
+   15550000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Js2c",
+   "d dh p2 Qh2s",
+   "d dh p3 5s4h",
+   "d dh p4 Qs7c",
+   "p3 f",
+   "p4 cbr 3500000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 5000000,
+  "error": null
+ },
+ {
+  "time": "1:56:06",
+  "variant": "NT",
+  "players": [
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO"
+  ],
+  "starting_stacks": [
+   2900000,
+   6600000,
+   17050000,
+   2625000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 9s3s",
+   "d dh p2 6c3h",
+   "d dh p3 9h2d",
+   "d dh p4 8c3d",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 1500000,
+  "error": null
+ },
+ {
+  "time": "1:57:26",
+  "variant": "NT",
+  "players": [
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO",
+   "WEIS"
+  ],
+  "starting_stacks": [
+   6900000,
+   17050000,
+   2625000,
+   2600000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 JdTc",
+   "d dh p2 Ad5d",
+   "d dh p3 Jh5c",
+   "d dh p4 9s2s",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cbr 6900000",
+   "p1 f"
+  ],
+  "pot": 8100000,
+  "error": null
+ },
+ {
+  "time": "1:58:12",
+  "variant": "NT",
+  "players": [
+   "NAKANISHI",
+   "ROCCO",
+   "WEIS",
+   "FUNARO"
+  ],
+  "starting_stacks": [
+   17650000,
+   2625000,
+   2600000,
+   6300000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Ks2c",
+   "d dh p2 Qd3d",
+   "d dh p3 Qh7s",
+   "d dh p4 QsJs",
+   "p3 f",
+   "p4 cbr 2025000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 3525000,
+  "error": null
+ },
+ {
+  "time": "2:00:24",
+  "variant": "NT",
+  "players": [
+   "ROCCO",
+   "WEIS",
+   "FUNARO",
+   "NAKANISHI"
+  ],
+  "starting_stacks": [
+   1425000,
+   2600000,
+   7800000,
+   17350000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Ah7s",
+   "d dh p2 Kc3h",
+   "d dh p3 9h8d",
+   "d dh p4 8h6c",
+   "p3 f",
+   "p4 cbr 2000000",
+   "p1 cc",
+   "p2 cc",
+   "d db 5s8c6s",
+   "d db Kh",
+   "d db 4d"
+  ],
+  "pot": 6025000,
+  "error": null
+ },
+ {
+  "time": "2:04:30",
+  "variant": "NT",
+  "players": [
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO"
+  ],
+  "starting_stacks": [
+   7800000,
+   16500000,
+   4875000
+  ],
+  "antes": [
+   600000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Kd6s",
+   "d dh p2 Kh7c",
+   "d dh p3 6h4c",
+   "p2 cbr 7200000",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 8400000,
+  "error": null
+ },
+ {
+  "time": "2:06:06",
+  "variant": "NT",
+  "players": [
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO"
+  ],
+  "starting_stacks": [
+   6600000,
+   17700000,
+   4875000
+  ],
+  "antes": [
+   0,
+   600000,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 AhJs",
+   "d dh p2 9s4h",
+   "d dh p3 Tc9h",
+   "p3 f",
+   "p1 cbr 6600000",
+   "p2 f"
+  ],
+  "pot": 7800000,
+  "error": null
+ },
+ {
+  "time": "2:06:54",
+  "variant": "NT",
+  "players": [
+   "NAKANISHI",
+   "ROCCO",
+   "FUNARO"
+  ],
+  "starting_stacks": [
+   16500000,
+   4875000,
+   7800000
+  ],
+  "antes": [
+   0,
+   600000,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 KsJs",
+   "d dh p2 9h5d",
+   "d dh p3 8s2s",
+   "p3 f",
+   "p1 cbr 4275000",
+   "p2 f"
+  ],
+  "pot": 5475000,
+  "error": null
+ },
+ {
+  "time": "2:07:42",
+  "variant": "NT",
+  "players": [
+   "ROCCO",
+   "FUNARO",
+   "NAKANISHI"
+  ],
+  "starting_stacks": [
+   3675000,
+   7800000,
+   17700000
+  ],
+  "antes": [
+   0,
+   600000,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 KdTd",
+   "d dh p2 Js6c",
+   "d dh p3 7h3s",
+   "p3 f",
+   "p1 cbr 3675000",
+   "p2 f"
+  ],
+  "pot": 4875000,
+  "error": null
+ },
+ {
+  "time": "2:08:42",
+  "variant": "NT",
+  "players": [
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO"
+  ],
+  "starting_stacks": [
+   6600000,
+   17700000,
+   4875000
+  ],
+  "antes": [
+   0,
+   600000,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 6h5d",
+   "d dh p2 Kc4h",
+   "d dh p3 JdTc",
+   "p3 cbr 3300000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 4800000,
+  "error": null
+ },
+ {
+  "time": "2:09:42",
+  "variant": "NT",
+  "players": [
+   "NAKANISHI",
+   "ROCCO",
+   "FUNARO"
+  ],
+  "starting_stacks": [
+   16500000,
+   6375000,
+   6300000
+  ],
+  "antes": [
+   0,
+   600000,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 4d3c",
+   "d dh p2 7d3d",
+   "d dh p3 5d2s",
+   "p3 f",
+   "p1 cbr 5775000",
+   "p2 f"
+  ],
+  "pot": 6975000,
+  "error": null
+ },
+ {
+  "time": "2:10:48",
+  "variant": "NT",
+  "players": [
+   "ROCCO",
+   "FUNARO",
+   "NAKANISHI"
+  ],
+  "starting_stacks": [
+   5175000,
+   6300000,
+   17700000
+  ],
+  "antes": [
+   0,
+   600000,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 7s6s",
+   "d dh p2 Kd2s",
+   "d dh p3 Jd9s",
+   "p3 cbr 5700000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 7200000,
+  "error": null
+ },
+ {
+  "time": "2:11:42",
+  "variant": "NT",
+  "players": [
+   "FUNARO",
+   "NAKANISHI",
+   "ROCCO"
+  ],
+  "starting_stacks": [
+   5100000,
+   19200000,
+   4875000
+  ],
+  "antes": [
+   0,
+   600000,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Tc6c",
+   "d dh p2 6d3c",
+   "d dh p3 9s4s",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 1500000,
+  "error": null
+ },
+ {
+  "time": "2:12:48",
+  "variant": "NT",
+  "players": [
+   "NAKANISHI",
+   "ROCCO",
+   "FUNARO"
+  ],
+  "starting_stacks": [
+   19500000,
+   4875000,
+   4800000
+  ],
+  "antes": [
+   0,
+   800000,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 As7c",
+   "d dh p2 7s7h",
+   "d dh p3 9s4c",
+   "p3 f",
+   "p1 cbr 4075000",
+   "p2 cc",
+   "d db Kh6cAd",
+   "d db 9c",
+   "d db Kc"
+  ],
+  "pot": 8950000,
+  "error": null
+ },
+ {
+  "time": "2:15:18",
+  "variant": "NT",
+  "players": [
+   "FUNARO",
+   "NAKANISHI"
+  ],
+  "starting_stacks": [
+   4800000,
+   24375000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 6d4h",
+   "d dh p2 7c4c",
+   "p2 cbr 4000000",
+   "p1 f"
+  ],
+  "pot": 5600000,
+  "error": null
+ },
+ {
+  "time": "2:16:30",
+  "variant": "NT",
+  "players": [
+   "NAKANISHI",
+   "FUNARO"
+  ],
+  "starting_stacks": [
+   25975000,
+   3200000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Tc3s",
+   "d dh p2 6c5d",
+   "p2 cbr 3200000",
+   "p1 cc",
+   "d db 3h4d5h",
+   "d db 7c",
+   "d db Kh"
+  ],
+  "pot": 7200000,
+  "error": null
+ },
+ {
+  "time": "2:18:06",
+  "variant": "NT",
+  "players": [
+   "FUNARO",
+   "NAKANISHI"
+  ],
+  "starting_stacks": [
+   7200000,
+   21975000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 4h4d",
+   "d dh p2 6d3d",
+   "p2 cc",
+   "p1 cbr 6400000",
+   "p2 f"
+  ],
+  "pot": 8000000,
+  "error": null
+ },
+ {
+  "time": "2:19:06",
+  "variant": "NT",
+  "players": [
+   "NAKANISHI",
+   "FUNARO"
+  ],
+  "starting_stacks": [
+   21175000,
+   8000000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 7h2s",
+   "d dh p2 KdTs",
+   "p2 cc",
+   "p1 cc",
+   "d db QsQdJd",
+   "p1 cc",
+   "p2 cc",
+   "d db 8d",
+   "p1 cbr 1000000",
+   "p2 cc",
+   "d db Qh",
+   "p1 cbr 1800000",
+   "p2 cc"
+  ],
+  "pot": 8000000,
+  "error": null
+ },
+ {
+  "time": "2:21:54",
+  "variant": "NT",
+  "players": [
+   "FUNARO",
+   "NAKANISHI"
+  ],
+  "starting_stacks": [
+   12400000,
+   16775000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 5h4s",
+   "d dh p2 Kh9h",
+   "p2 cbr 11600000",
+   "p1 f"
+  ],
+  "pot": 13200000,
+  "error": null
+ },
+ {
+  "time": "2:22:48",
+  "variant": "NT",
+  "players": [
+   "NAKANISHI",
+   "FUNARO"
+  ],
+  "starting_stacks": [
+   18375000,
+   10800000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Qh3h",
+   "d dh p2 QsJd",
+   "p2 cc",
+   "p1 cbr 10800000",
+   "p2 cc",
+   "d db 6d5c9s",
+   "d db 9h",
+   "d db 7c"
+  ],
+  "pot": 22400000,
+  "error": null
+ },
+ {
+  "time": "2:24:54",
+  "variant": "NT",
+  "players": [
+   "FUNARO",
+   "NAKANISHI"
+  ],
+  "starting_stacks": [
+   22400000,
+   6775000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Kd2d",
+   "d dh p2 8c5d",
+   "p2 cc",
+   "p1 cc",
+   "d db TdAs9s",
+   "p1 cc",
+   "p2 cbr 1000000",
+   "p1 cc",
+   "d db Ts",
+   "p1 cbr 800000",
+   "p2 f"
+  ],
+  "pot": 5200000,
+  "error": null
+ },
+ {
+  "time": "2:30:12",
+  "variant": "NT",
+  "players": [
+   "NAKANISHI",
+   "FUNARO"
+  ],
+  "starting_stacks": [
+   4975000,
+   24200000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Ac9s",
+   "d dh p2 Jd6d",
+   "p2 cbr 4175000",
+   "p1 cc",
+   "d db 6cJs4h",
+   "d db Jc",
+   "d db 4s"
+  ],
+  "pot": 9150000,
+  "error": null
+ }
+]

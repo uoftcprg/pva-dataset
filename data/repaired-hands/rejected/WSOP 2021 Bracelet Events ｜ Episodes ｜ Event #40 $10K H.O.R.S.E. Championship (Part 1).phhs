@@ -1,0 +1,18 @@
+[1]
+variant = 'FR'
+ante_trimming_status = false
+antes = [15000, 15000, 15000, 15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [335000, 2335000, 1705000, 1980000, 2590000]
+actions = ['d dh p1 As9h7c', 'd dh p2 ??????', 'd dh p3 ????Qd', 'd dh p4 Kc8dKd', 'd dh p5 9s4d7s', 'p4 pb', 'p5 cbr 60000', 'p1 cbr 120000', 'p2 f', 'p3 f', 'p4 f', 'p5 cc', 'd dh p1 Jd', 'd dh p5 Qh', 'p1 cbr 60000', 'p5 cc', 'd dh p1 Ad', 'd dh p5 Th', 'p1 cbr 120000', 'p5 cbr 240000', 'p1 cc', 'p5 sm 9s4d7sQhTh', 'p1 sm As9h7cJdAd', 'd dh p1 Td', 'd dh p5 Ts', 'd dh p1 9d', 'd dh p5 8s', 'p1 sm As9h7cJdAdTd9d', 'p5 sm 9s4d7sQhThTs8s']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #40 $10K H.O.R.S.E. Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['SHACK-HARRIS', 'BLUMENTHAL', 'YOCKEY', 'JOHNSON', 'GERHART']
+finishing_stacks = [0, 2320000, 1690000, 1945000, 2990000]
+_time = '0:14:12'
+_note = '''Gerhart's 5th-street raise is shown as RAISE TO 140K (0:15:38), the effective amount against Shack-Harris's last 20K, and Shack-Harris calls all-in for 20,000 (0:15:40); in limit it is the full raise to 240K, and PokerKit returns the uncalled 100K. The overhead shot at 0:14:18-0:14:20 shows the folded players' up cards: Yockey's Qd (the other red queen, the Qh, is Gerhart's) and a black queen for Blumenthal whose suit is too small to read, so his cards stay unknown. Gerhart shows 3M +400K (0:16:28).'''

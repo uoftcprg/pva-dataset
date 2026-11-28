@@ -1,0 +1,148 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 150000, 0]
+blinds_or_straddles = [75000, 150000, 0]
+min_bet = 150000
+starting_stacks = [9475000, 18150000, 5975000]
+actions = ['d dh p1 AdJs6h6d', 'd dh p2 Td7d5c2d', 'd dh p3 ????????', 'p3 f', 'p1 cc', 'p2 cc', 'd db As3sQd', 'p1 cc', 'p2 cc', 'd db 6c', 'p1 cbr 225000', 'p2 cbr 875000', 'p1 cc', 'd db Kd', 'p1 cc', 'p2 cbr 1950000', 'p1 cc', 'p2 sm Td7d5c2d', 'p1 sm AdJs6h6d']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #56 $50K Poker Players Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 1
+players = ['DZIVIELEVSKI', 'CATES', 'KIHARA']
+finishing_stacks = [12600000, 15025000, 5975000]
+_time = '0:01:54'
+
+[2]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [300000, 600000]
+small_bet = 600000
+big_bet = 1200000
+starting_stacks = [18000000, 15600000]
+actions = ['d dh p1 8c2c', 'd dh p2 Jd4d', 'p2 cbr 1200000', 'p1 cc', 'd db 9c3cTc', 'p1 cc', 'p2 cbr 600000', 'p1 cc', 'd db Qs', 'p1 cc', 'p2 cbr 1200000', 'p1 cbr 2400000', 'p2 cc', 'd db Ts', 'p1 cbr 1200000', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #56 $50K Poker Players Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 2
+players = ['DZIVIELEVSKI', 'CATES']
+finishing_stacks = [22200000, 11400000]
+_time = '0:16:36'
+
+[3]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [300000, 600000]
+small_bet = 600000
+big_bet = 1200000
+starting_stacks = [10200000, 23400000]
+actions = ['d dh p1 9h6h', 'd dh p2 8s5s', 'p2 cbr 1200000', 'p1 cbr 1800000', 'p2 cc', 'd db 2c8d8c', 'p1 cbr 600000', 'p2 cbr 1200000', 'p1 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #56 $50K Poker Players Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 3
+players = ['CATES', 'DZIVIELEVSKI']
+finishing_stacks = [7800000, 25800000]
+_time = '0:20:32'
+
+[4]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [300000, 600000]
+small_bet = 600000
+big_bet = 1200000
+starting_stacks = [25800000, 7800000]
+actions = ['d dh p1 Qh7d', 'd dh p2 Ts5s', 'p2 cbr 1200000', 'p1 cc', 'd db 3hJc9h', 'p1 cc', 'p2 cbr 600000', 'p1 cc', 'd db 3d', 'p1 cc', 'p2 cc', 'd db 2s', 'p1 cc', 'p2 cc', 'p1 sm Qh7d', 'p2 sm']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #56 $50K Poker Players Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 4
+players = ['DZIVIELEVSKI', 'CATES']
+finishing_stacks = [27600000, 6000000]
+_time = '0:22:22'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 450000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [25450000, 8150000]
+actions = ['d dh p1 Qh2h', 'd dh p2 QsJd', 'p2 cc', 'p1 cc', 'd db ThJcJh', 'p1 cc', 'p2 cbr 300000', 'p1 cbr 900000', 'p2 cc', 'd db 5d', 'p1 cbr 2000000', 'p2 cc', 'd db Kc', 'p1 cbr 4950000', 'p2 cc', 'p1 sm Qh2h', 'p2 sm QsJd']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #56 $50K Poker Players Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 5
+players = ['DZIVIELEVSKI', 'CATES']
+finishing_stacks = [16850000, 16750000]
+_time = '0:24:48'
+
+[6]
+variant = 'F2L3D'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [400000, 800000]
+small_bet = 800000
+big_bet = 1600000
+starting_stacks = [19100000, 14500000]
+actions = ['d dh p1 QsJcTc5h3c', 'd dh p2 AdKsQh3d2d', 'p2 cbr 1600000', 'p1 cc', 'p1 sd QsJcTc', 'p2 sd AdKsQh', 'd dh p1 6s6h4d', 'd dh p2 9h8d7c', 'p1 cbr 800000', 'p2 cbr 1600000', 'p1 cc', 'p1 sd 6s', 'p2 sd', 'd dh p1 Td', 'p1 cc', 'p2 cbr 1600000', 'p1 cbr 3200000', 'p2 cc', 'p1 sd', 'p2 sd 9h', 'd dh p2 Ts', 'p1 cc', 'p2 cc', 'p1 sm 5h3c6h4dTd', 'p2 sm']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #56 $50K Poker Players Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 6
+players = ['CATES', 'DZIVIELEVSKI']
+finishing_stacks = [25500000, 8100000]
+_time = '0:30:00'
+
+[7]
+variant = 'F2L3D'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [400000, 800000]
+small_bet = 800000
+big_bet = 1600000
+starting_stacks = [8100000, 25500000]
+actions = ['d dh p1 Jc8s5h4s3h', 'd dh p2 AsAd7c6c2h', 'p2 cbr 1600000', 'p1 cbr 2400000', 'p2 cc', 'p1 sd Jc', 'p2 sd AsAd', 'd dh p1 3d', 'd dh p2 9s3s', 'p1 cbr 800000', 'p2 cc', 'p1 sd 3h', 'p2 sd 9s', 'd dh p1 7d', 'd dh p2 4h', 'p1 cbr 1600000', 'p2 cbr 3200000', 'p1 cc', 'p1 sd', 'p2 sd', 'p1 cc', 'p2 cbr 1600000', 'p1 cc', 'p2 sm 7c6c2h3s4h', 'p1 sm']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #56 $50K Poker Players Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 7
+players = ['DZIVIELEVSKI', 'CATES']
+finishing_stacks = [100000, 33500000]
+_time = '0:33:06'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [31400000, 2200000]
+actions = ['d dh p1 Jd4d', 'd dh p2 Qd5c', 'p2 cbr 2200000', 'p1 cc', 'p2 sm Qd5c', 'p1 sm Jd4d', 'd db 4h8s8c', 'd db 9c', 'd db 6h']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #56 $50K Poker Players Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 8
+players = ['CATES', 'DZIVIELEVSKI']
+finishing_stacks = [33600000, 0]
+_time = '0:37:48'

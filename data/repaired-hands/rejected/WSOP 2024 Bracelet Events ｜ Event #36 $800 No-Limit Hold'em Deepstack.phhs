@@ -1,0 +1,53 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [71300000, 5900000, 11100000, 16500000, 5600000, 39900000, 21500000]
+actions = ['d dh p1 AhTs', 'd dh p2 Kh7s', 'd dh p3 9c5c', 'd dh p4 ????', 'd dh p5 Qs3d', 'd dh p6 Qh9d', 'd dh p7 5h3c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 cbr 4000000', 'p2 cc', 'p1 sm AhTs', 'p2 sm Kh7s', 'd db 7h2hKd', 'd db 8d', 'd db 6s']
+event = '''WSOP 2024 Bracelet Events ｜ Event #36 $800 No-Limit Hold'em Deepstack'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['MARGOLIN', 'COUDEN', 'RIOSVALLEJO', 'HENDRIX', 'UVILA', 'ALLEN', 'BABAYEV']
+finishing_stacks = [67400000, 9800000, 11100000, 16500000, 5600000, 39900000, 21500000]
+_time = '1:56:42'
+_note = '''Margolin's RAISE TO 3.9M (1:57:26) is only Couden's all-in total (5.9M less the 2M BB ante); it is written as the minimum legal raise to 4M, and Couden's ALL IN 3.9M is a call. Couden's kings and sevens win the 9,800,000 pot on 7h 2h Kd 8d 6s (1:58:34, Couden 9.8M).'''
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [12500000, 39900000, 21500000, 83000000, 8800000, 6100000]
+actions = ['d dh p1 9h8s', 'd dh p2 Ts5h', 'd dh p3 Ac3d', 'd dh p4 3h3c', 'd dh p5 5s2h', 'd dh p6 Ah9c', 'p3 f', 'p4 cbr 37900000', 'p5 f', 'p6 cc', 'p1 f', 'p2 f', 'p4 sm 3h3c', 'p6 sm Ah9c', 'd db Tc4hQh', 'd db Kc', 'd db Qc']
+event = '''WSOP 2024 Bracelet Events ｜ Event #36 $800 No-Limit Hold'em Deepstack'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HENDRIX', 'ALLEN', 'BABAYEV', 'MARGOLIN', 'COUDEN', 'RIOSVALLEJO']
+finishing_stacks = [11500000, 35900000, 21500000, 94100000, 8800000, 0]
+_time = '2:03:48'
+_note = '''Riosvallejo's ALL IN 6.1M (2:04:58) facing Margolin's RAISE TO 37.9M is a call for less, not a raise. Margolin's queens and threes win on Tc 4h Qh Kc Qc (2:06:08: Margolin 94M, Riosvallejo ELIMINATED; header at 2:06:12 Margolin 94,100,000), and the 17,200,000 pot (2:05:00) leaves out Margolin's uncalled chips.'''
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [35900000, 21500000, 94100000, 8800000, 11500000]
+actions = ['d dh p1 KcQs', 'd dh p2 8h6s', 'd dh p3 4h4d', 'd dh p4 Ah9s', 'd dh p5 9c6d', 'p3 cbr 35900000', 'p4 cc', 'p5 f', 'p1 f', 'p2 f', 'p3 sm 4h4d', 'p4 sm Ah9s', 'd db Tc4cQh', 'd db 5h', 'd db Kh']
+event = '''WSOP 2024 Bracelet Events ｜ Event #36 $800 No-Limit Hold'em Deepstack'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['ALLEN', 'BABAYEV', 'MARGOLIN', 'COUDEN', 'HENDRIX']
+finishing_stacks = [34900000, 17500000, 107900000, 0, 11500000]
+_time = '2:06:12'
+_note = '''Couden's ALL IN 8.8M (2:07:56) facing Margolin's RAISE TO 35.9M is a call for less, not a raise. Margolin's set of fours wins on Tc 4c Qh 5h Kh (2:09:00: Margolin 108M, Couden ELIMINATED; header at 2:09:06 Margolin 107,900,000), and the 22,600,000 pot (2:08:06) leaves out Margolin's uncalled chips.'''

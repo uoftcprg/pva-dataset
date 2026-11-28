@@ -1,0 +1,775 @@
+[
+ {
+  "time": "0:03:42",
+  "variant": "NT",
+  "players": [
+   "ICHIKAWA-TSUGARU",
+   "JORSTAD-LEONARD",
+   "KERSTETTER-PAGGEOT",
+   "POCHAT-SPITALE",
+   "KRAEMER-SCHILLER"
+  ],
+  "starting_stacks": [
+   4900000,
+   2275000,
+   7975000,
+   1850000,
+   1250000
+  ],
+  "antes": [
+   0,
+   150000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   150000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 Ah3d",
+   "d dh p2 5d2h",
+   "d dh p3 7s7c",
+   "d dh p4 6c5h",
+   "d dh p5 KcJh",
+   "p3 cbr 300000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 700000,
+  "error": null
+ },
+ {
+  "time": "0:04:42",
+  "variant": "NT",
+  "players": [
+   "JORSTAD-LEONARD",
+   "KERSTETTER-PAGGEOT",
+   "POCHAT-SPITALE",
+   "KRAEMER-SCHILLER",
+   "ICHIKAWA-TSUGARU"
+  ],
+  "starting_stacks": [
+   1975000,
+   8375000,
+   1850000,
+   1250000,
+   4800000
+  ],
+  "antes": [
+   0,
+   150000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   150000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 Ac3s",
+   "d dh p2 Jc5h",
+   "d dh p3 Jd9c",
+   "d dh p4 9h3d",
+   "d dh p5 Th2d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 1975000",
+   "p2 f"
+  ],
+  "pot": 2275000,
+  "error": null
+ },
+ {
+  "time": "0:06:06",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER-PAGGEOT",
+   "POCHAT-SPITALE",
+   "KRAEMER-SCHILLER",
+   "ICHIKAWA-TSUGARU",
+   "JORSTAD-LEONARD"
+  ],
+  "starting_stacks": [
+   8075000,
+   1850000,
+   1250000,
+   4800000,
+   2275000
+  ],
+  "antes": [
+   0,
+   150000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   150000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 As2c",
+   "d dh p2 Ac4h",
+   "d dh p4 Ah3s",
+   "d dh p5 7h7d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 2275000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2675000,
+  "error": null
+ },
+ {
+  "time": "0:07:54",
+  "variant": "NT",
+  "players": [
+   "JORSTAD-LEONARD",
+   "KERSTETTER-PAGGEOT",
+   "POCHAT-SPITALE",
+   "KRAEMER-SCHILLER",
+   "ICHIKAWA-TSUGARU"
+  ],
+  "starting_stacks": [
+   2375000,
+   7975000,
+   1450000,
+   1250000,
+   5200000
+  ],
+  "antes": [
+   0,
+   150000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   150000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 6h5s",
+   "d dh p2 JhJd",
+   "d dh p3 8c7s",
+   "d dh p4 9h9d",
+   "d dh p5 Qh3s",
+   "p3 f",
+   "p4 cbr 1250000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db Ac7dQd",
+   "d db Kh",
+   "d db As"
+  ],
+  "pot": 2750000,
+  "error": null
+ },
+ {
+  "time": "0:11:52",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER-PAGGEOT",
+   "POCHAT-SPITALE",
+   "ICHIKAWA-TSUGARU",
+   "JORSTAD-LEONARD"
+  ],
+  "starting_stacks": [
+   9325000,
+   1450000,
+   5200000,
+   2275000
+  ],
+  "antes": [
+   0,
+   150000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   150000,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 9c6s",
+   "d dh p2 AsQc",
+   "d dh p3 KhTs",
+   "d dh p4 9s6d",
+   "p3 cbr 300000",
+   "p4 f",
+   "p1 f",
+   "p2 cbr 1300000",
+   "p3 f"
+  ],
+  "pot": 1850000,
+  "error": null
+ },
+ {
+  "time": "0:13:48",
+  "variant": "NT",
+  "players": [
+   "ICHIKAWA-TSUGARU",
+   "JORSTAD-LEONARD",
+   "KERSTETTER-PAGGEOT",
+   "POCHAT-SPITALE"
+  ],
+  "starting_stacks": [
+   4600000,
+   2675000,
+   9225000,
+   1750000
+  ],
+  "antes": [
+   0,
+   150000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   150000,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 Jh9c",
+   "d dh p2 5c4s",
+   "d dh p3 Qs7d",
+   "d dh p4 AcTc",
+   "p3 f",
+   "p4 cbr 1750000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2150000,
+  "error": null
+ },
+ {
+  "time": "0:15:10",
+  "variant": "NT",
+  "players": [
+   "JORSTAD-LEONARD",
+   "KERSTETTER-PAGGEOT",
+   "POCHAT-SPITALE",
+   "ICHIKAWA-TSUGARU"
+  ],
+  "starting_stacks": [
+   2375000,
+   9225000,
+   2150000,
+   4500000
+  ],
+  "antes": [
+   0,
+   150000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   150000,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 8h5c",
+   "d dh p2 AcKc",
+   "d dh p3 9d2d",
+   "d dh p4 KsQs",
+   "p3 f",
+   "p4 cbr 300000",
+   "p1 f",
+   "p2 cbr 4500000",
+   "p4 f"
+  ],
+  "pot": 5050000,
+  "error": null
+ },
+ {
+  "time": "0:17:12",
+  "variant": "NT",
+  "players": [
+   "POCHAT-SPITALE",
+   "ICHIKAWA-TSUGARU",
+   "JORSTAD-LEONARD",
+   "KERSTETTER-PAGGEOT"
+  ],
+  "starting_stacks": [
+   1850000,
+   4200000,
+   2275000,
+   9925000
+  ],
+  "antes": [
+   0,
+   150000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   150000,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 7s6c",
+   "d dh p2 Td9h",
+   "d dh p3 Kd4d",
+   "d dh p4 Kc9c",
+   "p3 f",
+   "p4 cbr 4050000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 4450000,
+  "error": null
+ },
+ {
+  "time": "0:17:54",
+  "variant": "NT",
+  "players": [
+   "ICHIKAWA-TSUGARU",
+   "JORSTAD-LEONARD",
+   "KERSTETTER-PAGGEOT",
+   "POCHAT-SPITALE"
+  ],
+  "starting_stacks": [
+   3900000,
+   2275000,
+   10325000,
+   1750000
+  ],
+  "antes": [
+   0,
+   150000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   150000,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 7c5c",
+   "d dh p2 Jc3h",
+   "d dh p3 8s2c",
+   "d dh p4 7s2d",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 2125000",
+   "p2 f"
+  ],
+  "pot": 2425000,
+  "error": null
+ },
+ {
+  "time": "0:19:54",
+  "variant": "NT",
+  "players": [
+   "JORSTAD-LEONARD",
+   "KERSTETTER-PAGGEOT",
+   "POCHAT-SPITALE",
+   "ICHIKAWA-TSUGARU"
+  ],
+  "starting_stacks": [
+   1975000,
+   10325000,
+   1750000,
+   4200000
+  ],
+  "antes": [
+   0,
+   150000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   150000,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 8c5d",
+   "d dh p2 8s3d",
+   "d dh p3 As2c",
+   "d dh p4 7d4h",
+   "p3 cbr 1750000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2150000,
+  "error": null
+ },
+ {
+  "time": "0:22:00",
+  "variant": "NT",
+  "players": [
+   "JORSTAD-LEONARD",
+   "KERSTETTER-PAGGEOT",
+   "POCHAT-SPITALE",
+   "ICHIKAWA-TSUGARU"
+  ],
+  "starting_stacks": [
+   1575000,
+   10725000,
+   1750000,
+   4200000
+  ],
+  "antes": [
+   0,
+   150000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   150000,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 Ah7d",
+   "d dh p2 Th2d",
+   "d dh p3 Tc4d",
+   "d dh p4 4h4c",
+   "p3 f",
+   "p4 cc",
+   "p1 cbr 1575000",
+   "p2 f",
+   "p4 cc",
+   "d db 5c9c6h",
+   "d db 8h",
+   "d db Kh"
+  ],
+  "pot": 3450000,
+  "error": null
+ },
+ {
+  "time": "0:26:12",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER-PAGGEOT",
+   "POCHAT-SPITALE",
+   "ICHIKAWA-TSUGARU",
+   "JORSTAD-LEONARD"
+  ],
+  "starting_stacks": [
+   10425000,
+   1750000,
+   2625000,
+   3450000
+  ],
+  "antes": [
+   0,
+   150000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   150000,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 QhTs",
+   "d dh p2 Ah3c",
+   "d dh p3 8d4h",
+   "d dh p4 Tc2s",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 1600000",
+   "p2 cc",
+   "d db TdKcJd",
+   "d db 9h",
+   "d db 4s"
+  ],
+  "pot": 3350000,
+  "error": null
+ },
+ {
+  "time": "0:31:48",
+  "variant": "NT",
+  "players": [
+   "JORSTAD-LEONARD",
+   "KERSTETTER-PAGGEOT",
+   "ICHIKAWA-TSUGARU"
+  ],
+  "starting_stacks": [
+   2750000,
+   12675000,
+   2825000
+  ],
+  "antes": [
+   0,
+   150000,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   150000,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 8s3h",
+   "d dh p2 8c2h",
+   "d dh p3 7d2c",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 400000,
+  "error": null
+ },
+ {
+  "time": "0:32:12",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER-PAGGEOT",
+   "ICHIKAWA-TSUGARU",
+   "JORSTAD-LEONARD"
+  ],
+  "starting_stacks": [
+   12775000,
+   2825000,
+   2650000
+  ],
+  "antes": [
+   0,
+   150000,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   150000,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 4h4d",
+   "d dh p2 9d7c",
+   "d dh p3 As5h",
+   "p3 cbr 1200000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1600000,
+  "error": null
+ },
+ {
+  "time": "0:34:36",
+  "variant": "NT",
+  "players": [
+   "ICHIKAWA-TSUGARU",
+   "JORSTAD-LEONARD",
+   "KERSTETTER-PAGGEOT"
+  ],
+  "starting_stacks": [
+   2525000,
+   3050000,
+   12675000
+  ],
+  "antes": [
+   0,
+   150000,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   150000,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 3s3h",
+   "d dh p2 7h4c",
+   "d dh p3 As2c",
+   "p3 cbr 2900000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 3300000,
+  "error": null
+ },
+ {
+  "time": "0:36:36",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER-PAGGEOT",
+   "ICHIKAWA-TSUGARU",
+   "JORSTAD-LEONARD"
+  ],
+  "starting_stacks": [
+   13175000,
+   2425000,
+   2650000
+  ],
+  "antes": [
+   0,
+   200000,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Td8d",
+   "d dh p2 9s8s",
+   "d dh p3 Ad5d",
+   "p3 cbr 1300000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "0:37:48",
+  "variant": "NT",
+  "players": [
+   "ICHIKAWA-TSUGARU",
+   "JORSTAD-LEONARD",
+   "KERSTETTER-PAGGEOT"
+  ],
+  "starting_stacks": [
+   2025000,
+   3150000,
+   13075000
+  ],
+  "antes": [
+   0,
+   200000,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 JsTh",
+   "d dh p2 7s2s",
+   "d dh p3 3h3d",
+   "p3 cbr 2950000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 3450000,
+  "error": null
+ },
+ {
+  "time": "0:38:48",
+  "variant": "NT",
+  "players": [
+   "JORSTAD-LEONARD",
+   "KERSTETTER-PAGGEOT",
+   "ICHIKAWA-TSUGARU"
+  ],
+  "starting_stacks": [
+   2750000,
+   13575000,
+   1925000
+  ],
+  "antes": [
+   0,
+   200000,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 7c2d",
+   "d dh p2 Qs8h",
+   "d dh p3 7h3c",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 500000,
+  "error": null
+ },
+ {
+  "time": "0:39:36",
+  "variant": "NT",
+  "players": [
+   "KERSTETTER-PAGGEOT",
+   "ICHIKAWA-TSUGARU",
+   "JORSTAD-LEONARD"
+  ],
+  "starting_stacks": [
+   13675000,
+   1925000,
+   2650000
+  ],
+  "antes": [
+   0,
+   200000,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 8d7d",
+   "d dh p2 QhTs",
+   "d dh p3 9c3h",
+   "p3 f",
+   "p1 cbr 1725000",
+   "p2 cc",
+   "d db 6s3dAh",
+   "d db 4c",
+   "d db 8s"
+  ],
+  "pot": 3650000,
+  "error": null
+ }
+]

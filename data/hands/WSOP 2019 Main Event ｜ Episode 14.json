@@ -1,0 +1,470 @@
+[
+ {
+  "time": "0:05:04",
+  "variant": "NT",
+  "players": [
+   "GATES",
+   "LIVINGSTON",
+   "ENSAN",
+   "SAMMARTINO",
+   "MAAHS"
+  ],
+  "starting_stacks": [
+   171700000,
+   45800000,
+   207700000,
+   23100000,
+   66500000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 7d4d",
+   "d dh p2 Js7c",
+   "d dh p3 KdQd",
+   "d dh p4 3s2d",
+   "d dh p5 8h4h",
+   "p3 cbr 2500000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 4s9s6s",
+   "p2 cc",
+   "p3 cbr 3000000",
+   "p2 f"
+  ],
+  "pot": 9800000,
+  "error": null
+ },
+ {
+  "time": "0:06:38",
+  "variant": "NT",
+  "players": [
+   "LIVINGSTON",
+   "ENSAN",
+   "SAMMARTINO",
+   "MAAHS",
+   "GATES"
+  ],
+  "starting_stacks": [
+   42100000,
+   212000000,
+   23100000,
+   66500000,
+   171100000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 JcTs",
+   "d dh p2 Th7h",
+   "d dh p3 Ad8s",
+   "d dh p4 Td4h",
+   "d dh p5 Ks7s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 2500000",
+   "p1 cbr 8800000",
+   "p2 f",
+   "p5 f"
+  ],
+  "pot": 13700000,
+  "error": null
+ },
+ {
+  "time": "0:09:08",
+  "variant": "NT",
+  "players": [
+   "ENSAN",
+   "SAMMARTINO",
+   "MAAHS",
+   "GATES",
+   "LIVINGSTON"
+  ],
+  "starting_stacks": [
+   209600000,
+   23100000,
+   66500000,
+   168600000,
+   47000000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 TsTd",
+   "d dh p2 AdJs",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 3300000",
+   "p2 cbr 21900000",
+   "p1 cc",
+   "d db 3dQcJc",
+   "d db Jh",
+   "d db 7d"
+  ],
+  "pot": 45000000,
+  "error": null
+ },
+ {
+  "time": "0:12:28",
+  "variant": "NT",
+  "players": [
+   "LIVINGSTON",
+   "ENSAN",
+   "SAMMARTINO",
+   "MAAHS",
+   "GATES"
+  ],
+  "starting_stacks": [
+   43600000,
+   201500000,
+   41800000,
+   63500000,
+   164400000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 8s7h",
+   "d dh p2 9d4d",
+   "d dh p4 Kc7d",
+   "d dh p5 5s5c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 2800000",
+   "p1 f",
+   "p2 cc",
+   "d db Qs3s4c",
+   "p2 cc",
+   "p5 cbr 3100000",
+   "p2 cbr 9500000",
+   "p5 cc",
+   "d db Jh",
+   "p2 cbr 21900000",
+   "p5 f"
+  ],
+  "pot": 48300000,
+  "error": null
+ },
+ {
+  "time": "0:17:32",
+  "variant": "NT",
+  "players": [
+   "ENSAN",
+   "SAMMARTINO",
+   "MAAHS",
+   "GATES",
+   "LIVINGSTON"
+  ],
+  "starting_stacks": [
+   214400000,
+   41800000,
+   63500000,
+   152100000,
+   43000000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 9d8d",
+   "d dh p2 Ks8c",
+   "d dh p3 AsQs",
+   "d dh p4 Th9s",
+   "d dh p5 AhJd",
+   "p3 cbr 2600000",
+   "p4 f",
+   "p5 cc",
+   "p1 cc",
+   "p2 cc",
+   "d db 5d8hJs",
+   "p1 cc",
+   "p2 cc",
+   "p3 cc",
+   "p5 cbr 5500000",
+   "p1 cbr 12300000",
+   "p2 f",
+   "p3 f",
+   "p5 cc",
+   "d db Qh",
+   "p1 cbr 10000000",
+   "p5 f"
+  ],
+  "pot": 46200000,
+  "error": null
+ },
+ {
+  "time": "0:23:44",
+  "variant": "NT",
+  "players": [
+   "LIVINGSTON",
+   "ENSAN",
+   "SAMMARTINO",
+   "MAAHS",
+   "GATES"
+  ],
+  "starting_stacks": [
+   41300000,
+   235700000,
+   41600000,
+   51900000,
+   144300000
+  ],
+  "antes": [
+   0,
+   1600000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   800000,
+   1600000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1600000,
+  "actions": [
+   "d dh p1 Th2h",
+   "d dh p2 Ks9s",
+   "d dh p3 3h3c",
+   "d dh p4 7s5d",
+   "d dh p5 AhTc",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 3500000",
+   "p1 f",
+   "p2 cc",
+   "d db 8cKd5c",
+   "p2 cc",
+   "p5 cbr 2300000",
+   "p2 cc",
+   "d db 6c",
+   "p2 cc",
+   "p5 cbr 6500000",
+   "p2 cc",
+   "d db Ts",
+   "p2 cbr 8900000",
+   "p5 cbr 24500000",
+   "p2 cc"
+  ],
+  "pot": 76000000,
+  "error": null
+ },
+ {
+  "time": "0:30:14",
+  "variant": "NT",
+  "players": [
+   "ENSAN",
+   "SAMMARTINO",
+   "MAAHS",
+   "GATES",
+   "LIVINGSTON"
+  ],
+  "starting_stacks": [
+   252700000,
+   61300000,
+   41500000,
+   74700000,
+   84600000
+  ],
+  "antes": [
+   0,
+   1600000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   800000,
+   1600000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1600000,
+  "actions": [
+   "d dh p1 AcQc",
+   "d dh p2 Tc2d",
+   "d dh p4 8h8c",
+   "d dh p5 KcTd",
+   "p3 f",
+   "p4 cbr 3500000",
+   "p5 f",
+   "p1 cc",
+   "p2 f",
+   "d db AsAd7d",
+   "p1 cbr 3500000",
+   "p4 cc",
+   "d db Kd",
+   "p1 cc",
+   "p4 cbr 4500000",
+   "p1 cc",
+   "d db 3d",
+   "p1 cbr 4500000",
+   "p4 f"
+  ],
+  "pot": 30700000,
+  "error": null
+ },
+ {
+  "time": "0:37:22",
+  "variant": "NT",
+  "players": [
+   "MAAHS",
+   "GATES",
+   "LIVINGSTON",
+   "ENSAN",
+   "SAMMARTINO"
+  ],
+  "starting_stacks": [
+   30300000,
+   47200000,
+   113800000,
+   270400000,
+   53100000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 AhTh",
+   "d dh p2 8s2h",
+   "d dh p4 9s9h",
+   "d dh p5 QdJc",
+   "p3 f",
+   "p4 cbr 4000000",
+   "p5 f",
+   "p1 cbr 30300000",
+   "p2 f",
+   "p4 cc",
+   "d db Jh5c3s",
+   "d db Js",
+   "d db 4h"
+  ],
+  "pot": 64600000,
+  "error": null
+ },
+ {
+  "time": "0:41:40",
+  "variant": "NT",
+  "players": [
+   "GATES",
+   "LIVINGSTON",
+   "ENSAN",
+   "SAMMARTINO"
+  ],
+  "starting_stacks": [
+   29200000,
+   91200000,
+   326800000,
+   67600000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 6s6c",
+   "d dh p2 QsQd",
+   "d dh p4 5h4s",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 29200000",
+   "p2 cc",
+   "d db 5s2d7h",
+   "d db Th",
+   "d db Ts"
+  ],
+  "pot": 60400000,
+  "error": null
+ }
+]

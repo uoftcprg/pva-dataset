@@ -1,0 +1,369 @@
+[
+ {
+  "time": "0:03:24",
+  "variant": "PO/8",
+  "players": [
+   "STREBKOV",
+   "MCKENNA",
+   "VITCH",
+   "HASTINGS",
+   "HOCHMAN",
+   "SCHULMAN",
+   "HACHEM"
+  ],
+  "starting_stacks": [
+   885000,
+   65000,
+   1940000,
+   2735000,
+   170000,
+   3355000,
+   2430000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   65000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 JhJd9c5d",
+   "d dh p2 QcTs5c3c",
+   "d dh p3 8s5s5h3h",
+   "d dh p4 QsJc2s2d",
+   "d dh p5 Ad8c4s4d",
+   "d dh p6 Js9s4c3s",
+   "d dh p7 As9d8d3d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 170000",
+   "p6 f",
+   "p7 cc",
+   "p1 f",
+   "d db Th6cAh",
+   "d db 9h",
+   "d db 6d"
+  ],
+  "pot": 445000,
+  "error": null
+ },
+ {
+  "time": "0:09:00",
+  "variant": "PO/8",
+  "players": [
+   "VITCH",
+   "HASTINGS",
+   "SCHULMAN",
+   "HACHEM",
+   "STREBKOV"
+  ],
+  "starting_stacks": [
+   1860000,
+   2735000,
+   3435000,
+   2705000,
+   845000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 AhKs4s2c",
+   "d dh p2 9c8s5s4d",
+   "d dh p3 AsAd9d8d",
+   "d dh p4 QdJs7c5c",
+   "d dh p5 Qs7h6c2d",
+   "p3 cbr 200000",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 680000",
+   "p2 f",
+   "p3 cbr 1860000",
+   "p1 cc",
+   "d db ThQh8c",
+   "d db Qc",
+   "d db 9s"
+  ],
+  "pot": 3800000,
+  "error": null
+ },
+ {
+  "time": "0:13:26",
+  "variant": "PO/8",
+  "players": [
+   "SCHULMAN",
+   "HACHEM",
+   "STREBKOV",
+   "HASTINGS"
+  ],
+  "starting_stacks": [
+   4930000,
+   2735000,
+   1300000,
+   2615000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Kh9s5h2h",
+   "d dh p2 Qs8d2s2c",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cbr 240000",
+   "p1 cc",
+   "d db 3dKc6s",
+   "p1 cc",
+   "p2 cbr 280000",
+   "p1 cc",
+   "d db 4s",
+   "p1 cbr 1000000",
+   "p2 f"
+  ],
+  "pot": 2040000,
+  "error": null
+ },
+ {
+  "time": "0:16:30",
+  "variant": "PO/8",
+  "players": [
+   "HASTINGS",
+   "SCHULMAN",
+   "HACHEM",
+   "STREBKOV"
+  ],
+  "starting_stacks": [
+   2345000,
+   5640000,
+   2295000,
+   1300000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Ac6h5c4c",
+   "d dh p2 AdJhTs6s",
+   "d dh p3 Kh8c5d3d",
+   "d dh p4 9h9c5h2c",
+   "p3 f",
+   "p4 cbr 225000",
+   "p1 cc",
+   "p2 cc",
+   "d db 7d3h9s",
+   "p1 cbr 675000",
+   "p2 f",
+   "p4 cbr 1075000",
+   "p1 cc",
+   "d db 8d",
+   "d db Td"
+  ],
+  "pot": 2825000,
+  "error": null
+ },
+ {
+  "time": "0:20:42",
+  "variant": "PO/8",
+  "players": [
+   "SCHULMAN",
+   "HACHEM",
+   "HASTINGS"
+  ],
+  "starting_stacks": [
+   5715000,
+   2020000,
+   3845000
+  ],
+  "antes": [
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 QhJdTd9h",
+   "d dh p2 Jh9d4d2c",
+   "d dh p3 Kh7c4s2h",
+   "p3 cbr 225000",
+   "p1 cc",
+   "p2 cc",
+   "d db Th8dAc",
+   "p1 cc",
+   "p2 cc",
+   "p3 cc",
+   "d db Kd",
+   "p1 cc",
+   "p2 cbr 550000",
+   "p3 f",
+   "p1 cbr 1800000",
+   "p2 cc",
+   "d db 9c"
+  ],
+  "pot": 4265000,
+  "error": null
+ },
+ {
+  "time": "0:27:36",
+  "variant": "PO/8",
+  "players": [
+   "SCHULMAN",
+   "HASTINGS"
+  ],
+  "starting_stacks": [
+   7660000,
+   3920000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Ad7h5c3h",
+   "d dh p2 AcTs7d4s",
+   "p2 cbr 200000",
+   "p1 cc",
+   "d db 3d4c4d",
+   "p1 cc",
+   "p2 cbr 200000",
+   "p1 cc",
+   "d db Kd",
+   "p1 cc",
+   "p2 cbr 500000",
+   "p1 cc",
+   "d db Ah",
+   "p1 cc",
+   "p2 cbr 1400000",
+   "p1 cc"
+  ],
+  "pot": 4600000,
+  "error": "ValueError('the pot is 3200000, but 4600000 is shown')"
+ },
+ {
+  "time": "0:33:48",
+  "variant": "PO/8",
+  "players": [
+   "HASTINGS",
+   "SCHULMAN"
+  ],
+  "starting_stacks": [
+   3820000,
+   7760000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Kh6h5h3c",
+   "d dh p2 Jc7c4d3s",
+   "p2 cbr 250000",
+   "p1 cc",
+   "d db 9s4h4c",
+   "p1 cc",
+   "p2 cbr 250000",
+   "p1 cbr 700000",
+   "p2 cc",
+   "d db Qc",
+   "p1 cc",
+   "p2 cbr 800000",
+   "p1 f"
+  ],
+  "pot": 2700000,
+  "error": null
+ },
+ {
+  "time": "0:38:22",
+  "variant": "PO/8",
+  "players": [
+   "HASTINGS",
+   "SCHULMAN"
+  ],
+  "starting_stacks": [
+   2870000,
+   8710000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 As6s3h2h",
+   "d dh p2 AcTc5c4h",
+   "p2 cbr 400000",
+   "p1 cbr 1200000",
+   "p2 cbr 2870000",
+   "p1 cc",
+   "d db 8d7d8s",
+   "d db Qh",
+   "d db Jh"
+  ],
+  "pot": 5740000,
+  "error": null
+ }
+]

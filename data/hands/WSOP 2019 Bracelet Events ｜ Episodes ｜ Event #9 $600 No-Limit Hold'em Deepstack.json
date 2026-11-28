@@ -1,0 +1,640 @@
+[
+ {
+  "time": "0:01:20",
+  "variant": "NT",
+  "players": [
+   "KUNTZMAN",
+   "UNDERWOOD",
+   "JONES",
+   "PEKAREK",
+   "JAIN",
+   "NGUYEN",
+   "SKROVAN",
+   "MAGANA"
+  ],
+  "starting_stacks": [
+   9200000,
+   38000000,
+   31100000,
+   14100000,
+   33000000,
+   25000000,
+   19400000,
+   19300000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 KhQd",
+   "d dh p2 9h6s",
+   "d dh p3 7h2c",
+   "d dh p4 Kd2d",
+   "d dh p5 7d7c",
+   "d dh p6 6d4c",
+   "d dh p7 Th8c",
+   "d dh p8 5d2s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 2800000",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 cbr 9200000",
+   "p2 f",
+   "p5 cc",
+   "d db Ts4d8s",
+   "d db Ac",
+   "d db Jh"
+  ],
+  "pot": 20800000,
+  "error": null
+ },
+ {
+  "time": "0:04:26",
+  "variant": "NT",
+  "players": [
+   "JAIN",
+   "NGUYEN",
+   "SKROVAN",
+   "MAGANA",
+   "KUNTZMAN",
+   "UNDERWOOD",
+   "JONES",
+   "PEKAREK"
+  ],
+  "starting_stacks": [
+   21400000,
+   25000000,
+   19400000,
+   19300000,
+   23800000,
+   32500000,
+   25400000,
+   22300000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 AcTh",
+   "d dh p2 6s5d",
+   "d dh p3 7c6h",
+   "d dh p4 6c2c",
+   "d dh p5 AdQd",
+   "d dh p6 Qs4s",
+   "d dh p7 8c3s",
+   "d dh p8 Td7d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 3000000",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 cc",
+   "p2 f",
+   "d db Qh9cTc",
+   "p1 cc",
+   "p5 cbr 4000000",
+   "p1 cc",
+   "d db 8d",
+   "p1 cc",
+   "p5 cc",
+   "d db 4d",
+   "p1 cbr 3000000",
+   "p5 cc"
+  ],
+  "pot": 22400000,
+  "error": null
+ },
+ {
+  "time": "0:08:36",
+  "variant": "NT",
+  "players": [
+   "PEKAREK",
+   "JAIN",
+   "NGUYEN",
+   "SKROVAN",
+   "MAGANA",
+   "KUNTZMAN",
+   "UNDERWOOD",
+   "JONES"
+  ],
+  "starting_stacks": [
+   27600000,
+   17400000,
+   16100000,
+   19700000,
+   17300000,
+   39400000,
+   29500000,
+   21600000
+  ],
+  "antes": [
+   0,
+   1600000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   800000,
+   1600000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1600000,
+  "actions": [
+   "d dh p1 Kd4s",
+   "d dh p2 Jh9h",
+   "d dh p5 KhQh",
+   "d dh p6 9d3c",
+   "d dh p7 Jc2h",
+   "d dh p8 Ah7h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 3200000",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 cbr 8400000",
+   "p2 f",
+   "p5 f"
+  ],
+  "pot": 14800000,
+  "error": null
+ },
+ {
+  "time": "0:13:02",
+  "variant": "NT",
+  "players": [
+   "KUNTZMAN",
+   "UNDERWOOD",
+   "JONES",
+   "PEKAREK",
+   "JAIN",
+   "NGUYEN",
+   "MAGANA"
+  ],
+  "starting_stacks": [
+   27500000,
+   33500000,
+   16500000,
+   36000000,
+   15500000,
+   34500000,
+   20500000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 3s3h",
+   "d dh p2 9s6h",
+   "d dh p3 Ah2c",
+   "d dh p4 QsQc",
+   "d dh p5 7h4c",
+   "d dh p6 JdTc",
+   "p3 f",
+   "p4 cbr 4500000",
+   "p5 f",
+   "p6 cc",
+   "p7 f",
+   "p1 cc",
+   "p2 f",
+   "d db QdQhAs",
+   "p1 cc",
+   "p4 cc",
+   "p6 cc",
+   "d db 8s",
+   "p1 cc",
+   "p4 cc",
+   "p6 cbr 3000000",
+   "p1 f",
+   "p4 cc",
+   "d db Jh",
+   "p4 cc",
+   "p6 cc"
+  ],
+  "pot": 23500000,
+  "error": null
+ },
+ {
+  "time": "0:16:40",
+  "variant": "NT",
+  "players": [
+   "NGUYEN",
+   "MAGANA",
+   "KUNTZMAN",
+   "UNDERWOOD",
+   "JONES",
+   "PEKAREK",
+   "JAIN"
+  ],
+  "starting_stacks": [
+   14500000,
+   20500000,
+   37000000,
+   28500000,
+   26000000,
+   47000000,
+   10500000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 9s7s",
+   "d dh p2 Ah6s",
+   "d dh p3 JcTc",
+   "d dh p4 Kh4s",
+   "d dh p5 Jd4d",
+   "d dh p6 6d5s",
+   "d dh p7 6h2h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 10500000",
+   "p1 f",
+   "p2 cc",
+   "d db ThKdAc",
+   "d db Ts",
+   "d db Js"
+  ],
+  "pot": 24000000,
+  "error": null
+ },
+ {
+  "time": "0:20:10",
+  "variant": "NT",
+  "players": [
+   "UNDERWOOD",
+   "JONES",
+   "PEKAREK",
+   "NGUYEN",
+   "MAGANA",
+   "KUNTZMAN"
+  ],
+  "starting_stacks": [
+   24500000,
+   31000000,
+   47000000,
+   13500000,
+   31000000,
+   37000000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 5c3s",
+   "d dh p2 8h4s",
+   "d dh p3 Qs3d",
+   "d dh p4 AcTh",
+   "d dh p5 Kd6h",
+   "d dh p6 QdJh",
+   "p3 f",
+   "p4 cbr 13500000",
+   "p5 f",
+   "p6 cbr 29000000",
+   "p1 f",
+   "p2 f",
+   "d db 7sJs5d",
+   "d db 4h"
+  ],
+  "pot": 47500000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "0:22:46",
+  "variant": "NT",
+  "players": [
+   "JONES",
+   "PEKAREK",
+   "MAGANA",
+   "KUNTZMAN",
+   "UNDERWOOD"
+  ],
+  "starting_stacks": [
+   27000000,
+   47000000,
+   31000000,
+   55500000,
+   23500000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 JhJc",
+   "d dh p2 Ts9d",
+   "d dh p4 AsQc",
+   "d dh p5 8d7c",
+   "p3 f",
+   "p4 cbr 4500000",
+   "p5 f",
+   "p1 cbr 27000000",
+   "p2 f",
+   "p4 cc",
+   "d db 2h5dQd",
+   "d db Ad",
+   "d db 6h"
+  ],
+  "pot": 58000000,
+  "error": null
+ },
+ {
+  "time": "0:25:10",
+  "variant": "NT",
+  "players": [
+   "KUNTZMAN",
+   "UNDERWOOD",
+   "PEKAREK",
+   "MAGANA"
+  ],
+  "starting_stacks": [
+   82500000,
+   23500000,
+   47000000,
+   31000000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 5s3h",
+   "d dh p2 7s5c",
+   "d dh p3 Ad9d",
+   "d dh p4 Th8h",
+   "p3 cbr 4500000",
+   "p4 f",
+   "p1 f",
+   "p2 cc",
+   "d db 9c6s6h",
+   "p2 cbr 17000000",
+   "p3 cc",
+   "d db Kh",
+   "d db 3d"
+  ],
+  "pot": 46000000,
+  "error": null
+ },
+ {
+  "time": "0:27:30",
+  "variant": "NT",
+  "players": [
+   "PEKAREK",
+   "MAGANA",
+   "KUNTZMAN"
+  ],
+  "starting_stacks": [
+   66000000,
+   56500000,
+   61500000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 9d7c",
+   "d dh p2 Th7h",
+   "d dh p3 9h5s",
+   "p3 f",
+   "p1 cc",
+   "p2 cbr 9000000",
+   "p1 cbr 22000000",
+   "p2 cc",
+   "d db 4sQd8d",
+   "p1 cbr 14500000",
+   "p2 f"
+  ],
+  "pot": 61500000,
+  "error": null
+ },
+ {
+  "time": "0:32:10",
+  "variant": "NT",
+  "players": [
+   "MAGANA",
+   "KUNTZMAN",
+   "PEKAREK"
+  ],
+  "starting_stacks": [
+   24000000,
+   50500000,
+   109500000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 AsTh",
+   "d dh p2 3s2d",
+   "d dh p3 Tc6c",
+   "p3 cbr 7000000",
+   "p1 cbr 24000000",
+   "p2 f",
+   "p3 cc",
+   "d db 3hKd6h",
+   "d db Qc",
+   "d db 8d"
+  ],
+  "pot": 54000000,
+  "error": null
+ },
+ {
+  "time": "0:36:48",
+  "variant": "NT",
+  "players": [
+   "PEKAREK",
+   "KUNTZMAN"
+  ],
+  "starting_stacks": [
+   138500000,
+   46500000
+  ],
+  "antes": [
+   3000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   1500000
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Kh6s",
+   "d dh p2 Ad2d",
+   "p2 cbr 7500000",
+   "p1 cc",
+   "d db Ts4c7d",
+   "p1 cc",
+   "p2 cc",
+   "d db 7s",
+   "p1 cbr 10000000",
+   "p2 f"
+  ],
+  "pot": 28000000,
+  "error": null
+ },
+ {
+  "time": "0:39:54",
+  "variant": "NT",
+  "players": [
+   "KUNTZMAN",
+   "PEKAREK"
+  ],
+  "starting_stacks": [
+   39000000,
+   146000000
+  ],
+  "antes": [
+   3000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   1500000
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 3h3c",
+   "d dh p2 AdKs",
+   "p2 cbr 36000000",
+   "p1 cc",
+   "d db 7c8s8c",
+   "d db Ac",
+   "d db 2d"
+  ],
+  "pot": 75000000,
+  "error": null
+ }
+]

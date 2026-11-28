@@ -1,0 +1,35 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [8275000, 22425000, 12150000, 24350000]
+actions = ['d dh p1 KcQd', 'd dh p2 Ts5c', 'd dh p3 6d2s', 'd dh p4 KhQh', 'p3 f', 'p4 cbr 850000', 'p1 cbr 6500000', 'p2 f', 'p4 cbr 12150000', 'p1 cc', 'p4 sm KhQh', 'p1 sm KcQd', 'd db 8c3cKd', 'd db Ad', 'd db 7s']
+event = '''WSOP 2024 Bracelet Events ｜ Event #47 $100K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['KORNUTH', 'BLOM', 'HUNICHEN', 'AUSMUS']
+finishing_stacks = [8675000, 21625000, 12150000, 24750000]
+_time = '0:52:00'
+_note = '''Ausmus's 4-bet is shown as 4-BET TO 8.275M (0:55:42), Kornuth's all-in total, and Kornuth calls ALL IN 8.275M (0:55:46); it is written as the minimum legal re-raise to 12.15M, and PokerKit returns the uncalled part. Board 8c 3c Kd Ad 7s (0:56:44); KQ vs KQ chops, matching the next TABLE (Kornuth 8,675,000, Ausmus 24,750,000 at 0:56:48).'''
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0]
+blinds_or_straddles = [300000, 600000, 0]
+min_bet = 600000
+starting_stacks = [13200000, 22900000, 31100000]
+actions = ['d dh p1 Ah6h', 'd dh p2 Ks8s', 'd dh p3 AcKd', 'p3 cbr 1200000', 'p1 cbr 10000000', 'p2 f', 'p3 cbr 18800000', 'p1 cc', 'p3 sm AcKd', 'p1 sm Ah6h', 'd db Tc7c3s', 'd db 8d', 'd db 6d']
+event = '''WSOP 2024 Bracelet Events ｜ Event #47 $100K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HUNICHEN', 'AUSMUS', 'BLOM']
+finishing_stacks = [27600000, 21700000, 17900000]
+_time = '2:07:38'
+_note = '''Blom's 4-bet is shown as 4-BET TO 13.2M (2:08:24), Hunichen's all-in total, and Hunichen is ALL IN 13.2M; it is written as the minimum legal re-raise to 18.8M. Added the river 6d from the full-screen board graphic at 2:09:24. The ALL IN 22.3M / CALL 21.1M graphic at 2:08:14-2:08:18 was withdrawn at 2:08:20 and Ausmus folded (21.7M at the next TABLE, 2:11:00).'''

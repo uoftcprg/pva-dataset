@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [4525000, 5925000, 11425000, 11425000, 7525000]
+actions = ['d dh p1 KsQd', 'd dh p2 3s3d', 'd dh p3 KdKc', 'd dh p4 Qh6d', 'd dh p5 4s4c', 'p3 cbr 600000', 'p4 f', 'p5 f', 'p1 cbr 2700000', 'p2 f', 'p3 cbr 4800000', 'p1 cc', 'p3 sm KdKc', 'p1 sm KsQd', 'd db 2cTs7d', 'd db Ac', 'd db 6h']
+event = '''WSOP 2024 Bracelet Events ｜ Event #21 $25K No-Limit Hold'em High Roller 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['WILSON', 'VON KRIEGENBERGH', 'SCHUTTEN', 'ROCCO', 'STAFMAN']
+finishing_stacks = [0, 5325000, 16550000, 11425000, 7525000]
+_time = '2:35:06'
+_note = '''Schutten's 4-BET TO 4.525M (2:36:38) is Wilson's all-in total, below the 4.8M minimum re-raise over Wilson's 3-bet to 2.7M; Wilson then calls ALL IN 4.525M (2:36:42), so the 4-bet is written as the minimum 4.8M and PokerKit returns the uncalled 275K. The finishing stacks match the 9,650,000 pot (2:36:42) and Schutten's 16,550,000 in the 2:39:54 TABLE.'''

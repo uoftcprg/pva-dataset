@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 150000, 0, 0, 0]
+blinds_or_straddles = [100000, 150000, 0, 0, 0]
+min_bet = 150000
+starting_stacks = [9450000, 3700000, 6275000, 3775000, 2625000]
+actions = ['d dh p1 4h3c', 'd dh p2 AsAc', 'd dh p3 Tc5c', 'd dh p4 Kd6d', 'd dh p5 Qd3s', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 500000', 'p2 cc', 'd db 7h4d2s', 'p1 cbr 250000', 'p2 cc', 'd db Ah', 'p1 cc', 'p2 cbr 450000', 'p1 cc', 'd db 5s', 'p1 cc', 'p2 cbr 1400000', 'p1 cbr 2800000', 'p2 f']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #3 $2.5K No-Limit Hold'em Freezeout (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['SEIVER', 'AIDO', 'FARAHI', 'GOODMAN', 'ZOLOTOW']
+finishing_stacks = [12200000, 950000, 6275000, 3775000, 2625000]
+_time = '0:14:20'
+_note = '''Seiver's river raise is shown as RAISE TO 2.35M (0:19:26), only Aido's all-in total, since Aido had 950K behind his 1.4M bet; it is written as the minimum raise to 2.8M, and Aido folds (0:21:12). The pot is set to the 3,950,000 shown at 0:18:08, the pot Seiver wins, because the 6,300,000 shown after the raise counts the effective raise Aido folded to; Seiver's 12.2M and Aido's 950K at 0:21:12 match.'''

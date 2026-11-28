@@ -1,0 +1,18 @@
+[1]
+variant = 'F2L3D'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+small_bet = 200000
+big_bet = 400000
+starting_stacks = [8375000, 875000, 7600000, 12850000, 3900000]
+actions = ['d dh p1 AsQcJh4s2c', 'd dh p2 Ts9s9d9c3c', 'd dh p3 KdJs7h6c4h', 'd dh p4 JdJc5c4d3s', 'd dh p5 Qs9h8s5d3d', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'p1 sd AsQcJh', 'p2 sd Ts9d9c', 'd dh p1 Th7d6s', 'd dh p2 AhTc2s', 'p1 cbr 200000', 'p2 cc', 'p1 sd Th', 'p2 sd AhTc', 'd dh p1 5s', 'd dh p2 Qh2d', 'p1 cbr 400000', 'p2 cc', 'p1 sd', 'p2 sd Qh2d', 'd dh p2 Qd2h', 'p1 cbr 400000', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #56 $50K Poker Players Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['GLASER', 'BECKER', 'DZIVIELEVSKI', 'CATES', 'KIHARA']
+finishing_stacks = [9175000, 75000, 7600000, 12850000, 3900000]
+_time = '0:17:48'
+_note = '''Becker's first hand is Ts9s9d9c3c and he drew three (discarding Ts9d9c for AhTc2s, 0:18:46-0:19:10), not Tc..., drawing two. Glaser's last bet is shown as BET 75,000 (0:20:38) because Becker had only 75K left; in limit it is a full 400K bet, so the pot is set to the 1,600,000 shown before it (0:20:18-0:20:36), which is the pot Glaser won after Becker folded (0:21:22).'''

@@ -1,0 +1,18 @@
+[1]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [310000, 4975000]
+actions = ['d dh p1 Js4s3s', 'd dh p2 Ad7d9s', 'p1 pb', 'p2 cbr 60000', 'p1 cc', 'd dh p1 9d', 'd dh p2 Jh', 'p2 cbr 60000', 'p1 cc', 'd dh p1 8s', 'd dh p2 7c', 'p2 cbr 120000', 'p1 cc', 'd dh p1 4h', 'd dh p2 As', 'p2 cbr 120000', 'p1 cc', 'p2 sm Ad7d9sJh7cAs', 'p1 sm Js4s3s9d8s4h', 'd dh p1 6d', 'd dh p2 2d', 'p2 sm Ad7d9sJh7cAs2d', 'p1 sm Js4s3s9d8s4h6d']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #41 $10K Seven Card Stud Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['NEGREANU', 'HENNIGAN']
+finishing_stacks = [0, 5285000]
+_time = '0:40:30'
+_note = '''Hennigan's sixth-street bet is shown as BET 55,000 (0:41:50) because Negreanu had only 55K left (CALL ALL-IN 55,000, 0:41:52); in limit it is the full 120K bet, and PokerKit returns the uncalled 65K. Seventh-street cards checked at 0:42:16 (Hennigan 2d, later dimmed and misread as 7h; Negreanu 6d); Hennigan wins 620K (+310K at 0:42:20).'''

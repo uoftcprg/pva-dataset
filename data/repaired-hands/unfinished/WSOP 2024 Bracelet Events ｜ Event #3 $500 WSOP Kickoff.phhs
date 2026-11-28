@@ -1,0 +1,53 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0, 0, 0, 0]
+min_bet = 600000
+starting_stacks = [6050000, 16375000, 12875000, 10350000, 5025000, 25925000, 10650000]
+actions = ['d dh p1 7s7d', 'd dh p2 Ad3d', 'd dh p3 9s4d', 'd dh p4 5s5c', 'd dh p5 Js3s', 'd dh p6 6s2h', 'd dh p7 ThTc', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 2500000', 'p1 cbr 6050000', 'p2 f', 'p7 cc', 'p1 sm 7s7d', 'p7 sm ThTc', 'd db 6d2c8c', 'd db 3h', 'd db Td']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['MARINO', 'WANG', 'BORELLA', 'FUNAYAMA', 'SHERER', 'WILLIS', 'SMITH']
+finishing_stacks = [0, 15175000, 12875000, 10350000, 5025000, 25925000, 17900000]
+_time = '0:15:48'
+_note = 'Added the river Td, which the log missed: it shows on the full-screen board graphic at 0:18:06 and in the board box at 0:18:08 (6d 2c 8c 3h Td). Smith wins, Marino is ELIMINATED (0:18:08), and the next table line (0:18:12) has Smith on 17,900,000.'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0, 0]
+min_bet = 800000
+starting_stacks = [33950000, 9375000, 4150000, 25675000, 14100000]
+actions = ['d dh p1 Ts5s', 'd dh p2 Ks3d', 'd dh p3 Jh8c', 'd dh p4 KhKd', 'd dh p5 Th7c', 'p3 cbr 4150000', 'p4 cc', 'p5 f', 'p1 f', 'p2 f', 'p3 sm Jh8c', 'p4 sm KhKd', 'd db 2c3hAc', 'd db 8h', 'd db 4h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['WANG', 'BORELLA', 'FUNAYAMA', 'WILLIS', 'SMITH']
+finishing_stacks = [33550000, 7775000, 0, 31825000, 14100000]
+_time = '0:45:48'
+_note = 'Added the river 4h, which the log missed: it is dealt onto the full-screen board graphic at 0:48:01.5 and shows in the board box at 0:48:02 (2c 3h Ac 8h 4h), where Funayama is ELIMINATED and Willis wins 6.15M; the next table line (0:48:06) has Willis on 31,825,000.'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000, 0]
+blinds_or_straddles = [500000, 1000000, 0]
+min_bet = 1000000
+starting_stacks = [42800000, 12100000, 32350000]
+actions = ['d dh p1 Jd3s', 'd dh p2 2h2c', 'd dh p3 AcTs', 'p3 cbr 2000000', 'p1 f', 'p2 cbr 11100000', 'p3 cc', 'p2 sm 2h2c', 'p3 sm AcTs', 'd db 4s9dTh', 'd db Qs', 'd db 5s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['WILLIS', 'SMITH', 'WANG']
+finishing_stacks = [42300000, 0, 44950000]
+_time = '0:57:36'
+_note = 'Added the river 5s, which the log missed: it shows only on the full-screen board graphic at 1:00:34-1:00:36 (Th 4s 9d Qs 5s). Smith is ELIMINATED and Wang wins 13M (1:00:38); the next table line (1:00:42) has Wang on 44,950,000 and Willis on 42,300,000.'

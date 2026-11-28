@@ -1,0 +1,35 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [25000000, 46425000]
+actions = ['d dh p1 Ac7c6c5d', 'd dh p2 AhKs9h3h', 'p2 cc', 'p1 cc', 'd db As6d7h', 'p1 cc', 'p2 cbr 1200000', 'p1 cbr 4000000', 'p2 cc', 'd db 2h', 'p1 cbr 10400000', 'p2 cbr 20800000', 'p1 cc', 'p2 sm AhKs9h3h', 'p1 sm Ac7c6c5d', 'd db Td']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [49200000, 22225000]
+_time = '5:02:00'
+_note = '''Rast's turn raise is shown as RAISE TO 19.4M (5:05:46), which is only Eldridge's all-in total (Eldridge ALL IN 19.4M with 9M behind after his 10.4M bet at 5:04:56); it is written as the pot-limit minimum raise to 20.8M, and the 1.4M nobody can call is returned. Hole cards confirmed at the showdown (5:06:44: Eldridge Ac7c6c5d, Rast AhKs9h3h), river Td at 5:05:54; the next hand's table (5:07:06) shows Eldridge 49,200,000 and Rast 22,225,000, matching the finishing stacks.'''
+
+[2]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 1000000]
+blinds_or_straddles = [500000, 1000000]
+min_bet = 1000000
+starting_stacks = [66700000, 4725000]
+actions = ['d dh p1 AcQd9c7d', 'd dh p2 AhTs8s6c', 'p2 cbr 3000000', 'p1 cbr 5000000', 'p2 cc', 'p1 sm AcQd9c7d', 'p2 sm AhTs8s6c', 'd db Kc2d7c', 'd db Kd', 'd db 7s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [71425000, 0]
+_time = '5:28:24'
+_note = '''Eldridge's preflop 3-bet is shown as 3-BET TO 4.725M (5:29:26), which is only Rast's all-in total (Rast RAISE TO 3M with 1.7M behind, then ALL IN 4.725M at 5:29:28); it is written as the minimum re-raise to 5M, and the 275K nobody can call is returned. Board Kc2d7c Kd 7s and Rast ELIMINATED at 5:30:30; the table at 5:30:36 shows Eldridge 71,425,000, matching the finishing stacks.'''

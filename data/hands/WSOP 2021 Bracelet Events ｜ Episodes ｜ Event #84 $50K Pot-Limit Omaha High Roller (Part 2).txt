@@ -1,0 +1,403 @@
+[0:00:00] -
+[0:01:58] AUSMUS | 8h 8d 7s 6s | | 7.3M || POT: 600,000
+[0:02:00] TABLE: HEADER: BLINDS 120K/240K | BB ANTE 240K ; AUSMUS 7,335,000 D ; HELLMUTH 9,015,000 SB ; NEGREANU 9,150,000 BB ||  WSOP EVENT #84 - $50K PLO
+[0:02:14] HELLMUTH | Ah Qs Jd 9c || POT: 600,000
+[0:02:16] HELLMUTH | Ah Qs Jd 9c | | 8.9M || POT: 600,000
+[0:02:24] NEGREANU | Qc Ts Tc 3h ; HELLMUTH | Ah Qs Jd 9c | RAISE TO 480K | 8.5M || POT: 960,000
+[0:02:26] NEGREANU | Qc Ts Tc 3h | | 8.7M ; HELLMUTH | Ah Qs Jd 9c | RAISE TO 480K | 8.5M || POT: 960,000
+[0:02:50] HELLMUTH | Ah Qs Jd 9c | RAISE TO 480K | 8.5M ; NEGREANU | Qc Ts Tc 3h | CALL 240K | 8.4M || POT: 1,200,000
+[0:02:52] -
+[0:02:54] Field | Value ; ---|--- ; CARDS | Ad || 
+[0:02:56] HELLMUTH | Ah Qs Jd 9c || 8.5M ; NEGREANU | Qc Ts Tc 3h || 8.4M || BOARD: Ad 5c 5s ; POT: 1,200,000
+[0:02:58] HELLMUTH | Ah Qs Jd 9c | CHECK | 8.5M ; NEGREANU | Qc Ts Tc 3h | | 8.4M || BOARD: Ad 5c 5s ; POT: 1,200,000
+[0:03:10] HELLMUTH | Ad Qs Jd 9c | CHECK | 8.5M ; NEGREANU | Qc Ts Tc 3h | | 8.4M || BOARD: Ad 5c 5s ; POT: 1,200,000
+[0:03:12] HELLMUTH | Ah Qs Jd 9c | CHECK | 8.5M ; NEGREANU | Qc Ts Tc 3h | | 8.4M || BOARD: As 5c 5s ; POT: 1,200,000
+[0:03:18] -
+[0:03:20] HELLMUTH | Ah Qs Jd 9c | CHECK | 8.5M ; NEGREANU | Qc Ts Tc 3h | CHECK | 8.4M || BOARD: As 5c 5s 2h ; POT: 1,200,000
+[0:03:22] HELLMUTH | Ah Qs Jd 9c | | 8.5M ; NEGREANU | Qc Ts Tc 3h | | 8.4M || BOARD: Ad 5c 5s 2h ; POT: 1,200,000
+[0:03:24] HELLMUTH | Ah Qs Jd 9c || 8.5M ; NEGREANU | Qc Ts Tc 3h || 8.4M || BOARD: As 5c 5s 2h ; POT: 1,200,000
+[0:03:26] HELLMUTH | Ah Qs Jd 9c | CHECK | 8.5M ; NEGREANU | Qc Ts Tc 3h | | 8.4M || BOARD: Ad 5c 5s 2h ; POT: 1,200,000
+[0:03:34] HELLMUTH | Ah Qs Jd 9c | CHECK | 8.5M ; NEGREANU | Qc Ts Tc 3h | | 8.4M || BOARD: As 5c 5s 2h ; POT: 1,200,000
+[0:03:36] -
+[0:03:38] HELLMUTH | Ah Qs Jd 9c || 8.5M ; NEGREANU | Qc Ts Tc 3h || 8.4M || BOARD: Ad 5c 5s 2h Qd ; POT: 1,200,000
+[0:03:42] HELLMUTH | Ah Qs Jd 9c || 8.5M ; NEGREANU | Qc Ts Tc 3h || 8.4M || BOARD: Ac 5h 5s 2d Qc ; POT: 1,200,000
+[0:03:44] HELLMUTH | As Qs Jd 9c || 8.5M ; NEGREANU | Qc Ts Tc 3h || 8.4M || BOARD: Ad 5c 5s 2h Qd ; POT: 1,200,000
+[0:03:46] HELLMUTH | Ah Qs Jd 9c ||  | 8.5M ; NEGREANU | Qc Ts Tc 3h ||  | 8.4M || BOARD: Ad 5c 5s 2h Qd ; POT: 1,200,000
+[0:03:48] HELLMUTH | Ah Qs Jd 9c | BET 425K | 8.1M ; NEGREANU | Qc Ts Tc 3h | | 8.4M || BOARD: Ad 5c 5s 2h Qd ; POT: 1,625,000
+[0:04:08] HELLMUTH | Ah Qs Jd 9c | BET 425K | 8.1M ; NEGREANU | Qc Ts Tc 3h | | 8.4M || BOARD: As 5c 5s 2h Qd ; POT: 1,625,000
+[0:04:10] HELLMUTH | Ah Qs Jd 9c | +720K | 9.7M ; NEGREANU | Qc Ts Tc 3h | FOLD | 8.4M || BOARD: Ad 5c 5s 2h Qd ; POT: 1,625,000
+[0:04:12] HELLMUTH | Ah Qs Jd 9c | +720K | 9.7M ; NEGREANU | Qc Ts Tc 3h | | 8.4M || BOARD: Ad 5c 5s 2h Qd ; POT: 1,625,000
+[0:04:14] HELLMUTH | Ah Qs Jd 9c | | 9.7M ; NEGREANU | Qc Ts Tc 3h | | 8.4M || BOARD: Ad 5c 5s 2h ; POT: 1,625,000
+[0:04:16] -
+[0:04:18] TABLE: HEADER: BLINDS 120K/240K | BB ANTE 240K ; AUSMUS 7,335,000 BB ; HELLMUTH 9,735,000 D ; NEGREANU 8,430,000 SB ||  GG POKER
+[0:04:46] HELLMUTH | Qd Js Th 7c || POT: 600,000
+[0:04:48] Hellmuth | Qd Js Th 7c | | 9.7M || POT: 600,000
+[0:04:50] HELLMUTH | Qd Js Th 7c | | 9.7M || POT: 600,000
+[0:04:58] NEGREANU | Ah 8s 2s 2h ; HELLMUTH | Qd Js Th 7c | CALL 240K | 9.5M || POT: 840,000
+[0:05:00] NEGREANU | Ah 8s 2s 2h | | 8.3M ; HELLMUTH | Qd Js Th 7c | CALL 240K | 9.5M || POT: 840,000
+[0:05:08] AUSMUS | Kh Jc 9c 2c | - | - ; NEGREANU | Ah 8s 2s 2h | CALL 120K | 8.2M ; HELLMUTH | Qd Js Th 7c | CALL 240K | 9.5M || POT: 960,000
+[0:05:10] AUSMUS | Kh Jc 9c 2c | CHECK | 6.9M ; NEGREANU | Ah 8s 2s 2h | CALL 120K | 8.2M ; HELLMUTH | Qd Js Th 7c | CALL 240K | 9.5M || POT: 960,000
+[0:05:12] NEGREANU | Ah 8s 2s 2h || 8.2M ; AUSMUS | Kh Jc 9c 2c || 6.9M ; HELLMUTH | Qd Js Th 7c || 9.5M || POT: 960,000
+[0:05:14] -
+[0:05:16] NEGREANU | Ah 8s 2s 2h | | 8.2M ; AUSMUS | Kh Jc 9c 2c | | 6.9M ; HELLMUTH | Qd Js Th 7c | | 9.5M || POT: 960,000
+[0:05:18] NEGREANU | Ah 8s 2s 2h | | 8.2M ; AUSMUS | Kh Jc 9c 2c | | 6.9M ; HELLMUTH | Qd Js Th 7c | | 9.5M || BOARD: 6h 8c 4s ; POT: 960,000
+[0:05:20] NEGREANU | Ah 8s 2s 2h | CHECK | 8.2M ; AUSMUS | Kh Jc 9c 2c | | 6.9M ; HELLMUTH | Qd Js Th 7c | | 9.5M || BOARD: 6h 8c 4s ; POT: 960,000
+[0:05:26] NEGREANU | Ah 8s 2s 2h | CHECK | 8.2M ; AUSMUS | Kh Jc 9c 2c | CHECK | 6.9M ; HELLMUTH | Qd Js Th 7c | | 9.5M || BOARD: 6h 8c 4s ; POT: 960,000
+[0:05:28] -
+[0:05:32] NEGREANU | Ah 8s 2s 2h || 8.2M ; AUSMUS | Kh Jc 9c 2c || 6.9M ; HELLMUTH | Qd Js Th 7c || 9.5M || BOARD: 6h 8c 4s 8d ; POT: 960,000
+[0:05:34] NEGREANU | Ah 8s 2s 2h | | 8.2M ; AUSMUS | Kh Jc 9c 2c | | 6.9M ; HELLMUTH | Qd Js Th 7c | | 9.5M || BOARD: 6h 8c 4s 8d ; POT: 960,000
+[0:05:36] NEGREANU | Ah 8s 2s 2h | CHECK | 8.2M ; AUSMUS | Kh Jc 9c 2c | | 6.9M ; HELLMUTH | Qd Js Th 7c | | 9.5M || BOARD: 6h 8c 4s 8d ; POT: 960,000
+[0:05:44] NEGREANU | Ah 8s 2s 2h | CHECK | 8.2M ; AUSMUS | Kh Jc 9c 2c | CHECK | 6.9M ; HELLMUTH | Qd Js Th 7c | | 9.5M || BOARD: 6h 8c 4s 8d ; POT: 960,000
+[0:05:48] NEGREANU | Ah 8s 2s 2h | CHECK | 8.2M ; AUSMUS | Kh Jc 9c 2c | CHECK | 6.9M ; HELLMUTH | Qd Js Th 7c | BET 500K | 9M || BOARD: 6h 8c 4s 8d ; POT: 1,460,000
+[0:06:04] NEGREANU | Ah 8s 2s 2h | CALL 500K | 7.7M ; AUSMUS | Kh Jc 9c 2c | CHECK | 6.9M ; HELLMUTH | Qd Js Th 7c | BET 500K | 9M || BOARD: 6h 8c 4s 8d ; POT: 1,960,000
+[0:06:06] NEGREANU | Ah 8s 2s 2h | CALL 500K | 7.7M ; AUSMUS | Kh Jc 9c 2c | FOLD | 6.9M ; HELLMUTH | Qd Js Th 7c | BET 500K | 9M || BOARD: 6h 8c 4s 8d ; POT: 1,960,000
+[0:06:08] NEGREANU | As 8s 2s 2h || 7.7M ; HELLMUTH | Qd Js Th 7c || 9M || BOARD: 6h 8c 4s 8d ; POT: 1,960,000
+[0:06:10] -
+[0:06:14] NEGREANU | Ah 8s 2s 2h || 7.7M ; HELLMUTH | Qd Js Th 7c || 9M || BOARD: 6h 8c 4s 8d 3s ; POT: 1,960,000
+[0:06:16] NEGREANU | Ah 8s 2s 2h | CHECK | 7.7M ; HELLMUTH | Qd Js Th 7c | | 9M || BOARD: 6h 8c 4s 8d 3s ; POT: 1,960,000
+[0:06:18] NEGREANU | Ah 8s 2s 2h | CHECK | 7.7M ; HELLMUTH | Qd Js Th 7c | CHECK | 9M || BOARD: 6h 8c 4s 8d 3s ; POT: 1,960,000
+[0:06:20] NEGREANU | Ah 8s 2s 2h | +1.22M | 9.7M ; HELLMUTH | Qd Js Th 7c | | 9M || BOARD: 6h 8c 4s 8d 3s ; POT: 1,960,000
+[0:06:22] NEGREANU | Ah 8s 2s 2h | | 9.7M ; HELLMUTH | Qd Js Th 7c | | 9M || BOARD: 6h 8c 4s 8d 3s ; POT: 1,960,000
+[0:06:26] -
+[0:06:30] TABLE: HEADER: BLINDS 120K/240K | BB ANTE 240K ; AUSMUS 6,855,000 SB ; HELLMUTH 8,995,000 BB ; NEGREANU 9,650,000 D ||  ...ING AC POKER
+[0:06:54] NEGREANU | Ks Qh Js 8s | ? | ? || POT: 600,000
+[0:06:56] NEGREANU | Ks Qh Js 8s | | 9.7M || POT: 600,000
+[0:07:16] AUSMUS | Tc 8d 6c 3c ; NEGREANU | Ks Qh Js 8s | RAISE TO 600K | 9.1M || POT: 1,200,000
+[0:07:18] HELLMUTH | Kc 8c 7d 6d ; NEGREANU | Ks Qh Js 8s | RAISE TO 600K | 9.1M || POT: 1,200,000
+[0:07:20] HELLMUTH | Kc 8c 7d 6d |  | 8 ; NEGREANU | Ks Qh Js 8s | RAISE TO 600K | 9.1M || POT: 1
+[0:07:22] HELLMUTH | Kc 8c 7d 6d | | 8.2M ; NEGREANU | Ks Qh Js 8s | | 9.1M || POT: 1,560,000
+[0:07:24] -
+[0:07:28] HELLMUTH | Kc 8c 7d 6d | | 8.2M ; NEGREANU | Ks Qh Js 8s | | 9.1M || BOARD: 4h Ac 5h ; POT: 1,560,000
+[0:07:30] HELLMUTH | Kc 8c 7d 6d || 8.2M ; NEGREANU | Ks Qh Js 8s || 9.1M || BOARD: 4h Ac 5h ; POT: 1,560,000
+[0:07:32] HELLMUTH | Kc 8c 7d 6d | CHECK | 8.2M ; NEGREANU | Ks Qh Js 8s | | 9.1M || BOARD: 4h Ac 5h ; POT: 1,560,000
+[0:07:38] -
+[0:07:40] HELLMUTH | Kc 8c 7d 6d | | 8.2M ; NEGREANU | Ks Qh Js 8s | | 9.1M || BOARD: 4h Ac 5h Kd ; POT: 1,560,000
+[0:07:42] HELLMUTH | Kc 8c 7d 6d || 8.2M ; NEGREANU | Ks Qh Js 8s || 9.1M || BOARD: 4h Ac 5h Kd ; POT: 1,560,000
+[0:07:44] HELLMUTH | Kc 8c 7d 6d | CHECK | 8.2M ; NEGREANU | Ks Qh Js 8s | | 9.1M || BOARD: 4h Ac 5h Kd ; POT: 1,560,000
+[0:07:48] -
+[0:07:52] HELLMUTH | Kc 8c 7d 6d || 8.2M ; NEGREANU | Ks Qh Js 8s || 9.1M || BOARD: 4h Ac 5h Kd Th ; POT: 1,560,000
+[0:07:54] HELLMUTH | Kc 8c 7d 6d | CHECK | 8.2M ; NEGREANU | Ks Qh Js 8s | | 9.1M || BOARD: 4h Ac 5h Kd Th ; POT: 1,560,000
+[0:08:12] HELLMUTH | Kc 8c 7d 6d | CHECK | 8.2M ; NEGREANU | Ks Qh Js 8s | CHECK | 9.1M || BOARD: 4h Ac 5h Kd Th ; POT: 1,560,000
+[0:08:14] HELLMUTH | Kc 8c 7d 6d | | 8.2M ; NEGREANU | Ks Qh Js 8s | | 10.6M || BOARD: 4h Ac 5h Kd Th ; POT: 1,560,000
+[0:08:20] HELLMUTH | Kc 8c 7d 6d | | 8.2M ; NEGREANU | Ks Qh Js 8s | | 10.6M || BOARD: 4h Ac 5h Kd ; POT: 1,560,000
+[0:08:22] -
+[0:08:24] TABLE: HEADER: BLINDS 120K / 240K | BB ANTE 240K ; AUSMUS 6,735,000 D ; HELLMUTH 8,155,000 SB ; NEGREANU 10,610,000 BB ||  GGPOKER
+[0:09:14] HELLMUTH | Ac Qh Qd Ts || 7.7M ; NEGREANU | Kh 7d 5h 4d || 7.4M || POT: 2,100,000
+[0:09:16] HELLMUTH | Ac Qh Qd Ts | | 7.7M ; NEGREANU | Kh 7d 5h 4d | | 7.4M || BOARD: 4h 3d 6d ; POT: 2,100,000
+[0:09:18] TABLE: HEADER: BLINDS 150K / 300K | BB ANTE 300K ; AUSMUS 8,365,000 D ; HELLMUTH 8,575,000 SB ; NEGREANU 8,560,000 BB ||  WSOP EVENT #84 - $50K PLO
+[0:09:18] HELLMUTH | Ac Qh Qd Ts | CHECK | 7.7M ; NEGREANU | Kh 7d 5h 4d | | 7.4M || BOARD: 4h 3d 6d ; POT: 2,100,000
+[0:09:34] HELLMUTH | Ac Qh Qd Ts | CHECK | 7.7M ; NEGREANU | Kh 7d 5h 4d | | 7.4M || BOARD: 4h 3d 6d ; POT:
+[0:09:36] HELLMUTH | Ac Qh Qd Ts | CHECK | 7.7M ; NEGREANU | Kh 7d 5h 4d | BET 700K | 6.7M || BOARD: 4h 3d 6d ; POT: 2,800,000
+[0:10:10] HELLMUTH | Ac Qh Qd Ts | | 7.7M ; NEGREANU | Kh 7d 5h 4d | BET 700K | 6.7M || BOARD: 4h 3d 6d ; POT:
+[0:10:12] HELLMUTH | Ac Qh Qd Ts | CALL | 7M ; NEGREANU | Kh 7d 5h 4d | BET | 6.7M || BOARD: 4h 3d 6d ; POT: 3,500,000
+[0:10:14] -
+[0:10:20] HELLMUTH | Ac Qh Qd Ts || 7M ; NEGREANU | Kh 7d 5h 4d || 6.7M || BOARD: 4h 3d 6d 4c ; POT: 3,500,000
+[0:10:22] HELLMUTH | Ac Qh Qd Ts | CHECK | 7M ; NEGREANU | Kh 7d 5h 4d | | 6.7M || BOARD: 4h 3d 6d 4c ; POT: 3,500,000
+[0:10:38] -
+[0:10:40] HELLMUTH | Ac Qh Qd Ts || 7M ; NEGREANU | Kh 7d 5h 4d || 6.7M || BOARD: 4h 3d 6d 4c Ad ; POT: 3,500,000
+[0:10:42] HELLMUTH | Ac Qh Qd Ts | CHECK | 7M ; NEGREANU | Kh 7d 5h 4d | | 6.7M || BOARD: 4h 3d 6d 4c Ad ; POT: 3,500,000
+[0:10:50] HELLMUTH | Ac Qh Qd Ts | CHECK | 7M ; NEGREANU | Kh 7d 5h 4d | CHECK | 6.7M || BOARD: 4h 3d 6d 4c Ad ; POT: 3,500,000
+[0:10:52] HELLMUTH | Ac Qh Qd Ts || 7M ; NEGREANU | Kh 7d 5h 4d || 6.7M || BOARD: 4h 3d 6d 4c Ad ; POT: 3,500,000
+[0:10:54] HELLMUTH | Ac Qh Qd Ts | | 7M ; NEGREANU | Kh 7d 5h 4d | ✓ | 10.2M || BOARD: 4h 3d 6d 4c Ad ; POT: 3,500,000
+[0:10:56] HELLMUTH | Ac Qh Qd... ; HELLMUTH | Ac Qh Jd Ts | | 7M ; NEGREANU | Kh 7d 5h 4d | ✓ | 10.2M || BOARD: 4h 3d 6d 4c Ad ; POT: 3,500,000
+[0:10:58] HELLMUTH | Ac Qh Qd Ts |  | 7M ; NEGREANU | Kh 7d 5h 4d | +1.6M | 10.2M || BOARD: 4h 3d 6d 4c Ad ; POT: 3,500,000
+[0:11:00] HELLMUTH | Ac Qh Qd Ts | | 7M ; NEGREANU | Kh 7d 5h 4d | | 10.2M || BOARD: 4h 3d 6d 4? ; POT: 3,500,0...
+[0:11:02] -
+[0:11:06] TABLE: HEADER: BLINDS 150K / 300K | BB ANTE 300K ; AUSMUS 8,365,000 BB ; HELLMUTH 6,975,000 D ; NEGREANU 10,160,000 SB || 
+[0:11:48] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K ; AUSMUS 11,665,000 SB ; HELLMUTH 8,775,000 BB ; NEGREANU 5,060,000 D ||  WSOP EVENT #84 - $50K PLO
+[0:11:48] NEGREANU | Kc 7h 3h 2s | | 5.1M || POT: 1,000,000
+[0:11:52] AUSMUS | As Kh 3d 2d ; NEGREANU | ?? ?? | FOLD || POT: 1,000,000
+[0:11:54] AUSMUS | As Kh 3d 2d | | 11.5M || POT: 1,000,000
+[0:11:56] AUSMUS | As 5?? | ... | 11.5M ; AUSMUS | As Kh 3d 2d | | 11.5M || POT: 1,000,000
+[0:11:58] AUSMUS | As Kh 3d 2d |  | 11.5M || POT: 1,000,000
+[0:12:04] AUSMUS | As Kh 3d 2d | | 11.5M || POT: 1,000,000
+[0:12:08] AUSMUS | As 3d 2d... ; Correction, formatting per your spec: AUSMUS | As Kh 3d 2d | | 11.5M || POT: 1,000,000
+[0:12:10] AUSMUS | As Kh 3d 2d |  | 11.5M || POT: 1,000,000
+[0:12:12] AUSMUS | As Kh 3d 2d | | 11.5M || POT: 1,000,000
+[0:12:14] HEL | ?? ?? ; AUSMUS | As Kh 3d 2d | | 11.5M || 
+[0:12:16] HELLMUTH | Qd Qc 5c 4s ; AUSMUS | As Kh 3d 2d | RAISE TO 1.2M | 10.5M || POT: 2,000,000
+[0:12:18] HELLMUTH | Qd Qc 5c 4s | | 8M ; AUSMUS | As Kh 3d 2d | RAISE TO 1.2M | 10.5M || POT: 2,000,000
+[0:12:20] HELLMUTH | Qd Qc 5c 4s | CALL 800K RAISE TO 1.2M | 7.2M / 10.5M || POT: 2,800,000
+[0:12:22] AUSMUS | As Kh 3d 2d || 10.5M ; HELLMUTH | Qd Qc 5c 4s || 7.2M || POT: 2,800,000
+[0:12:26] -
+[0:12:30] AUSMUS | As Kh 3d 2d || 10.5M ; HELLMUTH | Qd Qc 5c 4s || 7.2M || BOARD: Ah 3c Qs ; POT: 2,800,000
+[0:12:42] AUSMUS | As Kh 3d 2d | | 10.5M ; HELLMUTH | Qd Qc 5c 4s | | 7.2M || BOARD: Ah 3c Qs ; POT: 2,800,000
+[0:12:46] AUSMUS | As Kh 3d 2d || 10.5M ; HELLMUTH | Qd Qc 5c 4s || 7.2M || BOARD: Ah 3c Qs ; POT: 2,800,000
+[0:13:00] AUSMUS | As Kh 3d 2d | | 10.5M ; HELLMUTH | Qd Qc 5c 4s | | 7.2M || BOARD: Ah 3c Qs ; POT: 2,800,000
+[0:13:02] AUSMUS | As Kh 3d 2d | BET 1.3M | 9.2M ; HELLMUTH | Qd Qc 5c 4s | | 7.2M || BOARD: Ah 3c Qs ; POT: 4,100,000
+[0:13:12] AUSMUS | As Kh 3d 2d | BET 1.3M | 9.2M ; HELLMUTH | Qd Qc 5c 4s | RAISE POT TO 6.7M | 475K || BOARD: Ah 3c Qs ; POT: 10,800,000
+[0:14:32] AUSMUS | As Kh 3d 2d | FOLD | 9.2M ; HELLMUTH | Qd Qc 5c 4s | ✓ | 11.3M +2.5M || BOARD: Ah 3c Qs ; POT: 10,800,000
+[0:14:34] -
+[0:15:00] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K ; AUSMUS 5,565,000 D ; HELLMUTH 12,475,000 SB ; NEGREANU 7,460,000 BB || 
+[0:15:16] AUSMUS | ?? ?? || POT: 1,000,000
+[0:15:18] AUSMUS | 8h 6h 5s 4h || POT: 1,000,000
+[0:15:20] AUSMUS | 8h 6h 5s 4h | | 5.6M || POT: 1,000,000
+[0:15:22] AUSMUS | 8h 6h 5s 4h |  | 5.6M || POT: 1,000,000
+[0:15:26] AUSMUS | 8h 6h 5s 4h | | 5.6M || POT: 1,000,000
+[0:15:28] HELLMUTH | Ad Kc Qh 5c || POT: 1,000,000
+[0:15:30] HELLMUTH | Ad Kc Qh 5c | | 12.3M || POT: 1,000,000
+[0:15:32] NEGREANU | Ks ?? | ? ; HELLMUTH | Ad Kc Qh 5c | CALL 200K || POT: 1,200,000
+[0:15:34] NEGREANU | Ks Jh 4s 3h ; HELLMUTH | Ad Kc Qh 5c | CALL 200K | 12.1M || POT: 1,200,000
+[0:15:36] NEGREANU | Ks Jh 4s 3h |  | 6.7M ; HELLMUTH | Ad Kc Qh 5c | CALL 200K | 12.1M || POT: 1,200,000
+[0:15:38] HELLMUTH | Ad Kc Qh 5c | CALL 200K | 12.1M ; NEGREANU | Ks Jh 4s 3h | CHECK | 6.7M || POT: 1,200,000
+[0:15:40] -
+[0:15:44] HELLMUTH | Ad Kc Qh 5c | | 12.1M ; NEGREANU | Ks Jh 4s 3h | | 6.7M || BOARD: As 6c Qd ; POT: 1,200,000
+[0:15:46] HELLMUTH | Ad Kc Qh 5c || 12.1M ; NEGREANU | Ks Jh 4s 3h || 6.7M || BOARD: Ah 6c Qd ; POT: 1,200,000
+[0:15:50] HELLMUTH | Ad Kc Qh 5c | BET 400K | 11.7M ; NEGREANU | Ks Jh 4s 3h | | 6.7M || BOARD: Ah 6c Qd ; POT: 1,600,000
+[0:15:56] HELLMUTH | Ad Kc Qh 5c | BET 400K | 11.7M ; NEGREANU | Ks Jh 4s 3h | | 6.7M || BOARD: As 6c Qd ; POT: 1,600,000
+[0:15:58] HELLMUTH | Ad Kc Qh 5c | BET 400K | 11.7M ; NEGREANU | Ks Jh 4s 3h | CALL 400K || BOARD: Ah 6c Qd ; POT: 2,000,000
+[0:16:00] -
+[0:16:02] HELLMUTH | Ad Kc Qh 5c || 11.7M ; NEGREANU | Ks Jh 4s 3h || 6.3M || BOARD: Ah 6c Qd Tc ; POT: 2,000,000
+[0:16:06] HELLMUTH | Ad Kc Qh 5c | CHECK | 11.7M ; NEGREANU | Ks Jh 4s 3h | | 6.3M || BOARD: Ah 6c Qd Tc ; POT: 2,000,000
+[0:16:30] HELLMUTH | Ad Kc Qh 5c | CHECK | 11.7M ; NEGREANU | Ks Jh 4s 3h | BET || BOARD: As 6c Qd Tc ; POT: 3,100
+[0:16:32] HELLMUTH | Ad Kc Qh 5c | CHECK | 11.7M ; NEGREANU | Ks Jh 4s 3h | BET 1.1M | 5.2M || BOARD: Ah 6c Qd Tc ; POT: 3,100,000
+[0:16:34] HELLMUTH | Ad Kc Qh 5c | CALL 1.1M | 10.6M ; NEGREANU | Ks Jh 4s 3h | BET 1.1M | 5.2M || BOARD: Ah 6c Qd Tc ; POT: 4,200,000
+[0:16:36] HELLMUTH | Ad Kc Qh 5c || 10.6M ; NEGREANU | Ks Jh 4s 3h || 5.2M || BOARD: As 6c Qd Tc ; POT: 4,200,000
+[0:16:38] HELLMUTH | Ad Kc Qh 5c || 10.6M ; NEGREANU | Ks Jh 4s 3h || 5.2M || BOARD: Ah 6c Qd Tc ; POT: 4,200,000
+[0:16:40] -
+[0:16:44] HELLMUTH | Ad Kc Qh 5c || 10.6M ; NEGREANU | Ks Jh 4s 3h || 5.2M || BOARD: Ah 6c Qd Tc Kh ; POT: 4,200,000
+[0:16:46] HELLMUTH | Ad Kc Qh 5c | CHECK | 10.6M ; NEGREANU | Ks Jh 4s 3h | | 5.2M || BOARD: Ah 6c Qd Tc Kh ; POT: 4,200,000
+[0:17:10] HELLMUTH | Ad Kc Qh 5c | CHECK | 10.6M ; NEGREANU | Ks Jh 4s 3h | BET 1.5M | 3.7M || BOARD: Ah 6c Qd Tc Kh ; POT: 5,700,000
+[0:17:20] HELLMUTH | Ad Kc Qh 5c | CALL 1.5M | 9.1M ; NEGREANU | Ks Jh 4s 3h | BET 1.5M | 3.7M || BOARD: Ah 6c Qd Tc Kh ; POT: 7,200,000
+[0:17:22] HELLMUTH | Ad As Kc Qh 5c | | 9.1M ; NEGREANU | Ks Jh 4s 3h | ✓ | 10.9M || BOARD: Ah 6c Qd Tc Kh ; POT: 7,200,000
+[0:17:24] HELLMUTH | Ad Kc Qh 5c | | 9.1M ; NEGREANU | Ks Jh 4s 3h | ✓ | 10.9M || BOARD: Ah 6c Qd Tc Kh ; POT: 7,200,000
+[0:17:28] -
+[0:17:30] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K ; AUSMUS 5,565,000 BB ; HELLMUTH 9,075,000 D ; NEGREANU 10,860,000 SB || 
+[0:18:18] HELLMUTH | 9h 9c 6h 6d || POT: 1,000,000
+[0:18:22] HELLMUTH | 9h 9c 6h 6d | | 9.1M || POT: 1,000,000
+[0:18:24] HELLMUTH | 9h 9c 6h 6d |  | 9.1M || POT: 1,000,000
+[0:18:26] NEGREANU | Kc Js 7s 5s ; HELLMUTH | 9h 9c 6h 6d | CALL 400K | 8.7M || POT: 1,400,000
+[0:18:28] NEGREANU | Kc Js 7s 5s | | 10.7M ; HELLMUTH | 9h 9c 6h 6d | CALL 400K | 8.7M || POT: 1,400,000
+[0:18:34] AUSMUS | Jd 8s 6c 4s ; NEGREANU | Kc Js 7s 5s | CALL 200K ; HELLMUTH | 9h 9c 6h 6d | CALL 400K | 8.7M || POT: 1,600,000
+[0:18:36] AUSMUS | Jd 8s 6c 4s ; NEGREANU | Kc Js 7s 5s | CALL 200K | 10.5M ; HELLMUTH | 9h 9c 6h 6d | CALL 400K | 8.7M || POT: 1,600,000
+[0:18:38] AUSMUS | Jd 8s 6c 4s | | 4.8M ; NEGREANU | Kc Js 7s 5s | CALL 200K | 10.5M ; HELLMUTH | 9h 9c 6h 6d | CALL 400K | 8.7M || POT: 1,600,000
+[0:18:40] AUSMUS | Jd 8s 6c 4s | CHECK | 4.8M ; NEGREANU | Kc Js 7s 5s | CALL 200K | 10.5M ; HELLMUTH | 9h 9c 6h 6d | CALL 400K | 8.7M || POT: 1,600,000
+[0:18:42] NEGREANU | Kc Js 7s 5s || 10.5M ; AUSMUS | Jd 8s 6c 4s || 4.8M ; HELLMUTH | 9h 9c 6h 6d || 8.7M || POT: 1,600,000
+[0:18:44] -
+[0:18:48] NEGREANU | Kc Js 7s 5s || 10.5M ; AUSMUS | Jd 8s 6c 4s || 4.8M ; HELLMUTH | 9h 9c 6h 6d || 8.7M || BOARD: 8d Th Ac ; POT: 1,600,000
+[0:18:52] NEGREANU | Kc Js 7s 5s | CHECK | 10.5M ; AUSMUS | Jd 8s 6c 4s | | 4.8M ; HELLMUTH | 9h 9c 6h 6d | | 8.7M || BOARD: 8d Th Ac ; POT: 1,600,000
+[0:18:54] NEGREANU | Kc Js 7s 5s | CHECK | 10.5M ; AUSMUS | Jd 8s 6c 4s | CHECK | 4.8M ; HELLMUTH | 9h 9c 6h 6d | | 8.7M || BOARD: 8d Th Ac ; POT: 1,600,000
+[0:18:56] NEGREANU | Kc Js 7s 5s | CHECK | 10.5M ; AUSMUS | Jd 8s 6c 4s | CHECK | 4.8M ; HELLMUTH | 9h 9c 6h 6d | BET POT 1.6M | 7.1M || BOARD: 8d Th Ac ; POT: 3,200,000
+[0:18:58] NEGREANU | Kc Js 7s 5s | FOLD | 10.5M ; AUSMUS | Jd 8s 6c 4s | CHECK | 4.8M ; HELLMUTH | 9h 9c 6h 6d | BET POT 1.6M | 7.1M || BOARD: 8d Th Ac ; POT: 3,200,000
+[0:19:00] AUSMUS | Jd 8s 6c 4s | CHECK | 4.8M ; HELLMUTH | 9h 9c 6h 6d | BET POT 1.6M | 7.1M || BOARD: 8d Th Ac ; POT: 3,200,000
+[0:19:02] AUSMUS | Jd 8s 6c 4s | FOLD | 4.8M ; HELLMUTH | 9h 9c 6h 6d | +1.2M | 10.3M || BOARD: 8d Th Ac ; POT: 3,200,000
+[0:19:04] -
+[0:19:06] TABLE: HEADER: BLINDS 200K / 400K | BB ANTE 400K ; AUSMUS 4,765,000 SB ; HELLMUTH 10,275,000 BB ; NEGREANU 10,460,000 D ||  GG POKER
+[0:20:10] AUSMUS | 9s 8c 7h 3c | | 4.8M || POT: 1,250,000
+[0:20:12] TABLE: HEADER: BLINDS 250K/500K | BB ANTE 500K ; AUSMUS 4,750,000 D ; HELLMUTH 5,375,000 SB ; NEGREANU 15,375,000 BB ||  WSOP EVENT #84 - $50K PLO
+[0:20:20] HELLMUTH | Qd 9c 8d 6s || POT: 1,250,000
+[0:20:22] HELLMUTH | Qd 9c 8d 6s | | 5.1M || POT: 1,250,000
+[0:20:26] NEGREANU | As Ad Kh 6c ; HELLMUTH | Qd 9c 8d 6s | CALL 250K | 4.9M || POT: 1,500,000
+[0:20:28] NEGREANU | As Ad Kh 6c | | 14.4M ; HELLMUTH | Qd 9c 8d 6s | CALL 250K | 4.9M || POT: 1,500,000
+[0:20:34] NEGREANU | As Ad Kh 6c | RAISE TO 1.5M | 13.4M ; HELLMUTH | Qd 9c 8d 6s | CALL 250K | 4.9M || POT: 2,500,000
+[0:20:36] NEGREANU | As Ad Kh 6c | RAISE TO 1.5M | 13.4M ; HELLMUTH | Qd 9c 8d 6s | | 4.9M || 
+[0:20:38] HELLMUTH | Qd 9c 8d 6s | | 3.9M ; NEGREANU | As Ad Kh 6c | | 13.4M || POT: 3,500,000
+[0:20:40] HELLMUTH | Qd 9c 8d 6s || 3.9M ; NEGREANU | As Ad Kh 6c || 13.4M || POT: 3,500,000
+[0:20:42] -
+[0:20:46] HELLMUTH | Qd 9c 8d 6s || 3.9M ; NEGREANU | As Ad Kh 6c || 13.4M || POT: 3,500,000
+[0:20:48] HELLMUTH | Qd 9c 8d 6s || 3.9M ; NEGREANU | As Ad Kh 6c || 13.4M || BOARD: 7d Jc 5s ; POT: 3,500,000
+[0:20:54] HELLMUTH | Qd 9c 8d 6s | BET POT 3.5M | 375K ; NEGREANU | As Ad Kh 6c | | 13.4M || BOARD: 7d Jc 5s ; POT: 7,000,000
+[0:21:18] HELLMUTH | Qd 9c 8d 6s | BET POT 3.5M | 375K ; NEGREANU | As Ad Kh 6c | RAISE TO 3.88M | 9.5M || BOARD: 7d Jc 5s ; POT: 10,875,000
+[0:21:20] HELLMUTH | Qd 9c 8d 6s | CALL ALL-IN 375K ; NEGREANU | As Ad Kh 6c | RAISE TO 3.88M | 9.5M || BOARD: 7d Jc 5s ; POT: 11,250,000
+[0:21:22] HELLMUTH | Qd 9c 8d 6s | ALL-IN | - ; NEGREANU | As Ad Kh 6c | | 9.5M || BOARD: 7d Jc 5s ; POT: 11,250,000
+[0:21:24] HELLMUTH | Qd 9c 8d 6s | ALL-IN ; NEGREANU | As Ad Kh 6c | | 9.5M || BOARD: 7d Jc 5s ; POT: 11,250,000
+[0:21:40] HELLMUTH | Qd 9c 8d 6s | ALL-IN ; NEGREANU | As Ad Kh 6c ||  9.5M || BOARD: 7d Jc 5s ; POT: 11,250,000
+[0:21:42] HELLMUTH | Qd 9c 8d 6s | ALL-IN ; NEGREANU | As Ad Kh 6c || 9.5M || BOARD: 7d Jc 5s ; POT: 11,250,000
+[0:21:44] -
+[0:21:48] HELLMUTH | Qd 9c 8d 6s | ALL-IN | - ; NEGREANU | As Ad Kh 6c | | 9.5M || BOARD: 7d Jc 5s Js ; POT: 11,250,000
+[0:21:50] HELLMUTH | Qd 9c 8d 6s | ALL-IN ; NEGREANU | As Ad Kh 6c || 9.5M || BOARD: 7d Jc 5s Js ; POT: 11,250,000
+[0:21:52] HELLMUTH | Qd 9c 8d 6s | ALL-IN ; NEGREANU | As Ad Kh 6c | | 9.5M || BOARD: 7d Jc 5s Js ; POT: 11,250,000
+[0:21:54] HELLMUTH | Qd 9c 8d 6s | ALL-IN ; NEGREANU | As Ad Kh 6c | 9.5M || BOARD: 7d Jc 5s Js ; POT: 11,250,000
+[0:21:56] HELLMUTH | Qd 9c 8d 6s | ALL-IN | - ; NEGREANU | As Ad Kh 6c | | 9.5M || BOARD: 7d Jc 5s Js ; POT: 11,250,000
+[0:22:00] HELLMUTH | Qd 9c 8d 6s | ALL-IN ; NEGREANU | As Ad Kh 6c | | 9.5M || BOARD: 7d Jc 5s Js ; POT: 11,250,000
+[0:22:02] HELLMUTH | Qd 9c 8d 6s | ALL-IN | - ; NEGREANU | As Ad Kh 6c || 9.5M || BOARD: 7d Jc 5s Js ; POT: 11,250,000
+[0:22:04] -
+[0:22:06] HELLMUTH | Qd 9c 8d 6s | ALL-IN ; NEGREANU | As Ad Kh 6c | | 9.5M || BOARD: 7d Jc 5s Js ; POT: 11,250,000
+[0:22:08] HELLMUTH | Qd 9c 8d 6s | ✓ | 5.88M ; NEGREANU | As Ad Kh 6c | | 9.5M || BOARD: 7d Jc 5s Js 4h ; POT: 11,250,000
+[0:22:10] HELLMUTH | Qd 9c 8d 6s | ✓ | 11.3M ; NEGREANU | As Ad Kh 6c | | 9.5M || BOARD: 7d Jc 5s Js 4h ; POT: 11,250,000
+[0:22:18] -
+[0:22:26] PHIL H | ?? ?? ; PHIL I | ?? ?? ; DOYLE | ?? ?? ; JOHN | ?? ?? ; ERIK S | ?? ?? ; JOHN | ?? ?? ; MEN | ?? ?? ; BILLY | ?? ?? || 
+[0:22:30] PHIL [cut off] | ?? ; PHIL [cut off] | ?? ; DOYL[cut off] | ?? ; JOHN[cut off] | ?? ; ERIK [cut off] | ?? ; JOHN[cut off] | ?? ; MEN [cut off] | ?? ; BILLY[cut off] | ?? || 
+[0:22:32] -
+[0:22:36] PHIL H | ?? ?? ; PHIL L | ?? ?? ; DOYLE B | ?? ?? ; JOHN M | ?? ?? ; ERIK S | ?? ?? ; JOHN D | ?? ?? ; MEN N | ?? ?? ; BILLY E | ?? ?? || 
+[0:22:38] PHIL | ?? ?? ; PHIL | ?? ?? ; DOYLE | ?? ?? ; JOHN | ?? ?? ; ERIK | ?? ?? ; JOHN | ?? ?? ; MEN | ?? ?? ; BILLY | ?? ?? || 
+[0:22:40] -
+[0:22:42] TABLE: HEADER: BLINDS 250K/500K | BB ANTE 500K ; AUSMUS 3,075,000 D ; HELLMUTH 10,175,000 SB ; NEGREANU 12,250,000 BB ||  WSOP EVENT #84 - $50K PLO
+[0:22:42] AUSMUS | Kc Qd 9d 8c | | 3.1M || POT: 1,250,000
+[0:22:48] HELLMUTH | Qh 8d 2d 2c ; AUSMUS | Kc Qd 9d 8c | RAISE TO 1.75M | 1.3M || POT: 3,000,000
+[0:22:50] NEGREANU | Kh Td 7h 4d ; AUSMUS | Kc Qd 9d 8c | RAISE TO 1.75M | 1.3M || POT: 3,000,000
+[0:22:52] NEGREANU | Kh Td 7h 4d | | 11.3M ; AUSMUS | Kc Qd 9d 8c | RAISE TO 1.75M | 1.3M || POT: 3,000,000
+[0:23:10] NEGREANU | Kh Td 7h 4d |  | 11.3M ; AUSMUS | Kc Qd 9d 8c | RAISE TO 1.75M | 1.3M || POT: 3,000,000
+[0:23:12] NEGREANU | Kh Td 7h 4d | CALL 1.25M | 10M ; AUSMUS | Kc Qd 9d 8c | RAISE TO 1.75M | 1.3M || POT: 4,250,000
+[0:23:14] NEGREANU | Kh Td 7h 4d || 10M ; AUSMUS | Kc Qd 9d 8c || 1.3M || POT: 4,250,000
+[0:23:32] CARDS | 3c || 
+[0:23:34] -
+[0:23:36] NEGREANU | Kh Td 7h 4d | | 10M ; AUSMUS | Kc Qd 9d 8c | | 1.3M || BOARD: 5s Jd 3c ; POT: 4,250,000
+[0:23:38] NEGREANU | Kh Td 7h 4d || 10M ; AUSMUS | Kc Qd 9d 8c || 1.3M || BOARD: 5s Jd 3c ; POT: 4,250,000
+[0:23:42] NEGREANU | Kh Td 7h 4d | | 10M ; AUSMUS | Kc Qd 9d 8c | | 1.3M || BOARD: 5s Jd 3c ; POT: 4,250,000
+[0:23:44] NEGREANU | Kh Td 7h 4d || 10M ; AUSMUS | Kc Qd 9d 8c || 1.3M || BOARD: 5s Jd 3c
+[0:23:46] NEGREANU | Kh Td 7h 4d | BET 1.33M | 8.7M ; AUSMUS | Kc Qd 9d 8c | | 1.3M || BOARD: 5s Jd 3c ; POT: 5,575,000
+[0:23:52] NEGREANU | Kh Td 7h 4d | BET 1.33M | 8.7M ; AUSMUS | Kc Qd 9d 8c | | 1. || BOARD: 5s Jd 3c ; POT:
+[0:23:54] NEGREANU | Kh Td 7h 4d | BET 1.33M | 8.7M ; AUSMUS | Kc Qd 9d 8c | CALL ALL-IN 1.33M || BOARD: 5s Jd 3c ; POT: 6,900,000
+[0:23:56] NEGREANU | Kh Td 7h 4d | | 8.7M ; AUSMUS | Kc Qd 9d 8c | ALL-IN || BOARD: 5s Jd 3c ; POT: 6,900,000
+[0:24:00] NEGREANU | Kh Td 7h 4d | 8.7M ; AUSMUS | Kc Qd 9d 8c | ALL-IN || BOARD: 5s Jd 3c ; POT: 6,900,000
+[0:24:02] NEGREANU | Kh Td 7h 4d || 8.7M ; AUSMUS | Kc Qd 9d 8c | ALL-IN || BOARD: 5s Jd 3c ; POT: 6,900,000
+[0:24:04] NEGREANU | Kh Td 7h 4d || 8.7M ; AUSMUS | Kc Qd 9d 8c | 61% ALL-IN || BOARD: 5s Jd 3c ; POT: 6,900,000
+[0:24:10] NEGREANU | Kh Td 7h 4d || 8.7M ; AUSMUS | Kc Qd 9d 8c | ALL-IN || BOARD: 5s Jd 3c ; POT: 6,900,000
+[0:24:12] NEGREANU | Kh Td 7h 4d | - | 8.7M ; AUSMUS | Kc Qd 9d 8c | ALL-IN | - || BOARD: 5s Jd 3c ; POT: 6,900,000
+[0:24:14] NEGREANU | Kh Td 7h 4d || 8.7M ; AUSMUS | Kc Qd 9d 8c | 61% ALL-IN || BOARD: 5s Jd 3c ; POT: 6,900,000
+[0:24:16] NEGREANU | Kh Td 7h 4d |  | 8.7M ; AUSMUS | Kc Qd 9d 8c | ALL-IN || BOARD: 5s Jd 3c ; POT: 6,900,000
+[0:24:18] NEGREANU | Kh Td 7h 4d | | 8.7M ; AUSMUS | Kc Qd 9d 8c | ALL-IN || BOARD: 5s Jd 3c ; POT: 6,900,000
+[0:24:24] NEGREANU | Kh Td 7h 4d | - | 8.7M ; AUSMUS | Kc Qd 9d 8c | ALL-IN | - || BOARD: 5s Jd 3c ; POT: 6,900,000
+[0:24:40] -
+[0:24:44] NEGREANU | Kh Td 7h 4d || 8.7M ; AUSMUS | Kc Qd 9d 8c | 40% ALL-IN || BOARD: 5s Jd 3c 4c ; POT: 6,900,000
+[0:24:46] NEGREANU | Kh Td 7h 4d | | 8.7M ; AUSMUS | Kc Qd 9d 8c | ALL-IN || BOARD: 5s Jd 3c 4c ; POT: 6,900,000
+[0:24:52] NEGREANU | Kh Td 7h 4d | - | 8.7M ; AUSMUS | Kc Qd 9d 8c | ALL-IN | - || BOARD: 5s Jd 3c 4c ; POT: 6,900,000
+[0:24:54] NEGREANU | Kh Td 7h 4d || 8.7M ; AUSMUS | Kc Qd 9d 8c || ALL-IN || BOARD: 5s Jd 3c 4c ; POT: 6,900,000
+[0:24:56] NEGREANU | Kh Td 7h 4d || 8.7M ; AUSMUS | Kc Qd 9d 8c | 40% ALL-IN || BOARD: 5s Jd 3c 4c ; POT: 6,900,000
+[0:24:58] NEGREANU | Kh Td 7h 4d || 8.7M ; AUSMUS | Kc Qd 9d 8c | ALL-IN || BOARD: 5s Jd 3c 4c ; POT: 6,900,000
+[0:25:02] NEGREANU | Kh Td 7h 4d | - | 8.7M ; AUSMUS | Kc Qd 9d 8c | ALL-IN | - || BOARD: 5s Jd 3c 4c ; POT: 6,900,000
+[0:25:04] -
+[0:25:06] NEGREANU | Kh Td 7h 4d || 8.7M ; AUSMUS | Kc Qd 9d 8c | 40% ALL-IN | ALL-IN || BOARD: 5s Jd 3c 4c ; POT: 6,900,000
+[0:25:08] NEGREANU | Kh Td 7h 4d || 8.7M ; AUSMUS | Kc Qd 9d 8c | ALL-IN || BOARD: 5s Jd 3c 4c 9c ; POT: 6,900,000
+[0:25:10] NEGREANU | Kh Td 7h 4d | | 8.7M ; AUSMUS | Kc 9d 8c 0d | ✓ | 6.9M +3.83M || BOARD: 5s Jd 3c 4c 9c ; POT: 6,900,000
+[0:25:12] TABLE: HEADER: BLINDS 250K/500K | BB ANTE 500K ; AUSMUS 6,900,000 BB ; HELLMUTH 9,925,000 D ; NEGREANU 8,675,000 SB || 
+[0:25:12] -
+[0:25:50] HELLMUTH | Kd Qd Th 2s | | 5.9M || POT: 1,250,000
+[0:25:54] TABLE: HEADER: BLINDS 250K / 500K | BB ANTE 500K ; AUSMUS 8,650,000 BB ; HELLMUTH 5,925,000 D ; NEGREANU 10,925,000 SB ||  WSOP EVENT #84 - $50K PLO
+[0:25:54] NEGREANU | Ks Kc 4d 3d ; HELLMUTH | Kd Qd Th 2s | CALL 500K | 5.4M || POT: 1,750,000
+[0:25:56] NEGREANU | Ks Kc 4d 3d |  | 10.7M ; HELLMUTH | Kd Qd Th 2s |  | 5.4M || POT: 1,750,000
+[0:25:58] NEGREANU | Ks Kc 4d 3d | | 10.7M ; HELLMUTH | Kd Qd Th 2s | CALL 500K | 5.4M || POT: 1,750,000
+[0:26:06] NEGREANU | Ks Kc 4d 3d |  | 10.7M ; HELLMUTH | Kd Qd Th 2s | CALL 500K | 5.4M || POT: 1,750,000
+[0:26:08] AUSMUS | As Ad 7c 5s ; NEGREANU | Ks Kc 4d 3d | RAISE TO 2M | 8.9M ; HELLMUTH | Kd Qd Th 2s | CALL 500K | 5.4M || POT: 3,500,000
+[0:26:10] AUSMUS | As Ad 7c 5s |  | 7.7M ; NEGREANU | Ks Kc 4d 3d | RAISE TO 2M | 8.9M ; HELLMUTH | Kd Qd Th 2s |  CALL 500K | 5.4M || POT: 3,500,000
+[0:26:12] AUSMUS | As Ad 7c 5s | | 7.7M ; NEGREANU | Ks Kc 4d 3d | RAISE TO 2M | 8.9M ; HELLMUTH | Kd Qd Th 2s | CALL 500K | 5.4M || POT: 3,500,000
+[0:26:48] AUSMUS | As Ad 7c 5s | 3-BET TO 6.5M | 1.7M ; NEGREANU | Ks Kc 4d 3d | RAISE TO 2M | 8.9M ; HELLMUTH | Kd Qd Th 2s | FOLD | 5.4M || POT: 9,500,000
+[0:26:50] AUSMUS | As Ad 7c 5s | 3-BET TO 6.5M | 1.7M ; NEGREANU | Ks Kc 4d 3d | RAISE TO 2M | 8.9M || POT: 9,500,000
+[0:27:10] AUSMUS | As Ad 7c 5s | +2.5M | 11.2M ; NEGREANU | Ks Kc 4d 3d | FOLD | 8.9M || POT: 9,500,000
+[0:27:12] AUSMUS | As Ad 7c 5s | +2.5M | 11.2M ; NEGREANU | Ks Kc 4d 3d | | 8.9M || POT: 9,500,000
+[0:27:16] -
+[0:27:40] NEGREANU | As Kc 4c 3c ; HELLMUTH | Qs Ts 9h 6s | CALL 250K | 3.9M || POT: 1,500,000
+[0:27:42] TABLE: HEADER: BLINDS 250K/500K | BB ANTE 500K ; AUSMUS 10,900,000 D ; HELLMUTH 4,425,000 SB ; NEGREANU 10,175,000 BB ||  WSOP EVENT #84 - $50K PLO
+[0:27:42] NEGREANU | As Kc 4c 3c | | 9.2M ; HELLMUTH | Qs Ts 9h 6s | CALL 250K | 3.9M || POT: 1,500,000
+[0:27:50] NEGREANU | As ; Kc 4c 3c | | 9.2M ; NEGREANU | As Kc 4c 3c | | 9.2M ; HELLMUTH | Qs Ts 9h 6s | CALL 250K | 3.9M || POT: 1,500,000
+[0:27:52] NEGREANU | As Kc 4c 3c | RAISE TO 1.5M | 8.2M ; HELLMUTH | Qs Ts 9h 6s | CALL 250K | 3.9M || POT: 2,500,000
+[0:27:54] NEGREANU | As Kc 4c 3c | RAISE TO 1.5M | 8.2M ; HELLMUTH | Qs Ts 9h 6s | | 3.9M || POT:
+[0:27:56] HELLMUTH | Qs Ts 9h 6s | CALL 1M | 2.9M ; NEGREANU | As Kc 4c 3c | RAISE TO 1.5 | 8.2M || POT: 3,500,000
+[0:27:58] HELLMUTH | Qs Ts 9h 6s | | 2.9M ; NEGREANU | As Kc 4c 3c | | 8.2M || POT: 3,500,000
+[0:28:04] HELLMUTH | Qs Ts 9h 6s || 2.9M ; NEGREANU | As Kc 4c 3c || 8.2M || POT: 3,500,000
+[0:28:06] -
+[0:28:10] HELLMUTH | Qs Ts 9h 6s | | 2.9M ; NEGREANU | As Kc 4c 3c | | 8.2M || BOARD: 6d Tc 5s ; POT: 3,500,000
+[0:28:14] HELLMUTH | Qs Ts 9h 6s || 2.9M ; NEGREANU | As Kc 4c 3c || 8.2M || BOARD: 6d Tc 5s ; POT: 3,500,000
+[0:28:20] HELLMUTH | Qs Ts 9h 6s | ALL-IN 2.93M ; NEGREANU | As Kc 4c 3c | | 8.2M || BOARD: 6d Tc 5s ; POT: 6,425,000
+[0:28:22] HELLMUTH | Qs Ts 9h 6s | ALL-IN 2.93M | - ; NEGREANU | As Kc 4c 3c | | 8.2M || BOARD: 6d Tc 5s ; POT: 6,425,000
+[0:28:24] HELLMUTH | Qs Ts 9h 6s | ALL-IN 2.93M | - ; NEGREANU | As Kc 4c 3c | - | 8.2M || BOARD: 6d Tc 5s ; POT: 6,425,000
+[0:28:26] HELLMUTH | Qs Ts 9h 6s | ALL-IN 2.93M ; NEGREANU | As Kc 4c 3c | | 8.2M || BOARD: 6d Tc 5s ; POT: 6,425,000
+[0:28:32] HELLMUTH | Qs Ts 9h 6s | ALL-IN 2.93M | - ; NEGREANU | As Kc 4c 3c | | 8.2M || BOARD: 6d Tc 5s ; POT: 6,425,000
+[0:28:36] HELLMUTH | Qs Ts 9h 6s | ALL-IN 2.93M ; NEGREANU | As Kc 4c 3c | | 8.2M || BOARD: 6d Tc 5s ; POT: 6,425,000
+[0:28:48] HELLMUTH | Qs Ts 9h 6s | ALL-IN 2.93M | - ; NEGREANU | As Kc 4c 3c | - | 8.2M || BOARD: 6d Tc 5s ; POT: 6,425,000
+[0:28:52] HELLMUTH | Qs Ts 9h 6s | ALL-IN 2.93M ; NEGREANU | As Kc 4c 3c | CALL 2.93M | 5.3M || BOARD: 6d Tc 5s ; POT: 9,350,000
+[0:28:54] HELLMUTH | Qs Ts 9h 6s | ALL-IN ; NEGREANU | As Kc 4c 3c | | 5.3M || BOARD: 6d Tc 5s ; POT: 9,350,000
+[0:29:06] HELLMUTH | Qs Ts 9h 6s | ALL-IN | - ; NEGREANU | As Kc 4c 3c | - | 5.3M || BOARD: 6d Tc 5s ; POT: 9,350,000
+[0:29:08] HELLMUTH | Qs Ts 9h 6s | ALL-IN | - ; NEGREANU | As Kc 4c 3c | | 5.3M || BOARD: 6d Tc 5s ; POT: 9,350,000
+[0:29:14] HELLMUTH | Qs Ts 9h 6s | ALL-IN | - ; NEGREANU | As Kc 4c 3c | - | 5.3M || BOARD: 6d Tc 5s ; POT: 9,350,000
+[0:29:16] HELLMUTH | Qs Ts 9h 6s | ALL-IN ; NEGREANU | As Kc 4c 3c | | 5.3M || BOARD: 6d Tc 5s ; POT: 9,350,000
+[0:29:28] -
+[0:29:32] HELLMUTH | Qs Ts 9h 6s | ALL-IN ; NEGREANU | As Kc 4c 3c || 5.3M || BOARD: 6d Tc 5s 7h ; POT: 9,350,000
+[0:29:48] HELLMUTH | Qs Ts 9h 6s | ALL-IN ; NEGREANU | As Kc 4c 3c | | 5.3M || BOARD: 6d Tc 5s 7h ; POT: 9,350,000
+[0:29:52] HELLMUTH | Qs Ts 9h 6s | ALL-IN ; NEGREANU | As Kc 4c 3c | 5.3M || BOARD: 6d Tc 5s 7h ; POT: 9,350,000
+[0:29:54] HELLMUTH | Qs Ts 9h 6s | ALL-IN ; NEGREANU | As Kc 4c 3c || BOARD: 6d Tc 5s 7h ; POT: 9,350,000
+[0:29:56] -
+[0:29:58] HELLMUTH | Qs Ts 9h 6s | ALL-IN ; NEGREANU | As Kc 4c 3c || 5.3M || BOARD: 6d Tc 5s 7h ; POT: 9,350,000
+[0:30:00] HELLMUTH | Qs Ts 9h 6s ; NEGREANU | As Kc 4c 3c || 5.3M || BOARD: 6d Tc 5s 7h Th ; POT: 9,350,000
+[0:30:02] HELLMUTH | Qs Ts 9h 6s | ✓ | 9.4M ; NEGREANU | As Kc 4c 3c | | 5.3M || BOARD: 6d Tc 5s 7h Th ; POT: 9,350,000
+[0:30:08] HELLMUTH | Qs Ts 9h 6s | | 9.4M ; NEGREANU | As Kc 4c 3c | | 5.3M || BOARD: 6d Tc 5s 7h Th ; POT: 9,350,000
+[0:30:10] -
+[0:30:12] TABLE: HEADER: BLINDS 250K/500K | BB ANTE 500K ; AUSMUS 10,900,000 BB ; HELLMUTH 9,350,000 D ; NEGREANU 5,250,000 SB || 
+[0:31:04] AUSMUS | Jh Ts Td 4c | | 11.8M || POT: 1,500,000
+[0:31:06] TABLE: HEADER: BLINDS 300K/600K | BB ANTE 600K ; AUSMUS 12,100,000 SB ; HELLMUTH 9,350,000 BB ; NEGREANU 4,050,000 D ||  WSOP EVENT #84 - $50K PLO
+[0:31:08] AUSMUS | Jh Ts Td 4c |  | 11.8M || POT: 1,500,000
+[0:31:10] HELLMUTH | Ad Tc 8s 8c ; AUSMUS | Jh Ts Td 4c | CALL 300K | 11.5M || POT: 1,800,000
+[0:31:12] AUSMUS | Jh Ts Td 4c | CALL 300K | 11.5M ; HELLMUTH | Ad Tc 8s 8c | CHECK | 8.2M || POT: 1,800,000
+[0:31:14] -
+[0:31:18] AUSMUS | Jh Ts Td 4c | | 11.5M ; HELLMUTH | Ad Tc 8s 8c | | 8.2M || BOARD: As 5d Jc ; POT: 1,800,000
+[0:31:20] AUSMUS | Jh Ts Td 4c || 11.5M ; HELLMUTH | Ad Tc 8s 8c || 8.2M || BOARD: As Jc 5d ; POT: 1,800,000
+[0:31:22] AUSMUS | Jh Ts Td 4c | | 11.5M ; HELLMUTH | Ad Tc 8s 8c | | 8.2M || BOARD: As Jc 5d ; POT: 1,800,000
+[0:31:28] AUSMUS | Jh Ts Td 4c | CHECK | 11.5M ; HELLMUTH | Ad Tc 8s 8c | | 8.2M || BOARD: As 5d Jc ; POT: 1,800,000
+[0:31:32] AUSMUS | Jh Ts Td 4c | CHECK | 11.5M ; HELLMUTH | Ad Tc 8s 8c | BET 1.2M | 7M || BOARD: As 5d Jc ; POT: 3,000,000
+[0:31:38] AUSMUS | Jh Ts Td 4c | CHECK | 11.5M ; HELLMUTH | Ad Tc 8s 8c | BET 1.2M | 7M || BOARD: As 4? ... ; BOARD: As Jc 5d ; POT: 3,000,000
+[0:31:40] AUSMUS | Jh Ts Td 4c | CHECK | 11.5M ; HELLMUTH | Ad Tc 8s 8c | BET 1.2M | 7M || BOARD: As Jc 5d ; POT: 3,000,000
+[0:31:46] AUSMUS | Jh Ts Td 4c | RAISE TO 3.6M | 7.9M ; HELLMUTH | Ad Tc 8s 8c | BET 1.2M | 7M || BOARD: As Jc 5d ; POT: 6,600,000
+[0:31:50] AUSMUS | Jh Ts Td 4c | RAISE TO 3.6M | 7.9M ; HELLMUTH | Ad Tc 8s 8c | BET 1.2M | 7M || BOARD: As 5d Jc ; POT: 6,600,000
+[0:31:52] AUSMUS | Jh Ts Td 4c | RAISE | 7.9M ; HELLMUTH | Ad Tc 8s 8c | BET | 7M || BOARD: As 5d Jc ; POT: 6,600,000
+[0:31:54] AUSMUS | Jh Ts Td 4c | +2.4M | 14.5M ; HELLMUTH | Ad Tc 8s 8c | FOLD | 7M || BOARD: As Jc 5d ; POT: 6,600,000
+[0:31:56] AUSMUS | Jh Ts Td 4c | | 14.5M ; HELLMUTH | Ad Tc 8s 8c | | 7M || BOARD: As Jc 5d ; POT: 6,600,000
+[0:31:58] -
+[0:32:00] TABLE: HEADER: BLINDS 300K/600K | BB ANTE 600K ; AUSMUS 14,500,000 D ; HELLMUTH 6,950,000 SB ; NEGREANU 4,050,000 BB || 
+[0:32:24] AUSMUS | Qh Jd 6h 5s || POT: 1,500,000
+[0:32:26] AUSMUS | Qh Jd 6h 5s | | 14.5M || POT: 1,500,000
+[0:32:36] HELLMUTH | Ah 7c 6c 5h ; AUSMUS | Qh Jd 6h 5s | FOLD | 14.5M || POT: 1,500,000
+[0:32:38] NEGREANU | Ks 8s 6d 2s ; HELLMUTH | Ah 7c 6c 5h | CALL 300K | 6.4M || POT: 1,800,000
+[0:32:40] NEGREANU | Ks 8s 6d 2s | | 2.9M ; HELLMUTH | Ah 7c 6c 5h | CALL 300K | 6.4M || POT: 1,800,000
+[0:32:42] HELLMUTH | Ah 7c 6c 5h | CALL 300K | 6.4M ; NEGREANU | Ks 8s 6d 2s | CHECK | 2.9M || POT: 1,800,000
+[0:32:44] HELLMUTH | Ah 7c 6c 5h || 6.4M ; NEGREANU | Ks 8s 6d 2s || 2.9M || POT: 1,800,000
+[0:32:46] -
+[0:32:48] HELLMUTH | Ah 7c 6c 5h ||  | 6.4M ; NEGREANU | Ks 8s 6d 2s ||  | 2.9M || POT: 1,800,000
+[0:32:50] HELLMUTH | Ah 7c 6c 5h || 6.4M ; NEGREANU | Ks 8s 6d 2s || 2.9M || BOARD: 9h 8c Td ; POT: 1,800,000
+[0:32:56] -
+[0:32:58] HELLMUTH | Ah 7c 6c 5h || 6.4M ; NEGREANU | Ks 8s 6d 2s || 2.9M || BOARD: 9h 8c Td 2d ; POT: 1,800,000
+[0:33:10] HELLMUTH | Ah 7c 6c 5h | BET 700K | 5.7M ; NEGREANU | Ks 8s 6d 2s | | 2.9M || BOARD: 9h 8c Td 2d ; POT: 2,500,000
+[0:33:34] HELLMUTH | Ah 7c 6c 5h | BET 700K | 5.7M ; NEGREANU | Ks 8s 6d 2s | RAISE ALL-IN 2.85M || BOARD: 9h 8c Td 2d ; POT: 5,350,000
+[0:35:04] -
+[0:35:22] HELLMUTH | Ah 7c 6c 5h | BET 700K | 5.7M ; NEGREANU | Ks 8s 6d 2s | RAISE ALL-IN 2.85M || BOARD: 9h 8c Td 2d ; POT: 5,350,000
+[0:35:24] HELLMUTH | Ah 7c 6c 5h | CALL 2.15M | 3.5M ; NEGREANU | Ks 8s 6d 2s | RAISE ALL-IN 2.85M || BOARD: 9h 8c Td 2d ; POT: 7,500,000
+[0:35:26] HELLMUTH | Ah 7c 6c 5h | | 3.5M ; NEGREANU | Ks 8s 6d 2s | ALL-IN || BOARD: 9h 8c Td 2d ; POT: 7,500,000
+[0:35:56] -
+[0:36:04] HELLMUTH | Ah 7c 6c 5h || 3.5M ; NEGREANU | Ks 8s 6d 2s | 0% ALL-IN || BOARD: 9h 8c Td 2d 4c ; POT: 7,500,000
+[0:36:06] HELLMUTH | Ah 7c 6c 5h | ✓ | 11M ; NEGREANU | Ks 8s 6d 2s | ALL-IN || BOARD: 9h 8c Td 2d 4c ; POT: 7,500,000
+[0:36:08] HELLMUTH | Ah 7c 6c 5h | | 11M ; NEGREANU | Ks 8s 6d 2s | | - || BOARD: 9h 8c Td 2d 4c ; POT: 7,500,000
+[0:36:10] -
+[0:36:12] TABLE: HEADER: BLINDS 300K / 600K | BB ANTE 600K ; AUSMUS 14,500,000 BB ; HELLMUTH 11,000,000 D ||  guaranteed Rate
+[0:38:38] AUSMUS | 9h 8h 5c 4c |  | 13.3M ; HELLMUTH | Tc 6d 5s 4d | CALL 300K | 10.4M || POT: 1,800,000
+[0:38:42] AUSMUS | 9h 8h 5c 4c | CHECK | 13.3M ; HELLMUTH | Tc 6d 5s 4d | CALL 300K | 10.4M || POT: 1,800,000
+[0:38:44] -
+[0:38:50] AUSMUS | 9h 8h 5c 4c || 13.3M ; HELLMUTH | Tc 6d 5s 4d || 10.4M || BOARD: 2h 8s 7s ; POT: 1,800,000
+[0:38:56] AUSMUS | 9h 8h 5c 4c | CHECK | 13.3M ; HELLMUTH | Tc 6d 5s 4d | | 10.4M || BOARD: 2h 8s 7s ; POT: 1,800,000
+[0:38:58] -
+[0:39:00] AUSMUS | 9h 8h 5c 4c || 13.3M ; HELLMUTH | Tc 6d 5s 4d || 10.4M || BOARD: 2h 8s 7s Qh ; POT: 1,800,000
+[0:39:06] -
+[0:39:08] AUSMUS | 9h 8h 5c 4c || 13.3M ; HELLMUTH | Tc 6d 5s 4d || 10.4M || BOARD: 2h 8s 7s Qh 8c ; POT: 1,800,000
+[0:39:32] AUSMUS | 9h 8h 5c 4c | BET POT 1.8M ; HELLMUTH | Tc 6d 5s 4d | | 10.4M || BOARD: 2h 8s 7s Qh 8c ; POT: 3,600,000
+[0:39:34] AUSMUS | 9h 8h 5c 4c | +600K ; HELLMUTH | Tc 6d 5s 4d | FOLD | 10.4M || BOARD: 2h 8s 7s Qh 8c ; POT: 3,600,000
+[0:39:36] AUSMUS | 9h 8h 5c 4c | | 15.1M ; HELLMUTH | Tc 6d 5s 4d | | 10.4M || BOARD: 2h 8s 7s Qh 8c ; POT: 3,600,000
+[0:39:38] -
+[0:39:48] TABLE: HEADER: BLINDS 300K/600K | BB ANTE 600K ; AUSMUS 15,100,000 D ; HELLMUTH 10,400,000 BB ||  WSOP EVENT #84 - $50K PLO
+[0:39:48] AUSMUS | Ad 8h 5h 2h || POT: 1,500,000
+[0:39:52] AUSMUS | Ad 8h 5h 2h | | 14.8M || POT: 1,500,000
+[0:40:10] HELLMUTH | Kh 9h 7c 6d ; AUSMUS | Ad 8h 5h 2h | RAISE TO 1.8M || POT: 3,000,000
+[0:40:12] HELLMUTH | Kh 9h 7c 6d ; AUSMUS | Ad 8h 5h 2h | RAISE TO 1.8M | 13.3M || POT: 3,000,000
+[0:40:14] HELLMUTH | Kh 9h 7c 6d | | 9.2M ; AUSMUS | Ad 8h 5h 2h | RAISE TO 1.8M | 13.3M || POT: 3,000,000
+[0:40:16] HELLMUTH | Kh 9h 7c 6d | CALL 1.2M | 8M ; AUSMUS | Ad 8h 5h 2h | RAISE TO 1.8M | 13.3M || POT: 4,200,000
+[0:40:18] HELLMUTH | Kh 9h 7c 6d || 8M ; AUSMUS | Ad 8h 5h 2h || 13.3M || POT: 4,200,000
+[0:40:20] -
+[0:40:24] HELLMUTH | Kh 9h 7c 6d | | 8M ; AUSMUS | Ad 8h 5h 2h | | 13.3M || BOARD: 6s 9c 7d ; POT: 4,200,000
+[0:40:30] HELLMUTH | Kh 9h 7c 6d | CHECK | 8M ; AUSMUS | Ad 8h 5h 2h | | 13.3M || BOARD: 6s 9c 7d ; POT: 4,200,000
+[0:40:56] HELLMUTH | Kh 9h 7c 6d | CHECK | 8M ; AUSMUS | Ad 8h 5h 2h | BET 2M | 11.3M || BOARD: 6s 9c 7d ; POT: 6,200,000
+[0:41:20] HELLMUTH | Kh 9h 7c 6d | RAISE ALL-IN 8M ; AUSMUS | Ad 8h 5h 2h | BET 2M | 11.3M || BOARD: 6s 9c 7d ; POT: 14,200,000
+[0:41:44] HELLMUTH | Kh 9h 7c 6d | RAISE ALL-IN 8M | - ; AUSMUS | Ad 8h 5h 2h | CALL 6M | 5.3M || BOARD: 6s 9c 7d ; POT: 20,200,000
+[0:41:46] HELLMUTH | Kh 9h 7c 6d | ALL-IN ; AUSMUS | Ad 8h 5h 2h | | 5.3M || BOARD: 6s 9c 7d ; POT: 20,200,000
+[0:41:52] HELLMUTH | Kh 9h 7c 6d | ALL-IN | - ; AUSMUS | Ad 8h 5h 2h | | 5.3M || BOARD: 6s 9c 7d ; POT: 20,200,000
+[0:42:02] HELLMUTH | Kh 9h 7c 6d | ALL-IN ; AUSMUS | Ad 8h 5h 2h | | 5.3M || BOARD: 6s 9c 7d ; POT: 20,200,000
+[0:42:06] HELLMUTH | Kh 9h 7c 6d | ALL-IN ; AUSMUS | Ad 8h 5h 2h || 5.3M || BOARD: 6s 9c 7d ; POT: 20,200,000
+[0:42:08] HELLMUTH | Kh 9h 7c 6d | ALL-IN | - ; AUSMUS | Ad 8h 5h 2h | | 5.3M || BOARD: 6s 9c 7d ; POT: 20,200,000
+[0:42:10] HELLMUTH | Kh 9h 7c 6d | ALL-IN ; AUSMUS | Ad 8h 5h 2h | | 5.3M || BOARD: 6s 9c 7d ; POT: 20,200,000
+[0:42:16] HELLMUTH | Kh 9h 7c 6d | ALL-IN | - ; AUSMUS | Ad 8h 5h 2h | | 5.3M || BOARD: 6s 9c 7d ; POT: 20,200,000
+[0:42:18] -
+[0:42:22] HELLMUTH | Kh 9h 7c 6d | ALL-IN ; AUSMUS | Ad 8h 5h 2h | | 5.3M || BOARD: 7d 9c 6s Tc ; POT: 20,200,000
+[0:42:32] HELLMUTH | Kh 9h 7c 6d | ALL-IN | - ; AUSMUS | Ad 8h 5h 2h | | 5.3M || BOARD: 7d 9c 6s Tc ; POT: 20,200,000
+[0:42:36] HELLMUTH | Kh 9h 7c 6d | ALL-IN ; AUSMUS | Ad 8h 5h 2h | | 5.3M || BOARD: 7d 9c 6s Tc ; POT: 20,200,000
+[0:42:40] -
+[0:42:48] HELLMUTH | Kh 9h 7c 6d | ALL-IN ; AUSMUS | Ad 8h 5h 2h | | 5.3M || BOARD: 7d 9c 6s Tc Qc ; POT: 20,200,000
+[0:42:50] HELLMUTH | Kh 9h 7c 6d | ALL-IN ; AUSMUS | Ad 8h 5h 2h | ✓ | 25.5M || BOARD: 7d 9c 6s Tc 0c ; POT: 20,200,000
+[0:42:54] HELLMUTH | Kh 9h 7c 6d ; AUSMUS | Ad 8h 5h 2h | | 25.5M || POT: 2
+[0:42:56] -

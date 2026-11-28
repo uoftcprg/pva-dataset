@@ -1,0 +1,882 @@
+[
+ {
+  "time": "0:02:34",
+  "variant": "N2L1D",
+  "players": [
+   "SEIVER",
+   "DZIVIELEVSKI",
+   "BROMFMAN",
+   "BONYADI",
+   "ELEZRA",
+   "LIVINGSTON",
+   "KATZ"
+  ],
+  "starting_stacks": [
+   1380000,
+   1160000,
+   2275000,
+   730000,
+   295000,
+   840000,
+   580000
+  ],
+  "antes": [
+   0,
+   35000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 Ks8h6c5d4h",
+   "d dh p2 QhQc8c5s4d",
+   "d dh p3 Ac9c7h6h3d",
+   "d dh p4 AhKhQd7s3s",
+   "d dh p5 AsJhJdTd6s",
+   "d dh p6 Ad8d7c5c4c",
+   "d dh p7 JsJc9d4s2c",
+   "p3 cbr 60000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cc",
+   "p2 f",
+   "p1 sd Ks",
+   "p3 sd Ac",
+   "d dh p1 Qs",
+   "d dh p3 7d",
+   "p1 cc",
+   "p3 cbr 115000",
+   "p1 f"
+  ],
+  "pot": 295000,
+  "error": null
+ },
+ {
+  "time": "0:04:08",
+  "variant": "N2L1D",
+  "players": [
+   "DZIVIELEVSKI",
+   "BROMFMAN",
+   "BONYADI",
+   "ELEZRA",
+   "LIVINGSTON",
+   "KATZ",
+   "SEIVER"
+  ],
+  "starting_stacks": [
+   1100000,
+   2395000,
+   730000,
+   295000,
+   840000,
+   580000,
+   1320000
+  ],
+  "antes": [
+   0,
+   35000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 Jc6c5d4d2d",
+   "d dh p2 Qh8d4s4h2c",
+   "d dh p3 AsAcQdJd7h",
+   "d dh p4 KcQc7s5s3d",
+   "d dh p5 KdTs8c4c3h",
+   "d dh p6 KsJhTc6h6d",
+   "d dh p7 JsTd6s3s2h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 60000",
+   "p6 f",
+   "p7 cbr 160000",
+   "p1 f",
+   "p2 f",
+   "p5 f"
+  ],
+  "pot": 290000,
+  "error": null
+ },
+ {
+  "time": "0:05:42",
+  "variant": "N2L1D",
+  "players": [
+   "BROMFMAN",
+   "BONYADI",
+   "ELEZRA",
+   "LIVINGSTON",
+   "KATZ",
+   "SEIVER",
+   "DZIVIELEVSKI"
+  ],
+  "starting_stacks": [
+   2335000,
+   730000,
+   295000,
+   780000,
+   580000,
+   1450000,
+   1090000
+  ],
+  "antes": [
+   0,
+   35000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 AcTd9s4h4d",
+   "d dh p2 KdJs8h6s6c",
+   "d dh p3 KhKc8c3h3c",
+   "d dh p4 Ks9h9d5c4c",
+   "d dh p5 QdTsThTc3d",
+   "d dh p6 Qh9c7h6d3s",
+   "d dh p7 Jd8s8d7c5s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 60000",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 130000,
+  "error": null
+ },
+ {
+  "time": "0:07:24",
+  "variant": "N2L1D",
+  "players": [
+   "SEIVER",
+   "DZIVIELEVSKI",
+   "BROMFMAN",
+   "BONYADI",
+   "ELEZRA",
+   "LIVINGSTON",
+   "KATZ"
+  ],
+  "starting_stacks": [
+   1325000,
+   1225000,
+   2265000,
+   790000,
+   225000,
+   780000,
+   650000
+  ],
+  "antes": [
+   0,
+   35000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 Qs8s5h4s2h",
+   "d dh p2 AdQd6h5d4c",
+   "d dh p3 Kh9s7s7c2c",
+   "d dh p4 KdJcThTc3s",
+   "d dh p5 AhTd8c7d5c",
+   "d dh p6 KcTs9d6c3h",
+   "d dh p7 QcJd5s4h3d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 225000",
+   "p6 f",
+   "p7 f",
+   "p1 cc",
+   "p2 f",
+   "p1 sd Qs",
+   "p5 sd Ah",
+   "d dh p1 7h",
+   "d dh p5 6d"
+  ],
+  "pot": 510000,
+  "error": null
+ },
+ {
+  "time": "0:11:06",
+  "variant": "N2L1D",
+  "players": [
+   "SEIVER",
+   "DZIVIELEVSKI",
+   "BROMFMAN",
+   "BONYADI",
+   "LIVINGSTON",
+   "KATZ"
+  ],
+  "starting_stacks": [
+   1070000,
+   1140000,
+   2760000,
+   580000,
+   825000,
+   885000
+  ],
+  "antes": [
+   0,
+   35000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 QdJs5h3d2d",
+   "d dh p2 KcQhQcJc8d",
+   "d dh p3 7h6h6c5s3s",
+   "d dh p4 Ac9h9d9c4c",
+   "d dh p5 AhKs8s7c4s",
+   "d dh p6 Qs8h6d3h2s",
+   "p3 cbr 65000",
+   "p4 f",
+   "p5 f",
+   "p6 cc",
+   "p1 f",
+   "p2 f",
+   "p3 sd 6h",
+   "p6 sd Qs",
+   "d dh p3 6s",
+   "d dh p6 5d",
+   "p3 cbr 160000",
+   "p6 cbr 320000",
+   "p3 f"
+  ],
+  "pot": 680000,
+  "error": null
+ },
+ {
+  "time": "0:13:30",
+  "variant": "N2L1D",
+  "players": [
+   "DZIVIELEVSKI",
+   "BROMFMAN",
+   "BONYADI",
+   "LIVINGSTON",
+   "KATZ",
+   "SEIVER"
+  ],
+  "starting_stacks": [
+   1080000,
+   2535000,
+   580000,
+   825000,
+   1180000,
+   1060000
+  ],
+  "antes": [
+   0,
+   35000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 Jc9d8s8c6d",
+   "d dh p2 KdJd7h6c5c",
+   "d dh p4 7d6s4s3s2s",
+   "d dh p5 AsTs9s9h5h",
+   "d dh p6 JhTh5d3h2c",
+   "p3 f",
+   "p4 cbr 60000",
+   "p5 f",
+   "p6 cbr 160000",
+   "p1 f",
+   "p2 f",
+   "p4 cc",
+   "p4 sd",
+   "p6 sd Jh",
+   "d dh p6 4d",
+   "p4 cc",
+   "p6 cbr 200000",
+   "p4 cbr 665000",
+   "p6 f"
+  ],
+  "pot": 1255000,
+  "error": null
+ },
+ {
+  "time": "0:18:54",
+  "variant": "N2L1D",
+  "players": [
+   "BROMFMAN",
+   "BONYADI",
+   "LIVINGSTON",
+   "KATZ",
+   "SEIVER",
+   "DZIVIELEVSKI"
+  ],
+  "starting_stacks": [
+   2475000,
+   580000,
+   1255000,
+   1180000,
+   700000,
+   1070000
+  ],
+  "antes": [
+   0,
+   35000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 Th8h7s5h3c",
+   "d dh p2 Td9d8s4d2h",
+   "d dh p3 AhKcJc6d2d",
+   "d dh p4 Kd9s7h7d4c",
+   "d dh p5 As6s5c3h2c",
+   "d dh p6 KsQsJh8d6c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 60000",
+   "p6 f",
+   "p1 cbr 175000",
+   "p2 cbr 545000",
+   "p5 f",
+   "p1 cc",
+   "p1 sd",
+   "p2 sd Td",
+   "d dh p2 Js"
+  ],
+  "pot": 1185000,
+  "error": null
+ },
+ {
+  "time": "0:23:06",
+  "variant": "N2L1D",
+  "players": [
+   "BROMFMAN",
+   "LIVINGSTON",
+   "KATZ",
+   "SEIVER",
+   "DZIVIELEVSKI"
+  ],
+  "starting_stacks": [
+   3010000,
+   1265000,
+   1120000,
+   575000,
+   1290000
+  ],
+  "antes": [
+   0,
+   45000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 AhQh8s7h4d",
+   "d dh p2 Tc9s8h4s2c",
+   "d dh p3 KsTs6d5s3s",
+   "d dh p4 As9c5h4c3d",
+   "p3 f",
+   "p4 cbr 70000",
+   "p5 f",
+   "p1 f",
+   "p2 cbr 575000",
+   "p4 cc",
+   "p2 sd",
+   "p4 sd As",
+   "d dh p4 6s"
+  ],
+  "pot": 1210000,
+  "error": null
+ },
+ {
+  "time": "0:25:18",
+  "variant": "N2L1D",
+  "players": [
+   "KATZ",
+   "SEIVER",
+   "DZIVIELEVSKI",
+   "BROMFMAN",
+   "LIVINGSTON"
+  ],
+  "starting_stacks": [
+   1305000,
+   1105000,
+   1395000,
+   3005000,
+   450000
+  ],
+  "antes": [
+   0,
+   45000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 Ad9s8d4d3h",
+   "d dh p2 KdJdJc9c8h",
+   "d dh p3 AcKsKcQs9d",
+   "d dh p4 QdQcTd7s6d",
+   "d dh p5 Js4s3s3d2c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 60000",
+   "p2 cbr 225000",
+   "p1 cc",
+   "p1 sd Ad",
+   "p2 sd",
+   "d dh p1 8c",
+   "p1 cc",
+   "p2 cbr 150000",
+   "p1 f"
+  ],
+  "pot": 645000,
+  "error": null
+ },
+ {
+  "time": "0:28:10",
+  "variant": "N2L1D",
+  "players": [
+   "SEIVER",
+   "DZIVIELEVSKI",
+   "BROMFMAN",
+   "LIVINGSTON",
+   "KATZ"
+  ],
+  "starting_stacks": [
+   1040000,
+   1120000,
+   3840000,
+   360000,
+   900000
+  ],
+  "antes": [
+   0,
+   45000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 KdTh7d4d3h",
+   "d dh p2 QdJc9d7c6h",
+   "d dh p5 7s6d4s3s3c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 75000",
+   "p1 cc",
+   "p2 f",
+   "p1 sd Kd",
+   "p5 sd 3s",
+   "d dh p1 8d",
+   "d dh p5 Td",
+   "p1 cc",
+   "p5 cbr 200000",
+   "p1 f"
+  ],
+  "pot": 425000,
+  "error": null
+ },
+ {
+  "time": "0:31:00",
+  "variant": "N2L1D",
+  "players": [
+   "DZIVIELEVSKI",
+   "BROMFMAN",
+   "LIVINGSTON",
+   "KATZ",
+   "SEIVER"
+  ],
+  "starting_stacks": [
+   1045000,
+   3840000,
+   360000,
+   1050000,
+   965000
+  ],
+  "antes": [
+   0,
+   45000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 Js8h6h5c4h",
+   "d dh p2 Ah8d6d3s2d",
+   "d dh p3 Th9s7h5s3d",
+   "d dh p4 JhTsTd4s3h",
+   "d dh p5 AsAdAcQd4d",
+   "p3 cbr 360000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "p2 sd Ah",
+   "p3 sd",
+   "d dh p2 Jd"
+  ],
+  "pot": 780000,
+  "error": null
+ },
+ {
+  "time": "0:32:54",
+  "variant": "N2L1D",
+  "players": [
+   "BROMFMAN",
+   "LIVINGSTON",
+   "KATZ",
+   "SEIVER",
+   "DZIVIELEVSKI"
+  ],
+  "starting_stacks": [
+   3435000,
+   780000,
+   1050000,
+   965000,
+   1030000
+  ],
+  "antes": [
+   0,
+   45000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 KsQh9c7s5s",
+   "d dh p2 KhKcTh6s5h",
+   "d dh p3 Ac8s8h8d4c",
+   "d dh p4 KdQcJh5c2d",
+   "d dh p5 AsAd9d2h2c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 90000",
+   "p2 f"
+  ],
+  "pot": 165000,
+  "error": null
+ },
+ {
+  "time": "0:34:24",
+  "variant": "N2L1D",
+  "players": [
+   "BROMFMAN",
+   "LIVINGSTON",
+   "KATZ",
+   "SEIVER",
+   "DZIVIELEVSKI"
+  ],
+  "starting_stacks": [
+   3200000,
+   890000,
+   1085000,
+   1145000,
+   940000
+  ],
+  "antes": [
+   0,
+   45000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 AcQc8d7s5s",
+   "d dh p2 QdJd6c4h3d",
+   "d dh p3 AdKdTc9s6h",
+   "d dh p4 7h7c6d5d5c",
+   "d dh p5 TsTd9d7d5h",
+   "p3 f",
+   "p4 cbr 70000",
+   "p5 cbr 230000",
+   "p1 f",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 390000,
+  "error": null
+ },
+ {
+  "time": "0:35:54",
+  "variant": "N2L1D",
+  "players": [
+   "LIVINGSTON",
+   "KATZ",
+   "SEIVER",
+   "DZIVIELEVSKI",
+   "BROMFMAN"
+  ],
+  "starting_stacks": [
+   815000,
+   1085000,
+   1075000,
+   1100000,
+   3185000
+  ],
+  "antes": [
+   0,
+   45000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 Qd9s7d6s6c",
+   "d dh p2 KdQs9h8h5h",
+   "d dh p3 KcQcJc4s4d",
+   "d dh p4 JdTd9c7c5c",
+   "d dh p5 Js8c6d4h2c",
+   "p3 f",
+   "p4 cbr 75000",
+   "p5 cc",
+   "p1 f",
+   "p2 f",
+   "p4 sd",
+   "p5 sd Js",
+   "d dh p5 3c",
+   "p4 cbr 30000",
+   "p5 cbr 600000",
+   "p4 cc"
+  ],
+  "pot": 1440000,
+  "error": null
+ },
+ {
+  "time": "0:40:04",
+  "variant": "N2L1D",
+  "players": [
+   "KATZ",
+   "SEIVER",
+   "DZIVIELEVSKI",
+   "BROMFMAN",
+   "LIVINGSTON"
+  ],
+  "starting_stacks": [
+   1520000,
+   745000,
+   285000,
+   3660000,
+   1050000
+  ],
+  "antes": [
+   0,
+   45000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 AsTh9d7c5s",
+   "d dh p2 QcJs9s6h3c",
+   "d dh p4 AcKcQhTs5c",
+   "d dh p5 QdTc7h7d3d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 70000",
+   "p2 cc",
+   "p1 sd As",
+   "p2 sd",
+   "d dh p1 3h",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 185000,
+  "error": null
+ },
+ {
+  "time": "0:41:42",
+  "variant": "N2L1D",
+  "players": [
+   "SEIVER",
+   "DZIVIELEVSKI",
+   "BROMFMAN",
+   "LIVINGSTON",
+   "KATZ"
+  ],
+  "starting_stacks": [
+   630000,
+   285000,
+   3660000,
+   1050000,
+   1635000
+  ],
+  "antes": [
+   0,
+   45000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 Jh9c8d6c4d",
+   "d dh p2 Jc9h8s6h5d",
+   "d dh p3 AhKdTs7h3c",
+   "d dh p4 QdJsTh7c3d",
+   "d dh p5 KhJd5s2s2d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 240000",
+   "p2 cc",
+   "p1 sd",
+   "p2 sd"
+  ],
+  "pot": 525000,
+  "error": null
+ }
+]

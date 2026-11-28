@@ -1,0 +1,17 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 150000, 0, 0, 0]
+blinds_or_straddles = [100000, 150000, 0, 0, 0]
+min_bet = 150000
+starting_stacks = [1375000, 825000, 6700000, 4050000, 15825000]
+actions = ['d dh p1 JhJd4d3h', 'd dh p2 Kh7s7c3c', 'd dh p3 Qh8c7h6s', 'd dh p4 QsTh5c4c', 'd dh p5 Kc5h4h3d', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 450000', 'p2 cbr 675000', 'p1 cc', 'p2 sm Kh7s7c3c', 'p1 sm JhJd4d3h', 'd db 5s8d6c', 'd db Ah', 'd db 5d']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #39 $3k Pot-Limit Omaha 6-Handed'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['WINTER', 'DEAK', 'YANOVSKI', 'MORRISON', 'BRANDES']
+finishing_stacks = [2200000, 0, 6700000, 4050000, 15825000]
+_time = '0:15:02'
+_note = 'Added the river 5d, which the log missed: it is dealt on the GGPoker board graphic (0:17:11) and shown in the box graphic at 0:17:13-0:17:14, where Winter wins with 2.2M (+825K) and Deak is eliminated 5th (0:17:18).'

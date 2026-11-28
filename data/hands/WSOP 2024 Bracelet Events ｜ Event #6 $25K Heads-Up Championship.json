@@ -1,0 +1,4759 @@
+[
+ {
+  "time": "0:01:36",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "MAMUT"
+  ],
+  "starting_stacks": [
+   2400000,
+   2400000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 Ks2h",
+   "d dh p2 9c7d",
+   "p2 cbr 30000",
+   "p1 cc",
+   "d db Kh9sJc",
+   "p1 cc",
+   "p2 cc",
+   "d db 7h",
+   "p1 cbr 30000",
+   "p2 cbr 150000",
+   "p1 cc",
+   "d db 4d",
+   "p1 cc",
+   "p2 cbr 360000",
+   "p1 f"
+  ],
+  "pot": 720000,
+  "error": null
+ },
+ {
+  "time": "0:04:30",
+  "variant": "NT",
+  "players": [
+   "MAMUT",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   2580000,
+   2220000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 9h7s",
+   "d dh p2 Ks2s",
+   "p2 cbr 37000",
+   "p1 cc",
+   "d db 3d5d5c",
+   "p1 cc",
+   "p2 cc",
+   "d db 7h",
+   "p1 cbr 100000",
+   "p2 f"
+  ],
+  "pot": 174000,
+  "error": null
+ },
+ {
+  "time": "0:06:06",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "MAMUT"
+  ],
+  "starting_stacks": [
+   2183000,
+   2617000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 Jd6s",
+   "d dh p2 7s6c",
+   "p2 cbr 25000",
+   "p1 cc",
+   "d db 2cQd7h",
+   "p1 cc",
+   "p2 cbr 15000",
+   "p1 f"
+  ],
+  "pot": 65000,
+  "error": null
+ },
+ {
+  "time": "0:07:12",
+  "variant": "NT",
+  "players": [
+   "MAMUT",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   2642000,
+   2158000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 AsQh",
+   "d dh p2 Td6d",
+   "p2 cbr 32000",
+   "p1 cbr 120000",
+   "p2 cc",
+   "d db 9sKd9c",
+   "p1 cbr 60000",
+   "p2 cc",
+   "d db 5s",
+   "p1 cc",
+   "p2 cbr 250000",
+   "p1 cc",
+   "d db Ah",
+   "p1 cbr 12000",
+   "p2 f"
+  ],
+  "pot": 872000,
+  "error": null
+ },
+ {
+  "time": "0:11:42",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "MAMUT"
+  ],
+  "starting_stacks": [
+   1728000,
+   3072000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 Kd9d",
+   "d dh p2 Ad7h",
+   "p2 cbr 25000",
+   "p1 cc",
+   "d db 2c3d8s",
+   "p1 cc",
+   "p2 cbr 25000",
+   "p1 cc",
+   "d db 9s",
+   "p1 cc",
+   "p2 cc",
+   "d db 7s",
+   "p1 cbr 60000",
+   "p2 cc"
+  ],
+  "pot": 220000,
+  "error": null
+ },
+ {
+  "time": "0:14:00",
+  "variant": "NT",
+  "players": [
+   "MAMUT",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   2962000,
+   1838000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 JsTh",
+   "d dh p2 Ad8h",
+   "p2 cbr 32000",
+   "p1 cc",
+   "d db 4d6s5d",
+   "p1 cc",
+   "p2 cbr 35000",
+   "p1 f"
+  ],
+  "pot": 99000,
+  "error": null
+ },
+ {
+  "time": "0:15:24",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "MAMUT"
+  ],
+  "starting_stacks": [
+   1870000,
+   2930000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 Kh7c",
+   "d dh p2 Ks6s",
+   "p2 cbr 40000",
+   "p1 cc",
+   "d db AcAd6d",
+   "p1 cc",
+   "p2 cbr 20000",
+   "p1 cc",
+   "d db 4d",
+   "p1 cc",
+   "p2 cc",
+   "d db Jd",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 120000,
+  "error": null
+ },
+ {
+  "time": "0:17:54",
+  "variant": "NT",
+  "players": [
+   "MAMUT",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   2990000,
+   1810000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 Kh8d",
+   "d dh p2 9s3c",
+   "p2 f"
+  ],
+  "pot": 18000,
+  "error": null
+ },
+ {
+  "time": "0:18:30",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "MAMUT"
+  ],
+  "starting_stacks": [
+   1804000,
+   2996000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 Kd3d",
+   "d dh p2 Jc7d",
+   "p2 cbr 36000",
+   "p1 cbr 120000",
+   "p2 f"
+  ],
+  "pot": 156000,
+  "error": null
+ },
+ {
+  "time": "0:19:36",
+  "variant": "NT",
+  "players": [
+   "MAMUT",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   2960000,
+   1840000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 KsQs",
+   "d dh p2 7s6h",
+   "p2 cbr 32000",
+   "p1 cbr 120000",
+   "p2 f"
+  ],
+  "pot": 152000,
+  "error": null
+ },
+ {
+  "time": "0:20:42",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "MAMUT"
+  ],
+  "starting_stacks": [
+   1808000,
+   2992000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 4h3s",
+   "d dh p2 7c2s",
+   "p2 f"
+  ],
+  "pot": 18000,
+  "error": null
+ },
+ {
+  "time": "0:21:18",
+  "variant": "NT",
+  "players": [
+   "MAMUT",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   2986000,
+   1814000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 Kh2s",
+   "d dh p2 Th7c",
+   "p2 cbr 32000",
+   "p1 cc",
+   "d db Td3c6c",
+   "p1 cc",
+   "p2 cbr 22000",
+   "p1 f"
+  ],
+  "pot": 86000,
+  "error": null
+ },
+ {
+  "time": "0:23:12",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "MAMUT"
+  ],
+  "starting_stacks": [
+   1846000,
+   2954000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   8000,
+   16000
+  ],
+  "min_bet": 16000,
+  "actions": [
+   "d dh p1 Ks5h",
+   "d dh p2 AhTh",
+   "p2 cbr 48000",
+   "p1 cc",
+   "d db 9hTd6h",
+   "p1 cc",
+   "p2 cbr 64000",
+   "p1 f"
+  ],
+  "pot": 160000,
+  "error": null
+ },
+ {
+  "time": "0:24:42",
+  "variant": "NT",
+  "players": [
+   "MAMUT",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   3002000,
+   1798000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   8000,
+   16000
+  ],
+  "min_bet": 16000,
+  "actions": [
+   "d dh p1 As2d",
+   "d dh p2 Qc7h",
+   "p2 cbr 42000",
+   "p1 cc",
+   "d db Jc3d2h",
+   "p1 cc",
+   "p2 cbr 24000",
+   "p1 cbr 95000",
+   "p2 f"
+  ],
+  "pot": 203000,
+  "error": null
+ },
+ {
+  "time": "0:26:36",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "MAMUT"
+  ],
+  "starting_stacks": [
+   1732000,
+   3068000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   8000,
+   16000
+  ],
+  "min_bet": 16000,
+  "actions": [
+   "d dh p1 2s2h",
+   "d dh p2 Kc3c",
+   "p2 cbr 32000",
+   "p1 cc",
+   "d db 6c4s8h",
+   "p1 cc",
+   "p2 cc",
+   "d db Ah",
+   "p1 cc",
+   "p2 cc",
+   "d db Qc",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 64000,
+  "error": null
+ },
+ {
+  "time": "0:31:16",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "MAMUT"
+  ],
+  "starting_stacks": [
+   1764000,
+   3036000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   8000,
+   16000
+  ],
+  "min_bet": 16000,
+  "actions": [
+   "d dh p1 5h3c",
+   "d dh p2 Td7d",
+   "p2 cbr 48000",
+   "p1 f"
+  ],
+  "pot": 64000,
+  "error": null
+ },
+ {
+  "time": "0:31:42",
+  "variant": "NT",
+  "players": [
+   "MAMUT",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   3052000,
+   1748000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   8000,
+   16000
+  ],
+  "min_bet": 16000,
+  "actions": [
+   "d dh p1 9h8h",
+   "d dh p2 Qh3s",
+   "p2 cbr 38000",
+   "p1 cbr 145000",
+   "p2 f"
+  ],
+  "pot": 183000,
+  "error": null
+ },
+ {
+  "time": "0:32:42",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "MAMUT"
+  ],
+  "starting_stacks": [
+   1710000,
+   3090000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   8000,
+   16000
+  ],
+  "min_bet": 16000,
+  "actions": [
+   "d dh p1 9d4s",
+   "d dh p2 Ks6d",
+   "p2 cbr 35000",
+   "p1 f"
+  ],
+  "pot": 51000,
+  "error": null
+ },
+ {
+  "time": "0:34:00",
+  "variant": "NT",
+  "players": [
+   "MAMUT",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   3106000,
+   1694000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   8000,
+   16000
+  ],
+  "min_bet": 16000,
+  "actions": [
+   "d dh p1 KdQd",
+   "d dh p2 9d6d",
+   "p2 cbr 38000",
+   "p1 cbr 145000",
+   "p2 f"
+  ],
+  "pot": 183000,
+  "error": null
+ },
+ {
+  "time": "0:35:00",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "MAMUT"
+  ],
+  "starting_stacks": [
+   1656000,
+   3144000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   8000,
+   16000
+  ],
+  "min_bet": 16000,
+  "actions": [
+   "d dh p1 Ks9h",
+   "d dh p2 Jc3c",
+   "p2 cbr 35000",
+   "p1 cc",
+   "d db Td7cQd",
+   "p1 cc",
+   "p2 cbr 28000",
+   "p1 cc",
+   "d db 7d",
+   "p1 cc",
+   "p2 cc",
+   "d db Js",
+   "p1 cbr 90000",
+   "p2 cc"
+  ],
+  "pot": 306000,
+  "error": null
+ },
+ {
+  "time": "0:38:00",
+  "variant": "NT",
+  "players": [
+   "MAMUT",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   2991000,
+   1809000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   8000,
+   16000
+  ],
+  "min_bet": 16000,
+  "actions": [
+   "d dh p1 Js5s",
+   "d dh p2 6s5c",
+   "p2 cbr 43000",
+   "p1 cc",
+   "d db Qs3h2s",
+   "p1 cc",
+   "p2 cbr 24000",
+   "p1 cbr 90000",
+   "p2 cbr 223000",
+   "p1 cc",
+   "d db Ks",
+   "p1 cc",
+   "p2 cc",
+   "d db Kd",
+   "p1 cbr 1543000",
+   "p2 f"
+  ],
+  "pot": 2075000,
+  "error": null
+ },
+ {
+  "time": "0:43:24",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "MAMUT"
+  ],
+  "starting_stacks": [
+   1543000,
+   3257000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   20000
+  ],
+  "min_bet": 20000,
+  "actions": [
+   "d dh p1 Qs5s",
+   "d dh p2 JdTs",
+   "p2 cbr 40000",
+   "p1 cbr 150000",
+   "p2 cc",
+   "d db 5cQd3s",
+   "p1 cbr 75000",
+   "p2 f"
+  ],
+  "pot": 375000,
+  "error": null
+ },
+ {
+  "time": "0:45:06",
+  "variant": "NT",
+  "players": [
+   "MAMUT",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   3107000,
+   1693000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   20000
+  ],
+  "min_bet": 20000,
+  "actions": [
+   "d dh p1 6c4d",
+   "d dh p2 9d7d",
+   "p2 cbr 45000",
+   "p1 cc",
+   "d db 7h8sAh",
+   "p1 cc",
+   "p2 cbr 50000",
+   "p1 cc",
+   "d db 8d",
+   "p1 cbr 120000",
+   "p2 f"
+  ],
+  "pot": 310000,
+  "error": null
+ },
+ {
+  "time": "0:47:30",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "MAMUT"
+  ],
+  "starting_stacks": [
+   1598000,
+   3202000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   20000
+  ],
+  "min_bet": 20000,
+  "actions": [
+   "d dh p1 9c4d",
+   "d dh p2 Js4s",
+   "p2 cbr 45000",
+   "p1 f"
+  ],
+  "pot": 65000,
+  "error": null
+ },
+ {
+  "time": "0:48:12",
+  "variant": "NT",
+  "players": [
+   "MAMUT",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   3222000,
+   1578000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   20000
+  ],
+  "min_bet": 20000,
+  "actions": [
+   "d dh p1 KcJd",
+   "d dh p2 4c2c",
+   "p2 cbr 45000",
+   "p1 cc",
+   "d db 5s8s4d",
+   "p1 cc",
+   "p2 cc",
+   "d db Td",
+   "p1 cc",
+   "p2 cc",
+   "d db 6c",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 90000,
+  "error": null
+ },
+ {
+  "time": "0:50:06",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "MAMUT"
+  ],
+  "starting_stacks": [
+   1623000,
+   3177000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   20000
+  ],
+  "min_bet": 20000,
+  "actions": [
+   "d dh p1 Qs3c",
+   "d dh p2 Jc2s",
+   "p2 cbr 50000",
+   "p1 cc",
+   "d db 6h5c9d",
+   "p1 cc",
+   "p2 cbr 75000",
+   "p1 f"
+  ],
+  "pot": 175000,
+  "error": null
+ },
+ {
+  "time": "0:51:24",
+  "variant": "NT",
+  "players": [
+   "MAMUT",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   3227000,
+   1573000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   20000
+  ],
+  "min_bet": 20000,
+  "actions": [
+   "d dh p1 9h8d",
+   "d dh p2 AdKh",
+   "p2 cbr 50000",
+   "p1 cc",
+   "d db Ts6c8s",
+   "p1 cc",
+   "p2 cc",
+   "d db Jh",
+   "p1 cc",
+   "p2 cc",
+   "d db Ac",
+   "p1 cbr 25000",
+   "p2 cbr 100000",
+   "p1 cbr 400000",
+   "p2 cc"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "0:56:00",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "MAMUT"
+  ],
+  "starting_stacks": [
+   2023000,
+   2777000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   20000
+  ],
+  "min_bet": 20000,
+  "actions": [
+   "d dh p1 8d6d",
+   "d dh p2 Ac7c",
+   "p2 cbr 50000",
+   "p1 cc",
+   "d db 2s3sKd",
+   "p1 cc",
+   "p2 cbr 30000",
+   "p1 cc",
+   "d db Jd",
+   "p1 cc",
+   "p2 cc",
+   "d db 5c",
+   "p1 cbr 20000",
+   "p2 f"
+  ],
+  "pot": 180000,
+  "error": null
+ },
+ {
+  "time": "0:58:30",
+  "variant": "NT",
+  "players": [
+   "MAMUT",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   2697000,
+   2103000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   20000
+  ],
+  "min_bet": 20000,
+  "actions": [
+   "d dh p1 Ks7s",
+   "d dh p2 Qs4s",
+   "p2 cbr 45000",
+   "p1 cc",
+   "d db Qc3d2c",
+   "p1 cc",
+   "p2 cbr 30000",
+   "p1 cc",
+   "d db 3c",
+   "p1 cc",
+   "p2 cc",
+   "d db 7h",
+   "p1 cbr 50000",
+   "p2 cc"
+  ],
+  "pot": 250000,
+  "error": null
+ },
+ {
+  "time": "1:01:00",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "MAMUT"
+  ],
+  "starting_stacks": [
+   2228000,
+   2572000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   20000
+  ],
+  "min_bet": 20000,
+  "actions": [
+   "d dh p1 3d2c",
+   "d dh p2 6s5s",
+   "p2 cbr 75000",
+   "p1 f"
+  ],
+  "pot": 95000,
+  "error": null
+ },
+ {
+  "time": "1:04:10",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "MARTIROSIAN"
+  ],
+  "starting_stacks": [
+   1550000,
+   3260000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 Tc7d",
+   "d dh p2 8s7s",
+   "p2 cbr 60000",
+   "p1 cc",
+   "d db 3c4d2s",
+   "p1 cc",
+   "p2 cbr 40000",
+   "p1 cbr 150000",
+   "p2 f"
+  ],
+  "pot": 310000,
+  "error": null
+ },
+ {
+  "time": "1:05:48",
+  "variant": "NT",
+  "players": [
+   "MARTIROSIAN",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3160000,
+   1650000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 Qs2c",
+   "d dh p2 Ah7d",
+   "p2 cbr 60000",
+   "p1 cc",
+   "d db QdAcKc",
+   "p1 cc",
+   "p2 cbr 60000",
+   "p1 cc",
+   "d db 3d",
+   "p1 cc"
+  ],
+  "pot": 240000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "1:08:58",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "MARTIROSIAN"
+  ],
+  "starting_stacks": [
+   1770000,
+   3040000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 4s4d",
+   "d dh p2 Jd9c",
+   "p2 cbr 60000",
+   "p1 cc",
+   "d db Td8s7s",
+   "p1 cc",
+   "p2 cbr 75000",
+   "p1 f"
+  ],
+  "pot": 195000,
+  "error": null
+ },
+ {
+  "time": "1:10:18",
+  "variant": "NT",
+  "players": [
+   "MARTIROSIAN",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3100000,
+   1710000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 Ad3s",
+   "d dh p2 Qd7d",
+   "p2 cbr 60000",
+   "p1 cc",
+   "d db 3c9h2h",
+   "p1 cc",
+   "p2 cbr 65000",
+   "p1 cc",
+   "d db Kd",
+   "p1 cc",
+   "p2 cbr 225000",
+   "p1 cc"
+  ],
+  "pot": 700000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "1:13:48",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "MARTIROSIAN"
+  ],
+  "starting_stacks": [
+   1360000,
+   3450000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 9d6d",
+   "d dh p2 9h7h",
+   "p2 cbr 60000",
+   "p1 cc",
+   "d db QdJd4h",
+   "p1 cc",
+   "p2 cbr 60000",
+   "p1 cc",
+   "d db 6h",
+   "p1 cc",
+   "p2 cbr 180000",
+   "p1 cbr 1240000",
+   "p2 f"
+  ],
+  "pot": 1660000,
+  "error": null
+ },
+ {
+  "time": "1:17:24",
+  "variant": "NT",
+  "players": [
+   "MARTIROSIAN",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3150000,
+   1660000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p2 Jd2s",
+   "p2 f"
+  ],
+  "pot": 35000,
+  "error": null
+ },
+ {
+  "time": "1:18:06",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "MARTIROSIAN"
+  ],
+  "starting_stacks": [
+   1650000,
+   3160000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 As5h",
+   "d dh p2 Ad9s",
+   "p2 cbr 60000",
+   "p1 cbr 225000",
+   "p2 cc",
+   "d db Td4sJd",
+   "p1 cbr 135000",
+   "p2 cc",
+   "d db Kd",
+   "p1 cc",
+   "p2 cc",
+   "d db 6h",
+   "p1 cc",
+   "p2 cbr 1290000",
+   "p1 f"
+  ],
+  "pot": 2010000,
+  "error": null
+ },
+ {
+  "time": "1:24:24",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "MARTIROSIAN"
+  ],
+  "starting_stacks": [
+   1280000,
+   3530000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 JcTd",
+   "d dh p2 4s3c",
+   "p2 cbr 60000",
+   "p1 cbr 200000",
+   "p2 f"
+  ],
+  "pot": 260000,
+  "error": null
+ },
+ {
+  "time": "1:25:00",
+  "variant": "NT",
+  "players": [
+   "MARTIROSIAN",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3470000,
+   1340000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 9d3s",
+   "d dh p2 Jc2s",
+   "p2 cc",
+   "p1 cc",
+   "d db 8cAc2h",
+   "p1 cc",
+   "p2 cbr 30000",
+   "p1 f"
+  ],
+  "pot": 90000,
+  "error": null
+ },
+ {
+  "time": "1:26:06",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "MARTIROSIAN"
+  ],
+  "starting_stacks": [
+   1370000,
+   3440000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 Ks6h",
+   "d dh p2 9h5d",
+   "p2 cbr 70000",
+   "p1 cc",
+   "d db 9d4h8s",
+   "p1 cc",
+   "p2 cc",
+   "d db Ad",
+   "p1 cc",
+   "p2 cc",
+   "d db 8h",
+   "p1 cc",
+   "p2 cbr 90000",
+   "p1 f"
+  ],
+  "pot": 230000,
+  "error": null
+ },
+ {
+  "time": "1:30:38",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "MARTIROSIAN"
+  ],
+  "starting_stacks": [
+   1270000,
+   3540000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 Qs7s",
+   "d dh p2 KhTd",
+   "p2 cbr 70000",
+   "p1 cc",
+   "d db 9dJh7h",
+   "p1 cc",
+   "p2 cbr 55000",
+   "p1 cc",
+   "d db Th",
+   "p1 cc",
+   "p2 cc",
+   "d db 9s",
+   "p1 cbr 225000",
+   "p2 f"
+  ],
+  "pot": 475000,
+  "error": null
+ },
+ {
+  "time": "1:33:12",
+  "variant": "NT",
+  "players": [
+   "MARTIROSIAN",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3415000,
+   1395000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 Kh8c",
+   "d dh p2 8h6s",
+   "p2 cc",
+   "p1 cc",
+   "d db Jd8d9c",
+   "p1 cc",
+   "p2 cc",
+   "d db 7c",
+   "p1 cc",
+   "p2 cc",
+   "d db 7d",
+   "p1 cbr 30000",
+   "p2 f"
+  ],
+  "pot": 90000,
+  "error": null
+ },
+ {
+  "time": "1:35:30",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "MARTIROSIAN"
+  ],
+  "starting_stacks": [
+   1365000,
+   3445000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 Ac6h",
+   "d dh p2 As4s",
+   "p2 cbr 70000",
+   "p1 cc",
+   "d db Jc3hJd",
+   "p1 cc",
+   "p2 cbr 40000",
+   "p1 cc",
+   "d db 9h",
+   "p1 cc",
+   "p2 cc",
+   "d db 2h",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 220000,
+  "error": null
+ },
+ {
+  "time": "1:38:30",
+  "variant": "NT",
+  "players": [
+   "MARTIROSIAN",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3335000,
+   1475000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 AcJd",
+   "d dh p2 QdJh",
+   "p2 cbr 70000",
+   "p1 cbr 250000",
+   "p2 cc",
+   "d db QhKd4c",
+   "p1 cbr 125000",
+   "p2 cc",
+   "d db Kc",
+   "p1 cbr 275000",
+   "p2 cbr 1100000",
+   "p1 f"
+  ],
+  "pot": 2125000,
+  "error": null
+ },
+ {
+  "time": "1:42:18",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "MARTIROSIAN"
+  ],
+  "starting_stacks": [
+   2125000,
+   2685000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 KsKh",
+   "d dh p2 Tc2d",
+   "p2 cbr 70000",
+   "p1 cbr 225000",
+   "p2 f"
+  ],
+  "pot": 295000,
+  "error": null
+ },
+ {
+  "time": "1:44:30",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "MARTIROSIAN"
+  ],
+  "starting_stacks": [
+   2225000,
+   2585000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000
+  ],
+  "min_bet": 40000,
+  "actions": [
+   "d dh p1 7s5s",
+   "d dh p2 5c4h",
+   "p2 cbr 90000",
+   "p1 cc",
+   "d db KhKcTc",
+   "p1 cc",
+   "p2 cbr 55000",
+   "p1 cc",
+   "d db 5h",
+   "p1 cc",
+   "p2 cbr 145000",
+   "p1 f"
+  ],
+  "pot": 435000,
+  "error": null
+ },
+ {
+  "time": "1:47:12",
+  "variant": "NT",
+  "players": [
+   "MARTIROSIAN",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   2730000,
+   2080000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000
+  ],
+  "min_bet": 40000,
+  "actions": [
+   "d dh p1 8c7s",
+   "d dh p2 Qd6h",
+   "p2 cc",
+   "p1 cc",
+   "d db 4s7c2c",
+   "p1 cbr 40000",
+   "p2 f"
+  ],
+  "pot": 120000,
+  "error": null
+ },
+ {
+  "time": "1:48:48",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "MARTIROSIAN"
+  ],
+  "starting_stacks": [
+   2040000,
+   2770000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000
+  ],
+  "min_bet": 40000,
+  "actions": [
+   "d dh p1 As6c",
+   "d dh p2 QsTc",
+   "p2 cbr 90000",
+   "p1 cc",
+   "d db AcTs6h",
+   "p1 cc",
+   "p2 cbr 55000",
+   "p1 cc",
+   "d db 6s",
+   "p1 cc",
+   "p2 cc",
+   "d db 7s",
+   "p1 cbr 75000",
+   "p2 cc"
+  ],
+  "pot": 440000,
+  "error": null
+ },
+ {
+  "time": "1:56:08",
+  "variant": "NT",
+  "players": [
+   "MARTIROSIAN",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   2500000,
+   2310000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000
+  ],
+  "min_bet": 40000,
+  "actions": [
+   "d dh p1 9s3d",
+   "d dh p2 5d5c",
+   "p2 cc",
+   "p1 cc",
+   "d db 9h7s8d",
+   "p1 cc",
+   "p2 cc",
+   "d db 6s",
+   "p1 cc",
+   "p2 cc",
+   "d db Tc",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 80000,
+  "error": null
+ },
+ {
+  "time": "1:57:24",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "MARTIROSIAN"
+  ],
+  "starting_stacks": [
+   2310000,
+   2500000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000
+  ],
+  "min_bet": 40000,
+  "actions": [
+   "d dh p1 Ad5s",
+   "d dh p2 Jd8c",
+   "p2 cbr 90000",
+   "p1 cc",
+   "d db 7cJsKc",
+   "p1 cc",
+   "p2 cc",
+   "d db 3h",
+   "p1 cc",
+   "p2 cbr 70000",
+   "p1 f"
+  ],
+  "pot": 250000,
+  "error": null
+ },
+ {
+  "time": "1:59:18",
+  "variant": "NT",
+  "players": [
+   "MARTIROSIAN",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   2590000,
+   2220000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000
+  ],
+  "min_bet": 40000,
+  "actions": [
+   "d dh p1 KdTs",
+   "d dh p2 9s3s",
+   "p2 cc",
+   "p1 cbr 160000",
+   "p2 f"
+  ],
+  "pot": 200000,
+  "error": null
+ },
+ {
+  "time": "2:00:30",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "MARTIROSIAN"
+  ],
+  "starting_stacks": [
+   2180000,
+   2630000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000
+  ],
+  "min_bet": 40000,
+  "actions": [
+   "d dh p1 7h6s",
+   "d dh p2 Ts2d",
+   "p2 cbr 90000",
+   "p1 cc",
+   "d db 5dQs9d",
+   "p1 cc",
+   "p2 cbr 55000",
+   "p1 f"
+  ],
+  "pot": 235000,
+  "error": null
+ },
+ {
+  "time": "2:02:18",
+  "variant": "NT",
+  "players": [
+   "MARTIROSIAN",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   2720000,
+   2090000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000
+  ],
+  "min_bet": 40000,
+  "actions": [
+   "d dh p1 Ah7c",
+   "d dh p2 Kd6d",
+   "p2 cbr 90000",
+   "p1 cc",
+   "d db 9d8h4d",
+   "p1 cc",
+   "p2 cc",
+   "d db As",
+   "p1 cc",
+   "p2 cc",
+   "d db 3h",
+   "p1 cbr 180000",
+   "p2 f"
+  ],
+  "pot": 360000,
+  "error": null
+ },
+ {
+  "time": "2:05:54",
+  "variant": "NT",
+  "players": [
+   "MAMUT",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   860000,
+   3940000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000
+  ],
+  "min_bet": 50000,
+  "actions": [
+   "d dh p1 Js7s",
+   "d dh p2 Qs7c",
+   "p2 cc",
+   "p1 cc",
+   "d db Ac5s7h",
+   "p1 cc",
+   "p2 cbr 75000",
+   "p1 cc",
+   "d db 2s",
+   "p1 cc",
+   "p2 cbr 160000",
+   "p1 cc",
+   "d db Jd",
+   "p1 cc",
+   "p2 cbr 575000",
+   "p1 cc"
+  ],
+  "pot": 1720000,
+  "error": null
+ },
+ {
+  "time": "2:08:42",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "MAMUT"
+  ],
+  "starting_stacks": [
+   3080000,
+   1720000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000
+  ],
+  "min_bet": 50000,
+  "actions": [
+   "d dh p1 Ah3s",
+   "d dh p2 Ts6h",
+   "p2 cc",
+   "p1 cc",
+   "d db 7dJsJd",
+   "p1 cc",
+   "p2 cbr 50000",
+   "p1 cc",
+   "d db 4s",
+   "p1 cc",
+   "p2 cbr 140000",
+   "p1 f"
+  ],
+  "pot": 340000,
+  "error": null
+ },
+ {
+  "time": "2:11:12",
+  "variant": "NT",
+  "players": [
+   "MAMUT",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   1820000,
+   2980000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000
+  ],
+  "min_bet": 50000,
+  "actions": [
+   "d dh p1 QdTs",
+   "d dh p2 9c3d",
+   "p2 f"
+  ],
+  "pot": 75000,
+  "error": null
+ },
+ {
+  "time": "2:11:48",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "MAMUT"
+  ],
+  "starting_stacks": [
+   2955000,
+   1845000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000
+  ],
+  "min_bet": 50000,
+  "actions": [
+   "d dh p1 Ks9c",
+   "d dh p2 7d5s",
+   "p2 cbr 100000",
+   "p1 cc",
+   "d db KdAs6h",
+   "p1 cc",
+   "p2 cbr 50000",
+   "p1 cc",
+   "d db Jd",
+   "p1 cc",
+   "p2 cbr 230000",
+   "p1 cc",
+   "d db 7c",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 760000,
+  "error": null
+ },
+ {
+  "time": "2:14:30",
+  "variant": "NT",
+  "players": [
+   "MAMUT",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   1465000,
+   3335000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000
+  ],
+  "min_bet": 50000,
+  "actions": [
+   "d dh p1 Qd3s",
+   "d dh p2 Jd4s",
+   "p2 cbr 100000",
+   "p1 cc",
+   "d db 3d8cTs",
+   "p1 cc",
+   "p2 cbr 100000",
+   "p1 cc",
+   "d db 5c",
+   "p1 cc",
+   "p2 cbr 325000",
+   "p1 f"
+  ],
+  "pot": 725000,
+  "error": null
+ },
+ {
+  "time": "2:17:12",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "MAMUT"
+  ],
+  "starting_stacks": [
+   3535000,
+   1265000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000
+  ],
+  "min_bet": 50000,
+  "actions": [
+   "d dh p1 8s5d",
+   "d dh p2 9c4s",
+   "p2 cc",
+   "p1 cc",
+   "d db 2h9hKc",
+   "p1 cc",
+   "p2 cbr 50000",
+   "p1 f"
+  ],
+  "pot": 150000,
+  "error": null
+ },
+ {
+  "time": "2:18:18",
+  "variant": "NT",
+  "players": [
+   "MAMUT",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   1315000,
+   3485000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000
+  ],
+  "min_bet": 50000,
+  "actions": [
+   "d dh p1 Ks2d",
+   "d dh p2 Kh8s",
+   "p2 cbr 100000",
+   "p1 cc",
+   "d db 9d9cJc",
+   "p1 cc",
+   "p2 cc",
+   "d db Qd",
+   "p1 cc",
+   "p2 cc",
+   "d db 3h",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 200000,
+  "error": null
+ },
+ {
+  "time": "2:21:00",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "MAMUT"
+  ],
+  "starting_stacks": [
+   3485000,
+   1315000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000
+  ],
+  "min_bet": 50000,
+  "actions": [
+   "d dh p1 7c3c",
+   "d dh p2 8c3h",
+   "p2 cc",
+   "p1 cbr 175000",
+   "p2 f"
+  ],
+  "pot": 225000,
+  "error": null
+ },
+ {
+  "time": "2:21:36",
+  "variant": "NT",
+  "players": [
+   "MAMUT",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   1265000,
+   3535000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000
+  ],
+  "min_bet": 50000,
+  "actions": [
+   "d dh p1 AdJs",
+   "d dh p2 Kc3d",
+   "p2 cc",
+   "p1 cbr 1265000",
+   "p2 f"
+  ],
+  "pot": 1315000,
+  "error": null
+ },
+ {
+  "time": "2:25:34",
+  "variant": "NT",
+  "players": [
+   "MAMUT",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   1265000,
+   3535000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000
+  ],
+  "min_bet": 50000,
+  "actions": [
+   "d dh p1 3d2d",
+   "d dh p2 Tc7c",
+   "p2 cbr 100000",
+   "p1 cc",
+   "d db 2h9sJd",
+   "p1 cc",
+   "p2 cbr 175000",
+   "p1 cc",
+   "d db Td",
+   "p1 cc",
+   "p2 cbr 175000",
+   "p1 cc",
+   "d db Ts",
+   "p1 cc",
+   "p2 cbr 815000",
+   "p1 f"
+  ],
+  "pot": 1715000,
+  "error": null
+ },
+ {
+  "time": "2:28:06",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "MAMUT"
+  ],
+  "starting_stacks": [
+   3985000,
+   815000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 AsJh",
+   "d dh p2 KcQs",
+   "p2 cbr 815000",
+   "p1 cc",
+   "d db Th8s5c",
+   "d db 2c",
+   "d db 3c"
+  ],
+  "pot": 1630000,
+  "error": null
+ },
+ {
+  "time": "2:32:56",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   4800000,
+   4800000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   20000
+  ],
+  "min_bet": 20000,
+  "actions": [
+   "d dh p1 5d2s",
+   "d dh p2 Kh9h",
+   "p2 cbr 55000",
+   "p1 f"
+  ],
+  "pot": 75000,
+  "error": null
+ },
+ {
+  "time": "2:33:18",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   4820000,
+   4780000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   20000
+  ],
+  "min_bet": 20000,
+  "actions": [
+   "d dh p1 As8s",
+   "p2 f"
+  ],
+  "pot": 30000,
+  "error": null
+ },
+ {
+  "time": "2:33:48",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   4770000,
+   4830000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   20000
+  ],
+  "min_bet": 20000,
+  "actions": [
+   "d dh p1 Qs2s",
+   "d dh p2 6s5h",
+   "p2 cbr 55000",
+   "p1 cc",
+   "d db 9s8d9h",
+   "p1 cc",
+   "p2 cc",
+   "d db 5c",
+   "p1 cc",
+   "p2 cbr 55000",
+   "p1 f"
+  ],
+  "pot": 165000,
+  "error": null
+ },
+ {
+  "time": "2:35:42",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   4885000,
+   4715000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   20000
+  ],
+  "min_bet": 20000,
+  "actions": [
+   "d dh p1 4d3c",
+   "d dh p2 Td9d",
+   "p2 cbr 50000",
+   "p1 f"
+  ],
+  "pot": 70000,
+  "error": null
+ },
+ {
+  "time": "2:36:50",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   4735000,
+   4865000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   20000
+  ],
+  "min_bet": 20000,
+  "actions": [
+   "d dh p1 Js7s",
+   "d dh p2 Kc3s",
+   "p2 cbr 55000",
+   "p1 cc",
+   "d db Qc6s8s",
+   "p1 cc",
+   "p2 cc",
+   "d db Ks",
+   "p1 cc",
+   "p2 cbr 55000",
+   "p1 cc",
+   "d db Jh",
+   "p1 cc",
+   "p2 cbr 150000",
+   "p1 cbr 500000",
+   "p2 cc"
+  ],
+  "pot": 1220000,
+  "error": null
+ },
+ {
+  "time": "2:41:00",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   4255000,
+   5345000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   20000
+  ],
+  "min_bet": 20000,
+  "actions": [
+   "d dh p1 AsQd",
+   "p2 f"
+  ],
+  "pot": 30000,
+  "error": null
+ },
+ {
+  "time": "2:41:34",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5335000,
+   4265000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   20000
+  ],
+  "min_bet": 20000,
+  "actions": [
+   "d dh p1 JdTd",
+   "d dh p2 Qs5s",
+   "p2 cbr 55000",
+   "p1 cbr 175000",
+   "p2 cc",
+   "d db 7hJs9h",
+   "p1 cc",
+   "p2 cc",
+   "d db Kh",
+   "p1 cc",
+   "p2 cbr 130000",
+   "p1 cc",
+   "d db Tc",
+   "p1 cc",
+   "p2 cbr 450000",
+   "p1 f"
+  ],
+  "pot": 1060000,
+  "error": null
+ },
+ {
+  "time": "2:46:34",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   4570000,
+   5030000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   20000
+  ],
+  "min_bet": 20000,
+  "actions": [
+   "d dh p1 Ks6s",
+   "d dh p2 Jc5c",
+   "p2 cbr 50000",
+   "p1 cc",
+   "d db 9hAhQs",
+   "p1 cc",
+   "p2 cbr 35000",
+   "p1 cc",
+   "d db Qh",
+   "p1 cc",
+   "p2 cc",
+   "d db 3s",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 170000,
+  "error": null
+ },
+ {
+  "time": "2:49:14",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   4945000,
+   4655000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   20000
+  ],
+  "min_bet": 20000,
+  "actions": [
+   "d dh p1 Ks6h",
+   "d dh p2 Kd7d",
+   "p2 cbr 55000",
+   "p1 cc",
+   "d db 9c4c6s",
+   "p1 cc",
+   "p2 cc",
+   "d db 2d",
+   "p1 cbr 75000",
+   "p2 cc",
+   "d db 4h",
+   "p1 cbr 200000",
+   "p2 cc"
+  ],
+  "pot": 660000,
+  "error": null
+ },
+ {
+  "time": "2:56:04",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5420000,
+   4180000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 Qs7c",
+   "d dh p2 JdTs",
+   "p2 cbr 55000",
+   "p1 cc",
+   "d db 8sQcQh",
+   "p1 cc",
+   "p2 cc",
+   "d db 5c",
+   "p1 cbr 75000",
+   "p2 cc",
+   "d db 7h",
+   "p1 cbr 210000",
+   "p2 f"
+  ],
+  "pot": 470000,
+  "error": null
+ },
+ {
+  "time": "2:59:24",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5540000,
+   4060000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p2 7c3d",
+   "p2 f"
+  ],
+  "pot": 35000,
+  "error": null
+ },
+ {
+  "time": "2:59:54",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   4050000,
+   5550000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 6d6c",
+   "d dh p2 Ks4s",
+   "p2 cbr 55000",
+   "p1 cbr 175000",
+   "p2 cc",
+   "d db 8cKdQs",
+   "p1 cc",
+   "p2 cc",
+   "d db 3s",
+   "p1 cc",
+   "p2 cbr 250000",
+   "p1 f"
+  ],
+  "pot": 600000,
+  "error": null
+ },
+ {
+  "time": "3:02:56",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5725000,
+   3875000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 Ts6s",
+   "d dh p2 8c2h",
+   "p2 f"
+  ],
+  "pot": 35000,
+  "error": null
+ },
+ {
+  "time": "3:03:36",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3865000,
+   5735000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 6s5d",
+   "d dh p2 9s6d",
+   "p2 f"
+  ],
+  "pot": 35000,
+  "error": null
+ },
+ {
+  "time": "3:04:00",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5725000,
+   3875000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 Qc4s",
+   "d dh p2 8h7d",
+   "p2 cbr 55000",
+   "p1 cc",
+   "d db AhQsTd",
+   "p1 cc",
+   "p2 cc",
+   "d db 9s",
+   "p1 cbr 75000",
+   "p2 f"
+  ],
+  "pot": 185000,
+  "error": null
+ },
+ {
+  "time": "3:06:14",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3820000,
+   5780000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 Kh2s",
+   "d dh p2 8h5d",
+   "p2 f"
+  ],
+  "pot": 35000,
+  "error": null
+ },
+ {
+  "time": "3:06:44",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5770000,
+   3830000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 3h2d",
+   "d dh p2 Ts4d",
+   "p2 cbr 55000",
+   "p1 f"
+  ],
+  "pot": 80000,
+  "error": null
+ },
+ {
+  "time": "3:07:38",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3855000,
+   5745000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 KsJc",
+   "d dh p2 Js6c",
+   "p2 f"
+  ],
+  "pot": 35000,
+  "error": null
+ },
+ {
+  "time": "3:08:10",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5735000,
+   3865000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 4c2h",
+   "d dh p2 4h2c",
+   "p2 cbr 55000",
+   "p1 f"
+  ],
+  "pot": 80000,
+  "error": null
+ },
+ {
+  "time": "3:08:52",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3890000,
+   5710000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 8d4s",
+   "d dh p2 5s5c",
+   "p2 cbr 55000",
+   "p1 f"
+  ],
+  "pot": 80000,
+  "error": null
+ },
+ {
+  "time": "3:09:34",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5735000,
+   3865000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 8s6h",
+   "d dh p2 Ad4d",
+   "p2 cbr 55000",
+   "p1 cc",
+   "d db 6c3hTs",
+   "p1 cc",
+   "p2 cc",
+   "d db Ks",
+   "p1 cc",
+   "p2 cc",
+   "d db 9c",
+   "p1 cbr 75000",
+   "p2 cc"
+  ],
+  "pot": 260000,
+  "error": null
+ },
+ {
+  "time": "3:12:34",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3735000,
+   5865000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p2 Jc4s",
+   "p2 f"
+  ],
+  "pot": 35000,
+  "error": null
+ },
+ {
+  "time": "3:13:08",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5855000,
+   3745000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 KcTc",
+   "d dh p2 AdQs",
+   "p2 cbr 75000",
+   "p1 cc",
+   "d db 6h5cKd",
+   "p1 cc",
+   "p2 cbr 50000",
+   "p1 cbr 125000",
+   "p2 cc",
+   "d db 2s",
+   "p1 cbr 175000",
+   "p2 f"
+  ],
+  "pot": 575000,
+  "error": null
+ },
+ {
+  "time": "3:16:22",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3545000,
+   6055000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 Ah5d",
+   "d dh p2 Kd3h",
+   "p2 cbr 75000",
+   "p1 cbr 250000",
+   "p2 f"
+  ],
+  "pot": 325000,
+  "error": null
+ },
+ {
+  "time": "3:17:50",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5980000,
+   3620000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 Ks3c",
+   "d dh p2 Qs3d",
+   "p2 cbr 75000",
+   "p1 cc",
+   "d db AdKd5s",
+   "p1 cc",
+   "p2 cbr 50000",
+   "p1 cc",
+   "d db 6h",
+   "p1 cc",
+   "p2 cc",
+   "d db Tc",
+   "p1 cbr 50000",
+   "p2 f"
+  ],
+  "pot": 300000,
+  "error": null
+ },
+ {
+  "time": "3:21:00",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3495000,
+   6105000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 Qh9c",
+   "d dh p2 Js6s",
+   "p2 cbr 75000",
+   "p1 cbr 250000",
+   "p2 cc",
+   "d db Ks2d4d",
+   "p1 cbr 75000",
+   "p2 cc",
+   "d db 7s",
+   "p1 cc",
+   "p2 cc",
+   "d db 4c",
+   "p1 cbr 175000",
+   "p2 f"
+  ],
+  "pot": 825000,
+  "error": null
+ },
+ {
+  "time": "3:25:18",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5780000,
+   3820000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 Js6h",
+   "d dh p2 5s3d",
+   "p2 cbr 75000",
+   "p1 f"
+  ],
+  "pot": 105000,
+  "error": null
+ },
+ {
+  "time": "3:26:02",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3850000,
+   5750000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 Qc8d",
+   "d dh p2 Ts3d",
+   "p2 f"
+  ],
+  "pot": 45000,
+  "error": null
+ },
+ {
+  "time": "3:26:40",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5735000,
+   3865000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 Ac7d",
+   "d dh p2 Ad8h",
+   "p2 cbr 75000",
+   "p1 cc",
+   "d db 2dThQd",
+   "p1 cc",
+   "p2 cbr 50000",
+   "p1 cc",
+   "d db Ks",
+   "p1 cc",
+   "p2 cc",
+   "d db 9c",
+   "p1 cc",
+   "p2 cbr 350000",
+   "p1 f"
+  ],
+  "pot": 600000,
+  "error": null
+ },
+ {
+  "time": "3:30:56",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3990000,
+   5610000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000
+  ],
+  "min_bet": 30000,
+  "actions": [
+   "d dh p1 KdJh",
+   "d dh p2 As2s",
+   "p2 cbr 75000",
+   "p1 cc",
+   "d db 5dTcQs",
+   "p1 cc",
+   "p2 cc",
+   "d db Td",
+   "p1 cc",
+   "p2 cc",
+   "d db 5h",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 150000,
+  "error": null
+ },
+ {
+  "time": "3:33:24",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5685000,
+   3915000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000
+  ],
+  "min_bet": 40000,
+  "actions": [
+   "d dh p1 AsAd",
+   "d dh p2 9h4h",
+   "p2 cbr 100000",
+   "p1 cbr 325000",
+   "p2 f"
+  ],
+  "pot": 425000,
+  "error": null
+ },
+ {
+  "time": "3:34:32",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3815000,
+   5785000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000
+  ],
+  "min_bet": 40000,
+  "actions": [
+   "d dh p1 8c7h",
+   "d dh p2 Qs4s",
+   "p2 cbr 90000",
+   "p1 cc",
+   "d db 8hJh8s",
+   "p1 cc",
+   "p2 cc",
+   "d db 2d",
+   "p1 cbr 275000",
+   "p2 f"
+  ],
+  "pot": 455000,
+  "error": null
+ },
+ {
+  "time": "3:36:52",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5695000,
+   3905000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000
+  ],
+  "min_bet": 40000,
+  "actions": [
+   "d dh p1 JdTd",
+   "d dh p2 Kc7s",
+   "p2 cbr 100000",
+   "p1 cbr 325000",
+   "p2 f"
+  ],
+  "pot": 425000,
+  "error": null
+ },
+ {
+  "time": "3:37:58",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3805000,
+   5795000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000
+  ],
+  "min_bet": 40000,
+  "actions": [
+   "d dh p1 4s3s",
+   "d dh p2 9c7d",
+   "p2 cbr 90000",
+   "p1 cbr 395000",
+   "p2 f"
+  ],
+  "pot": 485000,
+  "error": null
+ },
+ {
+  "time": "3:39:34",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5705000,
+   3895000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000
+  ],
+  "min_bet": 40000,
+  "actions": [
+   "d dh p1 9c5s",
+   "d dh p2 Tc2d",
+   "p2 f"
+  ],
+  "pot": 60000,
+  "error": null
+ },
+ {
+  "time": "3:40:16",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3875000,
+   5725000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000
+  ],
+  "min_bet": 40000,
+  "actions": [
+   "d dh p1 Qc4c",
+   "d dh p2 9c5s",
+   "p2 f"
+  ],
+  "pot": 60000,
+  "error": null
+ },
+ {
+  "time": "3:40:58",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5705000,
+   3895000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000
+  ],
+  "min_bet": 40000,
+  "actions": [
+   "d dh p1 Qh5d",
+   "d dh p2 9d7c",
+   "p2 cbr 100000",
+   "p1 cc",
+   "d db 6c3c3s",
+   "p1 cc",
+   "p2 cbr 150000",
+   "p1 f"
+  ],
+  "pot": 350000,
+  "error": null
+ },
+ {
+  "time": "3:42:54",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3995000,
+   5605000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000
+  ],
+  "min_bet": 40000,
+  "actions": [
+   "d dh p1 Kd5s",
+   "d dh p2 Qd9d",
+   "p2 cbr 90000",
+   "p1 cc",
+   "d db 9cAdJd",
+   "p1 cc",
+   "p2 cbr 55000",
+   "p1 cc",
+   "d db Ts",
+   "p1 cc",
+   "p2 cbr 175000",
+   "p1 f"
+  ],
+  "pot": 465000,
+  "error": null
+ },
+ {
+  "time": "3:45:38",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5750000,
+   3850000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000
+  ],
+  "min_bet": 40000,
+  "actions": [
+   "d dh p1 Ks6c",
+   "d dh p2 9s4s",
+   "p2 cbr 100000",
+   "p1 cc",
+   "d db 5sKcAs",
+   "p1 cc",
+   "p2 cbr 50000",
+   "p1 cc",
+   "d db Jd",
+   "p1 cc",
+   "p2 cc",
+   "d db Ad",
+   "p1 cbr 75000",
+   "p2 f"
+  ],
+  "pot": 375000,
+  "error": null
+ },
+ {
+  "time": "3:48:30",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3700000,
+   5900000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000
+  ],
+  "min_bet": 40000,
+  "actions": [
+   "d dh p1 4d2h",
+   "d dh p2 Jd4s",
+   "p2 f"
+  ],
+  "pot": 60000,
+  "error": null
+ },
+ {
+  "time": "3:48:48",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5880000,
+   3720000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000
+  ],
+  "min_bet": 40000,
+  "actions": [
+   "d dh p1 JhTd",
+   "d dh p2 8d4c",
+   "p2 cbr 100000",
+   "p1 cc",
+   "d db Qs3c4d",
+   "p1 cc",
+   "p2 cbr 50000",
+   "p1 cc",
+   "d db Tc",
+   "p1 cc",
+   "p2 cbr 200000",
+   "p1 cc",
+   "d db 3s",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 700000,
+  "error": null
+ },
+ {
+  "time": "3:52:18",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3370000,
+   6230000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000
+  ],
+  "min_bet": 40000,
+  "actions": [
+   "d dh p1 Js7h",
+   "d dh p2 AsTd",
+   "p2 cbr 90000",
+   "p1 cc",
+   "d db 3hTs2d",
+   "p1 cc",
+   "p2 cbr 55000",
+   "p1 f"
+  ],
+  "pot": 235000,
+  "error": null
+ },
+ {
+  "time": "3:55:24",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   6320000,
+   3280000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 Jd4h",
+   "d dh p2 8h2h",
+   "p2 cbr 140000",
+   "p1 f"
+  ],
+  "pot": 200000,
+  "error": null
+ },
+ {
+  "time": "3:55:54",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3340000,
+   6260000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 Th2s",
+   "d dh p2 As5s",
+   "p2 cc",
+   "p1 cc",
+   "d db 6h6dKs",
+   "p1 cc",
+   "p2 cc",
+   "d db Qc",
+   "p1 cc",
+   "p2 cc",
+   "d db Qh",
+   "p1 cc",
+   "p2 cbr 60000",
+   "p1 f"
+  ],
+  "pot": 180000,
+  "error": null
+ },
+ {
+  "time": "3:58:24",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   6320000,
+   3280000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 Kc7h",
+   "d dh p2 4s4d",
+   "p2 cbr 140000",
+   "p1 cc",
+   "d db 2h3cTd",
+   "p1 cc",
+   "p2 cbr 140000",
+   "p1 f"
+  ],
+  "pot": 420000,
+  "error": null
+ },
+ {
+  "time": "4:01:06",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3420000,
+   6180000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 7h6s",
+   "d dh p2 8d3d",
+   "p2 cc",
+   "p1 cc",
+   "d db Jd7d7c",
+   "p1 cc",
+   "p2 cc",
+   "d db 3s",
+   "p1 cbr 160000",
+   "p2 cc",
+   "d db Tc",
+   "p1 cbr 350000",
+   "p2 f"
+  ],
+  "pot": 790000,
+  "error": null
+ },
+ {
+  "time": "4:04:42",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5960000,
+   3640000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p2 4h2c",
+   "p2 f"
+  ],
+  "pot": 90000,
+  "error": null
+ },
+ {
+  "time": "4:05:18",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3610000,
+   5990000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 KdTh",
+   "d dh p2 Jh5s",
+   "p2 f"
+  ],
+  "pot": 90000,
+  "error": null
+ },
+ {
+  "time": "4:06:00",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5960000,
+   3640000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 3h2s",
+   "d dh p2 Qs7s",
+   "p2 cbr 140000",
+   "p1 f"
+  ],
+  "pot": 200000,
+  "error": null
+ },
+ {
+  "time": "4:06:48",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3700000,
+   5900000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 7c4c",
+   "d dh p2 Qs6s",
+   "p2 cbr 130000",
+   "p1 cbr 400000",
+   "p2 cbr 1100000",
+   "p1 f"
+  ],
+  "pot": 1500000,
+  "error": null
+ },
+ {
+  "time": "4:09:18",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   6300000,
+   3300000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 As6c",
+   "d dh p2 5s4s",
+   "p2 cbr 140000",
+   "p1 cc",
+   "d db 7c4cAh",
+   "p1 cc",
+   "p2 cbr 140000",
+   "p1 cc",
+   "d db 7d",
+   "p1 cc",
+   "p2 cc",
+   "d db Th",
+   "p1 cbr 225000",
+   "p2 cc"
+  ],
+  "pot": 1010000,
+  "error": null
+ },
+ {
+  "time": "4:13:36",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   2795000,
+   6805000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 AcKs",
+   "d dh p2 9h8s",
+   "p2 cbr 130000",
+   "p1 cbr 450000",
+   "p2 f"
+  ],
+  "pot": 580000,
+  "error": null
+ },
+ {
+  "time": "4:15:18",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   6675000,
+   2925000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 5c3d",
+   "d dh p2 5s5d",
+   "p2 cbr 175000",
+   "p1 f"
+  ],
+  "pot": 255000,
+  "error": null
+ },
+ {
+  "time": "4:16:12",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3005000,
+   6595000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 6s3s",
+   "d dh p2 7s4h",
+   "p2 cc",
+   "p1 cc",
+   "d db 3h4sQd",
+   "p1 cc",
+   "p2 cbr 80000",
+   "p1 cc",
+   "d db 7d",
+   "p1 cc",
+   "p2 cbr 250000",
+   "p1 cbr 750000",
+   "p2 cbr 2845000",
+   "p1 f"
+  ],
+  "pot": 3915000,
+  "error": null
+ },
+ {
+  "time": "4:20:48",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   7505000,
+   2095000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Ts7c",
+   "d dh p2 Qs3d",
+   "p2 cbr 160000",
+   "p1 cbr 420000",
+   "p2 f"
+  ],
+  "pot": 580000,
+  "error": null
+ },
+ {
+  "time": "4:22:24",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   1935000,
+   7665000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Td3s",
+   "d dh p2 9s4d",
+   "p2 f"
+  ],
+  "pot": 120000,
+  "error": null
+ },
+ {
+  "time": "4:23:00",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   7625000,
+   1975000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Kd5s",
+   "d dh p2 Qs8s",
+   "p2 cbr 160000",
+   "p1 cc",
+   "d db 3dQd3s",
+   "p1 cc",
+   "p2 cc",
+   "d db As",
+   "p1 cc",
+   "p2 cc",
+   "d db Ts",
+   "p1 cc",
+   "p2 cbr 200000",
+   "p1 f"
+  ],
+  "pot": 520000,
+  "error": null
+ },
+ {
+  "time": "4:26:30",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   2135000,
+   7465000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Jd7s",
+   "d dh p2 Jc5c",
+   "p2 cc",
+   "p1 cbr 240000",
+   "p2 f"
+  ],
+  "pot": 320000,
+  "error": null
+ },
+ {
+  "time": "4:28:00",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   7385000,
+   2215000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 8s2s",
+   "d dh p2 5d3c",
+   "p2 cc",
+   "p1 cc",
+   "d db Js3h4d",
+   "p1 cc",
+   "p2 cbr 80000",
+   "p1 f"
+  ],
+  "pot": 240000,
+  "error": null
+ },
+ {
+  "time": "4:29:42",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   2295000,
+   7305000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 AsKh",
+   "d dh p2 QhQc",
+   "p2 cbr 175000",
+   "p1 cbr 525000",
+   "p2 cbr 2295000",
+   "p1 cc",
+   "d db Ah5hKs",
+   "d db 4s",
+   "d db 6c"
+  ],
+  "pot": 4590000,
+  "error": null
+ },
+ {
+  "time": "4:33:12",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5010000,
+   4590000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 8h5h",
+   "d dh p2 As4s",
+   "p2 cbr 170000",
+   "p1 cc",
+   "d db Jc4dJh",
+   "p1 cc",
+   "p2 cbr 85000",
+   "p1 f"
+  ],
+  "pot": 425000,
+  "error": null
+ },
+ {
+  "time": "4:36:42",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   4760000,
+   4840000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 QsJs",
+   "d dh p2 Ad3d",
+   "p2 cbr 200000",
+   "p1 cbr 700000",
+   "p2 cbr 4760000",
+   "p1 f"
+  ],
+  "pot": 5460000,
+  "error": null
+ },
+ {
+  "time": "4:39:12",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5540000,
+   4060000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Ad9d",
+   "d dh p2 Jd2s",
+   "p2 cbr 200000",
+   "p1 cc",
+   "d db Jh7c4h",
+   "p1 cc",
+   "p2 cbr 250000",
+   "p1 f"
+  ],
+  "pot": 650000,
+  "error": null
+ },
+ {
+  "time": "4:41:24",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   4260000,
+   5340000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 KdKc",
+   "d dh p2 QcTh",
+   "p2 cbr 200000",
+   "p1 cbr 700000",
+   "p2 f"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "4:42:36",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5140000,
+   4460000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Jd8d",
+   "d dh p2 8h2d",
+   "p2 f"
+  ],
+  "pot": 150000,
+  "error": null
+ },
+ {
+  "time": "4:43:18",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   4410000,
+   5190000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p2 8h3s",
+   "p2 f"
+  ],
+  "pot": 150000,
+  "error": null
+ },
+ {
+  "time": "4:43:48",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5140000,
+   4460000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Ks6s",
+   "d dh p2 Ac5d",
+   "p2 cbr 200000",
+   "p1 cc",
+   "d db 9cTsQd",
+   "p1 cc",
+   "p2 cc",
+   "d db 3h",
+   "p1 cc",
+   "p2 cc",
+   "d db 9s",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 400000,
+  "error": null
+ },
+ {
+  "time": "4:46:24",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   4660000,
+   4940000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 KsQd",
+   "d dh p2 Qs7h",
+   "p2 cbr 200000",
+   "p1 cc",
+   "d db Ts6s4d",
+   "p1 cc",
+   "p2 cbr 125000",
+   "p1 cc",
+   "d db Th",
+   "p1 cc",
+   "p2 cbr 450000",
+   "p1 cc",
+   "d db 5d",
+   "p1 cc",
+   "p2 cbr 3885000",
+   "p1 f"
+  ],
+  "pot": 5435000,
+  "error": null
+ },
+ {
+  "time": "4:50:30",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5715000,
+   3885000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 8c4c",
+   "d dh p2 5h2c",
+   "p2 f"
+  ],
+  "pot": 150000,
+  "error": null
+ },
+ {
+  "time": "4:51:12",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3835000,
+   5765000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Th4h",
+   "d dh p2 Tc6d",
+   "p2 cc",
+   "p1 cc",
+   "d db 8s5h9s",
+   "p1 cc",
+   "p2 cc",
+   "d db 9c",
+   "p1 cc",
+   "p2 cbr 100000",
+   "p1 f"
+  ],
+  "pot": 300000,
+  "error": null
+ },
+ {
+  "time": "4:53:18",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5865000,
+   3735000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 As5h",
+   "d dh p2 Jc8d",
+   "p2 cbr 200000",
+   "p1 cc",
+   "d db 6d2c5c",
+   "p1 cc",
+   "p2 cc",
+   "d db 7s",
+   "p1 cbr 150000",
+   "p2 cbr 600000",
+   "p1 f"
+  ],
+  "pot": 1150000,
+  "error": null
+ },
+ {
+  "time": "4:56:42",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   4085000,
+   5515000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Ks5d",
+   "d dh p2 8d7c",
+   "p2 cc",
+   "p1 cc",
+   "d db 4d6h5s",
+   "p1 cc",
+   "p2 cbr 125000",
+   "p1 cc",
+   "d db 4h",
+   "p1 cbr 150000",
+   "p2 cc",
+   "d db 7h",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 790000,
+  "error": null
+ },
+ {
+  "time": "5:01:00",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5910000,
+   3690000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Qs5s",
+   "d dh p2 Js4d",
+   "p2 cc",
+   "p1 cc",
+   "d db 5cQcAs",
+   "p1 cc",
+   "p2 cbr 120000",
+   "p1 cbr 300000",
+   "p2 f"
+  ],
+  "pot": 660000,
+  "error": null
+ },
+ {
+  "time": "5:03:48",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3450000,
+   6150000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Kd9d",
+   "d dh p2 Ts5d",
+   "p2 f"
+  ],
+  "pot": 180000,
+  "error": null
+ },
+ {
+  "time": "5:04:36",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   6090000,
+   3510000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 3s3h",
+   "d dh p2 Js6d",
+   "p2 cbr 240000",
+   "p1 cc",
+   "d db 4c7s8s",
+   "p1 cc",
+   "p2 cbr 250000",
+   "p1 f"
+  ],
+  "pot": 730000,
+  "error": null
+ },
+ {
+  "time": "5:07:12",
+  "variant": "NT",
+  "players": [
+   "JAKA",
+   "SAMUAL"
+  ],
+  "starting_stacks": [
+   3750000,
+   5850000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Ah2c",
+   "d dh p2 Kd3s",
+   "p2 cc",
+   "p1 cc",
+   "d db 7h4hJd",
+   "p1 cc",
+   "p2 cc",
+   "d db 6s",
+   "p1 cc",
+   "p2 cc",
+   "d db 9s",
+   "p1 cc",
+   "p2 cbr 175000",
+   "p1 f"
+  ],
+  "pot": 415000,
+  "error": null
+ },
+ {
+  "time": "5:10:00",
+  "variant": "NT",
+  "players": [
+   "SAMUAL",
+   "JAKA"
+  ],
+  "starting_stacks": [
+   5970000,
+   3630000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 KdQc",
+   "d dh p2 As6s",
+   "p2 cbr 240000",
+   "p1 cbr 3630000",
+   "p2 cc",
+   "d db KcAcQh",
+   "d db 7c",
+   "d db 3h"
+  ],
+  "pot": 7260000,
+  "error": null
+ }
+]

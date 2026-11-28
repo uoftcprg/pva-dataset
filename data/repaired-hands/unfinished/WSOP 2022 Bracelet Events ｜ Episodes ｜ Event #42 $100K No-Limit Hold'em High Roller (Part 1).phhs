@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [14325000, 10000000, 7600000, 5275000]
+actions = ['d dh p1 7h5d', 'd dh p2 QsQh', 'd dh p3 Jh7c', 'd dh p4 AsJs', 'p3 f', 'p4 cbr 500000', 'p1 f', 'p2 cbr 1650000', 'p4 cbr 5275000', 'p2 cc', 'p4 sm AsJs', 'p2 sm QsQh', 'd db 7s8c7d', 'd db 5h', 'd db 9c']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #42 $100K No-Limit Hold'em High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['PONAKOVS', 'HEATH', 'IVEY', 'JENSEN']
+finishing_stacks = [14200000, 15400000, 7600000, 0]
+_time = '0:32:00'
+_note = 'Added the river 9c, which the log missed: it is dealt on the GGPoker board graphic (0:34:16) and shown in the box graphic at 0:34:18-0:34:19 (Heath 15.4M, +5.4M). Jensen is eliminated 4th (0:34:28), and the chip counts at 0:35:04 (Heath 15,400,000, Ponakovs 14,200,000, Ivey 7,600,000) match.'

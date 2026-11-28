@@ -1,0 +1,565 @@
+[0:00:00] -
+[0:01:44] LONG | ?? ?? || POT: 300,000
+[0:01:46] LONG | 6d 6c || POT: 300,000
+[0:01:48] TABLE: HEADER: BLINDS 100K/200K ; YEH 6,100,000 BB ; LONG 3,125,000 D ; CHAIT 3,325,000 SB ||  WSOP EVENT #44 - $10K H.O.R.S.E.  LIMIT HOLD'EM
+[0:01:48] 6d 6c | LONG | 3.1M || POT: 300,000
+[0:01:50] ?? | 6d 6c | LONG | 3.1M || POT: 300,000
+[0:01:52] CHAIT | Ks 2d ; LONG | 6d 6c | RAISE TO 400K | 2.7M || POT: 700,000
+[0:01:54] CHAIT | Ks 2d | | 3.2M ; LONG | 6d 6c | RAISE TO 400K | 2.7M || POT: 700,000
+[0:02:02] YEH | ?? | ?? ; CHAIT | Ks 2d | FOLD | 3.2M ; LONG | 6d 6c | RAISE TO 400K | 2.7M || POT: 700,000
+[0:02:04] YEH | 8d 3c ; LONG | 6d 6c | RAISE TO 400K | 2.7M || POT: 700,000
+[0:02:06] YEH | 8d 3c | YEH | 5.9M ; LONG | 6d 6c | RAISE TO 400K | 2.7M || POT: 700,000
+[0:02:08] YEH | 8d 3c | | 5.9M ; LONG | 6d 6c | RAISE TO 400K | 2.7M || POT: 700,000
+[0:02:10] YEH | 8d 3c | F | 5.9M ; LONG | 6d 6c | ✓ | 2. || POT: 700,000
+[0:02:12] YEH | 8d 3c |  | 5.9M ; LONG | 6d 6c | CHECK | 3.4M || POT: 700,000
+[0:02:14]  || POT: 700,000
+[0:02:16] -
+[0:02:18] TABLE: HEADER: BLINDS 100K/200K ; YEH 5,900,000 SB ; LONG 3,425,000 BB ; CHAIT 3,225,000 D || 
+[0:02:44] CHAIT | Ah Ks 8d 3c || POT: 300,000
+[0:02:46] CHAIT | Ah Ks 8d 3c | | 3.2M || POT: 300,000
+[0:02:56] CHAIT | Ac Ks 8d 3c | | 3.2M || POT: 300,000
+[0:02:58] YEH | Jh Jd 8c 4d ; CHAIT | Ah Ks 8d 3c | CALL 200K | 3M || POT: 500,000
+[0:03:00] YEH | Jh Jd 8c 4d | | 5.8M ; CHAIT | Ah Ks 8d 3c | CALL 200K | 3M || POT: 500,000
+[0:03:02] LONG | Js 9s 5d 2s ; YEH | Jh Jd 8c 4d | CALL 100K | 5.7M ; CHAIT | Ah Ks 8d 3c | CALL 200K | 3M || POT: 600,000
+[0:03:04] LONG | Js 9s 5d 2s |  | 3.2M ; YEH | Jh Jd 8c 4d | CALL 100K | 5.7M ; CHAIT | Ah Ks 8d 3c | CALL 200K | 3M || POT: 600,000
+[0:03:06] LONG | Js 9s 5d 2s |  | 3.2M ; YEH | Jh Jd 8c 4d |  CALL 100K | 5.7M ; CHAIT | Ah Ks 8d 3c |  CALL 200K | 3M || POT: 600,000
+[0:03:08] YEH | Jh Jd 8c 4d | CALL 100K | 5.7M ; LONG | Js 9s 5d 2s | CHECK | 3.2M ; CHAIT | Ah Ks 8d 3c | CALL 200K | 3M || POT: 600,000
+[0:03:10] -
+[0:03:14] YEH | Jh Jd 8c 4d || 5.7M ; LONG | Js 9s 5d 2s || 3.2M ; CHAIT | Ah Ks 8d 3c || 3M || POT: 600,000
+[0:03:16] YEH | Jh Jd 8c 4d | | 5.7M ; LONG | Js 9s 5d 2s | | 3.2M ; CHAIT | Ah Ks 8d 3c | | 3M || BOARD: Jc 9h 5c ; POT: 600,000
+[0:03:22] YEH | Jh Jd 8c 4d | BET 200K | 5.5M ; LONG | Js 9s 5d 2s | | 3.2M ; CHAIT | Ah Ks 8d 3c | | 3M || BOARD: Jc 9h 5c ; POT: 800,000
+[0:03:38] YEH | Jh Jd 8c 4d | BET 200K | 5.5M ; LONG | Js 9s 5d 2s | RAISE TO 400K | 2.8M ; CHAIT | Ah Ks 8d 3c | | 3M || BOARD: Jc 9h 5c ; POT: 1,200,000
+[0:03:40] YEH | Jh Jd 8c 4d | BET 200K | 5.5M ; LONG | Js 9s 5d 2s | RAISE TO 400K | 2.8M || BOARD: Jc 9h 5c ; POT: 1,200,000
+[0:03:52] YEH | Jh Jd 8c 4d | RE-RAISE TO 600K | 5.1M ; LONG | Js 9s 5d 2s | RAISE TO 400K | 2.8M || BOARD: Jc 9h 5c ; POT: 1,600,000
+[0:04:00] -
+[0:04:04] YEH | Jh Jd 8c 4d || 5.1M ; LONG | Js 9s 5d 2s || 2.6M || BOARD: Jc 9h 5c 7c ; POT: 1,800,000
+[0:04:10] NAME | CARDS | ACTION | STACK ; ---|---|---|--- ; Jh Jd 8c 4d | YEH / CHECK | 5.1M ; Js 9s 5d 2s | LONG | 2.6M || BOARD: Jc 9h 5c 7c ; POT: 1,800,000
+[0:04:12] YEH | Jh Jd 8c 4d | CHECK | 5.1M ; LONG | Js 9s 5d 2s | LONG | 2.6M || BOARD: Jc 9h 5c 7c ; POT: 1,800,000
+[0:04:14] YEH | Jh Jd 8c 4d | CHECK | 5.1M ; LONG | Js 9s 5d 2s | | 2.6M || BOARD: Jc 9h 5c 7c ; POT: 1,800,000
+[0:04:16] -
+[0:04:20] YEH | Jh Jd 8c 4d || 5.1M ; LONG | Js 9s 5d 2s || 2.6M || BOARD: Jc 9h 5c 7c Qs ; POT: 1,800,000
+[0:04:34] YEH | Jh Jd 8c 4d | +1M | 6.9M ; LONG | Js 9s 5d 2s | | 2.6M || BOARD: Jc 9h 5c 7c Qs ; POT: 1,800,000
+[0:04:38] -
+[0:04:42] TABLE: HEADER: BLINDS 100K/200K ; YEH 6,900,000 D ; LONG 2,625,000 SB ; CHAIT 3,025,000 BB ||  Club GG
+[0:05:12] YEH | Ts 9d 8h 3c |  | 6.9M || POT: 300,000
+[0:05:14] YEH | Ts 9d 8h 3c | | 6.9M || POT: 300,000
+[0:05:18] YEH | Ts 9d 8h 3c |  | 6.9M || POT: 300,000
+[0:05:20] LONG | Ac 7h 7c 4h || POT: 300,000
+[0:05:22] CARDS: Ac 7h 7c 4h | ACTION: LONG | STACK: 2.5M ; CARDS: Ac 7h 7c 4h | ACTION: LONG | STACK: 2.5M || POT: 300,000
+[0:05:24] CHAIT | ?? ?? ; LONG | Ac 7h 7c 4h | RAISE | 2 || POT: 600
+[0:05:26] CHAIT | Kc Td 9h 8c ; LONG | Ac 7h 7c 4h | RAISE TO 400K | 2.2M || POT: 600,000
+[0:05:28] CHAIT | Kc Td 9h 8c | | 2.8M ; LONG | Ac 7h 7c 4h | RAISE TO 400K | 2.2M || POT: 600,000
+[0:05:36] CHAIT | Kc Td 9h 8c |  | 2.8M ; LONG | Ac 7h 7c 4h | RAISE TO 400K | 2.2M || POT: 600,000
+[0:05:38] CHAIT | Kc Td 9h 8c | CALL 200K ; LONG | Ac 7h 7c 4h | RAISE TO 400K | 2.2M || POT: 800,000
+[0:05:40] -
+[0:05:44] LONG | Ac 7h 7c 4h | | 2.2M ; CHAIT | Kc Td 9h 8c | | 2.6M || BOARD: 9c 8d 5c ; POT: 800,000
+[0:05:52] LONG | Ac 7h 7c 4h | BET 200K | 2M ; CHAIT | Kc Td 9h 8c | | 2.6M || BOARD: 9c 8d 5c ; POT: 1,000,000
+[0:05:56] -
+[0:06:00] LONG | Ac 7h 7c 4h |  | 2M ; CHAIT | Kc Td 9h 8c |  | 2.4M || BOARD: 9c 8d 5c Jd ; POT: 1,200,000
+[0:06:02] LONG | Ac 7h 7c 4h | | 2M ; CHAIT | Kc Td 9h 8c | | 2.4M || BOARD: 9c 8d 5c Jd ; POT: 1,200,000
+[0:06:06] LONG | Ac 7h 7c 4h | CHECK | 2M ; CHAIT | Kc Td 9h 8c | | 2.4M || BOARD: 9c 8d 5c Jd ; POT: 1,200,000
+[0:06:08] LONG | Ac 7h 7c 4h | CHECK | 2M ; CHAIT | Kc Td 9h 8c | BET 400K | 2M || BOARD: 9c 8d 5c Jd ; POT: 1,600,000
+[0:06:14] -
+[0:06:16] LONG | Ac 7h 7c 4h | | 1.6M ; CHAIT | Kc Td 9h 8c | | 2M || BOARD: 9c 8d 5c Jd 2h ; POT: 2,000,000
+[0:06:22] LONG | Ac 7h 7c 4h || 1.6M ; CHAIT | Kc Td 9h 8c || 2M || BOARD: 9c 8d 5c Jd 2h ; POT: 2,000,000
+[0:06:24] LONG | Ac 7h 7c 4h | CHECK | 1.6M ; CHAIT | Kc Td 9h 8c | | 2M || BOARD: 9c 8d 5c Jd 2h ; POT: 2,000,000
+[0:06:30] LONG | Ac 7h 7c 4h | CHECK | 1.6M ; CHAIT | Kc Td 9h 8c | CHECK | 2M || BOARD: 9c 8d 5c Jd 2h ; POT: 2,000,000
+[0:06:32] LONG | Ac 7h 7c 4h | | 2.6M ; CHAIT | Kc Td 9h 8c | | 3M || BOARD: 9c 8d 5c Jd 2h ; POT: 2,000,000
+[0:06:34] LONG | Ac 7h 7c 4h | ✓ | 2.6M ; CHAIT | Kc Td 9h 8c | ✓ | 3M || BOARD: 9c 8d 5c Jd 2h ; POT: 2,000,000
+[0:06:36] LONG | Ac 7h 7c 4h |  | 2.6M ; CHAIT | Kc Td 9h 8c |  | 3M || BOARD: 9c 8d 5c Jd 2h ; POT: 2,000,000
+[0:06:38] LONG | Ac 7h 7c 4h | | 2.6M ; CHAIT | Kc Td 9h 8c | | 3M || BOARD: 9c 8d 5c Jd 2h ; POT: 2,000,000
+[0:06:40] -
+[0:07:10] YEH | Jh 4d 2d / ?? ?? ?? | | 6.2M ; CHAIT | Qs Tc 3c / ?? ?? ?? | BRINGS IN 50,000 | 2.8M || POT: 200,000
+[0:07:12] TABLE: HEADER: LIMITS 200K/400K | ANTE 50K ; YEH 6,250,000 ; LONG 3,425,000 ; CHAIT 2,875,000 ||  WSOP EVENT #44 - $10K H.O.R.S.E.  RAZZ
+[0:07:12] LONG | Ts 7s 4c ; YEH | Jh 4d 2d | CALL 50,000 | 6.2M ; CHAIT | Qs Tc 3c | BRINGS IN 50,000 | 2.8M || POT: 250,000
+[0:07:14] LONG | Ts 7s 4c | COMPLETES 200K | 3.2M ; YEH | Jh 4d 2d | CALL 50,000 | 6.2M ; CHAIT | Qs Tc 3c | BRINGS IN 50,000 | 2.8M || POT: 450,000
+[0:07:18] LONG | Ts 7s 4c | COMPLETES 200K | 3.2M ; YEH | Jh 4d 2d | CALL 50,000 | 6.2M ; CHAIT | Qc Tc 3c | BRINGS IN 50,000 | 2.8M || POT: 450,000
+[0:07:20] LONG | Ts 7s 4c ?? ?? | COMPLETES 200K | 3.2M ; YEH | Jh 4d 2d ?? ?? | CALL 50,000 | 6.2M || POT: 450,000
+[0:07:22] LONG | 7s 4c | COMPLETES 200K | 3.2M ; YEH | 4d 2d | CALL 150K | 6M || POT: 600,000
+[0:07:24] -
+[0:07:26] LONG | Ts 7d / 7s 4c || 3.2M ; YEH | Jh 9s / 4d 2d || 6M || POT: 600,000
+[0:07:32] -
+[0:07:36] LONG | Ts 7d / 7s 4c | | 3M ; YEH | Jh 9s As / 4d 2d | | 5.8M || POT: 1,000,000
+[0:07:38] LONG | Ts 7d Ac ?? / 7s 4c ?? || 3M ; YEH | Jh 9s As ?? / 4d 2d ?? || 5.8M || POT: 1,000,000
+[0:07:40] LONG | Ts 7d Ah / 7s 4c ?? | | 3M ; YEH | Jh 9s As / 4d 2d ?? | | 5.8M || POT: 1,000,000
+[0:07:42] LONG | 7s 4c || 3M ; YEH | 4d 2d || 5.8M || POT: 1,000,000
+[0:07:44] LONG | TOP ROW: Ts 7d Ah / BOTTOM ROW: 7s 4c ?? | BET 400K | 2.6M ; YEH | TOP ROW: Jh 9s As / BOTTOM ROW: 4d 2d ?? | | 5.8M || POT: 1,400,000
+[0:07:46] -
+[0:07:50] LONG | Ts 7d Ah 4h / 7s 4c ?? || 2.6M ; YEH | Jh 9s As 7c / 4d 2d ?? || 5.4M || POT: 1,800,000
+[0:08:00] LONG | Ts 7d Ah 4h / 7s 4c ?? | BET 400K | 2.2M ; YEH | Jh 9s As 7c / 4d 2d ?? | | 5.4M || POT: 2,200,000
+[0:08:08] -
+[0:08:12] LONG | TOP ROW: Ts 7d Ah 4h / BOTTOM ROW: 7s 4c 3d | | 2.2M ; YEH | TOP ROW: Jh 9s As 7c / BOTTOM ROW: 4d 2d 5c | | 5M || POT: 2,600,000
+[0:08:14] LONG | Ts 7d Ah 4h / 7s 4c 3d || 2.2M ; YEH | Jh 9s As 7c / 4d 2d 5c || 5M || POT: 2,600,000
+[0:08:18] LONG | Ts 7d Ah 4h / 7s 4c 3d | | 2.2M ; YEH | Jh 9s As 7c / 4d 2d 5c | | 5M || POT: 2,600,000
+[0:08:20] LONG | Ts 7d Ah 4h / 7s 4c 3d | | 2.2M ; YEH | Jh 9s As 7c / 4d 2d 5c || 5M || POT: 2,600,000
+[0:08:22] LONG | 7s 4c 3d / Ts 7d Ah 4h || 2.2M ; YEH | 4d 2d 5c / Jh 9s As 7c || 5M || POT: 2,600,000
+[0:08:24] LONG | TOP ROW: Ts 7d As 4h / BOTTOM ROW: 7s 4c 3d | CHECK | 2.2M ; YEH | TOP ROW: Jh 9s As 7c / BOTTOM ROW: 4d 2d 5c | YEH | 5M || POT: 2,600,000
+[0:08:28] LONG | Ts 7d Ah 4h / 7s 4c 3d | CHECK | 2.2M ; YEH | Jh 9s As 7c / 4d 2d 5c | | 5M || POT: 2,600,000
+[0:08:30] LONG | Ts 7d Ah 4h / 7s 4c 3d | CHECK | 2.2M ; YEH | Jh 9s As 7c / 4d 2d 5c | YEH | 5M || POT: 2,600,000
+[0:08:32] NAME | CARDS | ACTION | STACK ; ---|---|---|--- ; TOP ROW: Ts 7d As 4h / BOTTOM ROW: 7s 4c 3d | CHECK | 2.2M ; TOP ROW: Jh 9s As 7c / BOTTOM ROW: 4d 2d 5c | YEH | 5M || POT: 2,600,000
+[0:08:34] LONG | Ts 7d Ah 4h / 7s 4c 3d || CHECK | 2.2M ; YEH | Jh 9s As 7c / 4d 2d 5c || YEH | 5M || POT: 2,600,000
+[0:08:36] LONG | TOP ROW: Ts 7d As 4h / BOTTOM ROW: 7s 4c 3d | CHECK | 2.2M ; YEH | TOP ROW: Jh 9s As 7c / BOTTOM ROW: 4d 2d 5c | BET 400K | 4.6M || POT: 3,000,000
+[0:08:38] LONG | Ts 7d Ah 4h / 7s 4c 3d | CHECK | 2.2M ; YEH | Jh 9s As 7c / 4d 2d 5c | BET 400K | 4.6M || POT: 3,000,000
+[0:08:48] LONG | Ts 7d Ah 4h / 7s 4c 3d | CHECK | 2.2M ; YEH | Jh 9s Ad 7c / 4d 2d 5c | BET 400K | 4.6M || POT: 3,000,000
+[0:08:50] LONG | TOP ROW: Ts 7d As 4h / BOTTOM ROW: 7s 4c 3d | CHECK | 2.2M ; YEH | TOP ROW: Jh 9s As 7c / BOTTOM ROW: 4d 2d 5c | BET 400K | 4.6M || POT: 3,000,000
+[0:08:52] LONG | Ts 7d Ah 4h / 7s 4c 3d | CHECK | 2.2M ; YEH | Jh 9s As 7c / 4d 2d 5c | BET 400K | 4.6M || POT: 3,000,000
+[0:08:58] LONG | 7s 4c 3d / Ts 7d Ah 4h | CHECK | 2.2M ; YEH | 4d 2d 5c / Jh 9s As 7c | BET 400K | 4.6M || POT: 3,000,000
+[0:09:00] Player 1 | Ts 7d As 4h / 7s 4c 3d | CHECK | 2.2M ; Player 2 | Jh 9s As 7c / 4d 2d 5c | BET 400K | 4.6M || POT: 3,000,000
+[0:09:02] LONG | Ts 7d Ah 4h / 7s 4c 3d | CHECK | 2.2M ; YEH | Jh 9s As 7c / 4d 2d 5c | BET 400K | 4.6M || POT: 3,000,000
+[0:09:06] LONG | Ts 7d Ad 4h / 7s 4c 3d | CHECK | 2.2M ; YEH | Jh 9s As 7c / 4d 2d 5c | BET 400K | 4.6M || POT: 3,000,000
+[0:09:08] NAME | CARDS | ACTION | STACK ; ---|---|---|--- ; Ts 7d As 4h / 7s 4c 3d | LONG / CHECK | 2.2M ; Jh 9s As 7c / 4d 2d 5c | YEH / BET 400K | 4.6M || POT: 3,000,000
+[0:09:10] Top player box | Bottom player box ; ---|---|--- ; Line 1 | " | Ts 7d Ah 4h / 7s 4c 3d | LONG | 2.2M" ; Ts 7d Ah 4h / 7s 4c 3d | LONG | 2.2M ; Jh 9s As 7c / 4d 2d 5c | YEH | 4.6M || POT: 3,000,000
+[0:09:12] LONG | Ts 7d Ad 4h / 7s 4c 3d | CHECK | 2.2M ; YEH | Jh 9s As 7c / 4d 2d 5c | BET 400K | 4.6M || POT: 3,000,000
+[0:09:14] ---|---|---|--- ; Ts 7d As 4h / 7s 4c 3d | LONG / CHECK | 2.2M ; Jh 9s As 7c / 4d 2d 5c | YEH / BET 400K | 4.6M ; Ts 7d Ah 4h / 7s 4c 3d | LONG / CHECK | 2.2M ; Jh 9s Ac 7c / 4d 2d 5c | YEH / BET 400K | 4.6M || POT: 3,000,000
+[0:09:16] LONG | TOP ROW: Ts 7d As 4h / BOTTOM ROW: 7s 4c 3d | FOLD | 2.2M ; YEH | TOP ROW: Jh 9s As 7c / BOTTOM ROW: 4d 2d 5c | | +1.35M || POT: 3,000,000
+[0:09:18] LONG | Ts 7d Ah 4h / 7s 4c 3d | | 2.2M ; YEH | Jh 9s As 7c / 4d 2d 5c | +1.35M | 7.6M || POT: 3,000,000
+[0:09:20] LONG | Ts 7d Ah 4h / 7s 4c 3d | | 2.2M ; YEH | Jh 9s As 7c / 4d 2d 5c | ✓ | 7.6M || POT: 3,000,000
+[0:09:22]  || POT: 3,0
+[0:09:24] TABLE: HEADER: LIMITS 200K / 400K | ANTE 50K ; YEH 7,600,000 ; LONG 2,175,000 ; CHAIT 2,775,000 || 
+[0:09:24] -
+[0:10:30] CHAIT | ?? ?? ; LONG | 7s ?? / 9h 4h | COMPLETES 200K ; YEH | 9c ?? / 8c 5s | BRINGS IN 50,000 | 7.5M || POT: 400,000
+[0:10:32] CHAIT | 3h Kc 4s | ?? ; LONG | 7s 9h 4h | COMPLETES 200K | 1.9M ; YEH | 9c 8c 5s | BRINGS IN 50,000 | 7.5M || POT: 400,000
+[0:10:34] LONG | 9h 4h / 7s ?? | COMPLETES 200K | 1.9M ; YEH | 8c 5s / 9c ?? | BRINGS IN 50,000 | 7.5M || POT: 400,000
+[0:10:36] LONG | 9h 4h / 7s ?? ?? ?? ?? | COMPLETES 200K | 1.9M ; YEH | 9c 8c / 5s ?? ?? ?? ?? | BRINGS IN 50,000 | 7.5M || POT: 400,000
+[0:10:38] LONG | 7s 9h 4h | COMPLETES 200K | 1.9M ; YEH | 9c 8c 5s | CALL 150K || POT: 550,000
+[0:10:40] -
+[0:10:44] LONG | TOP ROW: 7s 8s / BOTTOM ROW: 9h 4h | | 1.9M ; YEH | TOP ROW: 9c 3d / BOTTOM ROW: 8c 5s | | 7.4M || POT: 550,000
+[0:10:46] LONG | 7s 8s / 9h 4h | | 1.9M ; YEH | 9c 3d / 8c 5s | | 7.4M || POT: 550,000
+[0:10:48] LONG | 9h 4h / 7s 8s ?? ?? ?? | BET 200K ; YEH | 9c 8c / 3d 5s ?? ?? ?? | | 7.4M || POT: 750,000
+[0:10:50] LONG | 7s 8s / 9h 4h | BET 200K | 1.7M ; YEH | 9c 3d / 8c 5s | | 7.4M || POT: 750,000
+[0:10:52] LONG | 9h 4h / 7s 8s | BET 200K | 1.7M ; YEH | 9c 3d / 8c 5s | CA | 7 || POT: 95
+[0:10:54] -
+[0:10:56] LONG | 9h 4h / 7s 8s | | 1.7M ; YEH | 8c 5s / 9c 3d Kh | | 7.2M || POT: 950,000
+[0:10:58] LONG | 9h 4h / 7s 8s Jd || 1.7M ; YEH | 8c 5s / 9c 3d Kh || 7.2M || POT: 950,000
+[0:11:00] LONG | 7s 8s Jd ?? / 9h 4h ?? | BET 400K ; YEH | 9c 3d Kh ?? / 8c 5s ?? | | 7.2M || POT: 1,350,000
+[0:11:02] LONG | 7s 8s Jd ?? / 9h 4h ?? | BET 400K | 1.3M ; YEH | 9c 3d Kh ?? / 8c 5s ?? | | 7.2M || POT: 1,350,000
+[0:11:04] LONG | 7s 8s Jd / 9h 4h | BET 400K | 1.3M ; YEH | 9c 3d Kh / 8c 5s | | 7.2M || POT: 1,350,000
+[0:11:06] LONG | 9h 4h / 7s 8s Jd ?? | BET 400K | 1.3M ; YEH | 9c 3d Kh / 8c 5s ?? | CALL 400K | 6.8M || POT: 1,750,000
+[0:11:08] -
+[0:11:10] LONG | 7s 8s Jd Th / 9h 4h ?? | | 1.3M ; YEH | 9c 3d Kh Jc / 8c 5s ?? | | 6.8M || POT: 1,750,000
+[0:11:12] LONG | 7s 8s Jd Th / 9h 4h ?? || 1.3M ; YEH | 9c 3d Kh Jc / 8c 5s ?? || 6.8M || POT: 1,750,000
+[0:11:14] LONG | 7s 8s Jd Th / 9h 4h ?? | BET 400K ; YEH | 9c 3d Kh Jc / 8c 5s ?? | | 6.8M || POT: 2,150,000
+[0:11:16] LONG | 7s 8s Jd Th / 9h 4h ?? ?? | BET 400K | 925K ; YEH | 9c 3d Kh Jc / 8c 5s ?? ?? | | 6.8M || POT: 2,150,000
+[0:11:18] LONG | TOP ROW: 7s 8s Jd Th / BOTTOM ROW: 9h 4h ?? | BET 400K | 925K ; YEH | TOP ROW: 9c 3d Kh Jc / BOTTOM ROW: 8c 5s ?? | | 6.8M || POT: 2,150,000
+[0:11:20] LONG | 7s 8s Jd Th / 9h 4h ?? | BET 400K | 925K ; YEH | 9c 3d Kh Jc / 8c 5s ?? | | 6.8M || POT: 2,150,000
+[0:11:28] LONG | TOP ROW: 7s 8s Jd Th / BOTTOM ROW: 9h 4h ?? | BET 400K | 925K ; YEH | TOP ROW: 9c 3d Kh Jc / BOTTOM ROW: 8c 5s ?? | | 6.8M || POT: 2,150,000
+[0:11:30] LONG | 7s 8s Jd Th / 9h 4h ?? ?? | BET 400K | 925K ; YEH | 9c 3d Kh Jc / 8c 5s ?? ?? | | 6.8M || POT: 2,150,000
+[0:11:32] LONG | 7s 8s Jd Th / 9h 4h ?? | BET 400K | 925K ; YEH | 9c 3d Kh Jc / 8c 5s ?? | | 6.8 || POT:
+[0:11:34] -
+[0:11:38] LONG | 7s 8s Js Th / 9h 4h ?? ?? | | 925K ; YEH | 9c 3d Kh Jc / 8c 5s 7h ?? | | 6.4M || POT: 2,550,000
+[0:11:40] LONG | 7s 8s Jd Th / 9h 4h Js | | 925K ; YEH | 9c 3d Kh Jc / 8c 5s 7h | | 6.4M || POT: 2,550,000
+[0:11:42] LONG | 7s 8s Jd Th / 9h 4h Js || 925K ; YEH | 9c 3d Kh Jc / 8c 5s 7h || 6.4M || POT: 2,550,000
+[0:11:48] LONG | 7s 8s Jd Th / 9h 4h Js | CHECK | 925K ; YEH | 9c 3d Kh Jc / 8c 5s 7h | 6.4M || POT: 2,550,000
+[0:11:52] LONG | 7s 8s Jd Th / 9h 4h Js | CHECK | 925K ; YEH | 9c 3d Kh Jc / 8c 5s 7h | YEH | 6.4M || POT: 2,550,000
+[0:11:58] LONG | 9h 4h Js / 7s 8s Jd Th | CHECK | 925K ; YEH | 9c 3d Kh Jc / 8c 5s 7h || 6.4M ; LONG | TOP ROW: 7s 8s Jd Th / BOTTOM ROW: 9h 4h Js | CHECK | 925K ; YEH | TOP ROW: 9c 3d Kh Jc / BOTTOM ROW: 8c 5s 7h | | 6.4M || POT: 2,550,000
+[0:12:00] LONG | 7s 8s Jd Th / 9h 4h Js | CHECK | 925K ; YEH | 9c 3d Kh Jc / 8c 5s 7h || 6.4M || POT: 2,550,000
+[0:12:08] LONG | 7s 8s Jd Th / 9h 4h Js | CHECK | 925K ; YEH | 9c 3d Kh Jc / 8c 5s 7h | BET 400K | 6M || POT: 2,950,000
+[0:12:10] LONG | 7s 8s Jd Th / 9h 4h Js | CALL 400K | 525K ; YEH | 9c 3d Kh Jc / 8c 5s 7h | BET 400K | 6M || POT: 3,350,000
+[0:12:12] LONG | 7s 8s Jd Th / 9h 4h Js || 525K ; YEH | 9c 3d Kh Jc / 8c 5s 7h || 6M || POT: 3,350,000
+[0:12:14] LONG | 7s 8s Jd Th / 9h 4h Is / ?? | | 525K ; YEH | 9c 3d Kh Jc / 8c 5s 7h | ✓ | 9.3M || POT: 3,350,000
+[0:12:16] LONG | 7s 8s Jd Th / 9h 4h Is ?? | | 525K ; YEH | 9c 3d Kh Jc / 8c 5s 7h ✓ | +1.7M | 9.3M || POT: 3,350,000
+[0:12:18] LONG | 7s 8s Jd Th / 9h 4h Is | | 525K ; YEH | 9c 3d Kh Jc / 8c 5s 7h | ✓ | 9.3M +1.7M || POT: 3,350,000
+[0:12:20] LONG | 7s 8s Jd Th / 9h 4h Js ?? | | 525K ; YEH | 9c 3d Kh Jc / 8c 5s 7h ?? | +1... | 9.3M || POT: 3,350,000
+[0:12:22] -
+[0:12:28] ANDREW YE... | ?? || 
+[0:12:30] ANDREW YE... | POKER PRO FROM HOUSTO... | ATTENDED UNIV. OF NEVADA L... | HOBBIES: GOLF, E-GAMING, ... || 
+[0:12:32] -
+[0:13:12] TABLE: HEADER: LIMITS 200K/400K | ANTE 50K ; YEH 8,550,000 ; LONG 575,000 ; CHAIT 3,425,000 ||  WSOP EVENT #44 - $10K H.O.R.S.E.  SEVEN CARD STUD
+[0:13:12] LONG | Qc ?? ?? / As 5d ?? ; YEH | 2d ?? ?? / Kc Ts ?? | BRINGS IN 50,000 || POT: 200,000
+[0:13:14] NAME | CARDS | ACTION | STACK ; ---|---|---|--- ; Qc Ac 5d | LONG | 525K ; 2d Kc Ts | YEH | 8.5M ; Qc Ac 5d | LONG | 525K ; 2d Kc Ts | YEH BRINGS IN 50,000 | 8.5M || POT: 200,000
+[0:13:16] CHAIT | 3h Tc 5c ; LONG | Qc As 5d | COMPLETES 200K | 325K ; YEH | 2d Kc Ts | BRINGS IN 50,000 | 8.5M || POT: 400,000
+[0:13:18] CHAIT | 3h ?? Tc 5c | FOLD | 3.4M ; LONG | Qc ?? As 5d | COMPLETES 200K | 325K ; YEH | 2d ?? Kc Ts | BRINGS IN 50,000 | 8.5M || POT: 400,000
+[0:13:20] LONG | Ac 5d | COMPLETES 200K | 325K ; YEH | 2d Kc Ts | BRINGS IN 50,000 | 8.5M || POT: 400,000
+[0:13:22] LONG | Ac Qs 5d | COMPLETES 200K | 325K ; YEH | Kc Ts 2d | BRINGS IN 50,000 | 8.5M ; LONG | As Qc 5d | COMPLETES 200K | 325K ; YEH | Kc Ts 2d | BRINGS IN 50,000 | 8.5M || POT: 400,000
+[0:13:24] LONG | Ac Qs... ; LONG | TOP ROW: Qc / BOTTOM ROW: As 5d | COMPLETES 200K | 325K ; YEH | TOP ROW: 2d / BOTTOM ROW: Kc Ts | BRINGS IN 50,000 | 8.5M || POT: 400,000
+[0:13:26] LONG | As 5d / Qc ?? ?? ?? | COMPLETES 200K | 325K ; YEH | 2d ?? ?? / Kc Ts | BRINGS IN 50,000 | 8.5M || POT: 400,000
+[0:13:28] LONG | Ac 5d / Qc ?? ?? ?? ?? | COMPLETES 200K | 325K ; YEH | Kc Ts / 2d ?? ?? ?? ?? | BRINGS IN 50,000 | 8.5M || POT: 400,000
+[0:13:30] LONG | Qc Ad 5d ?? ?? | COMPLETES 200K | 325K ; YEH | 2d ?? ?? ?? ?? | RAISE TO 400K | 8.1M ; LONG | Qc TOP ROW: As 5d / BOTTOM ROW: ?? ?? | COMPLETES 200K | 325K ; YEH | TOP ROW: 2d ?? ?? / BOTTOM ROW: Kc Ts | RAISE TO 400K | 8.1M || POT: 750,000
+[0:13:32] LONG | Ac ... wait, reading the cards carefully: ; LONG | Qc As 5d | COMPLETES 200K | 325K ; YEH | 2d Kc Ts | RAISE TO 400K | 8.1M ; LONG | TOP ROW: Qc / BOTTOM ROW: As 5d | COMPLETES 200K | 325K ; YEH | TOP ROW: 2d / BOTTOM ROW: Kc Ts | RAISE TO 400K | 8.1M || POT: 750,000
+[0:13:34] LONG | As 5d / Qc ?? ?? ?? ?? | RAISE ALL-IN 525K ; YEH | 2d ?? ?? ?? ?? / Kc Ts ?? | RAISE TO 400K | 8.1M || POT: 1,075,000
+[0:13:36] LONG | Qc / As 5d | RAISE ALL-IN 525K ; YEH | 2d / Kc Ts | RAISE TO 400K | 8.1M || POT: 1,075,000
+[0:13:38] LONG | Ac 5d / Qc ?? ?? ?? ?? ?? | RAISE ALL-IN 525K ; YEH | 2d ?? ?? ?? / Kc Ts ?? ?? ?? | CALL 125K | 8M || POT: 1,200,000
+[0:13:40] LONG | Qc Ad 5d ?? ?? | ALL-IN | - ; YEH | 2d Kc Ts ?? ?? | | 8M || POT: 1,200,000
+[0:13:42] LONG | Ac Qc Ah 5d | ALL-IN ; YEH | 2d Kc Ts | YEH | 8M ; LONG | TOP ROW: Qc ?? ?? / BOTTOM ROW: As 5d | ALL-IN ; YEH | TOP ROW: 2d ?? ?? ?? / BOTTOM ROW: Kc Ts | YEH | 8M || POT: 1,200,000
+[0:13:44] LONG | Qc ?? | ALL-IN ; YEH | Kc Ts | — | 8M || POT: 1,200,000
+[0:13:46] LONG | Qc Ks? — let me read carefully. ; LONG | TOP ROW: Qc ?? ?? ?? / BOTTOM ROW: As 5d ?? | ALL-IN ; YEH | TOP ROW: 2d ?? ?? ?? / BOTTOM ROW: Kc Ts ?? || POT: 1,200,000
+[0:13:48] LONG | Ac 5d / Qc ?? ?? ?? ?? | ALL-IN | - ; YEH | 2d ?? ?? ?? ?? / Kc Ts ?? ?? ?? | | 8M || POT: 1,200,000
+[0:13:50] LONG | Qc / Ac 5d | ALL-IN | - ; YEH | 2d / Kc Ts | - | 8M || POT: 1,200,000
+[0:13:52] LONG | Qc As / 5d ?? | ALL-IN | - ; YEH | 2d Kc Ts ?? | | 8M || POT: 1,200,000
+[0:13:54] LONG | TOP ROW: Qc ?? ?? ?? / BOTTOM ROW: As 5d ?? ?? ?? | ALL-IN ; YEH | TOP ROW: 2d ?? ?? ?? / BOTTOM ROW: Kc Ts ?? ?? ?? | | 8M || POT: 1,200,000
+[0:13:56] -
+[0:13:58] LONG | Qc / Ks... ; LONG | TOP ROW: Qc ?? ?? ?? / BOTTOM ROW: As 5d ?? ?? | ALL-IN ; YEH | TOP ROW: 2d 5s ?? ?? / BOTTOM ROW: Kc Ts ?? | | 8M || POT: 1,200,000
+[0:14:00] LONG | Qc 7d / Ас 5d | ALL-IN ; YEH | 2d 5s / Kc Ts || 8M || POT: 1,200,000
+[0:14:02] LONG | Ac 5d ... wait, reading the symbols carefully: ; LONG | As 5d | ALL-IN ; YEH | 2d 5s / Kc Ts ; LONG | As 5d | ALL-IN ; YEH | 2d 5s / Kc Ts ; LONG | Qc 7d / As 5d | ALL-IN ; YEH | 2d 5s / Kc Ts || POT: 1,200,000
+[0:14:04] -
+[0:14:08] LONG | Qc 7d 9c / Ac 5d ?? | ALL-IN ; YEH | 2d 5s 6c / Kc Ts ?? | | 8M || POT: 1,200,000
+[0:14:10] LONG | Qc 7d 9c ?? / Ac 5d ?? ?? | ALL-IN ; LONG | Qc 7d 9c ?? / As 5d ?? ?? | ALL-IN ; YEH | 2d 5s 6c ?? / Kc Ts ?? ?? | | 8M || POT: 1,200,000
+[0:14:12] LONG | Ac 5d | ALL-IN ; LONG | Qc 7d 9c ?? / As 5d ?? | ALL-IN ; 8M | 2d 5s 6c / Kc Ts ?? | YEH || POT: 1,200,000
+[0:14:14] LONG | Qc 7d 9c / As 5d ?? | ALL-IN | - ; YEH | 2d 5s 6c / Kc Ts ?? | YEH | 8M || POT: 1,200,000
+[0:14:16] -
+[0:14:20] LONG | Qc 7d 9c 6d / As 5d ?? | ALL-IN | - ; YEH | 2d 5s 6c Kh / Kc Ts ?? | | 8M || POT: 1,200,000
+[0:14:22] LONG | Qc 7d 9c 6d / As 5d | ALL-IN | - ; YEH | 2d 5s 6c Kh / Kc Ts | 8M ; LONG | Qc 7d 9c 6d / As 5d | ALL-IN | - ; YEH | 2d 5s 6c Kh / Kc Ts | ALL-IN? | 8M ; YEH | 2d 5s 6c Kh / Kc Ts |  | 8M || POT: 1,200,000
+[0:14:24] LONG | Qc 7d 9c 6d / Ad 5d ?? ?? | ALL-IN | - ; YEH | 2d 5s 6c Kh / Kc Ts ?? ?? | YEH | 8M || POT: 1,200,000
+[0:14:26] LONG | Qc 7d 9c 6d / As 5d ?? | ALL-IN ; YEH | 2d 5s 6c Kh / Kc Ts ?? | | 8M || POT: 1,200,000
+[0:14:28] LONG | Qc 7d 9c 6d / As 5d ?? | ALL-IN ; YEH | 2d 5s 6c Kh / Kc Ts ?? || POT: 1,200,000
+[0:14:30] LONG | Qc 7d 9c 6d / As 5d ?? | ALL-IN ; YEH | 2d 5s 6c Kh / Kc Ts ?? || 8M || POT: 1,200,000
+[0:14:32] LONG | Qc 7d 9c 6d / As 5d ?? ?? | ALL-IN ; YEH | 2d 5s 6c Kh / Kc Ts ?? ?? ; LONG | TOP ROW: Qc 7d 9c 6d / BOTTOM ROW: As 5d ?? ?? | ALL-IN ; YEH | TOP ROW: 2d 5s 6c Kh / BOTTOM ROW: Kc Ts ?? ?? || POT: 1,200,000
+[0:14:34] LONG | Qc 7d 9c 6d / As 5d | ALL-IN | - ; YEH | 2d 5s 6c Kh / Kc Ts | | 8M || POT: 1,200,000
+[0:14:36] -
+[0:14:40] Player 1: LONG | Qc 7d 9c 6d / As 5d Kd | ALL-IN ; Player 2: YEH | 2d 5s 6c Kh / Kc Ts 8d || 8M ; LONG | Qc 7d 9c 6d / As 5d Kd | ALL-IN ; YEH | 2d 5s 6c Kh / Kc Ts 8d || 8M || POT: 1,200,000
+[0:14:42] TOP ROW: Qc 7d 9c 6d / BOTTOM ROW: As 5d Kd | ALL-IN ; 8M | TOP ROW: 2d 5s 6c Kh / BOTTOM ROW: Kc Ts 8d | YEH || POT: 1,200,000
+[0:14:44] LONG | Qc 7d 9c 6d / As 5d Kd | ALL-IN | - ; YEH | 2d 5s 6c Kh / Kc Ts 8d || 8M || POT: 1,200,000
+[0:14:46] LONG | Qc 7d 9c 6d / As 5d Kd | ALL-IN ; YEH | 2d 5s 6c Kh / Kc Ts 8d | +625K | 9.2M || POT: 1,200,000
+[0:14:48] LONG | TOP ROW: Qc 7d 9c 6d / BOTTOM ROW: As 5d Kd | ALL-IN ; YEH | TOP ROW: 2d 5s 6c Kh / BOTTOM ROW: Kc Ts 8d | | 9.2M || POT: 1,200,000
+[0:14:50] LONG | Qc 7d 9c 6d / As 5d Kd | ALL-IN | - ; YEH | 2d 5s 6c Kh / Kc Ts 8d | ✓ | 9.2M || POT: 1,200,000
+[0:14:52] -
+[0:16:30] TABLE: HEADER: LIMITS 200K/400K | ANTE 50K ; YEH 9,175,000 ; CHAIT 3,375,000 ||  WSOP EVENT #44 - $10K H.O.R.S.E.
+[0:16:30] YEH | | BRINGS IN 50,000 || POT: 150,000
+[0:16:32] CHAIT | TOP ROW: Th Kh Ts... ; CHAIT | TOP ROW: Th ?? ?? / BOTTOM ROW: Kh Ts ; YEH | TOP ROW: 8s ?? ?? / BOTTOM ROW: As 2d | BRINGS IN 50,000 || POT: 150,000
+[0:16:34] CHAIT | Kh Ts | COMPLETES 200K | 3.1M ; YEH | As 2d | BRINGS IN 50,000 | 9.1M || POT: 350,000
+[0:16:36] CHAIT | Th Kh / Ts ?? ?? ?? | COMPLETES 200K | 3.1M ; YEH | 8s As / 2d ?? ?? ?? | BRINGS IN 50,000 | 9.1M || POT: 350,000
+[0:16:38] CHAIT | Th Kh / Ts ?? | COMPLETES 200K | 3.1M ; YEH | 8s ?? / As 2d | BRINGS IN 50,000 | 9.1M || POT: 350,000
+[0:16:40] CHAIT | Kh Th / Kh Ts | COMPLETES 200K | 3.1M ; YEH | 8s ?? / As 2d | BRINGS IN 50,000 | 9.1M || POT: 350,000
+[0:16:42] CHAIT | Th / Kh Ts | COMPLETES 200K | 3.1M ; YEH | 8s / As 2d | BRINGS IN 50,000 | 9.1M || POT: 350,000
+[0:16:44] CHAIT | TOP ROW: Th ?? ?? ?? / BOTTOM ROW: Kh Ts ?? ?? ?? | COMPLETES 200K | 3.1M ; YEH | TOP ROW: 8s ?? ?? ?? / BOTTOM ROW: As 2d ?? ?? ?? | BRINGS IN 50,000 | 9.1M || POT: 350,000
+[0:16:46] CHAIT | TOP ROW: Th / BOTTOM ROW: Kh Ts | COMPLETES 200K | 3.1M ; YEH | TOP ROW: 8s / BOTTOM ROW: As 2d | BRINGS IN 50,000 | 9.1M || POT: 350,000
+[0:16:48] CHAIT | Th Kh / Ts ?? ?? ?? ?? | COMPLETES 200K | 3.1M ; YEH | 8s Ad / 2d ?? ?? ?? ?? | BRINGS IN 50,000 | 9.1M || POT: 350,000
+[0:16:50] CHAIT | Th Kh Ts | COMPLETES 200K | 3.1M ; YEH | 8s Ah 2d | BRINGS IN 50,000 | 9.1M || POT: 350,000
+[0:16:52] CHAIT | TOP ROW: Th ?? ?? ?? ; BOTTOM ROW: Kh Ts ?? ?? | COMPLETES 200K | 3.1M ; YEH | TOP ROW: 8s ?? ?? ?? ; BOTTOM ROW: As 2d ?? ?? | BRINGS IN 50,000 | 9.1M || POT: 350,000
+[0:16:54] CHAIT | Th Kh / Ts ?? ?? | COMPLETES 200K | 3.1M ; YEH | 8s ?? ?? / As 2d | BRINGS IN 50,000 | 9.1M || POT: 350,000
+[0:16:56] -
+[0:17:02] CHAIT | Kh Th / Kh Ts || 3.1M ; YEH | 8s 8d / As 2d || 8.9M ; CHAIT | Th 4d / Kh Ts || 3.1M ; YEH | 8s 8d / As 2d || 8.9M || POT: 500,000
+[0:17:04] CHAIT | Th 4d / Kh Ts || 3.1M ; YEH | 8s 8d / As 2d || 8.9M || POT: 500,000
+[0:17:08] -
+[0:17:12] CHAIT | Th 4d Js ?? / Kh Ts ?? || 2.9M ; YEH | 8s 8d 2c ?? / As 2d ?? || 8.7M || POT: 900,000
+[0:17:14] CHAIT | Kh Ts / Th 4d Js ?? || 2.9M ; YEH | As 2d / 8s 8d 2c ?? || 8.7M || POT: 900,000
+[0:17:16] CHAIT | Th 4d Js / Kh Ts ?? || 2.9M ; YEH | 8s 8d 2c / As 2d ?? || 8.7M || POT: 900,000
+[0:17:18] CHAIT | Th 4d Js / Kh Ts ?? | | 2.9M ; YEH | 8s 8d 2c / As 2d ?? | BET 400K || POT: 1,300,000
+[0:17:20] -
+[0:17:24] CHAIT | TOP ROW: Th 4d Js Jd / BOTTOM ROW: Kh Ts | | 2.5M ; YEH | TOP ROW: 8s 8d 2c 6c / BOTTOM ROW: As 2d | | 8.3M || POT: 1,700,000
+[0:17:26] CHAIT | TOP ROW: Th 4d Js Jd / BOTTOM ROW: Kh Ts ?? || 2.5M ; YEH | TOP ROW: 8s 8d 2c 6c / BOTTOM ROW: As 2d ?? || 8.3M || POT: 1,700,000
+[0:17:28] CHAIT | Kh Td / Kh Ts || 2.5M ; YEH | Ah 2d / 8s 8d 2c 6c || 8.3M ; CHAIT | Th 4d Js Jd / Kh Ts || 2.5M ; YEH | 8s 8d 2c 6c / As 2d || 8.3M || POT: 1,700,000
+[0:17:30] CHAIT | Th 4d Js Jd / Kh Ts ?? ?? | BET 400K | 2.1M ; YEH | 8s 8d 2c 6c / As 2d ?? ?? | | 8.3M || POT: 2,100,000
+[0:17:34] CHAIT | TOP ROW: Th 4d Js Jd / BOTTOM ROW: Kh Ts ?? | BET 400K | 2.1M ; YEH | TOP ROW: 8s 8d 2c 6c / BOTTOM ROW: As 2d ?? | CALL 400K | 7.9M || POT: 2,500,000
+[0:17:36] -
+[0:17:38] CHAIT | Kh Ts Th 4d Js Jd || 2.1M ; YEH | As 2d 8s 8d 3d 6c || 7.9M || POT: 2,500,000
+[0:17:40] CHAIT | TOP ROW: Th 4d Js Jd / BOTTOM ROW: Kh Ts Kc || 2.1M ; YEH | TOP ROW: 8s 8d 2c 6c / BOTTOM ROW: As 2d 3d || 7.9M || POT: 2,500,000
+[0:17:50] CHAIT | Th 4d Js Jd / Kh Ts Kc | BET 400K | 1.7M ; YEH | 8s 8d 2c 6c / As 2d 3d | | 7.9M || POT: 2,900,000
+[0:17:52] CHAIT | Kh Td 4d Jd / Kh Ts Kc | BET 400K | 1.7M ; YEH | 8s 8d 2c 6c / As 2d 3d | | 7.9M || POT: 2,900,000
+[0:17:54] CHAIT | TOP ROW: Th 4d Js Jd / BOTTOM ROW: Kh Ts Kc | BET 400K | 1.7M ; YEH | TOP ROW: 8s 8d 2c 6c / BOTTOM ROW: As 2d 3d | | 7.9M || POT: 2,900,000
+[0:17:56] CHAIT | Th 4d Js Jd / Kh Ts Kc | BET 400K | 1.7M ; YEH | 8s 8d 2c 6c / As 2d 3d | | 7.9M || POT: 2,900,000
+[0:17:58] CHAIT | TOP ROW: Th 4d Js Jd / BOTTOM ROW: Kh Ts Kc | BET 400K | 1.7M ; YEH | 8s 8d 2c 6c / As 2d 3d | | 7.9M || POT: 2,900,000
+[0:18:00] CHAIT | TOP ROW: Th 4d Js Jd / BOTTOM ROW: Kh Ts Kc | BET 400K | 1.7M ; YEH | TOP ROW: 8s 8d 2c 6c / BOTTOM ROW: As 2d 3d | | 7.9M || POT: 2,900,000
+[0:18:08] CHAIT | TOP ROW: Th 4d Js Jd / BOTTOM ROW: Kh Ts Kc | BET 400K | 1.7M ; YEH | TOP ROW: 8s 8d 2c 6c / BOTTOM ROW: As 2d 3d || 7.9M || POT: 2,900,000
+[0:18:10] CHAIT | Th 4d Js Jd / Kh Ts Kc | BET 400K | 1.7M ; YEH | 8s 8d 2c 6c / As 2d 3d | CALL 400K | 7.5M || POT: 3,300,000
+[0:18:12] CHAIT | TOP ROW: Th 4d Js Jd / BOTTOM ROW: Kh Ts Kc | | 1.7M ; YEH | TOP ROW: 8s 8d 2c 6c / BOTTOM ROW: As 2d 3d | | 7.5M || POT: 3,300,000
+[0:18:14] CHAIT | Th 4d Jd Jc / Kh Ts Kc | ✓ | 5M ; YEH | 8s 8d 2c 6c / As 2d 3d | | 7.5M || POT: 3,300,000
+[0:18:16] CHAIT | Th 4d Jd Jd / Kh Ts Kc | ✓ | 5M ; YEH | 8s 8d 2c 6c / As 2d 3d | | 7.5M || POT: 3,300,000
+[0:18:18] CHAIT | TOP ROW: Th 4d Js Jd / BOTTOM ROW: Kh Ts Kc | +1.65M | 5M ; YEH | TOP ROW: 8s 8d 2c 6c / BOTTOM ROW: As 2d 3d | | 7.5M || POT: 3,300,000
+[0:18:20] CHAIT | TOP ROW: Th 4d Js Jd / BOTTOM ROW: Kh Ts Kc | | 5M ; YEH | TOP ROW: 8s 8d 2c 6c / BOTTOM ROW: As 2d 3d | | 7.5M || POT: 3,300,000
+[0:18:22] -
+[0:18:24] TABLE: HEADER: LIMITS 200K/400K | ANTE 50K ; YEH 7,525,000 ; CHAIT 5,025,000 || 
+[0:18:40] YEH | As Ah Ac 4h | | 8M || POT: 300,000
+[0:18:42] TABLE: HEADER: BLINDS 100K / 200K ; YEH 8,075,000 D ; CHAIT 4,475,000 BB ||  WSOP EVENT #44 - $10K H.O.R.S.E.  OMAHA HI/LO 8 OR BETTER
+[0:18:44] YEH | As Ad Ac 4h | | 8M || POT: 300,000
+[0:18:46] Player 2: NAME "YEH" | CARDS "As Ah Ac 4h" | ACTION "YEH" | STACK "8M" ; CARDS | ACTION | STACK ; - Bottom box: YEH | As Ah Ac 4h | YEH | 8M || POT: 300,000
+[0:18:48] CHAIT | Kh Qh Qc Jd ; YEH | As Ah Ac 4h | RAISE TO 400K | 7.7M || POT: 600,000
+[0:18:50] -
+[0:18:52] CHAIT | Kh Qh Qc Jd || 4.1M ; YEH | As Ah Ac 4h || 7.7M || POT: 800,000
+[0:18:54] CHAIT | Kh Qh Jd Qc || 4.1M ; YEH | Ah Ad Ac 4h || 7.7M || BOARD: 8h Ts Kd ; POT: 800,000
+[0:18:56] CHAIT | Kh Qh Qc Jd || 4.1M ; YEH | As Ah Ac 4h || 7.7M || BOARD: 8h Tc Kd ; POT: 800,000
+[0:18:58] CHAIT | Kh Qh Qc Jd || 4.1M ; YEH | As Ah Ac 4h || 7.7M || BOARD: 8h Ts Kd ; POT: 800,000
+[0:19:02] Chait | Kh Qh Qc Jd | CHECK | 4.1M ; As Ah Ac 4h | YEH | 7.7M || BOARD: 8h Ts Kd ; POT: 800,000
+[0:19:04] CHAIT | Kh Qh Qc Jd | CHECK | 4.1M ; YEH | As Ah Ac 4h | BET 200K | 7.5M || BOARD: 8h Ts Kd ; POT: 1,000,000
+[0:19:06] CHAIT | Kh Qh Qc Jd | RAISE TO 400K | 3.7M ; YEH | As Ah Ac 4h | BET 200K | 7.5M || BOARD: 8h Ts Kd ; POT: 1,400,000
+[0:19:10] CHAIT | Kh Qh Qc Jd | RAISE TO 400K | 3.7M ; YEH | As Ah Ac 4h | CALL 200K | 7.3M || BOARD: 8h Ts Kd Js ; POT: 1,600,000
+[0:19:12] CHAIT | Kh Qh Qc Jd || 3.7M ; YEH | As Ah Ac 4h || 7.3M || BOARD: 8h Ts Kd Js ; POT: 1,600,000
+[0:19:24] CHAIT | Kh Qh Qc Jd | BET 400K | 3.3M ; YEH | As Ah Ac 4h | | 7.3M || BOARD: 8h Ts Kd Js ; POT: 2,000,000
+[0:19:32] CHAIT | Kh Qh Qc Jd | BET 400K | 3.3M ; YEH | As Ah Ac 4h | RAISE TO 800K | 6.5M || BOARD: 8h Ts Kd Js ; POT: 2,800,000
+[0:19:40] -
+[0:19:42] CHAIT | Kh Qh Qc Jd || 2.9M ; YEH | As Ah Ac 4h || 6.5M || BOARD: 8h Ts Kd Js 7c ; POT: 3,200,000
+[0:19:46] CHAIT | Kh Qh Qc Jd || 2.9M ; YEH | As Ad Ac 4h || 6.5M || BOARD: 8h Ts Kd Js 7c ; POT: 3,200,000
+[0:19:48] CHAIT | Kh Qh Qc Jd | CHECK | 2.9M ; YEH | As Ah Ac 4h | YEH | 6.5M || BOARD: 8h Ts Kd Js 7c ; POT: 3,200,000
+[0:19:50] CHAIT | Kh Qh Qc Jd | CHECK | 2.9M ; YEH | As Ah Ac 4h | BET 400K | 6.1M || BOARD: 8h Ts Kd Js 7c ; POT: 3,600,000
+[0:20:26] CHAIT | Kh Qh Jd Qc | CHECK | 2.9M ; YEH | Ah As Ac 4h | BET 400K | 6.1M || BOARD: 8h Ts Kd Js 7c ; POT: 3,600,000
+[0:20:28] CHAIT | Kh Qh Jd Qc | CHECK | 2.9M ; YEH | Ac Ah As 4h | BET 400K | 6.1M || BOARD: 8h Ts Kd Js 7c ; POT: 3,600,000
+[0:20:30] CHAIT | Kh Qh Jd Qc | CHECK | 2.9M ; YEH | Ac As 4h Ad | BET 400K | 6.1M || BOARD: 8h Ts Kd Js 7c ; POT: 3,600,000
+[0:20:32] CHAIT | Kh Qh Qc Jd | CHECK | 2.9M ; YEH | As Ah Ac 4h | BET 400K | 6.1M || BOARD: 8h Ts Kd Js 7c ; POT: 3,600,000
+[0:20:40] CHAIT | Kh Qh Qc Jd | CALL 400K | 2.5M ; YEH | As Ah Ac 4h | BET 400K | 6.1M || BOARD: 8h Ts Kd Js 7c ; POT: 4,000,000
+[0:20:42] CHAIT | Kh Qh Qc Jd || 2.5M ; YEH | As Ah Ac 4h || 6.1M || BOARD: 8h Ts Kd Js 7c ; POT: 4,000,000
+[0:20:44] CHAIT | Kh Qh Qc Jd | +2M | 6.5M ; YEH | As Ah Ac 4h | | 6.1M || BOARD: 8h Ts Kd Js 7c ; POT: 4,000,000
+[0:20:48] -
+[0:22:00] TABLE: HEADER: LIMITS 250K / 500K | ANTE 50K ; YEH 5,375,000 ; CHAIT 7,175,000 ||  WSOP EVENT #44 - $10K H.O.R.S.E. / STUD HI/LO 8 OR BETTER
+[0:22:00] CHAIT | 5c 5d 2h ; YEH | Ad Jd 2d | BRINGS IN 75,000 || POT: 175,000
+[0:22:02] CHAIT | 5c 5d 2h / ?? ?? ?? | | 7.1M ; YEH | 2d Ad Jd / ?? ?? ?? | BRINGS IN 75,000 | 5.3M || POT: 175,000
+[0:22:04] CHAIT | 5c 2h 5d | COMPLETES 250K | 6.9M ; YEH | Ad Jd | BRINGS IN 75,000 | 5.3M || POT: 425,000
+[0:22:06] CHAIT | 5c ?? ?? / 5d 2h ?? | COMPLETES 250K | 6.9M ; YEH | ?? ?? ?? / Ad Jd ?? | BRINGS IN 75,000 | 5.3M || POT: 425,000
+[0:22:08] CHAIT | 5c 5d 2h / ?? ?? ?? | COMPLETES 250K | 6.9M ; YEH | 2d Ad Jd / ?? ?? ?? | BRINGS IN 75,000 | 5.3M || POT: 425,000
+[0:22:10] -
+[0:22:14] CHAIT | 5c 4c / 5d 2h || 6.9M ; YEH | 2d Ks / Ad Jd || 5.1M || POT: 600,000
+[0:22:20] CHAIT | 5c 4c / 5d 2h | BET 250K | 6.6M ; YEH | 2d Ks / Ad Jd | CHECK | 5.1M || POT: 850,000
+[0:22:26] -
+[0:22:28] CHAIT | 5c 4c Kd / 5d 2h || 6.6M ; YEH | 2d Ks Kh / Ad Jd || 4.8M || POT: 1,100,000
+[0:22:36] CHAIT | 5c 4c Kd / 5d 2h | | 6.6M ; YEH | 2d Ks Kh / Ad Jd | BET 500K | 4.3M || POT: 1,600,000
+[0:22:38] -
+[0:22:40] CHAIT | 5c 4c Kd / 5d 2h ?? | | 6.1M ; YEH | 2d Ks Kh Ts / Ad Jd ?? | | 4.3M || POT: 2,100,000
+[0:22:42] CHAIT | 5c 4c Kd Qc / 5d 2h ?? | | 6.1M ; YEH | 2d Ks Kh Ts / Ad Jd ?? | | 4.3M || POT: 2,100,000
+[0:22:44] CHAIT | 5c 4c Kd Qc / 5d 2h ?? || 6.1M ; YEH | 2d Ks Kh Ts / Ad Jd ?? || 4.3M || POT: 2,100,000
+[0:22:48] CHAIT | 5c 4c Kd Qc / 5d 2h ?? || 6.1M ; YEH | 2d Ks Kh Ts / Ad Jd ?? || 4.3M ; CHAIT | 5c 4c Kd Qc / 5d 2h ?? || 6.1M ; YEH | 2d Ks Kh Ts / Ad Jd ?? || 4.3M || POT: 2,100,000
+[0:22:50] -
+[0:22:54] CHAIT | 5c 4c Kd Qc / 5d 2h 9d | | 6.1M ; YEH | 2d Ks Kh Ts / Ad Jd 9h | | 4.3M || POT: 2,100,000
+[0:22:58] CHAIT | 5c 4c Kd Qc / 5d 2h 9d || 6.1M ; YEH | 2d Ks Kh Ts / Ad Jd 9h || 4.3M || POT: 2,100,000
+[0:23:08] CHAIT | 5c 4c Kd Qc / 5d 2h 9d | | 6.1M ; YEH | 2d Ks Kh Ts / Ad Jd 9h | CHECK | 4.3M || POT: 2,100,000
+[0:23:18] CHAIT | 5c 4c Kd Qc / 5d 2h 9d | CHECK | 6.1M ; YEH | 2d Ks Kh Ts / Ad Jd 9h | CHECK | 4.3M || POT: 2,100,000
+[0:23:20] CHAIT | 5c 4c Kd Qc / 5d 2h 9d ?? | | 6.1M ; YEH | 2d Ks Kh Ts / Ad Jd 9h ✓ | +1.05M | 6.4M || POT: 2,100,000
+[0:23:22] CHAIT | 5c 4c Kd Qc / 5d 2h 9d ?? | | 6.1M ; YEH | 2d Ks Kh Ts / Ad Jd 9h ?? | | 6.4M || POT: 2,100,000
+[0:23:24] CHAIT | 5c 4c Kd Qc / 5d 2h 9d | | 6.1M ; YEH | 2d Ks Kh Ts / Ad Jd 9h | | 6.4M || POT: 2,100,000
+[0:23:26] -
+[0:23:50] YEH | 5c 9c / 6h ?? | | 6.8M ; CHAIT | Ts Ac / 2h ?? | BRINGS IN 75,000 | 5.6M || POT: 175,000
+[0:23:52] YEH | 5c 9c 6h ?? ?? ?? ?? | | 6.8M ; CHAIT | Ts Ac 2h ?? ?? ?? | BRINGS IN 75,000 | 5.6M || POT: 175,000
+[0:23:54] TABLE: HEADER: LIMITS 250K / 500K | ANTE 50K ; YEH 6,850,000 ; CHAIT 5,700,000 ||  WSOP EVENT #44 - $10K H.O.R.S.E.  RAZZ
+[0:23:54] YEH | 9c 6h | COMPLE | 6 ; CHAIT | Ts Ac 2h | BRINGS IN 75,000 | 5.6M || POT: 425
+[0:23:56] YEH | TOP ROW: 5c ?? ?? ?? / BOTTOM ROW: 9c 6h ?? ?? | COMPLETES 250K | 6.6M ; CHAIT | TOP ROW: Ts ?? ?? ?? / BOTTOM ROW: Ac 2h ?? ?? | BRINGS IN 75,000 | 5.6M || POT: 425,000
+[0:23:58] YEH | TOP ROW: 5c ?? ?? ?? / BOTTOM ROW: 9c 6h ?? ?? | COMPLETES 250K | 6.6M ; CHAIT | TOP ROW: Ts ?? ?? ?? / BOTTOM ROW: Ac 2h ?? ?? | CALL 175K || POT: 600,000
+[0:24:00] -
+[0:24:04] YEH | TOP ROW: 5c Jc / BOTTOM ROW: 9c 6h | | 6.6M ; CHAIT | TOP ROW: Ts 3s / BOTTOM ROW: Ac 2h | | 5.4M || POT: 600,000
+[0:24:06] YEH | 5c Jc / 9c 6h | — | 6.6M ; CHAIT | Ts 3s / Ac 2h | — | 5.4M || POT: 600,000
+[0:24:08] YEH | 9c 6h / 5c Jc || 6.6M ; CHAIT | Ac 2h / Ts 3s | BET 250K || POT: 850,000
+[0:24:10] YEH | 5c Jc / 9c 6h || 6.6M ; CHAIT | Ts 3s / Ac 2h | BET 250K | 5.2M || POT: 850,000
+[0:24:12] YEH | 5c Jc / 9c 6h || 6.6 ; CHAIT | Ts 3s / Ac 2h | BET 250K | 5.2M || POT:
+[0:24:14] YEH | 5c Jc / 9c 6h || 6.3M ; CHAIT | Ts 3s / Ac 2h || 5.2M || POT: 1,100,000
+[0:24:16] -
+[0:24:18] YEH | 5c Jc 3c / 9c 6h | | 6.3M ; CHAIT | Ts 3s 8c / Ac 2h | | 5.2M || POT: 1,100,000
+[0:24:20] YEH | 5c Jc 3c / 9c 6h || 6.3M ; CHAIT | Ts 3s 8c / Ac 2h || 5.2M || POT: 1,100,000
+[0:24:24] YEH | TOP ROW: 5c Jc 3c / BOTTOM ROW: 9c 6h | | 6.3M ; CHAIT | TOP ROW: Ts 3s 8c / BOTTOM ROW: Ac 2h | | 5.2M || POT: 1,100,000
+[0:24:26] YEH | 5c Jc 3c / 9c 6h || 6.3M ; CHAIT | Ts 3s 8c / Ac 2h || 5 || POT: 1
+[0:24:28] YEH | 5c Jc 3c / 9c 6h ?? | ?? | 6.3M ; CHAIT | Ts 3s 8c / Ac 2h ?? | BET 500K | 4.7M || POT: 1,600,000
+[0:24:30] YEH | 5c Jc 3c / 9c 6h | | 6.3M ; CHAIT | Ts 3s 8c / Ac 2h | BET 500K | 4.7M || POT: 1,600,000
+[0:24:32] YEH | 5c Jc 3c / 9c 6h ?? ?? | C | 6 ; CHAIT | Ts 3s 8c / Ac 2h ?? ?? | BET 500K | 4.7M || POT: 2
+[0:24:34] -
+[0:24:38] YEH | 5c Jc 3c 3d / 9c 6h ?? || 5.8M ; CHAIT | Ts 3s 8c Ad / Ac 2h ?? || 4.7M || POT: 2,100,000
+[0:24:42] YEH | 5c Jc 3c 3d / 9c 6h ?? || 5.8M ; CHAIT | Ts 3s 8c Ad / Ac 2h ?? || 4.7M || POT: 2
+[0:24:44] YEH | 5c Jc 3c 3d / 9c 6h ?? | | 5.8M ; CHAIT | Ts 3s 8c Ad / Ac 2h ?? | BET 500K | 4.2M || POT: 2,600,000
+[0:24:46] YEH | 5c Jc 3c 3d 9c 6h ?? ?? | YEH | 5.8M ; CHAIT | Ts 3s 8c Ad Ac 2h ?? ?? | BET 500K | 4.2M || POT: 2,600,000
+[0:24:48] YEH | 5c Jc 3c 3d / 9c 6h ?? | YEH | 5.8M ; CHAIT | Ts 3s 8c Ad / Ac 2h ?? | BET 500K | 4.2M || POT: 2,600,000
+[0:24:50] YEH | 5c Jc 3c 3d / 9c 6h ?? | | 5.8M ; CHAIT | Ts 3s 8c Ad / Ac 2h ?? | BET 500K | 4.2M || POT: 2,600,000
+[0:24:52] Transcribed line: | TOP ROW: 5c Jc 3c 3d / BOTTOM ROW: 9c 6h ?? | YEH | 5.8M ; Transcribed line: CHAIT | TOP ROW: Ts 3s 8c Ad / BOTTOM ROW: Ac 2h ?? | BET 500K | 4.2M ; TOP ROW: 5c Jc 3c 3d / BOTTOM ROW: 9c 6h ?? | YEH | 5.8M ; CHAIT | TOP ROW: Ts 3s 8c Ad / BOTTOM ROW: Ac 2h ?? | BET 500K | 4.2M || POT: 2,600,000
+[0:24:54] YEH | 5c Jc 3c 3d / 9c 6h ?? | YEH | 5.8M ; CHAIT | Ts 3s 8c Ad / Ac 2h ?? | BET 500K | 4.2M || POT: 2,600,000
+[0:25:04] YEH | 5c Jc 3c 3d / 9c 6h ?? | | 5.8M ; CHAIT | Ts 3s 8c Ad / Ac 2h ?? | BET 500K | 4.2M || POT: 2,600,000
+[0:25:12] YEH | 5c Jc 3c 3d / 9c 6h ?? ?? | | 5.8M ; CHAIT | Ts 3s 8c Ad / Ac 2h ?? ?? | BET 500K | 4.2M || POT: 2,600,000
+[0:25:14] YEH | 5c Jc 3c 3d / 9c 6h ?? | YEH | 5.8M ; CHAIT | Ts 3s 8c Ad / Ac 2h ?? | BET 500K | 4.2M || POT: 2,600,000
+[0:25:16] NAME | CARDS | ACTION | STACK ; ---|---|---|--- ; 9c 6h ?? / 5c Jc 3c 3d | YEH | 5.8M ; Ac 2h ?? / Ts 3s 8c Ad | BET 500K | 4.2M || POT: 2,600,000
+[0:25:18] Player 1 | 9c Jc 3c 3d / 5c 6h ?? | YEH | 5.8M ; Player 2 | Ac 2h ?? / Ts 3s 8c Ad | BET 500K | 4.2M ; YEH | 5c Jc 3c 3d / 9c 6h ?? | YEH | 5.8M ; CHAIT | Ts 3s 8c Ad / Ac 2h ?? | BET 500K | 4.2M || POT: 2,600,000
+[0:25:20] YEH | 5c Jc 3c 3d / 9c 6h ?? | | 5.8M ; CHAIT | Ts 3s 8c Ad / Ac 2h ?? | BET 500K | 4.2M || POT: 2,600,000
+[0:25:26] YEH | TOP ROW: 5c Jc 3c 3d / BOTTOM ROW: 9c 6h ?? | | 5.8M ; CHAIT | TOP ROW: Ts 3s 8c Ad / BOTTOM ROW: Ac 2h ?? | BET 500K | 4.2M || POT: 2,600,000
+[0:25:28] YEH | 5c Jc 3c 3d / 9c 6h ?? | FOLD | 5.8M ; CHAIT | Ts 3s 8c Ad / Ac 2h ?? | +1.05M | 6.8M || POT: 2,600,000
+[0:25:30] YEH | 5c Jc 3c 3d / 9c 6h ?? | | 5.8M ; CHAIT | Ts 3s 8c Ad / Ac 2h ?? | | 6.8M || POT: 2,600,000
+[0:25:32] -
+[0:28:04] CHAIT | Ah Ad Jc 7h || POT: 375,000
+[0:28:06] TABLE: HEADER: BLINDS 125K / 250K ; YEH 5,825,000 BB ; CHAIT 6,725,000 D ||  WSOP EVENT #44 - $10K H.O.R.S.E. / OMAHA HI/LO 8 OR BETTER
+[0:28:06] CHAIT | Ah Ac Jc 7h | | 6.6M || POT: 375,000
+[0:28:18] CHAIT | Ah Ac Jc 7h |  | 6.6M || POT: 375,000
+[0:28:20] YEH | As 8c 6d 3s ; CHAIT | Ah Ac Jc 7h | CALL 125K | 6.5M || POT: 500,000
+[0:28:22] YEH | As 8c 6d 3s | RAISE TO 500K | 5.3M ; CHAIT | Ah Ac Jc 7h | CALL 125K | 6.5M || POT: 750,000
+[0:28:26] -
+[0:28:30] YEH | As 8c 6d 3s | | 5.3M ; CHAIT | Ah Ac Jc 7h | | 6.2M || POT: 1,000,000
+[0:28:32] YEH | As 8c 6d 3s | | 5.3M ; CHAIT | Ah Ac Jc 7h | | 6.2M || BOARD: 2s Jd 5c ; POT: 1,000,000
+[0:28:34] YEH | As 8c 6d 3s || 5.3M ; CHAIT | Ah Ac Jc 7h || 6.2M || BOARD: 2s Jd 5c ; POT: 1,000,000
+[0:28:38] YEH | As 8c 6d 3s | BET 250K | 5.1M ; CHAIT | Ah Ac Jc 7h | | 6.2M || BOARD: 2s Jd 5c ; POT: 1,250,000
+[0:28:40] -
+[0:28:42] YEH | As 8c 6d 3s || 5.1M ; CHAIT | Ah Ac Jc 7h || 6M || BOARD: 2s Jd 5c 9h ; POT: 1,500,000
+[0:28:46] YEH | As 8c 6d 3s | | 5.1M ; CHAIT | Ah Ac Jc 7h | | 6M || BOARD: 2s Jd 5c 9h ; POT: 1,500,000
+[0:28:48] YEH | As 8c 6d 3s | BET 500K | 4.6 ; CHAIT | Ah Ac Jc 7h | | 6M || BOARD: 2s Jd 5c 9h ; POT: 2,000,000
+[0:28:50] YEH | As 8c 6d 3s | BET 500K | 4.6M ; CHAIT | Ah Ac Jc 7h | | 6M || BOARD: 2s Jd 5c 9h ; POT: 2,000,000
+[0:28:58] YEH | As 8c 6d 3s | BET 500K | 4.6M ; CHAIT | Ah Ac Jc 7h | RAISE TO 1M | 5M || BOARD: 2s Jd 5c 9h ; POT: 3,000,000
+[0:29:10] -
+[0:29:14] YEH | As 8c 6d 3s || 4.1M ; CHAIT | Ah Ac Jc 7h || 5M || BOARD: 2s Jd 5c 9h 7s ; POT: 3,500,000
+[0:29:22] YEH | As 8c 6d 3s | BET 500K | 3.6M ; CHAIT | Ah Ac Jc 7h | | 5M || BOARD: 2s Jd 5c 9h 7s ; POT: 4,000,000
+[0:29:28] YEH | As 8c 6d 3s | BET 500K | 3.6M ; CHAIT | Ah Ac Jc 7h | CALL 500K | 4.5M || BOARD: 2s Jd 5c 9h 7s ; POT: 4,500,000
+[0:29:30] YEH | 8c 6d 3s As ... | SCOOPS +2.25M | 8 ; CHAIT | Ah Ac Jc 7h | | 4.5M || BOARD: 2s Jd 5c 9h 7s ; POT: 4,500,000
+[0:29:32] YEH | As 8c 6d 3s | SCOOPS +2.25M | 8.1M ; CHAIT | Ah Ac Jc 7h | | 4.5M || BOARD: 2s Jd 5c 9h 7s ; POT: 4,500,000
+[0:29:40] YEH | As 8c 6d 3s | SCOOPS +2.25M | 8.1M ; CHAIT | Ad Ac Jc 7d | | 4.5M || BOARD: 2s Jd 5c 9h 7s ; POT: 4,500,000
+[0:29:42] YEH | As 8c 6d 3s | | 8.1M ; CHAIT | Ah Ac Jc 7h | | 4.5M || BOARD: 2s Jd 5c 9h 7s ; POT: 4,500,000
+[0:29:44] -
+[0:30:06] TABLE: HEADER: LIMITS 250K / 500K | ANTE 50K ; YEH 7,825,000 ; CHAIT 4,725,000 || 
+[0:30:12] YEH | Qs / 8s 3d ; CHAIT | 5s / 4h 4c | BRINGS IN 75,000 || POT: 175,000
+[0:30:14] YEH | Qs ?? ?? / 8s 3d ?? | | 7.8M ; CHAIT | 5s ?? ?? / 4h 4c ?? | BRINGS IN 75,000 | 4.6M || POT: 175,000
+[0:30:16] YEH | Qs 8s / 3d | | 7.8M ; CHAIT | 5s / 4h 4c | BRINGS IN 75,000 | 4.6M || POT: 175,000
+[0:30:18] YEH | Qs ?? ?? ?? / 8s 3d ?? | COMPLETES 250K | 7.5M ; CHAIT | 5s ?? ?? ?? / 4h 4c ?? | BRINGS IN 75,000 | 4.6M || POT: 425,000
+[0:30:20] YEH | Qs / 8s 3d | COMPLETES 250K | 7.5M ; CHAIT | 5s / 4h 4c | CALL 175K || POT: 600,000
+[0:30:22] -
+[0:30:28] YEH | Qs 4d / 8s 3d || 7.5M ; CHAIT | 5s 3h / 4h 4c || 4.4M || POT: 600,000
+[0:30:30] YEH | Qs 4d / 8s 3d | | 7.5M ; CHAIT | 5s 3h / 4h 4c | | 4.4M || POT: 600,000
+[0:30:32] YEH | TOP ROW: Qs 4d ?? ?? / BOTTOM ROW: 8s 3d ?? | BET 250K | 7.3M ; CHAIT | TOP ROW: 5s 3h ?? ?? / BOTTOM ROW: 4h 4c ?? | | 4.4M || POT: 850,000
+[0:30:34] YEH | TOP ROW: Qs 4d ?? ?? / BOTTOM ROW: 8s 3d ?? | BET 250K | 7.3M ; CHAIT | TOP ROW: 5s 3h ?? ?? / BOTTOM ROW: 4h 4c ?? | CALL 250K | 4.2M || POT: 1,100,000
+[0:30:36] -
+[0:30:40] YEH | Qs 4d Th / 8s 3d || 7.3M ; CHAIT | 5s 3h 2s / 4h 4c || 4.2M || POT: 1,100,000
+[0:30:46] YEH | Qs 4d Th / 8s 3d ?? || 7.3M ; CHAIT | 5s 3h 2s / 4h 4c ?? || 4.2M || POT: 1,100,000
+[0:30:48] YEH | TOP ROW: Qs 4d Th / BOTTOM ROW: 8s 3d | | 7.3M ; CHAIT | TOP ROW: 5s 3h 2s / BOTTOM ROW: 4h 4c | | 4.2M || POT: 1,100,000
+[0:30:50] YEH | Qs 4d Th / 8s 3d ?? | BET 500K | 6.8M ; CHAIT | 5s 3h 2s / 4h 4c ?? | | 4.2M || POT: 1,600,000
+[0:30:52] YEH | TOP ROW: Qs 4d Th / BOTTOM ROW: 8s 3d | BET 500K | 6.8M ; CHAIT | TOP ROW: 5s 3h 2s / BOTTOM ROW: 4h 4c | | 4.2 || 
+[0:30:54] YEH | Qs 4d Th / 8s 3d | BET 500K | 6.8M ; CHAIT | 5s 3h 2s / 4h 4c | RAISE TO 1M | 3.2M || POT: 2,600,000
+[0:30:56] YEH | Qs 4d Th / 8s 3d ?? | BET 500K | 6.8M ; CHAIT | 5s 3h 2s / 4h 4c ?? | RAISE TO 1M | 3.2M || POT: 2,600,000
+[0:30:58] YEH | TOP ROW: Qs 4d Th / BOTTOM ROW: 8s 3d ?? | BET 500K | 6.8M ; CHAIT | TOP ROW: 5s 3h 2s / BOTTOM ROW: 4h 4c ?? | RAISE TO 1M | 3.2M || POT: 2,600,000
+[0:31:02] YEH | Qs 4d Th / 8s 3d ?? | BET 500K | 6.8M ; CHAIT | 5s 3h 2s / 4h 4c ?? | RAISE TO 1M | 3.2M || POT: 2,600,000
+[0:31:08] YEH | Qs 4d Th 8s 3d | BET 500K | 6.8M ; CHAIT | 5s 3h 2s / 4h 4c | RAISE TO 1M | 3.2M || POT: 2,600,000
+[0:31:10] YEH | TOP ROW: Qs 4d Th ?? / BOTTOM ROW: 8s 3d ?? | BET 500K | 6.8M ; CHAIT | TOP ROW: 5s 3h 2s ?? / BOTTOM ROW: 4h 4c ?? | RAISE TO 1M | 3.2M || POT: 2,600,000
+[0:31:12] YEH | Qs 4d Th / 8s 3d ?? | BET 500K | 6.8M ; CHAIT | 5s 3h 2s / 4h 4c ?? | RAISE TO 1M | 3.2M || POT: 2,600,000
+[0:31:18] YEH | Qs 4d Th / 8s 3d | BET 500K | 6.8M ; CHAIT | 5s 3h 2s / 4h 4c | RAISE TO 1M | 3.2M || POT: 2,600,000
+[0:31:20] YEH | Qs 4d Th / 8s 3d || 6.8M ; CHAIT | 5s 3h 2s / 4h 4c | | 3.2M || POT: 2,600,000
+[0:31:22] YEH | Qs 4d Th / 8s 3d | F | 6.8M ; CHAIT | 5s 3h 2s / 4h 4c | + | 5.8M || POT: 2,600,000
+[0:31:24] -
+[0:31:38]  || POT: 9
+[0:31:50] -
+[0:31:54] TABLE: HEADER: LIMITS 300K/600K | ANTE 75K ; YEH 6,750,000 ; CHAIT 5,800,000 || 
+[0:32:18] YEH | Jh Th 9h / ?? ?? ?? ?? ; CHAIT | 9s ?? ?? ?? / Ks Kh ?? ?? | BRINGS IN 100K || POT: 250,000
+[0:32:20] YEH | TOP ROW: Jh ?? ?? ?? / BOTTOM ROW: Th 9h ?? | YEH | 6.7M ; CHAIT | TOP ROW: 9s ?? ?? ?? / BOTTOM ROW: Ks Kh ?? | BRINGS IN 100K | 5.6M || POT: 250,000
+[0:32:22] YEH | Jh Th 9h | YEH | 6.7M ; CHAIT | 9s Ks Kh | BRINGS IN 100K | 5.6M || POT: 250,000
+[0:32:24] YEH | Jh / Th 9h | YEH | 6.7M ; CHAIT | 9s / Ks Kh | BRINGS IN 100K | 5.6M || POT: 250,000
+[0:32:26] YEH | Jh Th / 9h | COMPLETES 300K | 6.4M ; CHAIT | 9s Kc / Kh | BRINGS IN 100K | 5.6M || POT: 550,000
+[0:32:28] YEH | TOP ROW: Jh | BOTTOM ROW: Th 9h | COMPLETES 300K | 6.4M ; CHAIT | TOP ROW: 9s | BOTTOM ROW: Ks Kh | BRINGS IN 100K | 5.6M || POT: 550,000
+[0:32:34] -
+[0:32:40] YEH | TOP ROW: Jh 8d / BOTTOM ROW: Th 9h | | 6.4M ; CHAIT | TOP ROW: 9s 4s / BOTTOM ROW: Ks Kh | | 5.4M || POT: 750,000
+[0:32:46] YEH | TOP ROW: Jh 8d / BOTTOM ROW: Th 9h | BET 300K | 6.1M ; CHAIT | TOP ROW: 9s 4s / BOTTOM ROW: Ks Kh | | 5.4M || POT: 1,050,000
+[0:32:48] YEH | TOP ROW: Js 8d / BOTTOM ROW: Th 9h | BET 300K | 6.1M ; CHAIT | TOP ROW: 9s 4s / BOTTOM ROW: Ks Kh | | 5.4M || POT: 1,050,000
+[0:32:50] -
+[0:32:54] YEH | Jh 8d Ad / Th 9h || 6.1M ; CHAIT | 9s 4s Ac / Ks Kh || 5.1M || POT: 1,350,000
+[0:32:56] YEH | Jh 8d Ad Th 9h || 6.1M ; CHAIT | 9s 4s Ac Ks Kh || 5.1M || POT: 1,350,000
+[0:32:58] YEH | TOP ROW: Jh 8d Ad ?? / BOTTOM ROW: Th 9h ?? || 6.1M ; CHAIT | TOP ROW: 9s 4s Ac ?? / BOTTOM ROW: Ks Kh ?? || 5.1M || POT: 1,350,000
+[0:33:02] YEH | Th 9h / Jh 8d Ad || 6.1M ; CHAIT | Ks 9s / Kh 4s Ac || 5.1M || POT:
+[0:33:04] YEH | TOP ROW: Jh 8d Ad ?? / BOTTOM ROW: Th 9h ?? | BET 600K | 5.5M ; CHAIT | TOP ROW: 9s 4s Ac ?? / BOTTOM ROW: Ks Kh ?? | | 5.1M || POT: 1,950,000
+[0:33:06] YEH | TOP ROW: Jh 8d Ad ?? / BOTTOM ROW: Th 9h ?? ?? | BET 600K | 5.5M ; CHAIT | TOP ROW: 9s 4s Ac ?? / BOTTOM ROW: Ks Kh ?? ?? | | 5.1M || POT: 1,950,000
+[0:33:08] -
+[0:33:12] YEH | TOP ROW: Jh 8d Ad Ts / BOTTOM ROW: Th 9h ?? 28% | | 5.5M ; CHAIT | TOP ROW: 9s 4s Ac 9d / BOTTOM ROW: Ks Kh ?? 72% | | 4.5M || POT: 2,550,000
+[0:33:14] YEH | TOP ROW: Jh 8d Ad Ts / BOTTOM ROW: Th 9h ?? ?? || 5.5M ; CHAIT | TOP ROW: 9s 4s Ac 9d / BOTTOM ROW: Ks Kh ?? ?? || 4.5M || POT: 2,550,000
+[0:33:16] YEH | Jh 8d Ad Ts / Th 9h ?? || 5.5M ; CHAIT | 9s 4s Ac 9d / Ks Kh ?? || 4.5M || POT: 2,550,000
+[0:33:18] YEH | TOP ROW: Js 8d Ad Ts / BOTTOM ROW: Th 9h ?? || 5.5M ; CHAIT | TOP ROW: 9s 4s Ac 9d / BOTTOM ROW: Ks Kh ?? || 4.5M || POT: 2,550,000
+[0:33:20] YEH | TOP ROW: Jh 8d Ad Ts / BOTTOM ROW: Th 9h ?? || 5.5M ; CHAIT | TOP ROW: 9s 4s Ac 9d / BOTTOM ROW: Ks Kh ?? || BET 600K | 3.9M || POT: 3,150,000
+[0:33:22] YEH | Jh 8d Ad Ts / Th 9h ?? | YEH | 5.5M ; CHAIT | 9s 4s Ac 9d / Ks Kh ?? | BET 600K | 3.9M || POT: 3,150,000
+[0:33:26] YEH | Jh 8d Ad Ts / Th 9h ?? | | 5.5M ; CHAIT | 9s 4s Ac 9d / Ks Kh ?? | BET 600K | 3.9M || POT: 3,150,000
+[0:33:34] -
+[0:33:38] YEH | TOP ROW: Jh 8d Ad Ts / BOTTOM ROW: Th 9h ?? | | 4.9M ; CHAIT | TOP ROW: 9s 4s Ac 9d / BOTTOM ROW: Ks Kh ?? | | 3.9M || POT: 3,750,000
+[0:33:40] YEH | TOP ROW: Jh 8d Ad Ts / BOTTOM ROW: Th 9h || 4.9M ; CHAIT | TOP ROW: 9s 4s Ac 9d / BOTTOM ROW: Ks Kh ?? || 3.9M || POT: 3,750,000
+[0:33:42] YEH | Jh 8d Ad Ts / Th 9h 7d | | 4.9M ; CHAIT | 9s 4s Ac 9d / Ks Kh | | 3.9M || POT: 3,750,000
+[0:33:44] YEH | Jh 8d Ad Ts / Th 9h 7d || 4.9M ; CHAIT | 9s 4s Ac 9d / Ks Kh 5h || 3.9M || POT: 3,750,000
+[0:33:54] YEH | TOP ROW / BOTTOM ROW: Jh 8d Ad Ts / Th 9h 7d || 4.9M ; CHAIT | 9s 4s Ac 9d / Ks Kh 5h || 3.9M || POT: 3,750,000
+[0:33:56] YEH | Jh 8d Ad Ts / Th 9h 7d | | 4.9M ; CHAIT | 9s 4s Ac 9d / Ks Kh 5h | BET 600K | 3.3M || POT: 4,350,000
+[0:34:02] YEH | TOP ROW: Jh 8d Ad Ts / BOTTOM ROW: Th 9h 7d || 4.9M ; CHAIT | TOP ROW: 9s 4s Ac 9d / BOTTOM ROW: Ks Kh 5h | BET 600K | 3.3M || POT: 4,350,000
+[0:34:04] YEH | Jh 8d Ad Ts / Th 9h 7d || 4.9M ; CHAIT | 9s 4s Ac 9d / Ks Kh 5h | BET 600K | 3.3M || POT: 4,350,000
+[0:34:08] YEH | Jh 8d Ad Ts / Th 9h 7d || 4.9M ; CHAIT | 9s 4s Ac 9d / Ks Kh 5h | 0% BET 600K | 3.3M || POT: 4,350,000
+[0:34:10] YEH | Jh 8d Ad Ts / Th 9h 7d | | 4.9M ; CHAIT | 9s 4s Ac 9d / Ks Kh 5h | BET 600K | 3.3M || POT: 4,350,000
+[0:34:18] YEH | Jh 8d Ad Ts / Th 9h 7d | YEH | 4.9M ; CHAIT | 9s 4s Ac 9d / Ks Kh 5h | BET 600K | 3.3M || POT: 4,350,000
+[0:34:20] YEH | TOP ROW: Jh 8d Ad Ts / BOTTOM ROW: Th 9h 7d | | 4.9M ; CHAIT | TOP ROW: 9s 4s Ac 9d / BOTTOM ROW: Ks Kh 5h | BET 600K | 3.3M || POT: 4,350,000
+[0:34:22] YEH | Jh 8d Ad Ts / Th 9h 7d || 4.9M ; CHAIT | 9s 4s Ac 9d / Ks Kh 5h | BET 600K | 3.3M || POT: 4,350,000
+[0:34:24] YEH | Jh 8d Ad Ts / Th 9h 7d | | 4.9M ; CHAIT | 9s 4s Ac 9d / Ks Kh 5h | BET 600K | 3.3M || POT: 4,350,000
+[0:34:34] YEH | Jh 8d Ad Ts / Th 9h 7d || 4.9M ; CHAIT | 9s 4s Ac 9d / Ks Kh 5h | 0% BET 600K | 3.3M || POT: 4,350,000
+[0:34:36] YEH | TOP ROW: Jh 8d Ad Ts / BOTTOM ROW: Th 9h 7d | | 4.9M ; CHAIT | TOP ROW: 9s 4s Ac 9d / BOTTOM ROW: Ks Kh 5h | BET 600K | 3.3M || POT: 4,350,000
+[0:34:38] YEH | TOP ROW: Jh 8d Ad Ts / BOTTOM ROW: Th 9h 7d || 4.9M ; CHAIT | TOP ROW: 9s 4s Ac 9d / BOTTOM ROW: Ks Kh 5h | BET 600K | 3.3M || POT: 4,350,000
+[0:34:42] YEH | Jh 8d Ad Ts / Th 9h 7d | CALL 600K | 4.3M ; CHAIT | 9s 4s Ac 9d / Ks Kh 5h | BET 600K | 3.3M || POT: 4,950,000
+[0:34:44] YEH | TOP ROW: Jh 8d Ad Ts / BOTTOM ROW: Th 9h 7d | ✓ | 2.48M ; CHAIT | TOP ROW: 9s 4s Ac 9d / BOTTOM ROW: Ks Kh 5h | | 3.3M || POT: 4,950,000
+[0:34:46] YEH | TOP ROW: Jh 8d Ad Ts / BOTTOM ROW: Th 9h 7d | | 9.2M ; CHAIT | TOP ROW: 9s 4s Ac 9d / BOTTOM ROW: Ks Kh 5h | | 3.3M || POT: 4,950,000
+[0:34:50] YEH | TOP ROW: Jh 8d Ad Ts / BOTTOM ROW: Th 9h 7d | +2.48M | 9.2M ; CHAIT | TOP ROW: 9s 4s Ac 9d / BOTTOM ROW: Ks Kh 5h | | 3.3M || POT: 4,950,000
+[0:34:52] -
+[0:35:12] TABLE: HEADER: BLINDS 150K/300K ; YEH 10,075,000 BB ; CHAIT 2,475,000 D || 
+[0:35:22] CHAIT | Ah 8c | D || POT: 450,000
+[0:35:24] CHAIT | Ah 8c | | 2.3M || POT: 450,000
+[0:35:28] YEH | Ks Js ; CHAIT | Ah 8c | CALL 150K | 2.2M || POT: 600,000
+[0:35:30] YEH | Ks Js | | 9.8M ; CHAIT | Ah 8c | CALL 150K | 2.2M || POT: 600,000
+[0:35:32] YEH | Ks Js | RAISE TO 600K | 9.5M ; CHAIT | Ah 8c | CALL 150K | 2.2M || POT: 900,000
+[0:35:36] -
+[0:35:42] YEH | Ks Js | | 9.5M ; CHAIT | Ah 8c | | 1.9M || POT: 1,200,000
+[0:35:44] YEH | Ks Js || 9.5M ; CHAIT | Ah 8c || 1.9M || BOARD: 4h 4d 3h ; POT: 1,200,000
+[0:35:46] YEH | Ks Js | | 9.5M ; CHAIT | Ah 8c | | 1.9M || BOARD: 4h 4d 3h ; POT: 1,200,000
+[0:35:50] YEH | Ks Js || 9.5M ; CHAIT | Ah 8c || 1.9M || BOARD: 4h 4d 3h ; POT: 1,200,000
+[0:35:52] YEH | Ks Js | BET 300K | 9.2M ; CHAIT | Ah 8c | | 1.9M || BOARD: 4h 4d 3h ; POT: 1,500,000
+[0:35:58] YEH | Ks Js | BET 300K | 9.2M ; CHAIT | Ah 8c | CALL 300K | 1.6M || BOARD: 4h 4d 3h ; POT: 1,800,000
+[0:36:00] -
+[0:36:02] YEH | Ks Js | | 9.2M ; CHAIT | Ah 8c | | 1.6M || BOARD: 4h 4d 3h ; POT: 1,800,000
+[0:36:04] YEH | Ks Js | | 9.2M ; CHAIT | Ah 8c | | 1.6M || BOARD: 4h 4d 3h Jh ; POT: 1,800,000
+[0:36:08] YEH | Ks Js || 9.2M ; CHAIT | Ah 8c || 1.6M || BOARD: 4h 4d 3h Jh ; POT: 1,800,000
+[0:36:10] YEH | Ks Js | BET 600K | 8.6M ; CHAIT | Ah 8c | 1.6M || BOARD: 4h 4d 3h Jh ; POT: 2,400,000
+[0:36:12] YEH | Ks Js | BET 600K | 8.6M ; CHAIT | Ah 8c | | 1.6M || BOARD: 4h 4d 3h Jh ; POT: 2,400,000
+[0:36:38] YEH | Ks Js | BET 600K | 8.6M ; CHAIT | Ah 8c | CALL 600K | 975K || BOARD: 4h 4d 3h Jh ; POT: 3,000,000
+[0:36:40] -
+[0:36:44] YEH | Ks Js || 8.6M ; CHAIT | Ah 8c || 975K || BOARD: 4h 4d 3h Jh 7s ; POT: 3,000,000
+[0:36:50] YEH | Ks Js | BET 600K | 8M ; CHAIT | Ah 8c | | 975K || BOARD: 4h 4d 3h Jh 7s ; POT: 3,600,000
+[0:37:32] YEH | Ks Js | +1.5M | 11.6M ; CHAIT | Ah 8c | FOLD | 975K || BOARD: 4h 4d 3h Jh 7s ; POT: 3,600,000
+[0:37:34] YEH | Ks Js | | 11.6M ; CHAIT | Ah 8c | | 975K || BOARD: 4h 4d 3h Jh 7s ; POT: 3,600,000
+[0:37:36] -
+[0:38:12] TABLE: HEADER: BLINDS 150K/300K ; YEH 11,950,000 D ; CHAIT 600,000 BB || 
+[0:38:14] YEH | 8h 5s 3d 2s | YEH || POT: 450,000
+[0:38:16] YEH | 8h 5s 3d 2s | YEH | 11.8M || POT: 450,000
+[0:38:18] CARDS | ACTION | STACK ; 8h 5s 3d 2s | YEH | 11.8M ; CARDS | ACTION | STACK ; 8h 5s 3d 2s | YEH | 11.8M || POT: 450,000
+[0:38:20] NAME | CARDS | ACTION | STACK ; ---|---|---|--- ; 8h 5s 3d 2s | YEH | 11.8M || POT: 450,000
+[0:38:22] YEH | 8h 5s 3d 2s | YEH | 11.8M || POT: 450,000
+[0:38:24] CHAIT | Ad Th 4s 4h ; YEH | 8h 5s 3d 2s | RAISE TO 600K | 11.4M || POT: 900,000
+[0:38:26] CHAIT | Ad Td 4s 4h | | 300K ; YEH | 8h 5s 3d 2s | RAISE TO 600K | 11.4M || POT: 900,000
+[0:38:28] CHAIT | Ad Th 4s 4h |  | 300K ; YEH | 8h 5s 3d 2s | RAISE TO 600K | 11.4M || POT: 900,000
+[0:38:30] CHAIT | Ad Td 4s 4h | CALL ALL-IN 300K ; YEH | 8h 5s 3d 2s | RAISE TO 600K | 11.4M || POT: 1,200,000
+[0:38:32] CHAIT | Ad Th 4s 4h | ALL-IN | - ; YEH | 8h 5s 3d 2s | - | 11.4M || POT: 1,200,000
+[0:38:34] CHAIT | Ad Td 4s 4h | ALL-IN | - ; YEH | 8h 5s 3d 2s | - | 11.4M || POT: 1,200,000
+[0:38:38] CHAIT | Ad Td 4s 4h | ALL-IN | - ; YEH | 8h 5s 3d 2s | | 11.4M || POT: 1,200,000
+[0:38:40] CHAIT | Ac Td 4s 4h | ALL-IN | - ; YEH | 8h 5s 3d 2s | - | 11.4M || POT: 1,200,000
+[0:38:42] CHAIT | Ad Th 4s 4h | ALL-IN | - ; YEH | 8h 5s 3d 2s | | 11.4M || POT: 1,200,000
+[0:38:44] CHAIT | Ad Td 4s 4h | ALL-IN | - ; YEH | 8h 5s 3d 2s | | 11.4M || POT: 1,200,000
+[0:38:46] CHAIT | Ad Th 4s 4h | ALL-IN | - ; YEH | 8h 5s 3d 2s | - | 11.4M || POT: 1,200,000
+[0:38:48] CHAIT | Ad Td 4s 4h | ALL-IN ; YEH | 8h 5s 3d 2s | | 11.4M || POT: 1,200,000
+[0:38:50] CHAIT | Ad Td 4s 4h | ALL-IN | - ; YEH | 8h 5s 3d 2s | | 11.4M || POT: 1,200,000
+[0:38:54] CHAIT | Ad Th 4s 4h | ALL-IN | - ; YEH | 8h 5s 3d 2s | - | 11.4M || POT: 1,200,000
+[0:38:56] -
+[0:39:06] CHAIT | Ad Td 4s 4h | ALL-IN | - ; YEH | 8h 5s 3d 2s | | 11.4M || BOARD: Qd Kc 2d ; POT: 1,200,000
+[0:39:10] CHAIT | Ah Td 4s 4h | ALL-IN | - ; YEH | 8h 5s 3d 2s | - | 11.4M || BOARD: Qd Kc 2d ; POT: 1,200,000
+[0:39:12] CHAIT | Ad Td 4s 4h | ALL-IN | - ; YEH | 8h 5s 3d 2s | - | 11.4M || BOARD: Qd Kc 2d ; POT: 1,200,000
+[0:39:14] CHAIT | Ad Td 4s 4h | ALL-IN | - ; YEH | 8h 5s 3d 2s | | 11.4M || BOARD: Qd Kc 2d ; POT: 1,200,000
+[0:39:16] -
+[0:39:18] CHAIT | Ad Td 4s 4h | ALL-IN | - ; YEH | 8h 5s 3d 2s | | 11.4M || BOARD: Qd Kc 2d Ks ; POT: 1,200,000
+[0:39:20] CHAIT | Ad Td 4s 4h | ALL-IN | - ; YEH | 8h 5s 3d 2s | - | 11.4M || BOARD: Qd Kc 2d Ks ; POT: 1,200,000
+[0:39:24] CHAIT | Ad Td 4s 4h | ALL-IN | - ; YEH | 8h 5s 3d 2s | | 11.4M || BOARD: Qd Kc 2d Ks ; POT: 1,200,000
+[0:39:28] CHAIT | Ad Td 4s 4h | ALL-IN | - ; YEH | 8h 5s 3d 2s | - | 11.4M || BOARD: Qd Kc 2d Ks ; POT: 1,200,000
+[0:39:30] CHAIT | Ad Th 4s 4h | ALL-IN | - ; YEH | 8h 5s 3d 2s | | 11.4M || BOARD: Qd Kc 2d Ks ; POT: 1,200,000
+[0:39:32] -
+[0:39:34] CHAIT | Ad Td 4s 4h ; YEH | 8h 5s 3d 2s | | 11.4M || BOARD: Qd Kc 2d Ks Qc ; POT: 1,200,000
+[0:39:36] CHAIT | Ad Td 4s 4h | +600K | 1.2M ; YEH | 8h 5s 3d 2s | | 11.4M || BOARD: Qc Kc 2d 0d ; POT: 1,200,000
+[0:39:38] CHAIT | Ad Th 4s 4h | +600K | 1.2M ; YEH | 8h 5s 3d 2s | | 11.4M || BOARD: Qd Kc 2d Ks Qc ; POT: 1,200,000
+[0:39:40] CHAIT | Ad Td 4s 4h | +600K | 1.2M ; YEH | 8h 5s 3d 2s | | 11.4M || BOARD: 0d Kc 2d Ks Qc ; POT: 1,200,000
+[0:39:42] CHAIT | Ad Td 4s 4h | | 1.2M ; YEH | 8h 5s 3d 2s | | 11.4M || BOARD: Qd Kc 2d Ks Qc ; POT: 1,200,000
+[0:39:44] -
+[0:39:48] TABLE: HEADER: BLINDS 150K/300K ; YEH 11,350,000 BB ; CHAIT 1,200,000 D ||  GG POKER
+[0:40:18] CHAIT | Kc Qh 7s 3h || POT: 450,000
+[0:40:20] CHAIT | Kc Qh 7s 3h | | 1.1M || POT: 450,000
+[0:40:54] YEH | Ah Ad Ks Kd ; CHAIT | Kc Qh 7s 3h | RAISE TO 600K | 600K || POT: 900,000
+[0:40:56] YEH | Ah Ad Ks Kd | YEH | 11.1M ; CHAIT | Kc Qh 7s 3h | RAISE TO 600K | 600K || POT: 900,000
+[0:40:58] YEH | Ah Ad Ks Kd | | 11.1M ; CHAIT | Kc Qh 7s 3h | RAISE TO 600K | 600K || POT: 900,000
+[0:41:00] YEH | Ah As Kc Kd | RE-RAISE TO 900K | 10.5M ; CHAIT | Kc Qh 7s 3h | RAISE TO 600K | 600K || POT: 1,500,000
+[0:41:02] YEH | Ah Ad Ks Kd | RE-RAISE TO 900K | 10.5M ; CHAIT | Kc Qh 7s 3h | RAISE TO 600K | 600K || POT: 1,500,000
+[0:41:04] YEH | Ah Ad Ks Kd | RE-RAISE TO 900K | 10.5M ; CHAIT | Kc Qh 7s 3h | RAISE ALL-IN 1.2M || POT: 2,100,000
+[0:41:06] YEH | Ah As Ks Kd | CALL 300K | 10.2M ; CHAIT | Kc Qh 7s 3h | RAISE ALL-IN 1.2M || POT: 2,400,000
+[0:41:08] YEH | Ah Ad Kс Kd || 10.2M ; CHAIT | Kc Qh 7s 3h ; YEH | Ah Ad Ks Kd | | 10.2M ; CHAIT | Kc Qh 7s 3h | ALL-IN || POT: 2,400,000
+[0:41:10] YEH | Ah Ad Kс Kd | | 10.2M ; CHAIT | Kc Qh 7s 3h | ALL-IN || POT: 2,400,000
+[0:41:12] YEH | Ah As Kd Kd | | 10.2M ; CHAIT | Kc Qh 7s 3h | ALL-IN || POT: 2,400,000
+[0:41:14] YEH | Ah As Kc Kd || 10.2M ; CHAIT | Kc Qh 7s 3h | ALL-IN | - || POT: 2,400,000
+[0:41:16] YEH | Ah Ad Kс Kd || 10.2M ; CHAIT | Kc Qh 7s 3h | ALL-IN | - || POT: 2,400,000
+[0:41:18] YEH | Ah As Ks Kd | - | 10.2M ; CHAIT | Kc Qh 7s 3h | ALL-IN | - || POT: 2,400,000
+[0:41:20] YEH | Ah Ad Ks Kd || 10.2M ; CHAIT | Kc Qh 7s 3h | ALL-IN | - || POT: 2,400,000
+[0:41:22] YEH | Ah Ad Ks Kd || 10.2M ; CHAIT | Kc Qh 7s 3h | ALL-IN || POT: 2,400,000
+[0:41:24] YEH | Ah As Ks Kd || 10.2M ; CHAIT | Kc Qh 7s 3h | ALL-IN || POT: 2,400,000
+[0:41:26] YEH | Ah Ad Ks Kd | - | 10.2M ; CHAIT | Kc Qh 7s 3h | ALL-IN | - || POT: 2,400,000
+[0:41:28] YEH | Ah Ad Ks Kd || 10.2M ; CHAIT | Kc Qh 7s 3h | ALL-IN | - || POT: 2,400,000
+[0:41:32] -
+[0:41:40] YEH | Ah Ad Ks Kd || 10.2M ; CHAIT | Kc Qh 7s 3h | ALL-IN | - || BOARD: 3s Tc 5c ; POT: 2,400,000
+[0:41:42] YEH | Ah Ad Ks Kd | 10.2M ; CHAIT | Kc Qh 7s 3h | ALL-IN | - || BOARD: 3s Tc 5c ; POT: 2,400,000
+[0:41:44] YEH | Ah Ad Ks Kd || 10.2M ; CHAIT | Kc Qh 7s 3h || ALL-IN || BOARD: 3s Tc 5c ; POT: 2,400,000
+[0:41:48] YEH | Ah Ad Ks Kd | - | 10.2M ; CHAIT | Kc Qh 7s 3h | ALL-IN | - || BOARD: 3s Tc 5c ; POT: 2,400,000
+[0:41:50] -
+[0:41:54] YEH | Ah Ad Ks Kd | - | 10.2M ; CHAIT | Kc Qh 7s 3h | ALL-IN | - || BOARD: 3s Tc 5c 4h ; POT: 2,400,000
+[0:42:04] YEH | Ah Ad Ks Kd || 10.2M ; CHAIT | Kc Qh 7s 3h | ALL-IN | - || BOARD: 3s Tc 5c 4h ; POT: 2,400,000
+[0:42:06] YEH | Ah Ad Ks Kd | | 10.2M ; CHAIT | Kc Qh 7s 3h | ALL-IN || BOARD: 3s Tc 5c 4h ; POT: 2,400,000
+[0:42:08] -
+[0:42:12] YEH | Ah Ad Ks Kd | | 10.2M ; CHAIT | Kc Qh 7s 3h | ALL-IN || BOARD: 3s Tc 5c 4h 5d ; POT: 2,400,000
+[0:42:14] YEH | Ah Ad Kh Kd | - | 12.6M +1.2M ; CHAIT | Kc Qh 7s 3h | ALL-IN | - || BOARD: 3s Tc 5c 4h 5d ; POT: 2,400,000
+[0:42:16] -
+[0:43:10]  || POT: $47,819
+[0:43:12]  || POT: $47,819 ; POT: $38,220
+[0:43:20]  || POT: $47,819
+[0:43:34]  || POT: $47,819 ; POT: $38,220
+[0:43:36] -

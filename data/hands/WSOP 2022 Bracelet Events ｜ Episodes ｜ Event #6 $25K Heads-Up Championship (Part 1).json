@@ -1,0 +1,342 @@
+[
+ {
+  "time": "0:02:26",
+  "variant": "NT",
+  "players": [
+   "RABICHOW",
+   "VOGELSANG"
+  ],
+  "starting_stacks": [
+   2400000,
+   2400000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 8h5h",
+   "d dh p2 Kc6c",
+   "p2 cbr 30000",
+   "p1 cbr 110000",
+   "p2 cc",
+   "d db Ah9sJh",
+   "p1 cbr 255000",
+   "p2 f"
+  ],
+  "pot": 475000,
+  "error": null
+ },
+ {
+  "time": "0:04:22",
+  "variant": "NT",
+  "players": [
+   "RABICHOW",
+   "VOGELSANG"
+  ],
+  "starting_stacks": [
+   2465000,
+   2335000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 6s4d",
+   "d dh p2 8s5c",
+   "p2 cbr 30000",
+   "p1 cc",
+   "d db AcAsJd",
+   "p1 cc",
+   "p2 cbr 15000",
+   "p1 f"
+  ],
+  "pot": 75000,
+  "error": null
+ },
+ {
+  "time": "0:05:54",
+  "variant": "NT",
+  "players": [
+   "RABICHOW",
+   "VOGELSANG"
+  ],
+  "starting_stacks": [
+   2429000,
+   2371000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 Jc9s",
+   "d dh p2 Ac2c",
+   "p2 cbr 30000",
+   "p1 cc",
+   "d db 3c6sAh",
+   "p1 cc",
+   "p2 cbr 18000",
+   "p1 f"
+  ],
+  "pot": 78000,
+  "error": null
+ },
+ {
+  "time": "0:08:38",
+  "variant": "NT",
+  "players": [
+   "VOGELSANG",
+   "RABICHOW"
+  ],
+  "starting_stacks": [
+   2383000,
+   2417000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 JdTd",
+   "d dh p2 Tc9s",
+   "p2 cbr 30000",
+   "p1 cbr 125000",
+   "p2 f"
+  ],
+  "pot": 155000,
+  "error": null
+ },
+ {
+  "time": "0:10:40",
+  "variant": "NT",
+  "players": [
+   "RABICHOW",
+   "VOGELSANG"
+  ],
+  "starting_stacks": [
+   2405000,
+   2395000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   6000,
+   12000
+  ],
+  "min_bet": 12000,
+  "actions": [
+   "d dh p1 AsKs",
+   "d dh p2 QcTd",
+   "p2 cbr 30000",
+   "p1 cbr 110000",
+   "p2 cc",
+   "d db KdQh8h",
+   "p1 cc",
+   "p2 cc",
+   "d db Jc",
+   "p1 cbr 135000",
+   "p2 cc",
+   "d db 5h",
+   "p1 cbr 130000",
+   "p2 cc"
+  ],
+  "pot": 750000,
+  "error": null
+ },
+ {
+  "time": "0:17:28",
+  "variant": "NT",
+  "players": [
+   "SMITH",
+   "SAMMARTINO"
+  ],
+  "starting_stacks": [
+   1660000,
+   3140000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000,
+   25000
+  ],
+  "min_bet": 25000,
+  "actions": [
+   "d dh p1 6s6d",
+   "d dh p2 5d5c",
+   "p2 cbr 60000",
+   "p1 cc",
+   "d db Jh4c2c",
+   "p1 cc",
+   "p2 cbr 75000",
+   "p1 cc",
+   "d db 7d",
+   "p1 cc",
+   "p2 cbr 145000",
+   "p1 f"
+  ],
+  "pot": 415000,
+  "error": null
+ },
+ {
+  "time": "0:27:16",
+  "variant": "NT",
+  "players": [
+   "VOGELSANG",
+   "RABICHOW"
+  ],
+  "starting_stacks": [
+   2240000,
+   2560000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000
+  ],
+  "min_bet": 50000,
+  "actions": [
+   "d dh p1 JsJh",
+   "d dh p2 KsJd",
+   "p2 cbr 115000",
+   "p1 cbr 400000",
+   "p2 cc",
+   "d db 9c8d3h",
+   "p1 cbr 275000",
+   "p2 cc",
+   "d db 5s"
+  ],
+  "pot": 1350000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "0:32:26",
+  "variant": "NT",
+  "players": [
+   "VOGELSANG",
+   "RABICHOW"
+  ],
+  "starting_stacks": [
+   2790000,
+   2010000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 Qd7c",
+   "d dh p2 7s7h",
+   "p2 cbr 130000",
+   "p1 cbr 420000",
+   "p2 cc",
+   "d db 2d5s9c",
+   "p1 cbr 250000",
+   "p2 cc",
+   "d db Qc",
+   "p1 cbr 525000",
+   "p2 cc",
+   "d db Td",
+   "p1 cbr 815000",
+   "p2 cc"
+  ],
+  "pot": 4020000,
+  "error": null
+ },
+ {
+  "time": "0:39:52",
+  "variant": "NT",
+  "players": [
+   "SMITH",
+   "SAMMARTINO"
+  ],
+  "starting_stacks": [
+   3310000,
+   1490000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 QsQd",
+   "d dh p2 8h6s",
+   "p2 cc",
+   "p1 cbr 220000",
+   "p2 f"
+  ],
+  "pot": 300000,
+  "error": null
+ },
+ {
+  "time": "0:40:42",
+  "variant": "NT",
+  "players": [
+   "SAMMARTINO",
+   "SMITH"
+  ],
+  "starting_stacks": [
+   1410000,
+   3390000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 As6c",
+   "d dh p2 Ad4c",
+   "p2 cbr 1410000",
+   "p1 cc",
+   "d db 9d4h5c",
+   "d db Ac",
+   "d db Kc"
+  ],
+  "pot": 2820000,
+  "error": null
+ }
+]

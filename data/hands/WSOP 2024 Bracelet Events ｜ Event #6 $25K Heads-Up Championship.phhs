@@ -1,0 +1,2501 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [6000, 12000]
+min_bet = 12000
+starting_stacks = [2400000, 2400000]
+actions = ['d dh p1 Ks2h', 'd dh p2 9c7d', 'p2 cbr 30000', 'p1 cc', 'd db Kh9sJc', 'p1 cc', 'p2 cc', 'd db 7h', 'p1 cbr 30000', 'p2 cbr 150000', 'p1 cc', 'd db 4d', 'p1 cc', 'p2 cbr 360000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 1
+players = ['JAKA', 'MAMUT']
+finishing_stacks = [2220000, 2580000]
+_time = '0:01:36'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [6000, 12000]
+min_bet = 12000
+starting_stacks = [2580000, 2220000]
+actions = ['d dh p1 9h7s', 'd dh p2 Ks2s', 'p2 cbr 37000', 'p1 cc', 'd db 3d5d5c', 'p1 cc', 'p2 cc', 'd db 7h', 'p1 cbr 100000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 2
+players = ['MAMUT', 'JAKA']
+finishing_stacks = [2617000, 2183000]
+_time = '0:04:30'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [6000, 12000]
+min_bet = 12000
+starting_stacks = [2183000, 2617000]
+actions = ['d dh p1 Jd6s', 'd dh p2 7s6c', 'p2 cbr 25000', 'p1 cc', 'd db 2cQd7h', 'p1 cc', 'p2 cbr 15000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 3
+players = ['JAKA', 'MAMUT']
+finishing_stacks = [2158000, 2642000]
+_time = '0:06:06'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [6000, 12000]
+min_bet = 12000
+starting_stacks = [2642000, 2158000]
+actions = ['d dh p1 AsQh', 'd dh p2 Td6d', 'p2 cbr 32000', 'p1 cbr 120000', 'p2 cc', 'd db 9sKd9c', 'p1 cbr 60000', 'p2 cc', 'd db 5s', 'p1 cc', 'p2 cbr 250000', 'p1 cc', 'd db Ah', 'p1 cbr 12000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 4
+players = ['MAMUT', 'JAKA']
+finishing_stacks = [3072000, 1728000]
+_time = '0:07:12'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [6000, 12000]
+min_bet = 12000
+starting_stacks = [1728000, 3072000]
+actions = ['d dh p1 Kd9d', 'd dh p2 Ad7h', 'p2 cbr 25000', 'p1 cc', 'd db 2c3d8s', 'p1 cc', 'p2 cbr 25000', 'p1 cc', 'd db 9s', 'p1 cc', 'p2 cc', 'd db 7s', 'p1 cbr 60000', 'p2 cc', 'p1 sm Kd9d', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 5
+players = ['JAKA', 'MAMUT']
+finishing_stacks = [1838000, 2962000]
+_time = '0:11:42'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [6000, 12000]
+min_bet = 12000
+starting_stacks = [2962000, 1838000]
+actions = ['d dh p1 JsTh', 'd dh p2 Ad8h', 'p2 cbr 32000', 'p1 cc', 'd db 4d6s5d', 'p1 cc', 'p2 cbr 35000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 6
+players = ['MAMUT', 'JAKA']
+finishing_stacks = [2930000, 1870000]
+_time = '0:14:00'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [6000, 12000]
+min_bet = 12000
+starting_stacks = [1870000, 2930000]
+actions = ['d dh p1 Kh7c', 'd dh p2 Ks6s', 'p2 cbr 40000', 'p1 cc', 'd db AcAd6d', 'p1 cc', 'p2 cbr 20000', 'p1 cc', 'd db 4d', 'p1 cc', 'p2 cc', 'd db Jd', 'p1 cc', 'p2 cc', 'p1 sm Kh7c', 'p2 sm Ks6s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 7
+players = ['JAKA', 'MAMUT']
+finishing_stacks = [1810000, 2990000]
+_time = '0:15:24'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [6000, 12000]
+min_bet = 12000
+starting_stacks = [2990000, 1810000]
+actions = ['d dh p1 Kh8d', 'd dh p2 9s3c', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 8
+players = ['MAMUT', 'JAKA']
+finishing_stacks = [2996000, 1804000]
+_time = '0:17:54'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [6000, 12000]
+min_bet = 12000
+starting_stacks = [1804000, 2996000]
+actions = ['d dh p1 Kd3d', 'd dh p2 Jc7d', 'p2 cbr 36000', 'p1 cbr 120000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 9
+players = ['JAKA', 'MAMUT']
+finishing_stacks = [1840000, 2960000]
+_time = '0:18:30'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [6000, 12000]
+min_bet = 12000
+starting_stacks = [2960000, 1840000]
+actions = ['d dh p1 KsQs', 'd dh p2 7s6h', 'p2 cbr 32000', 'p1 cbr 120000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 10
+players = ['MAMUT', 'JAKA']
+finishing_stacks = [2992000, 1808000]
+_time = '0:19:36'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [6000, 12000]
+min_bet = 12000
+starting_stacks = [1808000, 2992000]
+actions = ['d dh p1 4h3s', 'd dh p2 7c2s', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 11
+players = ['JAKA', 'MAMUT']
+finishing_stacks = [1814000, 2986000]
+_time = '0:20:42'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [6000, 12000]
+min_bet = 12000
+starting_stacks = [2986000, 1814000]
+actions = ['d dh p1 Kh2s', 'd dh p2 Th7c', 'p2 cbr 32000', 'p1 cc', 'd db Td3c6c', 'p1 cc', 'p2 cbr 22000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 12
+players = ['MAMUT', 'JAKA']
+finishing_stacks = [2954000, 1846000]
+_time = '0:21:18'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [8000, 16000]
+min_bet = 16000
+starting_stacks = [1846000, 2954000]
+actions = ['d dh p1 Ks5h', 'd dh p2 AhTh', 'p2 cbr 48000', 'p1 cc', 'd db 9hTd6h', 'p1 cc', 'p2 cbr 64000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 13
+players = ['JAKA', 'MAMUT']
+finishing_stacks = [1798000, 3002000]
+_time = '0:23:12'
+
+[14]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [8000, 16000]
+min_bet = 16000
+starting_stacks = [3002000, 1798000]
+actions = ['d dh p1 As2d', 'd dh p2 Qc7h', 'p2 cbr 42000', 'p1 cc', 'd db Jc3d2h', 'p1 cc', 'p2 cbr 24000', 'p1 cbr 95000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 14
+players = ['MAMUT', 'JAKA']
+finishing_stacks = [3068000, 1732000]
+_time = '0:24:42'
+
+[15]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [8000, 16000]
+min_bet = 16000
+starting_stacks = [1732000, 3068000]
+actions = ['d dh p1 2s2h', 'd dh p2 Kc3c', 'p2 cbr 32000', 'p1 cc', 'd db 6c4s8h', 'p1 cc', 'p2 cc', 'd db Ah', 'p1 cc', 'p2 cc', 'd db Qc', 'p1 cc', 'p2 cc', 'p1 sm 2s2h', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 15
+players = ['JAKA', 'MAMUT']
+finishing_stacks = [1764000, 3036000]
+_time = '0:26:36'
+
+[16]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [8000, 16000]
+min_bet = 16000
+starting_stacks = [1764000, 3036000]
+actions = ['d dh p1 5h3c', 'd dh p2 Td7d', 'p2 cbr 48000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 16
+players = ['JAKA', 'MAMUT']
+finishing_stacks = [1748000, 3052000]
+_time = '0:31:16'
+
+[17]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [8000, 16000]
+min_bet = 16000
+starting_stacks = [3052000, 1748000]
+actions = ['d dh p1 9h8h', 'd dh p2 Qh3s', 'p2 cbr 38000', 'p1 cbr 145000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 17
+players = ['MAMUT', 'JAKA']
+finishing_stacks = [3090000, 1710000]
+_time = '0:31:42'
+
+[18]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [8000, 16000]
+min_bet = 16000
+starting_stacks = [1710000, 3090000]
+actions = ['d dh p1 9d4s', 'd dh p2 Ks6d', 'p2 cbr 35000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 18
+players = ['JAKA', 'MAMUT']
+finishing_stacks = [1694000, 3106000]
+_time = '0:32:42'
+
+[19]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [8000, 16000]
+min_bet = 16000
+starting_stacks = [3106000, 1694000]
+actions = ['d dh p1 KdQd', 'd dh p2 9d6d', 'p2 cbr 38000', 'p1 cbr 145000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 19
+players = ['MAMUT', 'JAKA']
+finishing_stacks = [3144000, 1656000]
+_time = '0:34:00'
+
+[20]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [8000, 16000]
+min_bet = 16000
+starting_stacks = [1656000, 3144000]
+actions = ['d dh p1 Ks9h', 'd dh p2 Jc3c', 'p2 cbr 35000', 'p1 cc', 'd db Td7cQd', 'p1 cc', 'p2 cbr 28000', 'p1 cc', 'd db 7d', 'p1 cc', 'p2 cc', 'd db Js', 'p1 cbr 90000', 'p2 cc', 'p1 sm Ks9h', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 20
+players = ['JAKA', 'MAMUT']
+finishing_stacks = [1809000, 2991000]
+_time = '0:35:00'
+
+[21]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [8000, 16000]
+min_bet = 16000
+starting_stacks = [2991000, 1809000]
+actions = ['d dh p1 Js5s', 'd dh p2 6s5c', 'p2 cbr 43000', 'p1 cc', 'd db Qs3h2s', 'p1 cc', 'p2 cbr 24000', 'p1 cbr 90000', 'p2 cbr 223000', 'p1 cc', 'd db Ks', 'p1 cc', 'p2 cc', 'd db Kd', 'p1 cbr 1543000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 21
+players = ['MAMUT', 'JAKA']
+finishing_stacks = [3257000, 1543000]
+_time = '0:38:00'
+
+[22]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [1543000, 3257000]
+actions = ['d dh p1 Qs5s', 'd dh p2 JdTs', 'p2 cbr 40000', 'p1 cbr 150000', 'p2 cc', 'd db 5cQd3s', 'p1 cbr 75000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 22
+players = ['JAKA', 'MAMUT']
+finishing_stacks = [1693000, 3107000]
+_time = '0:43:24'
+
+[23]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [3107000, 1693000]
+actions = ['d dh p1 6c4d', 'd dh p2 9d7d', 'p2 cbr 45000', 'p1 cc', 'd db 7h8sAh', 'p1 cc', 'p2 cbr 50000', 'p1 cc', 'd db 8d', 'p1 cbr 120000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 23
+players = ['MAMUT', 'JAKA']
+finishing_stacks = [3202000, 1598000]
+_time = '0:45:06'
+
+[24]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [1598000, 3202000]
+actions = ['d dh p1 9c4d', 'd dh p2 Js4s', 'p2 cbr 45000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 24
+players = ['JAKA', 'MAMUT']
+finishing_stacks = [1578000, 3222000]
+_time = '0:47:30'
+
+[25]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [3222000, 1578000]
+actions = ['d dh p1 KcJd', 'd dh p2 4c2c', 'p2 cbr 45000', 'p1 cc', 'd db 5s8s4d', 'p1 cc', 'p2 cc', 'd db Td', 'p1 cc', 'p2 cc', 'd db 6c', 'p1 cc', 'p2 cc', 'p1 sm KcJd', 'p2 sm 4c2c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 25
+players = ['MAMUT', 'JAKA']
+finishing_stacks = [3177000, 1623000]
+_time = '0:48:12'
+
+[26]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [1623000, 3177000]
+actions = ['d dh p1 Qs3c', 'd dh p2 Jc2s', 'p2 cbr 50000', 'p1 cc', 'd db 6h5c9d', 'p1 cc', 'p2 cbr 75000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 26
+players = ['JAKA', 'MAMUT']
+finishing_stacks = [1573000, 3227000]
+_time = '0:50:06'
+
+[27]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [3227000, 1573000]
+actions = ['d dh p1 9h8d', 'd dh p2 AdKh', 'p2 cbr 50000', 'p1 cc', 'd db Ts6c8s', 'p1 cc', 'p2 cc', 'd db Jh', 'p1 cc', 'p2 cc', 'd db Ac', 'p1 cbr 25000', 'p2 cbr 100000', 'p1 cbr 400000', 'p2 cc', 'p1 sm 9h8d', 'p2 sm AdKh']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 27
+players = ['MAMUT', 'JAKA']
+finishing_stacks = [2777000, 2023000]
+_time = '0:51:24'
+
+[28]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [2023000, 2777000]
+actions = ['d dh p1 8d6d', 'd dh p2 Ac7c', 'p2 cbr 50000', 'p1 cc', 'd db 2s3sKd', 'p1 cc', 'p2 cbr 30000', 'p1 cc', 'd db Jd', 'p1 cc', 'p2 cc', 'd db 5c', 'p1 cbr 20000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 28
+players = ['JAKA', 'MAMUT']
+finishing_stacks = [2103000, 2697000]
+_time = '0:56:00'
+
+[29]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [2697000, 2103000]
+actions = ['d dh p1 Ks7s', 'd dh p2 Qs4s', 'p2 cbr 45000', 'p1 cc', 'd db Qc3d2c', 'p1 cc', 'p2 cbr 30000', 'p1 cc', 'd db 3c', 'p1 cc', 'p2 cc', 'd db 7h', 'p1 cbr 50000', 'p2 cc', 'p1 sm Ks7s', 'p2 sm Qs4s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 29
+players = ['MAMUT', 'JAKA']
+finishing_stacks = [2572000, 2228000]
+_time = '0:58:30'
+
+[30]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [2228000, 2572000]
+actions = ['d dh p1 3d2c', 'd dh p2 6s5s', 'p2 cbr 75000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 30
+players = ['JAKA', 'MAMUT']
+finishing_stacks = [2208000, 2592000]
+_time = '1:01:00'
+
+[31]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [1550000, 3260000]
+actions = ['d dh p1 Tc7d', 'd dh p2 8s7s', 'p2 cbr 60000', 'p1 cc', 'd db 3c4d2s', 'p1 cc', 'p2 cbr 40000', 'p1 cbr 150000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 31
+players = ['SAMUAL', 'MARTIROSIAN']
+finishing_stacks = [1650000, 3160000]
+_time = '1:04:10'
+
+[32]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [1770000, 3040000]
+actions = ['d dh p1 4s4d', 'd dh p2 Jd9c', 'p2 cbr 60000', 'p1 cc', 'd db Td8s7s', 'p1 cc', 'p2 cbr 75000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 32
+players = ['SAMUAL', 'MARTIROSIAN']
+finishing_stacks = [1710000, 3100000]
+_time = '1:08:58'
+
+[33]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [1360000, 3450000]
+actions = ['d dh p1 9d6d', 'd dh p2 9h7h', 'p2 cbr 60000', 'p1 cc', 'd db QdJd4h', 'p1 cc', 'p2 cbr 60000', 'p1 cc', 'd db 6h', 'p1 cc', 'p2 cbr 180000', 'p1 cbr 1240000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 33
+players = ['SAMUAL', 'MARTIROSIAN']
+finishing_stacks = [1660000, 3150000]
+_time = '1:13:48'
+
+[34]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [3150000, 1660000]
+actions = ['d dh p1 ????', 'd dh p2 Jd2s', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 34
+players = ['MARTIROSIAN', 'SAMUAL']
+finishing_stacks = [3160000, 1650000]
+_time = '1:17:24'
+
+[35]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [1650000, 3160000]
+actions = ['d dh p1 As5h', 'd dh p2 Ad9s', 'p2 cbr 60000', 'p1 cbr 225000', 'p2 cc', 'd db Td4sJd', 'p1 cbr 135000', 'p2 cc', 'd db Kd', 'p1 cc', 'p2 cc', 'd db 6h', 'p1 cc', 'p2 cbr 1290000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 35
+players = ['SAMUAL', 'MARTIROSIAN']
+finishing_stacks = [1290000, 3520000]
+_time = '1:18:06'
+
+[36]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [1280000, 3530000]
+actions = ['d dh p1 JcTd', 'd dh p2 4s3c', 'p2 cbr 60000', 'p1 cbr 200000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 36
+players = ['SAMUAL', 'MARTIROSIAN']
+finishing_stacks = [1340000, 3470000]
+_time = '1:24:24'
+
+[37]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [15000, 30000]
+min_bet = 30000
+starting_stacks = [3470000, 1340000]
+actions = ['d dh p1 9d3s', 'd dh p2 Jc2s', 'p2 cc', 'p1 cc', 'd db 8cAc2h', 'p1 cc', 'p2 cbr 30000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 37
+players = ['MARTIROSIAN', 'SAMUAL']
+finishing_stacks = [3440000, 1370000]
+_time = '1:25:00'
+
+[38]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [15000, 30000]
+min_bet = 30000
+starting_stacks = [1370000, 3440000]
+actions = ['d dh p1 Ks6h', 'd dh p2 9h5d', 'p2 cbr 70000', 'p1 cc', 'd db 9d4h8s', 'p1 cc', 'p2 cc', 'd db Ad', 'p1 cc', 'p2 cc', 'd db 8h', 'p1 cc', 'p2 cbr 90000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 38
+players = ['SAMUAL', 'MARTIROSIAN']
+finishing_stacks = [1300000, 3510000]
+_time = '1:26:06'
+
+[39]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [15000, 30000]
+min_bet = 30000
+starting_stacks = [1270000, 3540000]
+actions = ['d dh p1 Qs7s', 'd dh p2 KhTd', 'p2 cbr 70000', 'p1 cc', 'd db 9dJh7h', 'p1 cc', 'p2 cbr 55000', 'p1 cc', 'd db Th', 'p1 cc', 'p2 cc', 'd db 9s', 'p1 cbr 225000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 39
+players = ['SAMUAL', 'MARTIROSIAN']
+finishing_stacks = [1395000, 3415000]
+_time = '1:30:38'
+
+[40]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [15000, 30000]
+min_bet = 30000
+starting_stacks = [3415000, 1395000]
+actions = ['d dh p1 Kh8c', 'd dh p2 8h6s', 'p2 cc', 'p1 cc', 'd db Jd8d9c', 'p1 cc', 'p2 cc', 'd db 7c', 'p1 cc', 'p2 cc', 'd db 7d', 'p1 cbr 30000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 40
+players = ['MARTIROSIAN', 'SAMUAL']
+finishing_stacks = [3445000, 1365000]
+_time = '1:33:12'
+
+[41]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [15000, 30000]
+min_bet = 30000
+starting_stacks = [1365000, 3445000]
+actions = ['d dh p1 Ac6h', 'd dh p2 As4s', 'p2 cbr 70000', 'p1 cc', 'd db Jc3hJd', 'p1 cc', 'p2 cbr 40000', 'p1 cc', 'd db 9h', 'p1 cc', 'p2 cc', 'd db 2h', 'p1 cc', 'p2 cc', 'p1 sm Ac6h', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 41
+players = ['SAMUAL', 'MARTIROSIAN']
+finishing_stacks = [1475000, 3335000]
+_time = '1:35:30'
+
+[42]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [15000, 30000]
+min_bet = 30000
+starting_stacks = [3335000, 1475000]
+actions = ['d dh p1 AcJd', 'd dh p2 QdJh', 'p2 cbr 70000', 'p1 cbr 250000', 'p2 cc', 'd db QhKd4c', 'p1 cbr 125000', 'p2 cc', 'd db Kc', 'p1 cbr 275000', 'p2 cbr 1100000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 42
+players = ['MARTIROSIAN', 'SAMUAL']
+finishing_stacks = [2685000, 2125000]
+_time = '1:38:30'
+
+[43]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [15000, 30000]
+min_bet = 30000
+starting_stacks = [2125000, 2685000]
+actions = ['d dh p1 KsKh', 'd dh p2 Tc2d', 'p2 cbr 70000', 'p1 cbr 225000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 43
+players = ['SAMUAL', 'MARTIROSIAN']
+finishing_stacks = [2195000, 2615000]
+_time = '1:42:18'
+
+[44]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [2225000, 2585000]
+actions = ['d dh p1 7s5s', 'd dh p2 5c4h', 'p2 cbr 90000', 'p1 cc', 'd db KhKcTc', 'p1 cc', 'p2 cbr 55000', 'p1 cc', 'd db 5h', 'p1 cc', 'p2 cbr 145000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 44
+players = ['SAMUAL', 'MARTIROSIAN']
+finishing_stacks = [2080000, 2730000]
+_time = '1:44:30'
+
+[45]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [2730000, 2080000]
+actions = ['d dh p1 8c7s', 'd dh p2 Qd6h', 'p2 cc', 'p1 cc', 'd db 4s7c2c', 'p1 cbr 40000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 45
+players = ['MARTIROSIAN', 'SAMUAL']
+finishing_stacks = [2770000, 2040000]
+_time = '1:47:12'
+
+[46]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [2040000, 2770000]
+actions = ['d dh p1 As6c', 'd dh p2 QsTc', 'p2 cbr 90000', 'p1 cc', 'd db AcTs6h', 'p1 cc', 'p2 cbr 55000', 'p1 cc', 'd db 6s', 'p1 cc', 'p2 cc', 'd db 7s', 'p1 cbr 75000', 'p2 cc', 'p1 sm As6c', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 46
+players = ['SAMUAL', 'MARTIROSIAN']
+finishing_stacks = [2260000, 2550000]
+_time = '1:48:48'
+
+[47]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [2500000, 2310000]
+actions = ['d dh p1 9s3d', 'd dh p2 5d5c', 'p2 cc', 'p1 cc', 'd db 9h7s8d', 'p1 cc', 'p2 cc', 'd db 6s', 'p1 cc', 'p2 cc', 'd db Tc', 'p1 cc', 'p2 cc', 'p1 sm 9s3d', 'p2 sm 5d5c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 47
+players = ['MARTIROSIAN', 'SAMUAL']
+finishing_stacks = [2500000, 2310000]
+_time = '1:56:08'
+
+[48]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [2310000, 2500000]
+actions = ['d dh p1 Ad5s', 'd dh p2 Jd8c', 'p2 cbr 90000', 'p1 cc', 'd db 7cJsKc', 'p1 cc', 'p2 cc', 'd db 3h', 'p1 cc', 'p2 cbr 70000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 48
+players = ['SAMUAL', 'MARTIROSIAN']
+finishing_stacks = [2220000, 2590000]
+_time = '1:57:24'
+
+[49]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [2590000, 2220000]
+actions = ['d dh p1 KdTs', 'd dh p2 9s3s', 'p2 cc', 'p1 cbr 160000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 49
+players = ['MARTIROSIAN', 'SAMUAL']
+finishing_stacks = [2630000, 2180000]
+_time = '1:59:18'
+
+[50]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [2180000, 2630000]
+actions = ['d dh p1 7h6s', 'd dh p2 Ts2d', 'p2 cbr 90000', 'p1 cc', 'd db 5dQs9d', 'p1 cc', 'p2 cbr 55000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 50
+players = ['SAMUAL', 'MARTIROSIAN']
+finishing_stacks = [2090000, 2720000]
+_time = '2:00:30'
+
+[51]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [2720000, 2090000]
+actions = ['d dh p1 Ah7c', 'd dh p2 Kd6d', 'p2 cbr 90000', 'p1 cc', 'd db 9d8h4d', 'p1 cc', 'p2 cc', 'd db As', 'p1 cc', 'p2 cc', 'd db 3h', 'p1 cbr 180000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 51
+players = ['MARTIROSIAN', 'SAMUAL']
+finishing_stacks = [2810000, 2000000]
+_time = '2:02:18'
+
+[52]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [25000, 50000]
+min_bet = 50000
+starting_stacks = [860000, 3940000]
+actions = ['d dh p1 Js7s', 'd dh p2 Qs7c', 'p2 cc', 'p1 cc', 'd db Ac5s7h', 'p1 cc', 'p2 cbr 75000', 'p1 cc', 'd db 2s', 'p1 cc', 'p2 cbr 160000', 'p1 cc', 'd db Jd', 'p1 cc', 'p2 cbr 575000', 'p1 cc', 'p2 sm Qs7c', 'p1 sm Js7s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 52
+players = ['MAMUT', 'JAKA']
+finishing_stacks = [1720000, 3080000]
+_time = '2:05:54'
+
+[53]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [25000, 50000]
+min_bet = 50000
+starting_stacks = [3080000, 1720000]
+actions = ['d dh p1 Ah3s', 'd dh p2 Ts6h', 'p2 cc', 'p1 cc', 'd db 7dJsJd', 'p1 cc', 'p2 cbr 50000', 'p1 cc', 'd db 4s', 'p1 cc', 'p2 cbr 140000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 53
+players = ['JAKA', 'MAMUT']
+finishing_stacks = [2980000, 1820000]
+_time = '2:08:42'
+
+[54]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [25000, 50000]
+min_bet = 50000
+starting_stacks = [1820000, 2980000]
+actions = ['d dh p1 QdTs', 'd dh p2 9c3d', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 54
+players = ['MAMUT', 'JAKA']
+finishing_stacks = [1845000, 2955000]
+_time = '2:11:12'
+
+[55]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [25000, 50000]
+min_bet = 50000
+starting_stacks = [2955000, 1845000]
+actions = ['d dh p1 Ks9c', 'd dh p2 7d5s', 'p2 cbr 100000', 'p1 cc', 'd db KdAs6h', 'p1 cc', 'p2 cbr 50000', 'p1 cc', 'd db Jd', 'p1 cc', 'p2 cbr 230000', 'p1 cc', 'd db 7c', 'p1 cc', 'p2 cc', 'p1 sm Ks9c', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 55
+players = ['JAKA', 'MAMUT']
+finishing_stacks = [3335000, 1465000]
+_time = '2:11:48'
+
+[56]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [25000, 50000]
+min_bet = 50000
+starting_stacks = [1465000, 3335000]
+actions = ['d dh p1 Qd3s', 'd dh p2 Jd4s', 'p2 cbr 100000', 'p1 cc', 'd db 3d8cTs', 'p1 cc', 'p2 cbr 100000', 'p1 cc', 'd db 5c', 'p1 cc', 'p2 cbr 325000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 56
+players = ['MAMUT', 'JAKA']
+finishing_stacks = [1265000, 3535000]
+_time = '2:14:30'
+
+[57]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [25000, 50000]
+min_bet = 50000
+starting_stacks = [3535000, 1265000]
+actions = ['d dh p1 8s5d', 'd dh p2 9c4s', 'p2 cc', 'p1 cc', 'd db 2h9hKc', 'p1 cc', 'p2 cbr 50000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 57
+players = ['JAKA', 'MAMUT']
+finishing_stacks = [3485000, 1315000]
+_time = '2:17:12'
+
+[58]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [25000, 50000]
+min_bet = 50000
+starting_stacks = [1315000, 3485000]
+actions = ['d dh p1 Ks2d', 'd dh p2 Kh8s', 'p2 cbr 100000', 'p1 cc', 'd db 9d9cJc', 'p1 cc', 'p2 cc', 'd db Qd', 'p1 cc', 'p2 cc', 'd db 3h', 'p1 cc', 'p2 cc', 'p1 sm Ks2d', 'p2 sm Kh8s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 58
+players = ['MAMUT', 'JAKA']
+finishing_stacks = [1315000, 3485000]
+_time = '2:18:18'
+
+[59]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [25000, 50000]
+min_bet = 50000
+starting_stacks = [3485000, 1315000]
+actions = ['d dh p1 7c3c', 'd dh p2 8c3h', 'p2 cc', 'p1 cbr 175000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 59
+players = ['JAKA', 'MAMUT']
+finishing_stacks = [3535000, 1265000]
+_time = '2:21:00'
+
+[60]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [25000, 50000]
+min_bet = 50000
+starting_stacks = [1265000, 3535000]
+actions = ['d dh p1 AdJs', 'd dh p2 Kc3d', 'p2 cc', 'p1 cbr 1265000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 60
+players = ['MAMUT', 'JAKA']
+finishing_stacks = [1315000, 3485000]
+_time = '2:21:36'
+
+[61]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [25000, 50000]
+min_bet = 50000
+starting_stacks = [1265000, 3535000]
+actions = ['d dh p1 3d2d', 'd dh p2 Tc7c', 'p2 cbr 100000', 'p1 cc', 'd db 2h9sJd', 'p1 cc', 'p2 cbr 175000', 'p1 cc', 'd db Td', 'p1 cc', 'p2 cbr 175000', 'p1 cc', 'd db Ts', 'p1 cc', 'p2 cbr 815000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 61
+players = ['MAMUT', 'JAKA']
+finishing_stacks = [815000, 3985000]
+_time = '2:25:34'
+
+[62]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [30000, 60000]
+min_bet = 60000
+starting_stacks = [3985000, 815000]
+actions = ['d dh p1 AsJh', 'd dh p2 KcQs', 'p2 cbr 815000', 'p1 cc', 'p2 sm KcQs', 'p1 sm AsJh', 'd db Th8s5c', 'd db 2c', 'd db 3c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 62
+players = ['JAKA', 'MAMUT']
+finishing_stacks = [4800000, 0]
+_time = '2:28:06'
+
+[63]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [4800000, 4800000]
+actions = ['d dh p1 5d2s', 'd dh p2 Kh9h', 'p2 cbr 55000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 63
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [4780000, 4820000]
+_time = '2:32:56'
+
+[64]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [4820000, 4780000]
+actions = ['d dh p1 As8s', 'd dh p2 ????', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 64
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [4830000, 4770000]
+_time = '2:33:18'
+
+[65]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [4770000, 4830000]
+actions = ['d dh p1 Qs2s', 'd dh p2 6s5h', 'p2 cbr 55000', 'p1 cc', 'd db 9s8d9h', 'p1 cc', 'p2 cc', 'd db 5c', 'p1 cc', 'p2 cbr 55000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 65
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [4715000, 4885000]
+_time = '2:33:48'
+
+[66]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [4885000, 4715000]
+actions = ['d dh p1 4d3c', 'd dh p2 Td9d', 'p2 cbr 50000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 66
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [4865000, 4735000]
+_time = '2:35:42'
+
+[67]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [4735000, 4865000]
+actions = ['d dh p1 Js7s', 'd dh p2 Kc3s', 'p2 cbr 55000', 'p1 cc', 'd db Qc6s8s', 'p1 cc', 'p2 cc', 'd db Ks', 'p1 cc', 'p2 cbr 55000', 'p1 cc', 'd db Jh', 'p1 cc', 'p2 cbr 150000', 'p1 cbr 500000', 'p2 cc', 'p1 sm Js7s', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 67
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5345000, 4255000]
+_time = '2:36:50'
+
+[68]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [4255000, 5345000]
+actions = ['d dh p1 AsQd', 'd dh p2 ????', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 68
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [4265000, 5335000]
+_time = '2:41:00'
+
+[69]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [5335000, 4265000]
+actions = ['d dh p1 JdTd', 'd dh p2 Qs5s', 'p2 cbr 55000', 'p1 cbr 175000', 'p2 cc', 'd db 7hJs9h', 'p1 cc', 'p2 cc', 'd db Kh', 'p1 cc', 'p2 cbr 130000', 'p1 cc', 'd db Tc', 'p1 cc', 'p2 cbr 450000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 69
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5030000, 4570000]
+_time = '2:41:34'
+
+[70]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [4570000, 5030000]
+actions = ['d dh p1 Ks6s', 'd dh p2 Jc5c', 'p2 cbr 50000', 'p1 cc', 'd db 9hAhQs', 'p1 cc', 'p2 cbr 35000', 'p1 cc', 'd db Qh', 'p1 cc', 'p2 cc', 'd db 3s', 'p1 cc', 'p2 cc', 'p1 sm Ks6s', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 70
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [4655000, 4945000]
+_time = '2:46:34'
+
+[71]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 20000]
+min_bet = 20000
+starting_stacks = [4945000, 4655000]
+actions = ['d dh p1 Ks6h', 'd dh p2 Kd7d', 'p2 cbr 55000', 'p1 cc', 'd db 9c4c6s', 'p1 cc', 'p2 cc', 'd db 2d', 'p1 cbr 75000', 'p2 cc', 'd db 4h', 'p1 cbr 200000', 'p2 cc', 'p1 sm Ks6h', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 71
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5275000, 4325000]
+_time = '2:49:14'
+
+[72]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [5420000, 4180000]
+actions = ['d dh p1 Qs7c', 'd dh p2 JdTs', 'p2 cbr 55000', 'p1 cc', 'd db 8sQcQh', 'p1 cc', 'p2 cc', 'd db 5c', 'p1 cbr 75000', 'p2 cc', 'd db 7h', 'p1 cbr 210000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 72
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5550000, 4050000]
+_time = '2:56:04'
+
+[73]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [5540000, 4060000]
+actions = ['d dh p1 ????', 'd dh p2 7c3d', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 73
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5550000, 4050000]
+_time = '2:59:24'
+
+[74]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [4050000, 5550000]
+actions = ['d dh p1 6d6c', 'd dh p2 Ks4s', 'p2 cbr 55000', 'p1 cbr 175000', 'p2 cc', 'd db 8cKdQs', 'p1 cc', 'p2 cc', 'd db 3s', 'p1 cc', 'p2 cbr 250000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 74
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3875000, 5725000]
+_time = '2:59:54'
+
+[75]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [5725000, 3875000]
+actions = ['d dh p1 Ts6s', 'd dh p2 8c2h', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 75
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5735000, 3865000]
+_time = '3:02:56'
+
+[76]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [3865000, 5735000]
+actions = ['d dh p1 6s5d', 'd dh p2 9s6d', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 76
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3875000, 5725000]
+_time = '3:03:36'
+
+[77]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [5725000, 3875000]
+actions = ['d dh p1 Qc4s', 'd dh p2 8h7d', 'p2 cbr 55000', 'p1 cc', 'd db AhQsTd', 'p1 cc', 'p2 cc', 'd db 9s', 'p1 cbr 75000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 77
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5780000, 3820000]
+_time = '3:04:00'
+
+[78]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [3820000, 5780000]
+actions = ['d dh p1 Kh2s', 'd dh p2 8h5d', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 78
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3830000, 5770000]
+_time = '3:06:14'
+
+[79]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [5770000, 3830000]
+actions = ['d dh p1 3h2d', 'd dh p2 Ts4d', 'p2 cbr 55000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 79
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5745000, 3855000]
+_time = '3:06:44'
+
+[80]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [3855000, 5745000]
+actions = ['d dh p1 KsJc', 'd dh p2 Js6c', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 80
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3865000, 5735000]
+_time = '3:07:38'
+
+[81]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [5735000, 3865000]
+actions = ['d dh p1 4c2h', 'd dh p2 4h2c', 'p2 cbr 55000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 81
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5710000, 3890000]
+_time = '3:08:10'
+
+[82]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [3890000, 5710000]
+actions = ['d dh p1 8d4s', 'd dh p2 5s5c', 'p2 cbr 55000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 82
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3865000, 5735000]
+_time = '3:08:52'
+
+[83]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [5735000, 3865000]
+actions = ['d dh p1 8s6h', 'd dh p2 Ad4d', 'p2 cbr 55000', 'p1 cc', 'd db 6c3hTs', 'p1 cc', 'p2 cc', 'd db Ks', 'p1 cc', 'p2 cc', 'd db 9c', 'p1 cbr 75000', 'p2 cc', 'p1 sm 8s6h', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 83
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5865000, 3735000]
+_time = '3:09:34'
+
+[84]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [3735000, 5865000]
+actions = ['d dh p1 ????', 'd dh p2 Jc4s', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 84
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3745000, 5855000]
+_time = '3:12:34'
+
+[85]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [15000, 30000]
+min_bet = 30000
+starting_stacks = [5855000, 3745000]
+actions = ['d dh p1 KcTc', 'd dh p2 AdQs', 'p2 cbr 75000', 'p1 cc', 'd db 6h5cKd', 'p1 cc', 'p2 cbr 50000', 'p1 cbr 125000', 'p2 cc', 'd db 2s', 'p1 cbr 175000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 85
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [6055000, 3545000]
+_time = '3:13:08'
+
+[86]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [15000, 30000]
+min_bet = 30000
+starting_stacks = [3545000, 6055000]
+actions = ['d dh p1 Ah5d', 'd dh p2 Kd3h', 'p2 cbr 75000', 'p1 cbr 250000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 86
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3620000, 5980000]
+_time = '3:16:22'
+
+[87]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [15000, 30000]
+min_bet = 30000
+starting_stacks = [5980000, 3620000]
+actions = ['d dh p1 Ks3c', 'd dh p2 Qs3d', 'p2 cbr 75000', 'p1 cc', 'd db AdKd5s', 'p1 cc', 'p2 cbr 50000', 'p1 cc', 'd db 6h', 'p1 cc', 'p2 cc', 'd db Tc', 'p1 cbr 50000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 87
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [6105000, 3495000]
+_time = '3:17:50'
+
+[88]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [15000, 30000]
+min_bet = 30000
+starting_stacks = [3495000, 6105000]
+actions = ['d dh p1 Qh9c', 'd dh p2 Js6s', 'p2 cbr 75000', 'p1 cbr 250000', 'p2 cc', 'd db Ks2d4d', 'p1 cbr 75000', 'p2 cc', 'd db 7s', 'p1 cc', 'p2 cc', 'd db 4c', 'p1 cbr 175000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 88
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3820000, 5780000]
+_time = '3:21:00'
+
+[89]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [15000, 30000]
+min_bet = 30000
+starting_stacks = [5780000, 3820000]
+actions = ['d dh p1 Js6h', 'd dh p2 5s3d', 'p2 cbr 75000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 89
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5750000, 3850000]
+_time = '3:25:18'
+
+[90]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [15000, 30000]
+min_bet = 30000
+starting_stacks = [3850000, 5750000]
+actions = ['d dh p1 Qc8d', 'd dh p2 Ts3d', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 90
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3865000, 5735000]
+_time = '3:26:02'
+
+[91]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [15000, 30000]
+min_bet = 30000
+starting_stacks = [5735000, 3865000]
+actions = ['d dh p1 Ac7d', 'd dh p2 Ad8h', 'p2 cbr 75000', 'p1 cc', 'd db 2dThQd', 'p1 cc', 'p2 cbr 50000', 'p1 cc', 'd db Ks', 'p1 cc', 'p2 cc', 'd db 9c', 'p1 cc', 'p2 cbr 350000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 91
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5610000, 3990000]
+_time = '3:26:40'
+
+[92]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [15000, 30000]
+min_bet = 30000
+starting_stacks = [3990000, 5610000]
+actions = ['d dh p1 KdJh', 'd dh p2 As2s', 'p2 cbr 75000', 'p1 cc', 'd db 5dTcQs', 'p1 cc', 'p2 cc', 'd db Td', 'p1 cc', 'p2 cc', 'd db 5h', 'p1 cc', 'p2 cc', 'p1 sm KdJh', 'p2 sm As2s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 92
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3915000, 5685000]
+_time = '3:30:56'
+
+[93]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [5685000, 3915000]
+actions = ['d dh p1 AsAd', 'd dh p2 9h4h', 'p2 cbr 100000', 'p1 cbr 325000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 93
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5785000, 3815000]
+_time = '3:33:24'
+
+[94]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [3815000, 5785000]
+actions = ['d dh p1 8c7h', 'd dh p2 Qs4s', 'p2 cbr 90000', 'p1 cc', 'd db 8hJh8s', 'p1 cc', 'p2 cc', 'd db 2d', 'p1 cbr 275000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 94
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3905000, 5695000]
+_time = '3:34:32'
+
+[95]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [5695000, 3905000]
+actions = ['d dh p1 JdTd', 'd dh p2 Kc7s', 'p2 cbr 100000', 'p1 cbr 325000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 95
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5795000, 3805000]
+_time = '3:36:52'
+
+[96]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [3805000, 5795000]
+actions = ['d dh p1 4s3s', 'd dh p2 9c7d', 'p2 cbr 90000', 'p1 cbr 395000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 96
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3895000, 5705000]
+_time = '3:37:58'
+
+[97]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [5705000, 3895000]
+actions = ['d dh p1 9c5s', 'd dh p2 Tc2d', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 97
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5725000, 3875000]
+_time = '3:39:34'
+
+[98]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [3875000, 5725000]
+actions = ['d dh p1 Qc4c', 'd dh p2 9c5s', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 98
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3895000, 5705000]
+_time = '3:40:16'
+
+[99]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [5705000, 3895000]
+actions = ['d dh p1 Qh5d', 'd dh p2 9d7c', 'p2 cbr 100000', 'p1 cc', 'd db 6c3c3s', 'p1 cc', 'p2 cbr 150000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 99
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5605000, 3995000]
+_time = '3:40:58'
+
+[100]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [3995000, 5605000]
+actions = ['d dh p1 Kd5s', 'd dh p2 Qd9d', 'p2 cbr 90000', 'p1 cc', 'd db 9cAdJd', 'p1 cc', 'p2 cbr 55000', 'p1 cc', 'd db Ts', 'p1 cc', 'p2 cbr 175000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 100
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3850000, 5750000]
+_time = '3:42:54'
+
+[101]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [5750000, 3850000]
+actions = ['d dh p1 Ks6c', 'd dh p2 9s4s', 'p2 cbr 100000', 'p1 cc', 'd db 5sKcAs', 'p1 cc', 'p2 cbr 50000', 'p1 cc', 'd db Jd', 'p1 cc', 'p2 cc', 'd db Ad', 'p1 cbr 75000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 101
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5900000, 3700000]
+_time = '3:45:38'
+
+[102]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [3700000, 5900000]
+actions = ['d dh p1 4d2h', 'd dh p2 Jd4s', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 102
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3720000, 5880000]
+_time = '3:48:30'
+
+[103]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [5880000, 3720000]
+actions = ['d dh p1 JhTd', 'd dh p2 8d4c', 'p2 cbr 100000', 'p1 cc', 'd db Qs3c4d', 'p1 cc', 'p2 cbr 50000', 'p1 cc', 'd db Tc', 'p1 cc', 'p2 cbr 200000', 'p1 cc', 'd db 3s', 'p1 cc', 'p2 cc', 'p1 sm JhTd', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 103
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [6230000, 3370000]
+_time = '3:48:48'
+
+[104]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [3370000, 6230000]
+actions = ['d dh p1 Js7h', 'd dh p2 AsTd', 'p2 cbr 90000', 'p1 cc', 'd db 3hTs2d', 'p1 cc', 'p2 cbr 55000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 104
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3280000, 6320000]
+_time = '3:52:18'
+
+[105]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [30000, 60000]
+min_bet = 60000
+starting_stacks = [6320000, 3280000]
+actions = ['d dh p1 Jd4h', 'd dh p2 8h2h', 'p2 cbr 140000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 105
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [6260000, 3340000]
+_time = '3:55:24'
+
+[106]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [30000, 60000]
+min_bet = 60000
+starting_stacks = [3340000, 6260000]
+actions = ['d dh p1 Th2s', 'd dh p2 As5s', 'p2 cc', 'p1 cc', 'd db 6h6dKs', 'p1 cc', 'p2 cc', 'd db Qc', 'p1 cc', 'p2 cc', 'd db Qh', 'p1 cc', 'p2 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 106
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3280000, 6320000]
+_time = '3:55:54'
+
+[107]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [30000, 60000]
+min_bet = 60000
+starting_stacks = [6320000, 3280000]
+actions = ['d dh p1 Kc7h', 'd dh p2 4s4d', 'p2 cbr 140000', 'p1 cc', 'd db 2h3cTd', 'p1 cc', 'p2 cbr 140000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 107
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [6180000, 3420000]
+_time = '3:58:24'
+
+[108]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [30000, 60000]
+min_bet = 60000
+starting_stacks = [3420000, 6180000]
+actions = ['d dh p1 7h6s', 'd dh p2 8d3d', 'p2 cc', 'p1 cc', 'd db Jd7d7c', 'p1 cc', 'p2 cc', 'd db 3s', 'p1 cbr 160000', 'p2 cc', 'd db Tc', 'p1 cbr 350000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 108
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3640000, 5960000]
+_time = '4:01:06'
+
+[109]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [30000, 60000]
+min_bet = 60000
+starting_stacks = [5960000, 3640000]
+actions = ['d dh p1 ????', 'd dh p2 4h2c', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 109
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5990000, 3610000]
+_time = '4:04:42'
+
+[110]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [30000, 60000]
+min_bet = 60000
+starting_stacks = [3610000, 5990000]
+actions = ['d dh p1 KdTh', 'd dh p2 Jh5s', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 110
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3640000, 5960000]
+_time = '4:05:18'
+
+[111]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [30000, 60000]
+min_bet = 60000
+starting_stacks = [5960000, 3640000]
+actions = ['d dh p1 3h2s', 'd dh p2 Qs7s', 'p2 cbr 140000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 111
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5900000, 3700000]
+_time = '4:06:00'
+
+[112]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [30000, 60000]
+min_bet = 60000
+starting_stacks = [3700000, 5900000]
+actions = ['d dh p1 7c4c', 'd dh p2 Qs6s', 'p2 cbr 130000', 'p1 cbr 400000', 'p2 cbr 1100000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 112
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3300000, 6300000]
+_time = '4:06:48'
+
+[113]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [30000, 60000]
+min_bet = 60000
+starting_stacks = [6300000, 3300000]
+actions = ['d dh p1 As6c', 'd dh p2 5s4s', 'p2 cbr 140000', 'p1 cc', 'd db 7c4cAh', 'p1 cc', 'p2 cbr 140000', 'p1 cc', 'd db 7d', 'p1 cc', 'p2 cc', 'd db Th', 'p1 cbr 225000', 'p2 cc', 'p1 sm As6c', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 113
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [6805000, 2795000]
+_time = '4:09:18'
+
+[114]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [30000, 60000]
+min_bet = 60000
+starting_stacks = [2795000, 6805000]
+actions = ['d dh p1 AcKs', 'd dh p2 9h8s', 'p2 cbr 130000', 'p1 cbr 450000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 114
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [2925000, 6675000]
+_time = '4:13:36'
+
+[115]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [40000, 80000]
+min_bet = 80000
+starting_stacks = [6675000, 2925000]
+actions = ['d dh p1 5c3d', 'd dh p2 5s5d', 'p2 cbr 175000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 115
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [6595000, 3005000]
+_time = '4:15:18'
+
+[116]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [40000, 80000]
+min_bet = 80000
+starting_stacks = [3005000, 6595000]
+actions = ['d dh p1 6s3s', 'd dh p2 7s4h', 'p2 cc', 'p1 cc', 'd db 3h4sQd', 'p1 cc', 'p2 cbr 80000', 'p1 cc', 'd db 7d', 'p1 cc', 'p2 cbr 250000', 'p1 cbr 750000', 'p2 cbr 2845000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 116
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [2095000, 7505000]
+_time = '4:16:12'
+
+[117]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [40000, 80000]
+min_bet = 80000
+starting_stacks = [7505000, 2095000]
+actions = ['d dh p1 Ts7c', 'd dh p2 Qs3d', 'p2 cbr 160000', 'p1 cbr 420000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 117
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [7665000, 1935000]
+_time = '4:20:48'
+
+[118]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [40000, 80000]
+min_bet = 80000
+starting_stacks = [1935000, 7665000]
+actions = ['d dh p1 Td3s', 'd dh p2 9s4d', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 118
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [1975000, 7625000]
+_time = '4:22:24'
+
+[119]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [40000, 80000]
+min_bet = 80000
+starting_stacks = [7625000, 1975000]
+actions = ['d dh p1 Kd5s', 'd dh p2 Qs8s', 'p2 cbr 160000', 'p1 cc', 'd db 3dQd3s', 'p1 cc', 'p2 cc', 'd db As', 'p1 cc', 'p2 cc', 'd db Ts', 'p1 cc', 'p2 cbr 200000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 119
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [7465000, 2135000]
+_time = '4:23:00'
+
+[120]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [40000, 80000]
+min_bet = 80000
+starting_stacks = [2135000, 7465000]
+actions = ['d dh p1 Jd7s', 'd dh p2 Jc5c', 'p2 cc', 'p1 cbr 240000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 120
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [2215000, 7385000]
+_time = '4:26:30'
+
+[121]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [40000, 80000]
+min_bet = 80000
+starting_stacks = [7385000, 2215000]
+actions = ['d dh p1 8s2s', 'd dh p2 5d3c', 'p2 cc', 'p1 cc', 'd db Js3h4d', 'p1 cc', 'p2 cbr 80000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 121
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [7305000, 2295000]
+_time = '4:28:00'
+
+[122]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [40000, 80000]
+min_bet = 80000
+starting_stacks = [2295000, 7305000]
+actions = ['d dh p1 AsKh', 'd dh p2 QhQc', 'p2 cbr 175000', 'p1 cbr 525000', 'p2 cbr 2295000', 'p1 cc', 'p2 sm QhQc', 'p1 sm AsKh', 'd db Ah5hKs', 'd db 4s', 'd db 6c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 122
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [4590000, 5010000]
+_time = '4:29:42'
+
+[123]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [40000, 80000]
+min_bet = 80000
+starting_stacks = [5010000, 4590000]
+actions = ['d dh p1 8h5h', 'd dh p2 As4s', 'p2 cbr 170000', 'p1 cc', 'd db Jc4dJh', 'p1 cc', 'p2 cbr 85000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 123
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [4840000, 4760000]
+_time = '4:33:12'
+
+[124]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [50000, 100000]
+min_bet = 100000
+starting_stacks = [4760000, 4840000]
+actions = ['d dh p1 QsJs', 'd dh p2 Ad3d', 'p2 cbr 200000', 'p1 cbr 700000', 'p2 cbr 4760000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 124
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [4060000, 5540000]
+_time = '4:36:42'
+
+[125]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [50000, 100000]
+min_bet = 100000
+starting_stacks = [5540000, 4060000]
+actions = ['d dh p1 Ad9d', 'd dh p2 Jd2s', 'p2 cbr 200000', 'p1 cc', 'd db Jh7c4h', 'p1 cc', 'p2 cbr 250000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 125
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5340000, 4260000]
+_time = '4:39:12'
+
+[126]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [50000, 100000]
+min_bet = 100000
+starting_stacks = [4260000, 5340000]
+actions = ['d dh p1 KdKc', 'd dh p2 QcTh', 'p2 cbr 200000', 'p1 cbr 700000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 126
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [4460000, 5140000]
+_time = '4:41:24'
+
+[127]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [50000, 100000]
+min_bet = 100000
+starting_stacks = [5140000, 4460000]
+actions = ['d dh p1 Jd8d', 'd dh p2 8h2d', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 127
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5190000, 4410000]
+_time = '4:42:36'
+
+[128]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [50000, 100000]
+min_bet = 100000
+starting_stacks = [4410000, 5190000]
+actions = ['d dh p1 ????', 'd dh p2 8h3s', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 128
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [4460000, 5140000]
+_time = '4:43:18'
+
+[129]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [50000, 100000]
+min_bet = 100000
+starting_stacks = [5140000, 4460000]
+actions = ['d dh p1 Ks6s', 'd dh p2 Ac5d', 'p2 cbr 200000', 'p1 cc', 'd db 9cTsQd', 'p1 cc', 'p2 cc', 'd db 3h', 'p1 cc', 'p2 cc', 'd db 9s', 'p1 cc', 'p2 cc', 'p1 sm Ks6s', 'p2 sm Ac5d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 129
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [4940000, 4660000]
+_time = '4:43:48'
+
+[130]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [50000, 100000]
+min_bet = 100000
+starting_stacks = [4660000, 4940000]
+actions = ['d dh p1 KsQd', 'd dh p2 Qs7h', 'p2 cbr 200000', 'p1 cc', 'd db Ts6s4d', 'p1 cc', 'p2 cbr 125000', 'p1 cc', 'd db Th', 'p1 cc', 'p2 cbr 450000', 'p1 cc', 'd db 5d', 'p1 cc', 'p2 cbr 3885000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 130
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3885000, 5715000]
+_time = '4:46:24'
+
+[131]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [50000, 100000]
+min_bet = 100000
+starting_stacks = [5715000, 3885000]
+actions = ['d dh p1 8c4c', 'd dh p2 5h2c', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 131
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5765000, 3835000]
+_time = '4:50:30'
+
+[132]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [50000, 100000]
+min_bet = 100000
+starting_stacks = [3835000, 5765000]
+actions = ['d dh p1 Th4h', 'd dh p2 Tc6d', 'p2 cc', 'p1 cc', 'd db 8s5h9s', 'p1 cc', 'p2 cc', 'd db 9c', 'p1 cc', 'p2 cbr 100000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 132
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3735000, 5865000]
+_time = '4:51:12'
+
+[133]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [50000, 100000]
+min_bet = 100000
+starting_stacks = [5865000, 3735000]
+actions = ['d dh p1 As5h', 'd dh p2 Jc8d', 'p2 cbr 200000', 'p1 cc', 'd db 6d2c5c', 'p1 cc', 'p2 cc', 'd db 7s', 'p1 cbr 150000', 'p2 cbr 600000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 133
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5515000, 4085000]
+_time = '4:53:18'
+
+[134]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [60000, 120000]
+min_bet = 120000
+starting_stacks = [4085000, 5515000]
+actions = ['d dh p1 Ks5d', 'd dh p2 8d7c', 'p2 cc', 'p1 cc', 'd db 4d6h5s', 'p1 cc', 'p2 cbr 125000', 'p1 cc', 'd db 4h', 'p1 cbr 150000', 'p2 cc', 'd db 7h', 'p1 cc', 'p2 cc', 'p1 sm Ks5d', 'p2 sm 8d7c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 134
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3690000, 5910000]
+_time = '4:56:42'
+
+[135]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [60000, 120000]
+min_bet = 120000
+starting_stacks = [5910000, 3690000]
+actions = ['d dh p1 Qs5s', 'd dh p2 Js4d', 'p2 cc', 'p1 cc', 'd db 5cQcAs', 'p1 cc', 'p2 cbr 120000', 'p1 cbr 300000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 135
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [6150000, 3450000]
+_time = '5:01:00'
+
+[136]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [60000, 120000]
+min_bet = 120000
+starting_stacks = [3450000, 6150000]
+actions = ['d dh p1 Kd9d', 'd dh p2 Ts5d', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 136
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3510000, 6090000]
+_time = '5:03:48'
+
+[137]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [60000, 120000]
+min_bet = 120000
+starting_stacks = [6090000, 3510000]
+actions = ['d dh p1 3s3h', 'd dh p2 Js6d', 'p2 cbr 240000', 'p1 cc', 'd db 4c7s8s', 'p1 cc', 'p2 cbr 250000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 137
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [5850000, 3750000]
+_time = '5:04:36'
+
+[138]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [60000, 120000]
+min_bet = 120000
+starting_stacks = [3750000, 5850000]
+actions = ['d dh p1 Ah2c', 'd dh p2 Kd3s', 'p2 cc', 'p1 cc', 'd db 7h4hJd', 'p1 cc', 'p2 cc', 'd db 6s', 'p1 cc', 'p2 cc', 'd db 9s', 'p1 cc', 'p2 cbr 175000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 138
+players = ['JAKA', 'SAMUAL']
+finishing_stacks = [3630000, 5970000]
+_time = '5:07:12'
+
+[139]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [60000, 120000]
+min_bet = 120000
+starting_stacks = [5970000, 3630000]
+actions = ['d dh p1 KdQc', 'd dh p2 As6s', 'p2 cbr 240000', 'p1 cbr 3630000', 'p2 cc', 'p1 sm KdQc', 'p2 sm As6s', 'd db KcAcQh', 'd db 7c', 'd db 3h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 139
+players = ['SAMUAL', 'JAKA']
+finishing_stacks = [9600000, 0]
+_time = '5:10:00'

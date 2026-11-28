@@ -1,0 +1,18 @@
+[1]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [15000, 30000, 0, 0, 0, 0]
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [240000, 1090000, 525000, 180000, 1560000, 1925000]
+actions = ['d dh p1 JhJd', 'd dh p2 Th7d', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 Kh8h', 'd dh p6 6h4c', 'p3 f', 'p4 f', 'p5 cbr 60000', 'p6 f', 'p1 cbr 90000', 'p2 f', 'p5 cc', 'd db QcQh8d', 'p1 cbr 30000', 'p5 cbr 60000', 'p1 cbr 90000', 'p5 cbr 120000', 'p1 cbr 150000', 'p5 cc', 'p1 sm JhJd', 'p5 sm Kh8h', 'd db 5d', 'd db Ks']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #16 $10K Limit Hold'em Championship (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['RACENER', 'MONNETTE', 'SILVER', 'SOMERVILLE', 'KURTZMAN', 'CHAN']
+finishing_stacks = [0, 1060000, 525000, 180000, 1830000, 1925000]
+_time = '0:11:00'
+_note = '''The heads-up flop has a bet and four raises, Racener BET 30,000 (0:11:44), Kurtzman RAISE TO 60,000 (0:12:10), Racener RE-RAISE TO 90,000 (0:12:12), Kurtzman RE-RAISE TO 120K (0:12:26), Racener RAISE ALL-IN 150K (0:12:32) and Kurtzman CALL 30,000 (0:12:46, pot 510,000), which the WSOP limit of one bet and four raises allows even with two players in the hand (2023 Tournament Rule 100b; six players were at the table). Monnette's hand is Th7d, not Td7d (10h 7d at 0:11:12-0:11:14); Kurtzman's 1,830,000 matches the TABLE at 0:14:06.'''

@@ -1,0 +1,35 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [1375000, 22500000, 7900000]
+actions = ['d dh p1 KdJd7s6d', 'd dh p2 7h5s4d3s', 'd dh p3 Ah9s9h3h', 'p3 f', 'p1 cbr 1200000', 'p2 cbr 2000000', 'p1 cc', 'p2 sm 7h5s4d3s', 'p1 sm KdJd7s6d', 'd db Js3c2s', 'd db 6c', 'd db 4s']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #28 $50K Pot-Limit Omaha High Roller (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['LAMB', 'COWEN', 'DUDLEY']
+finishing_stacks = [0, 23875000, 7900000]
+_time = '0:26:00'
+_note = '''Cowen's 3-bet is shown as 3-BET TO 1.38M (0:27:12), only Lamb's all-in total of 1,375,000, since Lamb had 175K left after raising to 1.2M; it is written as the minimum raise to 2M, and PokerKit returns the uncalled 625K. Lamb's CALL ALL-IN 175K (0:27:16) and the board Js3c2s 6c 4s (0:28:26) are as shown, and the chip counts at 0:28:44 (Cowen 23,875,000, Dudley 7,900,000, Lamb out) match.'''
+
+[2]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [12700000, 19075000]
+actions = ['d dh p1 KsKdQc4s', 'd dh p2 Jd9c8d5s', 'p2 cbr 1200000', 'p1 cbr 3600000', 'p2 cc', 'd db 6h7sJs', 'p1 cbr 7700000', 'p2 cbr 15400000', 'p1 cc', 'p2 sm Jd9c8d5s', 'p1 sm KsKdQc4s', 'd db 9d', 'd db 9s']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #28 $50K Pot-Limit Omaha High Roller (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['DUDLEY', 'COWEN']
+finishing_stacks = [0, 31775000]
+_time = '0:38:06'
+_note = '''Cowen's flop raise is shown as RAISE TO 8.6M (0:39:50), only Dudley's all-in total, since Dudley had 900K behind after his pot bet of 7.7M; it is written as the minimum raise to 15.4M, and PokerKit returns the uncalled 6.8M. Dudley's CALL ALL-IN 900K (0:39:52), the board 6h7sJs 9d 9s and Cowen's 31.8M (+12.7M) at 0:40:58 match.'''

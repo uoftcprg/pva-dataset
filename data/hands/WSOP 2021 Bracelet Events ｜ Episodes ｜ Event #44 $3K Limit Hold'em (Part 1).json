@@ -1,0 +1,919 @@
+[
+ {
+  "time": "0:02:04",
+  "variant": "FT",
+  "players": [
+   "HSIUNG",
+   "DENG",
+   "ICHINOSE",
+   "CHANTHABOUASY",
+   "HANSEN",
+   "ERICKSON"
+  ],
+  "starting_stacks": [
+   910000,
+   1200000,
+   870000,
+   205000,
+   1180000,
+   2145000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 30000,
+  "big_bet": 60000,
+  "actions": [
+   "d dh p1 Qs3c",
+   "d dh p2 5h2d",
+   "d dh p4 Th6s",
+   "d dh p5 KdQc",
+   "d dh p6 9d4h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 60000",
+   "p6 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 105000,
+  "error": null
+ },
+ {
+  "time": "0:03:10",
+  "variant": "FT",
+  "players": [
+   "DENG",
+   "ICHINOSE",
+   "CHANTHABOUASY",
+   "HANSEN",
+   "ERICKSON",
+   "HSIUNG"
+  ],
+  "starting_stacks": [
+   1170000,
+   870000,
+   205000,
+   1225000,
+   2145000,
+   895000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 30000,
+  "big_bet": 60000,
+  "actions": [
+   "d dh p1 Kd3s",
+   "d dh p2 AsQc",
+   "d dh p3 9h8h",
+   "d dh p4 Qd2c",
+   "d dh p5 Qh2d",
+   "d dh p6 9s7c",
+   "p3 cbr 60000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 cc",
+   "d db 2s6dKs",
+   "p2 cc",
+   "p3 cbr 30000",
+   "p2 cc",
+   "d db 6c",
+   "p2 cc",
+   "p3 cc",
+   "d db Kc",
+   "p2 cc",
+   "p3 cbr 60000",
+   "p2 cc"
+  ],
+  "pot": 315000,
+  "error": null
+ },
+ {
+  "time": "0:05:38",
+  "variant": "FT",
+  "players": [
+   "ICHINOSE",
+   "CHANTHABOUASY",
+   "HANSEN",
+   "ERICKSON",
+   "HSIUNG",
+   "DENG"
+  ],
+  "starting_stacks": [
+   1035000,
+   55000,
+   1225000,
+   2145000,
+   895000,
+   1155000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 30000,
+  "big_bet": 60000,
+  "actions": [
+   "d dh p1 Ah8h",
+   "d dh p2 QhTs",
+   "d dh p3 7c6h",
+   "d dh p4 4d3h",
+   "d dh p5 Js9d",
+   "d dh p6 Qc6d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 60000",
+   "p6 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 4h7s7d",
+   "p1 cc",
+   "p5 cc",
+   "d db As",
+   "p1 cc",
+   "p5 cc",
+   "d db Jc",
+   "p1 cbr 60000",
+   "p5 f"
+  ],
+  "pot": 235000,
+  "error": null
+ },
+ {
+  "time": "0:09:20",
+  "variant": "FT",
+  "players": [
+   "HSIUNG",
+   "DENG",
+   "ICHINOSE",
+   "HANSEN",
+   "ERICKSON"
+  ],
+  "starting_stacks": [
+   750000,
+   1090000,
+   1265000,
+   1405000,
+   2000000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 40000,
+  "big_bet": 80000,
+  "actions": [
+   "d dh p2 KsKc",
+   "d dh p3 TsTc",
+   "p3 cbr 80000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db Qs6s5h",
+   "p2 cc",
+   "p3 cbr 40000",
+   "p2 cc",
+   "d db 5d",
+   "p2 cc",
+   "p3 cbr 80000",
+   "p2 cbr 160000",
+   "p3 cc",
+   "d db 6d",
+   "p2 cbr 80000",
+   "p3 cc"
+  ],
+  "pot": 740000,
+  "error": null
+ },
+ {
+  "time": "0:12:00",
+  "variant": "FT",
+  "players": [
+   "ICHINOSE",
+   "HANSEN",
+   "ERICKSON",
+   "HSIUNG",
+   "DENG"
+  ],
+  "starting_stacks": [
+   865000,
+   1405000,
+   2000000,
+   790000,
+   1450000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 40000,
+  "big_bet": 80000,
+  "actions": [
+   "d dh p2 QsTc",
+   "d dh p3 QdJd",
+   "p3 cbr 80000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db Qc8s8h",
+   "p2 cc",
+   "p3 cbr 40000",
+   "p2 cc",
+   "d db 3s",
+   "p2 cc",
+   "p3 cbr 80000",
+   "p2 cc",
+   "d db Th",
+   "p2 cbr 80000",
+   "p3 cc"
+  ],
+  "pot": 580000,
+  "error": null
+ },
+ {
+  "time": "0:14:42",
+  "variant": "FT",
+  "players": [
+   "ERICKSON",
+   "HSIUNG",
+   "DENG",
+   "ICHINOSE",
+   "HANSEN"
+  ],
+  "starting_stacks": [
+   1440000,
+   970000,
+   1710000,
+   585000,
+   1805000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 40000,
+  "big_bet": 80000,
+  "actions": [
+   "d dh p1 AhKd",
+   "d dh p2 QcJd",
+   "d dh p3 4d3c",
+   "d dh p4 7d2h",
+   "d dh p5 4s3h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 80000",
+   "p2 cc",
+   "d db KcThAd",
+   "p1 cbr 40000",
+   "p2 cc",
+   "d db 2d",
+   "p1 cbr 80000",
+   "p2 cbr 160000",
+   "p1 cc",
+   "d db Td",
+   "p1 cc",
+   "p2 cbr 80000",
+   "p1 cc"
+  ],
+  "pot": 720000,
+  "error": null
+ },
+ {
+  "time": "0:18:00",
+  "variant": "FT",
+  "players": [
+   "HSIUNG",
+   "DENG",
+   "ICHINOSE",
+   "HANSEN",
+   "ERICKSON"
+  ],
+  "starting_stacks": [
+   1330000,
+   1710000,
+   585000,
+   1805000,
+   1080000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 40000,
+  "big_bet": 80000,
+  "actions": [
+   "d dh p1 3s2d",
+   "d dh p2 AcQh",
+   "d dh p5 JhTc",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 80000",
+   "p1 f",
+   "p2 cbr 120000",
+   "p5 cc",
+   "d db 9s8d4s",
+   "p2 cbr 40000",
+   "p5 cc",
+   "d db 6c",
+   "p2 cbr 80000",
+   "p5 cc",
+   "d db 6s",
+   "p2 cc",
+   "p5 cbr 80000",
+   "p2 cc"
+  ],
+  "pot": 660000,
+  "error": null
+ },
+ {
+  "time": "0:21:24",
+  "variant": "FT",
+  "players": [
+   "ERICKSON",
+   "HSIUNG",
+   "DENG",
+   "ICHINOSE",
+   "HANSEN"
+  ],
+  "starting_stacks": [
+   720000,
+   1370000,
+   1970000,
+   725000,
+   1725000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "actions": [
+   "d dh p1 Jc8h",
+   "d dh p2 3s3c",
+   "d dh p3 9c6d",
+   "d dh p4 Ks7s",
+   "d dh p5 9d8s",
+   "p3 f",
+   "p4 cbr 100000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 4s9hAs",
+   "p2 cc",
+   "p4 cbr 50000",
+   "p2 cbr 100000",
+   "p4 cc",
+   "d db Kh",
+   "p2 cbr 100000",
+   "p4 cc",
+   "d db 7c",
+   "p2 cc",
+   "p4 cbr 100000",
+   "p2 f"
+  ],
+  "pot": 725000,
+  "error": null
+ },
+ {
+  "time": "0:23:32",
+  "variant": "FT",
+  "players": [
+   "HSIUNG",
+   "DENG",
+   "ICHINOSE",
+   "HANSEN",
+   "ERICKSON"
+  ],
+  "starting_stacks": [
+   1070000,
+   1970000,
+   1050000,
+   1725000,
+   695000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "actions": [
+   "d dh p1 Js4c",
+   "d dh p2 Th8h",
+   "d dh p3 Qd3h",
+   "d dh p4 8s3s",
+   "d dh p5 Kh2c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 75000,
+  "error": null
+ },
+ {
+  "time": "0:24:16",
+  "variant": "FT",
+  "players": [
+   "DENG",
+   "ICHINOSE",
+   "HANSEN",
+   "ERICKSON",
+   "HSIUNG"
+  ],
+  "starting_stacks": [
+   1995000,
+   1050000,
+   1725000,
+   695000,
+   1045000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "actions": [
+   "d dh p1 AdKc",
+   "d dh p2 Ah9c",
+   "d dh p3 8c3c",
+   "d dh p4 QhQc",
+   "d dh p5 Tc5s",
+   "p3 f",
+   "p4 cbr 100000",
+   "p5 f",
+   "p1 cbr 150000",
+   "p2 f",
+   "p4 cc",
+   "d db 4c7d3h",
+   "p1 cbr 50000",
+   "p4 cc",
+   "d db 5d",
+   "p1 cc",
+   "p4 cbr 100000",
+   "p1 cc",
+   "d db 8s",
+   "p1 cc",
+   "p4 cbr 100000",
+   "p1 cc"
+  ],
+  "pot": 850000,
+  "error": null
+ },
+ {
+  "time": "0:27:36",
+  "variant": "FT",
+  "players": [
+   "ERICKSON",
+   "HSIUNG",
+   "DENG",
+   "ICHINOSE",
+   "HANSEN"
+  ],
+  "starting_stacks": [
+   1045000,
+   870000,
+   1595000,
+   1050000,
+   1950000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "actions": [
+   "d dh p1 Jd4h",
+   "d dh p2 8h8d",
+   "d dh p3 Kc5d",
+   "d dh p4 AsQh",
+   "d dh p5 Qd8c",
+   "p3 f",
+   "p4 cbr 100000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 9h9c5h",
+   "p2 cc",
+   "p4 cc",
+   "d db 6h",
+   "p2 cbr 100000",
+   "p4 cc",
+   "d db Ad",
+   "p2 cc",
+   "p4 cbr 100000",
+   "p2 cc"
+  ],
+  "pot": 625000,
+  "error": null
+ },
+ {
+  "time": "0:30:06",
+  "variant": "FT",
+  "players": [
+   "HANSEN",
+   "ERICKSON",
+   "HSIUNG",
+   "DENG",
+   "ICHINOSE"
+  ],
+  "starting_stacks": [
+   1900000,
+   1020000,
+   445000,
+   1495000,
+   1650000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "actions": [
+   "d dh p1 6d3d",
+   "d dh p2 KcTs",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cbr 100000",
+   "p1 cc",
+   "d db 4sKd8d",
+   "p1 cc",
+   "p2 cbr 50000",
+   "p1 cc",
+   "d db 3s",
+   "p1 cbr 100000",
+   "p2 cc",
+   "d db 9d",
+   "p1 cbr 100000",
+   "p2 cc"
+  ],
+  "pot": 700000,
+  "error": null
+ },
+ {
+  "time": "0:32:08",
+  "variant": "FT",
+  "players": [
+   "HSIUNG",
+   "DENG",
+   "ICHINOSE",
+   "HANSEN",
+   "ERICKSON"
+  ],
+  "starting_stacks": [
+   570000,
+   1720000,
+   1600000,
+   1975000,
+   645000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "actions": [
+   "d dh p1 Th9s",
+   "d dh p2 9h5h",
+   "d dh p3 8c6d",
+   "d dh p4 JsJc",
+   "d dh p5 4c2h",
+   "p3 f",
+   "p4 cbr 100000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 8dAhQh",
+   "p2 cc",
+   "p4 cbr 50000",
+   "p2 cc",
+   "d db Qd",
+   "p2 cc",
+   "p4 cc",
+   "d db Ks",
+   "p2 cbr 100000",
+   "p4 cc"
+  ],
+  "pot": 525000,
+  "error": null
+ },
+ {
+  "time": "0:34:24",
+  "variant": "FT",
+  "players": [
+   "HSIUNG",
+   "DENG",
+   "ICHINOSE",
+   "HANSEN",
+   "ERICKSON"
+  ],
+  "starting_stacks": [
+   570000,
+   1820000,
+   1300000,
+   2325000,
+   495000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "actions": [
+   "d dh p2 KcQs",
+   "d dh p3 AdAc",
+   "p3 cbr 100000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db Ks9d9s",
+   "p2 cc",
+   "p3 cbr 50000",
+   "p2 cbr 100000",
+   "p3 cc",
+   "d db 3d",
+   "p2 cbr 100000",
+   "p3 cbr 200000",
+   "p2 cc",
+   "d db Qh",
+   "p2 cc",
+   "p3 cbr 100000",
+   "p2 cc"
+  ],
+  "pot": 1025000,
+  "error": null
+ },
+ {
+  "time": "0:37:44",
+  "variant": "FT",
+  "players": [
+   "HSIUNG",
+   "DENG",
+   "ICHINOSE",
+   "HANSEN",
+   "ERICKSON"
+  ],
+  "starting_stacks": [
+   495000,
+   1445000,
+   1875000,
+   2275000,
+   420000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 60000,
+  "big_bet": 120000,
+  "actions": [
+   "d dh p1 KdTc",
+   "d dh p2 6h2c",
+   "d dh p5 2s2h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 120000",
+   "p1 cbr 180000",
+   "p2 f",
+   "p5 cc",
+   "d db 4s6d9c",
+   "p1 cbr 60000",
+   "p5 cbr 120000",
+   "p1 cc",
+   "d db Jh",
+   "p1 cc",
+   "p5 cbr 120000",
+   "p1 f"
+  ],
+  "pot": 780000,
+  "error": null
+ },
+ {
+  "time": "0:41:22",
+  "variant": "FT",
+  "players": [
+   "DENG",
+   "ICHINOSE",
+   "HANSEN",
+   "ERICKSON",
+   "HSIUNG"
+  ],
+  "starting_stacks": [
+   1385000,
+   1875000,
+   2275000,
+   780000,
+   195000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 60000,
+  "big_bet": 120000,
+  "actions": [
+   "d dh p1 4s2c",
+   "d dh p2 Qh5s",
+   "d dh p3 8s4h",
+   "d dh p4 Kd3s",
+   "d dh p5 Qc9d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 120000",
+   "p1 f",
+   "p2 cc",
+   "d db 5c6cQs",
+   "p2 cc",
+   "p5 cbr 60000",
+   "p2 cbr 120000",
+   "p5 cc",
+   "d db 4c",
+   "d db Ah"
+  ],
+  "pot": 420000,
+  "error": "ValueError('the pot is 450000, but 420000 is shown')"
+ }
+]

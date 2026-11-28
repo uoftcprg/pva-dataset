@@ -1,0 +1,251 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 60000, 0, 0, 0, 0]
+blinds_or_straddles = [30000, 60000, 0, 0, 0, 0]
+min_bet = 60000
+starting_stacks = [2720000, 975000, 755000, 6905000, 1530000, 1200000]
+actions = ['d dh p1 Ac9h', 'd dh p2 Qh9c', 'd dh p3 8h7d', 'd dh p4 Js2s', 'd dh p5 3d3c', 'd dh p6 Td3h', 'p3 f', 'p4 f', 'p5 cbr 150000', 'p6 f', 'p1 f', 'p2 cc', 'd db Ah6hKh', 'p2 cc', 'p5 cc', 'd db 4c', 'p2 cbr 200000', 'p5 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #79 $1,979 Poker Hall of Fame Bounty (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 1
+players = ['TORRE', 'UNDERWOOD', 'RIVERA', 'SCHEMION', 'ALEXANDER', 'WONG']
+finishing_stacks = [2690000, 1155000, 755000, 6905000, 1380000, 1200000]
+_time = '0:02:12'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [1155000, 755000, 6905000, 1380000, 1200000, 2690000]
+actions = ['d dh p1 Ah6s', 'd dh p2 Jd7s', 'd dh p3 QdJc', 'd dh p4 Kd7h', 'd dh p5 KsQh', 'd dh p6 QsTd', 'p3 cbr 160000', 'p4 f', 'p5 cbr 1200000', 'p6 f', 'p1 f', 'p2 f', 'p3 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #79 $1,979 Poker Hall of Fame Bounty (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 2
+players = ['UNDERWOOD', 'RIVERA', 'SCHEMION', 'ALEXANDER', 'WONG', 'TORRE']
+finishing_stacks = [1115000, 595000, 6745000, 1380000, 1560000, 2690000]
+_time = '0:05:36'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [595000, 6745000, 1380000, 1560000, 2690000, 1115000]
+actions = ['d dh p1 Kd3c', 'd dh p2 Td7d', 'd dh p3 JsTs', 'd dh p4 8h3d', 'd dh p5 Kh6d', 'd dh p6 Ah2d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 595000', 'p2 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #79 $1,979 Poker Hall of Fame Bounty (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 3
+players = ['RIVERA', 'SCHEMION', 'ALEXANDER', 'WONG', 'TORRE', 'UNDERWOOD']
+finishing_stacks = [755000, 6585000, 1380000, 1560000, 2690000, 1115000]
+_time = '0:06:24'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [2770000, 1315000, 955000, 6545000, 1180000, 1320000]
+actions = ['d dh p1 7c6d', 'd dh p2 8c7h', 'd dh p3 Qh8s', 'd dh p4 Qc4d', 'd dh p5 Tc9h', 'd dh p6 Ah5s', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 160000', 'p1 f', 'p2 cc', 'd db Ts2dQd', 'p2 cc', 'p6 cbr 140000', 'p2 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #79 $1,979 Poker Hall of Fame Bounty (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 4
+players = ['TORRE', 'UNDERWOOD', 'RIVERA', 'SCHEMION', 'ALEXANDER', 'WONG']
+finishing_stacks = [2730000, 1075000, 955000, 6545000, 1180000, 1600000]
+_time = '0:09:24'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [1075000, 955000, 6545000, 1180000, 1600000, 2730000]
+actions = ['d dh p1 9c2h', 'd dh p2 3c2d', 'd dh p3 Qs7s', 'd dh p4 Tc9d', 'd dh p5 8c4d', 'd dh p6 ThTd', 'p3 cbr 160000', 'p4 f', 'p5 f', 'p6 cc', 'p1 f', 'p2 f', 'd db 7h8sAs', 'p3 cbr 235000', 'p6 cc', 'd db 3h', 'p3 cc', 'p6 cc', 'd db Ac', 'p3 cc', 'p6 cc', 'p3 sm Qs7s', 'p6 sm ThTd']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #79 $1,979 Poker Hall of Fame Bounty (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 5
+players = ['UNDERWOOD', 'RIVERA', 'SCHEMION', 'ALEXANDER', 'WONG', 'TORRE']
+finishing_stacks = [1035000, 795000, 6150000, 1180000, 1600000, 3325000]
+_time = '0:11:52'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [1075000, 955000, 5950000, 1180000, 1400000, 3525000]
+actions = ['d dh p1 ????', 'd dh p2 QhTs', 'd dh p3 Ad2d', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 Ac8c', 'p3 cbr 160000', 'p4 f', 'p5 f', 'p6 cc', 'p1 f', 'p2 cc', 'd db 8h9c5h', 'p2 cc', 'p3 cc', 'p6 cbr 225000', 'p2 cc', 'p3 f', 'd db Td', 'p2 cbr 490000', 'p6 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #79 $1,979 Poker Hall of Fame Bounty (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 6
+players = ['UNDERWOOD', 'RIVERA', 'SCHEMION', 'ALEXANDER', 'WONG', 'TORRE']
+finishing_stacks = [1035000, 1540000, 5790000, 1180000, 1400000, 3140000]
+_time = '0:17:24'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [1540000, 5790000, 1180000, 1400000, 3140000, 1035000]
+actions = ['d dh p1 Qd5h', 'd dh p2 Ah3c', 'd dh p3 Jc8h', 'd dh p4 Ad5d', 'd dh p5 Js4s', 'd dh p6 Jd8d', 'p3 f', 'p4 cc', 'p5 f', 'p6 f', 'p1 f', 'p2 cbr 1400000', 'p4 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #79 $1,979 Poker Hall of Fame Bounty (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 7
+players = ['RIVERA', 'SCHEMION', 'ALEXANDER', 'WONG', 'TORRE', 'UNDERWOOD']
+finishing_stacks = [1500000, 5910000, 1180000, 1320000, 3140000, 1035000]
+_time = '0:21:00'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [1020000, 1320000, 3140000, 1235000, 1500000, 5870000]
+actions = ['d dh p1 Qd3d', 'd dh p2 Ks5d', 'd dh p3 7s7h', 'd dh p4 6h3s', 'd dh p5 6s2h', 'd dh p6 AdKd', 'p3 cbr 160000', 'p4 f', 'p5 f', 'p6 cc', 'p1 f', 'p2 f', 'd db 8s4c9h', 'p3 cc', 'p6 cc', 'd db Th', 'p3 cc', 'p6 cc', 'd db 4s', 'p3 cbr 160000', 'p6 cc', 'p3 sm 7s7h', 'p6 sm']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #79 $1,979 Poker Hall of Fame Bounty (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 8
+players = ['ALEXANDER', 'WONG', 'TORRE', 'UNDERWOOD', 'RIVERA', 'SCHEMION']
+finishing_stacks = [980000, 1160000, 3660000, 1235000, 1500000, 5550000]
+_time = '0:24:22'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [1300000, 5550000, 1230000, 1360000, 3410000, 1235000]
+actions = ['d dh p1 Js6d', 'd dh p2 6s6c', 'd dh p3 ????', 'd dh p4 QcJc', 'd dh p5 Tc8s', 'd dh p6 Jd4h', 'p3 f', 'p4 cbr 1360000', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'p4 sm QcJc', 'p2 sm 6s6c', 'd db 7dAhAs', 'd db 5h', 'd db Ac']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #79 $1,979 Poker Hall of Fame Bounty (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 9
+players = ['RIVERA', 'SCHEMION', 'ALEXANDER', 'WONG', 'TORRE', 'UNDERWOOD']
+finishing_stacks = [1250000, 6960000, 1230000, 0, 3410000, 1235000]
+_time = '0:29:26'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [6960000, 1230000, 3410000, 1235000, 1250000]
+actions = ['d dh p1 ????', 'd dh p2 As7s', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 JdJc', 'p3 f', 'p4 f', 'p5 cbr 225000', 'p1 f', 'p2 cbr 1130000', 'p5 cc', 'p2 sm As7s', 'p5 sm JdJc', 'd db Ks9d6h', 'd db Kh', 'd db 6s']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #79 $1,979 Poker Hall of Fame Bounty (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 10
+players = ['SCHEMION', 'ALEXANDER', 'TORRE', 'UNDERWOOD', 'RIVERA']
+finishing_stacks = [6910000, 0, 3410000, 1235000, 2530000]
+_time = '0:33:38'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0]
+min_bet = 100000
+starting_stacks = [3210000, 1235000, 3530000, 6110000]
+actions = ['d dh p1 9h8s', 'd dh p2 KcQh', 'd dh p3 ????', 'd dh p4 ????', 'p3 f', 'p4 f', 'p1 cbr 1135000', 'p2 cc', 'p1 sm 9h8s', 'p2 sm KcQh', 'd db 2c4c4d', 'd db Qd', 'd db Kh']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #79 $1,979 Poker Hall of Fame Bounty (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 11
+players = ['TORRE', 'UNDERWOOD', 'RIVERA', 'SCHEMION']
+finishing_stacks = [2075000, 2370000, 3530000, 6110000]
+_time = '0:36:52'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0]
+min_bet = 100000
+starting_stacks = [3330000, 6360000, 2320000, 2075000]
+actions = ['d dh p1 AhJd', 'd dh p2 8s5d', 'd dh p3 ????', 'd dh p4 ????', 'p3 f', 'p4 f', 'p1 cc', 'p2 cc', 'd db KhQc8d', 'p1 cc', 'p2 cc', 'd db 4c', 'p1 cc', 'p2 cc', 'd db Ks', 'p1 cbr 100000', 'p2 cc', 'p1 sm AhJd', 'p2 sm 8s5d']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #79 $1,979 Poker Hall of Fame Bounty (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 12
+players = ['RIVERA', 'SCHEMION', 'UNDERWOOD', 'TORRE']
+finishing_stacks = [3130000, 6560000, 2320000, 2075000]
+_time = '0:39:10'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0]
+min_bet = 100000
+starting_stacks = [6560000, 2075000, 2320000, 3130000]
+actions = ['d dh p1 4h2s', 'd dh p2 Ts6h', 'd dh p3 As6d', 'd dh p4 Ks4s', 'p3 f', 'p4 cbr 225000', 'p1 f', 'p2 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #79 $1,979 Poker Hall of Fame Bounty (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 13
+players = ['SCHEMION', 'TORRE', 'UNDERWOOD', 'RIVERA']
+finishing_stacks = [6510000, 1875000, 2320000, 3380000]
+_time = '0:39:48'
+
+[14]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0]
+min_bet = 100000
+starting_stacks = [1875000, 2320000, 3380000, 6510000]
+actions = ['d dh p1 Td4c', 'd dh p2 9c8s', 'd dh p3 As8c', 'd dh p4 Kh6h', 'p3 cbr 200000', 'p4 cc', 'p1 f', 'p2 f', 'd db Tc3c6d', 'p3 cc', 'p4 cbr 215000', 'p3 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #79 $1,979 Poker Hall of Fame Bounty (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 14
+players = ['TORRE', 'UNDERWOOD', 'RIVERA', 'SCHEMION']
+finishing_stacks = [1825000, 2120000, 3180000, 6960000]
+_time = '0:41:48'

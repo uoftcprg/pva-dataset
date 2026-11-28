@@ -1,0 +1,18 @@
+[1]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [30000, 60000, 0, 0, 0]
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [1385000, 1875000, 2275000, 780000, 195000]
+actions = ['d dh p1 4s2c', 'd dh p2 Qh5s', 'd dh p3 8s4h', 'd dh p4 Kd3s', 'd dh p5 Qc9d', 'p3 f', 'p4 f', 'p5 cbr 120000', 'p1 f', 'p2 cc', 'd db 5c6cQs', 'p2 cc', 'p5 cbr 60000', 'p2 cbr 120000', 'p5 cc', 'p2 sm Qh5s', 'p5 sm Qc9d', 'd db 4c', 'd db Ah']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #44 $3K Limit Hold'em (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['DENG', 'ICHINOSE', 'HANSEN', 'ERICKSON', 'HSIUNG']
+finishing_stacks = [1355000, 2100000, 2275000, 780000, 0]
+_time = '0:41:22'
+_note = '''No change to the hand: Ichinose's flop raise is shown as RAISE TO 75,000 (0:42:16) because Hsiung had only 15K left (CALL ALL-IN 15,000, 0:42:18); in limit it is a full raise to 120K, and the shown POT 420,000 (0:42:18-0:43:16) leaves out the returned 45K. Finishing stacks match the TABLE at 0:43:24.'''

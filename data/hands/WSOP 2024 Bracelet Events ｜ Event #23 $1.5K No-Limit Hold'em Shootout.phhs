@@ -1,0 +1,2123 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [4000000, 2010000, 2520000, 6190000, 10145000, 12080000, 1435000]
+actions = ['d dh p1 Ts8s', 'd dh p2 Td5s', 'd dh p3 9c6d', 'd dh p4 JdTc', 'd dh p5 6c3s', 'd dh p6 Js8h', 'd dh p7 Jh7s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 cbr 1910000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 1
+players = ['SEPIOL', 'RAGOZZINI', 'AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'DIXON']
+finishing_stacks = [4200000, 1810000, 2520000, 6190000, 10145000, 12080000, 1435000]
+_time = '0:00:58'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [1810000, 2520000, 6190000, 10145000, 12080000, 1435000, 4200000]
+actions = ['d dh p1 Ts3s', 'd dh p2 6c4s', 'd dh p3 Ah4c', 'd dh p4 Qc2s', 'd dh p5 Ac6s', 'd dh p6 9h3d', 'd dh p7 8h8c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 200000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 2
+players = ['RAGOZZINI', 'AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'DIXON', 'SEPIOL']
+finishing_stacks = [1760000, 2320000, 6190000, 10145000, 12080000, 1435000, 4450000]
+_time = '0:02:06'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [2320000, 6190000, 10145000, 12080000, 1435000, 4450000, 1760000]
+actions = ['d dh p1 KsJd', 'd dh p2 Kh3d', 'd dh p3 Tc7s', 'd dh p4 KdTs', 'd dh p5 9d2h', 'd dh p6 Th2s', 'd dh p7 8s5d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 cc', 'p2 cc', 'd db 7c8dQd', 'p1 cc', 'p2 cc', 'd db Qs', 'p1 cc', 'p2 cc', 'd db Kc', 'p1 cbr 200000', 'p2 cc', 'p1 sm KsJd', 'p2 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 3
+players = ['AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'DIXON', 'SEPIOL', 'RAGOZZINI']
+finishing_stacks = [2720000, 5790000, 10145000, 12080000, 1435000, 4450000, 1760000]
+_time = '0:03:30'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [5790000, 10145000, 12080000, 1435000, 4450000, 1760000, 2720000]
+actions = ['d dh p1 Kc4d', 'd dh p2 As9s', 'd dh p3 9d4h', 'd dh p4 Jc2c', 'd dh p5 Kd7d', 'd dh p6 8c4s', 'd dh p7 ????', 'p3 f', 'p4 f', 'p5 cbr 250000', 'p6 f', 'p7 f', 'p1 f', 'p2 cc', 'd db 7c8h3c', 'p2 cc', 'p5 cbr 325000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 4
+players = ['DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'DIXON', 'SEPIOL', 'RAGOZZINI', 'AUSMUS']
+finishing_stacks = [5730000, 9775000, 12080000, 1435000, 4880000, 1760000, 2720000]
+_time = '0:06:00'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [9775000, 12080000, 1435000, 4880000, 1760000, 2720000, 5730000]
+actions = ['d dh p1 QsJc', 'd dh p2 AsKc', 'd dh p3 Ah3h', 'd dh p4 Tc5c', 'd dh p5 Qc8s', 'd dh p6 8c6c', 'd dh p7 8h6d', 'p3 cc', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 cc', 'p2 cbr 725000', 'p3 f', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 5
+players = ['STRELITZ', 'NATIVIDAD', 'DIXON', 'SEPIOL', 'RAGOZZINI', 'AUSMUS', 'DAVIDSON']
+finishing_stacks = [9655000, 12320000, 1315000, 4880000, 1760000, 2720000, 5730000]
+_time = '0:08:06'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [12320000, 1315000, 4880000, 1760000, 2720000, 5730000, 9655000]
+actions = ['d dh p1 Ad2s', 'd dh p2 Td5s', 'd dh p3 3c2d', 'd dh p4 9c4s', 'd dh p5 9s7c', 'd dh p6 As5d', 'd dh p7 Jh6h', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 250000', 'p7 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 6
+players = ['NATIVIDAD', 'DIXON', 'SEPIOL', 'RAGOZZINI', 'AUSMUS', 'DAVIDSON', 'STRELITZ']
+finishing_stacks = [12260000, 1075000, 4880000, 1760000, 2720000, 6030000, 9655000]
+_time = '0:11:18'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [1075000, 4880000, 1760000, 2720000, 6030000, 9655000, 12260000]
+actions = ['d dh p1 9c5d', 'd dh p2 Td3h', 'd dh p3 Js6c', 'd dh p4 8d6h', 'd dh p5 5h3c', 'd dh p6 Ks5s', 'd dh p7 8h4d', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 240000', 'p7 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 7
+players = ['DIXON', 'SEPIOL', 'RAGOZZINI', 'AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD']
+finishing_stacks = [1015000, 4640000, 1760000, 2720000, 6030000, 9955000, 12260000]
+_time = '0:13:12'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [4640000, 1760000, 2720000, 6030000, 9955000, 12260000, 1015000]
+actions = ['d dh p1 8d7h', 'd dh p2 Th5c', 'd dh p3 QdQc', 'd dh p4 4s3h', 'd dh p5 ????', 'd dh p6 8c4d', 'd dh p7 9d2h', 'p3 cbr 240000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 8
+players = ['SEPIOL', 'RAGOZZINI', 'AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'DIXON']
+finishing_stacks = [4580000, 1520000, 3020000, 6030000, 9955000, 12260000, 1015000]
+_time = '0:14:12'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [1520000, 3020000, 6030000, 9955000, 12260000, 1015000, 4580000]
+actions = ['d dh p1 8d3s', 'd dh p2 7h2s', 'd dh p3 As9c', 'd dh p4 QhTd', 'd dh p5 7s2h', 'd dh p6 Th4d', 'd dh p7 QcJs', 'p3 cbr 240000', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 710000', 'p1 f', 'p2 f', 'p3 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 9
+players = ['RAGOZZINI', 'AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'DIXON', 'SEPIOL']
+finishing_stacks = [1460000, 2780000, 5790000, 9955000, 12260000, 1015000, 5120000]
+_time = '0:15:42'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [2780000, 5790000, 9955000, 12260000, 1015000, 5120000, 1460000]
+actions = ['d dh p1 5c4d', 'd dh p2 7d2d', 'd dh p3 Th4c', 'd dh p4 Ad6d', 'd dh p5 QcJh', 'd dh p6 8s5s', 'd dh p7 9s4s', 'p3 f', 'p4 cbr 240000', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 10
+players = ['AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'DIXON', 'SEPIOL', 'RAGOZZINI']
+finishing_stacks = [2720000, 5550000, 9955000, 12560000, 1015000, 5120000, 1460000]
+_time = '0:17:36'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [5550000, 9955000, 12560000, 1015000, 5120000, 1460000, 2720000]
+actions = ['d dh p1 9d4h', 'd dh p2 Ad8h', 'd dh p3 2h2d', 'd dh p4 5h3s', 'd dh p5 Kd8d', 'd dh p6 8c5d', 'd dh p7 AhKc', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 280000', 'p1 f', 'p2 cbr 2720000', 'p7 cc', 'p2 sm Ad8h', 'p7 sm AhKc', 'd db Qc4c6h', 'd db As', 'd db Jc']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 11
+players = ['DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'DIXON', 'SEPIOL', 'RAGOZZINI', 'AUSMUS']
+finishing_stacks = [5490000, 7115000, 12560000, 1015000, 5120000, 1460000, 5620000]
+_time = '0:19:18'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [7115000, 12560000, 1015000, 5120000, 1460000, 5620000, 5490000]
+actions = ['d dh p1 3h2s', 'd dh p2 Th7d', 'd dh p3 Ks3s', 'd dh p4 QsTd', 'd dh p5 KdQd', 'd dh p6 8s6d', 'd dh p7 TsTc', 'p3 f', 'p4 cbr 250000', 'p5 cbr 725000', 'p6 f', 'p7 f', 'p1 f', 'p2 f', 'p4 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 12
+players = ['STRELITZ', 'NATIVIDAD', 'DIXON', 'SEPIOL', 'RAGOZZINI', 'AUSMUS', 'DAVIDSON']
+finishing_stacks = [7055000, 12320000, 1015000, 4870000, 2010000, 5620000, 5490000]
+_time = '0:23:24'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [12320000, 1015000, 4870000, 2010000, 5620000, 5490000, 7055000]
+actions = ['d dh p1 As7s', 'd dh p2 Td6c', 'd dh p3 ????', 'd dh p4 Ad9h', 'd dh p5 Ks7c', 'd dh p6 8h3s', 'd dh p7 9d8c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 240000', 'p1 cbr 725000', 'p2 f', 'p7 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 13
+players = ['NATIVIDAD', 'DIXON', 'SEPIOL', 'RAGOZZINI', 'AUSMUS', 'DAVIDSON', 'STRELITZ']
+finishing_stacks = [12800000, 775000, 4870000, 2010000, 5620000, 5490000, 6815000]
+_time = '0:27:30'
+
+[14]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [775000, 4870000, 2010000, 5620000, 5490000, 6815000, 12800000]
+actions = ['d dh p1 AhKc', 'd dh p2 5d2h', 'd dh p3 Jc3d', 'd dh p4 9h4c', 'd dh p5 Td8s', 'd dh p6 9s2s', 'd dh p7 6s2d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 cbr 600000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 14
+players = ['DIXON', 'SEPIOL', 'RAGOZZINI', 'AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD']
+finishing_stacks = [1015000, 4630000, 2010000, 5620000, 5490000, 6815000, 12800000]
+_time = '0:29:48'
+
+[15]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [4630000, 2010000, 5620000, 5490000, 6815000, 12800000, 1015000]
+actions = ['d dh p1 QcJs', 'd dh p2 Kc6d', 'd dh p3 7s4d', 'd dh p4 ????', 'd dh p5 As9c', 'd dh p6 AdJc', 'd dh p7 Jd5d', 'p3 f', 'p4 f', 'p5 cbr 240000', 'p6 f', 'p7 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 15
+players = ['SEPIOL', 'RAGOZZINI', 'AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'DIXON']
+finishing_stacks = [4570000, 1770000, 5620000, 5490000, 7115000, 12800000, 1015000]
+_time = '0:31:42'
+
+[16]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [1770000, 5620000, 5490000, 7115000, 12800000, 1015000, 4570000]
+actions = ['d dh p1 Kc7h', 'd dh p2 AhJc', 'd dh p3 6c3c', 'd dh p4 As7d', 'd dh p5 6h2h', 'd dh p6 6s4h', 'd dh p7 9c3s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 cbr 320000', 'p2 cbr 1770000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 16
+players = ['RAGOZZINI', 'AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'DIXON', 'SEPIOL']
+finishing_stacks = [1450000, 5940000, 5490000, 7115000, 12800000, 1015000, 4570000]
+_time = '0:33:48'
+
+[17]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [5940000, 5490000, 7115000, 12800000, 1015000, 4570000, 1450000]
+actions = ['d dh p1 8d4d', 'd dh p2 9s5c', 'd dh p3 Jc5s', 'd dh p4 8h2h', 'd dh p5 Qd2d', 'd dh p6 6s4s', 'd dh p7 Ad5h', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 250000', 'p7 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 17
+players = ['AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'DIXON', 'SEPIOL', 'RAGOZZINI']
+finishing_stacks = [5880000, 5250000, 7115000, 12800000, 1015000, 4870000, 1450000]
+_time = '0:36:06'
+
+[18]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [5250000, 7115000, 12800000, 1015000, 4870000, 1450000, 5880000]
+actions = ['d dh p1 Ad2s', 'd dh p2 4c2h', 'd dh p3 KsTd', 'd dh p4 7c6c', 'd dh p5 Tc7h', 'd dh p6 Jc6s', 'd dh p7 9h7s', 'p3 f', 'p4 cbr 240000', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 18
+players = ['DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'DIXON', 'SEPIOL', 'RAGOZZINI', 'AUSMUS']
+finishing_stacks = [5190000, 6875000, 12800000, 1315000, 4870000, 1450000, 5880000]
+_time = '0:37:36'
+
+[19]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [6875000, 12800000, 1315000, 4870000, 1450000, 5880000, 5190000]
+actions = ['d dh p1 ????', 'd dh p2 KhQc', 'd dh p3 Ah2c', 'd dh p4 ????', 'd dh p5 Ts5h', 'd dh p6 As5d', 'd dh p7 Qs2d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 250000', 'p1 f', 'p2 cc', 'd db 7sTdJd', 'p2 cc', 'p7 cc', 'd db 2s', 'p2 cc', 'p7 cbr 340000', 'p2 cbr 1040000', 'p7 cc', 'd db Jc', 'p2 cbr 3900000', 'p7 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 19
+players = ['STRELITZ', 'NATIVIDAD', 'DIXON', 'SEPIOL', 'RAGOZZINI', 'AUSMUS', 'DAVIDSON']
+finishing_stacks = [6815000, 14150000, 1315000, 4870000, 1450000, 5880000, 3900000]
+_time = '0:39:42'
+
+[20]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [14150000, 1315000, 4870000, 1450000, 5880000, 3900000, 6815000]
+actions = ['d dh p1 ????', 'd dh p2 8d6h', 'd dh p3 Kc5h', 'd dh p4 9s2c', 'd dh p5 7h3d', 'd dh p6 8h3h', 'd dh p7 9h2d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 cbr 1195000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 20
+players = ['NATIVIDAD', 'DIXON', 'SEPIOL', 'RAGOZZINI', 'AUSMUS', 'DAVIDSON', 'STRELITZ']
+finishing_stacks = [14390000, 1075000, 4870000, 1450000, 5880000, 3900000, 6815000]
+_time = '0:46:12'
+
+[21]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [1075000, 4870000, 1450000, 5880000, 3900000, 6815000, 14390000]
+actions = ['d dh p1 9d6h', 'd dh p2 As4h', 'd dh p3 AhJc', 'd dh p4 Kc6c', 'd dh p5 Ks4s', 'd dh p6 ????', 'd dh p7 Kh7c', 'p3 cbr 240000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 21
+players = ['DIXON', 'SEPIOL', 'RAGOZZINI', 'AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD']
+finishing_stacks = [1015000, 4630000, 1750000, 5880000, 3900000, 6815000, 14390000]
+_time = '0:47:48'
+
+[22]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [4630000, 1750000, 5880000, 3900000, 6815000, 14390000, 1015000]
+actions = ['d dh p1 Qc9s', 'd dh p2 Jd3d', 'd dh p3 As4c', 'd dh p4 Kh2s', 'd dh p5 Ts6s', 'd dh p6 6h4h', 'd dh p7 Kd5d', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 330000', 'p7 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 22
+players = ['SEPIOL', 'RAGOZZINI', 'AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'DIXON']
+finishing_stacks = [4570000, 1510000, 5880000, 3900000, 6815000, 14690000, 1015000]
+_time = '0:49:36'
+
+[23]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [1510000, 5880000, 3900000, 6815000, 14690000, 1015000, 4570000]
+actions = ['d dh p1 6c3c', 'd dh p2 5c4s', 'd dh p3 Tc7d', 'd dh p4 7h6h', 'd dh p5 AhTs', 'd dh p6 QcJs', 'd dh p7 Kd6s', 'p3 f', 'p4 cbr 325000', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 23
+players = ['RAGOZZINI', 'AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'DIXON', 'SEPIOL']
+finishing_stacks = [1430000, 5560000, 3900000, 7215000, 14690000, 1015000, 4570000]
+_time = '0:52:42'
+
+[24]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [5560000, 3900000, 7215000, 14690000, 1015000, 4570000, 1430000]
+actions = ['d dh p1 Jc4c', 'd dh p2 Jh4d', 'd dh p3 5d3s', 'd dh p4 AcTh', 'd dh p5 9h7s', 'd dh p6 ????', 'd dh p7 Tc3h', 'p3 f', 'p4 cbr 330000', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 24
+players = ['AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'DIXON', 'SEPIOL', 'RAGOZZINI']
+finishing_stacks = [5480000, 3580000, 7215000, 15090000, 1015000, 4570000, 1430000]
+_time = '0:53:54'
+
+[25]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [3580000, 7215000, 15090000, 1015000, 4550000, 1350000, 5480000]
+actions = ['d dh p1 8s2d', 'd dh p2 AhKc', 'd dh p3 7s5h', 'd dh p4 9s8d', 'd dh p5 Jc6s', 'd dh p6 7c6h', 'd dh p7 As2h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 25
+players = ['DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'DIXON', 'SEPIOL', 'RAGOZZINI', 'AUSMUS']
+finishing_stacks = [3500000, 7295000, 15090000, 1015000, 4550000, 1350000, 5480000]
+_time = '0:55:48'
+
+[26]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [7295000, 15190000, 1015000, 4550000, 1350000, 5480000, 3500000]
+actions = ['d dh p1 Jc6s', 'd dh p2 Th5s', 'd dh p3 Kh4d', 'd dh p4 7h7d', 'd dh p5 Ah2s', 'd dh p6 ????', 'd dh p7 9s5c', 'p3 f', 'p4 cbr 325000', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 26
+players = ['STRELITZ', 'NATIVIDAD', 'DIXON', 'SEPIOL', 'RAGOZZINI', 'AUSMUS', 'DAVIDSON']
+finishing_stacks = [7215000, 14870000, 1015000, 4950000, 1350000, 5480000, 3500000]
+_time = '0:56:48'
+
+[27]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [14870000, 1015000, 4950000, 1350000, 5480000, 3500000, 7215000]
+actions = ['d dh p1 Td2d', 'd dh p2 9c3h', 'd dh p3 JhTs', 'd dh p4 5d3s', 'd dh p5 KdQh', 'd dh p6 6d4h', 'd dh p7 2s2h', 'p3 f', 'p4 f', 'p5 cbr 325000', 'p6 f', 'p7 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 27
+players = ['NATIVIDAD', 'DIXON', 'SEPIOL', 'RAGOZZINI', 'AUSMUS', 'DAVIDSON', 'STRELITZ']
+finishing_stacks = [14790000, 695000, 4950000, 1350000, 5880000, 3500000, 7215000]
+_time = '0:58:42'
+
+[28]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [695000, 4950000, 1350000, 5880000, 3500000, 7215000, 14790000]
+actions = ['d dh p1 8h2h', 'd dh p2 6c5s', 'd dh p3 4s3s', 'd dh p4 4d2c', 'd dh p5 AsTc', 'd dh p6 AhAc', 'd dh p7 QsJc', 'p3 f', 'p4 f', 'p5 cbr 325000', 'p6 cbr 850000', 'p7 f', 'p1 f', 'p2 f', 'p5 cc', 'd db 5c5hJd', 'p5 cc', 'p6 cbr 400000', 'p5 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 28
+players = ['DIXON', 'SEPIOL', 'RAGOZZINI', 'AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD']
+finishing_stacks = [615000, 4630000, 1350000, 5880000, 2650000, 8465000, 14790000]
+_time = '1:00:12'
+
+[29]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [4630000, 1350000, 5880000, 2650000, 8465000, 14790000, 615000]
+actions = ['d dh p1 Kc9s', 'd dh p2 3s3d', 'd dh p3 Qd9d', 'd dh p4 7s6d', 'd dh p5 Js3c', 'd dh p6 Qc4s', 'd dh p7 8d2h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 cbr 1190000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 29
+players = ['SEPIOL', 'RAGOZZINI', 'AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'DIXON']
+finishing_stacks = [4950000, 1030000, 5880000, 2650000, 8465000, 14790000, 615000]
+_time = '1:02:48'
+
+[30]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [1030000, 5880000, 2650000, 8465000, 14790000, 615000, 4950000]
+actions = ['d dh p1 Ah5s', 'd dh p2 Qd8c', 'd dh p3 Js4h', 'd dh p4 7d4d', 'd dh p5 7s4s', 'd dh p6 9s6d', 'd dh p7 9c2s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 cbr 1030000', 'p2 cc', 'p1 sm Ah5s', 'p2 sm Qd8c', 'd db Qc7h5c', 'd db Qh', 'd db 8d']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 30
+players = ['RAGOZZINI', 'AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'DIXON', 'SEPIOL']
+finishing_stacks = [0, 6910000, 2650000, 8465000, 14790000, 615000, 4950000]
+_time = '1:07:54'
+
+[31]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [6910000, 2650000, 8465000, 14790000, 615000, 4950000]
+actions = ['d dh p1 Tc8d', 'd dh p2 AhTd', 'd dh p3 KcQd', 'd dh p4 5h2d', 'd dh p5 KhQh', 'd dh p6 QsJc', 'p3 cbr 325000', 'p4 f', 'p5 cbr 615000', 'p6 f', 'p1 f', 'p2 f', 'p3 cc', 'p5 sm KhQh', 'p3 sm KcQd', 'd db 3c4s4c', 'd db As', 'd db 7c']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 31
+players = ['AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'DIXON', 'SEPIOL']
+finishing_stacks = [6830000, 2330000, 8665000, 14790000, 815000, 4950000]
+_time = '1:12:48'
+
+[32]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [9560000, 14790000, 4950000, 6830000, 2250000]
+actions = ['d dh p1 As6d', 'd dh p2 7d2c', 'd dh p3 Tc6c', 'd dh p4 KsKh', 'd dh p5 Qc9s', 'p3 f', 'p4 cbr 350000', 'p5 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 32
+players = ['STRELITZ', 'NATIVIDAD', 'SEPIOL', 'AUSMUS', 'DAVIDSON']
+finishing_stacks = [9480000, 14470000, 4950000, 7230000, 2250000]
+_time = '1:18:06'
+
+[33]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [14470000, 4950000, 7230000, 2250000, 9480000]
+actions = ['d dh p1 8h7d', 'd dh p2 ????', 'd dh p3 As2s', 'd dh p4 JcTc', 'd dh p5 KhJd', 'p3 cbr 350000', 'p4 cbr 2250000', 'p5 f', 'p1 f', 'p2 f', 'p3 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 33
+players = ['NATIVIDAD', 'SEPIOL', 'AUSMUS', 'DAVIDSON', 'STRELITZ']
+finishing_stacks = [14390000, 4630000, 6880000, 3000000, 9480000]
+_time = '1:19:30'
+
+[34]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [6880000, 3000000, 9480000, 14390000, 4630000]
+actions = ['d dh p1 3s3d', 'd dh p2 7h4s', 'd dh p3 ????', 'd dh p4 QsQd', 'd dh p5 3h2s', 'p3 f', 'p4 cbr 360000', 'p5 f', 'p1 cc', 'p2 f', 'd db TcJdJc', 'p1 cc', 'p4 cc', 'd db 5s', 'p1 cc', 'p4 cbr 300000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 34
+players = ['AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'SEPIOL']
+finishing_stacks = [6520000, 2680000, 9480000, 15070000, 4630000]
+_time = '1:22:46'
+
+[35]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [2680000, 9480000, 15070000, 4550000, 6520000]
+actions = ['d dh p1 Kd2d', 'd dh p2 7s3c', 'd dh p3 4h2s', 'd dh p4 5s2h', 'd dh p5 Qc9h', 'p3 f', 'p4 f', 'p5 cbr 350000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 35
+players = ['DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'SEPIOL', 'AUSMUS']
+finishing_stacks = [2600000, 9160000, 15070000, 4550000, 6920000]
+_time = '1:25:30'
+
+[36]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [9160000, 15470000, 4550000, 6920000, 2600000]
+actions = ['d dh p1 7d3h', 'd dh p2 Jc3s', 'd dh p3 KcQd', 'd dh p4 Jd4c', 'd dh p5 8d3d', 'p3 cbr 325000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 36
+players = ['STRELITZ', 'NATIVIDAD', 'SEPIOL', 'AUSMUS', 'DAVIDSON']
+finishing_stacks = [9080000, 15150000, 4950000, 6920000, 2600000]
+_time = '1:26:48'
+
+[37]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [15150000, 4950000, 6600000, 2600000, 9080000]
+actions = ['d dh p1 Ah3h', 'd dh p2 Ac5h', 'd dh p3 Kc5d', 'd dh p4 KdTd', 'd dh p5 QsJc', 'p3 f', 'p4 cbr 350000', 'p5 cbr 875000', 'p1 f', 'p2 f', 'p4 cbr 2600000', 'p5 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 37
+players = ['NATIVIDAD', 'SEPIOL', 'AUSMUS', 'DAVIDSON', 'STRELITZ']
+finishing_stacks = [15070000, 4630000, 6600000, 3875000, 8205000]
+_time = '1:27:54'
+
+[38]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [4630000, 6600000, 3875000, 8205000, 15070000]
+actions = ['d dh p1 4s2c', 'd dh p2 Ad5c', 'd dh p3 Jh2s', 'd dh p4 Jc9h', 'd dh p5 Jd9s', 'p3 f', 'p4 f', 'p5 f', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 38
+players = ['SEPIOL', 'AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD']
+finishing_stacks = [4550000, 6680000, 3875000, 8205000, 15070000]
+_time = '1:29:30'
+
+[39]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [6680000, 3875000, 8205000, 15070000, 4550000]
+actions = ['d dh p1 Ks2c', 'd dh p2 AdAc', 'd dh p3 Th4s', 'd dh p4 8c7h', 'd dh p5 Qc7d', 'p3 f', 'p4 f', 'p5 cbr 400000', 'p1 f', 'p2 cbr 1300000', 'p5 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 39
+players = ['AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'SEPIOL']
+finishing_stacks = [6580000, 4375000, 8205000, 15070000, 4150000]
+_time = '1:31:12'
+
+[40]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [4375000, 8205000, 15070000, 4150000, 6580000]
+actions = ['d dh p1 9c2s', 'd dh p2 8s3s', 'd dh p3 Jh7s', 'd dh p4 Ad2c', 'd dh p5 8h6s', 'p3 f', 'p4 cbr 400000', 'p5 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 40
+players = ['DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'SEPIOL', 'AUSMUS']
+finishing_stacks = [4275000, 7805000, 15070000, 4650000, 6580000]
+_time = '1:32:24'
+
+[41]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [7805000, 15070000, 4650000, 6580000, 4275000]
+actions = ['d dh p1 Qc5d', 'd dh p2 9c6d', 'd dh p3 TdTc', 'd dh p4 Js5c', 'd dh p5 Ad7d', 'p3 cbr 400000', 'p4 f', 'p5 cc', 'p1 f', 'p2 cc', 'd db 6sKdQd', 'p2 cc', 'p3 cc', 'p5 cbr 700000', 'p2 f', 'p3 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 41
+players = ['STRELITZ', 'NATIVIDAD', 'SEPIOL', 'AUSMUS', 'DAVIDSON']
+finishing_stacks = [7705000, 14470000, 4250000, 6580000, 5375000]
+_time = '1:33:42'
+
+[42]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [14470000, 4250000, 6580000, 5375000, 7705000]
+actions = ['d dh p1 As6d', 'd dh p2 Td5h', 'd dh p3 Ts7d', 'd dh p4 5c3s', 'd dh p5 Qh4c', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 600000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 42
+players = ['NATIVIDAD', 'SEPIOL', 'AUSMUS', 'DAVIDSON', 'STRELITZ']
+finishing_stacks = [14870000, 3850000, 6580000, 5375000, 7705000]
+_time = '1:36:18'
+
+[43]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [3850000, 6580000, 5375000, 7705000, 14870000]
+actions = ['d dh p1 9d5d', 'd dh p2 Tc6d', 'd dh p3 Jd2s', 'd dh p4 Qd5h', 'd dh p5 6c3c', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db Qh7c8d', 'p1 cc', 'p2 cbr 300000', 'p1 cbr 800000', 'p2 cc', 'd db Ks', 'p1 cbr 650000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 43
+players = ['SEPIOL', 'AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD']
+finishing_stacks = [5050000, 5380000, 5375000, 7705000, 14870000]
+_time = '1:37:24'
+
+[44]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [5380000, 5375000, 7705000, 14870000, 5050000]
+actions = ['d dh p1 Qs2h', 'd dh p2 Qd3c', 'd dh p3 Ks7c', 'd dh p4 Jh9s', 'd dh p5 Qh6d', 'p3 f', 'p4 f', 'p5 cbr 400000', 'p1 f', 'p2 cc', 'd db JdAcTc', 'p2 cc', 'p5 cbr 350000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 44
+players = ['AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'SEPIOL']
+finishing_stacks = [5280000, 4775000, 7705000, 14870000, 5750000]
+_time = '1:42:18'
+
+[45]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [4775000, 7705000, 14870000, 5750000, 5280000]
+actions = ['d dh p1 Js5h', 'd dh p2 Ah4c', 'd dh p3 ????', 'd dh p4 Kd2c', 'd dh p5 ????', 'p3 cbr 420000', 'p4 f', 'p5 f', 'p1 f', 'p2 cc', 'd db Qs6d5c', 'p2 cc', 'p3 cbr 200000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 45
+players = ['DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'SEPIOL', 'AUSMUS']
+finishing_stacks = [4675000, 7085000, 15590000, 5750000, 5280000]
+_time = '1:44:24'
+
+[46]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [7085000, 15590000, 5750000, 5280000, 4675000]
+actions = ['d dh p1 Js9h', 'd dh p2 Qc2d', 'd dh p3 5s4d', 'd dh p4 Ah7d', 'd dh p5 AdTd', 'p3 f', 'p4 f', 'p5 cbr 450000', 'p1 f', 'p2 cc', 'd db Tc6d7h', 'p2 cc', 'p5 cbr 425000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 46
+players = ['STRELITZ', 'NATIVIDAD', 'SEPIOL', 'AUSMUS', 'DAVIDSON']
+finishing_stacks = [6985000, 14940000, 5750000, 5280000, 5425000]
+_time = '1:46:42'
+
+[47]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [14940000, 5750000, 5280000, 5425000, 6985000]
+actions = ['d dh p1 Ah4h', 'd dh p2 AcTc', 'd dh p3 KcQs', 'd dh p4 Ks4c', 'd dh p5 Td7d', 'p3 cbr 425000', 'p4 f', 'p5 f', 'p1 cbr 1240000', 'p2 f', 'p3 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 47
+players = ['NATIVIDAD', 'SEPIOL', 'AUSMUS', 'DAVIDSON', 'STRELITZ']
+finishing_stacks = [15765000, 5350000, 4855000, 5425000, 6985000]
+_time = '1:49:18'
+
+[48]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [5350000, 4855000, 5425000, 6985000, 15765000]
+actions = ['d dh p1 ????', 'd dh p2 Tc6c', 'd dh p3 Jd4s', 'd dh p4 Ks6s', 'd dh p5 Th9c', 'p3 f', 'p4 cbr 400000', 'p5 f', 'p1 f', 'p2 cc', 'd db 8h6d7s', 'p2 cc', 'p4 cc', 'd db Jh', 'p2 cc', 'p4 cc', 'd db 5d', 'p2 cbr 550000', 'p4 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 48
+players = ['SEPIOL', 'AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD']
+finishing_stacks = [5250000, 5355000, 5425000, 6585000, 15765000]
+_time = '1:52:36'
+
+[49]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [5355000, 5425000, 6585000, 15765000, 5250000]
+actions = ['d dh p1 5c4s', 'd dh p2 7h3s', 'd dh p3 ????', 'd dh p4 7s5s', 'd dh p5 As8s', 'p3 f', 'p4 f', 'p5 cbr 400000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 49
+players = ['AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'SEPIOL']
+finishing_stacks = [5255000, 5025000, 6585000, 15765000, 5750000]
+_time = '1:56:48'
+
+[50]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [5025000, 6585000, 15765000, 5750000, 5255000]
+actions = ['d dh p1 Js8c', 'd dh p2 Ts7c', 'd dh p3 KsJc', 'd dh p4 KhQs', 'd dh p5 9s5s', 'p3 cbr 420000', 'p4 cbr 1120000', 'p5 f', 'p1 f', 'p2 f', 'p3 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 50
+players = ['DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'SEPIOL', 'AUSMUS']
+finishing_stacks = [4925000, 6185000, 15345000, 6670000, 5255000]
+_time = '1:58:12'
+
+[51]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [6185000, 15345000, 6670000, 5255000, 4925000]
+actions = ['d dh p1 AsQc', 'd dh p2 QdTh', 'd dh p3 Kc9h', 'd dh p4 Qh3s', 'd dh p5 Tc4d', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db Js5d9c', 'p1 cc', 'p2 cbr 200000', 'p1 cc', 'd db Ad', 'p1 cc', 'p2 cc', 'd db Kd', 'p1 cbr 1000000', 'p2 cbr 3300000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 51
+players = ['STRELITZ', 'NATIVIDAD', 'SEPIOL', 'AUSMUS', 'DAVIDSON']
+finishing_stacks = [4785000, 16745000, 6670000, 5255000, 4925000]
+_time = '2:00:54'
+
+[52]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [16745000, 6670000, 5255000, 4925000, 4785000]
+actions = ['d dh p1 AhQh', 'd dh p2 Ad9c', 'd dh p3 Qd8d', 'd dh p4 Ts5s', 'd dh p5 Jc7h', 'p3 cbr 425000', 'p4 f', 'p5 f', 'p1 cbr 1600000', 'p2 f', 'p3 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 52
+players = ['NATIVIDAD', 'SEPIOL', 'AUSMUS', 'DAVIDSON', 'STRELITZ']
+finishing_stacks = [17570000, 6270000, 4830000, 4925000, 4785000]
+_time = '2:09:24'
+
+[53]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [6270000, 4830000, 4925000, 4785000, 17570000]
+actions = ['d dh p1 3h2s', 'd dh p2 Qh8s', 'd dh p3 8h4s', 'd dh p4 QdTd', 'd dh p5 9d6d', 'p3 f', 'p4 cbr 400000', 'p5 f', 'p1 f', 'p2 cc', 'd db Tc6cJd', 'p2 cc', 'p4 cc', 'd db Kh', 'p2 cc', 'p4 cc', 'd db 9h', 'p2 cbr 400000', 'p4 cbr 1100000', 'p2 cc', 'p4 sm QdTd', 'p2 sm Qh8s']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 53
+players = ['SEPIOL', 'AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD']
+finishing_stacks = [6170000, 4780000, 4925000, 4935000, 17570000]
+_time = '2:11:36'
+
+[54]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [4800000, 4925000, 4925000, 17550000, 6175000]
+actions = ['d dh p1 7s2c', 'd dh p2 Ks9d', 'd dh p3 4h4d', 'd dh p4 ????', 'd dh p5 Jh8h', 'p3 cbr 4925000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 54
+players = ['AUSMUS', 'DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'SEPIOL']
+finishing_stacks = [4675000, 4425000, 5550000, 17550000, 6175000]
+_time = '2:15:54'
+
+[55]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [4425000, 5550000, 17550000, 6175000, 4675000]
+actions = ['d dh p1 Ks9s', 'd dh p2 Qc3h', 'd dh p3 6h6d', 'd dh p4 7s5c', 'd dh p5 Kh3d', 'p3 cbr 525000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 55
+players = ['DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'SEPIOL', 'AUSMUS']
+finishing_stacks = [4300000, 5050000, 18175000, 6175000, 4675000]
+_time = '2:17:18'
+
+[56]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [5050000, 18175000, 6175000, 4675000, 4300000]
+actions = ['d dh p1 JdJc', 'd dh p2 9d8d', 'd dh p3 QhQd', 'd dh p4 AdKs', 'd dh p5 7d6h', 'p3 cbr 500000', 'p4 cbr 1150000', 'p5 f', 'p1 cbr 5050000', 'p2 f', 'p3 cc', 'p4 f', 'p1 sm JdJc', 'p3 sm QhQd', 'd db AsTc8s', 'd db 6d', 'd db 9s']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 56
+players = ['STRELITZ', 'NATIVIDAD', 'SEPIOL', 'AUSMUS', 'DAVIDSON']
+finishing_stacks = [0, 17675000, 12875000, 3525000, 4300000]
+_time = '2:18:48'
+
+[57]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [17675000, 12875000, 3525000, 4300000]
+actions = ['d dh p1 5h3d', 'd dh p2 3h2c', 'd dh p3 QsTd', 'd dh p4 Th7d', 'p3 cbr 500000', 'p4 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 57
+players = ['NATIVIDAD', 'SEPIOL', 'AUSMUS', 'DAVIDSON']
+finishing_stacks = [17550000, 12375000, 4150000, 4300000]
+_time = '2:25:00'
+
+[58]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [12375000, 4150000, 4300000, 17550000]
+actions = ['d dh p1 Qc6c', 'd dh p2 As9s', 'd dh p3 Kd2c', 'd dh p4 ????', 'p3 f', 'p4 f', 'p1 cbr 3900000', 'p2 cc', 'p1 sm Qc6c', 'p2 sm As9s', 'd db KcJc4h', 'd db Qh', 'd db 4s']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 58
+players = ['SEPIOL', 'AUSMUS', 'DAVIDSON', 'NATIVIDAD']
+finishing_stacks = [16525000, 0, 4300000, 17550000]
+_time = '2:27:00'
+
+[59]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [4300000, 17550000, 16525000]
+actions = ['d dh p1 Td2c', 'd dh p2 9c6s', 'd dh p3 KdTs', 'p3 cbr 500000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 59
+players = ['DAVIDSON', 'NATIVIDAD', 'SEPIOL']
+finishing_stacks = [4175000, 17050000, 17150000]
+_time = '2:30:12'
+
+[60]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [17050000, 17150000, 4175000]
+actions = ['d dh p1 8d2h', 'd dh p2 ????', 'd dh p3 Th3s', 'p3 f', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 60
+players = ['NATIVIDAD', 'SEPIOL', 'DAVIDSON']
+finishing_stacks = [16925000, 17275000, 4175000]
+_time = '2:31:00'
+
+[61]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [17275000, 4175000, 16925000]
+actions = ['d dh p1 Qh2c', 'd dh p2 Tc2h', 'd dh p3 Ts5d', 'p3 f', 'p1 cc', 'p2 cc', 'd db 7sAhJh', 'p1 cbr 250000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 61
+players = ['SEPIOL', 'DAVIDSON', 'NATIVIDAD']
+finishing_stacks = [17775000, 3675000, 16925000]
+_time = '2:31:42'
+
+[62]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [3675000, 16925000, 17775000]
+actions = ['d dh p1 Ts3d', 'd dh p2 7s6d', 'd dh p3 Jh2d', 'p3 f', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 62
+players = ['DAVIDSON', 'NATIVIDAD', 'SEPIOL']
+finishing_stacks = [3550000, 17050000, 17775000]
+_time = '2:32:54'
+
+[63]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [17050000, 17775000, 3550000]
+actions = ['d dh p1 AsTh', 'd dh p2 Jh9c', 'd dh p3 QcTs', 'p3 cbr 500000', 'p1 cbr 2500000', 'p2 f', 'p3 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 63
+players = ['NATIVIDAD', 'SEPIOL', 'DAVIDSON']
+finishing_stacks = [18050000, 17275000, 3050000]
+_time = '2:33:54'
+
+[64]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [17275000, 3050000, 18050000]
+actions = ['d dh p1 JcTh', 'd dh p2 Ac5s', 'd dh p3 9c3d', 'p3 cbr 17275000', 'p1 f', 'p2 cc', 'p3 sm 9c3d', 'p2 sm Ac5s', 'd db Qh7d6s', 'd db 7c', 'd db 8s']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 64
+players = ['SEPIOL', 'DAVIDSON', 'NATIVIDAD']
+finishing_stacks = [17150000, 5975000, 15250000]
+_time = '2:36:18'
+
+[65]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [5975000, 15250000, 17150000]
+actions = ['d dh p1 5c2s', 'd dh p2 As4c', 'd dh p3 8s6s', 'p3 cbr 500000', 'p1 f', 'p2 cbr 1800000', 'p3 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 65
+players = ['DAVIDSON', 'NATIVIDAD', 'SEPIOL']
+finishing_stacks = [5850000, 15875000, 16650000]
+_time = '2:38:00'
+
+[66]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [15875000, 16650000, 5850000]
+actions = ['d dh p1 7c4h', 'd dh p2 6h6c', 'd dh p3 Qc3c', 'p3 cbr 550000', 'p1 f', 'p2 cbr 5850000', 'p3 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 66
+players = ['NATIVIDAD', 'SEPIOL', 'DAVIDSON']
+finishing_stacks = [15750000, 17325000, 5300000]
+_time = '2:39:54'
+
+[67]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [17325000, 5300000, 15750000]
+actions = ['d dh p1 Qs7d', 'd dh p2 ????', 'd dh p3 Td4c', 'p3 f', 'p1 cc', 'p2 cc', 'd db 8cAdJs', 'p1 cbr 250000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 67
+players = ['SEPIOL', 'DAVIDSON', 'NATIVIDAD']
+finishing_stacks = [17825000, 4800000, 15750000]
+_time = '2:41:48'
+
+[68]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [4800000, 15750000, 17825000]
+actions = ['d dh p1 5d4c', 'd dh p2 Ks3h', 'd dh p3 8h2s', 'p3 f', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 68
+players = ['DAVIDSON', 'NATIVIDAD', 'SEPIOL']
+finishing_stacks = [4675000, 15875000, 17825000]
+_time = '2:43:12'
+
+[69]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [15875000, 17825000, 4675000]
+actions = ['d dh p1 Jd5d', 'd dh p2 AhKh', 'd dh p3 9d5s', 'p3 f', 'p1 cc', 'p2 cbr 850000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 69
+players = ['NATIVIDAD', 'SEPIOL', 'DAVIDSON']
+finishing_stacks = [15625000, 18075000, 4675000]
+_time = '2:44:06'
+
+[70]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [18075000, 4675000, 15625000]
+actions = ['d dh p1 Tc3c', 'd dh p2 9h8h', 'd dh p3 AsQh', 'p3 cbr 550000', 'p1 f', 'p2 cc', 'd db 9dKd5s', 'p2 cc', 'p3 cc', 'd db Jc', 'p2 cc', 'p3 cc', 'd db 9c', 'p2 cc', 'p3 cc', 'p2 sm 9h8h', 'p3 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 70
+players = ['SEPIOL', 'DAVIDSON', 'NATIVIDAD']
+finishing_stacks = [17950000, 5350000, 15075000]
+_time = '2:46:24'
+
+[71]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [5350000, 15075000, 17950000]
+actions = ['d dh p1 Kh8d', 'd dh p2 Tc5d', 'd dh p3 Ts3s', 'p3 f', 'p1 cc', 'p2 cc', 'd db 4d7sKs', 'p1 cbr 325000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 71
+players = ['DAVIDSON', 'NATIVIDAD', 'SEPIOL']
+finishing_stacks = [5850000, 14575000, 17950000]
+_time = '2:49:12'
+
+[72]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [14575000, 17950000, 5850000]
+actions = ['d dh p1 6h5s', 'd dh p2 3h2c', 'd dh p3 AsTc', 'p3 cbr 550000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 72
+players = ['NATIVIDAD', 'SEPIOL', 'DAVIDSON']
+finishing_stacks = [14450000, 17450000, 6475000]
+_time = '2:50:54'
+
+[73]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [17450000, 6475000, 14450000]
+actions = ['d dh p1 9d8h', 'd dh p2 Ts8c', 'd dh p3 Tc7c', 'p3 cbr 575000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 73
+players = ['SEPIOL', 'DAVIDSON', 'NATIVIDAD']
+finishing_stacks = [17325000, 5975000, 15075000]
+_time = '2:51:36'
+
+[74]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [5975000, 15075000, 17325000]
+actions = ['d dh p1 Qs4h', 'd dh p2 Jc6d', 'd dh p3 QhQc', 'p3 cbr 500000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 74
+players = ['DAVIDSON', 'NATIVIDAD', 'SEPIOL']
+finishing_stacks = [5850000, 14575000, 17950000]
+_time = '2:52:54'
+
+[75]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [14575000, 17950000, 5850000]
+actions = ['d dh p1 Ad8h', 'd dh p2 8s4s', 'd dh p3 3h2s', 'p3 f', 'p1 cbr 725000', 'p2 cc', 'd db Kh5dTs', 'p1 cbr 300000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 75
+players = ['NATIVIDAD', 'SEPIOL', 'DAVIDSON']
+finishing_stacks = [15550000, 16975000, 5850000]
+_time = '2:54:06'
+
+[76]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [16975000, 5850000, 15550000]
+actions = ['d dh p1 8d5c', 'd dh p2 Qh9c', 'd dh p3 Ac3s', 'p3 cbr 575000', 'p1 f', 'p2 cc', 'd db Jc7s3d', 'p2 cc', 'p3 cc', 'd db Kc', 'p2 cc', 'p3 cc', 'd db 9h', 'p2 cc', 'p3 cc', 'p2 sm Qh9c', 'p3 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 76
+players = ['SEPIOL', 'DAVIDSON', 'NATIVIDAD']
+finishing_stacks = [16850000, 6550000, 14975000]
+_time = '2:56:30'
+
+[77]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [6550000, 14975000, 16850000]
+actions = ['d dh p1 9c8h', 'd dh p2 AhTc', 'd dh p3 Th8c', 'p3 cbr 600000', 'p1 f', 'p2 cbr 1900000', 'p3 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 77
+players = ['DAVIDSON', 'NATIVIDAD', 'SEPIOL']
+finishing_stacks = [6400000, 15725000, 16250000]
+_time = '2:58:48'
+
+[78]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [15725000, 16250000, 6400000]
+actions = ['d dh p1 8s7d', 'd dh p2 9c2h', 'd dh p3 Kd2c', 'p3 f', 'p1 cc', 'p2 cc', 'd db 8c3d2d', 'p1 cbr 350000', 'p2 cbr 1050000', 'p1 cc', 'd db Jc', 'p1 cc', 'p2 cc', 'd db Kc', 'p1 cc', 'p2 cc', 'p1 sm 8s7d', 'p2 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 78
+players = ['NATIVIDAD', 'SEPIOL', 'DAVIDSON']
+finishing_stacks = [17375000, 14600000, 6400000]
+_time = '3:01:00'
+
+[79]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [14600000, 6400000, 17375000]
+actions = ['d dh p1 4d3c', 'd dh p2 AhTc', 'd dh p3 AcQc', 'p3 cbr 725000', 'p1 f', 'p2 cbr 6100000', 'p3 cc', 'p2 sm AhTc', 'p3 sm AcQc', 'd db As7d9d', 'd db 6s', 'd db 2s']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 79
+players = ['SEPIOL', 'DAVIDSON', 'NATIVIDAD']
+finishing_stacks = [14450000, 0, 23925000]
+_time = '3:05:06'
+
+[80]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [26600000, 11775000]
+actions = ['d dh p1 QsQc', 'd dh p2 8s5c', 'p2 cbr 750000', 'p1 cbr 2725000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 80
+players = ['NATIVIDAD', 'SEPIOL']
+finishing_stacks = [27350000, 11025000]
+_time = '3:08:00'
+
+[81]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [11025000, 27350000]
+actions = ['d dh p1 Kc5d', 'd dh p2 7s6s', 'p2 cc', 'p1 cc', 'd db 6c2h8d', 'p1 cc', 'p2 cc', 'd db 7d', 'p1 cc', 'p2 cbr 725000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 81
+players = ['SEPIOL', 'NATIVIDAD']
+finishing_stacks = [10425000, 27950000]
+_time = '3:10:24'
+
+[82]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [27950000, 10425000]
+actions = ['d dh p1 Ks3h', 'd dh p2 Kc3d', 'p2 cbr 750000', 'p1 cc', 'd db 6s7c2h', 'p1 cbr 650000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 82
+players = ['NATIVIDAD', 'SEPIOL']
+finishing_stacks = [28700000, 9675000]
+_time = '3:13:20'
+
+[83]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [9675000, 28700000]
+actions = ['d dh p1 As6c', 'd dh p2 AcQh', 'p2 cbr 725000', 'p1 cc', 'd db 7sJdKs', 'p1 cc', 'p2 cbr 575000', 'p1 cc', 'd db Qc', 'p1 cc', 'p2 cc', 'd db Kc', 'p1 cc', 'p2 cbr 1800000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 83
+players = ['SEPIOL', 'NATIVIDAD']
+finishing_stacks = [8075000, 30300000]
+_time = '3:15:06'
+
+[84]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [30300000, 8075000]
+actions = ['d dh p1 Tc5d', 'd dh p2 Qc9h', 'p2 cc', 'p1 cc', 'd db Jd3h6s', 'p1 cc', 'p2 cc', 'd db Th', 'p1 cc', 'p2 cbr 900000', 'p1 cc', 'd db Ac', 'p1 cc', 'p2 cbr 5000000', 'p1 cc', 'p2 sm Qc9h', 'p1 sm Tc5d']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 84
+players = ['NATIVIDAD', 'SEPIOL']
+finishing_stacks = [36500000, 1875000]
+_time = '3:18:30'
+
+[85]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [1875000, 36500000]
+actions = ['d dh p1 QsQd', 'd dh p2 8s3s', 'p2 cc', 'p1 cbr 650000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 85
+players = ['SEPIOL', 'NATIVIDAD']
+finishing_stacks = [2175000, 36200000]
+_time = '3:25:54'
+
+[86]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [36200000, 2175000]
+actions = ['d dh p1 9h7h', 'd dh p2 JsTd', 'p2 cbr 2175000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 86
+players = ['NATIVIDAD', 'SEPIOL']
+finishing_stacks = [35600000, 2775000]
+_time = '3:27:30'
+
+[87]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [2775000, 35600000]
+actions = ['d dh p1 Jh5d', 'd dh p2 5s4h', 'p2 cc', 'p1 cc', 'd db JdTsAd', 'p1 cc', 'p2 cbr 375000', 'p1 cc', 'd db 4c', 'p1 cc', 'p2 cc', 'd db Tc', 'p1 cc', 'p2 cc', 'p1 sm Jh5d', 'p2 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 87
+players = ['SEPIOL', 'NATIVIDAD']
+finishing_stacks = [3450000, 34925000]
+_time = '3:28:54'
+
+[88]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [34925000, 3450000]
+actions = ['d dh p1 9c8c', 'd dh p2 ????', 'p2 cbr 700000', 'p1 cc', 'd db 4c9sQs', 'p1 cc', 'p2 cbr 550000', 'p1 cbr 2750000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 88
+players = ['NATIVIDAD', 'SEPIOL']
+finishing_stacks = [36175000, 2200000]
+_time = '3:31:18'
+
+[89]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [3900000, 36175000]
+actions = ['d dh p1 ????', 'd dh p2 9d7h', 'p2 cc', 'p1 cbr 3600000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 89
+players = ['SEPIOL', 'NATIVIDAD']
+finishing_stacks = [4200000, 35875000]
+_time = '3:35:20'
+
+[90]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [35875000, 4200000]
+actions = ['d dh p1 Kh5c', 'd dh p2 ????', 'p2 cc', 'p1 cbr 4200000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 90
+players = ['NATIVIDAD', 'SEPIOL']
+finishing_stacks = [36175000, 3900000]
+_time = '3:35:54'
+
+[91]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [3900000, 35175000]
+actions = ['d dh p1 Td9c', 'd dh p2 ????', 'p2 cbr 3600000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 91
+players = ['SEPIOL', 'NATIVIDAD']
+finishing_stacks = [3300000, 35775000]
+_time = '3:37:12'
+
+[92]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [35775000, 3300000]
+actions = ['d dh p1 7h2h', 'd dh p2 7c6s', 'p2 cc', 'p1 cc', 'd db 2c6d5h', 'p1 cc', 'p2 cbr 350000', 'p1 cc', 'd db 3h', 'p1 cc', 'p2 cc', 'd db Qc', 'p1 cc', 'p2 cbr 600000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 92
+players = ['NATIVIDAD', 'SEPIOL']
+finishing_stacks = [34825000, 4250000]
+_time = '3:38:00'
+
+[93]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [4250000, 34825000]
+actions = ['d dh p1 Qd8c', 'd dh p2 9c6s', 'p2 cc', 'p1 cc', 'd db 7dAhQh', 'p1 cc', 'p2 cbr 475000', 'p1 cc', 'd db 3c', 'p1 cc', 'p2 cc', 'd db 6h', 'p1 cbr 425000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 93
+players = ['SEPIOL', 'NATIVIDAD']
+finishing_stacks = [5125000, 33950000]
+_time = '3:43:00'
+
+[94]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [33950000, 5125000]
+actions = ['d dh p1 ????', 'd dh p2 7c6h', 'p2 cc', 'p1 cbr 1450000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 94
+players = ['NATIVIDAD', 'SEPIOL']
+finishing_stacks = [34350000, 4725000]
+_time = '3:46:12'
+
+[95]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [4725000, 34350000]
+actions = ['d dh p1 5c3d', 'd dh p2 4d2s', 'p2 cc', 'p1 cc', 'd db 4s7s2c', 'p1 cc', 'p2 cbr 400000', 'p1 cbr 3925000', 'p2 cc', 'p1 sm 5c3d', 'p2 sm 4d2s', 'd db 8c', 'd db As']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 95
+players = ['SEPIOL', 'NATIVIDAD']
+finishing_stacks = [9050000, 30025000]
+_time = '3:48:18'
+
+[96]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [30025000, 9250000]
+actions = ['d dh p1 9d3d', 'd dh p2 Qc9h', 'p2 cc', 'p1 cc', 'd db 6h5sAd', 'p1 cc', 'p2 cbr 400000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 96
+players = ['NATIVIDAD', 'SEPIOL']
+finishing_stacks = [29225000, 10050000]
+_time = '3:51:48'
+
+[97]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [10050000, 28325000]
+actions = ['d dh p1 KcJc', 'd dh p2 9h7h', 'p2 cbr 975000', 'p1 cbr 9650000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 97
+players = ['SEPIOL', 'NATIVIDAD']
+finishing_stacks = [11025000, 27350000]
+_time = '3:54:30'
+
+[98]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [27350000, 11025000]
+actions = ['d dh p1 7d3d', 'd dh p2 5h3h', 'p2 cc', 'p1 cc', 'd db Ts5sKd', 'p1 cc', 'p2 cbr 550000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 98
+players = ['NATIVIDAD', 'SEPIOL']
+finishing_stacks = [26550000, 11825000]
+_time = '3:56:00'
+
+[99]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [11825000, 26550000]
+actions = ['d dh p1 6d5h', 'd dh p2 8s6c', 'p2 cc', 'p1 cc', 'd db 7sTd2d', 'p1 cc', 'p2 cc', 'd db 7h', 'p1 cc', 'p2 cbr 450000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 99
+players = ['SEPIOL', 'NATIVIDAD']
+finishing_stacks = [11025000, 27350000]
+_time = '3:57:12'
+
+[100]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [27350000, 11025000]
+actions = ['d dh p1 Js9s', 'd dh p2 Ks2s', 'p2 cc', 'p1 cc', 'd db Jc7cAd', 'p1 cc', 'p2 cbr 400000', 'p1 cc', 'd db 6s', 'p1 cc', 'p2 cc', 'd db Td', 'p1 cc', 'p2 cc', 'p1 sm Js9s', 'p2 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 100
+players = ['NATIVIDAD', 'SEPIOL']
+finishing_stacks = [28150000, 10225000]
+_time = '3:59:00'
+
+[101]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [10225000, 28150000]
+actions = ['d dh p1 7d3c', 'd dh p2 Js5d', 'p2 cc', 'p1 cbr 1600000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 101
+players = ['SEPIOL', 'NATIVIDAD']
+finishing_stacks = [10625000, 27750000]
+_time = '4:01:48'
+
+[102]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [27750000, 10625000]
+actions = ['d dh p1 QcTd', 'd dh p2 Qd4d', 'p2 cc', 'p1 cc', 'd db 2dKc4h', 'p1 cc', 'p2 cbr 400000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 102
+players = ['NATIVIDAD', 'SEPIOL']
+finishing_stacks = [26950000, 11425000]
+_time = '4:03:36'
+
+[103]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [11425000, 26950000]
+actions = ['d dh p1 Tc8h', 'd dh p2 7c3c', 'p2 cc', 'p1 cc', 'd db 4h5d7s', 'p1 cc', 'p2 cbr 400000', 'p1 cc', 'd db 6c', 'p1 cc', 'p2 cc', 'd db Jh', 'p1 cbr 750000', 'p2 cc', 'p1 sm Tc8h', 'p2 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 103
+players = ['SEPIOL', 'NATIVIDAD']
+finishing_stacks = [12975000, 25400000]
+_time = '4:04:36'
+
+[104]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [25400000, 12975000]
+actions = ['d dh p1 Qd6h', 'd dh p2 KsQs', 'p2 cbr 900000', 'p1 cc', 'd db 5dThAd', 'p1 cc', 'p2 cbr 800000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 104
+players = ['NATIVIDAD', 'SEPIOL']
+finishing_stacks = [24100000, 14275000]
+_time = '4:07:18'
+
+[105]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [14275000, 24100000]
+actions = ['d dh p1 Kh9c', 'd dh p2 QhTc', 'p2 cbr 1000000', 'p1 cc', 'd db Kc4hAd', 'p1 cc', 'p2 cbr 400000', 'p1 cc', 'd db Ks', 'p1 cc', 'p2 cc', 'd db 4s', 'p1 cbr 2400000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 105
+players = ['SEPIOL', 'NATIVIDAD']
+finishing_stacks = [15675000, 22700000]
+_time = '4:09:12'
+
+[106]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [22700000, 15675000]
+actions = ['d dh p1 7c5h', 'd dh p2 As2c', 'p2 cc', 'p1 cc', 'd db Kh7s3d', 'p1 cc', 'p2 cc', 'd db Ac', 'p1 cc', 'p2 cbr 800000', 'p1 cc', 'd db Qh', 'p1 cc', 'p2 cbr 2200000', 'p1 cc', 'p2 sm As2c', 'p1 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 106
+players = ['NATIVIDAD', 'SEPIOL']
+finishing_stacks = [18900000, 19475000]
+_time = '4:12:12'
+
+[107]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [19475000, 18900000]
+actions = ['d dh p1 Kc3c', 'd dh p2 Ac5h', 'p2 cc', 'p1 cc', 'd db 4dTdQh', 'p1 cc', 'p2 cbr 400000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 107
+players = ['SEPIOL', 'NATIVIDAD']
+finishing_stacks = [18675000, 19700000]
+_time = '4:17:18'
+
+[108]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [19700000, 18675000]
+actions = ['d dh p1 Ks3c', 'd dh p2 Ts9s', 'p2 cc', 'p1 cc', 'd db 4c9cJh', 'p1 cc', 'p2 cc', 'd db 2d', 'p1 cbr 400000', 'p2 cc', 'd db 8d', 'p1 cc', 'p2 cbr 1600000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 108
+players = ['NATIVIDAD', 'SEPIOL']
+finishing_stacks = [18500000, 19875000]
+_time = '4:19:12'
+
+[109]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [19875000, 18500000]
+actions = ['d dh p1 6c5h', 'd dh p2 Js2h', 'p2 cc', 'p1 cc', 'd db JdAdJh', 'p1 cc', 'p2 cbr 500000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 109
+players = ['SEPIOL', 'NATIVIDAD']
+finishing_stacks = [18875000, 19500000]
+_time = '4:22:42'
+
+[110]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [19500000, 18875000]
+actions = ['d dh p1 Ad4s', 'd dh p2 5s3s', 'p2 cc', 'p1 cc', 'd db Qh9hAs', 'p1 cc', 'p2 cbr 600000', 'p1 cbr 3000000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 110
+players = ['NATIVIDAD', 'SEPIOL']
+finishing_stacks = [20600000, 17775000]
+_time = '4:24:28'
+
+[111]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [17775000, 20600000]
+actions = ['d dh p1 6s3d', 'd dh p2 9c5d', 'p2 cc', 'p1 cbr 2200000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 111
+players = ['SEPIOL', 'NATIVIDAD']
+finishing_stacks = [18275000, 20100000]
+_time = '4:26:42'
+
+[112]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [20100000, 18275000]
+actions = ['d dh p1 Th9s', 'd dh p2 9d3h', 'p2 cc', 'p1 cc', 'd db 4dAh7c', 'p1 cc', 'p2 cbr 500000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 112
+players = ['NATIVIDAD', 'SEPIOL']
+finishing_stacks = [19100000, 19275000]
+_time = '4:28:00'
+
+[113]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [19275000, 19100000]
+actions = ['d dh p1 Td2h', 'd dh p2 9d6s', 'p2 cc', 'p1 cc', 'd db 9h3dJc', 'p1 cc', 'p2 cbr 500000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 113
+players = ['SEPIOL', 'NATIVIDAD']
+finishing_stacks = [18275000, 20100000]
+_time = '4:29:36'
+
+[114]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [20100000, 18275000]
+actions = ['d dh p1 Kc5d', 'd dh p2 6s2c', 'p2 cc', 'p1 cc', 'd db Qd3hQc', 'p1 cc', 'p2 cbr 500000', 'p1 cc', 'd db 4s', 'p1 cc', 'p2 cc', 'd db 7h', 'p1 cbr 500000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 114
+players = ['NATIVIDAD', 'SEPIOL']
+finishing_stacks = [21100000, 17275000]
+_time = '4:31:18'
+
+[115]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [17275000, 21100000]
+actions = ['d dh p1 Qd2s', 'd dh p2 KcTh', 'p2 cbr 1750000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 115
+players = ['SEPIOL', 'NATIVIDAD']
+finishing_stacks = [16275000, 22100000]
+_time = '4:33:48'
+
+[116]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [22100000, 16275000]
+actions = ['d dh p1 6d2s', 'd dh p2 Ac7c', 'p2 cbr 1200000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 116
+players = ['NATIVIDAD', 'SEPIOL']
+finishing_stacks = [21100000, 17275000]
+_time = '4:35:06'
+
+[117]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [17275000, 21100000]
+actions = ['d dh p1 ThTd', 'd dh p2 Kh5c', 'p2 cc', 'p1 cbr 2300000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 117
+players = ['SEPIOL', 'NATIVIDAD']
+finishing_stacks = [17775000, 20600000]
+_time = '4:36:06'
+
+[118]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [20600000, 17775000]
+actions = ['d dh p1 9h8d', 'd dh p2 7s6d', 'p2 cc', 'p1 cc', 'd db Td8h4d', 'p1 cc', 'p2 cbr 700000', 'p1 cc', 'd db Qh', 'p1 cc', 'p2 cbr 2100000', 'p1 cc', 'd db Kc', 'p1 cc', 'p2 cbr 5200000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 118
+players = ['NATIVIDAD', 'SEPIOL']
+finishing_stacks = [16800000, 21575000]
+_time = '4:37:54'

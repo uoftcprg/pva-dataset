@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0]
+min_bet = 500000
+starting_stacks = [39600000, 12300000, 30100000, 2000000]
+actions = ['d dh p1 Js9d', 'd dh p2 Ad6d', 'd dh p3 4d2h', 'd dh p4 KdTh', 'p3 f', 'p4 cbr 1500000', 'p1 f', 'p2 cbr 2500000', 'p4 cc', 'p2 sm Ad6d', 'p4 sm KdTh', 'd db 7dJc6h', 'd db Ah', 'd db 3d']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #50 $250K No-Limit Hold'em Super High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['FOXEN', 'HUNICHEN', 'STEVEN', 'MATEOS']
+finishing_stacks = [39350000, 14550000, 30100000, 0]
+_time = '0:17:24'
+_note = '''Hunichen's 3-BET TO 2M (0:18:32) is only Mateos's all-in total (Mateos CALL ALL-IN 500K); it is below the 2.5M minimum re-raise over Mateos's RAISE TO 1.5M, so it is written as 2.5M and PokerKit returns the uncalled 500K. Added the river 3d, shown on the board graphic at 0:19:24 (7d Jc 6h Ah 3d, Hunichen 100%), followed by Mateos's 4th-place elimination graphic at 0:19:30.'''

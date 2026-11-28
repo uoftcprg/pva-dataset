@@ -1,0 +1,914 @@
+[
+ {
+  "time": "0:02:16",
+  "variant": "NT",
+  "players": [
+   "SPIRINS",
+   "KRAETZ",
+   "BOYKO",
+   "LI",
+   "CAMARA",
+   "TRUONG",
+   "JOSEPH",
+   "SEIF"
+  ],
+  "starting_stacks": [
+   10025000,
+   3650000,
+   2600000,
+   9075000,
+   2675000,
+   9875000,
+   18525000,
+   2450000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 6c4d",
+   "d dh p2 Kd8h",
+   "d dh p3 Ac9h",
+   "d dh p4 QhTc",
+   "d dh p5 8c5d",
+   "d dh p6 5h3c",
+   "d dh p7 Js2d",
+   "d dh p8 Kc7c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 cbr 550000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1175000,
+  "error": null
+ },
+ {
+  "time": "0:03:36",
+  "variant": "NT",
+  "players": [
+   "KRAETZ",
+   "BOYKO",
+   "LI",
+   "CAMARA",
+   "TRUONG",
+   "JOSEPH",
+   "SEIF",
+   "SPIRINS"
+  ],
+  "starting_stacks": [
+   3150000,
+   2600000,
+   9075000,
+   2675000,
+   9875000,
+   18525000,
+   3075000,
+   9900000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Ac5s",
+   "d dh p2 7c3s",
+   "d dh p3 9s9c",
+   "d dh p4 Ks7d",
+   "d dh p5 As8d",
+   "d dh p6 Th6d",
+   "d dh p7 Kd3h",
+   "d dh p8 7s4s",
+   "p3 cbr 500000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1125000,
+  "error": null
+ },
+ {
+  "time": "0:04:46",
+  "variant": "NT",
+  "players": [
+   "BOYKO",
+   "LI",
+   "CAMARA",
+   "TRUONG",
+   "JOSEPH",
+   "SEIF",
+   "SPIRINS",
+   "KRAETZ"
+  ],
+  "starting_stacks": [
+   2100000,
+   9700000,
+   2675000,
+   9875000,
+   18525000,
+   3075000,
+   9900000,
+   3025000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Kc8s",
+   "d dh p2 8c4s",
+   "d dh p3 AdJs",
+   "d dh p4 Td3c",
+   "d dh p5 Qs5h",
+   "d dh p6 7d3s",
+   "d dh p7 Kd9h",
+   "d dh p8 9d4d",
+   "p3 cbr 2675000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 3300000,
+  "error": null
+ },
+ {
+  "time": "0:06:02",
+  "variant": "NT",
+  "players": [
+   "LI",
+   "CAMARA",
+   "TRUONG",
+   "JOSEPH",
+   "SEIF",
+   "SPIRINS",
+   "KRAETZ",
+   "BOYKO"
+  ],
+  "starting_stacks": [
+   9200000,
+   3300000,
+   9875000,
+   18525000,
+   3075000,
+   9900000,
+   3025000,
+   1975000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Ad7d",
+   "d dh p2 Ks7c",
+   "d dh p3 Jd5s",
+   "d dh p4 9d3s",
+   "d dh p5 Ah4d",
+   "d dh p6 Jh2c",
+   "d dh p7 Jc4h",
+   "d dh p8 As5h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 cbr 1975000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2600000,
+  "error": null
+ },
+ {
+  "time": "0:08:10",
+  "variant": "NT",
+  "players": [
+   "TRUONG",
+   "JOSEPH",
+   "SEIF",
+   "SPIRINS",
+   "KRAETZ",
+   "BOYKO",
+   "LI",
+   "CAMARA"
+  ],
+  "starting_stacks": [
+   8625000,
+   18525000,
+   3075000,
+   9900000,
+   3025000,
+   2600000,
+   9075000,
+   4050000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Qh5c",
+   "d dh p2 Ks9s",
+   "d dh p3 AsJd",
+   "d dh p7 9d3h",
+   "d dh p8 6s2d",
+   "p3 cbr 550000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 cc",
+   "d db 8c7cJh",
+   "p2 cc",
+   "p3 cbr 450000",
+   "p2 f"
+  ],
+  "pot": 1925000,
+  "error": null
+ },
+ {
+  "time": "0:10:08",
+  "variant": "NT",
+  "players": [
+   "KRAETZ",
+   "BOYKO",
+   "LI",
+   "CAMARA",
+   "TRUONG",
+   "JOSEPH",
+   "SEIF",
+   "SPIRINS"
+  ],
+  "starting_stacks": [
+   2525000,
+   2600000,
+   9950000,
+   4050000,
+   8500000,
+   17600000,
+   3375000,
+   10275000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 8c2d",
+   "d dh p2 AdKc",
+   "d dh p4 2s2c",
+   "d dh p5 Jc3c",
+   "d dh p6 Jh3s",
+   "d dh p7 As9h",
+   "d dh p8 5c4c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 550000",
+   "p8 f",
+   "p1 f",
+   "p2 cbr 2350000",
+   "p7 cc",
+   "d db 6h7s4h",
+   "d db 8h",
+   "d db 2h"
+  ],
+  "pot": 5075000,
+  "error": null
+ },
+ {
+  "time": "0:14:48",
+  "variant": "NT",
+  "players": [
+   "SEIF",
+   "SPIRINS",
+   "KRAETZ",
+   "LI",
+   "CAMARA",
+   "TRUONG",
+   "JOSEPH"
+  ],
+  "starting_stacks": [
+   6725000,
+   10900000,
+   2400000,
+   10450000,
+   3425000,
+   7250000,
+   17725000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Ah3s",
+   "d dh p2 9c5d",
+   "d dh p3 Kh9h",
+   "d dh p5 Qs5s",
+   "d dh p6 JsJh",
+   "d dh p7 8s3c",
+   "p3 cbr 2400000",
+   "p4 f",
+   "p5 f",
+   "p6 cc",
+   "p7 f",
+   "p1 f",
+   "p2 f",
+   "d db 2h4dQd",
+   "d db 7d",
+   "d db Th"
+  ],
+  "pot": 5550000,
+  "error": null
+ },
+ {
+  "time": "0:17:58",
+  "variant": "NT",
+  "players": [
+   "LI",
+   "CAMARA",
+   "TRUONG",
+   "JOSEPH",
+   "SEIF",
+   "SPIRINS"
+  ],
+  "starting_stacks": [
+   9550000,
+   3425000,
+   11450000,
+   17725000,
+   6575000,
+   10150000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p2 AhJh",
+   "d dh p5 3s2d",
+   "d dh p6 KhQd",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 650000",
+   "p6 cc",
+   "p1 f",
+   "p2 cbr 3125000",
+   "p5 f",
+   "p6 f"
+  ],
+  "pot": 4875000,
+  "error": null
+ },
+ {
+  "time": "0:20:06",
+  "variant": "NT",
+  "players": [
+   "JOSEPH",
+   "SEIF",
+   "SPIRINS",
+   "LI",
+   "CAMARA",
+   "TRUONG"
+  ],
+  "starting_stacks": [
+   18775000,
+   5925000,
+   9500000,
+   9400000,
+   4725000,
+   10550000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Ts8c",
+   "d dh p2 Ks6s",
+   "d dh p4 5d4d",
+   "d dh p5 7c5h",
+   "d dh p6 Qs8d",
+   "p3 f",
+   "p4 cbr 625000",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 cc",
+   "d db 2cKh6c",
+   "p2 cc",
+   "p4 cbr 700000",
+   "p2 cbr 2200000",
+   "p4 f"
+  ],
+  "pot": 4600000,
+  "error": null
+ },
+ {
+  "time": "0:23:12",
+  "variant": "NT",
+  "players": [
+   "SEIF",
+   "SPIRINS",
+   "LI",
+   "CAMARA",
+   "TRUONG",
+   "JOSEPH"
+  ],
+  "starting_stacks": [
+   7400000,
+   9500000,
+   8075000,
+   4725000,
+   10550000,
+   18625000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 AsJh",
+   "d dh p2 Kh6h",
+   "d dh p3 8s6c",
+   "d dh p4 7d7c",
+   "d dh p5 Ks3d",
+   "d dh p6 5d2h",
+   "p3 f",
+   "p4 cbr 650000",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 2150000",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 3400000,
+  "error": null
+ },
+ {
+  "time": "0:26:00",
+  "variant": "NT",
+  "players": [
+   "TRUONG",
+   "JOSEPH",
+   "SEIF",
+   "SPIRINS",
+   "LI",
+   "CAMARA"
+  ],
+  "starting_stacks": [
+   10700000,
+   18625000,
+   8350000,
+   9800000,
+   8075000,
+   3325000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p2 Ks9s",
+   "d dh p6 Ac5s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 650000",
+   "p1 f",
+   "p2 cc",
+   "d db 6hJdJh",
+   "p2 cc",
+   "p6 cc",
+   "d db 3h",
+   "p2 cc",
+   "p6 cc",
+   "d db Ad",
+   "p2 cc",
+   "p6 cbr 475000",
+   "p2 cc"
+  ],
+  "pot": 2700000,
+  "error": null
+ },
+ {
+  "time": "0:27:48",
+  "variant": "NT",
+  "players": [
+   "JOSEPH",
+   "SEIF",
+   "SPIRINS",
+   "LI",
+   "CAMARA",
+   "TRUONG"
+  ],
+  "starting_stacks": [
+   17200000,
+   8350000,
+   9800000,
+   8075000,
+   4900000,
+   10550000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 As6s",
+   "d dh p2 5s4c",
+   "d dh p3 6d3d",
+   "d dh p4 Tc2c",
+   "d dh p5 Ah4d",
+   "d dh p6 Ts9h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 8c2d7d",
+   "p1 cc",
+   "p2 cbr 350000",
+   "p1 cc",
+   "d db 2h",
+   "p1 cc",
+   "p2 cbr 700000",
+   "p1 f"
+  ],
+  "pot": 2300000,
+  "error": null
+ },
+ {
+  "time": "0:30:08",
+  "variant": "NT",
+  "players": [
+   "SEIF",
+   "SPIRINS",
+   "LI",
+   "CAMARA",
+   "TRUONG",
+   "JOSEPH"
+  ],
+  "starting_stacks": [
+   8350000,
+   8450000,
+   8100000,
+   5850000,
+   11575000,
+   16550000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p2 Ad9d",
+   "d dh p6 Ac3d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 600000",
+   "p1 f",
+   "p2 cc",
+   "d db Qc9s7h",
+   "p2 cc",
+   "p6 cbr 550000",
+   "p2 cc",
+   "d db As",
+   "p2 cc",
+   "p6 cbr 1800000",
+   "p2 cc",
+   "d db 5h",
+   "p2 cc",
+   "p6 cbr 5200000",
+   "p2 cc"
+  ],
+  "pot": 16750000,
+  "error": null
+ },
+ {
+  "time": "0:34:48",
+  "variant": "NT",
+  "players": [
+   "SPIRINS",
+   "LI",
+   "CAMARA",
+   "TRUONG",
+   "JOSEPH",
+   "SEIF"
+  ],
+  "starting_stacks": [
+   16750000,
+   8100000,
+   5850000,
+   11575000,
+   8400000,
+   8200000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p2 9d8c",
+   "d dh p3 Js4c",
+   "d dh p4 Tc5d",
+   "d dh p5 AhTd",
+   "d dh p6 9s3d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 600000",
+   "p6 f",
+   "p1 f",
+   "p2 cbr 1800000",
+   "p5 cc",
+   "d db Kd8s6d",
+   "p2 cbr 1250000",
+   "p5 f"
+  ],
+  "pot": 5300000,
+  "error": null
+ },
+ {
+  "time": "0:38:50",
+  "variant": "NT",
+  "players": [
+   "LI",
+   "CAMARA",
+   "TRUONG",
+   "JOSEPH",
+   "SEIF",
+   "SPIRINS"
+  ],
+  "starting_stacks": [
+   10050000,
+   5850000,
+   11575000,
+   6600000,
+   8200000,
+   16600000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Js8d",
+   "d dh p2 JdJc",
+   "d dh p5 As7c",
+   "d dh p6 8s8c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 650000",
+   "p6 cc",
+   "p1 f",
+   "p2 cbr 4000000",
+   "p5 f",
+   "p6 cbr 5550000",
+   "p2 cc",
+   "d db QhTc2s",
+   "d db 6s",
+   "d db 9s"
+  ],
+  "pot": 12200000,
+  "error": "ValueError('Unable to repair the hand history')"
+ }
+]

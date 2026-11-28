@@ -1,0 +1,710 @@
+[
+ {
+  "time": "0:02:58",
+  "variant": "FO/8",
+  "players": [
+   "RACENER",
+   "YEH",
+   "LONG",
+   "YOCKEY",
+   "CHAIT"
+  ],
+  "starting_stacks": [
+   2520000,
+   3860000,
+   3630000,
+   1290000,
+   1245000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 80000,
+  "big_bet": 160000,
+  "actions": [
+   "d dh p1 8d7c4s4h",
+   "d dh p2 9s5c3s2c",
+   "d dh p4 Js6s5s3d",
+   "d dh p5 KcJdTs6d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 120000,
+  "error": null
+ },
+ {
+  "time": "0:03:28",
+  "variant": "FO/8",
+  "players": [
+   "LONG",
+   "YOCKEY",
+   "CHAIT",
+   "RACENER",
+   "YEH"
+  ],
+  "starting_stacks": [
+   3470000,
+   1490000,
+   1245000,
+   2480000,
+   3860000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 80000,
+  "big_bet": 160000,
+  "actions": [
+   "d dh p1 Kh9d7d3s",
+   "d dh p2 Jh8s7h2c",
+   "d dh p3 AhAc9s5d",
+   "d dh p4 KcTh5h4d",
+   "d dh p5 AsJc8h4c",
+   "p3 cbr 160000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 4s6sTd",
+   "p2 cc",
+   "p3 cbr 80000",
+   "p2 cc",
+   "d db Ts",
+   "p2 cc",
+   "p3 cc",
+   "d db 6h",
+   "p2 cbr 160000",
+   "p3 cc"
+  ],
+  "pot": 840000,
+  "error": null
+ },
+ {
+  "time": "0:05:44",
+  "variant": "FO/8",
+  "players": [
+   "YOCKEY",
+   "CHAIT",
+   "RACENER",
+   "YEH",
+   "LONG"
+  ],
+  "starting_stacks": [
+   1090000,
+   1685000,
+   2480000,
+   3860000,
+   3430000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 80000,
+  "big_bet": 160000,
+  "actions": [
+   "d dh p1 Ad8c7s5h",
+   "d dh p2 AhQh4d3d",
+   "d dh p3 As9s7h3h",
+   "d dh p4 Qs8s5d2c",
+   "d dh p5 Tc9h9c4s",
+   "p3 cbr 160000",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db Jd6c5s",
+   "p1 cc",
+   "p2 cc",
+   "p3 cbr 80000",
+   "p1 cc",
+   "p2 cc",
+   "d db 6d",
+   "p1 cc",
+   "p2 cc",
+   "p3 cc",
+   "d db 8h",
+   "p1 cc",
+   "p2 cc",
+   "p3 cbr 160000",
+   "p1 f",
+   "p2 cc"
+  ],
+  "pot": 1040000,
+  "error": "ValueError('the pot is 880000, but 1040000 is shown')"
+ },
+ {
+  "time": "0:11:02",
+  "variant": "FO/8",
+  "players": [
+   "CHAIT",
+   "RACENER",
+   "YEH",
+   "LONG",
+   "YOCKEY"
+  ],
+  "starting_stacks": [
+   2605000,
+   1460000,
+   3750000,
+   3005000,
+   1725000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 100000,
+  "big_bet": 200000,
+  "actions": [
+   "d dh p2 AsAc8h3s",
+   "d dh p5 KcQs5s2d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 200000",
+   "p1 f",
+   "p2 cc",
+   "d db AdAh9h",
+   "p2 cc",
+   "p5 cbr 100000",
+   "p2 cbr 200000",
+   "p5 f"
+  ],
+  "pot": 750000,
+  "error": null
+ },
+ {
+  "time": "0:12:08",
+  "variant": "FR",
+  "players": [
+   "RACENER",
+   "YEH",
+   "LONG",
+   "YOCKEY",
+   "CHAIT"
+  ],
+  "starting_stacks": [
+   1760000,
+   4700000,
+   2105000,
+   1425000,
+   2555000
+  ],
+  "antes": [
+   20000,
+   20000,
+   20000,
+   20000,
+   20000
+  ],
+  "small_bet": 100000,
+  "big_bet": 200000,
+  "bring_in": 30000,
+  "actions": [
+   "d dh p1 Jh8s2c",
+   "d dh p2 Ah7d2s",
+   "d dh p3 Ts9s6s",
+   "d dh p4 4c3c9d",
+   "d dh p5 Js2d5c",
+   "p4 pb",
+   "p5 f",
+   "p1 f",
+   "p2 cbr 100000",
+   "p3 f",
+   "p4 cc",
+   "d dh p2 7s",
+   "d dh p4 7c",
+   "p2 cbr 100000",
+   "p4 cc",
+   "d dh p2 8h",
+   "d dh p4 As",
+   "p2 cbr 200000",
+   "p4 cc",
+   "d dh p2 Qc",
+   "d dh p4 4h",
+   "p4 cbr 200000",
+   "p2 cc",
+   "d dh p2 Qs",
+   "d dh p4 Jd",
+   "p4 cc",
+   "p2 cc"
+  ],
+  "pot": 1300000,
+  "error": null
+ },
+ {
+  "time": "0:16:10",
+  "variant": "F7S",
+  "players": [
+   "RACENER",
+   "YEH",
+   "LONG",
+   "YOCKEY",
+   "CHAIT"
+  ],
+  "starting_stacks": [
+   1730000,
+   4030000,
+   2265000,
+   1895000,
+   2625000
+  ],
+  "antes": [
+   20000,
+   20000,
+   20000,
+   20000,
+   20000
+  ],
+  "small_bet": 100000,
+  "big_bet": 200000,
+  "bring_in": 30000,
+  "actions": [
+   "d dh p1 4c3c4h",
+   "d dh p2 As5dAd",
+   "d dh p3 Qh8h5c",
+   "d dh p4 Ts8cQc",
+   "d dh p5 AhAc6d",
+   "p1 pb",
+   "p2 cbr 100000",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 200000",
+   "p1 f",
+   "p2 cc",
+   "d dh p2 Qs",
+   "d dh p5 Th",
+   "p2 cc",
+   "p5 cbr 100000",
+   "p2 cc",
+   "d dh p2 3d",
+   "d dh p5 Js",
+   "p2 cc",
+   "p5 cbr 200000",
+   "p2 cbr 400000",
+   "p5 cc",
+   "d dh p2 9d",
+   "d dh p5 9s",
+   "p2 cbr 200000",
+   "p5 cc",
+   "d dh p2 4d",
+   "d dh p5 2h",
+   "p2 cbr 200000",
+   "p5 f"
+  ],
+  "pot": 2130000,
+  "error": null
+ },
+ {
+  "time": "0:19:40",
+  "variant": "F7S",
+  "players": [
+   "RACENER",
+   "YEH",
+   "LONG",
+   "YOCKEY",
+   "CHAIT"
+  ],
+  "starting_stacks": [
+   1640000,
+   5000000,
+   1635000,
+   1805000,
+   2465000
+  ],
+  "antes": [
+   20000,
+   20000,
+   20000,
+   20000,
+   20000
+  ],
+  "small_bet": 100000,
+  "big_bet": 200000,
+  "bring_in": 30000,
+  "actions": [
+   "d dh p1 Kc3cKs",
+   "d dh p2 KhQs3d",
+   "d dh p3 8c7c6s",
+   "d dh p5 JsJc7s",
+   "p2 pb",
+   "p3 cbr 100000",
+   "p4 f",
+   "p5 cbr 200000",
+   "p1 cbr 300000",
+   "p2 f",
+   "p3 f",
+   "p5 cc",
+   "d dh p1 3h",
+   "d dh p5 As",
+   "p5 cbr 100000",
+   "p1 cbr 200000",
+   "p5 cc",
+   "d dh p1 4s",
+   "d dh p5 Td",
+   "p5 cc",
+   "p1 cbr 200000",
+   "p5 cc",
+   "d dh p1 Qd",
+   "d dh p5 Ad",
+   "p5 cbr 200000",
+   "p1 f"
+  ],
+  "pot": 1830000,
+  "error": null
+ },
+ {
+  "time": "0:23:48",
+  "variant": "F7S/8",
+  "players": [
+   "RACENER",
+   "YEH",
+   "LONG",
+   "YOCKEY",
+   "CHAIT"
+  ],
+  "starting_stacks": [
+   830000,
+   5090000,
+   1185000,
+   2125000,
+   3315000
+  ],
+  "antes": [
+   20000,
+   20000,
+   20000,
+   20000,
+   20000
+  ],
+  "small_bet": 100000,
+  "big_bet": 200000,
+  "bring_in": 30000,
+  "actions": [
+   "d dh p1 Kd7sKh",
+   "d dh p4 5s2d2c",
+   "d dh p5 Ac5hQs",
+   "p4 pb",
+   "p5 f",
+   "p1 cbr 100000",
+   "p2 f",
+   "p3 f",
+   "p4 cc",
+   "d dh p1 Td",
+   "d dh p4 5d",
+   "p1 cc",
+   "p4 cbr 100000",
+   "p1 cc",
+   "d dh p1 2h",
+   "d dh p4 Js",
+   "p1 cbr 200000",
+   "p4 cc",
+   "d dh p1 Qd",
+   "d dh p4 Ts",
+   "p1 cbr 200000",
+   "p4 cbr 400000",
+   "p1 cc",
+   "d dh p1 6d",
+   "d dh p4 2s",
+   "p1 cc",
+   "p4 cbr 10000",
+   "p1 cc"
+  ],
+  "pot": 1720000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:27:06",
+  "variant": "FO/8",
+  "players": [
+   "CHAIT",
+   "YEH",
+   "LONG",
+   "YOCKEY"
+  ],
+  "starting_stacks": [
+   3085000,
+   5210000,
+   1775000,
+   2475000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0
+  ],
+  "small_bet": 120000,
+  "big_bet": 240000,
+  "actions": [
+   "d dh p1 9s7d4d2d",
+   "d dh p2 Ad6h6c5h",
+   "d dh p3 AhQsJdJc",
+   "d dh p4 7c4h3c2h",
+   "p3 f",
+   "p4 cbr 240000",
+   "p1 f",
+   "p2 cc",
+   "d db 6sJh3s",
+   "p2 cc",
+   "p4 cbr 120000",
+   "p2 cbr 240000",
+   "p4 cc",
+   "d db 7h",
+   "p2 cbr 240000",
+   "p4 cc",
+   "d db 4s",
+   "p2 cc",
+   "p4 cc"
+  ],
+  "pot": 1500000,
+  "error": null
+ },
+ {
+  "time": "0:30:12",
+  "variant": "F7S/8",
+  "players": [
+   "YEH",
+   "LONG",
+   "YOCKEY",
+   "CHAIT"
+  ],
+  "starting_stacks": [
+   6650000,
+   1595000,
+   795000,
+   3505000
+  ],
+  "antes": [
+   30000,
+   30000,
+   30000,
+   30000
+  ],
+  "small_bet": 120000,
+  "big_bet": 240000,
+  "bring_in": 30000,
+  "actions": [
+   "d dh p1 7s4h5h",
+   "d dh p2 Ks2h3s",
+   "d dh p3 AsAd6c",
+   "d dh p4 KdQc6d",
+   "p2 pb",
+   "p3 cbr 120000",
+   "p4 f",
+   "p1 cc",
+   "p2 f",
+   "d dh p1 6h",
+   "d dh p3 3d",
+   "p1 cc",
+   "p3 cbr 120000",
+   "p1 cc",
+   "d dh p1 Kh",
+   "d dh p3 9s",
+   "p1 cbr 240000",
+   "p3 cc",
+   "d dh p1 8h",
+   "d dh p3 Th",
+   "p1 cbr 240000",
+   "p3 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "0:33:42",
+  "variant": "FT",
+  "players": [
+   "LONG",
+   "YOCKEY",
+   "CHAIT",
+   "YEH"
+  ],
+  "starting_stacks": [
+   1235000,
+   270000,
+   3385000,
+   7655000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   75000,
+   150000,
+   0,
+   0
+  ],
+  "small_bet": 150000,
+  "big_bet": 300000,
+  "actions": [
+   "d dh p2 QsTh",
+   "d dh p3 As9h",
+   "d dh p4 Ac5h",
+   "p3 cbr 300000",
+   "p4 cc",
+   "p1 f",
+   "p2 cc",
+   "d db 3hAhJd",
+   "p3 cbr 150000",
+   "p4 cc",
+   "d db 4h",
+   "p3 cc",
+   "p4 cc",
+   "d db 3c",
+   "p3 cc",
+   "p4 cc"
+  ],
+  "pot": 1245000,
+  "error": null
+ },
+ {
+  "time": "0:38:20",
+  "variant": "FT",
+  "players": [
+   "LONG",
+   "CHAIT",
+   "YEH"
+  ],
+  "starting_stacks": [
+   1835000,
+   3110000,
+   7600000
+  ],
+  "antes": [
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   75000,
+   150000,
+   0
+  ],
+  "small_bet": 150000,
+  "big_bet": 300000,
+  "actions": [
+   "d dh p1 JcTc",
+   "d dh p2 Th5s",
+   "d dh p3 9c8c",
+   "p3 cbr 300000",
+   "p1 cbr 450000",
+   "p2 f",
+   "p3 cc",
+   "d db 8d6dQh",
+   "p1 cbr 150000",
+   "p3 cc",
+   "d db 9h",
+   "p1 cbr 300000",
+   "p3 cbr 600000",
+   "p1 cbr 900000",
+   "p3 cbr 1200000",
+   "p1 cbr 1235000",
+   "p3 cc",
+   "d db Jd"
+  ],
+  "pot": 3820000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:41:38",
+  "variant": "FO/8",
+  "players": [
+   "YEH",
+   "LONG",
+   "CHAIT"
+  ],
+  "starting_stacks": [
+   5015000,
+   4945000,
+   2585000
+  ],
+  "antes": [
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   75000,
+   150000,
+   0
+  ],
+  "small_bet": 150000,
+  "big_bet": 300000,
+  "actions": [
+   "d dh p1 KdQdQc6h",
+   "d dh p2 QsJh4h3c",
+   "d dh p3 AsKs6s4d",
+   "p3 cbr 300000",
+   "p1 f",
+   "p2 cc",
+   "d db JcAh4c",
+   "p2 cc",
+   "p3 cbr 150000",
+   "p2 cc",
+   "d db 4s",
+   "p2 cc",
+   "p3 cbr 300000",
+   "p2 cc",
+   "d db 7d",
+   "p2 cc",
+   "p3 cbr 300000",
+   "p2 cc"
+  ],
+  "pot": 2175000,
+  "error": null
+ }
+]

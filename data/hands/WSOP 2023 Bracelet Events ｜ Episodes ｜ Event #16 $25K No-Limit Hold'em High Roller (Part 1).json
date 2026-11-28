@@ -1,0 +1,678 @@
+[
+ {
+  "time": "0:02:30",
+  "variant": "NT",
+  "players": [
+   "FUNARO",
+   "ELIAS",
+   "RAST",
+   "SPENCER",
+   "HAXTON",
+   "O'DONNELL",
+   "HRABEC"
+  ],
+  "starting_stacks": [
+   5675000,
+   4750000,
+   3225000,
+   5350000,
+   14000000,
+   2750000,
+   9400000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Ah4d",
+   "d dh p2 Kc8d",
+   "d dh p3 JsTd",
+   "d dh p4 8c2s",
+   "d dh p5 9c4c",
+   "d dh p6 Kh9s",
+   "d dh p7 9h5c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 4500000",
+   "p2 f"
+  ],
+  "pot": 5000000,
+  "error": null
+ },
+ {
+  "time": "0:03:50",
+  "variant": "NT",
+  "players": [
+   "HAXTON",
+   "O'DONNELL",
+   "HRABEC",
+   "FUNARO",
+   "ELIAS",
+   "RAST",
+   "SPENCER"
+  ],
+  "starting_stacks": [
+   13500000,
+   3375000,
+   9400000,
+   7425000,
+   4125000,
+   2600000,
+   4725000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 KsQh",
+   "d dh p2 Kd9d",
+   "d dh p3 6c2s",
+   "d dh p4 Jc7d",
+   "d dh p5 Kc4h",
+   "d dh p6 Qd2h",
+   "d dh p7 AcQs",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 500000",
+   "p1 cbr 4725000",
+   "p2 f",
+   "p7 cc",
+   "d db Js3hAs",
+   "d db 8s",
+   "d db Jh"
+  ],
+  "pot": 9950000,
+  "error": null
+ },
+ {
+  "time": "0:08:26",
+  "variant": "NT",
+  "players": [
+   "ELIAS",
+   "RAST",
+   "SPENCER",
+   "HAXTON",
+   "O'DONNELL",
+   "HRABEC",
+   "FUNARO"
+  ],
+  "starting_stacks": [
+   3875000,
+   3225000,
+   8825000,
+   10025000,
+   3875000,
+   9150000,
+   6175000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Kh6c",
+   "d dh p2 Kc3h",
+   "d dh p3 9s8s",
+   "d dh p4 QcTd",
+   "d dh p5 3d2c",
+   "d dh p6 AsTh",
+   "d dh p7 6s6d",
+   "p3 f",
+   "p4 cbr 500000",
+   "p5 f",
+   "p6 cbr 1250000",
+   "p7 f",
+   "p1 f",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 2375000,
+  "error": null
+ },
+ {
+  "time": "0:10:36",
+  "variant": "NT",
+  "players": [
+   "RAST",
+   "SPENCER",
+   "HAXTON",
+   "O'DONNELL",
+   "HRABEC",
+   "FUNARO",
+   "ELIAS"
+  ],
+  "starting_stacks": [
+   2725000,
+   8825000,
+   9525000,
+   3875000,
+   10275000,
+   6175000,
+   3750000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 JsTc",
+   "d dh p2 Ah5d",
+   "d dh p3 As3d",
+   "d dh p4 Ac5c",
+   "d dh p5 9c8d",
+   "d dh p6 Qs3c",
+   "d dh p7 Th2c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 2725000",
+   "p2 cc",
+   "d db 6d5h2h",
+   "d db Qh",
+   "d db 8s"
+  ],
+  "pot": 5700000,
+  "error": null
+ },
+ {
+  "time": "0:14:52",
+  "variant": "NT",
+  "players": [
+   "HAXTON",
+   "O'DONNELL",
+   "HRABEC",
+   "FUNARO",
+   "ELIAS",
+   "SPENCER"
+  ],
+  "starting_stacks": [
+   9650000,
+   3875000,
+   10275000,
+   6175000,
+   3750000,
+   11425000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p4 6s6h",
+   "d dh p6 Ac9c",
+   "p3 f",
+   "p4 cbr 500000",
+   "p5 f",
+   "p6 cc",
+   "p1 f",
+   "p2 f",
+   "d db AhTh5c",
+   "p4 cc",
+   "p6 cc",
+   "d db Jc",
+   "p4 cc",
+   "p6 cc",
+   "d db 6c",
+   "p4 cbr 1150000",
+   "p6 cbr 5675000",
+   "p4 f"
+  ],
+  "pot": 8450000,
+  "error": null
+ },
+ {
+  "time": "0:18:50",
+  "variant": "NT",
+  "players": [
+   "HRABEC",
+   "FUNARO",
+   "ELIAS",
+   "SPENCER",
+   "HAXTON",
+   "O'DONNELL"
+  ],
+  "starting_stacks": [
+   9775000,
+   4525000,
+   4375000,
+   13700000,
+   9525000,
+   3250000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Ah9s",
+   "d dh p2 4d3c",
+   "d dh p5 Ks2d",
+   "d dh p6 6h6d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 3250000",
+   "p1 cc",
+   "p2 f",
+   "d db Js4c6c",
+   "d db 8c",
+   "d db 7d"
+  ],
+  "pot": 7000000,
+  "error": null
+ },
+ {
+  "time": "0:21:24",
+  "variant": "NT",
+  "players": [
+   "FUNARO",
+   "ELIAS",
+   "SPENCER",
+   "HAXTON",
+   "O'DONNELL",
+   "HRABEC"
+  ],
+  "starting_stacks": [
+   4025000,
+   4375000,
+   13700000,
+   9525000,
+   7000000,
+   6525000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 JsJd",
+   "d dh p2 Ad7h",
+   "d dh p3 Ts8s",
+   "d dh p4 9c4h",
+   "d dh p5 7s5c",
+   "d dh p6 8d8c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 4025000",
+   "p1 cc",
+   "p2 f",
+   "d db 4dTcAs",
+   "d db 4c",
+   "d db Kc"
+  ],
+  "pot": 8550000,
+  "error": null
+ },
+ {
+  "time": "0:24:30",
+  "variant": "NT",
+  "players": [
+   "ELIAS",
+   "SPENCER",
+   "HAXTON",
+   "O'DONNELL",
+   "HRABEC",
+   "FUNARO"
+  ],
+  "starting_stacks": [
+   8450000,
+   13700000,
+   9825000,
+   6700000,
+   2500000,
+   3975000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Jh9c",
+   "d dh p2 Kc6s",
+   "d dh p3 KdJd",
+   "d dh p4 8d5d",
+   "d dh p5 TsTd",
+   "d dh p6 9h5c",
+   "p3 cbr 650000",
+   "p4 f",
+   "p5 cbr 2500000",
+   "p6 f",
+   "p1 f",
+   "p2 f",
+   "p3 cc",
+   "d db 6d3dTh",
+   "d db 6c",
+   "d db Kh"
+  ],
+  "pot": 5750000,
+  "error": null
+ },
+ {
+  "time": "0:27:18",
+  "variant": "NT",
+  "players": [
+   "HRABEC",
+   "FUNARO",
+   "ELIAS",
+   "SPENCER",
+   "HAXTON",
+   "O'DONNELL"
+  ],
+  "starting_stacks": [
+   7400000,
+   3975000,
+   8300000,
+   12950000,
+   6575000,
+   5950000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 5s4s",
+   "d dh p2 Qc4c",
+   "d dh p4 AsAd",
+   "d dh p5 Jc8s",
+   "d dh p6 Jd6s",
+   "p3 f",
+   "p4 cbr 650000",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 cc",
+   "d db 3h2d5d",
+   "p2 cc",
+   "p4 cbr 725000",
+   "p2 cbr 3025000",
+   "p4 cc",
+   "d db 3s",
+   "d db 9c"
+  ],
+  "pot": 7800000,
+  "error": null
+ },
+ {
+  "time": "0:31:20",
+  "variant": "NT",
+  "players": [
+   "O'DONNELL",
+   "HRABEC",
+   "ELIAS",
+   "SPENCER",
+   "HAXTON"
+  ],
+  "starting_stacks": [
+   5950000,
+   6650000,
+   9650000,
+   16325000,
+   6575000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 AsQs",
+   "d dh p4 KdJc",
+   "p3 f",
+   "p4 cbr 650000",
+   "p5 f",
+   "p1 cbr 5950000",
+   "p2 f",
+   "p4 cc",
+   "d db Tc6dAh",
+   "d db Ts",
+   "d db 9c"
+  ],
+  "pot": 12500000,
+  "error": null
+ },
+ {
+  "time": "0:33:54",
+  "variant": "NT",
+  "players": [
+   "HRABEC",
+   "ELIAS",
+   "SPENCER",
+   "HAXTON",
+   "O'DONNELL"
+  ],
+  "starting_stacks": [
+   6050000,
+   9650000,
+   10375000,
+   6575000,
+   12500000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 AcJc",
+   "d dh p2 KdKc",
+   "d dh p3 Jd5s",
+   "d dh p4 6h5c",
+   "d dh p5 Ad8d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 600000",
+   "p1 cbr 4650000",
+   "p2 cbr 9350000",
+   "p5 f",
+   "p1 cc",
+   "d db JhQd4c",
+   "d db 5d"
+  ],
+  "pot": 13000000,
+  "error": "ValueError('the pot is 14900000, but 13000000 is shown')"
+ },
+ {
+  "time": "0:38:08",
+  "variant": "NT",
+  "players": [
+   "SPENCER",
+   "HAXTON",
+   "O'DONNELL",
+   "ELIAS"
+  ],
+  "starting_stacks": [
+   825000,
+   12250000,
+   11575000,
+   20500000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Kd9h",
+   "d dh p2 Ac8c",
+   "d dh p3 Ah8s",
+   "d dh p4 TdTc",
+   "p3 f",
+   "p4 cbr 625000",
+   "p1 cbr 825000",
+   "p2 cc",
+   "p4 cc",
+   "d db 5h4hQs",
+   "p2 cc",
+   "p4 cbr 900000",
+   "p2 f",
+   "d db 3h",
+   "d db Jd"
+  ],
+  "pot": 3675000,
+  "error": null
+ }
+]

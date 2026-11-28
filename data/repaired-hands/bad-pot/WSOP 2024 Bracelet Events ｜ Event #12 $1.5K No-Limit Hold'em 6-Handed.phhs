@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [38950000, 24250000]
+actions = ['d dh p1 Js9h', 'd dh p2 Qh6s', 'p2 cbr 1200000', 'p1 cc', 'd db Jc6h3d', 'p1 cc', 'p2 cbr 1000000', 'p1 cbr 2500000', 'p2 cc', 'd db 8s', 'p1 cc', 'p2 cc', 'd db Qs', 'p1 cbr 2500000', 'p2 cbr 11500000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #12 $1.5K No-Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['GORDON', 'SPASOV']
+finishing_stacks = [32150000, 31050000]
+_time = '5:32:30'
+_note = '''Spasov's river raise is shown as RAISE TO 12M, but POT 10,500,000 -> 22,000,000 and his stack 21M -> 9.1M (20.55M - 11.5M) at 5:35:36 and 5:35:48 make it 11.5M; this broadcast rounds action amounts of 10M or more to whole millions (e.g. Yea's ALL IN 11M at 1:16:24 adds 10.8M to a 3.1M pot). Gordon folds and Spasov wins +6.8M (5:37:24), matching the 5:37:30 header (Spasov 31,050,000, Gordon 32,150,000).'''

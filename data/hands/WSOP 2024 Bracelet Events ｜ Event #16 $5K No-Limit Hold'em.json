@@ -1,0 +1,7802 @@
+[
+ {
+  "time": "0:01:54",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "BLACK",
+   "VED"
+  ],
+  "starting_stacks": [
+   14135000,
+   2665000,
+   8865000,
+   8345000,
+   2900000,
+   1635000,
+   2610000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Ts7s",
+   "d dh p2 Qc5c",
+   "d dh p3 9s2s",
+   "d dh p4 JcTh",
+   "d dh p5 8s7h",
+   "d dh p6 9d5d",
+   "d dh p7 QhQd",
+   "p3 f",
+   "p4 cbr 325000",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 2610000",
+   "p1 f",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 3335000,
+  "error": null
+ },
+ {
+  "time": "0:03:42",
+  "variant": "NT",
+  "players": [
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "BLACK",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   2345000,
+   8865000,
+   8020000,
+   2900000,
+   1635000,
+   3335000,
+   14055000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Qc4s",
+   "d dh p2 Ts5d",
+   "d dh p3 4c2h",
+   "d dh p4 Kc7d",
+   "d dh p5 7s2s",
+   "d dh p6 Kd9d",
+   "d dh p7 Ad6s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 325000",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 725000,
+  "error": null
+ },
+ {
+  "time": "0:05:18",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "BLACK",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN"
+  ],
+  "starting_stacks": [
+   8545000,
+   8020000,
+   2900000,
+   1635000,
+   3735000,
+   14055000,
+   2265000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 9c6s",
+   "d dh p2 As3s",
+   "d dh p3 5h5c",
+   "d dh p4 KcJd",
+   "d dh p5 Qh8c",
+   "d dh p7 Qd5d",
+   "p3 f",
+   "p4 cbr 1635000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2035000,
+  "error": null
+ },
+ {
+  "time": "0:06:54",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "GHEBA",
+   "BLACK",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   7700000,
+   2900000,
+   2035000,
+   3735000,
+   14055000,
+   2265000,
+   8465000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Qd5s",
+   "d dh p2 AcKc",
+   "d dh p4 8d7h",
+   "d dh p5 As7d",
+   "d dh p6 Qs2c",
+   "d dh p7 Ad3d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 320000",
+   "p6 f",
+   "p7 cc",
+   "p1 f",
+   "p2 cbr 2740000",
+   "p5 f",
+   "p7 f"
+  ],
+  "pot": 3620000,
+  "error": null
+ },
+ {
+  "time": "0:09:12",
+  "variant": "NT",
+  "players": [
+   "GHEBA",
+   "BLACK",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   3620000,
+   2035000,
+   3735000,
+   13735000,
+   2265000,
+   8145000,
+   7620000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Jh9h",
+   "d dh p2 6s5s",
+   "d dh p3 9c6c",
+   "d dh p4 Ah2d",
+   "d dh p5 As6h",
+   "d dh p6 Jd8s",
+   "d dh p7 8d4c",
+   "p3 f",
+   "p4 cbr 320000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 cc",
+   "d db Qc7dKc",
+   "p2 cc",
+   "p4 cbr 250000",
+   "p2 f"
+  ],
+  "pot": 1130000,
+  "error": null
+ },
+ {
+  "time": "0:11:12",
+  "variant": "NT",
+  "players": [
+   "BLACK",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA"
+  ],
+  "starting_stacks": [
+   1555000,
+   3735000,
+   14295000,
+   2265000,
+   8145000,
+   7620000,
+   3540000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 6s6c",
+   "d dh p2 JhJc",
+   "d dh p3 6h6d",
+   "d dh p4 8h3h",
+   "d dh p5 8d2s",
+   "d dh p6 5d4h",
+   "d dh p7 Ts4d",
+   "p3 cbr 320000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 cbr 3575000",
+   "p3 f"
+  ],
+  "pot": 4135000,
+  "error": null
+ },
+ {
+  "time": "0:13:42",
+  "variant": "NT",
+  "players": [
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "BLACK"
+  ],
+  "starting_stacks": [
+   4135000,
+   13975000,
+   2265000,
+   8145000,
+   7620000,
+   3540000,
+   1475000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Kc2s",
+   "d dh p2 Jc5s",
+   "d dh p3 Tc3c",
+   "d dh p4 QcJs",
+   "d dh p5 7h2d",
+   "d dh p6 Ac4c",
+   "d dh p7 8s3d",
+   "p3 f",
+   "p4 cbr 325000",
+   "p5 f",
+   "p6 cbr 800000",
+   "p7 f",
+   "p1 f",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 1525000,
+  "error": null
+ },
+ {
+  "time": "0:15:48",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "BLACK",
+   "VED"
+  ],
+  "starting_stacks": [
+   13655000,
+   2265000,
+   7820000,
+   7620000,
+   4265000,
+   1475000,
+   4055000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 7s3c",
+   "d dh p2 9c8s",
+   "d dh p3 Js7c",
+   "d dh p4 Ad2h",
+   "d dh p5 8d4h",
+   "d dh p6 9d6c",
+   "d dh p7 Tc4s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 380000",
+   "p2 cc",
+   "d db 5h2cKs",
+   "p1 cbr 275000",
+   "p2 f"
+  ],
+  "pot": 1195000,
+  "error": null
+ },
+ {
+  "time": "0:19:12",
+  "variant": "NT",
+  "players": [
+   "SEIDEL",
+   "BECHAHED",
+   "OCHANA",
+   "OSTAPCHENKO",
+   "TARICH",
+   "BLACK",
+   "SAVEN"
+  ],
+  "starting_stacks": [
+   940000,
+   1325000,
+   3615000,
+   1140000,
+   2180000,
+   5865000,
+   2375000
+  ],
+  "antes": [
+   0,
+   50000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 50000,
+  "actions": [
+   "d dh p1 Qs4s",
+   "d dh p2 9s7s",
+   "d dh p7 Jc6d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 2sTsQd",
+   "p1 cbr 50000",
+   "p2 cc",
+   "d db Js",
+   "p1 cc",
+   "p2 cbr 135000",
+   "p1 cbr 450000",
+   "p2 cbr 840000",
+   "p1 cc",
+   "d db 8s"
+  ],
+  "pot": 1930000,
+  "error": null
+ },
+ {
+  "time": "0:22:12",
+  "variant": "NT",
+  "players": [
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "BLACK",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   1725000,
+   7800000,
+   7625000,
+   4275000,
+   1475000,
+   4050000,
+   14200000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Ad9s",
+   "d dh p2 Ks4s",
+   "d dh p4 Qd9c",
+   "d dh p5 As8s",
+   "d dh p6 Td3c",
+   "d dh p7 5h4d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 1475000",
+   "p6 f",
+   "p7 f",
+   "p1 cc",
+   "p2 f",
+   "d db 9hQh4c",
+   "d db 6s"
+  ],
+  "pot": 3350000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "0:27:06",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN"
+  ],
+  "starting_stacks": [
+   7400000,
+   7625000,
+   4275000,
+   4050000,
+   14200000,
+   3600000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Ks5s",
+   "d dh p2 Qc9c",
+   "d dh p3 Kh9h",
+   "d dh p4 Ts3c",
+   "d dh p5 Ac8d",
+   "d dh p6 Jc8h",
+   "p3 cbr 400000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 cc",
+   "d db Kc6c9d",
+   "p2 cc",
+   "p3 cbr 550000",
+   "p2 cc",
+   "d db Qs",
+   "p2 cc",
+   "p3 cbr 700000",
+   "p2 cbr 3325000",
+   "p3 cc",
+   "d db 2d"
+  ],
+  "pot": 8850000,
+  "error": null
+ },
+ {
+  "time": "0:34:22",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   3150000,
+   8850000,
+   4050000,
+   14200000,
+   3600000,
+   7300000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p2 8h8c",
+   "d dh p3 Ac9d",
+   "d dh p4 6h4d",
+   "d dh p5 AdJc",
+   "d dh p6 5c2c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 400000",
+   "p6 f",
+   "p1 f",
+   "p2 cbr 3600000",
+   "p5 cc",
+   "d db 2hAh9s",
+   "d db 7h",
+   "d db Kd"
+  ],
+  "pot": 7500000,
+  "error": null
+ },
+ {
+  "time": "0:38:36",
+  "variant": "NT",
+  "players": [
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   5050000,
+   4050000,
+   14200000,
+   7500000,
+   7300000,
+   3050000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 8s2c",
+   "d dh p2 Jd4h",
+   "d dh p3 7c4c",
+   "d dh p4 Qs6c",
+   "d dh p5 Kc9h",
+   "d dh p6 Qd7d",
+   "p3 cbr 400000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "0:40:24",
+  "variant": "NT",
+  "players": [
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA"
+  ],
+  "starting_stacks": [
+   3650000,
+   14700000,
+   7500000,
+   7300000,
+   3050000,
+   4950000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 QsJd",
+   "d dh p2 6h3d",
+   "d dh p3 7d6s",
+   "d dh p4 9s3s",
+   "d dh p5 Ks9h",
+   "d dh p6 Ts5s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 3650000",
+   "p2 f"
+  ],
+  "pot": 4050000,
+  "error": null
+ },
+ {
+  "time": "0:41:42",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED"
+  ],
+  "starting_stacks": [
+   14300000,
+   7500000,
+   7300000,
+   3050000,
+   4950000,
+   4050000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 7s3c",
+   "d dh p2 9s8d",
+   "d dh p3 Ks2d",
+   "d dh p5 Kc6d",
+   "d dh p6 Kd7c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cc",
+   "p2 cc",
+   "d db Ad5sQh",
+   "p1 cc",
+   "p2 cc",
+   "d db 6s",
+   "p1 cbr 250000",
+   "p2 f"
+  ],
+  "pot": 850000,
+  "error": null
+ },
+ {
+  "time": "0:43:30",
+  "variant": "NT",
+  "players": [
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   7100000,
+   7300000,
+   3050000,
+   4950000,
+   4050000,
+   14700000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 5c3s",
+   "d dh p2 Qh6c",
+   "d dh p4 8s8c",
+   "d dh p5 6d3h",
+   "d dh p6 Qd4d",
+   "p3 f",
+   "p4 cbr 400000",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "0:44:48",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN"
+  ],
+  "starting_stacks": [
+   6900000,
+   3050000,
+   5450000,
+   4050000,
+   14700000,
+   7000000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 AhJh",
+   "d dh p2 Jc2s",
+   "d dh p3 4d2h",
+   "d dh p4 QcTh",
+   "d dh p5 3d2d",
+   "d dh p6 Js6d",
+   "p3 f",
+   "p4 cbr 400000",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 4050000",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 4850000,
+  "error": null
+ },
+ {
+  "time": "0:46:54",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   2650000,
+   5450000,
+   3650000,
+   14700000,
+   7000000,
+   7700000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Qs2c",
+   "d dh p2 5d3c",
+   "d dh p3 Ac9h",
+   "d dh p4 Tc4h",
+   "d dh p5 6s4c",
+   "d dh p6 6c2s",
+   "p3 cbr 400000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "0:48:06",
+  "variant": "NT",
+  "players": [
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   5050000,
+   4150000,
+   14700000,
+   7000000,
+   7700000,
+   2550000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 QcTs",
+   "d dh p2 Ah2s",
+   "d dh p3 Ks9s",
+   "d dh p4 6c4c",
+   "d dh p5 Ac7h",
+   "d dh p6 9h4s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 400000",
+   "p6 f",
+   "p1 f",
+   "p2 cbr 3950000",
+   "p5 f"
+  ],
+  "pot": 4650000,
+  "error": null
+ },
+ {
+  "time": "0:49:42",
+  "variant": "NT",
+  "players": [
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA"
+  ],
+  "starting_stacks": [
+   4650000,
+   14700000,
+   7000000,
+   7300000,
+   2550000,
+   4950000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 6c4c",
+   "d dh p2 Jh6h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cc",
+   "p2 cc",
+   "d db KhQcTs",
+   "p1 cc",
+   "p2 cc",
+   "d db 8c",
+   "p1 cbr 300000",
+   "p2 cc",
+   "d db Ad",
+   "p1 cbr 600000",
+   "p2 cbr 2000000",
+   "p1 f"
+  ],
+  "pot": 3800000,
+  "error": null
+ },
+ {
+  "time": "0:53:12",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED"
+  ],
+  "starting_stacks": [
+   15800000,
+   7000000,
+   7300000,
+   2550000,
+   4950000,
+   3550000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 QsQh",
+   "d dh p2 As8c",
+   "d dh p5 Ad5d",
+   "d dh p6 Qd3c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 400000",
+   "p6 f",
+   "p1 cbr 1500000",
+   "p2 f",
+   "p5 f"
+  ],
+  "pot": 2300000,
+  "error": null
+ },
+ {
+  "time": "0:56:00",
+  "variant": "NT",
+  "players": [
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   6600000,
+   7300000,
+   2550000,
+   4550000,
+   3550000,
+   16600000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 AcQd",
+   "d dh p2 Jd5s",
+   "d dh p4 KhQh",
+   "d dh p5 Kc9d",
+   "d dh p6 Ts7c",
+   "p3 f",
+   "p4 cbr 400000",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 1200000",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "0:58:48",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN"
+  ],
+  "starting_stacks": [
+   6900000,
+   2550000,
+   4150000,
+   3550000,
+   16600000,
+   7400000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 8h3s",
+   "d dh p2 5s3h",
+   "d dh p6 6c2s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 600000",
+   "p2 f"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "1:00:00",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   2150000,
+   4150000,
+   3550000,
+   16600000,
+   7400000,
+   7300000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Jd2h",
+   "d dh p2 Ts5d",
+   "d dh p3 8h3s",
+   "d dh p4 Kd8s",
+   "d dh p5 Kc9d",
+   "d dh p6 Js2s",
+   "p3 f",
+   "p4 cbr 400000",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "1:02:36",
+  "variant": "NT",
+  "players": [
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   3750000,
+   3550000,
+   17100000,
+   7400000,
+   7300000,
+   2050000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 6c4s",
+   "d dh p2 6d5h",
+   "d dh p3 Ah8c",
+   "d dh p4 8h7d",
+   "d dh p5 AdJc",
+   "d dh p6 3c2h",
+   "p3 cbr 400000",
+   "p4 f",
+   "p5 cc",
+   "p6 f",
+   "p1 f",
+   "p2 f",
+   "d db Td4cKd",
+   "p3 cc",
+   "p5 cc",
+   "d db 9s",
+   "p3 cc",
+   "p5 cc",
+   "d db 8d",
+   "p3 cc",
+   "p5 cbr 600000",
+   "p3 f"
+  ],
+  "pot": 1900000,
+  "error": null
+ },
+ {
+  "time": "1:05:00",
+  "variant": "NT",
+  "players": [
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA"
+  ],
+  "starting_stacks": [
+   3150000,
+   16700000,
+   7400000,
+   8200000,
+   2050000,
+   3650000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 AhJs",
+   "d dh p2 Ac4h",
+   "d dh p3 Qh6h",
+   "d dh p4 Ts6d",
+   "d dh p5 Tc6s",
+   "d dh p6 7c2h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 3150000",
+   "p2 f"
+  ],
+  "pot": 3550000,
+  "error": null
+ },
+ {
+  "time": "1:06:54",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED"
+  ],
+  "starting_stacks": [
+   16300000,
+   7400000,
+   8200000,
+   2050000,
+   3650000,
+   3550000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p2 JcTd",
+   "d dh p4 Ac3c",
+   "p3 f",
+   "p4 cbr 400000",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 cc",
+   "d db KcQh4c",
+   "p2 cc",
+   "p4 cbr 1650000",
+   "p2 f"
+  ],
+  "pot": 2750000,
+  "error": null
+ },
+ {
+  "time": "1:10:08",
+  "variant": "NT",
+  "players": [
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   6800000,
+   8200000,
+   2750000,
+   3650000,
+   3550000,
+   16200000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 9s7c",
+   "d dh p2 Js4c",
+   "d dh p3 5s2h",
+   "d dh p4 Td7h",
+   "d dh p5 Qc6c",
+   "d dh p6 8s6d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 400000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "1:10:42",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN"
+  ],
+  "starting_stacks": [
+   7800000,
+   2750000,
+   3650000,
+   3550000,
+   16700000,
+   6700000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 7s2c",
+   "d dh p2 Qc4s",
+   "d dh p3 Ks9s",
+   "d dh p4 6h4c",
+   "d dh p5 KdJh",
+   "d dh p6 Qd8h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 400000",
+   "p6 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "1:11:54",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   2350000,
+   3650000,
+   3550000,
+   17200000,
+   6700000,
+   7700000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 5s2h",
+   "d dh p2 Qc5c",
+   "d dh p3 9s2d",
+   "d dh p4 9h7c",
+   "d dh p5 AdTc",
+   "d dh p6 KcQs",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 400000",
+   "p6 cc",
+   "p1 f",
+   "p2 cc",
+   "d db Js2cJd",
+   "p2 cc",
+   "p5 cbr 350000",
+   "p6 cc",
+   "p2 f",
+   "d db 7h",
+   "p5 cc",
+   "p6 cc",
+   "d db Kh",
+   "p5 cc",
+   "p6 cbr 1500000",
+   "p5 f"
+  ],
+  "pot": 3700000,
+  "error": null
+ },
+ {
+  "time": "1:16:24",
+  "variant": "NT",
+  "players": [
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   3050000,
+   3550000,
+   17200000,
+   5950000,
+   9150000,
+   2250000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Qd2d",
+   "d dh p2 Jh4d",
+   "d dh p3 Th5s",
+   "d dh p4 7s3d",
+   "d dh p5 7d4h",
+   "d dh p6 As4s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 2250000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2750000,
+  "error": null
+ },
+ {
+  "time": "1:17:30",
+  "variant": "NT",
+  "players": [
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA"
+  ],
+  "starting_stacks": [
+   3150000,
+   17200000,
+   5950000,
+   9150000,
+   2750000,
+   2950000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 As2h",
+   "d dh p2 Qs3c",
+   "d dh p4 Tc6h",
+   "d dh p5 Ac4h",
+   "d dh p6 Ts6s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 2750000",
+   "p6 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 3250000,
+  "error": null
+ },
+ {
+  "time": "1:21:48",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED"
+  ],
+  "starting_stacks": [
+   16800000,
+   5950000,
+   9150000,
+   3250000,
+   2950000,
+   3050000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Tc8c",
+   "d dh p2 6h3c",
+   "d dh p3 Ah2c",
+   "d dh p4 Js9s",
+   "d dh p5 Kd3h",
+   "d dh p6 Ad7s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 1500000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2125000,
+  "error": null
+ },
+ {
+  "time": "1:22:48",
+  "variant": "NT",
+  "players": [
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   5450000,
+   9150000,
+   3250000,
+   2950000,
+   3675000,
+   16675000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Ts5h",
+   "d dh p2 Kd7c",
+   "d dh p3 6h3s",
+   "d dh p4 4c3d",
+   "d dh p5 9s8h",
+   "d dh p6 Th8d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 500000",
+   "p1 f",
+   "p2 cc",
+   "d db 2d6sTd",
+   "p2 cc",
+   "p6 cbr 400000",
+   "p2 f"
+  ],
+  "pot": 1775000,
+  "error": null
+ },
+ {
+  "time": "1:25:12",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN"
+  ],
+  "starting_stacks": [
+   8400000,
+   3250000,
+   2950000,
+   3675000,
+   17550000,
+   5325000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Td3d",
+   "d dh p2 Ah4c",
+   "d dh p3 Ac5s",
+   "d dh p4 8d5h",
+   "d dh p5 7s7d",
+   "d dh p6 Ts6s",
+   "p3 cbr 500000",
+   "p4 f",
+   "p5 cc",
+   "p6 f",
+   "p1 f",
+   "p2 cc",
+   "d db Qc4h4d",
+   "p2 cc",
+   "p3 cbr 400000",
+   "p5 cc",
+   "p2 cbr 2500000",
+   "p3 f",
+   "p5 f"
+  ],
+  "pot": 5175000,
+  "error": null
+ },
+ {
+  "time": "1:28:30",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   5175000,
+   2050000,
+   3675000,
+   16650000,
+   5325000,
+   8275000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 AsJh",
+   "d dh p2 7c4c",
+   "d dh p3 6s3c",
+   "d dh p4 Ks9d",
+   "d dh p5 AhQh",
+   "d dh p6 5h2d",
+   "p3 f",
+   "p4 cbr 500000",
+   "p5 cbr 1200000",
+   "p6 f",
+   "p1 f",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 2325000,
+  "error": null
+ },
+ {
+  "time": "1:30:54",
+  "variant": "NT",
+  "players": [
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   1550000,
+   3675000,
+   16150000,
+   6450000,
+   8275000,
+   5050000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Kh2c",
+   "d dh p2 KsQh",
+   "d dh p3 Qs9h",
+   "d dh p4 Ad7s",
+   "d dh p6 8h8c",
+   "p3 cbr 500000",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 2000000",
+   "p1 f",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 3125000,
+  "error": null
+ },
+ {
+  "time": "1:32:30",
+  "variant": "NT",
+  "players": [
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA"
+  ],
+  "starting_stacks": [
+   3175000,
+   15650000,
+   6450000,
+   8275000,
+   6175000,
+   1425000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Jc5c",
+   "d dh p2 9s8c",
+   "d dh p3 Ts2s",
+   "d dh p4 JhTc",
+   "d dh p5 AcKc",
+   "d dh p6 Kh4d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 600000",
+   "p6 f",
+   "p1 f",
+   "p2 cc",
+   "d db 6d4hTd",
+   "p2 cc",
+   "p5 cc",
+   "d db 6h",
+   "p2 cc",
+   "p5 cc",
+   "d db Qh",
+   "p2 cc",
+   "p5 cc"
+  ],
+  "pot": 1575000,
+  "error": null
+ },
+ {
+  "time": "1:34:30",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED"
+  ],
+  "starting_stacks": [
+   14800000,
+   6450000,
+   8275000,
+   7150000,
+   1425000,
+   3050000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 As5s",
+   "d dh p2 9h3d",
+   "d dh p3 Js4s",
+   "d dh p4 QcJh",
+   "d dh p5 8s4c",
+   "d dh p6 Jd8d",
+   "p3 f",
+   "p4 cbr 600000",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1225000,
+  "error": null
+ },
+ {
+  "time": "1:35:36",
+  "variant": "NT",
+  "players": [
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   5950000,
+   8275000,
+   7775000,
+   1425000,
+   3050000,
+   14675000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 8h5c",
+   "d dh p2 Ks7d",
+   "d dh p3 8s2c",
+   "d dh p4 6d4s",
+   "d dh p5 Ts6h",
+   "d dh p6 5h4h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 500000",
+   "p1 f",
+   "p2 cc",
+   "d db 4c7h8c",
+   "p2 cc",
+   "p6 cbr 500000",
+   "p2 cc",
+   "d db 7c",
+   "p2 cc",
+   "p6 cc",
+   "d db 9c",
+   "p2 cc",
+   "p6 cbr 500000",
+   "p2 f"
+  ],
+  "pot": 2875000,
+  "error": null
+ },
+ {
+  "time": "1:38:06",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN"
+  ],
+  "starting_stacks": [
+   7025000,
+   7775000,
+   1425000,
+   3050000,
+   16050000,
+   5825000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Qd8h",
+   "d dh p2 6d4d",
+   "d dh p3 Jh6h",
+   "d dh p4 Ks8s",
+   "d dh p5 7h3s",
+   "d dh p6 AdAc",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 600000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1225000,
+  "error": null
+ },
+ {
+  "time": "1:39:48",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   7275000,
+   1425000,
+   3050000,
+   16050000,
+   6450000,
+   6900000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 QsTh",
+   "d dh p2 Kc6h",
+   "d dh p4 Js3s",
+   "d dh p5 Ad6c",
+   "d dh p6 9d2c",
+   "p3 f",
+   "p4 cbr 500000",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 cc",
+   "d db 9s3hAs",
+   "p2 cc",
+   "p4 cbr 250000",
+   "p2 f"
+  ],
+  "pot": 1625000,
+  "error": null
+ },
+ {
+  "time": "1:42:42",
+  "variant": "NT",
+  "players": [
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   675000,
+   3050000,
+   16925000,
+   6450000,
+   6900000,
+   7150000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Ad7d",
+   "d dh p2 5c4c",
+   "d dh p3 AhTd",
+   "d dh p4 Ts8c",
+   "d dh p5 Ks6d",
+   "p3 cbr 500000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 675000",
+   "p2 f",
+   "p3 cc",
+   "d db 3s4h2d",
+   "d db 2c",
+   "d db 7h"
+  ],
+  "pot": 1850000,
+  "error": null
+ },
+ {
+  "time": "1:46:24",
+  "variant": "NT",
+  "players": [
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA"
+  ],
+  "starting_stacks": [
+   2550000,
+   16250000,
+   6450000,
+   6900000,
+   7150000,
+   1850000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 As3h",
+   "d dh p2 Qh5h",
+   "d dh p3 Tc4c",
+   "d dh p4 Ac8c",
+   "d dh p5 Jh9s",
+   "d dh p6 Ks7s",
+   "p3 f",
+   "p4 cbr 500000",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 cc",
+   "d db 4sQs7h",
+   "p2 cc",
+   "p4 cc",
+   "d db 3s",
+   "p2 cbr 650000",
+   "p4 f"
+  ],
+  "pot": 2025000,
+  "error": null
+ },
+ {
+  "time": "1:48:24",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED"
+  ],
+  "starting_stacks": [
+   16875000,
+   6450000,
+   6400000,
+   7150000,
+   1850000,
+   2425000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Ah3c",
+   "d dh p2 7s6c",
+   "d dh p3 9c8h",
+   "d dh p4 Qs8d",
+   "d dh p5 5s2c",
+   "d dh p6 7h6h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 850000",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "1:49:48",
+  "variant": "NT",
+  "players": [
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   5950000,
+   6400000,
+   7150000,
+   1850000,
+   2425000,
+   17375000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 5d4s",
+   "d dh p2 Ac9c",
+   "d dh p3 Qd2s",
+   "d dh p4 8h4c",
+   "d dh p5 Ks3c",
+   "d dh p6 7c6c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 650000",
+   "p1 f",
+   "p2 cc",
+   "d db Jh6h7s",
+   "p2 cc",
+   "p6 cbr 500000",
+   "p2 cc",
+   "d db 3h",
+   "p2 cc",
+   "p6 cbr 800000",
+   "p2 f"
+  ],
+  "pot": 3475000,
+  "error": null
+ },
+ {
+  "time": "1:52:12",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN"
+  ],
+  "starting_stacks": [
+   5000000,
+   7150000,
+   1850000,
+   2425000,
+   18900000,
+   5825000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Jd2c",
+   "d dh p2 Ac9d",
+   "d dh p3 Kh2s",
+   "d dh p4 Qc5d",
+   "d dh p5 AhKs",
+   "d dh p6 Jh9s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 500000",
+   "p6 f",
+   "p1 f",
+   "p2 cc",
+   "d db 7s8d7c",
+   "p2 cc",
+   "p5 cbr 400000",
+   "p2 cc",
+   "d db As",
+   "p2 cc",
+   "p5 cbr 1000000",
+   "p2 cc",
+   "d db Kc",
+   "p2 cc",
+   "p5 cbr 1800000",
+   "p2 cc"
+  ],
+  "pot": 7775000,
+  "error": null
+ },
+ {
+  "time": "1:55:36",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   3200000,
+   1850000,
+   2425000,
+   22975000,
+   5825000,
+   4875000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 KhTs",
+   "d dh p2 Jc7d",
+   "d dh p3 Ks6s",
+   "d dh p4 Ah9s",
+   "d dh p5 5h2h",
+   "d dh p6 9d5c",
+   "p3 f",
+   "p4 cbr 500000",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 3200000",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 4200000,
+  "error": null
+ },
+ {
+  "time": "1:57:36",
+  "variant": "NT",
+  "players": [
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   1350000,
+   2425000,
+   22475000,
+   5825000,
+   4875000,
+   4200000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 5d2s",
+   "d dh p2 AhJs",
+   "d dh p3 Jd4c",
+   "d dh p4 Ks8d",
+   "d dh p5 Th3d",
+   "d dh p6 Td6d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 f"
+  ],
+  "pot": 625000,
+  "error": null
+ },
+ {
+  "time": "1:58:54",
+  "variant": "NT",
+  "players": [
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA"
+  ],
+  "starting_stacks": [
+   2550000,
+   22475000,
+   5825000,
+   4875000,
+   4200000,
+   1225000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Kc2c",
+   "d dh p2 4c2h",
+   "d dh p3 9c7h",
+   "d dh p4 Qc8c",
+   "d dh p6 7s4d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 2550000",
+   "p2 f"
+  ],
+  "pot": 3050000,
+  "error": null
+ },
+ {
+  "time": "2:00:18",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED"
+  ],
+  "starting_stacks": [
+   21975000,
+   5825000,
+   4875000,
+   4200000,
+   1225000,
+   3050000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Kc3s",
+   "d dh p2 Qs8c",
+   "d dh p3 Ac8s",
+   "d dh p4 Jh7d",
+   "d dh p5 5c2d",
+   "d dh p6 6d4s",
+   "p3 cbr 500000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1125000,
+  "error": null
+ },
+ {
+  "time": "2:01:18",
+  "variant": "NT",
+  "players": [
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   5325000,
+   5500000,
+   4200000,
+   1225000,
+   3050000,
+   21850000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Ts2d",
+   "d dh p2 7d5h",
+   "d dh p3 Tc5s",
+   "d dh p4 7c3c",
+   "d dh p5 AhAd",
+   "d dh p6 JcTh",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 500000",
+   "p6 f",
+   "p1 f",
+   "p2 cc",
+   "d db Td4sKd",
+   "p2 cc",
+   "p5 cbr 300000",
+   "p2 f"
+  ],
+  "pot": 1675000,
+  "error": null
+ },
+ {
+  "time": "2:03:24",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN"
+  ],
+  "starting_stacks": [
+   4750000,
+   4200000,
+   1225000,
+   3925000,
+   21850000,
+   5200000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Ks7d",
+   "d dh p2 AsQd",
+   "d dh p5 QsTd",
+   "d dh p6 AdKd",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 500000",
+   "p6 cbr 5200000",
+   "p1 f",
+   "p2 cc",
+   "p5 f",
+   "d db Js8cKc",
+   "d db 2s",
+   "d db Ts"
+  ],
+  "pot": 10025000,
+  "error": null
+ },
+ {
+  "time": "2:06:12",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   8775000,
+   1225000,
+   3925000,
+   21350000,
+   1250000,
+   4625000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 JdTd",
+   "d dh p2 8h2d",
+   "d dh p3 9d3s",
+   "d dh p4 Ac2c",
+   "d dh p5 Kc8d",
+   "d dh p6 Ks3d",
+   "p3 f",
+   "p4 cbr 500000",
+   "p5 f",
+   "p6 f",
+   "p1 cc",
+   "p2 f",
+   "d db Qd6s5h",
+   "p1 cc",
+   "p4 cc",
+   "d db 4d",
+   "p1 cbr 300000",
+   "p4 cc",
+   "d db 9c",
+   "p1 cbr 600000",
+   "p4 f"
+  ],
+  "pot": 2700000,
+  "error": null
+ },
+ {
+  "time": "2:09:06",
+  "variant": "NT",
+  "players": [
+   "GHEBA",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   725000,
+   3925000,
+   20550000,
+   1250000,
+   4625000,
+   10075000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Kc5s",
+   "d dh p2 Jc5d",
+   "d dh p3 7s3c",
+   "d dh p4 9d3h",
+   "d dh p5 Ad6d",
+   "d dh p6 8d2h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 500000",
+   "p6 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1125000,
+  "error": null
+ },
+ {
+  "time": "2:10:18",
+  "variant": "NT",
+  "players": [
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA"
+  ],
+  "starting_stacks": [
+   3425000,
+   20550000,
+   1250000,
+   5250000,
+   10075000,
+   600000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 As9c",
+   "d dh p2 8d3c",
+   "d dh p3 Qh6d",
+   "d dh p4 5s4s",
+   "d dh p5 KsJs",
+   "d dh p6 Th5d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 550000",
+   "p6 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1175000,
+  "error": null
+ },
+ {
+  "time": "2:11:36",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED"
+  ],
+  "starting_stacks": [
+   20050000,
+   1250000,
+   5250000,
+   10700000,
+   600000,
+   3300000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 7h7c",
+   "d dh p2 Jc4h",
+   "d dh p3 Tc4s",
+   "d dh p4 Qc2d",
+   "d dh p5 8d3c",
+   "d dh p6 Ks6h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 1000000",
+   "p2 f"
+  ],
+  "pot": 1500000,
+  "error": null
+ },
+ {
+  "time": "2:12:48",
+  "variant": "NT",
+  "players": [
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "GHEBA",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   750000,
+   5250000,
+   10700000,
+   600000,
+   3300000,
+   20550000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 9h4s",
+   "d dh p2 AsAh",
+   "d dh p3 KhJc",
+   "d dh p4 TsTh",
+   "d dh p5 6s2c",
+   "d dh p6 Kc5c",
+   "p3 cbr 600000",
+   "p4 cc",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 cbr 2000000",
+   "p3 f",
+   "d db 7sKd2d",
+   "d db Qs",
+   "d db 8d"
+  ],
+  "pot": 3575000,
+  "error": null
+ },
+ {
+  "time": "2:16:44",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN"
+  ],
+  "starting_stacks": [
+   6575000,
+   10100000,
+   3300000,
+   20550000,
+   625000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 9d7s",
+   "d dh p2 9c5h",
+   "d dh p5 Th9h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 625000",
+   "p1 f",
+   "p2 cc",
+   "d db 7hKc4c",
+   "d db Td",
+   "d db 5c"
+  ],
+  "pot": 1625000,
+  "error": null
+ },
+ {
+  "time": "2:18:18",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   9225000,
+   3300000,
+   20550000,
+   1625000,
+   6450000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Ac2c",
+   "d dh p2 KhTh",
+   "d dh p3 Qs5d",
+   "d dh p4 Jh8h",
+   "d dh p5 Qd3h",
+   "p3 cbr 500000",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cbr 3050000",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 4300000,
+  "error": null
+ },
+ {
+  "time": "2:20:24",
+  "variant": "NT",
+  "players": [
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   4300000,
+   20050000,
+   1625000,
+   6450000,
+   8725000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Jd2c",
+   "d dh p2 Ad7h",
+   "d dh p3 5s3s",
+   "d dh p4 9c2s",
+   "d dh p5 Kh7c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 625000,
+  "error": null
+ },
+ {
+  "time": "2:22:42",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "VED"
+  ],
+  "starting_stacks": [
+   17800000,
+   1625000,
+   8825000,
+   8725000,
+   4175000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 AhQd",
+   "d dh p2 8h7d",
+   "d dh p3 Tc5c",
+   "d dh p4 5h2h",
+   "d dh p5 6c2s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 1325000",
+   "p2 f"
+  ],
+  "pot": 1925000,
+  "error": null
+ },
+ {
+  "time": "2:23:18",
+  "variant": "NT",
+  "players": [
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   1025000,
+   8825000,
+   8725000,
+   4175000,
+   18400000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Qc8s",
+   "d dh p2 Jh4h",
+   "d dh p3 KsJs",
+   "d dh p4 Kd9d",
+   "d dh p5 AdQh",
+   "p3 cbr 600000",
+   "p4 f",
+   "p5 cc",
+   "p1 f",
+   "p2 cc",
+   "d db Ac9h9s",
+   "p2 cc",
+   "p3 cbr 450000",
+   "p5 cc",
+   "p2 f",
+   "d db 6s",
+   "p3 cc",
+   "p5 cbr 1100000",
+   "p3 cc",
+   "d db 6h",
+   "p3 cc",
+   "p5 cbr 2500000",
+   "p3 f"
+  ],
+  "pot": 7850000,
+  "error": null
+ },
+ {
+  "time": "2:26:42",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN"
+  ],
+  "starting_stacks": [
+   7925000,
+   6575000,
+   4175000,
+   21600000,
+   875000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Ah5h",
+   "d dh p2 Jd4c",
+   "d dh p3 KdJh",
+   "d dh p4 Ks3d",
+   "d dh p5 9d3h",
+   "p3 cbr 600000",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 2000000",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 3200000,
+  "error": null
+ },
+ {
+  "time": "2:28:12",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   5975000,
+   3575000,
+   21600000,
+   875000,
+   9125000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 6h4c",
+   "d dh p2 Kc4h",
+   "d dh p3 AcTs",
+   "d dh p4 7h6c",
+   "d dh p5 Qs4d",
+   "p3 cbr 600000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "2:29:06",
+  "variant": "NT",
+  "players": [
+   "VED",
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   2975000,
+   22350000,
+   875000,
+   9125000,
+   5825000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 JhTc",
+   "d dh p2 Ks4c",
+   "d dh p3 8d2h",
+   "d dh p4 JcTd",
+   "d dh p5 Qs7s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 750000,
+  "error": null
+ },
+ {
+  "time": "2:30:30",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "MARASHLIAN",
+   "QUEEN",
+   "HART",
+   "VED"
+  ],
+  "starting_stacks": [
+   22500000,
+   875000,
+   9125000,
+   5825000,
+   2825000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 7c5d",
+   "d dh p2 Th3s",
+   "d dh p3 Ah7h",
+   "d dh p4 9h5c",
+   "d dh p5 Tc9s",
+   "p3 cbr 600000",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 2200000",
+   "p2 cc",
+   "p3 f",
+   "d db 6s8d7s",
+   "d db Ks",
+   "d db Jc"
+  ],
+  "pot": 3675000,
+  "error": null
+ },
+ {
+  "time": "2:34:00",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   8525000,
+   5825000,
+   2825000,
+   23975000
+  ],
+  "antes": [
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 KsQh",
+   "d dh p2 Qc9d",
+   "d dh p3 Ad4h",
+   "d dh p4 Tc3d",
+   "p2 f",
+   "p3 cbr 2825000",
+   "p4 f",
+   "p1 cc",
+   "d db 2h2s6c",
+   "d db 9h"
+  ],
+  "pot": 5950000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "2:36:00",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   5400000,
+   5825000,
+   5950000,
+   23975000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 AdQh",
+   "d dh p2 Qc5c",
+   "d dh p3 Jh2s",
+   "d dh p4 9s7c",
+   "p3 f",
+   "p4 cbr 600000",
+   "p1 cbr 5400000",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 6600000,
+  "error": null
+ },
+ {
+  "time": "2:37:30",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "VED",
+   "OCHANA",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   5225000,
+   5950000,
+   23375000,
+   6600000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 KcTs",
+   "d dh p2 Ac5d",
+   "d dh p3 Kd8s",
+   "p3 cbr 600000",
+   "p4 f",
+   "p1 cc",
+   "p2 cbr 5650000",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 7150000,
+  "error": null
+ },
+ {
+  "time": "2:39:06",
+  "variant": "NT",
+  "players": [
+   "VED",
+   "OCHANA",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   7150000,
+   22775000,
+   6600000,
+   4625000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Ks7d",
+   "d dh p2 Jh9h",
+   "d dh p3 6h3c",
+   "d dh p4 8s7h",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db AcTsQc",
+   "p1 cbr 300000",
+   "p2 cc",
+   "d db 3s",
+   "p1 cc",
+   "p2 cc",
+   "d db 7s",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 1500000,
+  "error": null
+ },
+ {
+  "time": "2:42:06",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "QUEEN",
+   "HART",
+   "VED"
+  ],
+  "starting_stacks": [
+   21875000,
+   6600000,
+   4625000,
+   8050000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Ac7c",
+   "d dh p2 Qs9d",
+   "d dh p3 9c6s",
+   "d dh p4 4s2h",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 1000000",
+   "p2 cc",
+   "d db 5d6hAh",
+   "p1 cbr 700000",
+   "p2 f"
+  ],
+  "pot": 3000000,
+  "error": null
+ },
+ {
+  "time": "2:44:18",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   5300000,
+   4625000,
+   8050000,
+   23175000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Qd2c",
+   "d dh p2 Qs4h",
+   "d dh p3 Ad2h",
+   "d dh p4 Kh3s",
+   "p3 f",
+   "p4 cbr 600000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "2:45:18",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "VED",
+   "OCHANA",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   4025000,
+   8050000,
+   23925000,
+   5150000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 KcTh",
+   "d dh p2 QcTc",
+   "d dh p3 Ac3d",
+   "d dh p4 8d7c",
+   "p3 cbr 600000",
+   "p4 f",
+   "p1 f",
+   "p2 cbr 7750000",
+   "p3 f"
+  ],
+  "pot": 8800000,
+  "error": null
+ },
+ {
+  "time": "2:47:36",
+  "variant": "NT",
+  "players": [
+   "VED",
+   "OCHANA",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   8800000,
+   23325000,
+   5150000,
+   3875000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Qd8c",
+   "d dh p2 AsKs",
+   "d dh p3 Jh5s",
+   "d dh p4 Qh7c",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cbr 1100000",
+   "p1 f"
+  ],
+  "pot": 1700000,
+  "error": null
+ },
+ {
+  "time": "2:49:10",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "QUEEN",
+   "HART",
+   "VED"
+  ],
+  "starting_stacks": [
+   23625000,
+   5150000,
+   3875000,
+   8500000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 JhJd",
+   "d dh p2 8h6d",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 4850000",
+   "p2 f"
+  ],
+  "pot": 5450000,
+  "error": null
+ },
+ {
+  "time": "2:49:42",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   4550000,
+   3875000,
+   8500000,
+   24225000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Td2s",
+   "d dh p2 8s3d",
+   "d dh p3 8c7d",
+   "d dh p4 Qc2c",
+   "p3 f",
+   "p4 cbr 600000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "2:50:36",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "VED",
+   "OCHANA",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   3275000,
+   8500000,
+   24975000,
+   4400000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 9c4d",
+   "d dh p2 QsQd",
+   "d dh p3 Ac3s",
+   "d dh p4 Th2d",
+   "p3 cbr 600000",
+   "p4 f",
+   "p1 f",
+   "p2 cbr 1900000",
+   "p3 f"
+  ],
+  "pot": 2950000,
+  "error": null
+ },
+ {
+  "time": "2:52:42",
+  "variant": "NT",
+  "players": [
+   "VED",
+   "OCHANA",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   9250000,
+   24375000,
+   4400000,
+   3125000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Td9d",
+   "d dh p2 9c5d",
+   "d dh p3 Js4c",
+   "d dh p4 Ts8s",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db AdKd9s",
+   "p1 cc",
+   "p2 cc",
+   "d db 4d",
+   "p1 cbr 450000",
+   "p2 cc",
+   "d db Jh",
+   "p1 cbr 1500000",
+   "p2 cc"
+  ],
+  "pot": 4800000,
+  "error": null
+ },
+ {
+  "time": "2:57:06",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "QUEEN",
+   "HART",
+   "VED"
+  ],
+  "starting_stacks": [
+   21825000,
+   4400000,
+   3125000,
+   11800000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 AdJs",
+   "d dh p2 Qd8h",
+   "d dh p4 Jh2c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 1000000",
+   "p2 f"
+  ],
+  "pot": 1600000,
+  "error": null
+ },
+ {
+  "time": "2:58:30",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   3800000,
+   3125000,
+   11800000,
+   22425000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Ks8c",
+   "d dh p2 8h6d",
+   "d dh p3 As4s",
+   "d dh p4 Jh5s",
+   "p3 cbr 600000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "3:00:24",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "VED",
+   "OCHANA",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   2525000,
+   12550000,
+   22425000,
+   3650000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 AsJd",
+   "d dh p2 Qh2s",
+   "d dh p3 8h6c",
+   "d dh p4 Kc8s",
+   "p3 f",
+   "p4 cbr 600000",
+   "p1 cbr 2525000",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 3725000,
+  "error": null
+ },
+ {
+  "time": "3:01:48",
+  "variant": "NT",
+  "players": [
+   "VED",
+   "OCHANA",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   11950000,
+   22425000,
+   3050000,
+   3725000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 4c3s",
+   "d dh p2 Tc7s",
+   "d dh p3 Ac4s",
+   "d dh p4 Js9s",
+   "p3 cbr 3050000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 3800000,
+  "error": null
+ },
+ {
+  "time": "3:02:48",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "QUEEN",
+   "HART",
+   "VED"
+  ],
+  "starting_stacks": [
+   21825000,
+   3800000,
+   3725000,
+   11800000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 9d4d",
+   "d dh p2 AhQs",
+   "d dh p3 QdTs",
+   "d dh p4 Ac6s",
+   "p3 f",
+   "p4 cbr 600000",
+   "p1 f",
+   "p2 cbr 3500000",
+   "p4 cc",
+   "d db 2s9h3c",
+   "d db Kh",
+   "d db Jd"
+  ],
+  "pot": 7450000,
+  "error": null
+ },
+ {
+  "time": "3:06:24",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   7450000,
+   3725000,
+   8300000,
+   21675000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Js4s",
+   "d dh p2 KsQd",
+   "d dh p3 Ah7h",
+   "d dh p4 9h3c",
+   "p3 cbr 600000",
+   "p4 f",
+   "p1 f",
+   "p2 cbr 3425000",
+   "p3 f"
+  ],
+  "pot": 4475000,
+  "error": null
+ },
+ {
+  "time": "3:09:30",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "VED",
+   "OCHANA",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   4475000,
+   7700000,
+   21675000,
+   7300000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 8h2d",
+   "d dh p2 Ts3c",
+   "d dh p3 Kd3h",
+   "d dh p4 9s5d",
+   "p3 cbr 600000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "3:10:42",
+  "variant": "NT",
+  "players": [
+   "VED",
+   "OCHANA",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   7100000,
+   22425000,
+   7300000,
+   4325000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Ts8d",
+   "d dh p2 4c2s",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cbr 1000000",
+   "p1 f"
+  ],
+  "pot": 1600000,
+  "error": null
+ },
+ {
+  "time": "3:12:06",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "QUEEN",
+   "HART",
+   "VED"
+  ],
+  "starting_stacks": [
+   22725000,
+   7300000,
+   4325000,
+   6800000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 8d3s",
+   "d dh p2 Ks3c",
+   "d dh p3 8c2s",
+   "d dh p4 Kd9s",
+   "p3 f",
+   "p4 cbr 600000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "3:13:12",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   6700000,
+   4325000,
+   7550000,
+   22575000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Kh2d",
+   "d dh p2 7c3d",
+   "d dh p4 AhKs",
+   "p3 f",
+   "p4 cbr 600000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "3:14:00",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "VED",
+   "OCHANA",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   3725000,
+   7550000,
+   23325000,
+   6550000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Kh4s",
+   "d dh p2 9s5h",
+   "d dh p3 7c5c",
+   "d dh p4 4c2s",
+   "p3 cbr 600000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "3:14:48",
+  "variant": "NT",
+  "players": [
+   "VED",
+   "OCHANA",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   6950000,
+   24075000,
+   6550000,
+   3575000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Ks3c",
+   "d dh p2 Tc9c",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db Ad4d8c",
+   "p1 cc",
+   "p2 cc",
+   "d db 7c",
+   "p1 cc",
+   "p2 cbr 700000",
+   "p1 f"
+  ],
+  "pot": 1600000,
+  "error": null
+ },
+ {
+  "time": "3:16:30",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "QUEEN",
+   "HART",
+   "VED"
+  ],
+  "starting_stacks": [
+   24375000,
+   6550000,
+   3575000,
+   6650000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 7s5h",
+   "d dh p2 Td9c",
+   "d dh p3 9s5c",
+   "d dh p4 Kc6h",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db Kd3sAs",
+   "p1 cbr 400000",
+   "p2 f"
+  ],
+  "pot": 1300000,
+  "error": null
+ },
+ {
+  "time": "3:18:06",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   5950000,
+   3575000,
+   6650000,
+   24975000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 5s5d",
+   "d dh p3 As8h",
+   "p3 cbr 600000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "3:19:12",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "VED",
+   "OCHANA",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   2975000,
+   7400000,
+   24975000,
+   5800000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 As5h",
+   "d dh p2 4c2s",
+   "d dh p3 6s3c",
+   "d dh p4 9h3d",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 2975000",
+   "p2 f"
+  ],
+  "pot": 3575000,
+  "error": null
+ },
+ {
+  "time": "3:20:00",
+  "variant": "NT",
+  "players": [
+   "VED",
+   "OCHANA",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   6800000,
+   24975000,
+   5800000,
+   3575000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 QsQd",
+   "d dh p2 Ac3s",
+   "d dh p3 9h8c",
+   "d dh p4 Kh9d",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cbr 1100000",
+   "p1 cbr 6800000",
+   "p2 f"
+  ],
+  "pot": 8200000,
+  "error": null
+ },
+ {
+  "time": "3:22:18",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "QUEEN",
+   "HART",
+   "VED"
+  ],
+  "starting_stacks": [
+   23575000,
+   5800000,
+   3575000,
+   8200000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Kd6s",
+   "d dh p2 2s2d",
+   "d dh p3 Ks6d",
+   "d dh p4 Qs9d",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cbr 5500000",
+   "p1 f"
+  ],
+  "pot": 6100000,
+  "error": null
+ },
+ {
+  "time": "3:24:12",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   6100000,
+   3575000,
+   8200000,
+   23275000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 6h5c",
+   "d dh p2 As2s",
+   "d dh p3 QhJc",
+   "d dh p4 Ks3s",
+   "p3 cbr 800000",
+   "p4 f",
+   "p1 f",
+   "p2 cbr 3175000",
+   "p3 f"
+  ],
+  "pot": 4575000,
+  "error": null
+ },
+ {
+  "time": "3:26:00",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "VED",
+   "OCHANA",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   4575000,
+   7400000,
+   23275000,
+   5900000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Js6s",
+   "d dh p2 7d4c",
+   "d dh p3 9h8h",
+   "d dh p4 JdTh",
+   "p3 cbr 800000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "3:27:00",
+  "variant": "NT",
+  "players": [
+   "VED",
+   "OCHANA",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   6600000,
+   24275000,
+   5900000,
+   4375000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Jh3h",
+   "d dh p2 Ac5s",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cbr 1100000",
+   "p1 f"
+  ],
+  "pot": 1900000,
+  "error": null
+ },
+ {
+  "time": "3:28:24",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "QUEEN",
+   "HART",
+   "VED"
+  ],
+  "starting_stacks": [
+   24675000,
+   5900000,
+   4375000,
+   6200000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Qd4s",
+   "d dh p2 7s6h",
+   "d dh p3 JhTs",
+   "d dh p4 7d4c",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db KhAcQh",
+   "p1 cc",
+   "p2 cc",
+   "d db 6c",
+   "p1 cc",
+   "p2 cc",
+   "d db 9d",
+   "p1 cbr 400000",
+   "p2 cc"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "3:30:18",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   4700000,
+   4375000,
+   6200000,
+   25875000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 6d4c",
+   "d dh p2 As4s",
+   "d dh p4 KdTc",
+   "p3 f",
+   "p4 cc",
+   "p1 f",
+   "p2 cbr 3975000",
+   "p4 f"
+  ],
+  "pot": 4975000,
+  "error": null
+ },
+ {
+  "time": "3:31:24",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "VED",
+   "OCHANA",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   4975000,
+   6200000,
+   25475000,
+   4500000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 2d2c",
+   "d dh p2 AdAc",
+   "d dh p3 9s5d",
+   "d dh p4 8c4h",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cbr 900000",
+   "p1 cc",
+   "d db 8dJd6s",
+   "p1 cc",
+   "p2 cbr 700000",
+   "p1 f"
+  ],
+  "pot": 2900000,
+  "error": null
+ },
+ {
+  "time": "3:33:42",
+  "variant": "NT",
+  "players": [
+   "VED",
+   "OCHANA",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   7100000,
+   25475000,
+   4500000,
+   4075000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Th9c",
+   "d dh p2 Tc7c",
+   "d dh p4 8c3h",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "3:34:48",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "QUEEN",
+   "HART",
+   "VED"
+  ],
+  "starting_stacks": [
+   25675000,
+   4500000,
+   4075000,
+   6900000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 KsTh",
+   "d dh p2 7s3s",
+   "d dh p3 Qs8h",
+   "d dh p4 Jd5h",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 4100000",
+   "p2 f"
+  ],
+  "pot": 4900000,
+  "error": null
+ },
+ {
+  "time": "3:35:54",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   3700000,
+   4075000,
+   6900000,
+   26475000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 9c7d",
+   "d dh p2 KcJd",
+   "d dh p3 8s8d",
+   "d dh p4 6c4c",
+   "p3 cbr 800000",
+   "p4 f",
+   "p1 f",
+   "p2 cbr 3675000",
+   "p3 cc",
+   "d db 4h7cTd",
+   "d db Ah",
+   "d db Qd"
+  ],
+  "pot": 7950000,
+  "error": null
+ },
+ {
+  "time": "3:38:12",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "VED",
+   "OCHANA",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   7950000,
+   3225000,
+   26475000,
+   3500000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 KdJd",
+   "d dh p2 Js3s",
+   "d dh p3 9c5c",
+   "d dh p4 Ts4d",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 2825000",
+   "p2 f"
+  ],
+  "pot": 3625000,
+  "error": null
+ },
+ {
+  "time": "3:40:48",
+  "variant": "NT",
+  "players": [
+   "VED",
+   "OCHANA",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   2425000,
+   26475000,
+   3500000,
+   8750000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 9h3s",
+   "d dh p2 7s6s",
+   "d dh p3 5d4d",
+   "d dh p4 AsQh",
+   "p3 f",
+   "p4 cbr 1000000",
+   "p1 f",
+   "p2 cc",
+   "d db 2c4s6c",
+   "p2 cc",
+   "p4 cc",
+   "d db 8c",
+   "p2 cc",
+   "p4 cc",
+   "d db 9s",
+   "p2 cbr 800000",
+   "p4 cc"
+  ],
+  "pot": 4200000,
+  "error": null
+ },
+ {
+  "time": "3:43:06",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "QUEEN",
+   "HART",
+   "VED"
+  ],
+  "starting_stacks": [
+   28475000,
+   3500000,
+   6950000,
+   2225000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Td3h",
+   "d dh p2 Qh8s",
+   "d dh p4 9c4h",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 800000",
+   "p2 cc",
+   "d db 5h9d8c",
+   "p1 cc",
+   "p2 cbr 2300000",
+   "p1 f"
+  ],
+  "pot": 4300000,
+  "error": null
+ },
+ {
+  "time": "3:45:00",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   4300000,
+   6950000,
+   2225000,
+   27675000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 5h2s",
+   "d dh p2 Kc9s",
+   "d dh p3 AsAd",
+   "d dh p4 9h4d",
+   "p3 cbr 1000000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "3:46:30",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "VED",
+   "OCHANA",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   6150000,
+   3225000,
+   27675000,
+   4100000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 KhJd",
+   "d dh p2 QsTc",
+   "d dh p3 Ad8h",
+   "d dh p4 7s3h",
+   "p3 cbr 800000",
+   "p4 f",
+   "p1 f",
+   "p2 cc",
+   "d db 5hAc7d",
+   "p2 cc",
+   "p3 cbr 400000",
+   "p2 f"
+  ],
+  "pot": 2600000,
+  "error": null
+ },
+ {
+  "time": "3:48:00",
+  "variant": "NT",
+  "players": [
+   "VED",
+   "OCHANA",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   2025000,
+   29075000,
+   4100000,
+   5950000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 AsTs",
+   "d dh p2 Qc4s",
+   "d dh p3 Js4d",
+   "d dh p4 7h2d",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 2025000",
+   "p2 f"
+  ],
+  "pot": 2825000,
+  "error": null
+ },
+ {
+  "time": "3:49:18",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "QUEEN",
+   "HART",
+   "VED"
+  ],
+  "starting_stacks": [
+   28275000,
+   4100000,
+   5950000,
+   2825000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 8d5d",
+   "d dh p2 Qs7s",
+   "d dh p3 Kh5s",
+   "d dh p4 9h3c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 3700000",
+   "p2 f"
+  ],
+  "pot": 4500000,
+  "error": null
+ },
+ {
+  "time": "3:50:12",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "VED",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   3300000,
+   5950000,
+   2825000,
+   29075000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 7h5h",
+   "d dh p2 Qs3s",
+   "d dh p3 Ac2d",
+   "d dh p4 Qd2h",
+   "p3 f",
+   "p4 cbr 800000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "3:51:48",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "VED",
+   "OCHANA",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   5150000,
+   2825000,
+   30075000,
+   3100000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 4d3d",
+   "d dh p2 Ac9d",
+   "d dh p3 Kh5d",
+   "d dh p4 Kc2c",
+   "p3 cbr 800000",
+   "p4 f",
+   "p1 f",
+   "p2 cbr 2425000",
+   "p3 cc",
+   "d db 4h5c7d",
+   "d db Qs",
+   "d db Jh"
+  ],
+  "pot": 5450000,
+  "error": null
+ },
+ {
+  "time": "3:53:48",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   33100000,
+   3100000,
+   4950000
+  ],
+  "antes": [
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Ks8h",
+   "d dh p2 9h8d",
+   "d dh p3 5c4s",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 800000,
+  "error": null
+ },
+ {
+  "time": "3:54:54",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "QUEEN",
+   "HART"
+  ],
+  "starting_stacks": [
+   33100000,
+   3100000,
+   4950000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Ad5d",
+   "d dh p2 Tc5s",
+   "d dh p3 Td6d",
+   "p3 f",
+   "p1 cbr 2700000",
+   "p2 f"
+  ],
+  "pot": 3500000,
+  "error": null
+ },
+ {
+  "time": "3:55:54",
+  "variant": "NT",
+  "players": [
+   "QUEEN",
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   2300000,
+   4950000,
+   33900000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 8s2s",
+   "d dh p2 Ac2d",
+   "d dh p3 Kd5h",
+   "p3 cbr 4550000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 5550000,
+  "error": null
+ },
+ {
+  "time": "3:56:36",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA",
+   "QUEEN"
+  ],
+  "starting_stacks": [
+   4150000,
+   34900000,
+   2100000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 6d5h",
+   "d dh p2 Ac6c",
+   "d dh p3 QhJd",
+   "p3 cbr 2100000",
+   "p1 f",
+   "p2 cc",
+   "d db Kc7d8h",
+   "d db 4h",
+   "d db 9h"
+  ],
+  "pot": 4800000,
+  "error": null
+ },
+ {
+  "time": "4:00:30",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   3950000,
+   37200000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Ac5s",
+   "d dh p2 Qc8c",
+   "p2 cc",
+   "p1 cbr 3550000",
+   "p2 cc",
+   "d db As2h7s",
+   "d db Jd",
+   "d db 9d"
+  ],
+  "pot": 7500000,
+  "error": null
+ },
+ {
+  "time": "4:01:42",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   33650000,
+   7500000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Ad6c",
+   "d dh p2 AcQc",
+   "p2 cbr 7500000",
+   "p1 f"
+  ],
+  "pot": 8300000,
+  "error": null
+ },
+ {
+  "time": "4:03:30",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   8300000,
+   32850000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 KdTs",
+   "d dh p2 Kh5h",
+   "p2 cbr 800000",
+   "p1 cbr 7900000",
+   "p2 f"
+  ],
+  "pot": 9100000,
+  "error": null
+ },
+ {
+  "time": "4:04:30",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   32050000,
+   9100000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 5d3d",
+   "d dh p2 AdTs",
+   "p2 cbr 9100000",
+   "p1 f"
+  ],
+  "pot": 9900000,
+  "error": null
+ },
+ {
+  "time": "4:05:18",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   9900000,
+   31250000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 AdTc",
+   "d dh p2 KcTh",
+   "p2 cbr 800000",
+   "p1 cbr 9500000",
+   "p2 f"
+  ],
+  "pot": 10700000,
+  "error": null
+ },
+ {
+  "time": "4:07:36",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   10500000,
+   30650000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Kh6d",
+   "d dh p2 7h4c",
+   "p2 cc",
+   "p1 cc",
+   "d db Ad7d2s",
+   "p1 cc",
+   "p2 cbr 400000",
+   "p1 f"
+  ],
+  "pot": 1600000,
+  "error": null
+ },
+ {
+  "time": "4:08:36",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   31450000,
+   9700000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Tc5c",
+   "d dh p2 4s3c",
+   "p2 f"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "4:09:06",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   9500000,
+   31650000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Jc4h",
+   "d dh p2 As9s",
+   "p2 cbr 800000",
+   "p1 f"
+  ],
+  "pot": 1600000,
+  "error": null
+ },
+ {
+  "time": "4:09:54",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   32450000,
+   8700000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 QcJc",
+   "d dh p2 AsQd",
+   "p2 cbr 1100000",
+   "p1 cc",
+   "d db 6h4hTs",
+   "p1 cc",
+   "p2 cc",
+   "d db 4c",
+   "p1 cc",
+   "p2 cc",
+   "d db 5d",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 2600000,
+  "error": null
+ },
+ {
+  "time": "4:11:24",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   10200000,
+   30950000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Jh9s",
+   "d dh p2 8d6s",
+   "p2 cc",
+   "p1 cc",
+   "d db 2c3c4c",
+   "p1 cbr 400000",
+   "p2 f"
+  ],
+  "pot": 1600000,
+  "error": null
+ },
+ {
+  "time": "4:12:30",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   30550000,
+   10600000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Th5s",
+   "d dh p2 Ac7c",
+   "p2 cbr 2000000",
+   "p1 f"
+  ],
+  "pot": 2800000,
+  "error": null
+ },
+ {
+  "time": "4:13:06",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   11400000,
+   29750000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Qd9s",
+   "d dh p2 8c5s",
+   "p2 cc",
+   "p1 cc",
+   "d db Ks4c2h",
+   "p1 cc",
+   "p2 cbr 500000",
+   "p1 f"
+  ],
+  "pot": 1700000,
+  "error": null
+ },
+ {
+  "time": "4:14:12",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   30550000,
+   10600000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Ts2d",
+   "d dh p2 7c5d",
+   "p2 cbr 800000",
+   "p1 f"
+  ],
+  "pot": 1600000,
+  "error": null
+ },
+ {
+  "time": "4:15:00",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   11400000,
+   29750000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 QsJs",
+   "d dh p2 4h3d",
+   "p2 cc",
+   "p1 cc",
+   "d db 5d9d2d",
+   "p1 cc",
+   "p2 cbr 400000",
+   "p1 f"
+  ],
+  "pot": 1600000,
+  "error": null
+ },
+ {
+  "time": "4:15:54",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   30550000,
+   10600000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 2h2d",
+   "d dh p2 9c6s",
+   "p2 f"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "4:16:30",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   10400000,
+   30750000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 7c3s",
+   "d dh p2 Js9c",
+   "p2 cc",
+   "p1 cc",
+   "d db 8hAs8c",
+   "p1 cc",
+   "p2 cbr 500000",
+   "p1 f"
+  ],
+  "pot": 1700000,
+  "error": null
+ },
+ {
+  "time": "4:17:36",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   31550000,
+   9600000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 8s3d",
+   "d dh p2 7c3s",
+   "p2 f"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "4:18:00",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   9400000,
+   31750000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Ah9d",
+   "d dh p2 Qd5h",
+   "p2 cbr 1000000",
+   "p1 cbr 9000000",
+   "p2 f"
+  ],
+  "pot": 10400000,
+  "error": null
+ },
+ {
+  "time": "4:18:48",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   30750000,
+   10400000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 6d3c",
+   "d dh p2 KcQc",
+   "p2 cbr 1100000",
+   "p1 f"
+  ],
+  "pot": 1900000,
+  "error": null
+ },
+ {
+  "time": "4:19:36",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   11200000,
+   29950000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 8c5s",
+   "d dh p2 As6s",
+   "p2 cbr 1000000",
+   "p1 cc",
+   "d db Td6hQd",
+   "p1 cc",
+   "p2 cc",
+   "d db Kc",
+   "p1 cc",
+   "p2 cc",
+   "d db Kd",
+   "p1 cbr 1200000",
+   "p2 f"
+  ],
+  "pot": 3600000,
+  "error": null
+ },
+ {
+  "time": "4:21:24",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   28950000,
+   12200000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Qh4h",
+   "d dh p2 5d2h",
+   "p2 f"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "4:21:54",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   12000000,
+   29150000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Jc6h",
+   "d dh p2 8h5c",
+   "p2 cc",
+   "p1 cc",
+   "d db Qc2h5s",
+   "p1 cc",
+   "p2 cbr 500000",
+   "p1 f"
+  ],
+  "pot": 1700000,
+  "error": null
+ },
+ {
+  "time": "4:22:54",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   29950000,
+   11200000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 5s2h",
+   "d dh p2 Qs6s",
+   "p2 cbr 800000",
+   "p1 f"
+  ],
+  "pot": 1600000,
+  "error": null
+ },
+ {
+  "time": "4:23:36",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   12000000,
+   29150000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Ks3s",
+   "d dh p2 3h2s",
+   "p2 cc",
+   "p1 cc",
+   "d db 2h9dTc",
+   "p1 cc",
+   "p2 cc",
+   "d db 4h",
+   "p1 cbr 800000",
+   "p2 cc",
+   "d db 5d",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 2800000,
+  "error": null
+ },
+ {
+  "time": "4:25:00",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   30750000,
+   10400000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Kh4d",
+   "d dh p2 Jh7c",
+   "p2 f"
+  ],
+  "pot": 1250000,
+  "error": null
+ },
+ {
+  "time": "4:25:48",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   10150000,
+   31000000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 6d5h",
+   "d dh p2 Qh4c",
+   "p2 cc",
+   "p1 cc",
+   "d db 9c7c9d",
+   "p1 cc",
+   "p2 cc",
+   "d db 5s",
+   "p1 cbr 1000000",
+   "p2 f"
+  ],
+  "pot": 2500000,
+  "error": null
+ },
+ {
+  "time": "4:27:06",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   30500000,
+   10650000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Th7h",
+   "d dh p2 Kh2h",
+   "p2 cbr 1000000",
+   "p1 cc",
+   "d db JsQh3h",
+   "p1 cc",
+   "p2 cbr 2000000",
+   "p1 cbr 9650000",
+   "p2 cc",
+   "d db Jd",
+   "d db Ad"
+  ],
+  "pot": 21800000,
+  "error": null
+ },
+ {
+  "time": "4:30:00",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   21800000,
+   19350000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p2 JcTc",
+   "p2 cbr 1200000",
+   "p1 f"
+  ],
+  "pot": 2200000,
+  "error": null
+ },
+ {
+  "time": "4:33:00",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   20350000,
+   20800000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Th9s",
+   "d dh p2 Ts4h",
+   "p2 cbr 1100000",
+   "p1 cc",
+   "d db 7cJhKs",
+   "p1 cc",
+   "p2 cbr 2000000",
+   "p1 cc",
+   "d db Js",
+   "p1 cc",
+   "p2 cc",
+   "d db 2s",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 6700000,
+  "error": null
+ },
+ {
+  "time": "4:35:06",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   17700000,
+   23450000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 5c4d",
+   "d dh p2 Qd6h",
+   "p2 cc",
+   "p1 cc",
+   "d db KsJc8c",
+   "p1 cc",
+   "p2 cbr 600000",
+   "p1 f"
+  ],
+  "pot": 2100000,
+  "error": null
+ },
+ {
+  "time": "4:36:42",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   24450000,
+   16700000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 6s5s",
+   "d dh p2 5d2c",
+   "p2 f"
+  ],
+  "pot": 1250000,
+  "error": null
+ },
+ {
+  "time": "4:37:42",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   16450000,
+   24700000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ts8d",
+   "d dh p2 Qh4d",
+   "p2 cc",
+   "p1 cc",
+   "d db 5hAcKs",
+   "p1 cc",
+   "p2 cc",
+   "d db 3s",
+   "p1 cc",
+   "p2 cc",
+   "d db As",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 1500000,
+  "error": null
+ },
+ {
+  "time": "4:38:36",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   25700000,
+   15450000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 9s2s",
+   "d dh p2 Ac5h",
+   "p2 cbr 2000000",
+   "p1 f"
+  ],
+  "pot": 3000000,
+  "error": null
+ },
+ {
+  "time": "4:39:24",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   16450000,
+   24700000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 5d3s",
+   "d dh p2 Kc6s",
+   "p2 cbr 1200000",
+   "p1 f"
+  ],
+  "pot": 2200000,
+  "error": null
+ },
+ {
+  "time": "4:40:18",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   25700000,
+   15450000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ks5s",
+   "d dh p2 9s9h",
+   "p2 cc",
+   "p1 cc",
+   "d db Td4c6c",
+   "p1 cc",
+   "p2 cbr 500000",
+   "p1 cbr 1500000",
+   "p2 cbr 4000000",
+   "p1 f"
+  ],
+  "pot": 7000000,
+  "error": null
+ },
+ {
+  "time": "4:41:54",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   17950000,
+   23200000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 9s9h",
+   "d dh p2 4d4c",
+   "p2 cbr 1200000",
+   "p1 cbr 3000000",
+   "p2 cc",
+   "d db 2dQd3s",
+   "p1 cbr 4000000",
+   "p2 f"
+  ],
+  "pot": 10500000,
+  "error": null
+ },
+ {
+  "time": "4:45:12",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   20200000,
+   20950000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 KdJc",
+   "d dh p2 AsTh",
+   "p2 cc",
+   "p1 cc",
+   "d db 5c8cTs",
+   "p1 cc",
+   "p2 cbr 1000000",
+   "p1 f"
+  ],
+  "pot": 2500000,
+  "error": null
+ },
+ {
+  "time": "4:46:24",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   21950000,
+   19200000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Th3s",
+   "d dh p2 7s6s",
+   "p2 cbr 1000000",
+   "p1 cc",
+   "d db QdKcQs",
+   "p1 cc",
+   "p2 cbr 800000",
+   "p1 f"
+  ],
+  "pot": 3300000,
+  "error": null
+ },
+ {
+  "time": "4:47:30",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   20700000,
+   20450000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Tc7s",
+   "d dh p2 Qs3c",
+   "p2 cbr 1200000",
+   "p1 cc",
+   "d db ThQhJh",
+   "p1 cc",
+   "p2 cc",
+   "d db 5c",
+   "p1 cc",
+   "p2 cbr 2000000",
+   "p1 f"
+  ],
+  "pot": 4900000,
+  "error": null
+ },
+ {
+  "time": "4:48:54",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   22150000,
+   19000000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p2 8d2d",
+   "p2 cc",
+   "p1 cc",
+   "d db 5s4sTc",
+   "p1 cc",
+   "p2 cbr 500000",
+   "p1 f"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "4:49:54",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   20000000,
+   21150000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Tc7h",
+   "d dh p2 Qs6s",
+   "p2 cbr 1200000",
+   "p1 f"
+  ],
+  "pot": 2200000,
+  "error": null
+ },
+ {
+  "time": "4:50:36",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   22150000,
+   19000000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 7s4c",
+   "d dh p2 KcJc",
+   "p2 cbr 1000000",
+   "p1 cc",
+   "d db Qd4h8d",
+   "p1 cc",
+   "p2 cc",
+   "d db 8c",
+   "p1 cc",
+   "p2 cc",
+   "d db 6h",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 2500000,
+  "error": null
+ },
+ {
+  "time": "4:52:24",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   18000000,
+   23150000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p2 QcJs",
+   "p2 cbr 1000000",
+   "p1 cc",
+   "d db 6d7d9s",
+   "p1 cbr 500000",
+   "p2 cc",
+   "d db Qh",
+   "p1 cc",
+   "p2 cbr 2200000",
+   "p1 cc",
+   "d db Jd",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 7900000,
+  "error": null
+ },
+ {
+  "time": "4:54:36",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   13800000,
+   27350000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 KhTc",
+   "d dh p2 7h2h",
+   "p2 cc",
+   "p1 cc",
+   "d db 6d7s8c",
+   "p1 cc",
+   "p2 cbr 500000",
+   "p1 cc",
+   "d db Th",
+   "p1 cc",
+   "p2 cc",
+   "d db 9d",
+   "p1 cbr 1900000",
+   "p2 cc"
+  ],
+  "pot": 6300000,
+  "error": null
+ },
+ {
+  "time": "4:57:30",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   27600000,
+   13550000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 KsTc",
+   "d dh p2 8s5s",
+   "p2 cbr 1250000",
+   "p1 cc",
+   "d db QcJc5h",
+   "p1 cc",
+   "p2 cc",
+   "d db 2h",
+   "p1 cbr 1500000",
+   "p2 cc",
+   "d db Ah",
+   "p1 cbr 5500000",
+   "p2 f"
+  ],
+  "pot": 11500000,
+  "error": null
+ },
+ {
+  "time": "5:00:06",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   10800000,
+   30350000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Qh5d",
+   "d dh p2 Ad9c",
+   "p2 cbr 2000000",
+   "p1 f"
+  ],
+  "pot": 3000000,
+  "error": null
+ },
+ {
+  "time": "5:01:00",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   31350000,
+   9800000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 5d5c",
+   "d dh p2 8c3c",
+   "p2 f"
+  ],
+  "pot": 1250000,
+  "error": null
+ },
+ {
+  "time": "5:01:42",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   9550000,
+   31600000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Qs4s",
+   "d dh p2 Ad6d",
+   "p2 cc",
+   "p1 cc",
+   "d db Kh9d7h",
+   "p1 cc",
+   "p2 cc",
+   "d db Jd",
+   "p1 cc",
+   "p2 cbr 1200000",
+   "p1 f"
+  ],
+  "pot": 2700000,
+  "error": null
+ },
+ {
+  "time": "5:03:06",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   32600000,
+   8550000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 3d2c",
+   "d dh p2 Qd5s",
+   "p2 cc",
+   "p1 cc",
+   "d db 9h9s7h",
+   "p1 cc",
+   "p2 cbr 600000",
+   "p1 f"
+  ],
+  "pot": 2100000,
+  "error": null
+ },
+ {
+  "time": "5:04:36",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   9550000,
+   31600000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ad6d",
+   "d dh p2 5c2s",
+   "p2 f"
+  ],
+  "pot": 1250000,
+  "error": null
+ },
+ {
+  "time": "5:05:24",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   31350000,
+   9800000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Jc8d",
+   "d dh p2 9s9h",
+   "p2 cbr 1250000",
+   "p1 cc",
+   "d db AdAhKc",
+   "p1 cc",
+   "p2 cbr 800000",
+   "p1 f"
+  ],
+  "pot": 3800000,
+  "error": null
+ },
+ {
+  "time": "5:06:54",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   11550000,
+   29600000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 8d3h",
+   "d dh p2 KhQd",
+   "p2 cbr 1500000",
+   "p1 f"
+  ],
+  "pot": 2500000,
+  "error": null
+ },
+ {
+  "time": "5:07:48",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   30600000,
+   10550000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Tc4h",
+   "d dh p2 AcKs",
+   "p2 cbr 1000000",
+   "p1 cc",
+   "d db 3s8c5d",
+   "p1 cc",
+   "p2 cbr 1000000",
+   "p1 cbr 2500000",
+   "p2 f"
+  ],
+  "pot": 6000000,
+  "error": null
+ },
+ {
+  "time": "5:09:36",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   8550000,
+   32600000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Tc3c",
+   "d dh p2 Ks2d",
+   "p2 cbr 1200000",
+   "p1 f"
+  ],
+  "pot": 2200000,
+  "error": null
+ },
+ {
+  "time": "5:10:24",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   33600000,
+   7550000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Jh5c",
+   "d dh p2 6s4d",
+   "p2 f"
+  ],
+  "pot": 1250000,
+  "error": null
+ },
+ {
+  "time": "5:11:00",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   7300000,
+   33850000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Th7s",
+   "d dh p2 6s2d",
+   "p2 f"
+  ],
+  "pot": 1250000,
+  "error": null
+ },
+ {
+  "time": "5:11:36",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   33600000,
+   7550000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 5s3s",
+   "d dh p2 QhTs",
+   "p2 cbr 7550000",
+   "p1 f"
+  ],
+  "pot": 8550000,
+  "error": null
+ },
+ {
+  "time": "5:12:30",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   8550000,
+   32600000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 6c5h",
+   "d dh p2 8d3d",
+   "p2 cbr 1200000",
+   "p1 f"
+  ],
+  "pot": 2200000,
+  "error": null
+ },
+ {
+  "time": "5:13:36",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   33600000,
+   7550000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ah8h",
+   "d dh p2 Jh7h",
+   "p2 cc",
+   "p1 cbr 7550000",
+   "p2 f"
+  ],
+  "pot": 8550000,
+  "error": null
+ },
+ {
+  "time": "5:14:24",
+  "variant": "NT",
+  "players": [
+   "OCHANA",
+   "HART"
+  ],
+  "starting_stacks": [
+   7050000,
+   34100000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Qc4d",
+   "d dh p2 Kd8d",
+   "p2 cbr 1500000",
+   "p1 f"
+  ],
+  "pot": 2500000,
+  "error": null
+ },
+ {
+  "time": "5:15:12",
+  "variant": "NT",
+  "players": [
+   "HART",
+   "OCHANA"
+  ],
+  "starting_stacks": [
+   35100000,
+   6050000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 KcJd",
+   "d dh p2 Kd3h",
+   "p2 cbr 6050000",
+   "p1 cc",
+   "d db 6d3dTh",
+   "d db 4s",
+   "d db Jh"
+  ],
+  "pot": 12600000,
+  "error": null
+ }
+]

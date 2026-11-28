@@ -1,0 +1,18 @@
+[1]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [40000, 80000]
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [4730000, 790000]
+actions = ['d dh p1 Kc8h', 'd dh p2 QcTs', 'p2 cbr 160000', 'p1 cc', 'd db Tc8c7c', 'p1 cc', 'p2 cbr 80000', 'p1 cbr 160000', 'p2 cbr 240000', 'p1 cc', 'd db Ks', 'p1 cbr 160000', 'p2 cbr 320000', 'p1 cbr 480000', 'p2 cc', 'p1 sm Kc8h', 'p2 sm QcTs', 'd db 6d']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #16 $10K Limit Hold'em Championship (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['MONNETTE', 'SILVER']
+finishing_stacks = [5520000, 0]
+_time = '0:39:18'
+_note = '''Monnette's turn re-raise is shown as RE-RAISE TO 390K (0:40:52), Silver's all-in total, because Silver had only 70K left after his RAISE TO 320K (0:40:40); in limit it is a full raise to 480K, and Silver's CALL ALL-IN 70,000 (0:40:54) is a call for less, so 90K is returned. Pot 1,580,000 and Monnette's +790K, 5.5M at 0:41:34 (river 6d) match.'''

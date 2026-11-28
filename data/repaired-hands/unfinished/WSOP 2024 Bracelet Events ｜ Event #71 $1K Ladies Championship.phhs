@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000]
+blinds_or_straddles = [80000, 160000]
+min_bet = 160000
+starting_stacks = [21290000, 3600000]
+actions = ['d dh p1 9s5d', 'd dh p2 Ad7h', 'p2 cc', 'p1 cc', 'd db 9dAcTs', 'p1 cc', 'p2 cbr 200000', 'p1 cc', 'd db 5h', 'p1 cc', 'p2 cbr 550000', 'p1 cbr 3240000', 'p2 cc', 'p1 sm 9s5d', 'p2 sm Ad7h', 'd db 2h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #71 $1K Ladies Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['OKAMOTO', 'KERSTETTER']
+finishing_stacks = [24890000, 0]
+_time = '3:38:24'
+_note = '''Added the missing river 2h, dealt on the full-screen board graphic at 3:41:01 and shown in the board at 3:41:02, where KERSTETTER is ELIMINATED and OKAMOTO nets ✓ 3.6M. OKAMOTO's finishing stack of 24,890,000 matches the next TABLE line (3:41:06).'''

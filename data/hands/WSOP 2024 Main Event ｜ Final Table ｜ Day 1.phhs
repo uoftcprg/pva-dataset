@@ -1,0 +1,2861 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [25500000, 94600000, 94200000, 86300000, 143700000, 26700000, 18300000, 67300000, 52900000]
+actions = ['d dh p1 As3d', 'd dh p2 9s4d', 'd dh p3 Ad9c', 'd dh p4 Ts6c', 'd dh p5 Qs6s', 'd dh p6 Ks5h', 'd dh p7 8c3h', 'd dh p8 Kc4c', 'd dh p9 Ah6d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cc', 'p9 f', 'p1 f', 'p2 cc', 'd db 8dAc2c', 'p2 cc', 'p8 cbr 3000000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 1
+players = ['LATINOIS', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV']
+finishing_stacks = [24700000, 91400000, 94200000, 86300000, 143700000, 26700000, 18300000, 71300000, 52900000]
+_time = '0:05:30'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [91400000, 94200000, 86300000, 143700000, 26700000, 18300000, 71300000, 52900000, 24700000]
+actions = ['d dh p1 6c5h', 'd dh p2 6s2c', 'd dh p3 9d9c', 'd dh p4 Js2h', 'd dh p5 7d5c', 'd dh p6 KsJh', 'd dh p7 7s2s', 'd dh p8 4s4d', 'd dh p9 KdTh', 'p3 cbr 3200000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 2
+players = ['KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'LATINOIS']
+finishing_stacks = [90600000, 91000000, 90300000, 143700000, 26700000, 18300000, 71300000, 52900000, 24700000]
+_time = '0:07:12'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [91000000, 90300000, 143700000, 26700000, 18300000, 71300000, 52900000, 24700000, 90600000]
+actions = ['d dh p1 Js4s', 'd dh p2 7d5s', 'd dh p3 Ac8c', 'd dh p4 Qc6s', 'd dh p5 9d5h', 'd dh p6 5c4c', 'd dh p7 As7h', 'd dh p8 Td4d', 'd dh p9 9h8d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 cc', 'p2 cc', 'd db 3dTsQd', 'p1 cbr 1600000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 3
+players = ['ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'LATINOIS', 'KIM']
+finishing_stacks = [94200000, 87100000, 143700000, 26700000, 18300000, 71300000, 52900000, 24700000, 90600000]
+_time = '0:09:00'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [87100000, 143700000, 26700000, 18300000, 71300000, 52900000, 24700000, 90600000, 94200000]
+actions = ['d dh p1 9s8h', 'd dh p2 Qs6h', 'd dh p3 Jc7d', 'd dh p4 Jd6s', 'd dh p5 QcTh', 'd dh p6 7s2h', 'd dh p7 JhTd', 'd dh p8 5h5d', 'd dh p9 8c4d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 3500000', 'p9 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 4
+players = ['SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'LATINOIS', 'KIM', 'ASTEDT']
+finishing_stacks = [86300000, 140500000, 26700000, 18300000, 71300000, 52900000, 24700000, 94600000, 94200000]
+_time = '0:12:00'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [140500000, 26700000, 18300000, 71300000, 52900000, 24700000, 94600000, 94200000, 86300000]
+actions = ['d dh p1 Kd2d', 'd dh p2 8d5s', 'd dh p3 7d6s', 'd dh p4 Qd3s', 'd dh p5 Jd2h', 'd dh p6 Ks3h', 'd dh p7 Kc5d', 'd dh p8 Ac5c', 'd dh p9 6c4h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 3200000', 'p9 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 5
+players = ['GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'LATINOIS', 'KIM', 'ASTEDT', 'SEROCK']
+finishing_stacks = [139700000, 23500000, 18300000, 71300000, 52900000, 24700000, 94600000, 98200000, 86300000]
+_time = '0:13:36'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [23500000, 18300000, 71300000, 52900000, 24700000, 94600000, 98200000, 86300000, 139700000]
+actions = ['d dh p1 Ad4h', 'd dh p2 6d3s', 'd dh p3 ????', 'd dh p4 QsQd', 'd dh p5 9s6s', 'd dh p6 8c2c', 'd dh p7 Js5c', 'd dh p8 Ac7s', 'd dh p9 Jd3h', 'p3 f', 'p4 cbr 3200000', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 6
+players = ['TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'LATINOIS', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF']
+finishing_stacks = [22700000, 15100000, 71300000, 56900000, 24700000, 94600000, 98200000, 86300000, 139700000]
+_time = '0:15:52'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [15100000, 71300000, 56900000, 24700000, 94600000, 98200000, 86300000, 139700000, 22700000]
+actions = ['d dh p1 KcQd', 'd dh p2 9h5c', 'd dh p3 ????', 'd dh p4 Ks8h', 'd dh p5 AdQc', 'd dh p6 Js3s', 'd dh p7 Kd5h', 'd dh p8 4c2h', 'd dh p9 7d7c', 'p3 f', 'p4 f', 'p5 cbr 3300000', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 7
+players = ['GONZALEZ', 'SAGLE', 'ANGELOV', 'LATINOIS', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO']
+finishing_stacks = [14300000, 68100000, 56900000, 24700000, 98600000, 98200000, 86300000, 139700000, 22700000]
+_time = '0:16:36'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [68100000, 56900000, 24700000, 98600000, 98200000, 86300000, 139700000, 22700000, 14300000]
+actions = ['d dh p1 Ts2d', 'd dh p2 6c3h', 'd dh p3 QdJs', 'd dh p4 9d6d', 'd dh p5 Ac4s', 'd dh p6 7h3c', 'd dh p7 3s3d', 'd dh p8 KdTh', 'd dh p9 8s8d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 3200000', 'p8 f', 'p9 cbr 14300000', 'p1 f', 'p2 f', 'p7 cc', 'p9 sm 8s8d', 'p7 sm 3s3d', 'd db 5h8h4c', 'd db 5d', 'd db 9s']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 8
+players = ['SAGLE', 'ANGELOV', 'LATINOIS', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ']
+finishing_stacks = [67300000, 53700000, 24700000, 98600000, 98200000, 86300000, 125400000, 22700000, 32600000]
+_time = '0:18:36'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [53700000, 24700000, 98600000, 98200000, 86300000, 125400000, 22700000, 32600000, 67300000]
+actions = ['d dh p1 As3s', 'd dh p2 Tc2s', 'd dh p3 KhTs', 'd dh p4 Qc2d', 'd dh p5 5s5d', 'd dh p6 Ks6h', 'd dh p7 Qd4d', 'd dh p8 JsJc', 'd dh p9 Kd2c', 'p3 f', 'p4 f', 'p5 cbr 3200000', 'p6 f', 'p7 f', 'p8 cbr 32600000', 'p9 f', 'p1 f', 'p2 f', 'p5 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 9
+players = ['ANGELOV', 'LATINOIS', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE']
+finishing_stacks = [52900000, 21500000, 98600000, 98200000, 83100000, 125400000, 22700000, 39800000, 67300000]
+_time = '0:22:00'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [21500000, 98600000, 98200000, 83100000, 125400000, 22700000, 39800000, 67300000, 52900000]
+actions = ['d dh p1 Js9s', 'd dh p2 Jc6s', 'd dh p3 Qc8d', 'd dh p4 AdJd', 'd dh p5 As7d', 'd dh p6 Qs9c', 'd dh p7 Tc6h', 'd dh p8 Th8s', 'd dh p9 KdTd', 'p3 f', 'p4 cbr 3200000', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 cc', 'p1 f', 'p2 f', 'd db 7sKc5d', 'p4 cc', 'p9 cc', 'd db 3c', 'p4 cc', 'p9 cbr 5200000', 'p4 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 10
+players = ['LATINOIS', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV']
+finishing_stacks = [20700000, 95400000, 98200000, 79900000, 125400000, 22700000, 39800000, 67300000, 60100000]
+_time = '0:24:36'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [95400000, 98200000, 79900000, 125400000, 22700000, 39800000, 67300000, 60100000, 20700000]
+actions = ['d dh p1 Jh2c', 'd dh p2 Qc3d', 'd dh p3 Jc7c', 'd dh p4 9c5s', 'd dh p5 Th3s', 'd dh p6 7d5c', 'd dh p7 AsTs', 'd dh p8 Qd8c', 'd dh p9 Qh2d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 3200000', 'p8 f', 'p9 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 11
+players = ['KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'LATINOIS']
+finishing_stacks = [94600000, 95000000, 79900000, 125400000, 22700000, 39800000, 71300000, 60100000, 20700000]
+_time = '0:26:54'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [95000000, 79900000, 125400000, 22700000, 39800000, 71300000, 60100000, 20700000, 94600000]
+actions = ['d dh p1 Ah7s', 'd dh p2 8c2s', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 ????', 'd dh p7 Qh6d', 'd dh p8 9c2h', 'd dh p9 4d3h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 cbr 6500000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 12
+players = ['ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'LATINOIS', 'KIM']
+finishing_stacks = [98200000, 76700000, 125400000, 22700000, 39800000, 71300000, 60100000, 20700000, 94600000]
+_time = '0:29:30'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [76700000, 125400000, 22700000, 39800000, 71300000, 60100000, 20700000, 94600000, 98200000]
+actions = ['d dh p1 Td2d', 'd dh p2 Jh2s', 'd dh p3 Kc4d', 'd dh p4 8c3s', 'd dh p5 8h4h', 'd dh p6 Ad4c', 'd dh p7 3c2c', 'd dh p8 Ks4s', 'd dh p9 9h6c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 3500000', 'p9 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 13
+players = ['SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'LATINOIS', 'KIM', 'ASTEDT']
+finishing_stacks = [75900000, 122200000, 22700000, 39800000, 71300000, 60100000, 20700000, 98600000, 98200000]
+_time = '0:30:54'
+
+[14]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [122200000, 22700000, 39800000, 71300000, 60100000, 20700000, 98600000, 98200000, 75900000]
+actions = ['d dh p1 Qs4d', 'd dh p2 9c8d', 'd dh p3 AhKh', 'd dh p4 Qc9d', 'd dh p5 Ad9s', 'd dh p6 3d2h', 'd dh p7 Ks4h', 'd dh p8 8c5c', 'd dh p9 Jc6s', 'p3 cbr 3200000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 14
+players = ['GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'LATINOIS', 'KIM', 'ASTEDT', 'SEROCK']
+finishing_stacks = [121400000, 19500000, 43800000, 71300000, 60100000, 20700000, 98600000, 98200000, 75900000]
+_time = '0:32:00'
+
+[15]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [19500000, 43800000, 71300000, 60100000, 20700000, 98600000, 98200000, 75900000, 121400000]
+actions = ['d dh p1 4s2d', 'd dh p2 Qd8s', 'd dh p3 Kd7c', 'd dh p4 Th5d', 'd dh p5 Ts6h', 'd dh p6 AsTd', 'd dh p7 5s5c', 'd dh p8 Qh7d', 'd dh p9 7h3d', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 3400000', 'p7 cc', 'p8 f', 'p9 f', 'p1 f', 'p2 f', 'd db 9cQc7s', 'p6 cc', 'p7 cbr 3000000', 'p6 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 15
+players = ['TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'LATINOIS', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF']
+finishing_stacks = [18700000, 40600000, 71300000, 60100000, 20700000, 95200000, 105600000, 75900000, 121400000]
+_time = '0:34:06'
+
+[16]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [40600000, 71300000, 60100000, 20700000, 95200000, 105600000, 75900000, 121400000, 18700000]
+actions = ['d dh p1 KhQs', 'd dh p2 4c2s', 'd dh p3 Ad5s', 'd dh p4 8s4h', 'd dh p5 Kc5h', 'd dh p6 Jd9d', 'd dh p7 Qc2h', 'd dh p8 Js7c', 'd dh p9 9s3c', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 3200000', 'p7 f', 'p8 f', 'p9 f', 'p1 cbr 9600000', 'p2 f', 'p6 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 16
+players = ['GONZALEZ', 'SAGLE', 'ANGELOV', 'LATINOIS', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO']
+finishing_stacks = [47000000, 68100000, 60100000, 20700000, 95200000, 102400000, 75900000, 121400000, 18700000]
+_time = '0:37:06'
+
+[17]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [56900000, 20700000, 95200000, 102400000, 75900000, 121400000, 22700000, 47000000, 67300000]
+actions = ['d dh p1 Td7s', 'd dh p2 6s4c', 'd dh p3 QhJs', 'd dh p4 Ad5h', 'd dh p5 Ac6c', 'd dh p6 JcTc', 'd dh p7 9d4s', 'd dh p8 Th2d', 'd dh p9 9c5c', 'p3 f', 'p4 f', 'p5 cbr 3200000', 'p6 cbr 8000000', 'p7 f', 'p8 f', 'p9 f', 'p1 f', 'p2 f', 'p5 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 17
+players = ['ANGELOV', 'LATINOIS', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE']
+finishing_stacks = [56100000, 17500000, 95200000, 102400000, 72700000, 128600000, 22700000, 47000000, 67300000]
+_time = '0:41:30'
+
+[18]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [17500000, 95200000, 102400000, 72700000, 128600000, 22700000, 47000000, 67300000, 56100000]
+actions = ['d dh p1 4d3s', 'd dh p2 Jd9s', 'd dh p3 7d7c', 'd dh p4 Th8s', 'd dh p5 Js7h', 'd dh p6 Td4s', 'd dh p7 Ks3d', 'd dh p8 Tc5h', 'd dh p9 Ad5s', 'p3 cbr 3200000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 18
+players = ['LATINOIS', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV']
+finishing_stacks = [16700000, 92000000, 106400000, 72700000, 128600000, 22700000, 47000000, 67300000, 56100000]
+_time = '0:43:36'
+
+[19]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [92000000, 106400000, 72700000, 128600000, 22700000, 47000000, 67300000, 56100000, 16700000]
+actions = ['d dh p1 5s4s', 'd dh p2 7c3s', 'd dh p3 8c6d', 'd dh p4 Qd9c', 'd dh p5 Ac4c', 'd dh p6 Th3h', 'd dh p7 Ks3c', 'd dh p8 Kd4h', 'd dh p9 Kc8d', 'p3 f', 'p4 f', 'p5 cbr 3200000', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 19
+players = ['KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'LATINOIS']
+finishing_stacks = [91200000, 103200000, 72700000, 128600000, 26700000, 47000000, 67300000, 56100000, 16700000]
+_time = '0:45:06'
+
+[20]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [103200000, 72700000, 128600000, 26700000, 47000000, 67300000, 56100000, 16700000, 91200000]
+actions = ['d dh p1 8s8d', 'd dh p2 Jh7d', 'd dh p3 Jd2d', 'd dh p4 9c4h', 'd dh p5 Qh3s', 'd dh p6 Kh3h', 'd dh p7 9d2c', 'd dh p8 9s7c', 'd dh p9 5d2h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 cc', 'p2 cc', 'd db 5c4cTc', 'p1 cc', 'p2 cc', 'd db 8c', 'p1 cc', 'p2 cbr 2300000', 'p1 cc', 'd db Kd', 'p1 cc', 'p2 cc', 'p1 sm 8s8d', 'p2 sm']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 20
+players = ['ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'LATINOIS', 'KIM']
+finishing_stacks = [108700000, 67200000, 128600000, 26700000, 47000000, 67300000, 56100000, 16700000, 91200000]
+_time = '0:47:42'
+
+[21]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [67200000, 128600000, 26700000, 47000000, 67300000, 56100000, 16700000, 91200000, 108700000]
+actions = ['d dh p1 8h6h', 'd dh p2 JsTd', 'd dh p3 Ah9h', 'd dh p4 7d6d', 'd dh p5 Qs3h', 'd dh p6 9d5d', 'd dh p7 AdJd', 'd dh p8 AcJc', 'd dh p9 6s4d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 12000000', 'p8 cc', 'p9 f', 'p1 f', 'p2 f', 'd db As8c9c', 'p7 cbr 4700000', 'p8 cc', 'p7 sm AdJd', 'p8 sm AcJc', 'd db Qd', 'd db 8d']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 21
+players = ['SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'LATINOIS', 'KIM', 'ASTEDT']
+finishing_stacks = [66400000, 125400000, 26700000, 47000000, 67300000, 56100000, 18700000, 93200000, 108700000]
+_time = '0:51:18'
+
+[22]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [125400000, 26700000, 47000000, 67300000, 56100000, 18700000, 93200000, 108700000, 66400000]
+actions = ['d dh p1 7d5d', 'd dh p2 4d3s', 'd dh p3 Td2d', 'd dh p4 Qs2c', 'd dh p5 Ad9h', 'd dh p6 9s3h', 'd dh p7 7s5s', 'd dh p8 Kc4h', 'd dh p9 5c3d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 cbr 25100000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 22
+players = ['GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'LATINOIS', 'KIM', 'ASTEDT', 'SEROCK']
+finishing_stacks = [128600000, 23500000, 47000000, 67300000, 56100000, 18700000, 93200000, 108700000, 66400000]
+_time = '0:55:00'
+
+[23]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [23500000, 47000000, 67300000, 56100000, 18700000, 93200000, 108700000, 63700000, 128600000]
+actions = ['d dh p1 3c2s', 'd dh p2 KcJd', 'd dh p3 Ks4c', 'd dh p4 As4s', 'd dh p5 7h5c', 'd dh p6 Kh7c', 'd dh p7 9h6c', 'd dh p8 5d4d', 'd dh p9 KdJh', 'p3 f', 'p4 cbr 4000000', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 f', 'p2 cc', 'd db AhAd7d', 'p2 cc', 'p4 cbr 2200000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 23
+players = ['TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'LATINOIS', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF']
+finishing_stacks = [22500000, 41000000, 67300000, 63100000, 18700000, 93200000, 108700000, 63700000, 128600000]
+_time = '1:08:02'
+
+[24]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [41000000, 67300000, 63100000, 18700000, 93200000, 108700000, 63700000, 128600000, 22500000]
+actions = ['d dh p1 Ah2c', 'd dh p2 5h4s', 'd dh p3 9h8h', 'd dh p4 2h2d', 'd dh p5 Tc4c', 'd dh p6 7s2s', 'd dh p7 Ac5d', 'd dh p8 7d3h', 'd dh p9 Qs3d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 4000000', 'p8 f', 'p9 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 24
+players = ['GONZALEZ', 'SAGLE', 'ANGELOV', 'LATINOIS', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO']
+finishing_stacks = [40000000, 63300000, 63100000, 18700000, 93200000, 108700000, 68700000, 128600000, 22500000]
+_time = '1:10:12'
+
+[25]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [63300000, 63100000, 18700000, 93200000, 108700000, 68700000, 128600000, 22500000, 40000000]
+actions = ['d dh p1 KcTc', 'd dh p2 8c7c', 'd dh p3 Qc3c', 'd dh p4 6h6d', 'd dh p5 Jh7h', 'd dh p6 Td9c', 'd dh p7 8h5d', 'd dh p8 6s2h', 'd dh p9 Ad4s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 cbr 4000000', 'p1 cbr 10500000', 'p2 f', 'p9 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 25
+players = ['SAGLE', 'ANGELOV', 'LATINOIS', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ']
+finishing_stacks = [71300000, 59100000, 18700000, 93200000, 108700000, 68700000, 128600000, 22500000, 36000000]
+_time = '1:11:06'
+
+[26]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [59100000, 18700000, 93200000, 108700000, 68700000, 128600000, 22500000, 36000000, 71300000]
+actions = ['d dh p1 8h5c', 'd dh p2 Jc2s', 'd dh p3 AhAc', 'd dh p4 7h3s', 'd dh p5 Td9s', 'd dh p6 Kc2h', 'd dh p7 5d2d', 'd dh p8 9d8d', 'd dh p9 KdTs', 'p3 cbr 4000000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 26
+players = ['ANGELOV', 'LATINOIS', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE']
+finishing_stacks = [58100000, 14700000, 98200000, 108700000, 68700000, 128600000, 22500000, 36000000, 71300000]
+_time = '1:12:48'
+
+[27]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [14700000, 98200000, 108700000, 68700000, 128600000, 22500000, 36000000, 71300000, 58100000]
+actions = ['d dh p1 6s4c', 'd dh p2 AdKh', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 Jc4d', 'd dh p6 6d2c', 'd dh p7 QsTh', 'd dh p8 6c2h', 'd dh p9 5h3h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 27
+players = ['LATINOIS', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV']
+finishing_stacks = [13700000, 99200000, 108700000, 68700000, 128600000, 22500000, 36000000, 71300000, 58100000]
+_time = '1:14:18'
+
+[28]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [99200000, 108700000, 68700000, 128600000, 22500000, 36000000, 71300000, 58100000, 13700000]
+actions = ['d dh p1 Ac8c', 'd dh p2 Tc4h', 'd dh p3 ????', 'd dh p4 4s4d', 'd dh p5 3h2c', 'd dh p6 KhTs', 'd dh p7 9s6h', 'd dh p8 8s7c', 'd dh p9 Ks6s', 'p3 f', 'p4 cbr 4000000', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 cc', 'p2 f', 'd db 9d4c3d', 'p1 cc', 'p4 cbr 3000000', 'p1 cc', 'd db 3c', 'p1 cc', 'p4 cbr 10000000', 'p1 cc', 'd db Jc', 'p1 cc', 'p4 cbr 30000000', 'p1 cc', 'p4 sm 4s4d', 'p1 sm']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 28
+players = ['KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'LATINOIS']
+finishing_stacks = [52200000, 104700000, 68700000, 179600000, 22500000, 36000000, 71300000, 58100000, 13700000]
+_time = '1:15:36'
+
+[29]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [104700000, 68700000, 179600000, 22500000, 36000000, 71300000, 58100000, 13700000, 52200000]
+actions = ['d dh p1 Js4c', 'd dh p2 Ts7c', 'd dh p3 3s3c', 'd dh p4 8d4h', 'd dh p5 Qd9d', 'd dh p6 Ks6s', 'd dh p7 Kc5c', 'd dh p8 AhKh', 'd dh p9 Jh4d', 'p3 cbr 4000000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 13700000', 'p9 f', 'p1 f', 'p2 f', 'p3 cc', 'p8 sm AhKh', 'p3 sm 3s3c', 'd db AsTc9h', 'd db 3d', 'd db Ac']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 29
+players = ['ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'LATINOIS', 'KIM']
+finishing_stacks = [103700000, 64700000, 198300000, 22500000, 36000000, 71300000, 58100000, 0, 52200000]
+_time = '1:20:44'
+
+[30]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [64700000, 198300000, 22500000, 36000000, 71300000, 58100000, 52200000, 103700000]
+actions = ['d dh p1 8h5h', 'd dh p2 Th3s', 'd dh p3 Ad8s', 'd dh p4 5s2s', 'd dh p5 Ks8d', 'd dh p6 AcTc', 'd dh p7 9c4c', 'd dh p8 8c5d', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 4400000', 'p7 f', 'p8 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 30
+players = ['SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'KIM', 'ASTEDT']
+finishing_stacks = [63700000, 194300000, 22500000, 36000000, 71300000, 63100000, 52200000, 103700000]
+_time = '1:24:54'
+
+[31]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [194300000, 22500000, 36000000, 71300000, 63100000, 52200000, 103700000, 63700000]
+actions = ['d dh p1 Jh4h', 'd dh p2 Ks2d', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 Ad3c', 'd dh p7 5d2s', 'd dh p8 8c5c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 cbr 20500000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 31
+players = ['GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'KIM', 'ASTEDT', 'SEROCK']
+finishing_stacks = [198300000, 18500000, 36000000, 71300000, 63100000, 52200000, 103700000, 63700000]
+_time = '1:26:58'
+
+[32]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [32000000, 71300000, 63100000, 52200000, 103700000, 63700000, 179800000, 41000000]
+actions = ['d dh p1 9s2d', 'd dh p2 KcQd', 'd dh p3 2h2c', 'd dh p4 Kd2s', 'd dh p5 Tc7h', 'd dh p6 Th4h', 'd dh p7 AcJc', 'd dh p8 6c5s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 4000000', 'p8 f', 'p1 f', 'p2 cc', 'd db QhQcKs', 'p2 cc', 'p7 cbr 2000000', 'p2 cc', 'd db 5h', 'p2 cbr 3000000', 'p7 cbr 8000000', 'p2 cbr 21000000', 'p7 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 32
+players = ['GONZALEZ', 'SAGLE', 'ANGELOV', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO']
+finishing_stacks = [31000000, 86300000, 63100000, 52200000, 103700000, 63700000, 165800000, 41000000]
+_time = '1:31:24'
+
+[33]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [86300000, 63100000, 52200000, 103700000, 63700000, 165800000, 41000000, 31000000]
+actions = ['d dh p1 As3s', 'd dh p2 Kc4s', 'd dh p3 Th7h', 'd dh p4 Ad3d', 'd dh p5 8h2d', 'd dh p6 Ac7d', 'd dh p7 AhTs', 'd dh p8 Jd2c', 'p3 f', 'p4 cbr 4000000', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 33
+players = ['SAGLE', 'ANGELOV', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ']
+finishing_stacks = [85300000, 59100000, 52200000, 108700000, 63700000, 165800000, 41000000, 31000000]
+_time = '1:37:00'
+
+[34]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [59100000, 52200000, 108700000, 63700000, 165800000, 41000000, 31000000, 85300000]
+actions = ['d dh p1 6c4s', 'd dh p2 KcTs', 'd dh p3 7h3h', 'd dh p4 4d2h', 'd dh p5 Qh4h', 'd dh p6 AhKd', 'd dh p7 Kh5d', 'd dh p8 9d7s', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 4000000', 'p7 f', 'p8 f', 'p1 f', 'p2 cc', 'd db 8h3dAd', 'p2 cc', 'p6 cbr 2200000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 34
+players = ['ANGELOV', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE']
+finishing_stacks = [58100000, 46200000, 108700000, 63700000, 165800000, 48000000, 31000000, 85300000]
+_time = '1:38:18'
+
+[35]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [46200000, 108700000, 63700000, 165800000, 48000000, 31000000, 85300000, 58100000]
+actions = ['d dh p1 Qc7s', 'd dh p2 7c5h', 'd dh p3 Jd9d', 'd dh p4 Qh6c', 'd dh p5 Kc4h', 'd dh p6 3s2c', 'd dh p7 9h5s', 'd dh p8 4c3c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 cc', 'p2 cc', 'd db Qd8d2h', 'p1 cbr 2000000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 35
+players = ['KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV']
+finishing_stacks = [50200000, 104700000, 63700000, 165800000, 48000000, 31000000, 85300000, 58100000]
+_time = '1:40:38'
+
+[36]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [104700000, 63700000, 165800000, 48000000, 31000000, 85300000, 58100000, 50200000]
+actions = ['d dh p1 As3s', 'd dh p2 Td8c', 'd dh p3 Ad2h', 'd dh p4 4d3d', 'd dh p5 Ah6c', 'd dh p6 Th5d', 'd dh p7 Js7h', 'd dh p8 Ac7d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 4500000', 'p1 cbr 12000000', 'p2 f', 'p8 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 36
+players = ['ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'KIM']
+finishing_stacks = [113200000, 59700000, 165800000, 48000000, 31000000, 85300000, 58100000, 45700000]
+_time = '1:42:12'
+
+[37]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [59700000, 165800000, 48000000, 31000000, 85300000, 58100000, 45700000, 113200000]
+actions = ['d dh p1 Qs2c', 'd dh p2 Js8d', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 6h4h', 'd dh p7 8s3c', 'd dh p8 Ks3h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 4000000', 'p1 f', 'p2 cc', 'd db 5sQcQh', 'p2 cc', 'p8 cbr 2500000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 37
+players = ['SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'KIM', 'ASTEDT']
+finishing_stacks = [58700000, 159800000, 48000000, 31000000, 85300000, 58100000, 45700000, 120200000]
+_time = '1:44:12'
+
+[38]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [159800000, 48000000, 31000000, 85300000, 58100000, 45700000, 120200000, 58700000]
+actions = ['d dh p1 Ac8c', 'd dh p2 Kc7c', 'd dh p3 QcJc', 'd dh p4 Kh6c', 'd dh p5 KdJh', 'd dh p6 Qd7s', 'd dh p7 Ah4h', 'd dh p8 Ad5d', 'p3 cbr 4000000', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 9000000', 'p8 f', 'p1 f', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 38
+players = ['GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'KIM', 'ASTEDT', 'SEROCK']
+finishing_stacks = [158800000, 44000000, 27000000, 85300000, 58100000, 45700000, 129200000, 58700000]
+_time = '1:46:06'
+
+[39]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [44000000, 27000000, 85300000, 58100000, 45700000, 129200000, 58700000, 158800000]
+actions = ['d dh p1 JcTh', 'd dh p2 8c5s', 'd dh p3 8s8h', 'd dh p4 Ts9s', 'd dh p5 Td7h', 'd dh p6 6d3s', 'd dh p7 6h4d', 'd dh p8 4h2h', 'p3 cc', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 cc', 'p2 cc', 'd db 3cAs7s', 'p1 cc', 'p2 cc', 'p3 cbr 2500000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 39
+players = ['TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF']
+finishing_stacks = [42000000, 23000000, 91300000, 58100000, 45700000, 129200000, 58700000, 158800000]
+_time = '1:48:12'
+
+[40]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [23000000, 91300000, 58100000, 45700000, 129200000, 58700000, 158800000, 42000000]
+actions = ['d dh p1 8c3s', 'd dh p2 Ad3d', 'd dh p3 9d6s', 'd dh p4 8s6h', 'd dh p5 AcJh', 'd dh p6 Kd7d', 'd dh p7 Ks4d', 'd dh p8 Qc4s', 'p3 f', 'p4 f', 'p5 cbr 4000000', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 cc', 'd db As9c2d', 'p2 cc', 'p5 cbr 3000000', 'p2 cc', 'd db Qs', 'p2 cc', 'p5 cbr 11000000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 40
+players = ['GONZALEZ', 'SAGLE', 'ANGELOV', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO']
+finishing_stacks = [22000000, 82300000, 58100000, 45700000, 139200000, 58700000, 158800000, 42000000]
+_time = '1:50:30'
+
+[41]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [82300000, 58100000, 45700000, 139200000, 58700000, 158800000, 42000000, 22000000]
+actions = ['d dh p1 Qh3s', 'd dh p2 8h5h', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 Jc7s', 'd dh p7 Qc3h', 'd dh p8 As5c', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 4000000', 'p7 f', 'p8 f', 'p1 f', 'p2 cc', 'd db Ad9cAh', 'p2 cc', 'p6 cbr 2500000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 41
+players = ['SAGLE', 'ANGELOV', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ']
+finishing_stacks = [81300000, 52100000, 45700000, 139200000, 58700000, 165800000, 42000000, 22000000]
+_time = '1:55:06'
+
+[42]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [52100000, 45700000, 139200000, 58700000, 165800000, 42000000, 22000000, 81300000]
+actions = ['d dh p1 Kc6c', 'd dh p2 Jc2h', 'd dh p3 KsTd', 'd dh p4 6d3s', 'd dh p5 9d8c', 'd dh p6 Kd6s', 'd dh p7 9s8d', 'd dh p8 Ac5d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 5500000', 'p1 cbr 13500000', 'p2 f', 'p8 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 42
+players = ['ANGELOV', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE']
+finishing_stacks = [61600000, 41700000, 139200000, 58700000, 165800000, 42000000, 22000000, 75800000]
+_time = '1:56:12'
+
+[43]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [41700000, 139200000, 58700000, 165800000, 42000000, 22000000, 75800000, 61600000]
+actions = ['d dh p1 Ks8s', 'd dh p2 Js5h', 'd dh p3 Ad8c', 'd dh p4 Th3c', 'd dh p5 6s2s', 'd dh p6 JhTd', 'd dh p7 Jc7s', 'd dh p8 KdQs', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 4600000', 'p1 cbr 10300000', 'p2 f', 'p8 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 43
+players = ['KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV']
+finishing_stacks = [50300000, 135200000, 58700000, 165800000, 42000000, 22000000, 75800000, 57000000]
+_time = '1:58:36'
+
+[44]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [135200000, 58700000, 165800000, 42000000, 22000000, 75800000, 57000000, 50300000]
+actions = ['d dh p1 8s2c', 'd dh p2 Ah6d', 'd dh p3 ????', 'd dh p4 5h4h', 'd dh p5 9h7s', 'd dh p6 Tc5s', 'd dh p7 KhKc', 'd dh p8 4s3s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 4500000', 'p8 f', 'p1 f', 'p2 cbr 14000000', 'p7 cbr 24500000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 44
+players = ['ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'KIM']
+finishing_stacks = [134200000, 42700000, 165800000, 42000000, 22000000, 75800000, 74000000, 50300000]
+_time = '2:02:38'
+
+[45]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [42700000, 165800000, 42000000, 22000000, 75800000, 74000000, 50300000, 134200000]
+actions = ['d dh p1 Ac3s', 'd dh p2 KcJc', 'd dh p3 Ah7h', 'd dh p4 Td7s', 'd dh p5 8s2s', 'd dh p6 Jh3h', 'd dh p7 Js5s', 'd dh p8 Qc9h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 4000000', 'p1 f', 'p2 cbr 14000000', 'p8 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 45
+players = ['SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'KIM', 'ASTEDT']
+finishing_stacks = [41700000, 170800000, 42000000, 22000000, 75800000, 74000000, 50300000, 130200000]
+_time = '2:05:30'
+
+[46]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [170800000, 42000000, 22000000, 75800000, 74000000, 50300000, 130200000, 41700000]
+actions = ['d dh p1 JhTd', 'd dh p2 9h3s', 'd dh p3 8c2d', 'd dh p4 Qc6h', 'd dh p5 7h7d', 'd dh p6 Jc6s', 'd dh p7 Qd5s', 'd dh p8 Kc5d', 'p3 f', 'p4 f', 'p5 cbr 4000000', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 46
+players = ['GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'KIM', 'ASTEDT', 'SEROCK']
+finishing_stacks = [169800000, 38000000, 22000000, 75800000, 79000000, 50300000, 130200000, 41700000]
+_time = '2:07:54'
+
+[47]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [38000000, 22000000, 75800000, 79000000, 50300000, 130200000, 41700000, 169800000]
+actions = ['d dh p1 Jc6c', 'd dh p2 AhTc', 'd dh p3 5s2d', 'd dh p4 7c3d', 'd dh p5 AdAc', 'd dh p6 3h3c', 'd dh p7 Kh2h', 'd dh p8 KdTh', 'p3 f', 'p4 f', 'p5 cbr 4000000', 'p6 f', 'p7 f', 'p8 cbr 10000000', 'p1 f', 'p2 f', 'p5 cbr 17500000', 'p8 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 47
+players = ['TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF']
+finishing_stacks = [37000000, 18000000, 75800000, 79000000, 65300000, 130200000, 41700000, 159800000]
+_time = '2:09:30'
+
+[48]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [18000000, 75800000, 79000000, 65300000, 130200000, 41700000, 159800000, 37000000]
+actions = ['d dh p1 Ks3s', 'd dh p2 7c4s', 'd dh p3 Td5h', 'd dh p4 AsTs', 'd dh p5 2d2c', 'd dh p6 Qs8s', 'd dh p7 9s7h', 'd dh p8 9h8d', 'p3 f', 'p4 cbr 4300000', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 48
+players = ['GONZALEZ', 'SAGLE', 'ANGELOV', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO']
+finishing_stacks = [17000000, 71800000, 79000000, 70300000, 130200000, 41700000, 159800000, 37000000]
+_time = '2:13:54'
+
+[49]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [71800000, 79000000, 70300000, 130200000, 41700000, 159800000, 37000000, 17000000]
+actions = ['d dh p1 AdJc', 'd dh p2 Kd4h', 'd dh p3 Ah2s', 'd dh p4 8d6h', 'd dh p5 Ks9d', 'd dh p6 9h7c', 'd dh p7 Kh9c', 'd dh p8 Tc6s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 cc', 'p2 cc', 'd db 5h7d8h', 'p1 cbr 2500000', 'p2 cc', 'd db 5c', 'p1 cbr 4000000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 49
+players = ['SAGLE', 'ANGELOV', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ']
+finishing_stacks = [78300000, 72500000, 70300000, 130200000, 41700000, 159800000, 37000000, 17000000]
+_time = '2:15:36'
+
+[50]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [72500000, 70300000, 130200000, 41700000, 159800000, 37000000, 17000000, 78300000]
+actions = ['d dh p1 KsJc', 'd dh p2 KdTc', 'd dh p3 Ts4d', 'd dh p4 8d5h', 'd dh p5 9h4s', 'd dh p6 AdQh', 'd dh p7 7s2h', 'd dh p8 7h3h', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 4000000', 'p7 f', 'p8 f', 'p1 cbr 10000000', 'p2 f', 'p6 cbr 37000000', 'p1 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 50
+players = ['ANGELOV', 'KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE']
+finishing_stacks = [62500000, 66300000, 130200000, 41700000, 159800000, 51000000, 17000000, 78300000]
+_time = '2:18:42'
+
+[51]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [66300000, 130200000, 41700000, 159800000, 51000000, 17000000, 78300000, 62500000]
+actions = ['d dh p1 AsAh', 'd dh p2 Th9d', 'd dh p3 9h8c', 'd dh p4 Qh6d', 'd dh p5 Td6s', 'd dh p6 5d2d', 'd dh p7 9c5c', 'd dh p8 Kc7c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 4600000', 'p1 cbr 12300000', 'p2 f', 'p8 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 51
+players = ['KIM', 'ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV']
+finishing_stacks = [74900000, 126200000, 41700000, 159800000, 51000000, 17000000, 78300000, 57900000]
+_time = '2:21:30'
+
+[52]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [126200000, 41700000, 159800000, 51000000, 17000000, 78300000, 57900000, 74900000]
+actions = ['d dh p1 QhQd', 'd dh p2 AhJs', 'd dh p3 7h7d', 'd dh p4 Jd4c', 'd dh p5 6s6h', 'd dh p6 5d3h', 'd dh p7 Kc9d', 'd dh p8 Ts5h', 'p3 cbr 4000000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 cc', 'p2 cbr 39700000', 'p3 f', 'p1 cc', 'p2 sm AhJs', 'p1 sm QhQd', 'd db 4s9hTd', 'd db Jc', 'd db 8h']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 52
+players = ['ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'KIM']
+finishing_stacks = [171900000, 0, 155800000, 51000000, 17000000, 78300000, 57900000, 74900000]
+_time = '2:24:06'
+
+[53]
+variant = 'NT'
+ante_trimming_status = false
+antes = [2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [155800000, 51000000, 17000000, 78300000, 57900000, 74900000, 171900000]
+actions = ['d dh p1 8c5s', 'd dh p2 ????', 'd dh p3 KsKc', 'd dh p4 Ad2s', 'd dh p5 8s3d', 'd dh p6 QsQh', 'd dh p7 6c2c', 'p2 f', 'p3 cbr 17000000', 'p4 f', 'p5 f', 'p6 cc', 'p7 f', 'p1 f', 'p3 sm KsKc', 'p6 sm QsQh', 'd db 3s7h7d', 'd db 9c', 'd db Jd']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 53
+players = ['GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'KIM', 'ASTEDT']
+finishing_stacks = [151800000, 51000000, 38000000, 78300000, 57900000, 57900000, 171900000]
+_time = '2:29:36'
+
+[54]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [151800000, 51000000, 38000000, 78300000, 57900000, 57900000, 171900000]
+actions = ['d dh p1 5h2h', 'd dh p2 Jd7d', 'd dh p3 ThTd', 'd dh p4 6c3d', 'd dh p5 7c3c', 'd dh p6 Qh8d', 'd dh p7 8c4c', 'p3 cbr 4000000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 cc', 'd db 7s3s5d', 'p2 cc', 'p3 cbr 3500000', 'p2 cc', 'd db 9s', 'p2 cc', 'p3 cbr 6200000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 54
+players = ['GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'KIM', 'ASTEDT']
+finishing_stacks = [150800000, 41500000, 48500000, 78300000, 57900000, 57900000, 171900000]
+_time = '2:33:12'
+
+[55]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [41500000, 48500000, 78300000, 57900000, 57900000, 171900000, 150800000]
+actions = ['d dh p1 Qd2d', 'd dh p2 Qs8h', 'd dh p3 ????', 'd dh p4 Jd2s', 'd dh p5 Ks4c', 'd dh p6 AcTs', 'd dh p7 Qh6s', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 4000000', 'p7 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 55
+players = ['TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'KIM', 'ASTEDT', 'GRIFF']
+finishing_stacks = [40500000, 44500000, 78300000, 57900000, 57900000, 176900000, 150800000]
+_time = '2:36:48'
+
+[56]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [44500000, 78300000, 57900000, 57900000, 176900000, 150800000, 40500000]
+actions = ['d dh p1 Jd7h', 'd dh p2 6c3s', 'd dh p3 AsTc', 'd dh p4 8d7c', 'd dh p5 Kc4c', 'd dh p6 Qh2c', 'd dh p7 5c4h', 'p3 cbr 4400000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 56
+players = ['GONZALEZ', 'SAGLE', 'ANGELOV', 'KIM', 'ASTEDT', 'GRIFF', 'TAMAYO']
+finishing_stacks = [43500000, 74300000, 62900000, 57900000, 176900000, 150800000, 40500000]
+_time = '2:38:06'
+
+[57]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [74300000, 62900000, 57900000, 176900000, 150800000, 40500000, 43500000]
+actions = ['d dh p1 ????', 'd dh p2 ????', 'd dh p3 ????', 'd dh p4 QsTd', 'd dh p5 ????', 'd dh p6 ????', 'd dh p7 KhQd', 'p3 f', 'p4 cbr 4000000', 'p5 f', 'p6 f', 'p7 cbr 10000000', 'p1 f', 'p2 f', 'p4 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 57
+players = ['SAGLE', 'ANGELOV', 'KIM', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ']
+finishing_stacks = [73300000, 58900000, 57900000, 172900000, 150800000, 40500000, 52500000]
+_time = '2:41:40'
+
+[58]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [58900000, 57900000, 172900000, 150800000, 40500000, 52500000, 73300000]
+actions = ['d dh p1 Ts2s', 'd dh p2 7c3s', 'd dh p3 Kh7s', 'd dh p4 QhQc', 'd dh p5 Kc2h', 'd dh p6 AdTd', 'd dh p7 Jc3d', 'p3 f', 'p4 cbr 4000000', 'p5 f', 'p6 cc', 'p7 f', 'p1 f', 'p2 f', 'd db AsKd8d', 'p4 cbr 2500000', 'p6 cc', 'd db 4d', 'p4 cc', 'p6 cc', 'd db Js', 'p4 cbr 2000000', 'p6 cbr 16500000', 'p4 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 58
+players = ['ANGELOV', 'KIM', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE']
+finishing_stacks = [57900000, 53900000, 172900000, 142300000, 40500000, 66000000, 73300000]
+_time = '2:42:00'
+
+[59]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [231400000, 142300000, 40500000, 66000000, 73300000, 53300000]
+actions = ['d dh p1 9d4d', 'd dh p2 Tc7c', 'd dh p3 ????', 'd dh p4 AhKh', 'd dh p5 Qs4h', 'd dh p6 7s3d', 'p3 f', 'p4 cbr 4000000', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db 5d2sJs', 'p2 cc', 'p4 cbr 2600000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 59
+players = ['ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV']
+finishing_stacks = [230400000, 136300000, 40500000, 73000000, 73300000, 53300000]
+_time = '2:55:22'
+
+[60]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [136300000, 40500000, 73000000, 73300000, 53300000, 230400000]
+actions = ['d dh p1 Qh8h', 'd dh p2 Ks2s', 'd dh p3 7h2c', 'd dh p4 Jd8c', 'd dh p5 AhKh', 'd dh p6 Tc8s', 'p3 f', 'p4 f', 'p5 cbr 4000000', 'p6 f', 'p1 f', 'p2 cc', 'd db 3s8d3c', 'p2 cc', 'p5 cbr 2500000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 60
+players = ['GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT']
+finishing_stacks = [135300000, 34500000, 73000000, 73300000, 60300000, 230400000]
+_time = '2:58:12'
+
+[61]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [69000000, 73300000, 60300000, 230400000, 100800000, 73000000]
+actions = ['d dh p1 Ac8c', 'd dh p2 Qs2s', 'd dh p3 7s3h', 'd dh p4 Qh9d', 'd dh p5 7h4s', 'd dh p6 Jd3c', 'p3 f', 'p4 cbr 4000000', 'p5 f', 'p6 f', 'p1 cc', 'p2 f', 'd db Kc9h4h', 'p1 cc', 'p4 cbr 3000000', 'p1 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 61
+players = ['GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO']
+finishing_stacks = [65000000, 69300000, 60300000, 238400000, 100800000, 73000000]
+_time = '3:06:18'
+
+[62]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [126200000, 41700000, 159800000, 51000000, 17000000, 78300000, 57900000, 74900000]
+actions = ['d dh p1 QhQd', 'd dh p2 AhJs', 'd dh p3 7h7d', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 ????', 'd dh p7 ????', 'd dh p8 ????', 'p3 cbr 4000000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 cc', 'p2 cbr 39700000', 'p3 f', 'p1 cc', 'p2 sm AhJs', 'p1 sm QhQd', 'd db 4s9hTd', 'd db Jc', 'd db 8h']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 62
+players = ['ASTEDT', 'SEROCK', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'KIM']
+finishing_stacks = [171900000, 0, 155800000, 51000000, 17000000, 78300000, 57900000, 74900000]
+_time = '3:11:14'
+
+[63]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [69300000, 60300000, 238400000, 100800000, 73000000, 65000000]
+actions = ['d dh p1 7h4h', 'd dh p2 9s2d', 'd dh p3 8c7s', 'd dh p4 JsJd', 'd dh p5 7d7c', 'd dh p6 Th8d', 'p3 f', 'p4 cbr 4800000', 'p5 cc', 'p6 f', 'p1 f', 'p2 f', 'd db 2h5d3d', 'p4 cbr 5000000', 'p5 cc', 'd db Ks', 'p4 cbr 7500000', 'p5 cc', 'd db Qh', 'p4 cc', 'p5 cc', 'p4 sm JsJd', 'p5 sm']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 63
+players = ['SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ']
+finishing_stacks = [68100000, 55500000, 238400000, 124100000, 55700000, 65000000]
+_time = '3:20:58'
+
+[64]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [55500000, 238400000, 124100000, 55700000, 65000000, 68100000]
+actions = ['d dh p1 As5c', 'd dh p2 Ad2s', 'd dh p3 7d4s', 'd dh p4 8s8c', 'd dh p5 4c2h', 'd dh p6 Ks7h', 'p3 f', 'p4 cbr 4800000', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db KcTc9s', 'p2 cc', 'p4 cbr 2600000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 64
+players = ['ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE']
+finishing_stacks = [54300000, 231200000, 124100000, 64100000, 65000000, 68100000]
+_time = '3:26:04'
+
+[65]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [231200000, 124100000, 64100000, 65000000, 68100000, 54300000]
+actions = ['d dh p1 5c2s', 'd dh p2 As8h', 'd dh p3 ????', 'd dh p4 Ts6s', 'd dh p5 5s5h', 'd dh p6 Ac2h', 'p3 f', 'p4 f', 'p5 cbr 4800000', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 65
+players = ['ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV']
+finishing_stacks = [230000000, 119300000, 64100000, 65000000, 74100000, 54300000]
+_time = '3:28:42'
+
+[66]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [119300000, 64100000, 65000000, 74100000, 54300000, 230000000]
+actions = ['d dh p1 Kh5c', 'd dh p2 KsJh', 'd dh p3 8s6h', 'd dh p4 Ts5d', 'd dh p5 9s8d', 'd dh p6 Td6s', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 4800000', 'p1 f', 'p2 cc', 'd db 9h4hAs', 'p2 cc', 'p6 cbr 3000000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 66
+players = ['GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT']
+finishing_stacks = [118100000, 56900000, 65000000, 74100000, 54300000, 238400000]
+_time = '3:30:00'
+
+[67]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [56900000, 65000000, 74100000, 54300000, 238400000, 118100000]
+actions = ['d dh p1 Jh7s', 'd dh p2 8c6s', 'd dh p3 7c3d', 'd dh p4 KcTs', 'd dh p5 Ad8d', 'd dh p6 Ac2h', 'p3 f', 'p4 f', 'p5 cbr 4800000', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 67
+players = ['TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF']
+finishing_stacks = [55700000, 60200000, 74100000, 54300000, 244400000, 118100000]
+_time = '3:32:16'
+
+[68]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [60200000, 74100000, 54300000, 244400000, 118100000, 55700000]
+actions = ['d dh p1 AdTh', 'd dh p2 4s4c', 'd dh p3 Ts9h', 'd dh p4 KhQs', 'd dh p5 9d2d', 'd dh p6 Kc5d', 'p3 f', 'p4 cbr 4800000', 'p5 f', 'p6 cbr 14400000', 'p1 f', 'p2 f', 'p4 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 68
+players = ['GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO']
+finishing_stacks = [59000000, 69300000, 54300000, 239600000, 118100000, 66500000]
+_time = '3:33:00'
+
+[69]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [69300000, 54300000, 239600000, 118100000, 66500000, 59000000]
+actions = ['d dh p1 AcQc', 'd dh p2 Qh5d', 'd dh p3 ????', 'd dh p4 Jd8h', 'd dh p5 Js6c', 'd dh p6 Ad8s', 'p3 f', 'p4 cbr 4800000', 'p5 f', 'p6 f', 'p1 cc', 'p2 f', 'd db 2d9cQd', 'p1 cc', 'p4 cbr 5000000', 'p1 cc', 'd db Ks', 'p1 cc', 'p4 cbr 15000000', 'p1 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 69
+players = ['SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ']
+finishing_stacks = [59500000, 49500000, 239600000, 132700000, 66500000, 59000000]
+_time = '3:35:22'
+
+[70]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [49500000, 239600000, 132700000, 66500000, 59000000, 59500000]
+actions = ['d dh p1 8s2c', 'd dh p2 Jh9d', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 ????', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 70
+players = ['ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE']
+finishing_stacks = [48300000, 240800000, 132700000, 66500000, 59000000, 59500000]
+_time = '3:40:54'
+
+[71]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [240800000, 132700000, 66500000, 59000000, 59500000, 48300000]
+actions = ['d dh p1 Kh9c', 'd dh p2 AcKc', 'd dh p3 Jc8c', 'd dh p4 9h2d', 'd dh p5 7d4h', 'd dh p6 QsJh', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 5400000', 'p1 f', 'p2 cbr 48300000', 'p6 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 71
+players = ['ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV']
+finishing_stacks = [239600000, 139300000, 66500000, 59000000, 59500000, 42900000]
+_time = '3:41:18'
+
+[72]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [139300000, 66500000, 59000000, 59500000, 42900000, 239600000]
+actions = ['d dh p1 Ts5d', 'd dh p2 Jc9d', 'd dh p3 9h3s', 'd dh p4 8s3c', 'd dh p5 AcTh', 'd dh p6 AsQc', 'p3 f', 'p4 f', 'p5 cbr 4800000', 'p6 cbr 11000000', 'p1 f', 'p2 f', 'p5 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 72
+players = ['GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT']
+finishing_stacks = [138100000, 61700000, 59000000, 59500000, 38100000, 250400000]
+_time = '3:43:42'
+
+[73]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [61700000, 59000000, 59500000, 38100000, 250400000, 138100000]
+actions = ['d dh p1 Qh4c', 'd dh p2 Qc8d', 'd dh p3 AsAh', 'd dh p4 5h4s', 'd dh p5 5c4h', 'd dh p6 9s2s', 'p3 cbr 4800000', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 73
+players = ['TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF']
+finishing_stacks = [60500000, 54200000, 65500000, 38100000, 250400000, 138100000]
+_time = '3:46:24'
+
+[74]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [54200000, 65500000, 38100000, 250400000, 138100000, 60500000]
+actions = ['d dh p1 8c4d', 'd dh p2 Js8h', 'd dh p3 Kd8s', 'd dh p4 9d9c', 'd dh p5 9h6s', 'd dh p6 6h3h', 'p3 f', 'p4 cbr 4800000', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 74
+players = ['GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO']
+finishing_stacks = [53000000, 60700000, 38100000, 256400000, 138100000, 60500000]
+_time = '3:47:36'
+
+[75]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [60700000, 38100000, 256400000, 138100000, 60500000, 53000000]
+actions = ['d dh p1 4h3h', 'd dh p2 Kd9s', 'd dh p3 ????', 'd dh p4 QdJd', 'd dh p5 AcJs', 'd dh p6 Jc7d', 'p3 f', 'p4 cbr 4800000', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db 8c2c3s', 'p2 cc', 'p4 cbr 4800000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 75
+players = ['SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ']
+finishing_stacks = [59500000, 30900000, 256400000, 146500000, 60500000, 53000000]
+_time = '3:48:42'
+
+[76]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [30900000, 256400000, 146500000, 60500000, 53000000, 59500000]
+actions = ['d dh p1 8c6h', 'd dh p2 Qs4h', 'd dh p3 8d2d', 'd dh p4 Ks2s', 'd dh p5 6s6d', 'd dh p6 5h3h', 'p3 f', 'p4 f', 'p5 cbr 5000000', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 76
+players = ['ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE']
+finishing_stacks = [29700000, 251600000, 146500000, 60500000, 59000000, 59500000]
+_time = '3:52:12'
+
+[77]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [251600000, 146500000, 60500000, 59000000, 59500000, 29700000]
+actions = ['d dh p1 Qs8d', 'd dh p2 9c6d', 'd dh p3 Ad6s', 'd dh p4 QcTc', 'd dh p5 Ts5s', 'd dh p6 Ks7d', 'p3 f', 'p4 cbr 5000000', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 77
+players = ['ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV']
+finishing_stacks = [250400000, 141700000, 60500000, 65000000, 59500000, 29700000]
+_time = '3:53:24'
+
+[78]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [141700000, 60500000, 65000000, 59500000, 29700000, 250400000]
+actions = ['d dh p1 8d7d', 'd dh p2 AhKh', 'd dh p3 8h6c', 'd dh p4 Js2h', 'd dh p5 Qc6h', 'd dh p6 4c3c', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 4800000', 'p1 f', 'p2 cbr 58100000', 'p6 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 78
+players = ['GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT']
+finishing_stacks = [140500000, 66500000, 65000000, 59500000, 29700000, 245600000]
+_time = '3:54:42'
+
+[79]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [66500000, 65000000, 59500000, 29700000, 245600000, 140500000]
+actions = ['d dh p1 QhTs', 'd dh p2 As5s', 'd dh p3 Js2d', 'd dh p4 Qs8h', 'd dh p5 Ah3d', 'd dh p6 QdJd', 'p3 f', 'p4 f', 'p5 cbr 4800000', 'p6 cc', 'p1 f', 'p2 cc', 'd db Tc9c8s', 'p2 cc', 'p5 cc', 'p6 cbr 6500000', 'p2 f', 'p5 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 79
+players = ['TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF']
+finishing_stacks = [65300000, 57800000, 59500000, 29700000, 240800000, 153700000]
+_time = '3:56:06'
+
+[80]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [57800000, 59500000, 29700000, 240800000, 153700000, 65300000]
+actions = ['d dh p1 9h4h', 'd dh p2 5h2d', 'd dh p3 Td3s', 'd dh p4 7c4s', 'd dh p5 KdJd', 'd dh p6 As2c', 'p3 f', 'p4 f', 'p5 cbr 4800000', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 80
+players = ['GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO']
+finishing_stacks = [56600000, 54700000, 29700000, 240800000, 159700000, 65300000]
+_time = '3:59:12'
+
+[81]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [54700000, 29700000, 240800000, 159700000, 65300000, 56600000]
+actions = ['d dh p1 8c6c', 'd dh p2 Qd3s', 'd dh p3 9d5c', 'd dh p4 Ah7d', 'd dh p5 AdJd', 'd dh p6 4s3c', 'p3 f', 'p4 cbr 4800000', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 81
+players = ['SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ']
+finishing_stacks = [53500000, 24900000, 240800000, 165700000, 65300000, 56600000]
+_time = '4:00:24'
+
+[82]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [24900000, 240800000, 165700000, 65300000, 56600000, 53500000]
+actions = ['d dh p1 As5h', 'd dh p2 AdJc', 'd dh p3 6s4d', 'd dh p4 9d8c', 'd dh p5 3s3h', 'd dh p6 Kd6c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 24900000', 'p2 cc', 'p1 sm As5h', 'p2 sm AdJc', 'd db 7d9h5s', 'd db Kh', 'd db 9s']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 82
+players = ['ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE']
+finishing_stacks = [52200000, 213500000, 165700000, 65300000, 56600000, 53500000]
+_time = '4:02:06'
+
+[83]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [213500000, 165700000, 65300000, 56600000, 53500000, 52200000]
+actions = ['d dh p1 6d2h', 'd dh p2 9s3d', 'd dh p3 2s2d', 'd dh p4 7s4d', 'd dh p5 Td9h', 'd dh p6 Tc7d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 83
+players = ['ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV']
+finishing_stacks = [212300000, 166900000, 65300000, 56600000, 53500000, 52200000]
+_time = '4:04:48'
+
+[84]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [166900000, 65300000, 56600000, 53500000, 52200000, 212300000]
+actions = ['d dh p1 Ah9d', 'd dh p2 6h4d', 'd dh p3 Kh3d', 'd dh p4 Qc2d', 'd dh p5 Tc8s', 'd dh p6 Th3s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 62900000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 84
+players = ['GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT']
+finishing_stacks = [171700000, 60500000, 56600000, 53500000, 52200000, 212300000]
+_time = '4:06:30'
+
+[85]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [60500000, 56600000, 53500000, 52200000, 212300000, 171700000]
+actions = ['d dh p1 8d2h', 'd dh p2 8s4s', 'd dh p3 As3c', 'd dh p4 9h2s', 'd dh p5 Ks3s', 'd dh p6 AhQh', 'p3 f', 'p4 f', 'p5 cbr 4800000', 'p6 cbr 12800000', 'p1 f', 'p2 f', 'p5 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 85
+players = ['TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF']
+finishing_stacks = [59300000, 51800000, 53500000, 52200000, 207500000, 182500000]
+_time = '4:08:06'
+
+[86]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [51800000, 53500000, 52200000, 207500000, 182500000, 59300000]
+actions = ['d dh p1 9h3s', 'd dh p2 Ah5d', 'd dh p3 Ks2d', 'd dh p4 Js8c', 'd dh p5 Tc2s', 'd dh p6 As9c', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 4800000', 'p1 f', 'p2 cbr 12400000', 'p6 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 86
+players = ['GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO']
+finishing_stacks = [50600000, 59500000, 52200000, 207500000, 182500000, 54500000]
+_time = '4:10:18'
+
+[87]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [59500000, 52200000, 207500000, 182500000, 54500000, 50600000]
+actions = ['d dh p1 9h2s', 'd dh p2 Jc5d', 'd dh p3 Td6s', 'd dh p4 Kd3s', 'd dh p5 8c7d', 'd dh p6 9d5h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 87
+players = ['SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ']
+finishing_stacks = [58300000, 53400000, 207500000, 182500000, 54500000, 50600000]
+_time = '4:13:06'
+
+[88]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [53400000, 207500000, 182500000, 54500000, 50600000, 58300000]
+actions = ['d dh p1 Qh8d', 'd dh p2 Qc9s', 'd dh p3 Ad3s', 'd dh p4 Kh3c', 'd dh p5 Ah6d', 'd dh p6 Qs6c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 7200000', 'p2 cc', 'd db 6h7c4d', 'p1 cbr 8400000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 88
+players = ['ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE']
+finishing_stacks = [63000000, 197900000, 182500000, 54500000, 50600000, 58300000]
+_time = '4:13:54'
+
+[89]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [197900000, 182500000, 54500000, 50600000, 58300000, 63000000]
+actions = ['d dh p1 6h2s', 'd dh p2 Kd6d', 'd dh p3 Th5d', 'd dh p4 9c8s', 'd dh p5 QhTd', 'd dh p6 Ah9s', 'p3 f', 'p4 f', 'p5 cbr 4800000', 'p6 cbr 13200000', 'p1 f', 'p2 f', 'p5 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 89
+players = ['ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV']
+finishing_stacks = [196700000, 177700000, 54500000, 50600000, 53500000, 73800000]
+_time = '4:17:12'
+
+[90]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [177700000, 54500000, 50600000, 53500000, 73800000, 196700000]
+actions = ['d dh p1 Js9h', 'd dh p2 KsQd', 'd dh p3 Kd3s', 'd dh p4 5d2d', 'd dh p5 Th8s', 'd dh p6 TsTd', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 4800000', 'p1 f', 'p2 cc', 'd db TcJdAc', 'p2 cc', 'p6 cbr 7500000', 'p2 cc', 'd db 2s', 'p2 cc', 'p6 cbr 12000000', 'p2 cc', 'd db 3d', 'p2 cc', 'p6 cbr 27800000', 'p2 cc', 'p6 sm TsTd', 'p2 sm KsQd']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 90
+players = ['GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT']
+finishing_stacks = [176500000, 107800000, 50600000, 53500000, 73800000, 144600000]
+_time = '4:19:36'
+
+[91]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [107800000, 50600000, 53500000, 73800000, 144600000, 176500000]
+actions = ['d dh p1 8h4h', 'd dh p2 Th8c', 'd dh p3 Kh3s', 'd dh p4 Tc4c', 'd dh p5 Ah7s', 'd dh p6 Jh5c', 'p3 f', 'p4 f', 'p5 cbr 4800000', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 91
+players = ['TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF']
+finishing_stacks = [106600000, 45800000, 53500000, 73800000, 150600000, 176500000]
+_time = '4:24:40'
+
+[92]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [45800000, 53500000, 73800000, 150600000, 176500000, 106600000]
+actions = ['d dh p1 7c4h', 'd dh p2 Ks9d', 'd dh p3 9h5c', 'd dh p4 Ts5d', 'd dh p5 7d3h', 'd dh p6 3d2s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 92
+players = ['GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO']
+finishing_stacks = [44600000, 54700000, 73800000, 150600000, 176500000, 106600000]
+_time = '4:25:52'
+
+[93]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [54700000, 73800000, 150600000, 176500000, 106600000, 44600000]
+actions = ['d dh p1 As8c', 'd dh p2 7d3c', 'd dh p3 Qc5h', 'd dh p4 8h6s', 'd dh p5 9s6c', 'd dh p6 Qh9d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 7000000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 93
+players = ['SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ']
+finishing_stacks = [59500000, 69000000, 150600000, 176500000, 106600000, 44600000]
+_time = '4:26:42'
+
+[94]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [69000000, 150600000, 176500000, 106600000, 44600000, 59500000]
+actions = ['d dh p1 9d4d', 'd dh p2 5s3s', 'd dh p3 Qc8d', 'd dh p4 7s7h', 'd dh p5 AcKh', 'd dh p6 Td7d', 'p3 f', 'p4 cbr 4800000', 'p5 cbr 44600000', 'p6 f', 'p1 f', 'p2 f', 'p4 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 94
+players = ['ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE']
+finishing_stacks = [67800000, 145800000, 176500000, 101800000, 55400000, 59500000]
+_time = '4:28:12'
+
+[95]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [145800000, 176500000, 101800000, 55400000, 59500000, 67800000]
+actions = ['d dh p1 Tc9d', 'd dh p2 4h2d', 'd dh p3 Kd5d', 'd dh p4 KsQc', 'd dh p5 3c2c', 'd dh p6 Js5s', 'p3 f', 'p4 cbr 5000000', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 95
+players = ['ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV']
+finishing_stacks = [144600000, 171700000, 101800000, 61400000, 59500000, 67800000]
+_time = '4:31:46'
+
+[96]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [103000000, 61400000, 59500000, 67800000, 144600000, 170500000]
+actions = ['d dh p1 Qh4s', 'd dh p2 Qd7c', 'd dh p3 8s2c', 'd dh p4 Td7h', 'd dh p5 As4d', 'd dh p6 Kc9c', 'p3 f', 'p4 f', 'p5 cbr 4800000', 'p6 cbr 12800000', 'p1 f', 'p2 f', 'p5 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 96
+players = ['TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF']
+finishing_stacks = [101800000, 56600000, 59500000, 67800000, 139800000, 181300000]
+_time = '4:34:00'
+
+[97]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [56600000, 59500000, 67800000, 139800000, 181300000, 101800000]
+actions = ['d dh p1 Ad9d', 'd dh p2 4d2d', 'd dh p3 Ts3c', 'd dh p4 9s6d', 'd dh p5 Ks3h', 'd dh p6 Jd7c', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 4800000', 'p1 cbr 56600000', 'p2 f', 'p6 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 97
+players = ['GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO']
+finishing_stacks = [66200000, 54700000, 67800000, 139800000, 181300000, 97000000]
+_time = '4:35:50'
+
+[98]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [54700000, 67800000, 139800000, 181300000, 97000000, 66200000]
+actions = ['d dh p1 Ks5d', 'd dh p2 QsJh', 'd dh p3 9c2h', 'd dh p4 AsAd', 'd dh p5 Kh4s', 'd dh p6 7c6d', 'p3 f', 'p4 cbr 4800000', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db Tc7d5c', 'p2 cc', 'p4 cbr 4800000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 98
+players = ['SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ']
+finishing_stacks = [53500000, 60600000, 139800000, 189700000, 97000000, 66200000]
+_time = '4:37:40'
+
+[99]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [60600000, 139800000, 189700000, 97000000, 66200000, 53500000]
+actions = ['d dh p1 7d6h', 'd dh p2 KsTd', 'd dh p3 KdTh', 'd dh p4 Js4h', 'd dh p5 4d2s', 'd dh p6 As4c', 'p3 cbr 4800000', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db 3dJd4s', 'p2 cc', 'p3 cbr 4800000', 'p2 cbr 13000000', 'p3 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 99
+players = ['ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE']
+finishing_stacks = [59400000, 150600000, 180100000, 97000000, 66200000, 53500000]
+_time = '4:41:06'
+
+[100]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [150600000, 180100000, 97000000, 66200000, 53500000, 59400000]
+actions = ['d dh p1 QdJd', 'd dh p2 8h3s', 'd dh p3 7h4h', 'd dh p4 6d3h', 'd dh p5 Qh4c', 'd dh p6 Qc3d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cc', 'p2 cc', 'd db As3c9s', 'p1 cc', 'p2 cc', 'd db 2s', 'p1 cc', 'p2 cbr 2800000', 'p1 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 100
+players = ['ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV']
+finishing_stacks = [148200000, 182500000, 97000000, 66200000, 53500000, 59400000]
+_time = '4:44:12'
+
+[101]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [182500000, 97000000, 66200000, 53500000, 59400000, 148200000]
+actions = ['d dh p1 As9c', 'd dh p2 AcTd', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 Qh9s', 'd dh p6 9h7s', 'p3 f', 'p4 f', 'p5 cbr 5400000', 'p6 f', 'p1 f', 'p2 cbr 14000000', 'p5 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 101
+players = ['GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT']
+finishing_stacks = [181300000, 103600000, 66200000, 53500000, 54000000, 148200000]
+_time = '4:47:20'
+
+[102]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [103600000, 66200000, 53500000, 54000000, 148200000, 181300000]
+actions = ['d dh p1 AhJs', 'd dh p2 7h4c', 'd dh p3 7c4s', 'd dh p4 Jh6h', 'd dh p5 Tc8s', 'd dh p6 Kc8d', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 4800000', 'p1 cbr 14400000', 'p2 f', 'p6 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 102
+players = ['TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF']
+finishing_stacks = [113200000, 61400000, 53500000, 54000000, 148200000, 176500000]
+_time = '4:49:14'
+
+[103]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [61400000, 53500000, 54000000, 148200000, 176500000, 113200000]
+actions = ['d dh p1 Qc8s', 'd dh p2 7c4h', 'd dh p3 9h3d', 'd dh p4 8d4d', 'd dh p5 7h4s', 'd dh p6 Ac6h', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 4800000', 'p1 f', 'p2 cbr 13000000', 'p6 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 103
+players = ['GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO']
+finishing_stacks = [60200000, 59500000, 54000000, 148200000, 176500000, 108400000]
+_time = '4:51:24'
+
+[104]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [59500000, 54000000, 148200000, 176500000, 108400000, 60200000]
+actions = ['d dh p1 Qc2h', 'd dh p2 KdQd', 'd dh p3 ????', 'd dh p4 KhTc', 'd dh p5 AdJh', 'd dh p6 5s5h', 'p3 f', 'p4 cbr 4800000', 'p5 cbr 12800000', 'p6 f', 'p1 f', 'p2 f', 'p4 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 104
+players = ['SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ']
+finishing_stacks = [58300000, 49200000, 148200000, 171700000, 119200000, 60200000]
+_time = '4:52:54'
+
+[105]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [49200000, 148200000, 171700000, 119200000, 60200000, 58300000]
+actions = ['d dh p1 2s2d', 'd dh p2 5d5c', 'd dh p3 AsTh', 'd dh p4 9c4d', 'd dh p5 Kc3s', 'd dh p6 6d4c', 'p3 cbr 4800000', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db 7h9sKs', 'p2 cc', 'p3 cbr 5500000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 105
+players = ['ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE']
+finishing_stacks = [48000000, 141000000, 180100000, 119200000, 60200000, 58300000]
+_time = '4:57:12'
+
+[106]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [141000000, 180100000, 119200000, 60200000, 58300000, 48000000]
+actions = ['d dh p1 5h5c', 'd dh p2 KcJd', 'd dh p3 3d2d', 'd dh p4 Js3h', 'd dh p5 Jh9c', 'd dh p6 Ah7d', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 5400000', 'p1 cbr 16000000', 'p2 f', 'p6 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 106
+players = ['ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV']
+finishing_stacks = [151200000, 175300000, 119200000, 60200000, 58300000, 42600000]
+_time = '5:00:18'
+
+[107]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [175300000, 119200000, 60200000, 58300000, 42600000, 151200000]
+actions = ['d dh p1 7h2h', 'd dh p2 JdTs', 'd dh p3 5d2s', 'd dh p4 Qs3d', 'd dh p5 9c6c', 'd dh p6 Kh4d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 107
+players = ['GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT']
+finishing_stacks = [174100000, 120400000, 60200000, 58300000, 42600000, 151200000]
+_time = '5:02:18'
+
+[108]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [120400000, 60200000, 58300000, 42600000, 151200000, 174100000]
+actions = ['d dh p1 9d3h', 'd dh p2 Kd9c', 'd dh p3 QcTh', 'd dh p4 Kh6d', 'd dh p5 7d4d', 'd dh p6 9s5d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 7200000', 'p2 cc', 'd db 8h3d3c', 'p1 cbr 3300000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 108
+players = ['TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF']
+finishing_stacks = [130000000, 50600000, 58300000, 42600000, 151200000, 174100000]
+_time = '5:03:42'
+
+[109]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [50600000, 58300000, 42600000, 151200000, 174100000, 130000000]
+actions = ['d dh p1 KsKh', 'd dh p2 Js3d', 'd dh p3 JdJc', 'd dh p4 Qc3s', 'd dh p5 As5s', 'd dh p6 Ah5h', 'p3 cbr 4800000', 'p4 f', 'p5 cbr 10500000', 'p6 f', 'p1 cbr 50600000', 'p2 f', 'p3 f', 'p5 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 109
+players = ['GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO']
+finishing_stacks = [70700000, 53500000, 37800000, 151200000, 163600000, 130000000]
+_time = '5:05:48'
+
+[110]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [53500000, 37800000, 151200000, 163600000, 130000000, 70700000]
+actions = ['d dh p1 Tc3s', 'd dh p2 8c2d', 'd dh p3 AhTd', 'd dh p4 ????', 'd dh p5 Ts6s', 'd dh p6 4h2h', 'p3 cbr 4800000', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 110
+players = ['SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ']
+finishing_stacks = [52300000, 33000000, 157200000, 163600000, 130000000, 70700000]
+_time = '5:08:30'
+
+[111]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [33000000, 157200000, 163600000, 130000000, 70700000, 52300000]
+actions = ['d dh p1 AhTc', 'd dh p2 Qh7c', 'd dh p3 Ks4s', 'd dh p4 Qc8c', 'd dh p5 Jc8s', 'd dh p6 5c2s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 33000000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 111
+players = ['ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE']
+finishing_stacks = [37800000, 152400000, 163600000, 130000000, 70700000, 52300000]
+_time = '5:09:30'
+
+[112]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [152400000, 163600000, 130000000, 70700000, 52300000, 37800000]
+actions = ['d dh p1 Ac6s', 'd dh p2 Jd6h', 'd dh p3 Qs5d', 'd dh p4 5s4d', 'd dh p5 Js3c', 'd dh p6 Kd4s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cc', 'p2 cbr 7200000', 'p1 cc', 'd db 6d7c9c', 'p1 cc', 'p2 cbr 8500000', 'p1 cc', 'd db 3d', 'p1 cc', 'p2 cc', 'd db 6c', 'p1 cbr 25000000', 'p2 cc', 'p1 sm Ac6s', 'p2 sm']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 112
+players = ['ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV']
+finishing_stacks = [195500000, 120500000, 130000000, 70700000, 52300000, 37800000]
+_time = '5:11:00'
+
+[113]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [120500000, 130000000, 70700000, 52300000, 37800000, 195500000]
+actions = ['d dh p1 JhJc', 'd dh p2 Jd9d', 'd dh p3 ThTd', 'd dh p4 Qc2h', 'd dh p5 Kc7c', 'd dh p6 Tc4h', 'p3 cbr 5000000', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 15000000', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 113
+players = ['GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT']
+finishing_stacks = [130300000, 125200000, 65700000, 52300000, 37800000, 195500000]
+_time = '5:16:18'
+
+[114]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [125200000, 65700000, 52300000, 37800000, 195500000, 130300000]
+actions = ['d dh p1 Td6d', 'd dh p2 Tc6c', 'd dh p3 9s3c', 'd dh p4 AhAd', 'd dh p5 9c5h', 'd dh p6 Ks4h', 'p3 f', 'p4 cbr 5000000', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 114
+players = ['TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF']
+finishing_stacks = [124000000, 60900000, 52300000, 43800000, 195500000, 130300000]
+_time = '5:18:42'
+
+[115]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [60900000, 52300000, 43800000, 195500000, 130300000, 124000000]
+actions = ['d dh p1 Qh3d', 'd dh p2 Ac9c', 'd dh p3 KdQd', 'd dh p4 Jc8d', 'd dh p5 Tc7h', 'd dh p6 As6d', 'p3 cbr 5000000', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db 2sKs9h', 'p2 cc', 'p3 cbr 3200000', 'p2 cbr 8000000', 'p3 cbr 38800000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 115
+players = ['GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO']
+finishing_stacks = [59700000, 36900000, 60400000, 195500000, 130300000, 124000000]
+_time = '5:20:42'
+
+[116]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [177700000, 54500000, 50600000, 53500000, 73800000, 196700000]
+actions = ['d dh p1 ????', 'd dh p2 KsQd', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 TsTd', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 4800000', 'p1 f', 'p2 cc', 'd db TcJdAc', 'p2 cc', 'p6 cbr 7500000', 'p2 cc', 'd db 2s', 'p2 cc', 'p6 cbr 12000000', 'p2 cc', 'd db 3d', 'p2 cc', 'p6 cbr 27800000', 'p2 cc', 'p6 sm TsTd', 'p2 sm KsQd']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 116
+players = ['GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT']
+finishing_stacks = [176500000, 107800000, 50600000, 53500000, 73800000, 144600000]
+_time = '5:26:18'
+
+[117]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2400000, 0, 0, 0, 0]
+min_bet = 2400000
+starting_stacks = [24900000, 240800000, 165700000, 65300000, 56600000, 53500000]
+actions = ['d dh p1 As5h', 'd dh p2 AdJc', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 ????', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 24900000', 'p2 cc', 'p1 sm As5h', 'p2 sm AdJc', 'd db 7d9h5s', 'd db Kh', 'd db 9s']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 117
+players = ['ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE']
+finishing_stacks = [52200000, 213500000, 165700000, 65300000, 56600000, 53500000]
+_time = '5:27:52'
+
+[118]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [36500000, 60500000, 195500000, 130500000, 124000000, 60000000]
+actions = ['d dh p1 Kd2h', 'd dh p2 7s3d', 'd dh p3 ????', 'd dh p4 5c2s', 'd dh p5 9h5d', 'd dh p6 QcJs', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 6000000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 118
+players = ['SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ']
+finishing_stacks = [35000000, 54500000, 195500000, 130500000, 124000000, 67500000]
+_time = '5:32:50'
+
+[119]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [54500000, 195500000, 130500000, 124000000, 67500000, 35000000]
+actions = ['d dh p1 Qd8c', 'd dh p2 6s3c', 'd dh p3 Js4s', 'd dh p4 JhTh', 'd dh p5 Ks6d', 'd dh p6 7c2d', 'p3 f', 'p4 cbr 6000000', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 119
+players = ['ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE']
+finishing_stacks = [53000000, 189500000, 130500000, 131500000, 67500000, 35000000]
+_time = '5:33:30'
+
+[120]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [189500000, 130500000, 131500000, 67500000, 35000000, 53000000]
+actions = ['d dh p1 7h7c', 'd dh p2 AdKd', 'd dh p3 ThTd', 'd dh p4 AcKc', 'd dh p5 9d5c', 'd dh p6 4d2h', 'p3 cbr 6000000', 'p4 cbr 15000000', 'p5 f', 'p6 f', 'p1 f', 'p2 cbr 30000000', 'p3 f', 'p4 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 120
+players = ['ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV']
+finishing_stacks = [188000000, 153000000, 125500000, 52500000, 35000000, 53000000]
+_time = '5:34:48'
+
+[121]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [153000000, 125500000, 52500000, 35000000, 53000000, 188000000]
+actions = ['d dh p1 Ad2d', 'd dh p2 9d4h', 'd dh p3 Kd2h', 'd dh p4 Qc8s', 'd dh p5 Td8c', 'd dh p6 9s7h', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 6000000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 121
+players = ['GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT']
+finishing_stacks = [151500000, 119500000, 52500000, 35000000, 53000000, 195500000]
+_time = '5:39:24'
+
+[122]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [119500000, 52500000, 35000000, 53000000, 195500000, 151500000]
+actions = ['d dh p1 7h6c', 'd dh p2 7d5d', 'd dh p3 KhQs', 'd dh p4 Kc4h', 'd dh p5 5h2c', 'd dh p6 9h8s', 'p3 cbr 35000000', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 122
+players = ['TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF']
+finishing_stacks = [118000000, 46500000, 42500000, 53000000, 195500000, 151500000]
+_time = '5:40:12'
+
+[123]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [46500000, 42500000, 53000000, 195500000, 151500000, 118000000]
+actions = ['d dh p1 Jc6d', 'd dh p2 Kh5d', 'd dh p3 9c3h', 'd dh p4 7h4s', 'd dh p5 Ad3s', 'd dh p6 AsKs', 'p3 f', 'p4 f', 'p5 cbr 6000000', 'p6 cbr 118000000', 'p1 f', 'p2 f', 'p5 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 123
+players = ['GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO']
+finishing_stacks = [45000000, 36500000, 53000000, 195500000, 145500000, 131500000]
+_time = '5:41:18'
+
+[124]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [36500000, 53000000, 195500000, 145500000, 131500000, 45000000]
+actions = ['d dh p1 Jc7d', 'd dh p2 JhTh', 'd dh p3 4h2d', 'd dh p4 9c2c', 'd dh p5 As3s', 'd dh p6 5h2h', 'p3 f', 'p4 f', 'p5 cbr 6000000', 'p6 f', 'p1 f', 'p2 cbr 50000000', 'p5 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 124
+players = ['SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ']
+finishing_stacks = [35000000, 60500000, 195500000, 145500000, 125500000, 45000000]
+_time = '5:43:12'
+
+[125]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [60500000, 195500000, 145500000, 125500000, 45000000, 35000000]
+actions = ['d dh p1 4c3d', 'd dh p2 Kd5c', 'd dh p3 AcKs', 'd dh p4 Qc2h', 'd dh p5 Js4d', 'd dh p6 Jh9s', 'p3 cbr 6000000', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db 8cQsTd', 'p2 cc', 'p3 cc', 'd db 9c', 'p2 cbr 4500000', 'p3 cbr 10500000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 125
+players = ['ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE']
+finishing_stacks = [59000000, 182000000, 160500000, 125500000, 45000000, 35000000]
+_time = '5:45:00'
+
+[126]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [182000000, 160500000, 125500000, 45000000, 35000000, 59000000]
+actions = ['d dh p1 Ad7d', 'd dh p2 8c5c', 'd dh p3 QhTd', 'd dh p4 Qc8d', 'd dh p5 9c5d', 'd dh p6 9d4h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cc', 'p2 cc', 'd db 3dAc2s', 'p1 cbr 3000000', 'p2 cc', 'd db 7c', 'p1 cbr 12000000', 'p2 cc', 'd db 7h', 'p1 cbr 40000000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 126
+players = ['ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV']
+finishing_stacks = [203000000, 139500000, 125500000, 45000000, 35000000, 59000000]
+_time = '5:49:18'
+
+[127]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [139500000, 125500000, 45000000, 35000000, 59000000, 203000000]
+actions = ['d dh p1 7s6c', 'd dh p2 Ts2d', 'd dh p3 ????', 'd dh p4 6d2h', 'd dh p5 KcQd', 'd dh p6 9d3d', 'p3 f', 'p4 f', 'p5 cbr 6500000', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 127
+players = ['GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT']
+finishing_stacks = [138000000, 119500000, 45000000, 35000000, 66500000, 203000000]
+_time = '5:55:18'
+
+[128]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [119500000, 45000000, 35000000, 66500000, 203000000, 138000000]
+actions = ['d dh p1 AsAh', 'd dh p2 Ts5h', 'd dh p3 Td3c', 'd dh p4 8c4s', 'd dh p5 Jd5c', 'd dh p6 Js3h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 7500000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 128
+players = ['TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF']
+finishing_stacks = [125500000, 39000000, 35000000, 66500000, 203000000, 138000000]
+_time = '5:57:00'
+
+[129]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [39000000, 35000000, 66500000, 203000000, 138000000, 125500000]
+actions = ['d dh p1 3h2h', 'd dh p2 Kc4h', 'd dh p3 8d2d', 'd dh p4 As8h', 'd dh p5 Ac2c', 'd dh p6 Kh6s', 'p3 f', 'p4 cbr 6000000', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 129
+players = ['GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO']
+finishing_stacks = [37500000, 29000000, 66500000, 210500000, 138000000, 125500000]
+_time = '5:58:24'
+
+[130]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [29000000, 66500000, 210500000, 138000000, 125500000, 37500000]
+actions = ['d dh p1 9c4c', 'd dh p2 Ad8d', 'd dh p3 Js8s', 'd dh p4 7s7h', 'd dh p5 6d4d', 'd dh p6 Kd5d', 'p3 cbr 6000000', 'p4 cc', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db 9d2d2s', 'p2 cc', 'p3 cc', 'p4 cbr 7500000', 'p2 cc', 'p3 f', 'd db 5c', 'p2 cc', 'p4 cc', 'd db Qs', 'p2 cc', 'p4 cc', 'p2 sm Ad8d', 'p4 sm 7s7h']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 130
+players = ['SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ']
+finishing_stacks = [27500000, 50000000, 204500000, 162000000, 125500000, 37500000]
+_time = '5:59:42'
+
+[131]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [50000000, 204500000, 162000000, 125500000, 37500000, 27500000]
+actions = ['d dh p1 As5c', 'd dh p2 4s4d', 'd dh p3 KdTs', 'd dh p4 9s8d', 'd dh p5 Kh2c', 'd dh p6 Qd8c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 50000000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 131
+players = ['ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE']
+finishing_stacks = [56000000, 198500000, 162000000, 125500000, 37500000, 27500000]
+_time = '6:05:24'
+
+[132]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [198500000, 162000000, 125500000, 37500000, 27500000, 56000000]
+actions = ['d dh p1 7d3d', 'd dh p2 ThTc', 'd dh p3 Kh2d', 'd dh p4 Ah3s', 'd dh p5 Kc6h', 'd dh p6 5s4d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 10000000', 'p2 cbr 25000000', 'p1 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 132
+players = ['ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV']
+finishing_stacks = [188500000, 172000000, 125500000, 37500000, 27500000, 56000000]
+_time = '6:08:12'
+
+[133]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [172000000, 125500000, 37500000, 27500000, 56000000, 188500000]
+actions = ['d dh p1 QhQd', 'd dh p2 8s4d', 'd dh p3 Th8h', 'd dh p4 Kh4c', 'd dh p5 Jh9d', 'd dh p6 Kd3s', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 6000000', 'p1 cc', 'p2 f', 'd db Qc9s9h', 'p1 cc', 'p6 cc', 'd db 8c', 'p1 cc', 'p6 cc', 'd db Js', 'p1 cbr 18000000', 'p6 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 133
+players = ['GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT']
+finishing_stacks = [184000000, 119500000, 37500000, 27500000, 56000000, 182500000]
+_time = '6:10:30'
+
+[134]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [119500000, 37500000, 27500000, 56000000, 182500000, 184000000]
+actions = ['d dh p1 Ts8h', 'd dh p2 Kh3c', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 As7s', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 6000000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 134
+players = ['TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF']
+finishing_stacks = [118000000, 31500000, 27500000, 56000000, 182500000, 191500000]
+_time = '6:15:14'
+
+[135]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [31500000, 27500000, 56000000, 182500000, 191500000, 118000000]
+actions = ['d dh p1 JhJc', 'd dh p2 8s5d', 'd dh p3 9c2h', 'd dh p4 3h3d', 'd dh p5 Kh6h', 'd dh p6 AcQs', 'p3 f', 'p4 cbr 7500000', 'p5 f', 'p6 f', 'p1 cbr 31500000', 'p2 f', 'p4 cc', 'p1 sm JhJc', 'p4 sm 3h3d', 'd db 2s9dTc', 'd db Ad', 'd db 4s']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 135
+players = ['GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO']
+finishing_stacks = [69000000, 21500000, 56000000, 151000000, 191500000, 118000000]
+_time = '6:15:48'
+
+[136]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [21500000, 56000000, 151000000, 191500000, 118000000, 69000000]
+actions = ['d dh p1 8d4s', 'd dh p2 5h5d', 'd dh p3 AsKh', 'd dh p4 Qh3h', 'd dh p5 9c5s', 'd dh p6 Kc9h', 'p3 cbr 6000000', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db ThKd9d', 'p2 cc', 'p3 cbr 5000000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 136
+players = ['SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ']
+finishing_stacks = [20000000, 47000000, 161500000, 191500000, 118000000, 69000000]
+_time = '6:18:54'
+
+[137]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [47000000, 161500000, 191500000, 118000000, 69000000, 20000000]
+actions = ['d dh p1 KsJh', 'd dh p2 7h5s', 'd dh p3 Td8d', 'd dh p4 9h5d', 'd dh p5 7s6c', 'd dh p6 AcJd', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 20000000', 'p1 cbr 47000000', 'p2 f', 'p1 sm KsJh', 'p6 sm AcJd', 'd db Qc9s9d', 'd db 8h', 'd db Ad']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 137
+players = ['ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE']
+finishing_stacks = [27000000, 155500000, 191500000, 118000000, 69000000, 46000000]
+_time = '6:21:48'
+
+[138]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [155500000, 191500000, 118000000, 69000000, 46000000, 27000000]
+actions = ['d dh p1 Tc2h', 'd dh p2 3h3d', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 Kd5h', 'd dh p6 8s6h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 138
+players = ['ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV']
+finishing_stacks = [154000000, 193000000, 118000000, 69000000, 46000000, 27000000]
+_time = '6:24:36'
+
+[139]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [193000000, 118000000, 69000000, 46000000, 27000000, 154000000]
+actions = ['d dh p1 Kc3s', 'd dh p2 7d2h', 'd dh p3 5d4d', 'd dh p4 7h3c', 'd dh p5 QcJc', 'd dh p6 Qs6c', 'p3 f', 'p4 f', 'p5 cbr 13000000', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 139
+players = ['GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT']
+finishing_stacks = [191500000, 112000000, 69000000, 46000000, 34500000, 154000000]
+_time = '6:25:54'
+
+[140]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [112000000, 69000000, 46000000, 34500000, 154000000, 191500000]
+actions = ['d dh p1 Tc8c', 'd dh p2 Ac2h', 'd dh p3 ????', 'd dh p4 9s9c', 'd dh p5 KsJs', 'd dh p6 8h5h', 'p3 f', 'p4 cbr 15000000', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 140
+players = ['TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF']
+finishing_stacks = [110500000, 63000000, 46000000, 42000000, 154000000, 191500000]
+_time = '6:27:36'
+
+[141]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [63000000, 46000000, 42000000, 154000000, 191500000, 110500000]
+actions = ['d dh p1 Ac2c', 'd dh p2 Js7c', 'd dh p3 ????', 'd dh p4 Td9d', 'd dh p5 ????', 'd dh p6 Jh8h', 'p3 f', 'p4 cbr 6000000', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 141
+players = ['GONZALEZ', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO']
+finishing_stacks = [61500000, 40000000, 42000000, 161500000, 191500000, 110500000]
+_time = '6:29:30'
+
+[142]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [40000000, 42000000, 161500000, 191500000, 110500000, 61500000]
+actions = ['d dh p1 8s2s', 'd dh p2 8d6d', 'd dh p3 9h8c', 'd dh p4 KhQd', 'd dh p5 Ac6c', 'd dh p6 Js9s', 'p3 f', 'p4 cbr 6000000', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db 3d6h9c', 'p2 cc', 'p4 cc', 'd db 4s', 'p2 cbr 6000000', 'p4 cc', 'd db Kd', 'p2 cc', 'p4 cbr 20000000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 142
+players = ['SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ']
+finishing_stacks = [38500000, 27000000, 161500000, 208000000, 110500000, 61500000]
+_time = '6:30:36'
+
+[143]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [27000000, 161500000, 208000000, 110500000, 61500000, 38500000]
+actions = ['d dh p1 9s3d', 'd dh p2 5c2s', 'd dh p3 9d5h', 'd dh p4 8d3c', 'd dh p5 7c6d', 'd dh p6 5s5d', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 38500000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 143
+players = ['ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE']
+finishing_stacks = [25500000, 155500000, 208000000, 110500000, 61500000, 46000000]
+_time = '6:36:42'
+
+[144]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [155500000, 208000000, 110500000, 61500000, 46000000, 25500000]
+actions = ['d dh p1 AhQd', 'd dh p2 Td7d', 'd dh p3 Qh5d', 'd dh p4 JhJd', 'd dh p5 Kc7s', 'd dh p6 9c5h', 'p3 f', 'p4 cbr 6000000', 'p5 f', 'p6 f', 'p1 cbr 18000000', 'p2 f', 'p4 cbr 61500000', 'p1 cc', 'p4 sm JhJd', 'p1 sm AhQd', 'd db TsTcAc', 'd db 7h', 'd db 3c']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 144
+players = ['ASTEDT', 'GRIFF', 'TAMAYO', 'GONZALEZ', 'SAGLE', 'ANGELOV']
+finishing_stacks = [223000000, 202000000, 110500000, 0, 46000000, 25500000]
+_time = '6:37:54'
+
+[145]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [202000000, 110500000, 46000000, 25500000, 223000000]
+actions = ['d dh p1 Jd8s', 'd dh p2 9h9d', 'd dh p3 ????', 'd dh p4 As4h', 'd dh p5 Ah7d', 'p3 f', 'p4 f', 'p5 cbr 6000000', 'p1 f', 'p2 cc', 'd db 6c2c5c', 'p2 cc', 'p5 cbr 3500000', 'p2 cc', 'd db 5d', 'p2 cc', 'p5 cc', 'd db Ks', 'p2 cbr 9000000', 'p5 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 145
+players = ['GRIFF', 'TAMAYO', 'SAGLE', 'ANGELOV', 'ASTEDT']
+finishing_stacks = [200500000, 121500000, 46000000, 25500000, 213500000]
+_time = '6:43:04'
+
+[146]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [121500000, 46000000, 25500000, 213500000, 200500000]
+actions = ['d dh p1 Ah9s', 'd dh p2 9c2d', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 8d3s', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 43000000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 146
+players = ['TAMAYO', 'SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF']
+finishing_stacks = [127500000, 40000000, 25500000, 213500000, 200500000]
+_time = '6:47:46'
+
+[147]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [40000000, 25500000, 213500000, 200500000, 127500000]
+actions = ['d dh p1 Qs5d', 'd dh p2 6c3h', 'd dh p3 AsQh', 'd dh p4 Kd6d', 'd dh p5 JhTd', 'p3 cbr 7000000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 147
+players = ['SAGLE', 'ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO']
+finishing_stacks = [38500000, 19500000, 221000000, 200500000, 127500000]
+_time = '6:48:18'
+
+[148]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [19500000, 221000000, 200500000, 127500000, 38500000]
+actions = ['d dh p1 9c6h', 'd dh p2 8s4c', 'd dh p3 Jh3c', 'd dh p4 Ah3s', 'd dh p5 8c5c', 'p3 f', 'p4 f', 'p5 f', 'p1 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 148
+players = ['ANGELOV', 'ASTEDT', 'GRIFF', 'TAMAYO', 'SAGLE']
+finishing_stacks = [18000000, 222500000, 200500000, 127500000, 38500000]
+_time = '6:49:30'
+
+[149]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [222500000, 200500000, 127500000, 38500000, 18000000]
+actions = ['d dh p1 Ks6d', 'd dh p2 7h5h', 'd dh p3 Jc7c', 'd dh p4 Kc3h', 'd dh p5 Qd8s', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cbr 10500000', 'p1 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 149
+players = ['ASTEDT', 'GRIFF', 'TAMAYO', 'SAGLE', 'ANGELOV']
+finishing_stacks = [219500000, 203500000, 127500000, 38500000, 18000000]
+_time = '6:50:36'
+
+[150]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [203500000, 127500000, 38500000, 18000000, 219500000]
+actions = ['d dh p1 Qc5d', 'd dh p2 Kc6h', 'd dh p3 Kh7c', 'd dh p4 6s6d', 'd dh p5 Td9s', 'p3 f', 'p4 cbr 18000000', 'p5 f', 'p1 f', 'p2 cc', 'p4 sm 6s6d', 'p2 sm Kc6h', 'd db 5h4cKs', 'd db Kd', 'd db Ts']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 150
+players = ['GRIFF', 'TAMAYO', 'SAGLE', 'ANGELOV', 'ASTEDT']
+finishing_stacks = [202000000, 147000000, 38500000, 0, 219500000]
+_time = '6:52:54'
+
+[151]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [147000000, 38500000, 219500000, 202000000]
+actions = ['d dh p1 Qs3h', 'd dh p2 Jh9h', 'd dh p3 Js2h', 'd dh p4 Tc8s', 'p3 f', 'p4 f', 'p1 cbr 35500000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 151
+players = ['TAMAYO', 'SAGLE', 'ASTEDT', 'GRIFF']
+finishing_stacks = [153000000, 32500000, 219500000, 202000000]
+_time = '6:58:00'
+
+[152]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [32500000, 219500000, 202000000, 153000000]
+actions = ['d dh p1 9c3c', 'd dh p2 QcTc', 'd dh p3 Ks8c', 'd dh p4 Ad6c', 'p3 f', 'p4 cbr 6000000', 'p1 f', 'p2 cc', 'd db 6d2s7h', 'p2 cc', 'p4 cbr 3500000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 152
+players = ['SAGLE', 'ASTEDT', 'GRIFF', 'TAMAYO']
+finishing_stacks = [31000000, 210500000, 202000000, 163500000]
+_time = '6:59:12'
+
+[153]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [210500000, 202000000, 163500000, 31000000]
+actions = ['d dh p1 Qh9h', 'd dh p2 6d3s', 'd dh p3 ????', 'd dh p4 4d3d', 'p3 f', 'p4 f', 'p1 cbr 10000000', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 153
+players = ['ASTEDT', 'GRIFF', 'TAMAYO', 'SAGLE']
+finishing_stacks = [216500000, 196000000, 163500000, 31000000]
+_time = '7:01:18'
+
+[154]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [196000000, 163500000, 31000000, 216500000]
+actions = ['d dh p1 9c3s', 'd dh p2 9d5h', 'd dh p3 7c3c', 'd dh p4 8c2s', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 154
+players = ['GRIFF', 'TAMAYO', 'SAGLE', 'ASTEDT']
+finishing_stacks = [194500000, 165000000, 31000000, 216500000]
+_time = '7:02:42'
+
+[155]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [165000000, 31000000, 216500000, 194500000]
+actions = ['d dh p1 Jc2h', 'd dh p2 QhQd', 'd dh p3 Js6c', 'd dh p4 6h5d', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 155
+players = ['TAMAYO', 'SAGLE', 'ASTEDT', 'GRIFF']
+finishing_stacks = [163500000, 32500000, 216500000, 194500000]
+_time = '7:03:24'
+
+[156]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [32500000, 216500000, 194500000, 163500000]
+actions = ['d dh p1 6s4d', 'd dh p2 5c3h', 'd dh p3 7h6c', 'd dh p4 9d3d', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 156
+players = ['SAGLE', 'ASTEDT', 'GRIFF', 'TAMAYO']
+finishing_stacks = [31000000, 218000000, 194500000, 163500000]
+_time = '7:04:24'
+
+[157]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [218000000, 194500000, 163500000, 31000000]
+actions = ['d dh p1 6c4d', 'd dh p2 Qs3d', 'd dh p3 As9s', 'd dh p4 Td8s', 'p3 cbr 6000000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 157
+players = ['ASTEDT', 'GRIFF', 'TAMAYO', 'SAGLE']
+finishing_stacks = [216500000, 188500000, 171000000, 31000000]
+_time = '7:05:06'
+
+[158]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [188500000, 171000000, 31000000, 216500000]
+actions = ['d dh p1 ????', 'd dh p2 ThTd', 'd dh p3 ????', 'd dh p4 Ac9h', 'p3 f', 'p4 cbr 6000000', 'p1 f', 'p2 cc', 'd db 3sJcJh', 'p2 cc', 'p4 cbr 4000000', 'p2 cc', 'd db 6c', 'p2 cc', 'p4 cc', 'd db Jd', 'p2 cbr 16000000', 'p4 cc', 'p2 sm ThTd', 'p4 sm']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 158
+players = ['GRIFF', 'TAMAYO', 'SAGLE', 'ASTEDT']
+finishing_stacks = [187000000, 198500000, 31000000, 190500000]
+_time = '7:06:12'
+
+[159]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [198500000, 31000000, 190500000, 187000000]
+actions = ['d dh p1 Ts2c', 'd dh p2 JsJd', 'd dh p3 Ac3c', 'd dh p4 5d4d', 'p3 cbr 6000000', 'p4 f', 'p1 f', 'p2 cbr 28000000', 'p3 cc', 'p2 sm JsJd', 'p3 sm Ac3c', 'd db 3d4h8d', 'd db 5s', 'd db 2s']
+event = 'WSOP 2024 Main Event ｜ Final Table ｜ Day 1'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 159
+players = ['TAMAYO', 'SAGLE', 'ASTEDT', 'GRIFF']
+finishing_stacks = [197000000, 0, 223000000, 187000000]
+_time = '7:10:12'

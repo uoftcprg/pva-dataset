@@ -1,0 +1,360 @@
+[0:00:00] -
+[0:01:08]  || POT: $30,729 ; POT: $30,729
+[0:01:24] -
+[0:02:24] TABLE: HEADER: BLINDS 30,000/60,000 | BB ANTE 60,000 ; DERKOWSKI 3,685,000 D ; DEAK 3,110,000 SB ; YANOVSKI 8,700,000 BB ; MORRISON 2,435,000 ; BRANDES 6,560,000 ; WINTER 4,275,000 || 
+[0:02:32] Morrison | Qs Jd 8s 3d || POT: 150,000
+[0:02:34] MORRISON | Qs Jd 8s 3d || POT: 150,000
+[0:02:36] MORRISON | Qs Jd 8s 3d | | 2.4M || POT: 150,000
+[0:02:44] BRANDES | As Js 4c 2h || POT: 150,000
+[0:02:46] WINTER | ?? ?? ; BRANDES | As Js 4c 2h | FOLD | 6.6M || POT: 150,000
+[0:02:48] WINTER | Qh Th 9s 8h || POT: 150,000
+[0:02:50] WINTER | Qh Th 9s 8h | | 4.3M || POT: 150,000
+[0:03:02] DERKOWSKI | Qc Tc 7d 5s ; WINTER | Qh Th 9s 8h | CALL 60,000 | 4.2M || POT: 210,000
+[0:03:04] DERKOWSKI | Qc Tc 7d 5s | | 3.7M ; WINTER | Qh Th 9s 8h | CALL 60,000 | 4.2M || POT: 210,000
+[0:03:06] DEAK | Kh 6d 4h 3s ; WINTER | Qh Th 9s 8h | CALL 60,000 | 4.2M || POT: 210,000
+[0:03:08] DEAK | Kh 6d 4h 3s | | 3.1M ; WINTER | Qh Th 9s 8h | CALL 60,000 | 4.2M || POT: 210,000
+[0:03:18] YANOVSKI | Kd Kc 9d 4s ; DEAK | Kh 6d 4h 3s | CALL 30,000 | 3.1M ; WINTER | Qh Th 9s 8h | CALL 60,000 | 4.2M || POT: 240,000
+[0:03:20] YANOVSKI | Kd Kc 9d 4s | | 8.6M ; DEAK | Kh 6d 4h 3s | CALL 30,000 | 3.1M ; WINTER | Qh Th 9s 8h | CALL 60,000 | 4.2M || POT: 240,000
+[0:03:22] YANOVSKI | Kd Kc 9d 4s |  | 8.6M ; DEAK | Kh 6d 4h 3s | CALL 30,000 | 3.1M ; WINTER | Qh Th 9s 8h | CALL 60,000 | 4.2M || POT: 240,000
+[0:03:26] DEAK | Kh 6d 4h 3s | | 3.1M ; YANOVSKI | Kd Kc 9d 4s | CHECK | 8.6M ; WINTER | Qh Th 9s 8h | CALL 60,000 | 4.2M || POT: 240,000
+[0:03:28] DEAK | Kh 6d 4h 3s || 3.1M ; YANOVSKI | Kd Kc 9d 4s || 8.6M ; WINTER | Qh Th 9s 8h || 4.2M || POT: 240,000
+[0:03:30] -
+[0:03:36] DEAK | Kh 6d 4h 3s | | 3.1M ; YANOVSKI | Kd Kc 9d 4s | | 8.6M ; WINTER | Qh Th 9s 8h | | 4.2M || BOARD: 2c 2d 2s ; POT: 240,000
+[0:03:38] DEAK | Kh 6d 4h 3s || 3.1M ; YANOVSKI | Kd Kc 9d 4s || 8.6M ; WINTER | Qh Th 9s 8h || 4.2M || BOARD: 2c 2d 2s ; POT: 240,000
+[0:03:40] DEAK | Kh 6d 4h 3s | CHECK | 3.1M ; YANOVSKI | Kd Kc 9d 4s | | 8.6M ; WINTER | Qh Th 9s 8h | | 4.2M || BOARD: 2c 2d 2s ; POT: 240,000
+[0:03:42] DEAK | Kh 6d 4h 3s | CHECK | 3.1M ; YANOVSKI | Kd Kc 9d 4s | CHECK | 8.6M ; WINTER | Qh Th 9s 8h | | 4.2M || BOARD: 2c 2d 2s ; POT: 240,000
+[0:03:56] DEAK | Kh 6d 4h 3s | CHECK | 3.1M ; YANOVSKI | Kd Kc 9d 4s | CHECK | 8.6M ; WINTER | Qh Th 9s 8h | BET 150K | 4.1M || BOARD: 2c 2d 2s ; POT: 390,000
+[0:04:00] DEAK | Kh 6d 4h 3s | FOLD | 3.1M ; YANOVSKI | Kd Kc 9d 4s | CHECK | 8.6M ; WINTER | Qh Th 9s 8h | BET 150K | 4.1M || BOARD: 2c 2d 2s ; POT: 390,000
+[0:04:02] YANOVSKI | Kd Kc 9d 4s | CHECK | 8.6M ; WINTER | Qh Th 9s 8h | BET 150K | 4.1M || BOARD: 2c 2d 2s ; POT: 390,000
+[0:04:14] -
+[0:04:18] YANOVSKI | Kd Kc 9d 4s || 8.4M ; WINTER | Qh Th 9s 8h || 4.1M || BOARD: 2c 2d 2s Ah ; POT: 540,000
+[0:04:24] YANOVSKI | Kd Kc 9d 4s | CHECK | 8.4M ; WINTER | Qh Th 9s 8h | | 4.1M || BOARD: 2c 2d 2s Ah ; POT: 540,000
+[0:04:46] YANOVSKI | Kd Kc 9d 4s | CHECK | 8.4M ; WINTER | Qh Th 9s 8h | BET POT 540K | 3.5M || BOARD: 2c 2d 2s Ah ; POT: 1,080,000
+[0:05:00] YANOVSKI | Kd Kc 9d 4s | CALL 540K | 7.9M ; WINTER | Qh Th 9s 8h | BET POT 540K | 3.5M || BOARD: 2c 2d 2s Ah ; POT: 1,620,000
+[0:05:02] -
+[0:05:04] YANOVSKI | Kd Kc 9d 4s || 7.9M ; WINTER | Qh Th 9s 8h || 3.5M || BOARD: 2c 2d 2s Ah 5h ; POT: 1,620,000
+[0:05:10] YANOVSKI | Kd Kc 9d 4s | CHECK | 7.9M ; WINTER | Qh Th 9s 8h | | 3.5M || BOARD: 2c 2d 2s Ah 5h ; POT: 1,620,000
+[0:05:56] YANOVSKI | Kd Kc 9d 4s | CHECK | 7.9M ; WINTER | Qh Th 9s 8h || 3.5M || BOARD: 2c 2d 2s Ah 5h ; POT: 1,620,000
+[0:05:58] YANOVSKI | Kd Kc 9d 4s | CHECK | 7.9M ; WINTER | Qh Th 9s 8h | BET 1.3M | 2.2M || BOARD: 2c 2d 2s Ah 5h ; POT: 2,920,000
+[0:06:20] YANOVSKI | Kd Kc 9d 4s | CALL 1.3M | 6.6M ; WINTER | Qh Th 9s 8h | BET 1.3M | 2.2M || BOARD: 2c 2d 2s Ah 5h ; POT: 4,220,000
+[0:06:22] YANOVSKI | Kd Kc 9d 4s | ✓ | 10.8M ; WINTER | Qh Th 9s 8h | | 2.2M || BOARD: 2c 2d 2s Ah 5h ; POT: 4,220,000
+[0:06:24] YANOVSKI | Kd Kc 9d 4s | +2.11M | 10.8M ; WINTER | Qh Th 9s 8h | | 2.2M || BOARD: 2c 2d 2s Ah 5h ; POT: 4,220,000
+[0:06:34] YANOVSKI | Kd Kc 9d 4s | | 10.8M ; WINTER | Qh Th 9s 8h | | 2.2M || BOARD: 2c 2d 2s Ah 5h ; POT: 4,220,000
+[0:06:36] -
+[0:07:10] WINTER | Ac 9c 7h 2s | - | - || POT: 200,000
+[0:07:12] TABLE: HEADER: BLINDS 40,000 / 80,000 | BB ANTE 80,000 ; DERKOWSKI 3,130,000 ; DEAK 3,460,000 ; YANOVSKI 12,590,000 D ; MORRISON 1,415,000 SB ; BRANDES 5,125,000 BB ; WINTER 3,045,000 ||  WSOP EVENT #39 - $3,000 POT-LIMIT OMAHA
+[0:07:12] WINTER | Ac 9c 7h 2s | | 3M || POT: 200,000
+[0:07:24] DERKOWSKI | Tc 7c 5c 4c || POT: 200,000
+[0:07:26] DERKOWSKI | Tc 7c 5c 4c |  | 3.1M || POT: 200,000
+[0:07:28] DEAK | Qc Td 4d 2c || POT: 200,000
+[0:07:30] YANOVSKI | Ad Ks Kd 2h | DEAK / FOLD || POT: 200,000
+[0:07:32] YANOVSKI | Ad Ks Kd 2h | | 12.6M || POT: 200,000
+[0:07:38] MORRISON | ?? ?? ?? ?? | RA ; YANOVSKI | Ad Kc Kd 2h | RA || POT: 36
+[0:07:40] MORRISON | 9h 6d 3h 2d ; YANOVSKI | Ad Ks Kd 2h | RAISE TO 160K | 12.4M || POT: 360,000
+[0:07:42] BRANDES | Jd Th 9s 6s ; MORRISON | ?? ?? | FOLD ; YANOVSKI | Ad Ks Kd 2h | RAISE TO 160K | 12.4M || POT: 360,000
+[0:07:44] BRANDES | Jd Td 9s 6s | | 5M ; YANOVSKI | Ad Ks Kd 2h | RAISE TO 160K | 12.4M || POT: 360,000
+[0:07:46] BRANDES | Jd Th 9s 6s | | 5M ; YANOVSKI | Ad Ks Kd 2h | RAISE TO 160K | 12.4M || POT: 360,000
+[0:07:48] BRANDES | Jd Th 9s 6s | CALL 80,000 ; YANOVSKI | Ad Ks Kd 2h | RAISE TO 160K | 12.4M || POT: 440,000
+[0:07:50] BRANDES | Jd Th 9s 6s | | 4.9M ; YANOVSKI | Ad Ks Kd 2h | | 12.4M || POT: 440,000
+[0:07:54] -
+[0:08:00] BRANDES | Jd Th 9s 6s || 4.9M ; YANOVSKI | Ad Ks Kd 2h || 12.4M || BOARD: 9d As 4s ; POT: 440,000
+[0:08:02] BRANDES | Jd Th 9s 6s | CHECK | 4.9M ; YANOVSKI | Ad Ks Kd 2h | | 12.4M || BOARD: 9d As 4s ; POT: 440,000
+[0:08:18] BRANDES | Jd Th 9s 6s | CHECK | 4.9M ; YANOVSKI | Ad Ks Kd 2h | BET 220K | 12.2M || BOARD: 9d As 4s ; POT: 660,000
+[0:08:28] BRANDES | Jd Th 9s 6s | CHECK | 4.9M ; YANOVSKI | Ad Ks Kd 2h | BET 220K | 12.2M || BOARD: 9d Ah 4s ; POT: 660,000
+[0:08:30] BRANDES | Jd Th 9s 6s | CALL 220K | 4.7M ; YANOVSKI | Ad Ks Kd 2h | BET 220K | 12.2M || BOARD: 9d As 4s ; POT: 880,000
+[0:08:32] -
+[0:08:36] BRANDES | Jd Th 9s 6s || 4.7M ; YANOVSKI | Ad Ks Kd 2h || 12.2M || BOARD: 9d As 4s Kh ; POT: 880,000
+[0:08:38] BRANDES | Jd Th 9s 6s | CHECK | 4.7M ; YANOVSKI | Ad Ks Kd 2h | | 12.2M || BOARD: 9d As 4s Kh ; POT: 880,000
+[0:08:52] BRANDES | Jd Th 9s 6s | CHECK | 4.7M ; YANOVSKI | Ad Ks Kd 2h | BET 500K | 11.7M || BOARD: 9d As 4s Kh ; POT: 1,380,000
+[0:08:58] BRANDES | Js Th 9s 6s | CHECK | 4.7M ; YANOVSKI | Ad Ks Kd 2h | BET 500K | 11.7M || BOARD: 9d As 4s Kh ; POT: 1,380,000
+[0:09:00] Brandes | Jd Th 9s 6s | CHECK | 4.7M ; Yanovski | Ad Ks Kd 2h | BET 500K | 11.7M || BOARD: 9d As 4s Kh ; POT: 1,380,000
+[0:09:02] BRANDES | Jd Th 9s 6s | CHECK | 4.7M ; YANOVSKI | Ad Ks Kd 2h | BET 500K | 11.7M || BOARD: 9d As 4s Kh ; POT: 1,380,000
+[0:09:14] BRANDES | Jd Th 9s 6s | CALL 500K | 4.2M ; YANOVSKI | Ad Ks Kd 2h | BET 500K | 11.7M || BOARD: 9d As 4s Kh ; POT: 1,880,000
+[0:09:16] -
+[0:09:22] BRANDES | Jd Th 9s 6s || 4.2M ; YANOVSKI | Ad Ks Kd 2h || 11.7M || BOARD: 9d As 4s Kh Qd ; POT: 1,880,000
+[0:09:26] BRANDES | Jd Th 9s 6s | CHECK | 4.2M ; YANOVSKI | Ad Ks Kd 2h | | 11.7M || BOARD: 9d As 4s Kh Qd ; POT: 1,880,000
+[0:10:06] BRANDES | Jd Th 9s 6s | CHECK | 4.2M ; YANOVSKI | Ad Ks Kd 2h | | 11.7M || BOARD: 9d As 4s Kh Qd ; POT: 1,88?
+[0:10:08] BRANDES | Jd Th 9s 6s | | 4.2M ; YANOVSKI | Ad Ks Kd 2h | BET 1.5M | 10.2M || BOARD: 9d As 4s Kh Qd ; POT: 3,380,000
+[0:10:10] BRANDES | Jd Th 9s 6s || 4.2M ; YANOVSKI | Ad Ks Kd 2h | BET 1.5M | 10.2M || BOARD: 9d As 4s Kh Qd ; POT: 3,380,000
+[0:10:36] BRANDES | Jd Th 9s 6s | RAISE ALL-IN 4.17M ; YANOVSKI | Ad Ks Kd 2h | BET 1.5M | 10.2M || BOARD: 9d As 4s Kh Qd ; POT: 7,545,000
+[0:11:28] BRANDES | Jd Th 9s 6s | | 7.5M ; YANOVSKI | Ad Ks Kd 2h | | 10.2M || BOARD: 9d As 4s Kh Qd ; POT: 7,545,000
+[0:11:30] -
+[0:12:14] DERKOWSKI | Kh Kc Qd 4c | CHECK | 2.6M ; BRANDES | As Qh Td 9h | | 14.3M || BOARD: 4s Qc 6h Ts ; POT: 680,000
+[0:12:18] TABLE: HEADER: BLINDS 60K / 120K | BB ANTE 120K ; DERKOWSKI 2,980,000 BB ; DEAK 2,470,000 ; YANOVSKI 5,395,000 ; MORRISON 2,370,000 ; BRANDES 14,515,000 D ; WINTER 1,035,000 SB ||  WSOP EVENT #39 - $3,000 POT-LIMIT OMAHA
+[0:12:22] DERKOWSKI | Kh Kc Qd 4c | CHECK | 2.6M ; BRANDES | As Qh Td 9h | BET 450K | 13.8M || BOARD: 4s Qc 6h Ts ; POT: 1,130,000
+[0:13:22] DERKOWSKI | Kh Kc Qd 4c | RAISE POT TO 2.03M | 580K ; BRANDES | As Qh Td 9h | BET 450K | 13.8M || BOARD: 4s Qc 6h Ts ; POT: 3,160,000
+[0:13:24] DERKOWSKI | Kh Kc Qd 4c | RAISE POT TO 2.03M | 580K ; BRANDES | As Qh Td 9h | 3-BET TO 2.61M | 11.7M || BOARD: 4s Qc 6h Ts ; POT: 5,320,000
+[0:13:26] DERKOWSKI | Kh Kc Qd 4c | CALL ALL-IN 580K ; BRANDES | As Qh Td 9h | 3-BET TO 2.61M | 11.7M || BOARD: 4s Qc 6h Ts ; POT: 5,900,000
+[0:13:28] DERKOWSKI | Kh Kc Qd 4c | ALL-IN ; BRANDES | As Qh Td 9h | | 11.7M || BOARD: 4s Qc 6h Ts ; POT: 5,900,000
+[0:13:50] DERKOWSKI | Kh Kc Qd 4c | ALL-IN | - ; BRANDES | As Qh Td 9h | | 11.7M || BOARD: 4s Qc 6h Ts ; POT: 5,900,000
+[0:13:52] -
+[0:14:28] Since these are place/ranking rows with truncated names and no card, action, or stack fields, I can't produce the requested NAME | CARDS | ACTION | STACK lines from this frame. The rows with visible text are: || POT: $30,729 ; POT: $30,729
+[0:14:30]  || POT: $30,729 ; POT: $30,729
+[0:14:44]  || POT: $30,729
+[0:14:46] -
+[0:15:02] YANOVSKI | Qh 8c 7h 6s || POT: 400,000
+[0:15:04] YANOVSKI | Qh 8c 7h 6s | | 6.7M || POT: 400,000
+[0:15:06] TABLE: HEADER: BLINDS 100K/150K | BB ANTE 150K ; DEAK 825,000 BB ; YANOVSKI 6,700,000 ; MORRISON 4,050,000 ; BRANDES 15,825,000 D ; WINTER 1,375,000 SB ||  WSOP EVENT #39 - $3,000 POT-LIMIT OMAHA
+[0:15:10] MORRISON | Qs Th 5c 4c ; YANOVSKI | Qh 8c 7h 6s | FOLD | 6.7M || POT: 400,000
+[0:15:12] MORRISON | Qs Th 5c 4c | | 4.1M || POT: 400,000
+[0:15:14] BRANDES | Kc 5h 4h 3d ; MORRISON | Qs Th 5c 4c | FOLD | 4.1M || POT: 400,000
+[0:15:16] BRANDES | Kc 5h 4h 3d | | 15.8M || POT: 400,000
+[0:15:18] WINTER | Jh Jd 4d 3h | ? | ? || POT: 400,000
+[0:15:20] WINTER | Jh Jd 4d 3h | | 1.3M || POT: 400,000
+[0:15:26] Winter | Jh Jd 4d 3h | | 1.3M || POT: 400,000
+[0:15:30] WINTER | Jh Jd 4d 3h | | 1.3M || POT: 400,000
+[0:15:32] WINTER | Jh Jd 4d 3h | ?? | 1.3M || POT: 400,000
+[0:15:34] DEAK | Kh 7s 7c 3c ; WINTER | Jh Jd 4d 3h | RAISE TO 450K | 925K || POT: 750,000
+[0:15:36] DEAK | Kh 7s 7c 3c |  | 525K ; WINTER | Jh Jd 4d 3h | RAISE TO 450K | 925K || POT: 750,000
+[0:15:46] DEAK | Kh 7s 7c 3c | | 525K ; WINTER | Jh Jd 4d 3h | RAISE TO 450K | 925K || POT: 750,000
+[0:15:56] DEAK | Kh 7s 7c 3c |  | 525K ; WINTER | Jh Jd 4d 3h | RAISE TO 450K | 925K || POT: 750,000
+[0:16:00] DEAK | Kh 7s 7c 3c | | 525K ; WINTER | Jh Jd 4d 3h | RAISE TO 450K | 925K || POT: 750,000
+[0:16:10] DEAK | Kh 7s 7c 3c | RAISE ALL-IN 675K ; WINTER | Jh Jd 4d 3h | RAISE TO 450K | 925K || POT: 1,275,000
+[0:16:12] DEAK | Kh 7s 7c 3c | RAISE ALL-IN 675K ; WINTER | Jh Jd 4d 3h | CALL 225K | 700K || POT: 1,500,000
+[0:16:14] DEAK | Kh 7s 7c 3c | ALL-IN | - ; WINTER | Jh Jd 4d 3h | - | 700K || POT: 1,500,000
+[0:16:18] DEAK | Kh 7s 7c 3c | ALL-IN ; WINTER | Jh Jd 4d 3h | | 700K || POT: 1,500,000
+[0:16:22] DEAK | Kh 7s 7c 3c | ALL-IN | - ; WINTER | Jh Jd 4d 3h | - | 700K || POT: 1,500,000
+[0:16:26] DEAK | Kh 7s 7c 3c | ALL-IN ; WINTER | Jh Jd 4d 3h | | 700K || POT: 1,500,000
+[0:16:38] -
+[0:16:42] DEAK | Kh 7s 7c 3c | ALL-IN ; WINTER | Jh Jd 4d 3h | 700K || BOARD: 5s 8d 6c ; POT: 1,500,000
+[0:16:44] DEAK | Kh 7s 7c 3c | ALL-IN ; WINTER | Jh Jd 4d 3h | | 700K || BOARD: 5s 8d 6c ; POT: 1,500,000
+[0:16:52] DEAK | Kh 7s 7c 3c | ALL-IN | - ; WINTER | Jh Jd 4d 3h | | 700K || BOARD: 5s 8d 6c ; POT: 1,500,000
+[0:16:54] -
+[0:16:58] DEAK | Kh 7s 7c 3c | ALL-IN ; WINTER | Jh Jd 4d 3h | | 700K || BOARD: 5s 8d 6c Ah ; POT: 1,500,000
+[0:17:04] DEAK | Kh 7s 7c 3c | ALL-IN | - ; WINTER | Jh Jd 4d 3h | - | 700K || BOARD: 5s 8d 6c Ah ; POT: 1,500,000
+[0:17:06] DEAK | Kh 7s 7c 3c | ALL-IN ; WINTER | Jh Jd 4d 3h | 700K || BOARD: 5s 8d 6c Ah ; POT: 1,500,000
+[0:17:08] -
+[0:17:54] TABLE: HEADER: BLINDS 100K/150K | BB ANTE 150K ; YANOVSKI 9,650,000 D ; MORRISON 2,950,000 ; BRANDES 12,825,000 SB ; WINTER 3,350,000 BB || 
+[0:18:02] NAME | CARDS | ACTION | STACK ; ---|---|---|--- || 
+[0:18:04] YANOVSKI | 9c 8h 7c 6s || POT: 400,000
+[0:18:06] YANOVSKI | 9c 8h 7c 6s | | 9.7M || POT: 400,000
+[0:18:16] MORRISON | Tc 9s 7h 7d ; YANOVSKI | 9c 8h 7c 6s | RAISE TO 300K | 9.4M || POT: 700,000
+[0:18:18] MORRISON | Tc 9s 7h 7d | | 3M ; YANOVSKI | 9c 8h 7c 6s | RAISE TO 300K | 9.4M || POT: 700,000
+[0:18:32] BRANDES | Jd Jc 4h 2c ; MORRISON | Tc 9s 7h 7d | CALL 300K | 2.7M ; YANOVSKI | 9c 8h 7c 6s | RAISE TO 300K | 9.4M || POT: 1,000,000
+[0:18:34] WINTER | Ah Qd 9h 8d ; BRANDES | Jd Jc 4h 2c | FOLD | 12.7M ; MORRISON | Tc 9s 7h 7d | CALL 300K | 2.7M ; YANOVSKI | 9c 8h 7c 6s | RAISE TO 300K | 9.4M || POT: 1,000,000
+[0:18:36] WINTER | Ah Qd 9h 8d | | 3.1M ; MORRISON | Tc 9s 7h 7d | CALL 300K | 2.7M ; YANOVSKI | 9c 8h 7c 6s | RAISE TO 300K | 9.4M || POT: 1,000,000
+[0:19:06] WINTER | Ah Qd 9h 8d | 3-BET TO 1.3M | 1.9M ; MORRISON | Tc 9s 7h 7d | CALL 300K | 2.7M ; YANOVSKI | 9c 8h 7c 6s | RAISE TO 300K | 9.4M || POT: 2,150,000
+[0:19:38] WINTER | Ah Qd 9h 8d | 3-BET TO 1.3M | 1.9M ; MORRISON | Tc 9s 7h 7d | CALL 300K | 2.7M || POT: 2,150,000
+[0:19:40] WINTER | Ah Qd 9h 8d | 3-BET TO 1.3M | 1.9M ; MORRISON | Tc 9s 7h 7d | RAISE ALL-IN 2.95M || POT: 4,800,000
+[0:20:16] WINTER | Ah Qd 9h 8d | CALL 1.65M | 250K ; MORRISON | Tc 9s 7h 7d | RAISE ALL-IN 2.95M || POT: 6,450,000
+[0:20:18] WINTER | Ah Qd 9h 8d | | 250K ; MORRISON | Tc 9s 7h 7d | ALL-IN || POT: 6,450,000
+[0:20:20] WINTER | Ah Qd 9h 8d | - | 250K ; MORRISON | Tc 9s 7h 7d | ALL-IN | - || POT: 6,450,000
+[0:20:22] WINTER | Ah Qd 9h 8d | | 250K ; MORRISON | Tc 9s 7h 7d | ALL-IN | - || POT: 6,450,000
+[0:20:24] WINTER | Ah Qd 9h 8d | | 250K ; MORRISON | Tc 9s 7h 7d | ALL-IN || POT: 6,450,000
+[0:20:28] WINTER | Ah Qd 9h 8d | - | 250K ; MORRISON | Tc 9s 7h 7d | ALL-IN | - || POT: 6,450,000
+[0:20:36] -
+[0:20:46] WINTER | Ah Qd 9h 8d | - | 250K ; MORRISON | Tc 9s 7h 7d | ALL-IN | - || BOARD: 7s 4d 8c ; POT: 6,450,000
+[0:20:58] -
+[0:21:02] WINTER | Ah Qd 9h 8d || 250K ; MORRISON | Tc 9s 7h 7d || ALL-IN || BOARD: 7s 4d 8c 2s ; POT: 6,450,000
+[0:21:04] WINTER | Ah Qd 9h 8d || 250K ; MORRISON | Tc 9s 7h 7d | ALL-IN || BOARD: 7s 4d 8c 2s ; POT: 6,450,000
+[0:21:06] Winter | Ah Qd 9h 8d || 250K ; Morrison | Tc 9s 7h 7d | ALL-IN || BOARD: 7s 4d 8c 2s ; POT: 6,450,000
+[0:21:08] WINTER | Ah 0d 9h 8d | | 250K ; MORRISON | Tc 9s 7h 7d | ✓ | 6.5M +3.5M || BOARD: 7s 4d 8c 2s As ; POT: 6,450,000
+[0:21:10] WINTER | Ah 0d 9h 8d | | 250K ; MORRISON | Tc 9s 7h 7d | ✓ | 6.5M || BOARD: 7s 4d 8c 2s As ; POT: 6,450,000
+[0:21:12] WINTER | Ah 9h 8d ?? | | 250K ; MORRISON | Tc 9s 7h 7d | | 6.5M || BOARD: 7s 4d 8c ; POT: 6,450
+[0:21:14] -
+[0:21:58] MORRISON | Ad Kh Ts 4d | | 6.6M || POT: 400,000
+[0:22:00] TABLE: HEADER: BLINDS 100K/150K | BB ANTE 150K ; YANOVSKI 9,350,000 BB ; MORRISON 6,600,000 ; BRANDES 12,725,000 D ; WINTER 100,000 SB ||  WSOP EVENT #39 - $3,000 POT-LIMIT OMAHA
+[0:22:02] Morrison | Ad 4d... ; Morrison | Ad Kh Ts 4d | | 6.6M || POT: 400,000
+[0:22:04] Morrison | Ad Kh Ts 4d | | 6.6M || POT: 400,000
+[0:22:06] MORRISON | Ad Kh Ts 4d | | 6.6M || POT: 400,000
+[0:22:10] BRANDES | 7s ?? ; MORRISON | Ad Kh Ts 4d | FOLD | 6.6M || POT: 400,000
+[0:22:12] BRANDES | 7s 7h 5d 4c || POT: 400,000
+[0:22:14] BRANDES | 7s 7h 5d 4c | | 12.7M || POT: 400,000
+[0:22:18] YANOVSKI | Qs ?? ; BRANDES | 7s 7h 5d 4c | CALL 150K || POT: 550,000
+[0:22:20] YANOVSKI | Qs Js Td 9d ; BRANDES | 7s 7h 5d 4c | CALL 150K | 12.6M || POT: 550,000
+[0:22:22] YANOVSKI | Qs Js Td 9d | | 9.1M ; BRANDES | 7s 7h 5d 4c | CALL 150K | 12.6M || POT: 550,000
+[0:22:26] WINTER | Ks 9c 6h 5s ; YANOVSKI | Qs Js Td 9d | CHECK | 9.1M ; BRANDES | 7s 7h 5d 4c | CALL 150K | 12.6M || POT: 450K / 100K
+[0:22:28] WINTER | Ks 9c 6h 5s | ALL-IN | - ; YANOVSKI | Qs Js Td 9d | | 9.1M ; BRANDES | 7s 7h 5d 4c | | 12.6M || POT: 450K / 100K
+[0:22:30] WINTER | Ks 9c 6h 5s | ALL-IN ; YANOVSKI | Qs Js Td 9d | | 9.1M ; BRANDES | 7s 7h 5d 4c | | 12.6M || POT: 450K / 100K
+[0:22:32] WINTER | Ks 9c 6h 5s | ALL-IN | - ; YANOVSKI | Qs Js Td 9d | - | 9.1M ; BRANDES | 7s 7h 5d 4c | - | 12.6M || POT: 450K / 100K
+[0:22:34] -
+[0:22:38] WINTER | Ks 9c 6h 5s | ALL-IN ; YANOVSKI | Qs Js Td 9d | | 9.1M ; BRANDES | 7s 7h 5d 4c | | 12.6M || POT: 450K / 100K
+[0:22:40] WINTER | Ks 9c 6h 5s | ALL-IN ; YANOVSKI | Qs Js Td 9d | CHE | 9.1M ; BRANDES | 7s 7h 5d 4c | | 12.6M || BOARD: 4h 6s 6c ; POT: 450K / 100K
+[0:22:42] WINTER | Ks 9c 6h 5s | ALL-IN | - ; YANOVSKI | Qs Js Td 9d | CHECK | 9.1M ; BRANDES | 7s 7h 5d 4c | | 12.6M || BOARD: 4h 6s 6c ; POT: 450K / 100K
+[0:22:44] -
+[0:22:46] WINTER | Ks 9c 6h 5s | ALL-IN ; YANOVSKI | Qs Js Td 9d | | 9.1M ; BRANDES | 7s 7h 5d 4c | | 12.6M || BOARD: 4h 6s 6c 9h ; POT: 450K / 100K
+[0:22:50] WINTER | Ks 9c 6h 5s | ALL-IN ; YANOVSKI | Qs Js Td 9d | CHECK | 9.1M ; BRANDES | 7s 7h 5d 4c | | 12.6M || BOARD: 4h 6s 6c 9h ; POT: 450K / 100K
+[0:22:52] WINTER | Ks 9c 6h 5s | ALL-IN ; YANOVSKI | Qs Js Td 9d | CHECK | 9.1M ; BRANDES | 7s 7h 5d 4c | |  12.6M || BOARD: 4h 6s 6c 9h ; POT: 450K / 100K
+[0:22:54] -
+[0:22:58] WINTER | Ks 9c 6h 5s | ALL-IN ; YANOVSKI | Qs Js Td 9d | CHECK | 9.1M ; BRANDES | 7s 7h 5d 4c | | 12.6M || BOARD: 4h 6s 6c 9h 2s ; POT: 450K / 100K
+[0:23:00] WINTER | Ks 9c 6h 5s | ALL-IN ; YANOVSKI | Qs Js Td 9d | CHECK | 9.1M ; BRANDES | 7s 7h 5d 4c | CHECK | 12.6M || BOARD: 4h 6s 6c 9h 2s ; POT: 450K / 100K
+[0:23:02] WINTER | Ks 9c 6h 5s | ALL-IN ; YANOVSKI | Qs Js Td 9d | | 9.1M ; BRANDES | 7s 7h 5d 4c | | 12.6M || BOARD: 4h 6s 6c 9h 2s ; POT: 450K / 100K
+[0:23:04] WINTER | Ks 9c 6h 5s | +350K | 450K ; YANOVSKI | Qs Js Td 9d | | 9.2M ; BRANDES | 7s 7h 5d 4c | | 12.6M || BOARD: 4h 6s 6c 9h 2s ; POT: 450K / 100K
+[0:23:12] -
+[0:24:18] TABLE: HEADER: BLINDS 100K/150K | BB ANTE 150K ; YANOVSKI 9,050,000 D ; MORRISON 6,300,000 SB ; BRANDES 12,975,000 BB ; WINTER 450,000 || 
+[0:24:20] WINTER | ?? ?? || POT: 400,000
+[0:24:22] WINTER | Ad 6s 6c 3c || POT: 400,000
+[0:24:24] WINTER | Ad 6s 6c 3c | | 450K || POT: 400,000
+[0:24:36] WINTER | Ad 6s 6c 3c | | 450K || 
+[0:24:38] YANOVSKI | Js 8d 5h 4d ; WINTER | Ad 6s 6c 3c | CALL 150K | 300K || POT: 550,000
+[0:24:40] YANOVSKI | Js 8d 5h 4d | | 9.1M ; WINTER | Ad 6s 6c 3c | CALL 150K | 300K || POT: 550,000
+[0:24:42] MOR | ?? ?? ; YANOVSKI | Js 8d 5h 4d | | 9.1M ; WINTER | Ad 6s 6c 3c | CALL 150K | 300K || POT: 550,000
+[0:24:44] MORRISON | As Ts Th 3s ; WINTER | Ad 6s 6c 3c | CALL 150K | 300K || POT: 550,000
+[0:24:46] MORRISON | As Ts Th 3s | | 6.2M ; WINTER | Ad 6s 6c 3c | CALL 150K | 300K || POT: 550,000
+[0:24:48] BRANDES | Jc 7h 4c 2c ; MORRISON | As Ts Th 3s | CALL 50,000 | 6.2M ; WINTER | Ad 6s 6c 3c | CALL 150K | 300K || POT: 600,000
+[0:24:50] BRANDES | Jc 7h 4c 2c | CHECK | 12.7M ; MORRISON | As Ts Th 3s | CALL 50,000 | 6.2M ; WINTER | Ad 6s 6c 3c | CALL 150K | 300K || POT: 600,000
+[0:24:52] MORRISON | As Ts Th 3s || 6.2M ; BRANDES | Jc 7h 4c 2c || 12.7M ; WINTER | Ad 6s 6c 3c || 300K || POT: 600,000
+[0:24:54] -
+[0:24:58] MORRISON | As Ts Th 3s || 6.2M ; BRANDES | Jc 7h 4c 2c || 12.7M ; WINTER | Ad 6s 6c 3c || 300K || POT: 600,000
+[0:25:00] MORRISON | As Ts Th 3s | | 6.2M ; BRANDES | Jc 7h 4c 2c | | 12.7M ; WINTER | Ad 6s 6c 3c | | 300K || BOARD: 6d Kd 2s ; POT: 600,000
+[0:25:06] TABLE: HEADER: BLINDS 100K/150K | BB ANTE 150K ; YANOVSKI 9,050,000 ; MORRISON 6,300,000 ; BRANDES 12,975,000 ; WINTER 450,000 ||  WSOP EVENT #39 - $3,000 POT-LIMIT OMAHA
+[0:25:06] MORRISON | As Ts Th 3s | CHECK | 6.2M ; BRANDES | Jc 7h 4c 2c | | 12.7M ; WINTER | Ad 6s 6c 3c | | 300K || BOARD: 6d Kd 2s ; POT: 600,000
+[0:25:08] MORRISON | As Ts Th 3s | CHECK | 6.2M ; BRANDES | Jc 7h 4c 2c | CHECK | 12.7M ; WINTER | Ad 6s 6c 3c | | 300K || BOARD: 6d Kd 2s ; POT: 600,000
+[0:25:12] TABLE: HEADER: BLINDS 100K / 150K | BB ANTE 150K ; YANOVSKI 9,050,000 D ; MORRISON 6,300,000 SB ; BRANDES 12,975,000 BB ; WINTER 450,000 ||  WSOP EVENT #39 - $3,000 POT-LIMIT OMAHA
+[0:25:32] Morrison | As Ts Th 3s | CHECK | 6.2M ; Brandes | Jc 7h 4c 2c | CHECK | 12.7M ; Winter | Ad 6s 6c 3c | | 300K || BOARD: 6d Kd 2s ; POT: 600,000
+[0:25:34] MORRISON | As Ts Th 3s | CHECK | 6.2M ; BRANDES | Jc 7h 4c 2c | CHECK | 12.7M ; WINTER | Ad 6s 6c 3c | BET 150K | 150K || BOARD: 6d Kd 2s ; POT: 750,000
+[0:25:36] Morrison | As Ts Th 3s | CHECK | 6.2M ; Brandes | Jc 7h 4c 2c | CHECK | 12.7M ; Winter | Ad 6s 6c 3c | BET 150K | 150K || BOARD: 6d Kd 2s ; POT: 750,000
+[0:25:38] BRANDES | Jc 7h 4c 2c | CHECK | 12.7M ; WINTER | Ad 6s 6c 3c | BET 150K | 150K || BOARD: 6d Kd 2s ; POT: 750,000
+[0:25:52] BRANDES | Jc 7h 4c 2c | CALL 150K ; WINTER | Ad 6s 6c 3c | BET 150K | 150K || BOARD: 6d Kd 2s ; POT: 900,000
+[0:25:54] -
+[0:25:58] BRANDES | Jc 7h 4c 2c || 12.5M ; WINTER | Ad 6s 6c 3c || 150K || BOARD: 6d Kd 2s 8s ; POT: 900,000
+[0:26:00] BRANDES | Jc 7h 4c 2c | | 12.5M ; WINTER | Ad 6s 6c 3c | | 150K || BOARD: 6d Kd 2s 8s ; POT: 900,000
+[0:26:04] BRANDES | Jc 7h 4c 2c | BET 150K | 12.4M ; WINTER | Ad 6s 6c 3c | CALL ALL-IN 150K || BOARD: 6d Kd 2s 8s ; POT: 1,200,000
+[0:26:06] BRANDES | Jc 7h 4c 2c || 12.4M ; WINTER | Ad 6s 6c 3c || BOARD: 6d Kd 2s 8s ; POT: 1,200,000
+[0:26:08] BRANDES | Jc 7h 4c 2c | | 12.4M ; WINTER | Ad 6s 6c 3c | ALL-IN || BOARD: 6d Kd 2s 8s ; POT: 1,200,000
+[0:26:10] BRANDES | Jc 7h 4c 2c | - | 12.4M ; WINTER | Ad 6s 6c 3c | ALL-IN | - || BOARD: 6d Kd 2s 8s ; POT: 1,200,000
+[0:26:20] BRANDES | Jc 7h 4c 2c | | 12.4M ; WINTER | Ad 6s 6c 3c | ALL-IN || BOARD: 6d Kd 2s 8s ; POT: 1,200,000
+[0:26:24] BRANDES | Jc 7h 4c 2c | - | 12.4M ; WINTER | Ad 6s 6c 3c | ALL-IN | - || BOARD: 6d Kd 2s 8s ; POT: 1,200,000
+[0:26:34] -
+[0:26:38] BRANDES | Jc 7h 4c 2c | | 12.4M ; WINTER | Ad 6s 6c 3c | ✓ | +75 || BOARD: 6d Kd 2s 8s 3h ; POT: 1,200,000
+[0:26:40] BRANDES | Jc 7h 4c 2c | | 12.4M ; WINTER | Ad 6s 6c 3c | | 1.2M || BOARD: 6d Kd 2s 8s 3h ; POT: 1,200,000
+[0:26:42] -
+[0:26:58] FABIAN BRAND... | HIGH-STAKES PLO SPECIAL... | FROM GERMANY, LIVES IN V... | EVENT #19 RUNNER-UP ($9... || 
+[0:27:04] -
+[0:27:16] BRANDES | 8d 6d 3d 3c || POT: 500,000
+[0:27:18] TABLE: HEADER: BLINDS 100K / 200K | BB ANTE 200K ; YANOVSKI 8,550,000 SB ; MORRISON 5,000,000 BB ; BRANDES 13,725,000 ; WINTER 1,500,000 D ||  WSOP EVENT #39 - $3,000 POT-LIMIT OMAHA
+[0:27:18] BRANDES | 8d 6d 3d 3c | | 13.7M || POT: 500,000
+[0:27:26] WINTER | Ad Ac Kd Th | - ; BRAN | - | FOLD || POT: 500,000
+[0:27:28] WINTER | Ad Ac Kd Th | | 1.5M || POT: 500,000
+[0:27:44] WINTER | Ad Ac Kd Th | | 1.5M || 
+[0:27:46] YANOVSKI | 8h 6s 4d 2s ; WINTER | Ad Ac Kd Th | RAISE TO 700K | 800K || POT: 1,200,000
+[0:27:48] MORRISON | Ks Kc 7s 5c ; YANOVSKI | 8h 6s 4d 2s | FOLD | 8.5M ; WINTER | Ad Ac Kd Th | RAISE TO 700K | 800K || POT: 1,200,000
+[0:27:50] MORRISON | Ks Kc 7s 5c | | 4.6M ; WINTER | Ad Ac Kd Th | RAISE TO 700K | 800K || POT: 1,200,000
+[0:27:56] MORRISON | Ks Kc 7s 5c | 3-BET TO 1.5M | 3.3M ; WINTER | Ad Ac Kd Th | RAISE TO 700K | 800K || POT: 2,500,000
+[0:27:58] MORRISON | Ks Kc 7s 5c | 3-BET TO 1.5M | 3.3M ; WINTER | Ad Ac Kd Th | | 800K || 
+[0:28:00] MORRISON | Ks Kc 7s 5c || 3.3M ; WINTER | Ad Ac Kd Th || - || POT: 3,300,000
+[0:28:02] MORRISON | Ks Kc 7s 5c | - | 3.3M ; WINTER | Ad Ac Kd Th | ALL-IN | - || POT: 3,300,000
+[0:28:12] MORRISON | Ks Kc 7s 5c || 3.3M ; WINTER | Ad Ac Kd Th | 65% ALL-IN | - || POT: 3,300,000
+[0:28:14] MORRISON | Ks Kc 7s 5c || 3.3M ; WINTER | Ad Ac Kd Th | 65% ALL-IN || POT: 3,300,000
+[0:28:16] MORRISON | Ks Kc 7s 5c | - | 3.3M ; WINTER | Ad Ac Kd Th | ALL-IN | - || POT: 3,300,000
+[0:28:28] -
+[0:28:34] MORRISON | Ks Kc 7s 5c | - | 3.3M ; WINTER | Ad Ac Kd Th | ALL-IN | - || POT: 3,300,000
+[0:28:36] MORRISON | Ks Kc 7s 5c | - | 3.3M ; WINTER | Ad Ac Kd Th | ALL-IN | - || BOARD: Td 4c 9s ; POT: 3,300,000
+[0:28:46] -
+[0:28:50] MORRISON | Ks Kc 7s 5c | - | 3.3M ; WINTER | Ad Ac Kd Th | ALL-IN | - || BOARD: Td 4c 9s Kh ; POT: 3,300,000
+[0:29:02] -
+[0:29:06] MORRISON | Ks Kc 7s 5c |  | 3.3M ; WINTER | Ad Ac Kd Th | ALL-IN || BOARD: Td 4c 9s Kh As ; POT: 3,300,000
+[0:29:08] MORRISON | Ks Kc 7s 5c | | 3.3M ; WINTER | Ad Ac Kd Th | +1.8M | 3.3M || BOARD: Td 4c 9s Kh As ; POT: 3,300,000
+[0:29:18] MORRISON | Ks Kc 7s 5c | | 3.3M ; WINTER | Ad Ac Kd Th | | 3.3M || BOARD: Td 4c 9s Kh As ; POT: 3,300,000
+[0:29:20] -
+[0:30:06] TABLE: HEADER: BLINDS 125K / 250K | BB ANTE 250K ; YANOVSKI 16,200,000 BB ; BRANDES 7,525,000 D ; WINTER 5,050,000 SB ||  GGPOKER
+[0:30:10] BRANDES | Tc 8s 8h 7d || POT: 625,000
+[0:30:12] BRANDES | Tc 8s 8h 7d | | 7.5M || POT: 625,000
+[0:30:26] WINTER | Qh Qd Jd 9h ; BRANDES | Tc 8s 8h 7d | CALL 250K | 7.3M || POT: 875,000
+[0:30:28] WINTER | Qh Qd Jd 9h | | 4.9M ; BRANDES | Tc 8s 8h 7d | CALL 250K | 7.3M || POT: 875,000
+[0:30:40] WINTER | Qh Qd Jd 9h |  | 4.9M ; BRANDES | Tc 8s 8h 7d |  CALL 250K | 7.3M || POT: 875,000
+[0:30:42] YANOVSKI | Ac 5s 5d 2c ; WINTER | Qh Qd Jd 9h | RAISE TO 1M | 4.1M ; BRANDES | Tc 8s 8h 7d | CALL 250K | 7.3M || POT: 1,750,000
+[0:30:44] YANOVSKI | Ac 5s 5d 2c |  | 15.7M ; WINTER | Qh Qd Jd 9h |  RAISE TO 1M | 4.1M ; BRANDES | Tc 8s 8h 7d | CALL 250K | 7.3M || POT: 1,750,000
+[0:30:46] YANOVSKI | Ac 5s 5d 2c |  | 15.7M ; WINTER | Qh Qd Jd 9h | RAISE TO 1M | 4.1M ; BRANDES | Tc 8s 8h 7d | CALL 250K | 7.3M || POT: 1,750,000
+[0:30:48] YANOVSKI | Ac 5s 5d 2c | FOLD | 15.7M ; WINTER | Qh Qd Jd 9h | RAISE TO 1M | 4.1M ; BRANDES | Tc 8s 8h 7d | CALL 250K | 7.3M || POT: 1,750,000
+[0:30:50] WINTER | Qh Qd Jd 9h | RAISE TO 1M | 4.1M ; BRANDES | Tc 8s 8h 7d | CALL 250K | 7.3M || POT: 1,750,000
+[0:31:02] WINTER | Qh Qd Jd 9h | RAISE TO 1M | 4.1M ; BRANDES | Tc 8s 8h 7d | CALL 750K | 6.5M || POT: 2,500,000
+[0:31:04] WINTER | Qh Qd Jd 9h | | 4.1M ; BRANDES | Tc 8s 8h 7d | | 6.5M || POT: 2,500,000
+[0:31:06] -
+[0:31:12] WINTER | Qh Jd Qd 9h || 4.1M ; BRANDES | Tc 8s 8h 7d || 6.5M || BOARD: Ts 4s 8c ; POT: 2,500,000
+[0:31:14] WINTER | Qh Qd Jd 9h || 4.1M ; BRANDES | Tc 8s 8h 7d || 6.5M || BOARD: Ts 4s 8c ; POT: 2,500,000
+[0:31:30] WINTER | Qh Qd Jd 9h | CHECK | 4.1M ; BRANDES | Tc 8s 8h 7d | | 6.5M || BOARD: Ts 4s 8c ; POT: 2,500,000
+[0:31:54] WINTER | Qh Qd Jd 9h | CHECK | 4.1M ; BRANDES | Tc 8s 8h 7d | BET POT 2.5M || BOARD: Ts 4s 8c ; POT: 5,000,000
+[0:31:56] WINTER | Qh Qd Jd 9h | CHECK | 4.1M ; BRANDES | Tc 8s 8h 7d | BET POT 2.5M | 4M || BOARD: Ts 4s 8c ; POT: 5,000,000
+[0:32:00] WINTER | Qh Qd Jd 9h | RAISE ALL-IN 4.05M ; BRANDES | Tc 8s 8h 7d | BET POT 2.5M | 4M || BOARD: Ts 4s 8c ; POT: 9,050,000
+[0:32:02] WINTER | Qh Qd Jd 9h | RAISE ALL-IN 4.05M ; BRANDES | Tc 8s 8h 7d | CALL 1.55M || BOARD: Ts 4s 8c ; POT: 10,600,000
+[0:32:04] WINTER | Qh Qd Jd 9h | ALL-IN ; BRANDES | Tc 8s 8h 7d | | 2.5M || BOARD: Ts 4s 8c ; POT: 10,600,000
+[0:32:20] WINTER | Qh Qd Jd 9h | ALL-IN | - ; BRANDES | Tc 8s 8h 7d | | 2.5M || BOARD: Ts 4s 8c ; POT: 10,600,000
+[0:32:22] WINTER | Qh Qd Jd 9h | ALL-IN | - ; BRANDES | Tc 8s 8h 7d | - | 2.5M || BOARD: Ts 4s 8c ; POT: 10,600,000
+[0:32:26] WINTER | Qh Qd Jd 9h | ALL-IN | - ; BRANDES | Tc 8s 8h 7d | | 2.5M || BOARD: Ts 4s 8c ; POT: 10,600,000
+[0:32:28] WINTER | Qh Qd Jd 9h | ALL-IN ; BRANDES | Tc 8s 8h 7d | | 2.5M || BOARD: Ts 4s 8c ; POT: 10,600,000
+[0:32:32] WINTER | Qh Qd Jd 9h | ALL-IN | - ; BRANDES | Tc 8s 8h 7d | | 2.5M || BOARD: Ts 4s 8c ; POT: 10,600,000
+[0:32:34] -
+[0:32:38] WINTER | Qh Qd Jd 9h | ALL-IN | - ; BRANDES | Tc 8s 8h 7d | | 2.5M || BOARD: Ts 4s 8c Jc ; POT: 10,600,000
+[0:32:40] WINTER | Qh Qd Jd 9h | ALL-IN ; BRANDES | Tc 8s 8h 7d | | 2.5M || BOARD: Ts 4s 8c Jc ; POT: 10,600,000
+[0:32:46] WINTER | Qh Qd Jd 9h | ALL-IN | - ; BRANDES | Tc 8s 8h 7d | | 2.5M || BOARD: Ts 4s 8c Jc ; POT: 10,600,000
+[0:32:48] WINTER | Qh Qd Jd 9h | ALL-IN ; BRANDES | Tc 8s 8h 7d | 2.5M || BOARD: Ts 4s 8c Jc ; POT: 10,600,000
+[0:32:50] WINTER | Qh Qd Jd 9h | ALL-IN ; BRANDES | Tc 8s 8h 7d | | 2.5M || BOARD: Ts 4s 8c Jc ; POT: 10,600,000
+[0:32:54] -
+[0:32:58] WINTER | Qh Qd Jd 9h | ALL-IN ; BRANDES | Tc 8s 8h 7d | ✓ | +5.55M || BOARD: Ts 4s 8c Jc Th ; POT: 10,600,000
+[0:33:00] WINTER | Qh Qd Jd 9h | ALL-IN ; BRANDES | Tc 8s 8h 7d | ✓ | 13.1M || BOARD: Ts 4s 8c Jc Th ; POT: 10,600,000
+[0:33:04] WINTER | Qh Jd Qd 9h | ALL-IN ; BRANDES | Tc 8s 8h 7d | ✓ | 13.1M +5.55M || BOARD: Ts 4s 8c Jc Th ; POT: 10,600,000
+[0:33:06] -
+[0:33:46] LEON | ?? | ?? ; FABI | ?? | ?? ; SEAN | ?? | ?? ; THO | ?? | ?? ; FERR | ?? | ?? ; GRZ | ?? | ?? ; AMIR | ?? | ?? ; JAM | ?? | ?? ; AND | ?? | ?? || POT: $30,729 ; POT: $30,729
+[0:33:48]  || POT: $30,729 ; POT: $30,729
+[0:33:54]  || POT: $30,729
+[0:34:02]  || POT: $30,729 ; POT: $30,729
+[0:34:08] -
+[0:34:48] TABLE: HEADER: BLINDS 150K / 300K | BB ANTE 300K ; YANOVSKI 16,150,000 BB ; BRANDES 12,625,000 D ||  WSOP EVENT #39 - $3,000 POT-LIMIT OMAHA
+[0:34:48] BRANDES | 8d 8c 4d 3s || POT: 750,000
+[0:34:50] BRANDES | 8d 8c 4d 3s | | 12.5M || POT: 750,000
+[0:35:02] YANOVSKI | Qh Qd Jh 7h ; BRANDES | 8d 8c 4d 3s | CALL 150K | 12.3M || POT: 900,000
+[0:35:04] YANOVSKI | Qh Qd Jh 7h | | 15.6M ; BRANDES | 8d 8c 4d 3s | CALL 150K | 12.3M || POT: 900,000
+[0:35:10] YANOVSKI | Qh Qd Jh 7h | RAISE TO 900K | 15M ; BRANDES | 8d 8c 4d 3s | CALL 150K | 12.3M || POT: 1,500,000
+[0:35:14] YANOVSKI | Qh Qd Jh 7h | RAISE TO 900K | 15M ; BRANDES | 8d 8c 4d 3s | CALL 600K | 11.7M || POT: 2,100,000
+[0:35:16] YANOVSKI | Qh Qd Jh 7h | | 15M ; BRANDES | 8d 8c 4d 3s | | 11.7M || POT: 2,100,000
+[0:35:18] -
+[0:35:22] YANOVSKI | Qh Qd Jh 7h | | 15M ; BRANDES | 8d 8c 4d 3s | | 11.7M || POT: 2,100,000
+[0:35:26] YANOVSKI | Qh Qd Jh 7h | | 15M ; BRANDES | 8d 8c 4d 3s | | 11.7M || BOARD: 2h 8h 3c ; POT: 2,100,000
+[0:35:30] YANOVSKI | Qh Qd Jh 7h | CHECK | 15M ; BRANDES | 8d 8c 4d 3s | | 11.7M || BOARD: 2h 8h 3c ; POT: 2,100,000
+[0:35:44] YANOVSKI | Qh Qd Jh 7h | CHECK | 15M ; BRANDES | 8d 8c 4d 3s | BET 1.2M | 10.5M || BOARD: 2h 8h 3c ; POT: 3,300,000
+[0:35:46] YANOVSKI | Qh Qd Jh 7h | | 15M ; BRANDES | 8d 8c 4d 3s | | 11.7M || BOARD: 2h 8h 3c ; POT: 2,100,000
+[0:35:48] YANOVSKI | Qh Qd Jh 7h | | 15M ; BRANDES | 8d 8c 4d 3s | BET 1.3M | 10.4M || BOARD: 2h 8h 3c ; POT: 3,400,000
+[0:36:04] YANOVSKI | Qh Qd Jh 7h || 15M ; BRANDES | 8d 8c 4d 3s | BET 1.3M | 10.4M || BOARD: 2h 8h 3c ; POT: 3,400,000
+[0:36:06] YANOVSKI | Qh Qd Jh 7h | RAISE POT TO 6M | 9M ; BRANDES | 8d 8c 4d 3s | BET 1.3M | 10.4M || BOARD: 2h 8h 3c ; POT: 9,400,000
+[0:36:08] YANOVSKI | Qh Qd Jh 7h | RAISE POT TO 6M | 9M ; BRANDES | 8d 8c 4d 3s | RAISE ALL-IN 11.7M || BOARD: 2h 8h 3c ; POT: 19,825,000
+[0:36:10] YANOVSKI | Qh Qd Jh 7h | CALL 5.73M ; BRANDES | 8d 8c 4d 3s | RAISE ALL-IN 11.7M || BOARD: 2h 8h 3c ; POT: 25,550,000
+[0:36:12] YANOVSKI | Qh Qd Jh 7h | | 3.2M ; BRANDES | 8d 8c 4d 3s | ALL-IN || BOARD: 2h 8h 3c ; POT: 25,550,000
+[0:36:24] YANOVSKI | Qh Qd Jh 7h || 3.2M ; BRANDES | 8d 8c 4d 3s || ALL-IN || BOARD: 2h 8h 3c ; POT: 25,550,000
+[0:36:26] YANOVSKI | Qh Qd Jh 7h | - | 3.2M ; BRANDES | 8d 8c 4d 3s | ALL-IN | - || BOARD: 2h 8h 3c ; POT: 25,550,000
+[0:36:28] YANOVSKI | Qh Qd Jh 7h | | 3.2M ; BRANDES | 8d 8c 4d 3s | ALL-IN || BOARD: 2h 8h 3c ; POT: 25,550,000
+[0:36:34] YANOVSKI | Qh Qd Jh 7h || 3.2M ; BRANDES | 8d 8c 4d 3s || ALL-IN || BOARD: 2h 8h 3c ; POT: 25,550,000
+[0:36:36] YANOVSKI | Qh Qd Jh 7h | - | 3.2M ; BRANDES | 8d 8c 4d 3s | ALL-IN | - || BOARD: 2h 8h 3c ; POT: 25,550,000
+[0:36:38] YANOVSKI | Qh Qd Jh 7h | | 3.2M ; BRANDES | 8d 8c 4d 3s | ALL-IN || BOARD: 2h 8h 3c ; POT: 25,550,000
+[0:36:42] YANOVSKI | Qh Qd Jh 7h | | 3.2M ; BRANDES | 8d 8c 4d 3s | ALL-IN | - || BOARD: 2h 8h 3c ; POT: 25,550,000
+[0:36:48] YANOVSKI | Qh Qd Jh 7h | | 3.2M ; BRANDES | 8d 8c 4d 3s | ALL-IN || BOARD: 2h 8h 3c ; POT: 25,550,000
+[0:36:50] YANOVSKI | Qh Qd Jh 7h | - | 3.2M ; BRANDES | 8d 8c 4d 3s | ALL-IN | - || BOARD: 2h 8h 3c ; POT: 25,550,000
+[0:36:52] YANOVSKI | Qh Qd Jh 7h || 3.2M ; BRANDES | 8d 8c 4d 3s | ALL-IN || BOARD: 2h 8h 3c ; POT: 25,550,000
+[0:36:54] YANOVSKI | Qh Qd Jh 7h | | 3.2M ; BRANDES | 8d 8c 4d 3s | ALL-IN || BOARD: 2h 8h 3c ; POT: 25,550,000
+[0:36:56] -
+[0:37:00] YANOVSKI | Qh Qd Jh 7h || 3.2M ; BRANDES | 8d 8c 4d 3s | ALL-IN | - || BOARD: 2h 8h 3c Kc ; POT: 25,550,000
+[0:37:04] YANOVSKI | Qh Qd Jh 7h || 3.2M ; BRANDES | 8d 8c 4d 3s | ALL-IN || BOARD: 2h 8h 3c Kc ; POT: 25,550,000
+[0:37:08] YANOVSKI | Qh Qd Jh 7h | | 3.2M ; BRANDES | 8d 8c 4d 3s | ALL-IN || BOARD: 2h 8h 3c Kc ; POT: 25,550,000
+[0:37:14] -
+[0:37:18] TABLE: HEADER: NONE ; YANOVSKI 16,150,000 BB ; BRAND 12,625,000 D ||  WSOP EVENT #39 - $3,000 POT-LIMIT OMAHA
+[0:37:18] YANOVSKI | Qh Qd Jh 7h || 3.2M ; BRANDES | 8d 8c 4d 3s | ALL-IN | - || BOARD: 2h 8h 3c Kc 6d ; POT: 25,550,000
+[0:37:20] YANOVSKI | Qh Qd Jh 7h | | 3.2M ; BRANDES | 8d 8c 4d 3s | ✓ | 25.6M || BOARD: 2h 8h 3c Kc 6d ; POT: 25,550,000
+[0:37:24] TABLE: HEADER: BLINDS 150K/300K | BB ANTE 300K ; YANOVSKI 16,150,000 BB ; BRANDES 12,625,000 D ||  WSOP EVENT #39 - $3,000 POT-LIMIT OMAHA
+[0:37:24] YANOVSKI | Qh Qd Jh 7h | | 3.2M ; BRANDES | 8d 8c 4d 3s | | 25.6M || BOARD: 2h 8h 3c Kc 6d ; POT: 25,550,000
+[0:37:26] -
+[0:38:08] FABI | ?? | ? | ? ; LEON | ?? | ? | ? ; SEAN | ?? | ? | ? ; THO | ?? | ? | ? ; FERE | ?? | ? | ? ; GRZE | ?? | ? | ? ; AMIR | ?? | ? | ? ; JAME | ?? | ? | ? ; AND | ?? | ? | ? || POT: $30,729 ; POT: $30,729
+[0:38:10]  || POT: $30,729 ; POT: $30,729
+[0:38:24] -
+[0:39:42] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K ; YANOVSKI 10,975,000 BB ; BRANDES 17,800,000 D ||  WSOP EVENT #39 - $3,000 POT-LIMIT OMAHA
+[0:39:42] BRANDES | Kc Qs Jc 7d | | 17.6M || POT: 1,000,000
+[0:39:46] YANOVSKI | Ac Kh 9d 8d | - | - ; BRANDES | Kc Qs Jc 7d | RAISE TO 1.2M | 16.6M || POT: 2,000,000
+[0:39:48] YANOVSKI | Ac Kh 9d 8d | | 10.2M ; BRANDES | Kc Qs Jc 7d | RAISE TO 1.2M | 16.6M || POT: 2,000,000
+[0:40:16] YANOVSKI | Ac Kh 9d 8d | 3-BET TO 3.6M | 7M ; BRANDES | Kc Qs Jc 7d | RAISE TO 1.2M | 16.6M || POT: 5,200,000
+[0:40:24] YANOVSKI | Ac Kh 9d 8d | 3-BET TO 3.6M | 7M ; BRANDES | Kc Qs Jc 7d | CALL 2.4M | 14.2M || POT: 7,600,000
+[0:40:26] YANOVSKI | Ac Kh 9d 8d | | 7M ; BRANDES | Kc Qs Jc 7d | | 14.2M || POT: 7,600,000
+[0:40:30] -
+[0:40:36] YANOVSKI | Ac Kh 9d 8d || 7M ; BRANDES | Kc Qs Jc 7d || 14.2M || POT: 7,600,000
+[0:40:38] YANOVSKI | Ac Kh 9d 8d | | 7M ; BRANDES | Kc Qs Jc 7d | | 14.2M || BOARD: 4s Kd 9s ; POT: 7,600,000
+[0:40:54] YANOVSKI | Ac Kh 9d 8d || 7M ; BRANDES | Kc Qs Jc 7d || 14.2M || BOARD: 4s Kd 9s ; POT: 7,600,000
+[0:41:00] YANOVSKI | Ac Kh 9d 8d | | 7M ; BRANDES | Kc Qs Jc 7d | | 14.2M || BOARD: 4s Kd 9s ; POT: 7,600,000
+[0:41:04] YANOVSKI | Ac Kh 9d 8d | ALL-IN 6.98M ; BRANDES | Kc Qs Jc 7d | | 14.2M || BOARD: 4s Kd 9s ; POT: 14,575,000
+[0:41:14] YANOVSKI | Ac Kh 9d 8d | ALL-IN 6.98M ; BRANDES | Kc Qs Jc 7d | CALL 6.98M | 7.2M || BOARD: 4s Kd 9s ; POT: 21,550,000
+[0:41:16] YANOVSKI | Ac Kh 9d 8d | ALL-IN ; BRANDES | Kc Qs Jc 7d | | 7.2M || BOARD: 4s Kd 9s ; POT: 21,550,000
+[0:41:44] -
+[0:41:46] YANOVSKI | Ac Kh 9d 8d | ALL-IN ; BRANDES | Kc Qs Jc 7d | | 7.2M || BOARD: 4s Kd 9s Th ; POT: 21,550,000
+[0:42:04] -
+[0:42:08] YANOVSKI | Ac Kh 9d 8d | ALL-IN ; BRANDES | Kc Qs Jc 7d | | 7.2M || BOARD: 4s Kd 9s Th Td ; POT: 21,550,000
+[0:42:10] YANOVSKI | Ac Kh 9d 8d | ALL-IN ; BRANDES | Kc Qs Jc 7d | ✓ | 28.8M || BOARD: 4s Kd 9s Th Td ; POT: 21,550,000
+[0:42:12] -
+[0:43:02]  || POT: $30,729 ; POT: $30,729
+[0:43:30] -

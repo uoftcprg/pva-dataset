@@ -1,0 +1,35 @@
+[1]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [885000, 65000, 1940000, 2735000, 170000, 3355000, 2430000]
+actions = ['d dh p1 JhJd9c5d', 'd dh p2 QcTs5c3c', 'd dh p3 8s5s5h3h', 'd dh p4 QsJc2s2d', 'd dh p5 Ad8c4s4d', 'd dh p6 Js9s4c3s', 'd dh p7 As9d8d3d', 'p3 f', 'p4 f', 'p5 cbr 170000', 'p6 f', 'p7 cc', 'p1 f', 'p5 sm Ad8c4s4d', 'p7 sm As9d8d3d', 'p2 sm QcTs5c3c', 'd db Th6cAh', 'd db 9h', 'd db 6d']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #65 $10K Pot-Limit Omaha Hi-Lo 8-or-Better Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['STREBKOV', 'MCKENNA', 'VITCH', 'HASTINGS', 'HOCHMAN', 'SCHULMAN', 'HACHEM']
+finishing_stacks = [845000, 0, 1940000, 2735000, 0, 3355000, 2705000]
+_time = '0:03:24'
+_note = 'The pipeline keeps this hand, but its version has other blinds or straddles; this is the hand as checked against the frames. Checked against the frames, nothing changed: the TABLE at 0:03:24 (Hachem button, McKenna 65K all-in in the BB, pot 105,000), all seven hands zoomed (McKenna Qc Ts 5c 3c at 0:05:44), Hochman all-in to 170K, Hachem call and Strebkov fold (0:04:38-0:05:18, pot 235K / 210K) and the board Th 6c Ah 9h 6d (0:06:30-0:07:32). Hachem scoops with aces and nines (+275K at 0:07:36; no low possible), matching his 2,705,000 in the TABLE at 0:09:00.'
+
+[2]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0]
+min_bet = 100000
+starting_stacks = [5715000, 2020000, 3845000]
+actions = ['d dh p1 QhJdTd9h', 'd dh p2 Jh9d4d2c', 'd dh p3 Kh7c4s2h', 'p3 cbr 225000', 'p1 cc', 'p2 cc', 'd db Th8dAc', 'p1 cc', 'p2 cc', 'p3 cc', 'd db Kd', 'p1 cc', 'p2 cbr 550000', 'p3 f', 'p1 cbr 1795000', 'p2 cc', 'p1 sm QhJdTd9h', 'p2 sm Jh9d4d2c', 'd db 9c']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #65 $10K Pot-Limit Omaha Hi-Lo 8-or-Better Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['SCHULMAN', 'HACHEM', 'HASTINGS']
+finishing_stacks = [7960000, 0, 3620000]
+_time = '0:20:42'
+_note = '''The pipeline keeps this hand, but its version has 'p1 cbr 1800000' where the checked hand has 'p1 cbr 1795000'; this is the hand as checked against the frames. Checked against the frames, nothing changed: the TABLE at 0:20:42, all three hands zoomed, raise to 225K with two calls, flop Th 8d Ac checked around, turn Kd with Hachem 550K bet, Hastings fold, Schulman raise and Hachem all-in call; the raise stays 1,795,000 (shown RAISE TO 1.8M, but the pot reads 3,020,000 at 0:22:56 and 4,265,000 at 0:23:00). The river is 9c, and Schulman scoops with the broadway straight (8M, +2.25M at 0:23:56).'''

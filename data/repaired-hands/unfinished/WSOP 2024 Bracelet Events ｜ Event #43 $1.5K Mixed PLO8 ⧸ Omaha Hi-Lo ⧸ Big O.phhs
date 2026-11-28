@@ -1,0 +1,36 @@
+[1]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0, 0]
+small_bet = 120000
+big_bet = 240000
+starting_stacks = [1055000, 300000, 4790000, 570000, 1515000, 4420000, 2555000, 6130000]
+actions = ['d dh p1 Qd4h4d3d', 'd dh p2 AdJcTc8c', 'd dh p3 KsTh5c3s', 'd dh p4 7d6c3h2c', 'd dh p5 9s9d7h4c', 'd dh p6 ????????', 'd dh p7 AcQcJh6h', 'd dh p8 Qh9h8s4s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 240000', 'p8 f', 'p1 f', 'p2 cbr 300000', 'p7 cc', 'p2 sm AdJcTc8c', 'p7 sm AcQcJh6h', 'd db 2h3c8d', 'd db 7s', 'd db Td']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['LAMBE', 'HUBBARD', 'EDENGREN', 'CHU', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH', 'JUVANCIC']
+finishing_stacks = [995000, 330000, 4790000, 570000, 1515000, 4420000, 2585000, 6130000]
+_time = '0:07:24'
+_note = '''Limit Omaha hi-lo (FO/8): the header is LIMITS 120K/240K (0:06:48) and every box shows four hole cards. Added the board: flop 2h 3c 8d (0:09:16) and turn 7s (0:09:22) from the board graphic, and the river Td, shown only on the GGPoker ALL IN wipe at 0:09:29.5-0:09:31, which also shows both players' hands; Hubbard's tens and eights take the high and Hellmuth's 7-6-3-2-A the low, matching the split shown at 0:09:39.4 (both '30K' won) and the TABLE at 0:09:42 (Hubbard 330,000, Hellmuth 2,585,000). Also dealt Lambe's Qd4h4d3d (0:07:56) and Juvancic's Qh9h8s4s (0:07:50), both folded unseen.'''
+
+[2]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [4955000, 990000, 4040000, 2725000, 8125000, 500000]
+actions = ['d dh p1 Ac9d8s7d3s', 'd dh p2 AhJcTh8c7s', 'd dh p3 ??????????', 'd dh p4 Ts9s7h5d4d', 'd dh p5 KsKdKcJd7c', 'd dh p6 5c4h3d2h2c', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 350000', 'p1 f', 'p2 cc', 'd db TdQc5s', 'p2 cbr 150000', 'p6 cc', 'p2 sm AhJcTh8c7s', 'p6 sm 5c4h3d2h2c', 'd db Tc', 'd db Ad']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['EDENGREN', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH', 'JUVANCIC', 'LAMBE']
+finishing_stacks = [4905000, 1540000, 4040000, 2725000, 8125000, 0]
+_time = '1:28:48'
+_note = '''Added the missing river Ad: the overhead board shot at 1:32:16 and the board graphic at 1:32:18 show Td Qc 5s Tc Ad. Everything else matches the frames: the hands (1:29:36-1:30:12; Adcock's stay hidden), Lambe's raise to 350K, Seidensticker's call, his 150K flop bet and Lambe's all-in call (1:31:18). No low is possible, so Seidensticker's tens full scoop (+550K, Lambe ELIMINATED at 1:32:18), matching the 1:32:30 TABLE.'''

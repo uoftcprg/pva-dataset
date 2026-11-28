@@ -1,0 +1,197 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1200000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [600000, 1200000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1200000
+starting_stacks = [53700000, 41700000, 24000000, 84100000, 82700000, 84800000, 66700000, 27600000, 137200000]
+actions = ['d dh p1 9s7h', 'd dh p2 As4c', 'd dh p3 Qd3h', 'd dh p4 QsQc', 'd dh p5 KsQh', 'd dh p6 9c6d', 'd dh p7 7s2d', 'd dh p8 7d5s', 'd dh p9 Ac3d', 'p3 f', 'p4 cbr 2400000', 'p5 cc', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 f', 'p2 f', 'd db 4h5h8h', 'p4 cc', 'p5 cc', 'd db 5c', 'p4 cbr 3600000', 'p5 cc', 'd db Ah', 'p4 cc', 'p5 cbr 4500000', 'p4 f']
+event = 'WSOP 2023 Main Event ｜ Episode 13'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 1
+players = ['PRYDRYK', 'HUTCHISON', 'LEWIS', 'WEINMAN', 'JACHTMANN', 'JONES', 'MACEIRAS', 'HOLZNER', 'WALTON']
+finishing_stacks = [53100000, 39300000, 24000000, 78100000, 91700000, 84800000, 66700000, 27600000, 137200000]
+_time = '0:02:18'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1200000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [600000, 1200000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1200000
+starting_stacks = [26700000, 151100000, 56100000, 38700000, 26400000, 78100000, 90800000, 81800000, 52800000]
+actions = ['d dh p1 Ts9s', 'd dh p2 Kc3s', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 AdQc', 'd dh p7 ????', 'd dh p8 ????', 'd dh p9 AsTc', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 2400000', 'p7 f', 'p8 f', 'p9 cc', 'p1 cc', 'p2 cc', 'd db Ah9c3d', 'p1 cc', 'p2 cc', 'p6 cbr 2700000', 'p9 cc', 'p1 f', 'p2 f', 'd db 4s', 'p6 cc', 'p9 cc', 'd db 7h', 'p6 cbr 12000000', 'p9 f']
+event = 'WSOP 2023 Main Event ｜ Episode 13'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 2
+players = ['HOLZNER', 'WALTON', 'PRYDRYK', 'HUTCHISON', 'LEWIS', 'WEINMAN', 'JACHTMANN', 'JONES', 'MACEIRAS']
+finishing_stacks = [24300000, 147500000, 56100000, 38700000, 26400000, 89200000, 90800000, 81800000, 47700000]
+_time = '0:05:56'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1200000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [600000, 1200000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1200000
+starting_stacks = [36300000, 30600000, 89200000, 96300000, 81800000, 47700000, 24300000, 144400000, 51900000]
+actions = ['d dh p1 Kh9d', 'd dh p2 Jd7c', 'd dh p3 ????', 'd dh p4 8h8c', 'd dh p5 AhJs', 'd dh p6 5h3h', 'd dh p7 9s4h', 'd dh p8 AsKc', 'd dh p9 5d2s', 'p3 f', 'p4 cbr 2500000', 'p5 cc', 'p6 cbr 11000000', 'p7 f', 'p8 cbr 22500000', 'p9 f', 'p1 f', 'p2 f', 'p4 f', 'p5 f', 'p6 f']
+event = 'WSOP 2023 Main Event ｜ Episode 13'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 3
+players = ['HUTCHISON', 'LEWIS', 'WEINMAN', 'JACHTMANN', 'JONES', 'MACEIRAS', 'HOLZNER', 'WALTON', 'PRYDRYK']
+finishing_stacks = [35700000, 28200000, 89200000, 93800000, 79300000, 36700000, 24300000, 163400000, 51900000]
+_time = '0:09:50'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1200000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [600000, 1200000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1200000
+starting_stacks = [91400000, 79300000, 45200000, 24300000, 160900000, 51900000, 35700000, 27600000, 86200000]
+actions = ['d dh p1 TdTc', 'd dh p2 Qs3h', 'd dh p3 ????', 'd dh p4 AhAc', 'd dh p5 As6s', 'd dh p6 Kd6d', 'd dh p7 3c2c', 'd dh p8 5h4h', 'd dh p9 QdJc', 'p3 f', 'p4 cbr 2400000', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 f', 'p1 cc', 'p2 f', 'd db 8s4cTs', 'p1 cc', 'p4 cbr 1800000', 'p1 cc', 'd db 7d', 'p1 cc', 'p4 cc', 'd db 7h', 'p1 cbr 9000000', 'p4 cc', 'p1 sm TdTc', 'p4 sm']
+event = 'WSOP 2023 Main Event ｜ Episode 13'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 4
+players = ['JACHTMANN', 'JONES', 'MACEIRAS', 'HOLZNER', 'WALTON', 'PRYDRYK', 'HUTCHISON', 'LEWIS', 'WEINMAN']
+finishing_stacks = [107000000, 76900000, 45200000, 11100000, 160900000, 51900000, 35700000, 27600000, 86200000]
+_time = '0:11:28'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1200000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [600000, 1200000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1200000
+starting_stacks = [76900000, 45200000, 11100000, 160900000, 51900000, 35700000, 27600000, 86200000, 107000000]
+actions = ['d dh p1 8d5s', 'd dh p2 Kc9h', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 ????', 'd dh p7 ????', 'd dh p8 9d5h', 'd dh p9 Ad7h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p9 cbr 2500000', 'p1 f', 'p2 cc', 'd db 8hTsQs', 'p2 cc', 'p9 cc', 'd db 7d', 'p2 cbr 3000000', 'p9 cc', 'd db Td', 'p2 cbr 5000000', 'p9 f']
+event = 'WSOP 2023 Main Event ｜ Episode 13'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 5
+players = ['JONES', 'MACEIRAS', 'HOLZNER', 'WALTON', 'PRYDRYK', 'HUTCHISON', 'LEWIS', 'WEINMAN', 'JACHTMANN']
+finishing_stacks = [76300000, 51300000, 11100000, 160900000, 51900000, 35700000, 27600000, 86200000, 101500000]
+_time = '0:15:00'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1200000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [600000, 1200000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1200000
+starting_stacks = [161800000, 51900000, 35700000, 27600000, 88300000, 98600000, 82100000, 48400000, 8100000]
+actions = ['d dh p1 7c2h', 'd dh p2 Tc9c', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 ????', 'd dh p7 JhJd', 'd dh p8 AcKc', 'd dh p9 6c3s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 2400000', 'p8 cbr 7000000', 'p9 f', 'p1 f', 'p2 f', 'p7 cc', 'd db 2dAdJc', 'p7 cc', 'p8 cc', 'd db 8s', 'p7 cbr 7500000', 'p8 cc', 'd db Th', 'p7 cbr 11000000', 'p8 cc', 'p7 sm JhJd', 'p8 sm']
+event = 'WSOP 2023 Main Event ｜ Episode 13'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 6
+players = ['WALTON', 'PRYDRYK', 'HUTCHISON', 'LEWIS', 'WEINMAN', 'JACHTMANN', 'JONES', 'MACEIRAS', 'HOLZNER']
+finishing_stacks = [161200000, 49500000, 35700000, 27600000, 88300000, 98600000, 110600000, 22900000, 8100000]
+_time = '0:17:24'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1200000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [600000, 1200000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1200000
+starting_stacks = [49500000, 35700000, 27600000, 88300000, 98600000, 110600000, 22900000, 8100000, 161200000]
+actions = ['d dh p1 9h8d', 'd dh p2 Qs8h', 'd dh p3 ????', 'd dh p4 AhAd', 'd dh p5 7d3d', 'd dh p6 AsQh', 'd dh p7 9s6h', 'd dh p8 6s5s', 'd dh p9 6d6c', 'p3 f', 'p4 cbr 2400000', 'p5 f', 'p6 cc', 'p7 f', 'p8 f', 'p9 cc', 'p1 f', 'p2 f', 'd db 5dTs7h', 'p4 cc', 'p6 cc', 'p9 cbr 4100000', 'p4 cc', 'p6 f', 'd db Kc', 'p4 cc', 'p9 cbr 17000000', 'p4 cc', 'd db Kd', 'p4 cc', 'p9 cc', 'p4 sm AhAd', 'p9 sm']
+event = 'WSOP 2023 Main Event ｜ Episode 13'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 7
+players = ['PRYDRYK', 'HUTCHISON', 'LEWIS', 'WEINMAN', 'JACHTMANN', 'JONES', 'MACEIRAS', 'HOLZNER', 'WALTON']
+finishing_stacks = [48900000, 33300000, 27600000, 117200000, 98600000, 108200000, 22900000, 8100000, 137700000]
+_time = '0:21:30'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1200000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [600000, 1200000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1200000
+starting_stacks = [99800000, 108200000, 22900000, 8100000, 140700000, 48900000, 32700000, 27600000, 113600000]
+actions = ['d dh p1 3s3c', 'd dh p2 Kh2c', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 ????', 'd dh p7 ????', 'd dh p8 5s5d', 'd dh p9 Td9h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 2400000', 'p9 f', 'p1 cc', 'p2 f', 'd db 2hAh8h', 'p1 cc', 'p8 cbr 1800000', 'p1 cc', 'd db 7c', 'p1 cc', 'p8 cc', 'd db Ad', 'p1 cbr 4000000', 'p8 f']
+event = 'WSOP 2023 Main Event ｜ Episode 13'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 8
+players = ['JACHTMANN', 'JONES', 'MACEIRAS', 'HOLZNER', 'WALTON', 'PRYDRYK', 'HUTCHISON', 'LEWIS', 'WEINMAN']
+finishing_stacks = [106400000, 105800000, 22900000, 8100000, 140700000, 48900000, 32700000, 23400000, 113600000]
+_time = '0:25:10'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [39700000, 24800000, 98300000, 106400000, 138300000, 17500000, 130100000, 47400000]
+actions = ['d dh p1 Kd9h', 'd dh p2 AdTh', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 Jh3h', 'd dh p6 Kh9c', 'd dh p7 5d5c', 'd dh p8 Ks4d', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 17500000', 'p7 f', 'p8 f', 'p1 f', 'p2 cc', 'p6 sm Kh9c', 'p2 sm AdTh', 'd db 2sAsJs', 'd db 4c', 'd db Kc']
+event = 'WSOP 2023 Main Event ｜ Episode 13'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 9
+players = ['HUTCHISON', 'LEWIS', 'WEINMAN', 'JACHTMANN', 'JONES', 'MACEIRAS', 'WALTON', 'PRYDRYK']
+finishing_stacks = [38900000, 43100000, 98300000, 106400000, 138300000, 0, 130100000, 47400000]
+_time = '0:34:02'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [103200000, 138300000, 130100000, 41000000, 38900000, 42300000, 108700000]
+actions = ['d dh p1 8h8d', 'd dh p2 Qd5d', 'd dh p3 2d2c', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 KsQc', 'd dh p7 ????', 'p3 cbr 3200000', 'p4 f', 'p5 f', 'p6 cc', 'p7 f', 'p1 cc', 'p2 cc', 'd db 9c4h4c', 'p1 cc', 'p2 cc', 'p3 cbr 4100000', 'p6 f', 'p1 cc', 'p2 f', 'd db Ad', 'p1 cc', 'p3 cbr 7000000', 'p1 f']
+event = 'WSOP 2023 Main Event ｜ Episode 13'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 10
+players = ['JACHTMANN', 'JONES', 'WALTON', 'PRYDRYK', 'HUTCHISON', 'LEWIS', 'WEINMAN']
+finishing_stacks = [95900000, 133500000, 145400000, 41000000, 38900000, 39100000, 108700000]
+_time = '0:37:34'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [35700000, 35900000, 115900000, 95900000, 132700000, 139800000, 46600000]
+actions = ['d dh p1 Kh5d', 'd dh p2 KsJc', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 TsTh', 'd dh p6 9c8c', 'd dh p7 Jh4h', 'p3 f', 'p4 f', 'p5 cbr 3200000', 'p6 cc', 'p7 f', 'p1 f', 'p2 cbr 34300000', 'p5 cc', 'p6 f', 'p2 sm KsJc', 'p5 sm TsTh', 'd db 7c3sAh', 'd db As', 'd db 2c']
+event = 'WSOP 2023 Main Event ｜ Episode 13'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 11
+players = ['HUTCHISON', 'LEWIS', 'WEINMAN', 'JACHTMANN', 'JONES', 'WALTON', 'PRYDRYK']
+finishing_stacks = [34900000, 0, 115900000, 95900000, 172600000, 136600000, 46600000]
+_time = '0:40:10'

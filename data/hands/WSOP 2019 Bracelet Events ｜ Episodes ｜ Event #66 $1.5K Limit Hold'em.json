@@ -1,0 +1,1097 @@
+[
+ {
+  "time": "0:01:50",
+  "variant": "FT",
+  "players": [
+   "MAMIYA",
+   "LOVE",
+   "NGUYEN",
+   "FERGUSON",
+   "BAKER",
+   "KIM"
+  ],
+  "starting_stacks": [
+   1551000,
+   950000,
+   152000,
+   246000,
+   2493000,
+   1106000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   13000,
+   25000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 25000,
+  "big_bet": 50000,
+  "actions": [
+   "d dh p1 Qd6s",
+   "d dh p2 8s4h",
+   "d dh p3 Js4s",
+   "d dh p4 5c2s",
+   "d dh p5 3h3d",
+   "d dh p6 KhQc",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 50000",
+   "p6 cbr 75000",
+   "p1 f",
+   "p2 f",
+   "p5 cc",
+   "d db KcThAs",
+   "p5 cc",
+   "p6 cbr 25000",
+   "p5 f"
+  ],
+  "pot": 213000,
+  "error": null
+ },
+ {
+  "time": "0:02:30",
+  "variant": "FT",
+  "players": [
+   "LOVE",
+   "NGUYEN",
+   "FERGUSON",
+   "BAKER",
+   "KIM",
+   "MAMIYA"
+  ],
+  "starting_stacks": [
+   925000,
+   152000,
+   246000,
+   2418000,
+   1219000,
+   1538000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   13000,
+   25000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 25000,
+  "big_bet": 50000,
+  "actions": [
+   "d dh p1 KhKc",
+   "d dh p2 7s6d",
+   "d dh p3 8d2s",
+   "d dh p4 KsTh",
+   "d dh p5 Qs7h",
+   "d dh p6 As4d",
+   "p3 f",
+   "p4 cbr 50000",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 75000",
+   "p2 f",
+   "p4 cc",
+   "d db 8h3d2d",
+   "p1 cbr 25000",
+   "p4 cc",
+   "d db 6c",
+   "p1 cbr 50000",
+   "p4 f"
+  ],
+  "pot": 275000,
+  "error": null
+ },
+ {
+  "time": "0:04:22",
+  "variant": "FT",
+  "players": [
+   "BAKER",
+   "KIM",
+   "MAMIYA",
+   "LOVE",
+   "NGUYEN",
+   "FERGUSON"
+  ],
+  "starting_stacks": [
+   2418000,
+   1219000,
+   1576000,
+   1050000,
+   114000,
+   121000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   13000,
+   25000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 25000,
+  "big_bet": 50000,
+  "actions": [
+   "d dh p1 Qd7h",
+   "d dh p2 Ah6s",
+   "d dh p4 8d7c",
+   "d dh p5 Kc7d",
+   "d dh p6 7s6c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 50000",
+   "p6 f",
+   "p1 f",
+   "p2 cbr 75000",
+   "p5 cc",
+   "d db Th4s2s",
+   "p2 cbr 25000",
+   "p5 cc",
+   "d db 6h",
+   "p2 cbr 50000",
+   "p5 cc",
+   "d db Jd"
+  ],
+  "pot": 241000,
+  "error": "ValueError('the pot is 263000, but 241000 is shown')"
+ },
+ {
+  "time": "0:07:12",
+  "variant": "FT",
+  "players": [
+   "FERGUSON",
+   "BAKER",
+   "KIM",
+   "MAMIYA",
+   "LOVE"
+  ],
+  "starting_stacks": [
+   71000,
+   2468000,
+   1371000,
+   1601000,
+   987000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   13000,
+   25000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 25000,
+  "big_bet": 50000,
+  "actions": [
+   "d dh p1 7d4s",
+   "d dh p2 QsQd",
+   "d dh p3 4d4c",
+   "d dh p4 AcTd",
+   "d dh p5 8h7c",
+   "p3 f",
+   "p4 cbr 50000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 3c7s2s",
+   "p2 cc",
+   "p4 cc",
+   "d db As",
+   "p2 cc",
+   "p4 cbr 50000",
+   "p2 cc",
+   "d db 9s",
+   "p2 cbr 50000",
+   "p4 cc"
+  ],
+  "pot": 313000,
+  "error": null
+ },
+ {
+  "time": "0:08:24",
+  "variant": "FT",
+  "players": [
+   "BAKER",
+   "KIM",
+   "MAMIYA",
+   "LOVE",
+   "FERGUSON"
+  ],
+  "starting_stacks": [
+   2631000,
+   1371000,
+   1451000,
+   987000,
+   58000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   13000,
+   25000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 25000,
+  "big_bet": 50000,
+  "actions": [
+   "d dh p1 9h3d",
+   "d dh p2 Qs5d",
+   "d dh p3 Qd7c",
+   "d dh p4 9s5h",
+   "d dh p5 AcJh",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 50000",
+   "p1 f",
+   "p2 cbr 75000",
+   "p5 cc",
+   "d db Tc2s3c",
+   "d db As",
+   "d db 3h"
+  ],
+  "pot": 129000,
+  "error": "ValueError('the pot is 138000, but 129000 is shown')"
+ },
+ {
+  "time": "0:10:18",
+  "variant": "FT",
+  "players": [
+   "KIM",
+   "MAMIYA",
+   "LOVE",
+   "FERGUSON",
+   "BAKER"
+  ],
+  "starting_stacks": [
+   1313000,
+   1451000,
+   987000,
+   129000,
+   2618000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   13000,
+   25000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 25000,
+  "big_bet": 50000,
+  "actions": [
+   "d dh p1 KhQs",
+   "d dh p2 Tc4h",
+   "d dh p4 As2d",
+   "d dh p5 3s2c",
+   "p3 f",
+   "p4 cbr 50000",
+   "p5 f",
+   "p1 cbr 75000",
+   "p2 f",
+   "p4 cbr 100000",
+   "p1 cbr 125000",
+   "p4 cc",
+   "d db 6h6c5s",
+   "p1 cbr 25000",
+   "p4 cc",
+   "d db 7c",
+   "d db Ac"
+  ],
+  "pot": 283000,
+  "error": "ValueError('the pot is 300000, but 283000 is shown')"
+ },
+ {
+  "time": "0:13:10",
+  "variant": "FT",
+  "players": [
+   "MAMIYA",
+   "LOVE",
+   "FERGUSON",
+   "BAKER",
+   "KIM"
+  ],
+  "starting_stacks": [
+   1385000,
+   880000,
+   230000,
+   2825000,
+   1180000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 30000,
+  "big_bet": 60000,
+  "actions": [
+   "d dh p1 Qc7d",
+   "d dh p2 7s2d",
+   "d dh p3 Ac8c",
+   "d dh p4 QsJs",
+   "d dh p5 Ks6c",
+   "p3 cbr 60000",
+   "p4 cbr 90000",
+   "p5 f",
+   "p1 f",
+   "p2 f",
+   "p3 cc",
+   "d db 3sJc9d",
+   "p3 cc",
+   "p4 cbr 30000",
+   "p3 cc",
+   "d db 4s",
+   "p3 cc",
+   "p4 cbr 60000",
+   "p3 f"
+  ],
+  "pot": 345000,
+  "error": null
+ },
+ {
+  "time": "0:14:48",
+  "variant": "FT",
+  "players": [
+   "LOVE",
+   "FERGUSON",
+   "BAKER",
+   "KIM",
+   "MAMIYA"
+  ],
+  "starting_stacks": [
+   850000,
+   110000,
+   2990000,
+   1180000,
+   1370000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 30000,
+  "big_bet": 60000,
+  "actions": [
+   "d dh p1 3d2h",
+   "d dh p2 As3s",
+   "d dh p3 9s9h",
+   "d dh p4 7s5s",
+   "d dh p5 KcQd",
+   "p3 cbr 60000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cbr 90000",
+   "p3 cbr 120000",
+   "p2 cc",
+   "d db Td6cJh",
+   "d db 8s",
+   "d db Jc"
+  ],
+  "pot": 235000,
+  "error": null
+ },
+ {
+  "time": "0:17:06",
+  "variant": "FT",
+  "players": [
+   "LOVE",
+   "BAKER",
+   "KIM",
+   "MAMIYA"
+  ],
+  "starting_stacks": [
+   630000,
+   3820000,
+   1160000,
+   890000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000,
+   0,
+   0
+  ],
+  "small_bet": 30000,
+  "big_bet": 60000,
+  "actions": [
+   "d dh p1 Kh3d",
+   "d dh p2 AdAc",
+   "d dh p3 9h7s",
+   "d dh p4 Qh5h",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 60000",
+   "p2 cbr 90000",
+   "p1 cc",
+   "d db 4dThQs",
+   "p1 cc",
+   "p2 cbr 30000",
+   "p1 cc",
+   "d db Tc",
+   "p1 cc",
+   "p2 cbr 60000",
+   "p1 cbr 120000",
+   "p2 cc",
+   "d db 7c",
+   "p1 cbr 60000",
+   "p2 cc"
+  ],
+  "pot": 600000,
+  "error": null
+ },
+ {
+  "time": "0:19:18",
+  "variant": "FT",
+  "players": [
+   "KIM",
+   "MAMIYA",
+   "LOVE",
+   "BAKER"
+  ],
+  "starting_stacks": [
+   1130000,
+   770000,
+   330000,
+   4270000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   15000,
+   30000,
+   0,
+   0
+  ],
+  "small_bet": 30000,
+  "big_bet": 60000,
+  "actions": [
+   "d dh p1 8h6d",
+   "d dh p2 Jd9c",
+   "d dh p3 Qh3s",
+   "d dh p4 QdTh",
+   "p3 f",
+   "p4 cbr 60000",
+   "p1 f",
+   "p2 cc",
+   "d db 8sJs9d",
+   "p2 cbr 30000",
+   "p4 cbr 60000",
+   "p2 cc",
+   "d db 4d",
+   "p2 cc",
+   "p4 cbr 60000",
+   "p2 cbr 120000",
+   "p4 cc",
+   "d db 2h",
+   "p2 cbr 60000",
+   "p4 cbr 120000",
+   "p2 cc"
+  ],
+  "pot": 735000,
+  "error": null
+ },
+ {
+  "time": "0:21:36",
+  "variant": "FT",
+  "players": [
+   "KIM",
+   "MAMIYA",
+   "LOVE",
+   "BAKER"
+  ],
+  "starting_stacks": [
+   1115000,
+   410000,
+   330000,
+   4645000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000,
+   0,
+   0
+  ],
+  "small_bet": 40000,
+  "big_bet": 80000,
+  "actions": [
+   "d dh p1 Qh7s",
+   "d dh p2 AsTd",
+   "d dh p3 Ts5c",
+   "d dh p4 Qd2h",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 60000,
+  "error": null
+ },
+ {
+  "time": "0:22:06",
+  "variant": "FT",
+  "players": [
+   "MAMIYA",
+   "LOVE",
+   "BAKER",
+   "KIM"
+  ],
+  "starting_stacks": [
+   375000,
+   330000,
+   4645000,
+   1045000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   20000,
+   40000,
+   0,
+   0
+  ],
+  "small_bet": 40000,
+  "big_bet": 80000,
+  "actions": [
+   "d dh p1 Ac8h",
+   "d dh p2 Kc2h",
+   "d dh p3 3c2c",
+   "d dh p4 JsTc",
+   "p3 f",
+   "p4 cbr 80000",
+   "p1 cbr 120000",
+   "p2 f",
+   "p4 cc",
+   "d db 2dTs7d",
+   "p1 cc",
+   "p4 cbr 40000",
+   "p1 cbr 80000",
+   "p4 cc",
+   "d db 9c",
+   "p1 cbr 80000",
+   "p4 cbr 160000",
+   "p1 cbr 175000",
+   "p4 cc",
+   "d db 4h"
+  ],
+  "pot": 790000,
+  "error": null
+ },
+ {
+  "time": "0:25:24",
+  "variant": "FT",
+  "players": [
+   "LOVE",
+   "BAKER",
+   "KIM"
+  ],
+  "starting_stacks": [
+   515000,
+   4530000,
+   1455000
+  ],
+  "antes": [
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000,
+   0
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "actions": [
+   "d dh p1 KsTd",
+   "d dh p2 Jd5h",
+   "d dh p3 TsTc",
+   "p3 cbr 100000",
+   "p1 cbr 150000",
+   "p2 f",
+   "p3 cc",
+   "d db 3c3h8d",
+   "p1 cbr 50000",
+   "p3 cc",
+   "d db 3d",
+   "p1 cbr 100000",
+   "p3 cbr 200000",
+   "p1 cc",
+   "d db 6d",
+   "p1 cbr 100000",
+   "p3 cbr 200000",
+   "p1 f"
+  ],
+  "pot": 1065000,
+  "error": "ValueError('the pot is 1150000, but 1065000 is shown')"
+ },
+ {
+  "time": "0:26:42",
+  "variant": "FT",
+  "players": [
+   "BAKER",
+   "KIM",
+   "LOVE"
+  ],
+  "starting_stacks": [
+   4480000,
+   2005000,
+   15000
+  ],
+  "antes": [
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000,
+   0
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "actions": [
+   "d dh p1 8h3d",
+   "d dh p2 8s3s",
+   "d dh p3 QhTd",
+   "p3 cc",
+   "p1 cc",
+   "p2 cc",
+   "d db 6h6c7c",
+   "p1 cc",
+   "p2 cc",
+   "d db Jh",
+   "p1 cc",
+   "p2 cc",
+   "d db Ah",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 115000,
+  "error": null
+ },
+ {
+  "time": "0:28:00",
+  "variant": "FT",
+  "players": [
+   "KIM",
+   "LOVE",
+   "BAKER"
+  ],
+  "starting_stacks": [
+   1990000,
+   45000,
+   4465000
+  ],
+  "antes": [
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000,
+   0
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "actions": [
+   "d dh p1 AcJh",
+   "d dh p2 Qh9d",
+   "d dh p3 Qs6h",
+   "p3 cbr 100000",
+   "p1 cc",
+   "d db 4c2h5s",
+   "p1 cc",
+   "p3 cc",
+   "d db 3c",
+   "p1 cc",
+   "p3 cbr 100000",
+   "p1 cc",
+   "d db 7h",
+   "p1 cc",
+   "p3 cbr 100000",
+   "p1 cc"
+  ],
+  "pot": 645000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:31:06",
+  "variant": "FT",
+  "players": [
+   "BAKER",
+   "KIM"
+  ],
+  "starting_stacks": [
+   5185000,
+   1315000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "actions": [
+   "d dh p2 Td5h",
+   "p2 f"
+  ],
+  "pot": 75000,
+  "error": null
+ },
+ {
+  "time": "0:31:18",
+  "variant": "FT",
+  "players": [
+   "KIM",
+   "BAKER"
+  ],
+  "starting_stacks": [
+   1290000,
+   5210000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "actions": [
+   "d dh p1 9d2s",
+   "d dh p2 Jd5h",
+   "p2 cbr 100000",
+   "p1 f"
+  ],
+  "pot": 150000,
+  "error": null
+ },
+ {
+  "time": "0:31:48",
+  "variant": "FT",
+  "players": [
+   "BAKER",
+   "KIM"
+  ],
+  "starting_stacks": [
+   5260000,
+   1240000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "actions": [
+   "d dh p1 7s6d",
+   "d dh p2 Js8h",
+   "p2 cbr 100000",
+   "p1 cc",
+   "d db 9c7h9s",
+   "p1 cc",
+   "p2 cbr 50000",
+   "p1 cbr 100000",
+   "p2 cc",
+   "d db 2c",
+   "p1 cbr 100000",
+   "p2 cbr 200000",
+   "p1 cc",
+   "d db 9h",
+   "p1 cc",
+   "p2 cbr 100000",
+   "p1 cc"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "0:33:06",
+  "variant": "FT",
+  "players": [
+   "BAKER",
+   "KIM"
+  ],
+  "starting_stacks": [
+   5710000,
+   790000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "actions": [
+   "d dh p1 Td6h",
+   "d dh p2 2h2c",
+   "p2 cbr 100000",
+   "p1 cc",
+   "d db 3cThAs",
+   "p1 cc",
+   "p2 cbr 50000",
+   "p1 cbr 100000",
+   "p2 f"
+  ],
+  "pot": 350000,
+  "error": null
+ },
+ {
+  "time": "0:34:18",
+  "variant": "FT",
+  "players": [
+   "KIM",
+   "BAKER"
+  ],
+  "starting_stacks": [
+   640000,
+   5860000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "actions": [
+   "d dh p1 7d4h",
+   "d dh p2 KhJd",
+   "p2 cbr 100000",
+   "p1 cc",
+   "d db 4d5d6h",
+   "p1 cc",
+   "p2 cc",
+   "d db 9d",
+   "p1 cbr 100000",
+   "p2 cc",
+   "d db Jc",
+   "p1 cc",
+   "p2 cbr 100000",
+   "p1 cc"
+  ],
+  "pot": 600000,
+  "error": null
+ },
+ {
+  "time": "0:35:30",
+  "variant": "FT",
+  "players": [
+   "BAKER",
+   "KIM"
+  ],
+  "starting_stacks": [
+   6160000,
+   340000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "actions": [
+   "d dh p1 Ks3h",
+   "d dh p2 As4s",
+   "p2 cbr 100000",
+   "p1 cc",
+   "d db 2c6c6s",
+   "p1 cc",
+   "p2 cbr 50000",
+   "p1 cc",
+   "d db 4c",
+   "p1 cc",
+   "p2 cbr 100000",
+   "p1 cbr 200000",
+   "p2 cc",
+   "d db 9c"
+  ],
+  "pot": 680000,
+  "error": null
+ },
+ {
+  "time": "0:39:18",
+  "variant": "FT",
+  "players": [
+   "KIM",
+   "BAKER"
+  ],
+  "starting_stacks": [
+   680000,
+   5820000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "actions": [
+   "d dh p1 Jh9h",
+   "d dh p2 Jc7d",
+   "p2 cbr 100000",
+   "p1 cc",
+   "d db 3s8d7h",
+   "p1 cc",
+   "p2 cbr 50000",
+   "p1 cbr 100000",
+   "p2 cbr 150000",
+   "p1 cc",
+   "d db Qc",
+   "p1 cc",
+   "p2 cbr 100000",
+   "p1 f"
+  ],
+  "pot": 600000,
+  "error": null
+ },
+ {
+  "time": "0:40:06",
+  "variant": "FT",
+  "players": [
+   "BAKER",
+   "KIM"
+  ],
+  "starting_stacks": [
+   6145000,
+   355000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "actions": [
+   "d dh p1 JhJd",
+   "d dh p2 Ad9d",
+   "p2 cbr 100000",
+   "p1 cbr 150000",
+   "p2 cc",
+   "d db 8h9s2d",
+   "p1 cbr 50000",
+   "p2 cbr 100000",
+   "p1 cbr 150000",
+   "p2 cbr 205000",
+   "p1 cc",
+   "d db 4d",
+   "d db 7h"
+  ],
+  "pot": 710000,
+  "error": "ValueError('Unable to repair the hand history')"
+ }
+]

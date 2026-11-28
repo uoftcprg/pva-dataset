@@ -1,0 +1,2053 @@
+[1]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0, 0]
+small_bet = 120000
+big_bet = 240000
+starting_stacks = [4240000, 2735000, 5710000, 1175000, 540000, 4790000, 390000, 1755000]
+actions = ['d dh p1 Ad9s5s2c', 'd dh p2 Qh8d3h3c', 'd dh p3 AsQsJc5c', 'd dh p4 KdJhTh5h', 'd dh p5 QdJs8h6h', 'd dh p6 9h9c7s4d', 'd dh p7 Jd7h7d6c', 'd dh p8 AhTc6s2s', 'p3 cbr 240000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cc', 'p1 cc', 'p2 f', 'd db Ac5dKh', 'p1 cc', 'p3 cbr 120000', 'p8 f', 'p1 cc', 'd db 2d', 'p1 cc', 'p3 cc', 'd db 8c', 'p1 cc', 'p3 cc', 'p1 sm Ad9s5s2c', 'p3 sm AsQsJc5c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 1
+players = ['ADCOCK', 'HELLMUTH', 'JUVANCIC', 'LAMBE', 'HUBBARD', 'EDENGREN', 'CHU', 'SEIDENSTICKER']
+finishing_stacks = [4420000, 2615000, 5890000, 1175000, 540000, 4790000, 390000, 1515000]
+_time = '0:01:08'
+
+[2]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0, 0]
+small_bet = 120000
+big_bet = 240000
+starting_stacks = [2615000, 5890000, 1175000, 540000, 4790000, 390000, 1515000, 4420000]
+actions = ['d dh p1 6c5d3s3d', 'd dh p2 KsQc8s2c', 'd dh p3 KdTc4d2d', 'd dh p4 Ad8d5s2s', 'd dh p5 Ac6h5h4h', 'd dh p6 QdTs9s6s', 'd dh p7 KhJcTd2h', 'd dh p8 ????????', 'p3 f', 'p4 cbr 240000', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 cc', 'd db As9hJh', 'p2 cc', 'p4 cc', 'd db Th', 'p2 cc', 'p4 cc', 'd db Ah', 'p2 cbr 240000', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 2
+players = ['HELLMUTH', 'JUVANCIC', 'LAMBE', 'HUBBARD', 'EDENGREN', 'CHU', 'SEIDENSTICKER', 'ADCOCK']
+finishing_stacks = [2555000, 6190000, 1175000, 300000, 4790000, 390000, 1515000, 4420000]
+_time = '0:03:56'
+
+[3]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0, 0]
+small_bet = 120000
+big_bet = 240000
+starting_stacks = [6190000, 1175000, 300000, 4790000, 390000, 1515000, 4420000, 2555000]
+actions = ['d dh p1 Jh7h5c2s', 'd dh p2 Td7d5d2h', 'd dh p3 9h8s4d4c', 'd dh p4 Jd8c3s2c', 'd dh p5 AcQsQc4s', 'd dh p6 Kc7s7c5s', 'd dh p7 ????????', 'd dh p8 KdQh8h2d', 'p3 f', 'p4 f', 'p5 cbr 240000', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 3
+players = ['JUVANCIC', 'LAMBE', 'HUBBARD', 'EDENGREN', 'CHU', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH']
+finishing_stacks = [6130000, 1055000, 300000, 4790000, 570000, 1515000, 4420000, 2555000]
+_time = '0:06:04'
+
+[4]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0, 0]
+small_bet = 120000
+big_bet = 240000
+starting_stacks = [330000, 4790000, 570000, 1515000, 4420000, 2585000, 6130000, 995000]
+actions = ['d dh p1 KsJs3c2s', 'd dh p2 JcTd9d7h', 'd dh p3 8h5s4s3s', 'd dh p4 KdKcQh9s', 'd dh p5 Jd7s3h2h', 'd dh p6 Jh6s4d2c', 'd dh p7 AsQs5d3d', 'd dh p8 KhTh6d4c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 240000', 'p8 f', 'p1 f', 'p2 cc', 'd db 6hAc9c', 'p2 cc', 'p7 cbr 120000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 4
+players = ['HUBBARD', 'EDENGREN', 'CHU', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH', 'JUVANCIC', 'LAMBE']
+finishing_stacks = [270000, 4550000, 570000, 1515000, 4420000, 2585000, 6430000, 995000]
+_time = '0:10:46'
+
+[5]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0, 0, 0, 0]
+small_bet = 120000
+big_bet = 240000
+starting_stacks = [4550000, 570000, 1515000, 4420000, 2585000, 6430000, 995000, 270000]
+actions = ['d dh p1 9d7h6s4s', 'd dh p2 Td7d6c3h', 'd dh p3 Ah5s4d3s', 'd dh p4 KdQdJc8c', 'd dh p5 KhQsQcJd', 'd dh p6 AdKc3c2h', 'd dh p7 9s8h7s5c', 'd dh p8 Ac8d7c2d', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 240000', 'p7 f', 'p8 cbr 270000', 'p1 f', 'p2 f', 'p6 cc', 'p8 sm Ac8d7c2d', 'p6 sm AdKc3c2h', 'd db 5h3dTc', 'd db 5d', 'd db Js']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 5
+players = ['EDENGREN', 'CHU', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH', 'JUVANCIC', 'LAMBE', 'HUBBARD']
+finishing_stacks = [4490000, 450000, 1515000, 4420000, 2585000, 6880000, 995000, 0]
+_time = '0:12:48'
+
+[6]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [80000, 150000, 0, 0, 0, 0, 0]
+small_bet = 150000
+big_bet = 300000
+starting_stacks = [450000, 1515000, 4420000, 2585000, 6880000, 995000, 4490000]
+actions = ['d dh p1 QcTc5d4c', 'd dh p2 AdKsQh7c', 'd dh p3 KhKdJc7d', 'd dh p4 Td5s4h3d', 'd dh p5 9d8h2h2d', 'd dh p6 AsJsTh7s', 'd dh p7 9h8d8c2c', 'p3 cbr 300000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 6
+players = ['CHU', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH', 'JUVANCIC', 'LAMBE', 'EDENGREN']
+finishing_stacks = [370000, 1365000, 4650000, 2585000, 6880000, 995000, 4490000]
+_time = '0:16:48'
+
+[7]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [80000, 150000, 0, 0, 0, 0, 0]
+small_bet = 150000
+big_bet = 300000
+starting_stacks = [1365000, 4650000, 2585000, 6880000, 995000, 4490000, 370000]
+actions = ['d dh p1 5d4h4c2h', 'd dh p2 Qd9d6h2d', 'd dh p3 8s6c3s3h', 'd dh p4 Ah8c4s4d', 'd dh p5 KsJcTh6d', 'd dh p6 TdTc8d5s', 'd dh p7 JsJd8h2s', 'p3 f', 'p4 cbr 300000', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 7
+players = ['SEIDENSTICKER', 'ADCOCK', 'HELLMUTH', 'JUVANCIC', 'LAMBE', 'EDENGREN', 'CHU']
+finishing_stacks = [1285000, 4500000, 2585000, 7110000, 995000, 4490000, 370000]
+_time = '0:18:02'
+
+[8]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [4500000, 2585000, 7110000, 995000, 4490000, 370000, 1285000]
+actions = ['d dh p1 9h9c7s6c4d', 'd dh p2 AsKs5d3c2h', 'd dh p3 KhJhJc5h3s', 'd dh p4 QsJs8h6h4s', 'd dh p5 AcQcJd8s3d', 'd dh p6 AhKc5c4h2d', 'd dh p7 ??????????', 'p3 f', 'p4 f', 'p5 cbr 250000', 'p6 cbr 370000', 'p7 f', 'p1 f', 'p2 cc', 'p5 cc', 'd db Ts9d7c', 'p2 cc', 'p5 cbr 800000', 'p2 f', 'p5 sm AcQcJd8s3d', 'p6 sm AhKc5c4h2d', 'd db Ad', 'd db 6s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 8
+players = ['ADCOCK', 'HELLMUTH', 'JUVANCIC', 'LAMBE', 'EDENGREN', 'CHU', 'SEIDENSTICKER']
+finishing_stacks = [4460000, 2135000, 7110000, 995000, 4735000, 615000, 1285000]
+_time = '0:19:30'
+
+[9]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [2135000, 7110000, 995000, 4735000, 615000, 1285000, 4460000]
+actions = ['d dh p1 7d4d3c2s2d', 'd dh p2 KdQdQcTc7h', 'd dh p3 ??????????', 'd dh p4 AhKhTs5h4h', 'd dh p5 ??????????', 'd dh p6 Th8s5c4s3s', 'd dh p7 AsTd6h5s3h', 'p3 f', 'p4 cbr 180000', 'p5 f', 'p6 f', 'p7 cc', 'p1 f', 'p2 cc', 'd db Jd7c8d', 'p2 cc', 'p4 cc', 'p7 cc', 'd db Ac', 'p2 cbr 250000', 'p4 f', 'p7 cc', 'd db 9h', 'p2 cc', 'p7 cc', 'p2 sm KdQdQcTc7h', 'p7 sm AsTd6h5s3h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 9
+players = ['HELLMUTH', 'JUVANCIC', 'LAMBE', 'EDENGREN', 'CHU', 'SEIDENSTICKER', 'ADCOCK']
+finishing_stacks = [2095000, 7180000, 995000, 4555000, 615000, 1285000, 4610000]
+_time = '0:24:12'
+
+[10]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [7180000, 995000, 4555000, 615000, 1285000, 4610000, 2095000]
+actions = ['d dh p1 QcTd7s4c3s', 'd dh p2 Qd9d7c5h3h', 'd dh p3 As9s6s3d2s', 'd dh p4 ??????????', 'd dh p5 AhJc9h8s4d', 'd dh p6 ??????????', 'd dh p7 KhQsQh8h8c', 'p3 cbr 180000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 10
+players = ['JUVANCIC', 'LAMBE', 'EDENGREN', 'CHU', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH']
+finishing_stacks = [7140000, 835000, 4755000, 615000, 1285000, 4610000, 2095000]
+_time = '0:28:22'
+
+[11]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [835000, 4755000, 615000, 1285000, 4610000, 2095000, 7140000]
+actions = ['d dh p1 Tc9s8h6c2s', 'd dh p2 AsKd9h8c7c', 'd dh p3 QsTh6d5s5h', 'd dh p4 Td9c7h4s4c', 'd dh p5 ??????????', 'd dh p6 ??????????', 'd dh p7 AcKc9d8s3d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 250000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 11
+players = ['LAMBE', 'EDENGREN', 'CHU', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH', 'JUVANCIC']
+finishing_stacks = [795000, 4595000, 615000, 1285000, 4610000, 2095000, 7340000]
+_time = '0:31:10'
+
+[12]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [4595000, 615000, 1285000, 4610000, 2095000, 7340000, 795000]
+actions = ['d dh p1 AhJs7h4h2s', 'd dh p2 QdTd8d6c5d', 'd dh p3 AdKh6h4s2d', 'd dh p4 AsJh8h5h3s', 'd dh p5 QhJd9h7s2c', 'd dh p6 KdTsTh8s4d', 'd dh p7 Qs7d7c6d3h', 'p3 cbr 175000', 'p4 cc', 'p5 f', 'p6 f', 'p7 f', 'p1 cc', 'p2 f', 'd db 5c4c8c', 'p1 cc', 'p3 cbr 500000', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 12
+players = ['EDENGREN', 'CHU', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH', 'JUVANCIC', 'LAMBE']
+finishing_stacks = [4420000, 455000, 1795000, 4435000, 2095000, 7340000, 795000]
+_time = '0:32:52'
+
+[13]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [455000, 1795000, 4435000, 2095000, 7340000, 795000, 4420000]
+actions = ['d dh p1 AsKcTd7s6h', 'd dh p2 KhQh8h4s4h', 'd dh p3 ??????????', 'd dh p4 ??????????', 'd dh p5 Kd8s8d5d3h', 'd dh p6 Jc7h5c4c3d', 'd dh p7 KsTs6c4d2c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 180000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 13
+players = ['CHU', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH', 'JUVANCIC', 'LAMBE', 'EDENGREN']
+finishing_stacks = [415000, 1635000, 4435000, 2095000, 7340000, 795000, 4620000]
+_time = '0:35:48'
+
+[14]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [1635000, 4435000, 2095000, 7340000, 795000, 4620000, 415000]
+actions = ['d dh p1 KhTc8c6d5h', 'd dh p2 QdTh6s5s5c', 'd dh p3 ??????????', 'd dh p4 KcQsTs3h2c', 'd dh p5 AcJc9h9c4h', 'd dh p6 KsKd4c3d2s', 'd dh p7 AhQcJd6c2d', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 220000', 'p7 cbr 415000', 'p1 f', 'p2 f', 'p6 cc', 'p7 sm AhQcJd6c2d', 'p6 sm KsKd4c3d2s', 'd db 7h8dAd', 'd db 9d', 'd db Js']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 14
+players = ['SEIDENSTICKER', 'ADCOCK', 'HELLMUTH', 'JUVANCIC', 'LAMBE', 'EDENGREN', 'CHU']
+finishing_stacks = [1595000, 4275000, 2095000, 7340000, 795000, 5235000, 0]
+_time = '0:37:34'
+
+[15]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [4275000, 2095000, 7340000, 795000, 5235000, 1595000]
+actions = ['d dh p1 Ah9s9c6s3s', 'd dh p2 QsQdTd6d2c', 'd dh p3 AcJdJcTs3d', 'd dh p4 KsKd9h8s8h', 'd dh p5 AsAdTh6c4c', 'd dh p6 Kh8d7c6h4h', 'p3 cbr 250000', 'p4 f', 'p5 cc', 'p6 f', 'p1 f', 'p2 f', 'd db 2hJhQc', 'p3 cbr 200000', 'p5 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 15
+players = ['ADCOCK', 'HELLMUTH', 'JUVANCIC', 'LAMBE', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [4235000, 1935000, 7790000, 795000, 4985000, 1595000]
+_time = '0:41:08'
+
+[16]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [1935000, 7790000, 795000, 4985000, 1595000, 4235000]
+actions = ['d dh p1 AdTc6s5s', 'd dh p2 QhJs9h3c', 'd dh p3 KcJc8s3d', 'd dh p4 ????????', 'd dh p5 KdTh7h2s', 'd dh p6 AsQc4h2c', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 250000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 16
+players = ['HELLMUTH', 'JUVANCIC', 'LAMBE', 'EDENGREN', 'SEIDENSTICKER', 'ADCOCK']
+finishing_stacks = [1895000, 7630000, 795000, 4985000, 1595000, 4435000]
+_time = '0:43:32'
+
+[17]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [7630000, 795000, 4985000, 1595000, 4435000, 1895000]
+actions = ['d dh p1 Ts9h7h3s', 'd dh p2 8s8d8c5h', 'd dh p3 Jh9s7s7d', 'd dh p4 Qc6d5s4s', 'd dh p5 QsQd4d3h', 'd dh p6 AsQh8h6h', 'p3 f', 'p4 f', 'p5 cbr 250000', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 17
+players = ['JUVANCIC', 'LAMBE', 'EDENGREN', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH']
+finishing_stacks = [7590000, 635000, 4985000, 1595000, 4635000, 1895000]
+_time = '0:44:40'
+
+[18]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [635000, 4985000, 1595000, 4635000, 1895000, 7590000]
+actions = ['d dh p1 Qd8h7c2c', 'd dh p2 Ks9c8s4d', 'd dh p3 AsJc5d3s', 'd dh p4 KdQhTh7d', 'd dh p5 Kh5h5c2h', 'd dh p6 Kc6h3d3c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 18
+players = ['LAMBE', 'EDENGREN', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH', 'JUVANCIC']
+finishing_stacks = [595000, 5025000, 1595000, 4635000, 1895000, 7590000]
+_time = '0:46:06'
+
+[19]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [5025000, 1595000, 4635000, 1895000, 7590000, 595000]
+actions = ['d dh p1 KcJh9d3d', 'd dh p2 QsQd6c4h', 'd dh p3 ????????', 'd dh p4 9s8d5s5c', 'd dh p5 Js7s7d3h', 'd dh p6 Ah7c4d3s', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 160000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 19
+players = ['EDENGREN', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH', 'JUVANCIC', 'LAMBE']
+finishing_stacks = [4985000, 1435000, 4635000, 1895000, 7590000, 795000]
+_time = '0:47:34'
+
+[20]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [1435000, 4635000, 1895000, 7590000, 795000, 4985000]
+actions = ['d dh p1 KsKc9s3d', 'd dh p2 9h9c6s5d', 'd dh p3 AdKd9d2h', 'd dh p4 AcQc4c2s', 'd dh p5 QsJs7c6c', 'd dh p6 QdJh4h2c', 'p3 cbr 200000', 'p4 cc', 'p5 f', 'p6 f', 'p1 f', 'p2 f', 'd db TcQh7h', 'p3 cc', 'p4 cc', 'd db 5s', 'p3 cc', 'p4 cbr 500000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 20
+players = ['SEIDENSTICKER', 'ADCOCK', 'HELLMUTH', 'JUVANCIC', 'LAMBE', 'EDENGREN']
+finishing_stacks = [1395000, 4475000, 1695000, 7990000, 795000, 4985000]
+_time = '0:48:50'
+
+[21]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [4475000, 1695000, 7990000, 795000, 4985000, 1395000]
+actions = ['d dh p1 AhTh4s2s', 'd dh p2 JsTsTd9s', 'd dh p3 Kd8c6c4c', 'd dh p4 Tc8h3d2c', 'd dh p5 Ad7s6d5h', 'd dh p6 Ks9c8s3h', 'p3 f', 'p4 f', 'p5 cbr 250000', 'p6 f', 'p1 cbr 830000', 'p2 f', 'p5 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 21
+players = ['ADCOCK', 'HELLMUTH', 'JUVANCIC', 'LAMBE', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [4885000, 1535000, 7990000, 795000, 4735000, 1395000]
+_time = '0:51:34'
+
+[22]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [1535000, 7990000, 795000, 4735000, 1395000, 4885000]
+actions = ['d dh p1 Qd7s7d3h', 'd dh p2 AsQh8h8c', 'd dh p3 8d5d4d2h', 'd dh p4 KcTd8s7h', 'd dh p5 KdTh6s3c', 'd dh p6 Js9d6c5c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cc', 'p2 cc', 'd db QcJh3d', 'p1 cbr 125000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 22
+players = ['HELLMUTH', 'JUVANCIC', 'LAMBE', 'EDENGREN', 'SEIDENSTICKER', 'ADCOCK']
+finishing_stacks = [1695000, 7830000, 795000, 4735000, 1395000, 4885000]
+_time = '0:53:00'
+
+[23]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0, 0, 0]
+min_bet = 80000
+starting_stacks = [7830000, 795000, 4735000, 1395000, 4885000, 1695000]
+actions = ['d dh p1 AdJh6c3c', 'd dh p2 Ts7s7c4s', 'd dh p3 Kh8h6h5s', 'd dh p4 KsQc5h5c', 'd dh p5 ????????', 'd dh p6 Kc6d5d2d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 240000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 23
+players = ['JUVANCIC', 'LAMBE', 'EDENGREN', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH']
+finishing_stacks = [7990000, 635000, 4735000, 1395000, 4885000, 1695000]
+_time = '0:54:48'
+
+[24]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [80000, 150000, 0, 0, 0, 0]
+small_bet = 150000
+big_bet = 300000
+starting_stacks = [635000, 4735000, 1395000, 4885000, 1695000, 7990000]
+actions = ['d dh p1 AcQh8s3s', 'd dh p2 9d7c2s2c', 'd dh p3 AsTh8h4h', 'd dh p4 ????????', 'd dh p5 AdKsQs3c', 'd dh p6 Td9h6h5h', 'p3 f', 'p4 f', 'p5 cbr 300000', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 24
+players = ['LAMBE', 'EDENGREN', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH', 'JUVANCIC']
+finishing_stacks = [555000, 4585000, 1395000, 4885000, 1925000, 7990000]
+_time = '0:56:42'
+
+[25]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [80000, 150000, 0, 0, 0, 0]
+small_bet = 150000
+big_bet = 300000
+starting_stacks = [4585000, 1395000, 4885000, 1925000, 7990000, 555000]
+actions = ['d dh p1 Qh4s4d2c', 'd dh p2 9s7c4h3h', 'd dh p3 5d3s3d2h', 'd dh p4 Td6d5h3c', 'd dh p5 AsAcKh5c', 'd dh p6 KdTh9c6s', 'p3 f', 'p4 f', 'p5 cbr 300000', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 25
+players = ['EDENGREN', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH', 'JUVANCIC', 'LAMBE']
+finishing_stacks = [4505000, 1245000, 4885000, 1925000, 8220000, 555000]
+_time = '0:57:30'
+
+[26]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [80000, 150000, 0, 0, 0, 0]
+small_bet = 150000
+big_bet = 300000
+starting_stacks = [1245000, 4885000, 1925000, 8220000, 555000, 4505000]
+actions = ['d dh p1 AhAdTsTh', 'd dh p2 9d6h4d2c', 'd dh p3 QcJd7d5s', 'd dh p4 Kh9s6s6d', 'd dh p5 7s7h5c3s', 'd dh p6 AsQs8s8c', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 300000', 'p1 cbr 450000', 'p2 f', 'p6 cc', 'd db 3h2dKd', 'p1 cc', 'p6 cc', 'd db 8d', 'p1 cbr 300000', 'p6 cc', 'd db 4s', 'p1 cc', 'p6 cc', 'p1 sm AhAdTsTh', 'p6 sm AsQs8s8c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 26
+players = ['SEIDENSTICKER', 'ADCOCK', 'HELLMUTH', 'JUVANCIC', 'LAMBE', 'EDENGREN']
+finishing_stacks = [495000, 4735000, 1925000, 8220000, 555000, 5405000]
+_time = '0:58:42'
+
+[27]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [80000, 150000, 0, 0, 0, 0]
+small_bet = 150000
+big_bet = 300000
+starting_stacks = [1775000, 8335000, 555000, 5405000, 610000, 4655000]
+actions = ['d dh p1 JsTc7h3c', 'd dh p2 Ac6c4s3d', 'd dh p3 AhQcJc7d', 'd dh p4 9s7c5s5c', 'd dh p5 KhKdKcTh', 'd dh p6 Qd5d3h2h', 'p3 cbr 300000', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 cbr 450000', 'p3 cc', 'd db 7s6h9c', 'p2 cbr 150000', 'p3 cc', 'p2 sm Ac6c4s3d', 'p3 sm AhQcJc7d', 'd db As', 'd db 4h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 27
+players = ['HELLMUTH', 'JUVANCIC', 'LAMBE', 'EDENGREN', 'SEIDENSTICKER', 'ADCOCK']
+finishing_stacks = [1695000, 8375000, 595000, 5405000, 610000, 4655000]
+_time = '1:04:42'
+
+[28]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [80000, 150000, 0, 0, 0, 0]
+small_bet = 150000
+big_bet = 300000
+starting_stacks = [8375000, 595000, 5405000, 610000, 4655000, 1695000]
+actions = ['d dh p1 Ks9c6h2h', 'd dh p2 Qc6c5d3c', 'd dh p3 9s8h6s3d', 'd dh p4 QsQd8s8c', 'd dh p5 QhJh6d5s', 'd dh p6 KhJcTs3h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 300000', 'p2 cc', 'd db Ah5cTd', 'p1 cc', 'p2 cc', 'd db 4s', 'p1 cbr 300000', 'p2 cc', 'p1 sm Ks9c6h2h', 'p2 sm Qc6c5d3c', 'd db Js']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 28
+players = ['JUVANCIC', 'LAMBE', 'EDENGREN', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH']
+finishing_stacks = [8375000, 595000, 5405000, 610000, 4655000, 1695000]
+_time = '1:08:36'
+
+[29]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [80000, 150000, 0, 0, 0, 0]
+small_bet = 150000
+big_bet = 300000
+starting_stacks = [595000, 5405000, 610000, 4655000, 1695000, 8375000]
+actions = ['d dh p1 Qh7h6c5s', 'd dh p2 AsQc6d4d', 'd dh p3 KcJc5d2d', 'd dh p4 JsTs8h3s', 'd dh p5 AcJh8c3h', 'd dh p6 TdTc7d2s', 'p3 f', 'p4 f', 'p5 cbr 300000', 'p6 f', 'p1 f', 'p2 cc', 'd db 6hJd9c', 'p2 cbr 150000', 'p5 cbr 300000', 'p2 cc', 'd db 2c', 'p2 cbr 300000', 'p5 cbr 600000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 29
+players = ['LAMBE', 'EDENGREN', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH', 'JUVANCIC']
+finishing_stacks = [515000, 4505000, 610000, 4655000, 2675000, 8375000]
+_time = '1:11:44'
+
+[30]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0]
+small_bet = 200000
+big_bet = 400000
+starting_stacks = [4505000, 610000, 4655000, 2675000, 8375000, 515000]
+actions = ['d dh p1 9h8h3s2s', 'd dh p2 Kd7s6c4d', 'd dh p3 7c6s4c3c', 'd dh p4 QsTc9s9d', 'd dh p5 Jd8s6d5c', 'd dh p6 Th9c8c2c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 400000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 30
+players = ['EDENGREN', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH', 'JUVANCIC', 'LAMBE']
+finishing_stacks = [4705000, 410000, 4655000, 2675000, 8375000, 515000]
+_time = '1:14:48'
+
+[31]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [4655000, 2675000, 8375000, 515000, 4705000, 410000]
+actions = ['d dh p1 Ts8s6c4h2c', 'd dh p2 AsAcJc8d5c', 'd dh p3 AhQs9h7s7c', 'd dh p4 QdThTd5d4c', 'd dh p5 Ks8c7d6s3s', 'd dh p6 JdTc9d2h2d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cc', 'p2 cbr 300000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 31
+players = ['ADCOCK', 'HELLMUTH', 'JUVANCIC', 'LAMBE', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [4555000, 2775000, 8375000, 515000, 4705000, 410000]
+_time = '1:19:24'
+
+[32]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [2775000, 8375000, 515000, 4705000, 410000, 4555000]
+actions = ['d dh p1 Ah8s8h6c5d', 'd dh p2 As9h9d6h5c', 'd dh p3 7d6d4s4d3d', 'd dh p4 QcJhTd6s3h', 'd dh p5 Ad4c3c2s2d', 'd dh p6 QdJsJdTc9c', 'p3 cbr 350000', 'p4 f', 'p5 cbr 410000', 'p6 cc', 'p1 f', 'p2 f', 'p3 cc', 'd db 8c7h5h', 'p3 cbr 105000', 'p6 cc', 'p3 sm 7d6d4s4d3d', 'p5 sm Ad4c3c2s2d', 'p6 sm QdJsJdTc9c', 'd db 7c', 'd db Kh']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 32
+players = ['HELLMUTH', 'JUVANCIC', 'LAMBE', 'EDENGREN', 'SEIDENSTICKER', 'ADCOCK']
+finishing_stacks = [2725000, 8175000, 950000, 4705000, 740000, 4040000]
+_time = '1:20:06'
+
+[33]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [8175000, 950000, 4705000, 740000, 4040000, 2725000]
+actions = ['d dh p1 KdJsJh9h7d', 'd dh p2 AcKh2h2d2c', 'd dh p3 Ad8s4h3c2s', 'd dh p4 ??????????', 'd dh p5 ??????????', 'd dh p6 Td6c5s4s3s', 'p3 cbr 300000', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db 3hQc9s', 'p2 cc', 'p3 cbr 550000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 33
+players = ['JUVANCIC', 'LAMBE', 'EDENGREN', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH']
+finishing_stacks = [8125000, 550000, 5155000, 740000, 4040000, 2725000]
+_time = '1:24:30'
+
+[34]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [550000, 5155000, 740000, 4040000, 2725000, 8125000]
+actions = ['d dh p1 AdTdTc4s4d', 'd dh p2 AhQcTh8h4c', 'd dh p3 AcJd6c5c2s', 'd dh p4 KsKcJs8s6s', 'd dh p5 Qd3s3d3c2c', 'd dh p6 Kh9d7c5h5d', 'p3 cbr 350000', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 34
+players = ['LAMBE', 'EDENGREN', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH', 'JUVANCIC']
+finishing_stacks = [500000, 4955000, 990000, 4040000, 2725000, 8125000]
+_time = '1:26:42'
+
+[35]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [1540000, 4040000, 2725000, 8125000, 4905000]
+actions = ['d dh p1 AhKsJs3s2h', 'd dh p2 KhKc8h8d5h', 'd dh p3 QsQcTc7d2s', 'd dh p4 AsQd9s9d5d', 'd dh p5 Ac9c8c6c4h', 'p3 f', 'p4 f', 'p5 cbr 300000', 'p1 cbr 1000000', 'p2 f', 'p5 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 35
+players = ['SEIDENSTICKER', 'ADCOCK', 'HELLMUTH', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [2040000, 3840000, 2725000, 8125000, 4605000]
+_time = '1:32:30'
+
+[36]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [3840000, 2725000, 8125000, 4605000, 2040000]
+actions = ['d dh p1 AhJd7d6s2d', 'd dh p2 AsQh8c5s2c', 'd dh p3 Qd8h7s6d4s', 'd dh p4 9d6h3d3c2s', 'd dh p5 AdJsTd8d7c', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 300000', 'p2 cc', 'd db KhKsQc', 'p1 cbr 200000', 'p2 cc', 'd db 4h', 'p1 cc', 'p2 cbr 300000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 36
+players = ['ADCOCK', 'HELLMUTH', 'JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [3340000, 3225000, 8125000, 4605000, 2040000]
+_time = '1:34:18'
+
+[37]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [3225000, 8125000, 4605000, 2040000, 3340000]
+actions = ['d dh p1 QcJhJdTh6c', 'd dh p2 Kh9s3s3c2c', 'd dh p3 KdTc9h8d4c', 'd dh p4 As9c8s8h4h', 'd dh p5 ??????????', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db Ks8cTd', 'p1 cc', 'p2 cbr 100000', 'p1 cc', 'd db 3h', 'p1 cc', 'p2 cbr 300000', 'p1 cc', 'd db 4d', 'p1 cc', 'p2 cbr 800000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 37
+players = ['HELLMUTH', 'JUVANCIC', 'EDENGREN', 'SEIDENSTICKER', 'ADCOCK']
+finishing_stacks = [2725000, 8625000, 4605000, 2040000, 3340000]
+_time = '1:37:36'
+
+[38]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [8625000, 4605000, 2040000, 3340000, 2725000]
+actions = ['d dh p1 8h8d5c4d', 'd dh p2 AdJd7c2d', 'd dh p3 KdJc8c2c', 'd dh p4 Qs9s4h2s', 'd dh p5 TsTc9d7h', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db 4cQh9c', 'p1 cc', 'p2 cc', 'd db 6c', 'p1 cbr 200000', 'p2 cc', 'd db Js', 'p1 cbr 200000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 38
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH']
+finishing_stacks = [9025000, 4205000, 2040000, 3340000, 2725000]
+_time = '1:40:54'
+
+[39]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [4205000, 2040000, 3340000, 2725000, 9025000]
+actions = ['d dh p1 ThTd5s2d', 'd dh p2 AsJs8s7s', 'd dh p3 8c6d4c3d', 'd dh p4 Kh7d7c6s', 'd dh p5 QdJd7h2s', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 300000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 39
+players = ['EDENGREN', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH', 'JUVANCIC']
+finishing_stacks = [4405000, 1840000, 3340000, 2725000, 9025000]
+_time = '1:43:36'
+
+[40]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [1840000, 3340000, 2725000, 9025000, 4405000]
+actions = ['d dh p1 Kh8h6d3h', 'd dh p2 Th9h7h7c', 'd dh p3 AcKd4c2c', 'd dh p4 8s8d4s4d', 'd dh p5 As6h6c4h', 'p3 cbr 275000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 40
+players = ['SEIDENSTICKER', 'ADCOCK', 'HELLMUTH', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [1790000, 3140000, 2975000, 9025000, 4405000]
+_time = '1:45:00'
+
+[41]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [3140000, 2975000, 9025000, 4405000, 1790000]
+actions = ['d dh p1 KhJcTd9h', 'd dh p2 AsQc8s2d', 'd dh p3 AcKc8h3d', 'd dh p4 6d5c4d2s', 'd dh p5 Kd9s8c7s', 'p3 cbr 250000', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db 3h5hQd', 'p1 cc', 'p2 cbr 850000', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 41
+players = ['ADCOCK', 'HELLMUTH', 'JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [2890000, 3475000, 8775000, 4405000, 1790000]
+_time = '1:46:36'
+
+[42]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [3475000, 8775000, 4405000, 1790000, 2890000]
+actions = ['d dh p1 QhTs6d2d', 'd dh p2 Js8s8h6h', 'd dh p3 AcKcJh4c', 'd dh p4 AsAdKsQd', 'd dh p5 AhTdTc5s', 'p3 cbr 300000', 'p4 cbr 1050000', 'p5 f', 'p1 f', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 42
+players = ['HELLMUTH', 'JUVANCIC', 'EDENGREN', 'SEIDENSTICKER', 'ADCOCK']
+finishing_stacks = [3425000, 8575000, 4105000, 2340000, 2890000]
+_time = '1:47:54'
+
+[43]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [8575000, 4105000, 2340000, 2890000, 3425000]
+actions = ['d dh p1 KdJs5d4h', 'd dh p2 AsAhKc8h', 'd dh p3 Th9h4s3s', 'd dh p4 Ad7s5c2d', 'd dh p5 QsQh9d3c', 'p3 f', 'p4 cbr 350000', 'p5 f', 'p1 f', 'p2 cbr 1200000', 'p4 cbr 2890000', 'p2 cc', 'p4 sm Ad7s5c2d', 'p2 sm AsAhKc8h', 'd db TsKhTd', 'd db Ac', 'd db 4c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 43
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER', 'ADCOCK', 'HELLMUTH']
+finishing_stacks = [8525000, 7045000, 2340000, 0, 3425000]
+_time = '1:49:18'
+
+[44]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0]
+min_bet = 100000
+starting_stacks = [7045000, 2340000, 3425000, 8525000]
+actions = ['d dh p1 KsJh6d5d', 'd dh p2 6s6c5h4s', 'd dh p3 AdKh8s2s', 'd dh p4 JcTc3h2d', 'p3 cbr 250000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 44
+players = ['EDENGREN', 'SEIDENSTICKER', 'HELLMUTH', 'JUVANCIC']
+finishing_stacks = [6995000, 2140000, 3675000, 8525000]
+_time = '1:53:48'
+
+[45]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0]
+min_bet = 100000
+starting_stacks = [2140000, 3675000, 8525000, 6995000]
+actions = ['d dh p1 AdKdTs3d', 'd dh p2 Jc8d6h3c', 'd dh p3 KhQcJs4s', 'd dh p4 As8s8c4d', 'p3 f', 'p4 cbr 300000', 'p1 cc', 'p2 f', 'd db 3hJd2c', 'p1 cc', 'p4 cbr 500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 45
+players = ['SEIDENSTICKER', 'HELLMUTH', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [1840000, 3475000, 8525000, 7495000]
+_time = '1:54:24'
+
+[46]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+small_bet = 200000
+big_bet = 400000
+starting_stacks = [3475000, 8525000, 7495000, 1840000]
+actions = ['d dh p1 KhKd5s5h', 'd dh p2 KsKc7d4h', 'd dh p3 JsJcTd9s', 'd dh p4 ????????', 'p3 f', 'p4 f', 'p1 cbr 400000', 'p2 cc', 'd db 9hAd4c', 'p1 cbr 200000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 46
+players = ['HELLMUTH', 'JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [3875000, 8125000, 7495000, 1840000]
+_time = '1:56:54'
+
+[47]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+small_bet = 200000
+big_bet = 400000
+starting_stacks = [8125000, 7495000, 1840000, 3875000]
+actions = ['d dh p1 Qs4s2s2d', 'd dh p2 7s5d3h3d', 'd dh p3 Jd8h8c5c', 'd dh p4 Qd6h5h4c', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 47
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER', 'HELLMUTH']
+finishing_stacks = [8025000, 7595000, 1840000, 3875000]
+_time = '1:57:36'
+
+[48]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+small_bet = 200000
+big_bet = 400000
+starting_stacks = [7595000, 1840000, 3875000, 8025000]
+actions = ['d dh p1 Th9d8c6h', 'd dh p2 Ks5d4s2h', 'd dh p3 Jc9h6s6c', 'd dh p4 Jd7s7d5h', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 48
+players = ['EDENGREN', 'SEIDENSTICKER', 'HELLMUTH', 'JUVANCIC']
+finishing_stacks = [7495000, 1940000, 3875000, 8025000]
+_time = '1:59:00'
+
+[49]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+small_bet = 200000
+big_bet = 400000
+starting_stacks = [1940000, 3875000, 8025000, 7495000]
+actions = ['d dh p1 KsTd7d3h', 'd dh p2 9h8h4h2d', 'd dh p3 QsJc9c5d', 'd dh p4 Ts8d8c5c', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 49
+players = ['SEIDENSTICKER', 'HELLMUTH', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [1840000, 3975000, 8025000, 7495000]
+_time = '1:59:30'
+
+[50]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+small_bet = 200000
+big_bet = 400000
+starting_stacks = [3975000, 8025000, 7495000, 1840000]
+actions = ['d dh p1 AsQh7d3s', 'd dh p2 KhKdTc4h', 'd dh p3 Qd7h5s3d', 'd dh p4 Jh8c7s2d', 'p3 f', 'p4 f', 'p1 cbr 400000', 'p2 cc', 'd db 2c4c5d', 'p1 cc', 'p2 cc', 'd db 6c', 'p1 cbr 400000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 50
+players = ['HELLMUTH', 'JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [4375000, 7625000, 7495000, 1840000]
+_time = '2:00:24'
+
+[51]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+small_bet = 200000
+big_bet = 400000
+starting_stacks = [7625000, 7495000, 1840000, 4375000]
+actions = ['d dh p1 6c5s4d3d', 'd dh p2 QsJd7c5h', 'd dh p3 ????????', 'd dh p4 AhKsQc9h', 'p3 f', 'p4 cbr 400000', 'p1 cc', 'p2 f', 'd db TcThAd', 'p1 cc', 'p4 cbr 200000', 'p1 cbr 400000', 'p4 cc', 'd db 3h', 'p1 cbr 400000', 'p4 cc', 'd db 8c', 'p1 cbr 400000', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 51
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER', 'HELLMUTH']
+finishing_stacks = [9025000, 7295000, 1840000, 3175000]
+_time = '2:02:24'
+
+[52]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+small_bet = 200000
+big_bet = 400000
+starting_stacks = [7295000, 1840000, 3175000, 9025000]
+actions = ['d dh p1 QhQcJsTh', 'd dh p2 Ks8c7d4h', 'd dh p3 8h8d5h2d', 'd dh p4 JhJcTs9s', 'p3 f', 'p4 f', 'p1 cbr 400000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 52
+players = ['EDENGREN', 'SEIDENSTICKER', 'HELLMUTH', 'JUVANCIC']
+finishing_stacks = [7495000, 1640000, 3175000, 9025000]
+_time = '2:05:12'
+
+[53]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+small_bet = 200000
+big_bet = 400000
+starting_stacks = [1640000, 3175000, 9025000, 7495000]
+actions = ['d dh p1 AcKcTh9h', 'd dh p2 9c8c7s4d', 'd dh p3 Qh3s3c2s', 'd dh p4 Ad6d3d2d', 'p3 f', 'p4 cbr 400000', 'p1 cc', 'p2 f', 'd db 4sQd4h', 'p1 cc', 'p4 cc', 'd db 9s', 'p1 cc', 'p4 cc', 'd db Tc', 'p1 cc', 'p4 cc', 'p1 sm AcKcTh9h', 'p4 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 53
+players = ['SEIDENSTICKER', 'HELLMUTH', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [2240000, 2975000, 9025000, 7095000]
+_time = '2:06:12'
+
+[54]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0]
+min_bet = 100000
+starting_stacks = [2975000, 9025000, 7095000, 2240000]
+actions = ['d dh p1 KcQsTh9s5s', 'd dh p2 Kh9h7s6s2d', 'd dh p3 AdKdJh6d5d', 'd dh p4 Td6h4s3d2h', 'p3 f', 'p4 f', 'p1 cc', 'p2 cbr 300000', 'p1 cc', 'd db 7h6c3h', 'p1 cc', 'p2 cbr 300000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 54
+players = ['HELLMUTH', 'JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [2675000, 9325000, 7095000, 2240000]
+_time = '2:09:00'
+
+[55]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0]
+min_bet = 100000
+starting_stacks = [9325000, 7095000, 2240000, 2675000]
+actions = ['d dh p1 AhKd9c7d6c', 'd dh p2 Ks8s7h4h3s', 'd dh p3 Th9s7c4s2d', 'd dh p4 Qd8h7s6h4d', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 55
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER', 'HELLMUTH']
+finishing_stacks = [9275000, 7145000, 2240000, 2675000]
+_time = '2:10:18'
+
+[56]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0]
+min_bet = 100000
+starting_stacks = [7145000, 2240000, 2675000, 9275000]
+actions = ['d dh p1 AsQcJd9s5d', 'd dh p2 KdQhTd3h2h', 'd dh p3 JhThTc3d2d', 'd dh p4 Kc9h5s5h4d', 'p3 f', 'p4 f', 'p1 cc', 'p2 cc', 'd db AhJc8d', 'p1 cbr 300000', 'p2 cbr 900000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 56
+players = ['EDENGREN', 'SEIDENSTICKER', 'HELLMUTH', 'JUVANCIC']
+finishing_stacks = [6745000, 2640000, 2675000, 9275000]
+_time = '2:11:48'
+
+[57]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0]
+min_bet = 120000
+starting_stacks = [2640000, 2675000, 9275000, 6745000]
+actions = ['d dh p1 Ts8h7s5s2h', 'd dh p2 Ad8s3s3h2c', 'd dh p3 KdQcJdThTc', 'd dh p4 AsJc9c6h4c', 'p3 cc', 'p4 f', 'p1 cc', 'p2 cc', 'd db 8c5dQd', 'p1 cc', 'p2 cbr 480000', 'p3 cc', 'p1 f', 'd db Kc', 'p2 cc', 'p3 cbr 1440000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 57
+players = ['SEIDENSTICKER', 'HELLMUTH', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [2520000, 1955000, 10115000, 6745000]
+_time = '2:14:12'
+
+[58]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0]
+min_bet = 120000
+starting_stacks = [1955000, 10115000, 6745000, 2520000]
+actions = ['d dh p1 Kd8h7c4s4h', 'd dh p2 AsTh8c7h3h', 'd dh p3 AdKsQd4c3s', 'd dh p4 9s8d6d3d3c', 'p3 cbr 350000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 58
+players = ['HELLMUTH', 'JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [1895000, 9875000, 7045000, 2520000]
+_time = '2:18:42'
+
+[59]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0]
+min_bet = 120000
+starting_stacks = [9875000, 7045000, 2520000, 1895000]
+actions = ['d dh p1 QsTs7c4s3h', 'd dh p2 9s9h8d6s2s', 'd dh p3 AsQd8s6h2c', 'd dh p4 JhJcTh5d2d', 'p3 cbr 300000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 59
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER', 'HELLMUTH']
+finishing_stacks = [9815000, 6805000, 2820000, 1895000]
+_time = '2:19:48'
+
+[60]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0]
+min_bet = 120000
+starting_stacks = [4185000, 1895000, 8510000, 6745000]
+actions = ['d dh p1 QhJd7s3d2h', 'd dh p2 KsJsJcThTd', 'd dh p3 Ac9d7h6d3s', 'd dh p4 KdQdTc8d4s', 'p3 f', 'p4 f', 'p1 cc', 'p2 cc', 'd db 7d5c9h', 'p1 cc', 'p2 cc', 'd db 4h', 'p1 cbr 150000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 60
+players = ['SEIDENSTICKER', 'HELLMUTH', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [4425000, 1655000, 8510000, 6745000]
+_time = '2:26:36'
+
+[61]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0]
+min_bet = 120000
+starting_stacks = [1655000, 8510000, 6745000, 4425000]
+actions = ['d dh p1 Qs9d6h5d3d', 'd dh p2 KcQc8s8c7d', 'd dh p3 ??????????', 'd dh p4 AsTh7s5h4c', 'p3 f', 'p4 cc', 'p1 cc', 'p2 cc', 'd db Kd9hTd', 'p1 cc', 'p2 cc', 'p4 cc', 'd db 8h', 'p1 cbr 275000', 'p2 f', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 61
+players = ['HELLMUTH', 'JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [2015000, 8270000, 6745000, 4305000]
+_time = '2:30:18'
+
+[62]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0]
+min_bet = 120000
+starting_stacks = [8270000, 6745000, 4305000, 2015000]
+actions = ['d dh p1 KsQs7s6s', 'd dh p2 Ac9h9c2h', 'd dh p3 As6d5s3s', 'd dh p4 Ad8d7h4s', 'p3 cbr 300000', 'p4 f', 'p1 f', 'p2 cc', 'd db 2c4d8h', 'p2 cbr 500000', 'p3 cbr 1700000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 62
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER', 'HELLMUTH']
+finishing_stacks = [8210000, 5825000, 5285000, 2015000]
+_time = '2:31:42'
+
+[63]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0]
+min_bet = 120000
+starting_stacks = [5825000, 5285000, 2015000, 8210000]
+actions = ['d dh p1 QcJh8d2d', 'd dh p2 Kd6h4c3s', 'd dh p3 QsTc7h7c', 'd dh p4 ????????', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 63
+players = ['EDENGREN', 'SEIDENSTICKER', 'HELLMUTH', 'JUVANCIC']
+finishing_stacks = [5765000, 5345000, 2015000, 8210000]
+_time = '2:36:54'
+
+[64]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0]
+min_bet = 120000
+starting_stacks = [5345000, 2015000, 8210000, 5765000]
+actions = ['d dh p1 AdQd9c8c', 'd dh p2 As9d2s2d', 'd dh p3 KdTd8d7s', 'd dh p4 AhAcKcTc', 'p3 f', 'p4 cbr 350000', 'p1 f', 'p2 cbr 1160000', 'p4 cc', 'd db JsJh8s', 'p2 cbr 735000', 'p4 cc', 'p2 sm As9d2s2d', 'p4 sm AhAcKcTc', 'd db 5d', 'd db 8h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 64
+players = ['SEIDENSTICKER', 'HELLMUTH', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [5285000, 0, 8210000, 7840000]
+_time = '2:37:54'
+
+[65]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [120000, 0, 0]
+blinds_or_straddles = [120000, 0, 0]
+min_bet = 120000
+starting_stacks = [8210000, 7840000, 5285000]
+actions = ['d dh p1 Tc9d8d3c', 'd dh p2 JhTd7h3s', 'd dh p3 AhQs7c2d', 'p2 f', 'p3 cc', 'p1 cc', 'd db 9sJd2s', 'p1 cc', 'p3 cc', 'd db 9h', 'p1 cbr 120000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 65
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [8330000, 7840000, 5165000]
+_time = '2:44:36'
+
+[66]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 120000, 0]
+blinds_or_straddles = [60000, 120000, 0]
+min_bet = 120000
+starting_stacks = [8330000, 7840000, 5165000]
+actions = ['d dh p1 Qs9h7s4d', 'd dh p2 As8c5c3s', 'd dh p3 ????????', 'p3 cbr 300000', 'p1 f', 'p2 cc', 'd db Kd9sJc', 'p2 cc', 'p3 cc', 'd db 3d', 'p2 cc', 'p3 cc', 'd db Ac', 'p2 cbr 300000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 66
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [8270000, 8200000, 4865000]
+_time = '2:46:24'
+
+[67]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 120000, 0]
+blinds_or_straddles = [60000, 120000, 0]
+min_bet = 120000
+starting_stacks = [8200000, 4865000, 8270000]
+actions = ['d dh p1 AsTh8c7c', 'd dh p2 Qc9c6s3d', 'd dh p3 AdJd7d3s', 'p3 cbr 250000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 67
+players = ['EDENGREN', 'SEIDENSTICKER', 'JUVANCIC']
+finishing_stacks = [8140000, 4625000, 8570000]
+_time = '2:48:54'
+
+[68]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 120000, 0]
+blinds_or_straddles = [60000, 120000, 0]
+min_bet = 120000
+starting_stacks = [4625000, 8570000, 8140000]
+actions = ['d dh p1 KhQdTd4h', 'd dh p2 JsJc7d2c', 'd dh p3 QhJd5c4s', 'p3 cbr 250000', 'p1 f', 'p2 cc', 'd db 7sKsAh', 'p2 cc', 'p3 cc', 'd db Ac', 'p2 cc', 'p3 cc', 'd db 5s', 'p2 cc', 'p3 cc', 'p2 sm JsJc7d2c', 'p3 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 68
+players = ['SEIDENSTICKER', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [4565000, 8880000, 7890000]
+_time = '2:50:06'
+
+[69]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 120000, 0]
+blinds_or_straddles = [60000, 120000, 0]
+min_bet = 120000
+starting_stacks = [8880000, 7890000, 4565000]
+actions = ['d dh p1 KdKc8c5d', 'd dh p2 Td9d8s5s', 'd dh p3 AsAd7s2s', 'p3 cbr 250000', 'p1 cc', 'p2 cc', 'd db JsQd9c', 'p1 cbr 300000', 'p2 cbr 800000', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 69
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [8330000, 8690000, 4315000]
+_time = '2:52:12'
+
+[70]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0]
+small_bet = 250000
+big_bet = 500000
+starting_stacks = [8690000, 4315000, 8330000]
+actions = ['d dh p1 As6h5d2d', 'd dh p2 JdTd8c4s', 'd dh p3 8d7s4h3c', 'p3 f', 'p1 cbr 500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 70
+players = ['EDENGREN', 'SEIDENSTICKER', 'JUVANCIC']
+finishing_stacks = [8940000, 4065000, 8330000]
+_time = '2:55:46'
+
+[71]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0]
+small_bet = 250000
+big_bet = 500000
+starting_stacks = [4065000, 8330000, 8940000]
+actions = ['d dh p1 KcQcTc8s', 'd dh p2 KsKhJc4c', 'd dh p3 AhJd4s3d', 'p3 cbr 500000', 'p1 f', 'p2 cc', 'd db 9cJs2h', 'p2 cc', 'p3 cc', 'd db 7d', 'p2 cbr 500000', 'p3 cc', 'd db 9d', 'p2 cbr 500000', 'p3 cc', 'p2 sm KsKhJc4c', 'p3 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 71
+players = ['SEIDENSTICKER', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [3940000, 9955000, 7440000]
+_time = '2:56:30'
+
+[72]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0]
+small_bet = 250000
+big_bet = 500000
+starting_stacks = [9960000, 7440000, 3935000]
+actions = ['d dh p1 Ac9h8h5c', 'd dh p2 KdQdJdTs', 'd dh p3 JcTc5h2c', 'p3 f', 'p1 cc', 'p2 cc', 'd db 4h5s3s', 'p1 cc', 'p2 cc', 'd db 7d', 'p1 cbr 500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 72
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [10210000, 7190000, 3935000]
+_time = '2:58:30'
+
+[73]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0]
+small_bet = 250000
+big_bet = 500000
+starting_stacks = [7190000, 3935000, 10210000]
+actions = ['d dh p1 Ks7h6h5s', 'd dh p2 AdJh6d3d', 'd dh p3 9s3h3c2h', 'p3 f', 'p1 cc', 'p2 cc', 'd db 4dKdAc', 'p1 cc', 'p2 cbr 250000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 73
+players = ['EDENGREN', 'SEIDENSTICKER', 'JUVANCIC']
+finishing_stacks = [6940000, 4185000, 10210000]
+_time = '2:59:48'
+
+[74]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0]
+small_bet = 250000
+big_bet = 500000
+starting_stacks = [4185000, 10210000, 6940000]
+actions = ['d dh p1 Kc7h6d4c', 'd dh p2 AdKsQs5c', 'd dh p3 8d8c6h5h', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 74
+players = ['SEIDENSTICKER', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [4060000, 10335000, 6940000]
+_time = '3:01:24'
+
+[75]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0]
+small_bet = 250000
+big_bet = 500000
+starting_stacks = [10340000, 6940000, 4055000]
+actions = ['d dh p1 AhAc6h5c', 'd dh p2 KdKcTs2h', 'd dh p3 Qh9h7d3s', 'p3 f', 'p1 cbr 500000', 'p2 cc', 'd db 7sQd8h', 'p1 cbr 250000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 75
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [10840000, 6440000, 4055000]
+_time = '3:02:30'
+
+[76]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [130000, 250000, 0]
+small_bet = 250000
+big_bet = 500000
+starting_stacks = [6440000, 4055000, 10840000]
+actions = ['d dh p1 Ts8d7c3d', 'd dh p2 6h5d4d3h', 'd dh p3 KsJc8h8c', 'p3 f', 'p1 cc', 'p2 cbr 500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 76
+players = ['EDENGREN', 'SEIDENSTICKER', 'JUVANCIC']
+finishing_stacks = [6190000, 4305000, 10840000]
+_time = '3:05:12'
+
+[77]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [130000, 250000, 0]
+small_bet = 250000
+big_bet = 500000
+starting_stacks = [4305000, 10840000, 6190000]
+actions = ['d dh p1 QsQh4d3h', 'd dh p2 8d4s2s2h', 'd dh p3 QdTh6d5c', 'p3 f', 'p1 cc', 'p2 cc', 'd db Ts8hJh', 'p1 cc', 'p2 cbr 250000', 'p1 cc', 'd db 9d', 'p1 cc', 'p2 cbr 500000', 'p1 cbr 1000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 77
+players = ['SEIDENSTICKER', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [5305000, 9840000, 6190000]
+_time = '3:06:06'
+
+[78]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 120000, 0]
+blinds_or_straddles = [60000, 120000, 0]
+min_bet = 120000
+starting_stacks = [9840000, 6190000, 5305000]
+actions = ['d dh p1 AdKsJs7s6s', 'd dh p2 AhJc7c6h4c', 'd dh p3 Tc9c8s6d3d', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 78
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [9780000, 6250000, 5305000]
+_time = '3:09:26'
+
+[79]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 120000, 0]
+blinds_or_straddles = [60000, 120000, 0]
+min_bet = 120000
+starting_stacks = [6250000, 5305000, 9780000]
+actions = ['d dh p1 Qh9h7s4h3h', 'd dh p2 KdQdTs9d2c', 'd dh p3 AhQsTh8d2s', 'p3 cbr 250000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 79
+players = ['EDENGREN', 'SEIDENSTICKER', 'JUVANCIC']
+finishing_stacks = [6190000, 5065000, 10080000]
+_time = '3:09:54'
+
+[80]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 120000, 0]
+blinds_or_straddles = [60000, 120000, 0]
+min_bet = 120000
+starting_stacks = [5065000, 10080000, 6190000]
+actions = ['d dh p1 TsTh7h6s5c', 'd dh p2 7d5s5h4c3s', 'd dh p3 QsJd9c8s4s', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 80
+players = ['SEIDENSTICKER', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [5005000, 10140000, 6190000]
+_time = '3:11:00'
+
+[81]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 120000, 0]
+blinds_or_straddles = [60000, 120000, 0]
+min_bet = 120000
+starting_stacks = [10140000, 6190000, 5005000]
+actions = ['d dh p1 Td8s7h4s3c', 'd dh p2 AhQd9d8h5h', 'd dh p3 AdKsKcTc2s', 'p3 cbr 250000', 'p1 f', 'p2 cc', 'd db 3hQh6h', 'p2 cc', 'p3 cbr 300000', 'p2 cbr 1580000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 81
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [10080000, 6800000, 4455000]
+_time = '3:12:06'
+
+[82]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [6800000, 4455000, 10080000]
+actions = ['d dh p1 KsTc7h3s3d', 'd dh p2 AdJh9d7d6h', 'd dh p3 AsThTd9c5h', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 82
+players = ['EDENGREN', 'SEIDENSTICKER', 'JUVANCIC']
+finishing_stacks = [6720000, 4535000, 10080000]
+_time = '3:14:30'
+
+[83]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [4535000, 10080000, 6720000]
+actions = ['d dh p1 Qs7d5s3h2d', 'd dh p2 KsQh5h3c2s', 'd dh p3 Kh8h8c6c4h', 'p3 f', 'p1 cc', 'p2 cc', 'd db ThTs2c', 'p1 cc', 'p2 cbr 200000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 83
+players = ['SEIDENSTICKER', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [4375000, 10240000, 6720000]
+_time = '3:16:36'
+
+[84]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [10240000, 6720000, 4375000]
+actions = ['d dh p1 ??????????', 'd dh p2 Ts9h7s3d2c', 'd dh p3 8d8c6h4s2d', 'p3 f', 'p1 cc', 'p2 cc', 'd db 3c5h7c', 'p1 cc', 'p2 cc', 'd db 6d', 'p1 cc', 'p2 cc', 'd db Tc', 'p1 cc', 'p2 cbr 250000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 84
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [10080000, 6880000, 4375000]
+_time = '3:18:12'
+
+[85]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [6880000, 4375000, 10080000]
+actions = ['d dh p1 JsTh8d6h3s', 'd dh p2 AhAcQsJd3d', 'd dh p3 ??????????', 'p3 cbr 320000', 'p1 f', 'p2 cbr 1040000', 'p3 cc', 'd db 7dQh4s', 'p2 cbr 2320000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 85
+players = ['EDENGREN', 'SEIDENSTICKER', 'JUVANCIC']
+finishing_stacks = [6800000, 5495000, 9040000]
+_time = '3:20:18'
+
+[86]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [5495000, 9040000, 6800000]
+actions = ['d dh p1 Tc7c5s5c', 'd dh p2 AhKd9c4s', 'd dh p3 9h8s4c2d', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 86
+players = ['SEIDENSTICKER', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [5415000, 9120000, 6800000]
+_time = '3:23:06'
+
+[87]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [9120000, 6800000, 5415000]
+actions = ['d dh p1 KdJh9s6d', 'd dh p2 Th7s6c5s', 'd dh p3 AcJc9d3h', 'p3 cbr 400000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 87
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [9040000, 6480000, 5815000]
+_time = '3:24:12'
+
+[88]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [6480000, 5815000, 9040000]
+actions = ['d dh p1 Qd8c7d6s', 'd dh p2 JcTh5d2h', 'd dh p3 AsTd9h2c', 'p3 cbr 320000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 88
+players = ['EDENGREN', 'SEIDENSTICKER', 'JUVANCIC']
+finishing_stacks = [6400000, 5495000, 9440000]
+_time = '3:25:42'
+
+[89]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [5495000, 9440000, 6400000]
+actions = ['d dh p1 9s9h4c2d', 'd dh p2 AhKsJsTh', 'd dh p3 8h5h3h2h', 'p3 cbr 350000', 'p1 f', 'p2 cc', 'd db 2sAdKh', 'p2 cc', 'p3 cbr 500000', 'p2 cc', 'd db Jc', 'p2 cc', 'p3 cc', 'd db Kc', 'p2 cc', 'p3 cbr 700000', 'p2 cbr 1500000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 89
+players = ['SEIDENSTICKER', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [5415000, 11070000, 4850000]
+_time = '3:26:54'
+
+[90]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [11070000, 4850000, 5415000]
+actions = ['d dh p1 Ad9d7s2d', 'd dh p2 AsAhKc8c', 'd dh p3 ????????', 'p3 f', 'p1 cc', 'p2 cc', 'd db 6hTh9c', 'p1 cc', 'p2 cc', 'd db 6s', 'p1 cc', 'p2 cbr 300000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 90
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [10910000, 5010000, 5415000]
+_time = '3:29:30'
+
+[91]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [5010000, 5415000, 10910000]
+actions = ['d dh p1 JsTsTc4h', 'd dh p2 9s6s3c2c', 'd dh p3 ????????', 'p3 cbr 320000', 'p1 f', 'p2 cc', 'd db 5h2d9h', 'p2 cc', 'p3 cc', 'd db Qs', 'p2 cc', 'p3 cc', 'd db Jd', 'p2 cc', 'p3 cc', 'p2 sm 9s6s3c2c', 'p3 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 91
+players = ['EDENGREN', 'SEIDENSTICKER', 'JUVANCIC']
+finishing_stacks = [4930000, 5815000, 10590000]
+_time = '3:31:52'
+
+[92]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [5815000, 10590000, 4930000]
+actions = ['d dh p1 KsQd5s4h', 'd dh p2 ????????', 'd dh p3 JcTs8c7d', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 92
+players = ['SEIDENSTICKER', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [5735000, 10670000, 4930000]
+_time = '3:33:54'
+
+[93]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [10670000, 4930000, 5735000]
+actions = ['d dh p1 AhQs8s4c', 'd dh p2 Ts5c3h2c', 'd dh p3 JsTd9d5h', 'p3 f', 'p1 cc', 'p2 cbr 460000', 'p1 cc', 'd db 2d7s6h', 'p1 cc', 'p2 cbr 600000', 'p1 cc', 'd db Ac', 'p1 cc', 'p2 cbr 1200000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 93
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [9610000, 5990000, 5735000]
+_time = '3:35:36'
+
+[94]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0]
+small_bet = 300000
+big_bet = 600000
+starting_stacks = [5990000, 5735000, 9610000]
+actions = ['d dh p1 Js9h8s2c', 'd dh p2 8c7d4h4d', 'd dh p3 8h8d5s5h', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 94
+players = ['EDENGREN', 'SEIDENSTICKER', 'JUVANCIC']
+finishing_stacks = [5840000, 5885000, 9610000]
+_time = '3:38:30'
+
+[95]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0]
+small_bet = 300000
+big_bet = 600000
+starting_stacks = [5885000, 9610000, 5840000]
+actions = ['d dh p1 KhTc6h4c', 'd dh p2 Ah8d7c2h', 'd dh p3 QcJhTs9h', 'p3 cc', 'p1 cc', 'p2 cbr 600000', 'p3 cc', 'p1 f', 'd db 9cQd5h', 'p2 cc', 'p3 cbr 300000', 'p2 cc', 'd db Jc', 'p2 cc', 'p3 cbr 600000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 95
+players = ['SEIDENSTICKER', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [5585000, 8710000, 7040000]
+_time = '3:39:36'
+
+[96]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0]
+small_bet = 300000
+big_bet = 600000
+starting_stacks = [8710000, 7040000, 5585000]
+actions = ['d dh p1 AdJs7h6h', 'd dh p2 8d8c5c3h', 'd dh p3 Jc9c7s2h', 'p3 f', 'p1 cc', 'p2 cc', 'd db JhQc8h', 'p1 cc', 'p2 cc', 'd db 9d', 'p1 cc', 'p2 cbr 600000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 96
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [8410000, 7340000, 5585000]
+_time = '3:41:48'
+
+[97]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0]
+small_bet = 300000
+big_bet = 600000
+starting_stacks = [7340000, 5585000, 8410000]
+actions = ['d dh p1 AdJs8h6s', 'd dh p2 6c5h4h4c', 'd dh p3 9d7d4d3s', 'p3 f', 'p1 cbr 600000', 'p2 cc', 'd db 2hTh6d', 'p1 cc', 'p2 cbr 300000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 97
+players = ['EDENGREN', 'SEIDENSTICKER', 'JUVANCIC']
+finishing_stacks = [6740000, 6185000, 8410000]
+_time = '3:43:30'
+
+[98]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0]
+small_bet = 300000
+big_bet = 600000
+starting_stacks = [6185000, 8410000, 6740000]
+actions = ['d dh p1 As8s7d3c', 'd dh p2 AhKcJh7s', 'd dh p3 KsJdTsTc', 'p3 f', 'p1 cbr 600000', 'p2 cc', 'd db 8cKdJc', 'p1 cc', 'p2 cbr 300000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 98
+players = ['SEIDENSTICKER', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [5585000, 9010000, 6740000]
+_time = '3:45:18'
+
+[99]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0]
+small_bet = 300000
+big_bet = 600000
+starting_stacks = [9010000, 6740000, 5585000]
+actions = ['d dh p1 Th9c7c2d', 'd dh p2 8s7h5d2c', 'd dh p3 AhKcJd4d', 'p3 cbr 600000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 99
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [8860000, 6440000, 6035000]
+_time = '3:46:36'
+
+[100]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0]
+small_bet = 300000
+big_bet = 600000
+starting_stacks = [6440000, 6035000, 8860000]
+actions = ['d dh p1 QsTh5d4c', 'd dh p2 KdJd8c2d', 'd dh p3 8d7s7d4h', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 100
+players = ['EDENGREN', 'SEIDENSTICKER', 'JUVANCIC']
+finishing_stacks = [6290000, 6185000, 8860000]
+_time = '3:47:30'
+
+[101]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0]
+small_bet = 300000
+big_bet = 600000
+starting_stacks = [6185000, 8860000, 6290000]
+actions = ['d dh p1 ????????', 'd dh p2 AcJd6s4s', 'd dh p3 KsJh8h5h', 'p3 f', 'p1 cc', 'p2 cbr 600000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 101
+players = ['SEIDENSTICKER', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [5885000, 9160000, 6290000]
+_time = '3:48:12'
+
+[102]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [9160000, 6290000, 5885000]
+actions = ['d dh p1 ??????????', 'd dh p2 AcKsJs9h5h', 'd dh p3 QsQc8c7s4d', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 102
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [9080000, 6370000, 5885000]
+_time = '3:49:12'
+
+[103]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [6370000, 5885000, 9080000]
+actions = ['d dh p1 AdQcTh9h6c', 'd dh p2 Tc8h5h4h3c', 'd dh p3 KhKd7s5s3d', 'p3 cbr 325000', 'p1 f', 'p2 cc', 'd db Qh9d9c', 'p2 cc', 'p3 cc', 'd db Jc', 'p2 cc', 'p3 cc', 'd db Ts', 'p2 cc', 'p3 cc', 'p2 sm Tc8h5h4h3c', 'p3 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 103
+players = ['EDENGREN', 'SEIDENSTICKER', 'JUVANCIC']
+finishing_stacks = [6290000, 6290000, 8755000]
+_time = '3:50:12'
+
+[104]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [6290000, 8755000, 6290000]
+actions = ['d dh p1 ??????????', 'd dh p2 Ks5h5c4s2h', 'd dh p3 KhQc9d7h7d', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 104
+players = ['SEIDENSTICKER', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [6210000, 8835000, 6290000]
+_time = '3:52:24'
+
+[105]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [9375000, 3205000, 8755000]
+actions = ['d dh p1 Jh9h8d6c2s', 'd dh p2 ??????????', 'd dh p3 KdQdTh7d4h', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 105
+players = ['EDENGREN', 'SEIDENSTICKER', 'JUVANCIC']
+finishing_stacks = [9295000, 3285000, 8755000]
+_time = '3:58:30'
+
+[106]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [7340000, 8945000, 5050000]
+actions = ['d dh p1 QhJd5h2s2h', 'd dh p2 Js8s5s5d2d', 'd dh p3 KsTs7c5c3c', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 106
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [7260000, 9025000, 5050000]
+_time = '4:08:24'
+
+[107]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [9025000, 5050000, 7260000]
+actions = ['d dh p1 KhKdKc7h3s', 'd dh p2 AhKsQdTs6s', 'd dh p3 9d6c5s5c4c', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 107
+players = ['EDENGREN', 'SEIDENSTICKER', 'JUVANCIC']
+finishing_stacks = [8945000, 5130000, 7260000]
+_time = '4:10:02'
+
+[108]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [5130000, 7260000, 8945000]
+actions = ['d dh p1 KsQs7c6h', 'd dh p2 9d7h7d3d', 'd dh p3 8h7s5d2d', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 108
+players = ['SEIDENSTICKER', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [5050000, 7340000, 8945000]
+_time = '4:10:24'
+
+[109]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [7340000, 8945000, 5050000]
+actions = ['d dh p1 Jc9d9c4c', 'd dh p2 TsTd9h8c', 'd dh p3 Jd7d5d3s', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 109
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [7260000, 9025000, 5050000]
+_time = '4:11:36'
+
+[110]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [9025000, 5050000, 7260000]
+actions = ['d dh p1 QhQdJd8c', 'd dh p2 JsTd9c6c', 'd dh p3 8h6s6h2s', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 110
+players = ['EDENGREN', 'SEIDENSTICKER', 'JUVANCIC']
+finishing_stacks = [8945000, 5130000, 7260000]
+_time = '4:12:42'
+
+[111]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [5130000, 7260000, 8945000]
+actions = ['d dh p1 9c8s7s7d', 'd dh p2 QsTd4d2c', 'd dh p3 Kh7h6c4s', 'p3 cbr 320000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 111
+players = ['SEIDENSTICKER', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [5050000, 6940000, 9345000]
+_time = '4:13:48'
+
+[112]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [6940000, 9345000, 5050000]
+actions = ['d dh p1 9d7s5s3c', 'd dh p2 KcTd9h6d', 'd dh p3 ????????', 'p3 f', 'p1 cc', 'p2 cc', 'd db Qd4dJc', 'p1 cbr 200000', 'p2 cc', 'd db Tc', 'p1 cc', 'p2 cc', 'd db 2h', 'p1 cbr 350000', 'p2 cc', 'p1 sm 9d7s5s3c', 'p2 sm KcTd9h6d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 112
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [6230000, 10055000, 5050000]
+_time = '4:15:06'

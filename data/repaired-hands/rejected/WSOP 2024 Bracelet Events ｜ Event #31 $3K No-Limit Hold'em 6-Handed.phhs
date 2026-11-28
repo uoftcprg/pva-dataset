@@ -1,0 +1,125 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [4400000, 3800000, 11975000, 22200000, 6800000]
+actions = ['d dh p1 Jd2s', 'd dh p2 AdKs', 'd dh p3 Js4s', 'd dh p4 Ac5h', 'd dh p5 6h2h', 'p3 f', 'p4 cbr 6800000', 'p5 f', 'p1 f', 'p2 cc', 'p4 sm Ac5h', 'p2 sm AdKs', 'd db AhQdQc', 'd db 6d', 'd db 7s']
+event = '''WSOP 2024 Bracelet Events ｜ Event #31 $3K No-Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['MAEDA', 'ANGELOU', 'SEWARD', 'COLEMAN', 'HOLSKYI']
+finishing_stacks = [4200000, 7400000, 11975000, 18800000, 6800000]
+_time = '0:08:26'
+_note = '''Angelou's ALL IN 3.4M (0:09:24) is a call for less of Coleman's raise to 6.8M (0:09:04), not a raise, so it is now 'p2 cc' and the uncalled 3.4M returns to Coleman (pot shown 7,400,000). Coleman's FOLD tag at 0:08:34 is a graphics slip, removed at 0:08:35 before his raise; board Ah Qd Qc 6d 7s confirmed at 0:10:36.'''
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0, 0]
+min_bet = 500000
+starting_stacks = [22800000, 5800000, 4200000, 3600000, 12775000]
+actions = ['d dh p1 5h5d', 'd dh p2 9s6s', 'd dh p3 KhTc', 'd dh p4 AcKs', 'd dh p5 Ad7d', 'p3 f', 'p4 cbr 3600000', 'p5 f', 'p1 cbr 6700000', 'p2 f', 'p1 sm 5h5d', 'p4 sm AcKs', 'd db QdAs3s', 'd db 9c', 'd db 2h']
+event = '''WSOP 2024 Bracelet Events ｜ Event #31 $3K No-Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['COLEMAN', 'HOLSKYI', 'MAEDA', 'ANGELOU', 'SEWARD']
+finishing_stacks = [19200000, 4800000, 4200000, 8200000, 12775000]
+_time = '0:29:56'
+_note = '''Coleman's raise is shown as 3-BET TO 5.3M (0:31:44), which is Holskyi's whole stack for the street (he folds with 4.8M behind, 0:31:46), but it is below the legal minimum after Angelou's ALL IN 3.6M; written as the minimum raise to 6.7M, of which the 3.1M nobody calls goes back. Pot set to the 8,200,000 shown after the fold and won by Angelou (0:31:46-0:32:42); board Qd As 3s 9c 2h at 0:32:42.'''
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0, 0]
+min_bet = 500000
+starting_stacks = [4800000, 4200000, 8200000, 12775000, 19200000]
+actions = ['d dh p1 As3d', 'd dh p2 AcQh', 'd dh p3 KhTs', 'd dh p4 Ks8h', 'd dh p5 9s3s', 'p3 f', 'p4 f', 'p5 cbr 4800000', 'p1 f', 'p2 cc', 'p5 sm 9s3s', 'p2 sm AcQh', 'd db 8c7s2h', 'd db Td', 'd db Qd']
+event = '''WSOP 2024 Bracelet Events ｜ Event #31 $3K No-Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HOLSKYI', 'MAEDA', 'ANGELOU', 'SEWARD', 'COLEMAN']
+finishing_stacks = [4550000, 8150000, 8200000, 12775000, 15500000]
+_time = '0:33:24'
+_note = '''Maeda's ALL IN 3.7M (0:34:28) is a call for less of Coleman's RAISE TO 4.8M (0:34:18), not a raise, so it is now 'p2 cc' and Coleman's uncalled 1.1M goes back (the pot shown drops to 8,150,000). Board 8c 7s 2h Td Qd checked at 0:35:44.'''
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0, 0]
+min_bet = 800000
+starting_stacks = [6500000, 8800000, 7200000, 16825000, 9900000]
+actions = ['d dh p1 8h3s', 'd dh p2 AsAd', 'd dh p3 Ah6c', 'd dh p4 QdJd', 'd dh p5 Qs7h', 'p3 f', 'p4 cbr 9900000', 'p5 f', 'p1 f', 'p2 cc', 'p4 sm QdJd', 'p2 sm AsAd', 'd db 4d6hAc', 'd db Qh', 'd db 5h']
+event = '''WSOP 2024 Bracelet Events ｜ Event #31 $3K No-Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HOLSKYI', 'MAEDA', 'ANGELOU', 'SEWARD', 'COLEMAN']
+finishing_stacks = [6100000, 17200000, 7200000, 8825000, 9900000]
+_time = '1:53:48'
+_note = '''Maeda's ALL IN 8M (1:54:56) is a call for less of Seward's RAISE TO 9.9M (1:54:38), not a raise, so it is now 'p2 cc' and Seward's extra call is removed; his uncalled 1.9M goes back (pot shown 17,200,000). Board 4d 6h Ac Qh 5h checked at 1:56:00.'''
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0, 0]
+min_bet = 800000
+starting_stacks = [6500000, 24800000, 5200000, 4825000, 7900000]
+actions = ['d dh p1 Jd4d', 'd dh p2 KhQd', 'd dh p3 Js2d', 'd dh p4 9d7s', 'd dh p5 QsQc', 'p3 f', 'p4 f', 'p5 cbr 4800000', 'p1 f', 'p2 cbr 8800000', 'p5 cc', 'p2 sm KhQd', 'p5 sm QsQc', 'd db 2s9sAd', 'd db 5h', 'd db 2h']
+event = '''WSOP 2024 Bracelet Events ｜ Event #31 $3K No-Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HOLSKYI', 'MAEDA', 'ANGELOU', 'SEWARD', 'COLEMAN']
+finishing_stacks = [6100000, 16100000, 5200000, 4825000, 17000000]
+_time = '2:09:00'
+_note = '''Maeda's re-raise is shown as 3-BET TO 7.9M (2:10:50), Coleman's all-in total (ALL IN 7.9M), below the legal minimum after Coleman's raise to 4.8M; written as the minimum raise to 8.8M, of which the uncallable 0.9M goes back. Added the missing river 2h from the full-screen board graphic (2:12:04) and board box (2:12:06); the chip counts at 2:13:20 (Coleman 17,000,000, Maeda 16,100,000) match.'''
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0, 0]
+min_bet = 800000
+starting_stacks = [16100000, 5200000, 4825000, 17000000, 6100000]
+actions = ['d dh p1 Kc8c', 'd dh p2 KdTc', 'd dh p3 ????', 'd dh p4 6h6d', 'd dh p5 Qs9s', 'p3 f', 'p4 cbr 16100000', 'p5 f', 'p1 f', 'p2 cc', 'p4 sm 6h6d', 'p2 sm KdTc', 'd db 8s2d3h', 'd db 6c', 'd db Td']
+event = '''WSOP 2024 Bracelet Events ｜ Event #31 $3K No-Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['MAEDA', 'ANGELOU', 'SEWARD', 'COLEMAN', 'HOLSKYI']
+finishing_stacks = [15700000, 0, 4825000, 22600000, 6100000]
+_time = '2:13:50'
+_note = '''Angelou's ALL IN 4.4M (2:15:08) is a call for less of Coleman's RAISE TO 16.1M (2:14:20), not a raise, so it is now 'p2 cc' and Coleman's extra call is removed; his uncalled 11.7M goes back (pot shown 10,000,000). Board 8s 2d 3h 6c Td checked at 2:16:04, where Angelou is ELIMINATED (5th, TABLE at 2:16:06).'''
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000, 0]
+blinds_or_straddles = [500000, 1000000, 0]
+min_bet = 1000000
+starting_stacks = [4600000, 11575000, 33050000]
+actions = ['d dh p1 AsJd', 'd dh p2 8s2c', 'd dh p3 Ts9d', 'p3 cbr 10575000', 'p1 cc', 'p2 f', 'p3 sm Ts9d', 'p1 sm AsJd', 'd db 3d5h7h', 'd db 4d', 'd db 4s']
+event = '''WSOP 2024 Bracelet Events ｜ Event #31 $3K No-Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HOLSKYI', 'MAEDA', 'SEWARD']
+finishing_stacks = [11200000, 9575000, 28450000]
+_time = '2:36:00'
+_note = '''Holskyi's ALL IN 4.6M (2:36:52) is a call for less of Seward's RAISE TO 10.575M (2:36:48), not a raise, so it is now 'p1 cc' and Seward's extra call is removed; after Maeda's fold the uncalled 5.975M goes back (pot shown 17,175,000, then 11,200,000 at 2:36:56). Board 3d 5h 7h 4d 4s checked at 2:37:56.'''

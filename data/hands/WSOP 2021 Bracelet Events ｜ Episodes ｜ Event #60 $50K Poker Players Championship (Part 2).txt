@@ -1,0 +1,492 @@
+[0:00:00] -
+[0:01:06] TABLE: HEADER: LIMITS 300K/600K | ANTE 100K ; CATES 4,400,000 ; VOLPE 5,875,000 ; LENG 8,625,000 ||  BOARD
+[0:01:18] TABLE: HEADER: BLINDS 75K / 150K | BB ANTE 150K ; CATES 4,400,000 SB ; VOLPE 5,875,000 BB ; LENG 8,625,000 D ||  GG
+[0:01:26] LENG | Qs Jd 8s 4c || POT: 375,000
+[0:01:28] LENG | Qs Jd 8s 4c |  | 8.6M || POT: 375,000
+[0:01:30] LENG | Qs Jd 8s 4c | | 8.6M || POT: 375,000
+[0:01:32] CATES | Ks Jh 9c 2h ; LENG | Qs Jd 8s 4c | FOLD | 8.6M || POT: 375,000
+[0:01:34] CATES | Ks Jh 9c 2h | | 4.3M || POT: 375,000
+[0:01:36] VOLPE | Qh Ts 5d 3h ; CATES | Ks Jh 9c 2h | CALL 75,000 | 4.3M || POT: 450,000
+[0:01:40] VOLPE | Qh Ts 5d 3h |  | 5.6M ; CATES | Ks Jh 9c 2h | CALL 75,000 | 4.3M || POT: 450,000
+[0:01:46] CATES | Ks Jh 9c 2h | CALL 75,000 | 4.3M ; VOLPE | Qh Ts 5d 3h | CHECK | 5.6M || POT: 450,000
+[0:01:48] CATES | Ks Jh 9c 2h | | 4.3M ; VOLPE | Qh Ts 5d 3h | | 5.6M || POT: 450,000
+[0:01:56] CATES | Ks Jh 9c 2h | CHECK | 4.3M ; VOLPE | Qh Ts 5d 3h | | 5.6M || BOARD: 7s 9h 5h ; POT: 450,000
+[0:02:02] CATES | Kh... let me transcribe precisely: Ks Jh 9c 2h | CHECK | 4.3M ; VOLPE | Qh Ts 5d 3h | BET 200K | 5.8M || BOARD: 7s 9h 5h ; POT: 650,000
+[0:02:04] CATES | Ks Jh 9c 2h | CHECK | 4.3M ; VOLPE | Qh Ts 5d 3h | BET 200K | 5.4M || BOARD: 7s 9h 5h ; POT: 650,000
+[0:02:20] CATES | Ks Jh 9c 2h | CALL 200K | 4.1M ; VOLPE | Qh Ts 5d 3h | BET 200K | 5.4M || BOARD: 7s 9h 5h ; POT: 850,000
+[0:02:22] -
+[0:02:24] CATES | Ks Jh 9c 2h | | 4.1M ; VOLPE | Qh Ts 5d 3h | | 5.4M || BOARD: 7s 9h 5h Th ; POT: 850,000
+[0:02:26] CATES | Ks Jh 9c 2h || 4.1M ; VOLPE | Qh Ts 5d 3h || 5.4M || BOARD: 7s 9h 5h Th ; POT: 850,000
+[0:02:28] CATES | Ks Jh 9c 2h | CHECK | 4.1M ; VOLPE | Qh Ts 5d 3h | | 5.4M || BOARD: 7s 9h 5h Th ; POT: 850,000
+[0:02:48] CATES | Ks Jh 9c 2h | CHECK | 4.1M ; VOLPE | Qh Ts 5d 3h | BET 400K || BOARD: 7s 9h 5h Th ; POT: 1,250,000
+[0:02:50] CATES | Ks Jh 9c 2h | CHECK | 4.1M ; VOLPE | Qh Ts 5d 3h | BET 400K | 5M || BOARD: 7s 9h 5h Th ; POT: 1,250,000
+[0:02:58] CATES | Ks Jh 9c 2h | CALL 400K | 3.7M ; VOLPE | Qh Ts 5d 3h | BET 400K | 5M || BOARD: 7s 9h 5h Th ; POT: 1,650,000
+[0:03:00] TABLE: HEADER: POT LIMIT OMAHA || 
+[0:03:00] -
+[0:03:02] CATES | Ks Jh 9c 2h || 3.7M ; VOLPE | Qh Ts 5d 3h || 5M || BOARD: 7s 9h 5h Th 4s ; POT: 1,650,000
+[0:03:04] CATES | Ks Jh 9c 2h | CHECK | 3.7M ; VOLPE | Qh Ts 5d 3h | | 5M || BOARD: 7s 9h 5h Th 4s ; POT: 1,650,000
+[0:03:06] TABLE: HEADER: BLINDS 75K / 150K | BB ANTE 150K ; CATES 4,400,000 SB ; VOLPE 5,875,000 BB ; LENG 8,625,000 D ||  2021 WSOP - $50K PPC / POT LIMIT OMAHA
+[0:03:50] CATES | Ks Jh 9c 2h | CHECK | 3.7M ; VOLPE | Qh Ts 5d 3h | BET 1.05M | 3.9M || BOARD: 7s 9h 5h Th 4s ; POT: 2,700,000
+[0:03:52] CATES | Ks Jh 9c 2h | CALL 1.05M | 2.6M ; VOLPE | Qh Ts 5d 3h | BET 1.05M | 3.9M || BOARD: 7s 9h 5h Th 4s ; POT: 3,750,000
+[0:03:54] CATES | Ks Jh 9c 2h | | 2.6M ; VOLPE | Qh Ts 5d 3h | +1.8M | 7.7M || BOARD: 7s 9h 5h Th 4s ; POT: 3,750,000
+[0:03:56] CATES | Ks Jh 9c 2h | | 2.6M ; VOLPE | Qh Ts 5d 3h | | 7.7M || BOARD: 7s 9h 5h Th 4s ; POT: 3,750,000
+[0:03:58] CATES | Ks Jh 9c 2h | | 2.6M ; VOLPE | Qh Ts 5d 3h | ✓ | 7.7M || BOARD: 7s 9h 5h Th 4s ; POT: 3,750,000
+[0:04:00] CATES | Ks Jh 9c 2h | | 2.6M ; VOLPE | Qh Ts 5d 3h | +1.8M | 7.7M || BOARD: 7s 9h 5h Th 4s ; POT: 3,750,000
+[0:04:02] CATES | Ks Jh 9c 2h | | 2.6M ; VOLPE | Qh Ts 5d 3h | | 7.7M || BOARD: 7s 9h 5h Th 4s ; POT: 3,750,000
+[0:04:04] -
+[0:04:06] TABLE: HEADER: BLINDS 75K / 150K | BB ANTE 150K ; CATES 2,600,000 D ; VOLPE 7,675,000 SB ; LENG 8,625,000 BB || 
+[0:04:46] CATES | Qs 8h 6s 4h || POT: 375,000
+[0:04:48] CATES | Qs 8h 6s 4h | | 2.6M || POT: 375,000
+[0:05:26] VOLPE | Tc 7h 5h 3s ; CATES | Qs 8h 6s 4h | RAISE TO 300K | 2.3M || POT: 675,000
+[0:05:28] LENG | Qc Jს 5s 2c ; CATES | Qs 8h 6s 4h | RAISE TO 300K | 2.3M ; LENG | Qc Js 5s 2c ; CATES | Qs 8h 6s 4h | RAISE TO 300K | 2.3M || POT: 675,000
+[0:05:30] LENG | Qc Js 5s 2c | CALL 150K | 8.2M ; CATES | Qs 8h 6s 4h | RAISE TO 300K | 2.3M || POT: 825,000
+[0:05:32] LENG | Qc Js 5s 2c || 8.2M ; CATES | Qs 8h 6s 4h || 2.3M || POT: 825,000
+[0:05:34] -
+[0:05:36] TABLE: HEADER: POT LIMIT OMAHA || 
+[0:05:38] LENG | Qc Jc 5s 2c || 8.2M ; CATES | Qs 8h 6s 4h || 2.3M || BOARD: 3h Jc Jh ; POT: 825,000
+[0:05:40] LENG | Qc Js 5s 2c | CHECK | 8.2M ; CATES | Qs 8h 6s 4h | | 2.3M || BOARD: 3h Jc Jh ; POT: 825,000
+[0:05:42] -
+[0:05:44] LENG | Qc Jc 5s 2c | CHECK | 8.2M ; CATES | Qs 8h 6s 4h | CHECK | 2.3M || BOARD: 3h Jc Jh ; POT: 825,000
+[0:05:46] LENG | Qc Js 5s 2c || 8.2M ; CATES | Qs 8h 6s 4h || 2.3M || BOARD: 3h Jc Jh Ad ; POT: 825,000
+[0:05:48] TABLE: HEADER: BLINDS 75K / 150K | BB ANTE 150K ; CATES 2,600,000 D ; VOLPE 7,675,000 SB ; LENG 8,625,000 BB ||  2021 WSOP - $50K PPC / POT LIMIT OMAHA
+[0:05:48] LENG | Qc Jс 5s 2c || 8.2M ; CATES | Qs 8h 6s 4h || 2.3M || BOARD: 3h Jc Jh Ad ; POT: 825,000
+[0:05:52] LENG | Qc Js 5s 2c | BET 300K | 7.9M ; CATES | Qs 8h 6s 4h | | 2.3M || BOARD: 3h Jc Jh Ad ; POT: 1,125,000
+[0:05:54] LENG | Qc Js 5s 2c | BET 300K | 7.9M ; CATES | Qs 8h 6s 4h | CALL 300K | 2M || BOARD: 3h Jc Jh Ad ; POT: 1,425,000
+[0:05:56] -
+[0:05:58] LENG | Qc Jc 5s 2c | | 7.9M ; CATES | Qs 8h 6s 4h | | 2M || BOARD: 3h Jc Jh Ad 4d ; POT: 1,425,000
+[0:06:00] LENG | Qc Js 5s 2c || 7.9M ; CATES | Qs 8h 6s 4h || 2M || BOARD: 3h Jc Jh Ad 4d ; POT: 1,425,000
+[0:06:02] LENG | Qc Jc... ; LENG | Qc Js 5s 2c | | 7.9M ; CATES | Qs 8h 6s 4h | | 2M || BOARD: 3h Jc Jh Ad 4d ; POT: 1,425,000
+[0:06:04] LENG | Qc Js 5s 2c | BET 400K ; CATES | Qs 8h 6s 4h | | 2M || BOARD: 3h Jc Jh Ad 4d ; POT: 1,825,000
+[0:06:06] LENG | Qc Js 5s 2c | BET 400K | 7.5M ; CATES | Qs 8h 6s 4h | | 2M || BOARD: 3h Jc Jh Ad 4d ; POT: 1,825,000
+[0:06:16] LENG | Qc Js 5s 2c | +675K | 9.3M ; CATES | Qs 8h 6s 4h | FOLD | 2M || BOARD: 3h Jc Jh Ad 4d ; POT: 1,825,000
+[0:06:18] LENG | Qc Js 5s 2c | ✓ | 9.3M ; CATES | Qs 8h 6s 4h | | 2M || BOARD: 3h Jc Jh Ad 4d ; POT: 1,825,000
+[0:06:20] LENG | Qc Js 5s 2c | | 9.3M ; CATES | Qs 8h 6s 4h | | 2M || BOARD: 3h Jc Jh Ad 4d ; POT: 1,825,000
+[0:06:22] -
+[0:06:36] TABLE: HEADER: BLINDS 75K / 150K | BB ANTE 150K ; CATES 2,000,000 BB ; VOLPE 7,600,000 D ; LENG 9,300,000 SB || 
+[0:07:10] VOLPE | Ah Kh 9h 8h | - | - || POT: 375,000
+[0:07:12] VOLPE | Ah Kh 9h 8h | | 7.6M || POT: 375,000
+[0:07:18] NAME | CARDS | ACTION | STACK ; ---|---|---|--- ; VOLPE | Ah Kh 9h 8h | | 7.6M || POT: 37
+[0:07:20] LENG | 6h 5d 4s 2c ; VOLPE | Ah Kh 9h 8h | RAISE TO 300K | 7.3M || POT: 675,000
+[0:07:22] CATES | Qs 7h 5h 3c ; VOLPE | Ah Kh 9h 8h | RAISE TO 300K | 7.3M || POT: 675,000
+[0:07:24] CATES | Qs 7h 5h 3c | | 1.7M ; VOLPE | Ah Kh 9h 8h | RAISE TO 300K | 7.3M || POT: 675,000
+[0:07:26] CATES | Qs 7h 5h 3c |  | 1.7M ; VOLPE | Ah Kh 9h 8h | RAISE TO 300K | 7.3M || 
+[0:07:28] CATES | Qs 7h 5h 3c | CALL | 1.6M ; VOLPE | Ah Kh 9h 8h | RAISE | 7.3M || POT: 825,000
+[0:07:30] CATES | Qs 7h 5h 3c || 1.6M ; VOLPE | Ah Kh 9h 8h || 7.3M || POT: 825,000
+[0:07:32] -
+[0:07:34] CATES | Qs 7h 5h 3c | | 1.6M ; VOLPE | Ah Kh 9h 8h | | 7.3M || POT: 825,000
+[0:07:36] CATES | Qs 7h 5h 3c || 1.6M ; VOLPE | Ah Kh 9h 8h || 7.3M || BOARD: 5s Td Tc ; POT: 825,000
+[0:07:38] CATES | Qs 7h 5h 3c | CHECK | 1.6M ; VOLPE | Ah Kh 9h 8h | | 7.3M || BOARD: 5s Td Tc ; POT: 825,000
+[0:07:54] CATES | Qs 7h 5h 3c | CHECK | 1.6M ; VOLPE | Ah Kh 9h 8h | BET 250K | 7.1M || BOARD: 5s Td Tc ; POT: 1,075,000
+[0:07:58] CATES | Qs 7h 5h 3c | FOLD | 1.6M ; VOLPE | Ah Kh 9h 8h | +525K | 8.1M || BOARD: 5s Th Tc ; POT: 1,075,000
+[0:08:00] CATES | Qs 7h 5h 3c | | 1.6M ; VOLPE | Ah Kh 9h 8h | +525K | 8.1M || BOARD: 5s Td Tc ; POT: 1,075,000
+[0:08:02] CATES | Qs 7h 5h 3c | | 1.6M ; VOLPE | Ah Kh 9h 8h | | 8.1M || BOARD: 5s Td Tc ; POT: 1,075,000
+[0:08:04] -
+[0:08:06] TABLE: HEADER: BLINDS 75K / 150K | BB ANTE 150K ; CATES 1,550,000 SB ; VOLPE 8,125,000 BB ; LENG 9,225,000 D || 
+[0:09:00] TABLE: HEADER: BLINDS 150K / 300K ; CATES 750,000 BB ; VOLPE 7,800,000 D ; LENG 10,350,000 SB ||  2021 WSOP - $50K PPC
+[0:09:00] VOLPE | Tc 6s || POT: 450,000
+[0:09:04] LENG | 9d 6h | SB || POT: 450,000
+[0:09:06] LENG | 9d 6h | SB | 10.2M || POT: 450,000
+[0:09:08] CATES | Ah 5h ; LENG | 9d 6h | RAISE TO 600K | 9 || POT: 900,000
+[0:09:10] CATES | Ah 5h ; LENG | 9d 6h | RAISE TO 600K | 9.8M || POT: 900,000
+[0:09:12] LENG | 9d 6h | RAISE TO 600K | 9.8M ; CATES | Ah 5h | CALL 300K | 150K || POT: 1,200,000
+[0:09:14] LENG | 9d 6h || 9.8M ; CATES | Ah 5h || 450K || POT: 900,000
+[0:09:16] LENG | 9d 6h | - | 9.8M ; CATES | Ah 5h | RAISE ALL-IN 750K | - || POT: 1,350,000
+[0:09:18] LENG | 9d 6h | CALL 150K | 9.6M ; CATES | Ah 5h | RAISE ALL-IN 750K || POT: 1,500,000
+[0:09:20] LENG | 9d 6h | | 9.6M ; CATES | Ah 5h | ALL-IN | - || POT: 1,500,000
+[0:09:22] LENG | 9d 6h || 9.6M ; CATES | Ah 5h | ALL-IN | - || POT: 1,500,000
+[0:09:24] LENG | 9d 6h || 9.6M ; CATES | Ah 5h | 60% ALL-IN || POT: 1,500,000
+[0:09:26] LENG | 9d 6h | - | 9.6M ; CATES | Ah 5h | ALL-IN | - || POT: 1,500,000
+[0:09:38] LENG | 9d 6h | | 9.6M ; CATES | Ah 5h | ALL-IN | - || POT: 1,500,000
+[0:09:40] LENG | 9d 6h |  | 9.6M ; CATES | Ah 5h | ALL-IN || POT: 1,500,000
+[0:09:42] LENG | 9d 6h | - | 9.6M ; CATES | Ah 5h | ALL-IN | - || POT: 1,500,000
+[0:09:44] -
+[0:09:48] LENG | 9d 6h | - | 9.6M ; CATES | Ah 5h | ALL-IN | - || POT: 1,500,000
+[0:09:50] LENG | 9d 6h | - | 9.6M ; CATES | Ah 5h | ALL-IN | - || BOARD: Ac 2h Qs ; POT: 1,500,000
+[0:09:56] LENG | 9d 6h | - | 9.6M ; CATES | Ah 5h | ALL-IN | - || BOARD: Ac 2h Qs Qh ; POT: 1,500,000
+[0:09:58] LENG | 9d 6h | | 9.6M ; CATES | Ah 5h | ALL-IN | - || BOARD: Ac 2h Qs Qh ; POT: 1,500,000
+[0:10:00] LENG | 9d 6h | | 9.6M ; CATES | Ah 5h | ✓ | 1.5M || BOARD: Ac 2h Qs Qh 9h ; POT: 1,500,000
+[0:10:02] LENG | 9d 6h | | 9.6M ; CATES | Ah 5h | +750K | 1.5M || BOARD: Ac 2h Qs Qh 9h ; POT: 1,500,000
+[0:10:04] LENG | 9d 6h |  | 9.6M ; CATES | Ah 5h | ✓ | 1.5M || BOARD: Ac 2h Qs Qh 9h ; POT: 1,500,000
+[0:10:06] LENG | 9d 6h |  | 9.6M ; CATES | Ah 5h |  | 1.5M || BOARD: As 2h Qs Qh 9h ; POT: 1,500,000
+[0:10:08] -
+[0:10:12] TABLE: HEADER: BLINDS 150K/300K ; CATES 1,500,000 SB ; VOLPE 7,800,000 BB ; LENG 9,600,000 D || 
+[0:10:42] VOLPE | Qs 5s ; CATES | Ks 7h | FOLD ; LENG | As 3s | RAISE TO 600K | 9M || POT: 1,050,000
+[0:10:44] VOLPE | Qs 5s | | 7.5M ; LENG | As 3s | RAISE TO 600K | 9M || POT: 1,050,000
+[0:10:50] VOLPE | Qs 5s | CALL 300K | 7.2M ; LENG | As 3s | RAISE TO 600K | 9M || POT: 1,350,000
+[0:10:52] VOLPE | Qs 5s || 7.2M ; LENG | As 3s || 9M || POT: 1,350,000
+[0:10:54] TABLE: HEADER: LIMIT HOLD'EM ||  NFL logo
+[0:10:58] VOLPE | Qs 5s || 7.2M ; LENG | As 3s || 9M || BOARD: 7s 4h Kh ; POT: 1,350,000
+[0:11:00] TABLE: HEADER: BLINDS 150K/300K ; CATES 1,500,000 SB ; VOLPE 7,800,000 BB ; LENG 9,600,000 D ||  2021 WSOP - $50K PPC, LIMIT HOLD'EM
+[0:11:00] VOLPE | Qs 5s | CHECK | 7.2M ; LENG | As 3s | CHECK | 9M || BOARD: 7s 4h Kh ; POT: 1,350,000
+[0:11:02] VOLPE | Qs 5s | | 7.2M ; LENG | As 3s | | 9M || BOARD: 7s 4h Kh Td ; POT: 1,350,000
+[0:11:04] VOLPE | Qs 5s || 7.2M ; LENG | As 3s || 9M || BOARD: 7s 4h Kh Td ; POT: 1,350,000
+[0:11:08] VOLPE | Qs 5s | CHECK | 7.2M ; LENG | As 3s | CHECK | 9M || BOARD: 7s 4h Kh Td ; POT: 1,350,000
+[0:11:10] VOLPE | Qs 5s || 7.2M ; LENG | As 3s || 9M || BOARD: 7s 4h Kh Td Jd ; POT: 1,350,000
+[0:11:16] VOLPE | Qs 5s | CHECK | 7.2M ; LENG | As 3s | CHECK | 9M || BOARD: 7s 4h Kh Td Jd ; POT: 1,350,000
+[0:11:18] VOLPE | Qs 5s | BB | 7.2M ; LENG | As 3s | ✓ | 10.4M || BOARD: 7s 4h Kh Td Jd ; POT: 1,350,000
+[0:11:20] VOLPE | Qs 5s | | 7.2M ; LENG | As 3s | +750K | 10.4M || BOARD: 7s 4h Kh Td Jd ; POT: 1,350,000
+[0:11:26] -
+[0:11:30] TABLE: HEADER: BLINDS 150K/300K ; CATES 1,350,000 D ; VOLPE 7,200,000 SB ; LENG 10,350,000 BB || 
+[0:11:58] LENG | Qh 4d | FOLD ; CATES | Qs 9c | ✓ | +450K || POT: 1,050,000
+[0:12:00] LENG | Qh 4d | | 10.1M ; CATES | Qs 9c | ✓ | 1.8M || POT: 1,050,000
+[0:12:02]  || POT: 1,0
+[0:12:04] -
+[0:12:06] TABLE: HEADER: BLINDS 150K/300K ; CATES 1,800,000 BB ; VOLPE 7,050,000 D ; LENG 10,050,000 SB || 
+[0:12:26] VOLPE | Jc 3d || POT: 450,000
+[0:12:28] VOLPE | Jc 3d | | 7.1M || POT: 450,000
+[0:12:30] LENG | Ah 5s | RAISE TO 600K || POT: 900,000
+[0:12:32] CATES | Kd Qc ; LENG | Ah 5s | RAISE TO 600K | 9.5M || POT: 900,000
+[0:12:34] CATES | Kd Qc | | 1.5M ; LENG | Ah 5s | RAISE TO 600K | 9.5M || POT: 900,000
+[0:12:36] CATES | Kd Qc | CALL 300K ; LENG | Ah 5s | RAISE TO 600K | 9.5M || POT: 1,200,000
+[0:12:38] LENG | Ah 5s | SB | 9.5M ; CATES | Kd Qc | BB | 1.2M || POT: 1,200,000
+[0:12:40] LENG | Ah 5s || 9.5M ; CATES | Kd Qc || 1.2M || POT: 1,200,000
+[0:12:42] -
+[0:12:44] LENG | Ah 5s | SB | 9.5M ; CATES | Kd Qc | BB | 1.2M || BOARD: Ac 7d Js ; POT: 1,200,000
+[0:12:46] LENG | Ah 5s | CHECK | 9.5M ; CATES | Kd Qc | | 1.2M || BOARD: Ac 7d Js ; POT: 1,200,000
+[0:12:50] LENG | Ah 5s | CHECK | 9.5M ; CATES | Kd Qc | BET 300K | 900K || BOARD: Ac 7d Js ; POT: 1,500,000
+[0:12:52] LENG | Ah 5s | CALL 300K | 9.2M ; CATES | Kd Qc | BET 300K | 900K || BOARD: Ac 7d Js ; POT: 1,800,000
+[0:12:54] TABLE: HEADER: LIMIT HOLD'EM || 
+[0:12:54] -
+[0:12:56] LENG | Ah 5s | SB | 9.2M ; CATES | Kd Qc | BB | 900K || BOARD: Ac 7d Js 9h ; POT: 1,800,000
+[0:12:58] LENG | Ah 5s | CHECK | 9.2M ; CATES | Kd Qc | | 900K || BOARD: Ac 7d Js 9h ; POT: 1,800,000
+[0:13:00] TABLE: HEADER: BLINDS 150K/300K ; CATES 1,800,000 BB ; VOLPE 7,050,000 D ; LENG 10,050,000 SB ||  2021 WSOP - $50K PPC, LIMIT HOLD'EM
+[0:13:00] LENG | Ah 5s | | 9.2M ; CATES | Kd Qc | | 900K || BOARD: As 7d Js 9h Kc ; POT: 1,800,000
+[0:13:02] LENG | Ah 5s || 9.2M ; CATES | Kd Qc || 900K || BOARD: Ac 7d Js 9h Kc ; POT: 1,800,000
+[0:13:06] LENG | Ah 5s | BET 600K | 8.6M ; CATES | Kd Qc | | 900K || BOARD: Ac 7d Js 9h Kc ; POT: 2,400,000
+[0:13:12] LENG | Ah 5s | BET 600K | 8.6M ; CATES | Kd Qc | RAISE ALL-IN 900K || BOARD: Ac 7d Js 9h Kc ; POT: 3,300,000
+[0:13:50] LENG | Ah 5s | FOLD | 8.6M ; CATES | Kd Qc | ✓ | 3.3M || BOARD: Ac 7d Js 9h Kc ; POT: 3,300,000
+[0:13:52] LENG | Ah 5s | | 8.6M ; CATES | Kd Qc | ✓ | 3.3M || BOARD: Ac 7d Js 9h Kc ; POT: 3,300,000
+[0:13:54] LENG | Ah 5s | | 8.6M ; CATES | Kd Qc | ✓ | 3.3M +1.5M || BOARD: Ac 7d Js 9h Kc ; POT: 3,300,000
+[0:13:56] LENG | Ah 5s | | 8.6M ; CATES | Kd Qc | ✓ +1.5M | 3.3M || BOARD: Ac 7d Js 9h Kc ; POT: 3,300,000
+[0:13:58] LENG | Ad 5s | | 8.6M ; CATES | Kd Qc | +1.5M | 3.3M || BOARD: Ac 7d Js 9h Kc ; POT: 3,300,000
+[0:14:00] LENG | Ad 5s | | 8.6M ; CATES | Kd Qc | ✓ +1.5M | 3.3M || BOARD: Ac 7d Js 9h Kc ; POT: 3,300,000
+[0:14:02] LENG | Ah 5s | | 8.6M ; CATES | Kd Qc | | 3.3M || BOARD: Ac 7d Js 9h Kc ; POT: 3,300,000
+[0:14:04] -
+[0:14:06] TABLE: HEADER: BLINDS 150K/300K ; CATES 3,300,000 SB ; VOLPE 7,050,000 BB ; LENG 8,550,000 D || 
+[0:14:48] TABLE: HEADER: BLINDS 75K / 150K | BB ANTE 225K ; CATES 3,300,000 SB ; VOLPE 7,050,000 BB ; LENG 8,550,000 D ||  GGPoker
+[0:14:52] LENG | Ks Kc Qs 3h 2s || POT: 450,000
+[0:14:54] LENG | Ks Kc Qs 3h 2s | | 8.6M || POT: 450,000
+[0:14:58] CATES | Td 8s 6h ; LENG | Ks Kc Qs 3h 2s | FOLD | 8.6M || POT: 450,000
+[0:15:00] Cates | Td 8s 6h 3c 2h || POT: 450,000
+[0:15:02] CATES | Td 8s 6h 3c 2h | | 3.2M || POT: 450,000
+[0:15:10] VOLPE | Qc 8h 8c 3s 2d ; CATES | Td 8s 6h 3c 2h | RAISE TO 300K | 3M || POT: 675,000
+[0:15:12] VOLPE | Qc 8h 8c 3s 2d | | 6.7M ; CATES | Td 8s 6h 3c 2h | RAISE TO 300K | 3M || POT: 675,000
+[0:15:24] VOLPE | Qc 8h 8c 3s 2d | CALL 150K ; CATES | Td 8s 6h 3c 2h | RAISE TO 300K | 3M || POT: 825,000
+[0:15:26] CATES | Td 8s 6h 3c 2h | | 3M ; VOLPE | Qc 8h 8c 3s 2d | | 6.5M || POT: 825,000
+[0:15:28] CATES | Td 8s 6h 3c 2h | STANDS PAT | 3M ; VOLPE | Qc 8h 3s 2d 8c | | 6.5M || POT: 825,000
+[0:15:30] CATES | Td 8s 6h 3c 2h | STANDS PAT | 3M ; VOLPE | 8h 3s 2d 8c Qc | DRAWS 2 | 6.5M || POT: 825,000
+[0:15:32] CATES | Td 8s 6h 3c 2h | | 3M ; VOLPE | 8h 3s 2d 8c Qc | | 6.5M || POT: 825,000
+[0:15:40] CATES | Td 8s 6h 3c 2h | | 3M ; VOLPE | 9s 8h 3s 2d 0c | | 6.5M || POT: 825,000
+[0:15:44] CATES | Td 8s 6h 3c 2h | | 3M ; VOLPE | Kh 9s 8h 3s 2d | | 6.5M || POT: 825,000
+[0:15:48] CATES | Td 8s 6h 3c 2h | BET 325K | 2.7M ; VOLPE | Kh 9s 8h 3s 2d | | 6.5M || POT: 1,150,000
+[0:16:34] CATES | Td 8s 6h 3c 2h | BET 325K | 2.7M ; VOLPE | Kh 9s 8h 3s 2d | CALL 325K | 6.2M || POT: 1,475,000
+[0:16:36] -
+[0:17:12] TABLE: HEADER: LIMITS 300K/600K | ANTE 100K ; CATES 4,775,000 ; VOLPE 6,275,000 ; LENG 7,850,000 ||  2021 WSOP - $50K PPC SEVEN CARD STUD
+[0:17:12] CATES | TOP ROW: 6s 8s / BOTTOM ROW: 7c 5d | BET 300K | 4.1M ; LENG | TOP ROW: ?? ?? / BOTTOM ROW: Kh 7s 5c 3d | CHECK | 7.5M || POT: 1,300,000
+[0:17:14] CATES | 6s 8s / 7c 5d | +600K | 5.4M ; LENG | Kh 7s / 5c 3d | FOLD | 7.5M || POT: 1,300,000
+[0:17:16] CATES | 6s 8s / 7c 5d | | 5.4M ; LENG | Kh 7s / 5c 3d | | 7.5M || POT: 1,300,000
+[0:17:18] TABLE: HEADER: LIMITS 300K/600K | ANTE 100K ; CATES 5,375,000 ; VOLPE 6,075,000 ; LENG 7,450,000 || 
+[0:17:18] -
+[0:17:56] LENG | 8h ?? ?? ?? / Kd Tc ?? ?? ; VOLPE | 7d ?? ?? ?? / 3s 3h ?? | BRINGS IN 100K || POT: 400,000
+[0:17:58] CATES | Jc 6c 4s ; LENG | 8h Kd Tc | FOLD | 7.4M ; VOLPE | 7d 3s 3h | BRINGS IN 100K | 5.9M || POT: 400,000
+[0:18:00] CATES | Jc 6c 4s ?? ?? | CALL 100K | 5.2M ; LENG | 8h Kd Tc ?? ?? | FOLD | 7.4M ; VOLPE | 7d 3s 3h ?? ?? | BRINGS IN 100K | 5.9M || POT: 500,000
+[0:18:02] CATES | 6c 4s || 5.2M ; VOLPE | 3s 3h || 5.9M || POT: 500,000
+[0:18:04] CATES | Jc 6c 4s | | 5.2M ; VOLPE | 7d 3s 3h | | 5.9M || POT: 500,000
+[0:18:06] CATES | Jc 4c / 6c 4s || 5.2M ; VOLPE | 7d 2c / 3s 3h || 5.9M || POT: 500,000
+[0:18:08] CATES | 6c 4s / Jc 4c || 5.2M ; VOLPE | 3s 3h / 7d 2c || 5.9M || POT: 500,000
+[0:18:10] CATES | Jc 4c / 6c 4s | BET 300K | 4.9M ; VOLPE | 7d 2c / 3s 3h | | 5.9M || POT: 800,000
+[0:18:12] CATES | TOP ROW: Jc 4c ?? ?? / BOTTOM ROW: 6c 4s ?? | BET 300K | 4.9M ; VOLPE | TOP ROW: 7d 2c ?? ?? / BOTTOM ROW: 3s 3h ?? | | 5.9M || POT: 800,000
+[0:18:14] CATES | Jc 4c / 6c 4s | BET 300K | 4.9M ; VOLPE | 7d 2c / 3s 3h | CALL 300K | 5.6M || POT: 1,100,000
+[0:18:16] CATES | Jc 4c 6c 4s || 4.9M ; VOLPE | 7d 2c 3s 3h || 5.6M || POT: 1,100,000
+[0:18:18] CATES | TOP ROW: Jc 4c Ah / BOTTOM ROW: 6c 4s | | 4.9M ; VOLPE | TOP ROW: 7d 2c / BOTTOM ROW: 3s 3h | | 5.6M || POT: 1,100,000
+[0:18:20] CATES | Jc 4c / Ah 6c 4s || 4.9M ; VOLPE | 7d 2c Js / 3s 3h || 5.6M || POT: 1,100,000
+[0:18:22] CATES | 6c 4s / Jc 4c Ah ?? || 4.9M ; VOLPE | 3s 3h / 7d 2c Js ?? || 5.6M || POT: 1,100,000
+[0:18:24] CATES | Jc 4c Ah 6c 4s | | 4.9M ; VOLPE | 7d 2c Js 3s 3h | | 5.6M || POT: 1,100,000
+[0:18:26] CATES | Jc 4c / 6c 4s || 4.9M ; VOLPE | 7d 2c / 3s 3h || 5.6M || POT: 1,100,000
+[0:18:28] CATES | TOP ROW: Jc 4c Ah ?? / BOTTOM ROW: 6c 4s ?? ?? | CHECK | 4.9M ; VOLPE | TOP ROW: 7d 2c Js ?? / BOTTOM ROW: 3s 3h ?? ?? | | 5.6M || POT: 1,100,000
+[0:18:30] CATES | Ac?? | CHECK | 4.9M ; VOLPE | ?? | | 5.6M || POT: 1,100,000
+[0:18:32] CATES | Jc 4c Ah / 6c 4s | CHECK | 4.9M ; VOLPE | 7d 2c Js / 3s 3h | | 5.6M || POT: 1,100,000
+[0:18:34] CATES | Jc 4c Ah / 6c 4s ?? | CHECK | 4.9M ; VOLPE | 7d 2c Js / 3s 3h ?? | | 5.6M || POT: 1,100,000
+[0:18:36] CATES | TOP ROW: Jc 4c Ah / BOTTOM ROW: 6c 4s | CHECK | 4.9M ; VOLPE | TOP ROW: 7d 2c Js / BOTTOM ROW: 3s 3h | CHECK | 5.6M || POT: 1,100,000
+[0:18:38] CATES | Jc 4c Ah Qd / 6c 4s ?? || 4.9M ; VOLPE | 7d 2c Js 8c / 3s 3h ?? || 5.6M || POT: 1,100,000
+[0:18:44] CATES | 6c 4s / Jc 4c Ah Qd || 4.9M ; VOLPE | 3s 3h / 7d 2c Js 8c || 5.6M || POT: 1,100,000
+[0:18:46] CATES | 6c 4s / Jc 4c Ah Qd | CHECK | 4.9M ; VOLPE | 3s 3h / 7d 2c Js 8c | | 5.6M ; CATES | TOP ROW: 6c 4s / BOTTOM ROW: ?? | CHECK | 4.9M ; VOLPE | TOP ROW: 3s 3h / BOTTOM ROW: ?? | | 5.6M || POT: 1,100,000
+[0:18:48] CATES | Jc 4c Ah Qd / 6c 4s ?? ?? | CHECK | 4.9M ; VOLPE | 7d 2c Js 8c / 3s 3h ?? ?? | CHECK | 5.6M || POT: 1,100,000
+[0:18:50] CATES | Jc 4c Ah Qd / 6c 4s ?? || 4.9M ; VOLPE | 7d 2c Js 8c / 3s 3h ?? || 5.6M || POT: 1,100,000
+[0:18:52] CATES | Jc 4c Ah Qd / 6c 4s ?? || 4.9M ; VOLPE | 7d 2c Js 8c / 3s 3h 3c || 5.6M || POT: 1,100,000
+[0:18:54] CATES | TOP ROW: Jc 4c Ah Qd / BOTTOM ROW: 6c 4s 9d || 4.9M ; VOLPE | TOP ROW: 7d 2c Js 8c / BOTTOM ROW: 3s 3h 3c || 5.6M || POT: 1,100,000
+[0:18:56] CATES | Jc 4c Ah Qd / 6c 4s 9d || 4.9M ; VOLPE | 7d 2c Js 8c / 3s 3h 3c || 5.6M || POT: 1,100,000
+[0:19:00] CATES | 6c 4s 9d / Jc 4c Ah Qd | CHECK | 4.9M ; VOLPE | 7d 2c Js 8c / 3s 3h 3c | | 5.6M || POT: 1,100,000
+[0:19:02] CATES | Jc 4c Ah Qd / 6c 4s 9d | CHECK | 4.9M ; VOLPE | 7d 2c Js 8c / 3s 3h 3c | | 5.6M || POT: 1,100,000
+[0:19:04] CATES | Jc 4c Ah Qd / 6c 4s 9d 0% | CHECK | 4.9M ; VOLPE | 7d 2c Js 8c / 3s 3h 3c 100% | | 5.6M || POT: 1,100,000
+[0:19:06] CATES | 6c 4s 9d / Jc 4c Ah Qd | CHECK | 4.9M ; VOLPE | 7d 2c Js 8c / 3s 3h 3c | BET 600K | 5M || POT: 1,700,000
+[0:19:08] CATES | 6c 4s 9d / J c 4c A h Qd | CHECK | 4.9M ; VOLPE | 7d 2c Js 8c / 3s 3h 3c | BET 600K | 5M ; CATES | Jc 4c Ah Qd / 6c 4s 9d | CHECK | 4.9M ; VOLPE | 7d 2c Js 8c / 3s 3h 3c | BET 600K | 5M || POT: 1,700,000
+[0:19:10] CATES | Jc 4c Ah Qd / 6c 4s 9d | CHECK | 4.9M ; VOLPE | 7d 2c Js 8c / 3s 3h 3c | BET 600K | 5M || POT: 1,700,000
+[0:19:12] CATES | TOP ROW: Jc 4c Ah Qd / BOTTOM ROW: 6c 4s 9d | CHECK | 4.9M ; VOLPE | TOP ROW: 7d 2c Js 8c / BOTTOM ROW: 3s 3h 3c | BET 600K | 5M || POT: 1,700,000
+[0:19:22] CATES | 6c 4s 9d / Jc 4c Ah Qd | CHECK | 4.9M ; VOLPE | 7d 2c Js 8c / 3s 3h 3c | BET 600K | 5M || POT: 1,700,000
+[0:19:30] CATES | TOP ROW: Jc 4c Ah Qd / BOTTOM ROW: 6c 4s 9d | CHECK | 4.9M ; VOLPE | TOP ROW: 7d 2c Js 8c / BOTTOM ROW: 3s 3h 3c | BET 600K | 5M || POT: 1,700,000
+[0:19:40] CATES | Jc 4c Ah Qd / 6c 4s 9d | CHECK | 4.9M ; VOLPE | 7d 2c Js 8c / 3s 3h 3c | BET 600K | 5M || POT: 1,700,000
+[0:19:48] CATES | 6c 4s 9d / Jc 4c Ah Qd | CHECK | 4.9M ; VOLPE | 3s 3h 3c / 7d 2c Js 8c | BET 600K | 5M || POT: 1,700,000
+[0:19:52] CATES | TOP ROW: Js 4s As Qd / BOTTOM ROW: 6s 4s 9d | CHECK | 4.9M ; VOLPE | TOP ROW: 7d 2s Js 8s / BOTTOM ROW: 3s 3h 3s | BET 600K | 5M || POT: 1,700,000
+[0:19:54] CATES | Jc 4c Ah Qd / 6c 4s 9d || 4 ; VOLPE | 7d 2c Js 8c / 3s 3h 3c | 100% BET 600K | 5M || 
+[0:19:56] CATES | TOP ROW: Jc 4c Ah Qd / BOTTOM ROW: 6c 4s 9d ?? | CA | 4.3M ; VOLPE | TOP ROW: 7d 2c Jс 8c / BOTTOM ROW: 3s 3h 3c | +1.2M | 7.3M || POT: 2,300,000
+[0:19:58] CATES | Jc 4c Ah Qd / 6c 4s 9d ?? | | 4.3M ; VOLPE | 7d 2c Js 8c / 3s 3h 3c ✓ | +1.2M | 7.3M || POT: 2,300,000
+[0:20:00] CATES | Jc 4c Ah Qd / 6c 4s 9d ?? | | 4.3M ; VOLPE | 7d 2c Js 8c / 3s 3h 3c ?? | +1.2M | 7.3M || POT: 2,300,000
+[0:20:02] CATES | 4c Ac? ; VOLPE | 7s 2c Ks || POT: 2,300,000
+[0:20:04] -
+[0:20:06] TABLE: HEADER: LIMITS 300K/600K | ANTE 100K ; CATES 4,275,000 ; VOLPE 7,275,000 ; LENG 7,350,000 || 
+[0:20:48] CATES | Ac 7d ; LENG | 4s 4h | BRINGS IN 100K || POT: 400,000
+[0:20:50] VOLPE | Qd ?? ?? ?? ?? ?? ?? ?? ?? ; LENG | 2c 4s 4h ?? ?? ?? | BRINGS IN 100K | 7.2M || POT: 400,000
+[0:20:52] VOLPE | Qd Ks 4d | COMPLETES 300K | 6.9M ; LENG | 2c 4s 4h | BRINGS IN 100K | 7.2M || POT: 700,000
+[0:20:54] VOLPE | Qd / Ks 4d | COMPLETES 300K | 6.9M ; LENG | 2c / 4s 4h | RAISE TO 600K | 6.7M || POT: 1,200,000
+[0:20:56] VOLPE | Qd, Ks 4d | COMPLETES 300K | 6.9M ; LENG | 2c, 4s 4h | RAISE TO 600K | 6.7M || POT: 1,200,000
+[0:20:58] VOLPE | Qd Ks 4d | COMPLETES 300K | 6.9M ; LENG | 2c 4s 4h | RAISE TO 600K | 6.7M || POT: 1,200,000
+[0:21:00] VOLPE | Qd / Ks 4d | COMPLETES 300K | 6.9M ; LENG | 2c / 4s 4h | RAISE TO 600K | 6.7M || POT: 1,200,000
+[0:21:02] VOLPE | Ks 4d | CALL 300K | 6.6M ; LENG | 4s 4h | RAISE TO 600K | 6.7M || POT: 1,500,000
+[0:21:04] VOLPE | Qd / Ks 4d || 6.6M ; LENG | 2c / 4s 4h || 6.7M || POT: 1,500,000
+[0:21:06] VOLPE | Ks 4d || 6.6M ; LENG | 4s 4h || 6.7M || POT: 1,500,000
+[0:21:08] VOLPE | Qd ?? ?? ?? / Ks 4d ?? | | 6.6M ; LENG | 2c ?? ?? ?? / 4s 4h ?? | | 6.7M || POT: 1,500,000
+[0:21:10] VOLPE | TOP ROW: Qd Ts ?? ?? / BOTTOM ROW: Ks 4d ?? | | 6.6M ; LENG | TOP ROW: 2c Jc ?? ?? / BOTTOM ROW: 4s 4h ?? | | 6.7M || POT: 1,500,000
+[0:21:12] VOLPE | Qd Ts / Ks 4d | | 6.6M ; LENG | 2c Jc / 4s 4h | | 6.7M || POT: 1,500,000
+[0:21:14] VOLPE | Kd... wait, reading the cards precisely: top row Qd Ts, bottom row Ks 4d | CHECK | 6.6M ; LENG | 2c Jc / 4s 4h | | 6.7M || POT: 1,500,000
+[0:21:16] VOLPE | Qd Ts / Ks 4d | CHECK | 6.6M ; LENG | 2c Jc / 4s 4h | BET 300K | 6.4M || POT: 1,800,000
+[0:21:22] VOLPE | Kd? ... see note | CALL 300K | 6.3M ; LENG | 4s 4h ... see note | BET 300K | 6.4M ; VOLPE | TOP ROW: Qd Ts / BOTTOM ROW: Ks 4d | CALL 300K | 6.3M ; LENG | TOP ROW: 2c Jc / BOTTOM ROW: 4s 4h | BET 300K | 6.4M || POT: 2,100,000
+[0:21:24] VOLPE | Qd Ts / Ks 4d | | 6.3M ; LENG | 2c Jc / 4s 4h | | 6.4M || POT: 2,100,000
+[0:21:30] VOLPE | TOP ROW: Qd Ts Th ?? / BOTTOM ROW: Ks 4d ?? ?? |  | 6.3M ; LENG | TOP ROW: 2c Jc ?? ?? / BOTTOM ROW: 4s 4h ?? ?? |  | 6.4M || POT: 2,100,000
+[0:21:32] VOLPE | Qd Ts Th / Ks 4d | | 6.3M ; LENG | 2c Jc Js / 4s 4h | | 6.4M || POT: 2,100,000
+[0:21:36] VOLPE | Qd Ts Th ?? / Ks 4d ?? || 6.3M ; LENG | 2c Jc Js ?? / 4s 4h ?? | BET 600K | 5.8M || POT: 2,700,000
+[0:21:38] VOLPE | Qd Ts Th / Ks 4d ?? || 6.3M ; LENG | 2c Jc Js / 4s 4h ?? | BET 600K 68% | 5.8M || POT: 2,700,000
+[0:21:40] VOLPE | Qd Ts Th / Ks 4d || 6.3M ; LENG | 2c Jc Js / 4s 4h | BET 600K | 5.8M || POT: 2,700,000
+[0:21:42] VOLPE | Qd Ts Th / Ks 4d || 6.3M ; LENG | 2c Jc Js / 4s 4h | 68% BET 600K | 5.8M || POT: 2,700,000
+[0:21:44] VOLPE | Qd Ts Th / Ks 4d | | 6.3M ; LENG | 2c Jc Js / 4s 4h | BET 600K | 5.8M || POT: 2,700,000
+[0:21:46] VOLPE | Qd Ts Th / Ks 4d | FOLD | 6.3M ; LENG | 2c Jc Js / 4s 4h | ✓ | 8.5M +1.1M || POT: 2,700,000
+[0:21:48] VOLPE | Qd Ts Th / Ks 4d | | 6.3M ; LENG | 2c Jc Js / 4s 4h | ✓ | 8.5M || POT: 2,700,000
+[0:21:50] VOLPE | Kd Ks | | 6.3M ; LENG | 4s 4h | | 8.5M || POT: 2,700,000
+[0:21:52] -
+[0:21:54] TABLE: HEADER: LIMITS 300K/600K | ANTE 100K ; CATES 4,175,000 ; VOLPE 6,275,000 ; LENG 8,450,000 || 
+[0:23:14] CATES | As Qc Js 9c | - | 5.7M || POT: 450,000
+[0:23:16] CATES | As Qc Js 9c | | 5.7M || POT: 450,000
+[0:23:18] TABLE: HEADER: BLINDS 150K/300K ; CATES 5,675,000 D ; VOLPE 5,075,000 SB ; LENG 8,150,000 BB ||  2021 WSOP - $50K PPC / OMAHA HI/LO 8 OR BETTER
+[0:23:18] VOLPE | Ts 8d 7h 3s | FOLD ; CATES | As Qc Js 9c | RAISE TO 600K | 5.1M || POT: 1,050,000
+[0:23:20] LENG | Ks Kd Qs 5c ; CATES | As Qc Js 9c | RAISE TO 600K | 5.1M || 
+[0:23:22] LENG | Ks Kd Qs 5c | CALL 300K | 7.6M ; CATES | As Qc Js 9c | RAISE TO 600K | 5.1M || POT: 1,350,000
+[0:23:24] -
+[0:23:26] LENG | Kś Kd Qś 5c | | 7.6M ; CATES | Aś Qc Jś 9c | | 5.1M || POT: 1,350,000
+[0:23:28] LENG | Ks Kd Qs 5c | | 7.6M ; CATES | As Qc Js 9c | | 5.1M || BOARD: 2d Ad 3c ; POT: 1,350,000
+[0:23:30] LENG | Kh... let me read carefully: Ks Kd Qs 5c | CHECK | 7.6M ; CATES | As Qc Js 9c | CHECK | 5.1M ; LENG | Ks Kd Qs 5c | CHECK | 7.6M ; CATES | As Qc Js 9c | CHECK | 5.1M || BOARD: 2d Ad 3c ; POT: 1,350,000
+[0:23:32] -
+[0:23:34] LENG | Kh Kd Qs 5c || 7.6M ; CATES | As Qc Js 9c || 5.1M || BOARD: 2d Ad 3c 5d ; POT: 1,350,000
+[0:23:36] LENG | Ks Kd Qs 5c || 7.6M ; CATES | As Qc Js 9c || 5.1M || BOARD: 2d Ad 3c 5d ; POT: 1,350,000
+[0:23:38] LENG | Ks Kd Qs 5c | CHECK | 7.6M ; CATES | As Qc Js 9c | | 5.1M || BOARD: 2d Ad 3c 5d ; POT: 1,350,000
+[0:23:42] TABLE: HEADER: OMAHA 8 OR BETTER ||  NFL
+[0:23:42] -
+[0:23:44] LENG | Ks Kd Qs 5c || 7.6M ; CATES | As Qc Js 9c || 5.1M || BOARD: 2d Ad 3c 5d Ac ; POT: 1,350,000
+[0:23:48] TABLE: HEADER: BLINDS 150K/300K ; CATES 5,675,000 D ; VOLPE 5,075,000 SB ; LENG 8,150,000 BB ||  2021 WSOP - $50K PPC / OMAHA HI/LO 8 OR BETTER
+[0:23:48] LENG | Kс Kd Qs 5c | CHECK | 7.6M ; CATES | As Qc Js 9c | BET | 5 || BOARD: 2d Ad 3c 5d Ac ; POT: 1,950
+[0:23:50] LENG | Kâ™  Kâ™¦ Qâ™  5â™£ | CHECK | 7.6M ; CATES | Aâ™  Qâ™£ Jâ™  9â™£ | BET 600K | 4.5M || BOARD: 2d Ad 3c 5d Ac ; POT: 1,950,000
+[0:23:52] LENG | Kâ™  Kâ™¦ Qâ™  5c | CHECK | 7.6M ; CATES | Aâ™  Qâ™£ Jâ™  9c | BET 600K | 4.5M || BOARD: 2d Ad 3c 5d Ac ; POT: 1,950,000
+[0:23:54] LENG | Ks Kd Qs 5c | CALL 600K | 7M ; CATES | As Qc Js 9c | | 4.5 || BOARD: 2d Ad 3c 5d Ac ; POT: 2,550,000
+[0:23:56] LENG | Ks Kd Qs 5c | | 7M ; CATES | As Qc Js 9c | ✓ | 7M || BOARD: 2d Ad 3c 5d Ac ; POT: 2,550,000
+[0:23:58] LENG | Ks Kd Qs 5c | | 7M ; CATES | As Qc Js 9c | ✓ | 7M +1.35M || BOARD: 2d Ad 3c 5d Ac ; POT: 2,550,000
+[0:24:00] LENG | Ks Kd Qs 5c | | 7M ; CATES | As Qc Js 9c | | 7M +1.35M || BOARD: 2d Ad 3c 5d Ac ; POT: 2,550,000
+[0:24:02] LENG | Ks Kd Qs 5c | | 7M ; CATES | As Qc Js 9c | | 7M || BOARD: 2d Ad 3c 5d Ac ; POT: 2,550,000
+[0:24:04] -
+[0:24:06] TABLE: HEADER: BLINDS 150K/300K ; CATES 7,025,000 BB ; VOLPE 4,925,000 D ; LENG 6,950,000 SB || 
+[0:24:42] TABLE: HEADER: LIMITS 300K/600K | ANTE 100K ; CATES 7,025,000 ; VOLPE 4,925,000 ; LENG 6,950,000 || 
+[0:24:56] VOLPE | 5h ?? / Kd 5c | — | — ; CATES | 9c ?? ?? / Qh Js | BRINGS IN 100K | — || POT: 400,000
+[0:24:58] LENG | 5d / Kc 2c ; CATES | 9c / Qh Js | BRINGS IN 100K | 6.8M || POT: 400,000
+[0:25:00] LENG | 5d Kc 2c | COMPLETES 300K | 6.6M ; CATES | 9c Qh Js | BRINGS IN 100K | 6.8M || POT: 700,000
+[0:25:02] LENG | TOP ROW: 5d ?? ?? ?? / BOTTOM ROW: Kc 2c ?? ?? | COMPLETES 300K | 6.6M ; CATES | TOP ROW: 9c ?? ?? ?? / BOTTOM ROW: Qh Js ?? ?? | BRINGS IN 100K | 6.8M || POT: 700,000
+[0:25:04] LENG | 5d / Kc 2c | +300K | 7.3M ; CATES | 9c / Qh Js | FOLD | 6.8M ; LENG | TOP ROW: 5d ?? ?? ?? / BOTTOM ROW: Kc 2c ?? | +300K | 7.3M ; CATES | TOP ROW: 9c ?? ?? ?? / BOTTOM ROW: Qh Js ?? | FOLD | 6.8M || POT: 700,000
+[0:25:06] LENG | Kc 2c | | 7.3M ; CATES | Qh Js | | 6.8M || POT: 700,000
+[0:25:08] -
+[0:27:18] TABLE: HEADER: LIMITS 300K/600K | ANTE 100K ; CATES 6,825,000 ; VOLPE 4,025,000 ; LENG 8,050,000 ||  CAS
+[0:27:32]  || POT: 202
+[0:27:34] CATES | Ks 7s / 4s ?? ?? ?? ; LENG | 8s 6c / Jd ?? ?? ?? ?? | BRINGS IN 100K || POT: 400,000
+[0:27:36] VOLPE | ?? ?? ; CATES | 4s Ks 7s ?? | | 6.7M ; LENG | Js 8s 6c ?? | BRINGS IN 100K | 7.9M ; VOLPE | ?? ?? ?? ?? ; CATES | 4s Ks 7s ?? | | 6.7M ; LENG | Js 8s 6c ?? | BRINGS IN 100K | 7.9M || 
+[0:27:38] VOLPE | Th 8d 3d ?? ?? ; CATES | 4s Ks 7s ?? ?? | COMPLETES 300K | 6.4M ; LENG | Jd 8s 6c ?? ?? | BRINGS IN 100K | 7.9M || POT: 700,000
+[0:27:40] VOLPE | Th 8d 3d | CALL 300K | 3.6M ; CATES | 4s Ks 7s | COMPLETES 300K | 6.4M ; LENG | Jd 8s 6c | BRINGS IN 100K | 7.9M || POT: 1,000,000
+[0:27:44] VOLPE | Th ?? ?? / 8d 3d ?? ?? | CALL 300K | 3.6M ; CATES | 4s ?? ?? / Ks 7s ?? ?? | COMPLETES 300K | 6.4M ; LENG | Jd ?? ?? ?? / 8s 6c ?? ?? | CALL 200K | 7.7M || POT: 1,200,000
+[0:27:46] VOLPE | Th ?? ?? ?? / 8d 3d ?? | | 3.6M ; CATES | 4s ?? ?? ?? / Ks 7s ?? | | 6.4M ; LENG | Jd ?? ?? ?? / 8s 6c ?? | | 7.7M || POT: 1,200,000
+[0:27:48] VOLPE | Th 5s / 8d 3d | | 3.6M ; CATES | 4s 6s / Ks 7s | | 6.4M ; LENG | Jd / 8s 6c | | 7.7M || POT: 1,200,000
+[0:27:50] VOLPE | Th 5s / 8d 3d | | 3.6M ; CATES | 4s 6s / Ks 7s | | 6.4M ; LENG | Jd Jc / 8s 6c | | 7.7M || POT: 1,200,000
+[0:27:52] VOLPE | TOP ROW: Th 5s / BOTTOM ROW: 8d 3d | | 3.6M ; CATES | TOP ROW: 4s 6s / BOTTOM ROW: Ks 7s | | 6.4M ; LENG | TOP ROW: Jd Jc / BOTTOM ROW: 8s 6c | | 7.7M || POT: 1,200,000
+[0:27:54] VOLPE | Th 5s / 8d 3d || 3.6M ; CATES | 4s 6s / Ks 7s || 6.4M ; LENG | Jd Jc / 8s 6c || 7.7M || POT: 1,200,000
+[0:27:56] VOLPE | Th 5s / 8d 3d | | 3.6M ; CATES | 4s 6s / Ks 7s | BET 300K | 6.1M ; LENG | Jd Jc / 8s 6c | | 7.7M || POT: 1,500
+[0:27:58] VOLPE | Th 5s / 8d 3d | CALL 300K | 3.3M ; CATES | 4s 6s / Ks 7s | BET 300K | 6.1M ; LENG | Jd Jc / 8s 6c | FOLD | 7.7M || POT: 1,800,000
+[0:28:00] VOLPE | Th 5s / 8d 3d || 3.3M ; CATES | 4s 6s / Kd 7s || 6.1M || POT: 1,800,000
+[0:28:02] VOLPE | TOP ROW: Th 5s / BOTTOM ROW: 8d 3d | | 3.3M ; CATES | TOP ROW: 4s 6s / BOTTOM ROW: Ks 7s | | 6.1M || POT: 1,800,000
+[0:28:06] VOLPE | Th 5s Ad 3d 8d || 3.3M ; CATES | 4s 6s Ah Ks 7s || 6.1M || POT: 1,800,000
+[0:28:08] VOLPE | Th 5s Ad / 8d 3d || 3.3M ; CATES | 4s 6s Ah / Ks 7s || 6.1M || POT: 1,800,000
+[0:28:10] VOLPE | Th 5s Ad / 8d 3d | | 3.3M ; CATES | 4s 6s Ah / Ks 7s | BET 600K | 5.5M || POT: 2,400,000
+[0:28:12] VOLPE | Th 5s Ad / 8d 3d ?? | | 3.3M ; CATES | 4s 6s Ah / Ks 7s ?? | BET 600K | 5.5M || POT: 2,400,000
+[0:28:14] VOLPE | Th 5s Ad ?? / 8d 3d ?? | CALL 600K | 2.7M ; CATES | 4s 6s Ah ?? / Ks 7s ?? | BET 600K | 5.5M || POT: 3,000,000
+[0:28:16] VOLPE | Th 5s Ad / 8d 3d || 2.7M ; CATES | 4s 6s Ah / Ks 7s || 5.5M || POT: 3,000,000
+[0:28:18] VOLPE | TOP ROW: Th 5s Ad ?? / BOTTOM ROW: 8d 3d ?? ?? |  | 2.7M ; CATES | TOP ROW: 4s 6s Ah Qc / BOTTOM ROW: Ks 7s ?? ?? |  | 5.5M || POT: 3,000,000
+[0:28:26] VOLPE | Th 5s Ad 3s / 8d 3d ?? | | 2.7M ; CATES | 4s 6s Ah Qc / Ks 7s ?? | | 5.5M || POT: 3,000,000
+[0:28:28] VOLPE | Th 5s Ad 3s / 8d 3d ?? || 2.7M ; CATES | 4s 6s Ah Qc / Ks 7s ?? || 5.5M || POT: 3,000,000
+[0:28:30] VOLPE | Th 5s Ad 3c / 8d 3d | | 2.7M ; CATES | 4s 6s Ah Qc / Ks 7s | | 5.5M || POT: 3,000,000
+[0:28:32] VOLPE | TOP ROW: Th 5s Ad 3c / BOTTOM ROW: 8d 4h ?? | BET 600K | 2.1M ; CATES | TOP ROW: 4s 6s Ah Qc / BOTTOM ROW: Ks 7s ?? | | 5.5M || POT: 3,600,000
+[0:28:34] VOLPE | TOP ROW: Th 5s Ad 3c / BOTTOM ROW: 8d 4h 3d | BET 600K | 2.1M ; CATES | TOP ROW: 4s 6s Ah Qc / BOTTOM ROW: Ks 7s 2d | CALL 600K | 4.9M || POT: 4,200,000
+[0:28:36] VOLPE | TOP ROW: Th 5s Ad 3c / BOTTOM ROW: 8d 4h 3d || 2.1M ; CATES | TOP ROW: 4s 6s Ah Qc / BOTTOM ROW: Ks 7s 2d || 4.9M || POT: 4,200,000
+[0:28:42] VOLPE | Th 5s Ad 3c / 8d 4h 3d || 2.1M ; CATES | 4s 6s Ah Qc / Ks 7s 2d || 4.9M || POT: 4,200,000
+[0:28:44] VOLPE | 8d 4h 3d / Th 5s Ad 3c | BET 600K | 1.5M ; CATES | 4s 6s Ah Qc / Ks 7s 2d | | 4.9M || POT: 4,800,000
+[0:28:46] VOLPE | TOP ROW: Th 5s Ad 3c / BOTTOM ROW: 8d 4h 3d | BET 600K | 1.5M ; CATES | TOP ROW: 4s 6s Ah Qc / BOTTOM ROW: Ks 7s 2d | | 4.9M || POT: 4,800,000
+[0:28:48] VOLPE | Th 5s Ad 3c / 8d 4h 3d | BET 600K | 1.5M ; CATES | 4s 6s Ah Qc / Ks 7s 2d | | 4.9M || POT: 4,800,000
+[0:28:50] VOLPE | 8d 4h 3d / Th 5s Ad 3c | BET 600K | 1.5M ; CATES | Ks 7s 2d / 4s 6s Ah Qc | | 4.9M || POT: 4,800,000
+[0:28:52] VOLPE | TOP ROW: Th 5s Ad 3c / BOTTOM ROW: 8d 4h 3d | BET 600K | 1.5M ; CATES | TOP ROW: 4s 6s Ah Qc / BOTTOM ROW: Ks 7s 2d | CALL 600K | 4.3M || POT: 5,400,000
+[0:28:54] VOLPE | TOP ROW: Th 5s Ad 3c / BOTTOM ROW: 8d 4h 3d | | 1.5M ; CATES | TOP ROW: 4s 6s Ah Qc / BOTTOM ROW: Ks 7s 2d | | 9.7M || POT: 5,400,000
+[0:29:00] VOLPE | TOP ROW: Th 5s Ad 3c / BOTTOM ROW: 8d 4h 3d ?? | | 1.5M ; CATES | TOP ROW: 4s 6s Ah Qc / BOTTOM ROW: Ks 7s 2d ?? | +2.9M | 9.7M || POT: 5,400,000
+[0:29:02] VOLPE | Th 5s Ad 3c / 8d 4h 3d | | 1.5M ; CATES | 4s 6s Ah Qc / Ks 7s 2d | ✓ | 9.7M +2.9M || POT: 5,400,000
+[0:29:04] VOLPE | Th 5s Ad 3c / 8d 4h 3d | | 1.5M ; CATES | 4s 6s Ah Qc / Ks 7s 2d | ✓ | 9.7M || POT: 5,400,000
+[0:29:08] VOLPE | TOP ROW: Th 5s Ad 3c / BOTTOM ROW: 8d 4h 3d | | 1.5M ; CATES | TOP ROW: 4s 6s Ah Qc / BOTTOM ROW: Ks 7s 2d | ✓ | 9.7M +2.9M || POT: 5,400,000
+[0:29:10] VOLPE | TOP ROW: Th 5s Ad 3c / BOTTOM ROW: 8d 4h 3d | | 1.5M ; CATES | TOP ROW: 4s 6s Ah Qc / BOTTOM ROW: Ks 7s 2d | ✓ | 9.7M || POT: 5,400,000
+[0:29:14] -
+[0:29:18] TABLE: HEADER: LIMITS 300K/600K | ANTE 100K ; CATES 9,725,000 ; VOLPE 1,525,000 ; LENG 7,650,000 ||  GGPoker
+[0:29:52] VOLPE | ?? ?? ; CATES | ?? ?? | BRINGS IN 100K || POT: 400,000
+[0:29:54] LENG | ?? ?? ?? ?? / ?? ?? ?? ?? ; VOLPE | 5d ?? ?? ?? / 6h 5c ?? ?? | FOLD ; CATES | Qh ?? ?? ?? / 3s 2c ?? ?? | BRINGS IN 100K || POT: 400,000
+[0:29:56] LENG | 3h 8h 3c | COMPLETES 300K ; CATES | Qh 3s 2c | CALL 200K || POT: 900,000
+[0:29:58] LENG | TOP ROW: 3h ?? ?? / BOTTOM ROW: 8h 3c ?? | COMPLETES 300K | 7.3M ; CATES | TOP ROW: Qh ?? ?? / BOTTOM ROW: 3s 2c ?? | CALL 200K | 9.3M || POT: 900,000
+[0:30:00] LENG | 3h 8h 3c ?? ?? | | 7.3M ; CATES | Qh 6s 3s 2c ?? | | 9.3M || POT: 900,000
+[0:30:02] LENG | 3h 4s / 8h 3c | | 7.3M ; CATES | Qh 6s / 3s 2c | | 9.3M || POT: 900,000
+[0:30:04] LENG | 3h 4s / 8h 3c | BET 300K ; CATES | Qh 6s / 3s 2c || 9.3M || POT: 1,200,000
+[0:30:06] LENG | 3h 4s / 8h 3c | BET 300K | 7M ; CATES | Qh 6s / 3s 2c | CALL 300K || POT: 1,500,000
+[0:30:08] LENG | 3h 4s / 8h 3c || 7M ; CATES | Qh 6s / 3s 2c || 9M || POT: 1,500,000
+[0:30:10] LENG | 3h 4s / 8h 3c | | 7M ; CATES | Qh 6s Td / 3s 2c | | 9M || POT: 1,500,000
+[0:30:12] LENG | 3h 4s Jc / 8h 3c ?? || 7M ; CATES | Qh 6s Td / 3s 2c ?? || 9M || POT: 1,500,000
+[0:30:14] LENG | TOP ROW: 3h 4s Js ?? / BOTTOM ROW: 8h 3c ?? || 7M ; CATES | TOP ROW: Qh 6s Td ?? / BOTTOM ROW: 3s 2c ?? || 9M || POT: 1,500,000
+[0:30:16] LENG | 3h 4s Jс 8h 3c | BET 600K | 6.4M ; CATES | Qh 6s Td 3s 2c | | 9M || POT: 2,100,000
+[0:30:18] LENG | TOP ROW: 3h 4s Jс / BOTTOM ROW: 8h 3c | BET 600K | 6.4M ; CATES | TOP ROW: Qh 6s Td / BOTTOM ROW: 3s 2c | | 9M || POT: 2,100,000
+[0:30:20] LENG | 3h 4s Jс 8h 3c | BET 600K | 6.4M ; CATES | Qh 6s Td 3s 2c | CALL 600K | 8.4M || POT: 2,700,000
+[0:30:22] LENG | TOP ROW: 3h 4s Js ?? / BOTTOM ROW: 8h 3c ?? || 6.4M ; CATES | TOP ROW: Qh 6s Td ?? / BOTTOM ROW: 3s 2c ?? || 8.4M || POT: 2,700,000
+[0:30:24] LENG | TOP ROW: 3h 4s Js ?? / BOTTOM ROW: 8h 3c ?? | | 6.4M ; CATES | TOP ROW: Qh 6s Td 9h / BOTTOM ROW: 3s 2c ?? | | 8.4M || POT: 2,700,000
+[0:30:26] LENG | 3h 4s Js 9s / 8h 3c ?? | | 6.4M ; CATES | Qh 6s Td 9h / 3s 2c ?? | | 8.4M || POT: 2,700,000
+[0:30:28] LENG | TOP ROW: 3h 4s Js 9s / BOTTOM ROW: 8h 3c ?? | | 6.4M ; CATES | TOP ROW: Qh 6s Td 9h / BOTTOM ROW: 3s 2c ?? | | 8.4M || POT: 2,700,000
+[0:30:30] LENG | 3h 4s Js 9s / 8h 3c ?? | BET 600K | 5.8M ; CATES | Qh 6s Td 9h / 3s 2c ?? | | 8.4M || 
+[0:30:32] LENG | 3h 4s Js 9s / 8h 3c ?? | | 5.8M ; CATES | Qh 6s Td 9h / 3s 2c ?? | | 7.8M || POT: 3,900,000
+[0:30:34] LENG | 3h 4s Js 9s / 8h 3c ?? || 5.8M ; CATES | Qh 6s Td 9h / 3s 2c ?? || 7.8M || POT: 3,900,000
+[0:30:38] LENG | 3h 4s Jс 9s / 8h 3c 4c || 5.8M ; CATES | Qh 6s Td 9h / 3s 2c Tc || 7.8M || POT: 3,900,000
+[0:30:40] LENG | 3h 4s Js 9s / 8h 3c 4c || 5.8M ; CATES | Qh 6s Td 9h / 3s 2c Tc || 7.8M || POT: 3,900,000
+[0:30:44] LENG | 3h 4s Jс 9s / 8h 3c 4c || 5. ; CATES | Qh 6s Td 9h / 3s 2c Tc || 7.8M || 
+[0:30:46] LENG | TOP ROW: 3h 4s Js 9s / BOTTOM ROW: 8h 3c 4c | BET 600K | 5.2M ; CATES | TOP ROW: Qh 6s Td 9h / BOTTOM ROW: 3s 2c Tc | | 7.8M || POT: 4,500,000
+[0:30:56] LENG | 3h 4s Js 9s / 8h 3c 4c | BET 600K | 5.2M ; CATES | Qh 6s Td 9h / 3s 2c Tc | | 7.8M || POT: 4,500,000
+[0:30:58] LENG | 8h 3h 4s 4c 9s 3c Jc... ; LENG | 3h 4s Js 9s / 8h 3c 4c | BET 600K | 5.2M ; CATES | Qh 6s Td 9h / 3s 2c Tc || 7.8M || POT: 4,500,000
+[0:31:00] LENG | TOP ROW: 3h 4s Js 9s / BOTTOM ROW: 8h 3c 4c | BET 600K | 5.2M ; CATES | TOP ROW: Qh 6s Td 9h / BOTTOM ROW: 3s 2c Tc | | 7.8M || POT: 4,500,000
+[0:31:14] LENG | 3h 4s Jс 9s / 8h 3c 4c | BET 600K | 5.2M ; CATES | Qh 6s Td 9h / 3s 2c Tc || 7.8M || POT: 4,500,000
+[0:31:16] LENG | 3h 4s Jh 9s / 8h 3c 4c | BET 600K | 5.2M ; CATES | Qh 6s Td 9h / 3s 2c Tc || 7.8M || POT: 4,500,000
+[0:31:18] LENG | TOP ROW: 3h 4s Js 9s / BOTTOM ROW: 8h 3c 4c | BET 600K | 5.2M ; CATES | TOP ROW: Qh 6s Td 9h / BOTTOM ROW: 3s 2c Tc | | 7.8M || POT: 4,500,000
+[0:31:32] LENG | 3h 4s Js 9s / 8h 3c 4c | BET 600K | 5.2M ; CATES | Qh 6s Td 9h / 3s 2c Tc | | 7.8M || POT: 4,500,000
+[0:31:36] LENG | TOP ROW / BOTTOM ROW: 3h 4s Js 9s / 8h 3c 4c | BET 600K | 5.2M ; CATES | TOP ROW / BOTTOM ROW: Qh 6s Td 9h / 3s 2c Tc | | 7.8M || POT: 4,500,000
+[0:31:38] LENG | TOP ROW: 3h 4s Js 9s / BOTTOM ROW: 8h 3c 4c | BET 600K | 5.2M ; CATES | TOP ROW: Qh 6s Td 9h / BOTTOM ROW: 3s 2c Tc | | 7.8M || POT: 4,500,000
+[0:31:40] LENG | 3h 4s Js 9s / 8h 3c 4c | BET 600K | 5.2M ; CATES | Qh 6s Td 9h / 3s 2c Tc | | 7.8M || POT: 4,500,000
+[0:31:44] LENG | TOP ROW: 3h 4s Js 9s / BOTTOM ROW: 8h 3c 4c | BET 600K | 5.2M ; CATES | TOP ROW: Qh 6s Td 9h / BOTTOM ROW: 3s 2c Tc | | 7.8M || POT: 4,500,000
+[0:31:56] LENG | 3h 4s Js 9s / 8h 3c 4c | BET 600K | 5.2M ; CATES | Qh 6s Td 9h / 3s 2c Tc | | 7.8M || POT: 4,500,000
+[0:31:58] LENG | 3h 4s Jс 9s / 8h 3c 4c | BET 600K | 5.2M ; CATES | Qh 6s Th 9h / 3s 2c Tc | | 7.8M || POT: 4,500,000
+[0:32:00] LENG | TOP ROW: 3h 4s Js 9s / BOTTOM ROW: 8h 3c 4c | BET 600K | 5.2M ; CATES | TOP ROW: Qh 6s Td 9h / BOTTOM ROW: 3s 2c Tc | | 7.8M || POT: 4,500,000
+[0:32:04] LENG | TOP ROW: 3h 4s Js 9s / BOTTOM ROW: 8h 3c 4c | BET 600K | 5.2M ; CATES | TOP ROW: Qh 6s Td 9h / BOTTOM ROW: 3s 2c Tc | CALL 600K | 7.2M || POT: 5,100,000
+[0:32:06] LENG | 3h 4s Js 9s / 8h 3c 4c | | 5.2M ; CATES | Qh 6s Td 9h / 3s 2c Tc | ✓ | 12.3M || POT: 5,100,000
+[0:32:08] LENG | TOP ROW: 3h 4s Js 9s / BOTTOM ROW: 8h 3c 4c ?? | | 5.2M ; CATES | TOP ROW: Qh 6s Td 9h / BOTTOM ROW: 3s 2c Tc | CHECK | 12.3M || POT: 5,100,000
+[0:32:10] LENG | TOP ROW: 3h 4s Js 9s / BOTTOM ROW: 8h 3c 4c | | 5.2M ; CATES | TOP ROW: Qh 6s Td 9h / BOTTOM ROW: 3s 2c Tc | +2.6M | 12.3M || POT: 5,100,000
+[0:32:12] LENG | 3h 4s Js 9s / 8h 3c 4c | | 5.2M ; CATES | Qh 6s Td 9h / 3s 2c Tc | | 12.3M || POT: 5,100,000
+[0:32:14] -
+[0:32:18] TABLE: HEADER: LIMITS 300K/600K | ANTE 100K ; CATES 12,325,000 ; VOLPE 1,425,000 ; LENG 5,150,000 || 
+[0:33:06] TABLE: HEADER: BLINDS 200K/400K ; CATES 13,800,000 BB ; VOLPE 1,800,000 D ; LENG 3,300,000 SB || 
+[0:33:10] VOLPE | Ks 6h || POT: 600,000
+[0:33:12] VOLPE | Ks 6h | | 1.8M || POT: 600,000
+[0:33:16] LENG | Jh Td ; VOLPE | Ks 6h | RAISE TO 800K | 1M || POT: 1,400,000
+[0:33:18] CATES | Kd 2s ; LENG | Jh Td | FOLD | 3.1M ; VOLPE | Ks 6h | RAISE TO 800K | 1M || POT: 1,400,000
+[0:33:20] CATES | Kd 2s |  | 13.4M ; VOLPE | Ks 6h | RAISE TO 800K | 1M || 
+[0:33:22] CATES | Kd 2s | CALL 400K | 13M ; VOLPE | Ks 6h | RAISE TO 800K | 1M || POT: 1,800,000
+[0:33:24] TABLE: HEADER: LIMIT HOLD'EM || 
+[0:33:24] -
+[0:33:28] CATES | Kd 2s || 13M ; VOLPE | Ks 6h || 1M || POT: 1,800,000
+[0:33:30] TABLE: HEADER: BLINDS 200K/400K ; CATES 13,800,000 BB ; VOLPE 1,800,000 D ; LENG 3,300,000 SB ||  2021 WSOP - $50K PPC LIMIT HOLD'EM
+[0:33:32] CATES | Kd 2s | | 13M ; VOLPE | Ks 6h | | 1M || BOARD: Tc 2h Qs ; POT: 1,800,000
+[0:33:34] CATES | Kd 2s | CHECK | 13M ; VOLPE | Ks 6h | BET 400K | 600K || BOARD: Tc 2h Qs ; POT: 2,200,000
+[0:33:36] CATES | Kd 2s | RAISE TO 800K | 12.2M ; VOLPE | Ks 6h | BET 400K | 600K || BOARD: Tc 2h Qs ; POT: 3,000,000
+[0:33:48] CATES | Kd 2s | RAISE TO 800K | 12.2M ; VOLPE | Ks 6h | | 600K || BOARD: Tc 2h Qs ; POT:
+[0:33:50] CATES | Kd 2s | RAISE TO 800K | 12.2M ; VOLPE | Ks 6h | RAISE ALL-IN 1M || BOARD: Tc 2h Qs ; POT: 3,600,000
+[0:33:52] CATES | Kd 2s | CALL 200K | 12M ; VOLPE | Ks 6h | RAISE ALL-IN 1M || BOARD: Tc 2h Qs ; POT: 3,800,000
+[0:33:54] CATES | Kd 2s | - | 12M ; VOLPE | Ks 6h | ALL-IN | - || BOARD: Tc 2h Qs ; POT: 3,800,000
+[0:33:56] CATES | Kd 2s | | 12M ; VOLPE | Ks 6h | ALL-IN | - || BOARD: Tc 2h Qs ; POT: 3,800,000
+[0:33:58] CATES | Kd 2s | | 12M ; VOLPE | Ks 6h | ALL-IN || BOARD: Tc 2h Qs ; POT: 3,800,000
+[0:34:00] CATES | Kd 2s | - | 12M ; VOLPE | Ks 6h | ALL-IN | - || BOARD: Tc 2h Qs ; POT: 3,800,000
+[0:34:02] CATES | Kd 2s | | 12M ; VOLPE | Ks 6h | ALL-IN | - || BOARD: Tc 2h Qs ; POT: 3,800,000
+[0:34:04] CATES | Kd 2s | | 12M ; VOLPE | Ks 6h | ALL-IN || BOARD: Tc 2h Qs ; POT: 3,800,000
+[0:34:06] CATES | Kd 2s | - | 12M ; VOLPE | Ks 6h | ALL-IN | - || BOARD: Tc 2h Qs ; POT: 3,800,000
+[0:34:18] TABLE: HEADER: LIMIT HOLD'EM || 
+[0:34:18] -
+[0:34:22] CATES | Kd 2s | | 12M ; VOLPE | Ks 6h | ALL-IN | - || BOARD: Tc 2h Qs 2c ; POT: 3,800,000
+[0:34:24] TABLE: HEADER: BLINDS 200K/400K ; CATES 13,800,000 BB ; VOLPE 1,800,000 D ; LENG 3,300,000 SB ||  2021 WSOP - $50K PPC LIMIT HOLD'EM
+[0:34:24] CATES | Kd 2s | - | 12M ; VOLPE | Ks 6h | ALL-IN | - || BOARD: Tc 2h Qs 2c 7s ; POT: 3,800,000
+[0:34:26] CATES | Kd 2s | | 15.8M ; VOLPE | Ks 6h || BOARD: Tc 2h Qs 2c 7s ; POT: 3,800,000
+[0:34:28] -
+[0:34:30] TABLE: HEADER: BLINDS 200K / 400K ; CATES 15,800,000 BB ; LENG 3,100,000 D || 
+[0:36:48] TABLE: HEADER: BLINDS 100K/200K | BB ANTE 200K ; CATES 15,000,000 D ; LENG 3,900,000 BB || 
+[0:36:54] TABLE: HEADER: BLINDS 200K/400K ; CATES 15,000,000 D ; LENG 3,900,000 BB ||  2021 WSOP - $50K PPC LIMIT HOLD'EM
+[0:36:54] Cates | Jc 4d || POT: 600,000
+[0:36:56] CATES | Jc 4d | | 14.8M || POT: 600,000
+[0:37:00] LENG | Kd Ts | CALL 400K ; CATES | Jc 4d | RAISE TO 800K | 14.2M || POT: 1,600,000
+[0:37:02] LENG | Kd Ts || 3.1M ; CATES | Jc 4d || 14.2M || POT: 1,600,000
+[0:37:12] LENG | Kd Ts || 3.1M ; CATES | Jc 4d || 14.2M || BOARD: Tc 9c Js ; POT: 1,600,000
+[0:37:14] LENG | Kd Ts | CALL 400K ; CATES | Jc 4d | BET 400K | 13.8M || BOARD: Tc 9c Js ; POT: 2,400,000
+[0:37:16] LENG | Kd Ts || 2.7M ; CATES | Jc 4d || 13.8M || BOARD: Tc 9c Js ; POT: 2,400,000
+[0:37:18] TABLE: HEADER: LIMIT HOLD'EM || 
+[0:37:18] -
+[0:37:20] LENG | Kd Ts | | 2.7M ; CATES | Jc 4d | | 13.8M || BOARD: Tc 9c Js 4h ; POT: 2,400,000
+[0:37:22] LENG | Kd Ts | CHECK | 2.7M ; CATES | Jc 4d | | 13.8M || BOARD: Tc 9c Js 4h ; POT: 2,400,000
+[0:37:24] TABLE: HEADER: BLINDS 200K/400K ; CATES 15,000,000 D ; LENG 3,900,000 BB ||  2021 WSOP - $50K PPC; LIMIT HOLD'EM
+[0:37:26] LENG | Kd Ts | CHECK | 2.7M ; CATES | Jc 4d | BET 800K | 13M || BOARD: Tc 9c Js 4h ; POT: 3,200,000
+[0:37:28] LENG | Kd Ts | CALL 800K | 1.9M ; CATES | Jc 4d | BET 800K | 13M || BOARD: Tc 9c Js 4h ; POT: 4,000,000
+[0:37:30] LENG | Kd Ts || 1.9M ; CATES | Jc 4d || 13M || BOARD: Tc 9c Js 4h ; POT: 4,000,000
+[0:37:34] -
+[0:37:36] LENG | Kd Ts | BB | 1.9M ; CATES | Jc 4d | D | 13M || BOARD: Tc 9c Js 4h 9s ; POT: 4,000,000
+[0:37:38] LENG | Kd Ts | CHECK | 1.9M ; CATES | Jc 4d | | 13M || BOARD: Tc 9c Js 4h 9s ; POT: 4,000,000
+[0:37:42] LENG | Kd Ts | | 1.9M ; CATES | Jc 4d | BET 800K | 12.2M || BOARD: Tc 9c Js 4h 9s ; POT:
+[0:37:44] LENG | Kd Ts | CA | 1.1M ; CATES | Jc 4d | +2.8M | 17.8M || BOARD: Tc 9c Js 4h 9s ; POT: 5,600,000
+[0:37:46] LENG | Kd Ts | | 1.1M ; CATES | Jc 4d | +2.8M | 17.8M || BOARD: Tc 9c Js 4h 9s ; POT: 5,600,000
+[0:37:48] LENG | Kd Ts | | 1.1M ; CATES | Jc 4d | ✓ | 17.8M +2.8M || BOARD: Tc 9c Js 4h 9s ; POT: 5,600,000
+[0:37:50] LENG | ?? ?? ; CATES | ?? ?? || BOARD: Tc 9c Js 4h 9s ; POT: 5,600,000
+[0:37:52] -
+[0:37:54] TABLE: HEADER: BLINDS 200K/400K ; CATES 17,800,000 BB ; LENG 1,100,000 D || 
+[0:38:22] LENG | 5c 2s || POT: 600,000
+[0:38:24] LENG | 5c 2s | | 900K || POT: 600,000
+[0:38:26] CATES | 7s 7c | +200K ; LENG | 5c 2s | FOLD | 900K || POT: 600,000
+[0:38:28] CATES | 7s 7c | +200K | 18M ; LENG | 5c 2s | | 900K || POT: 600,000
+[0:38:30] CATES | 7s 7c | BB | 18M ; LENG | 5c 2s | D | 900K || POT: 600,000
+[0:38:32] -
+[0:38:36] TABLE: HEADER: BLINDS 200K/400K ; CATES 18,000,000 D ; LENG 900,000 BB ||  GG POKER
+[0:38:56] CATES | Qc 3d || POT: 600,000
+[0:38:58] CATES | Qc 3d | | 17.8M || POT: 600,000
+[0:39:00] LENG | Td 5s ; CATES | Qc 3d | RAISE TO 800K | 17.2M || POT: 1,200,000
+[0:39:02] LENG | Td 5s |  | 500K ; CATES | Qc 3d | RAISE TO 800K | 17.2M || POT: 1,200,000
+[0:39:04] LENG | Td 5s | CALL 400K | 100K ; CATES | Qc 3d | RAISE TO 800K | 17.2M || POT: 1,600,000
+[0:39:06] LENG | Td 5s || 100K ; CATES | Qc 3d || 17.2M || POT: 1,600,000
+[0:39:16] -
+[0:39:18] LENG | Td 5s | | 100K ; CATES | Qc 3d | | 17.2M || POT: 1,600,000
+[0:39:20] LENG | Td 5s || 100K ; CATES | Qc 3d || 17.2M || POT: 1,600,000
+[0:39:22] LENG | Td 5s || 100K ; CATES | Qc 3d || 17.2M || BOARD: Jh Th Ah ; POT: 1,600,000
+[0:39:24] LENG | Td 5s | ALL-IN 100K ; CATES | Qc 3d | | 17.2M || BOARD: Jh Th Ah ; POT: 1,700,000
+[0:39:26] LENG | Ts 5s | ALL-IN 100K | - ; CATES | Qc 3d | CALL 100K | 17.1M || BOARD: Jh Th Ah ; POT: 1,800,000
+[0:39:28] LENG | Td 5s | ALL-IN | - ; CATES | Qc 3d | - | 17.1M || BOARD: Jh Th Ah ; POT: 1,800,000
+[0:39:30] LENG | Td 5s | ALL-IN ; CATES | Qc 3d | | 17.1M || BOARD: Jh Th Ah ; POT: 1,800,000
+[0:39:32] LENG | Td 5s | ALL-IN ; CATES | Qc 3d | - | 17.1M || BOARD: Jh Th Ah ; POT: 1,800,000
+[0:39:34] LENG | Td 5s | ALL-IN ; CATES | Qc 3d | — | 17.1M || BOARD: Jh Th Ah ; POT: 1,800,000
+[0:39:36] LENG | Td 5s | ALL-IN ; CATES | Qc 3d | 17.1M || BOARD: Jh Th Ah ; POT: 1,800,000
+[0:39:38] LENG | Td 5s | ALL-IN | - ; CATES | Qc 3d || 17.1M || BOARD: Jh Th Ah ; POT: 1,800,000
+[0:39:40] LENG | Td 5s | ALL-IN | - ; CATES | Qc 3d | - | 17.1M || BOARD: Jh Th Ah ; POT: 1,800,000
+[0:39:44] LENG | Td 5s | ALL-IN | - ; CATES | Qc 3d | | 17.1M || BOARD: Jh Th Ah ; POT: 1,800,000
+[0:39:46] -
+[0:39:48] TABLE: HEADER: NONE || 
+[0:39:50] LENG | Td 5s | ALL-IN ; CATES | Qc 3d | 17.1M || POT: 1,800,000
+[0:39:52] LENG | Td 5s | ALL-IN ; CATES | Qc 3d | 17.1M || BOARD: Jh Th Ah Qh ; POT: 1,800,000
+[0:39:54] LENG | Td 5s | ALL-IN ; CATES | Qc 3d | |17.1M || BOARD: Jh Th Ah Qh ; POT: 1,800,000
+[0:39:56] LENG | Td 5s | ALL-IN ; CATES | Qc 3d | - | 17.1M || BOARD: Jh Th Ah Qh ; POT: 1,800,000
+[0:39:58] LENG | Td 5s | ALL-IN ; CATES | Qc 3d | | 17.1M || BOARD: Jh Th Ah Qh ; POT: 1,800,000
+[0:40:08] LENG | Td 5s | ALL-IN ; CATES | Qc 3d | ✓ | +900K || BOARD: Jh Th Ah Qh 3s ; POT: 1,800,000
+[0:40:10] LENG | Td 5s | ALL-IN | - ; CATES | Qc 3d | ✓ | 18.9M +900K || BOARD: Jh Th Ah Qh 3s ; POT: 1,800,000
+[0:40:12] TABLE: HEADER: BLINDS 200K/400K ; CATES 18,000,000 D ; LENG 900,000 BB ||  2021 WSOP - $50K PPC LIMIT HOLD'EM
+[0:40:12] LENG | Td 5s ; CATES | Qc 3d | | 18.9M || BOARD: Jh Th Ah Qh 3s ; POT: 1,800,000
+[0:40:14] -
+[0:41:08]  || POT: ,235
+[0:41:34] -

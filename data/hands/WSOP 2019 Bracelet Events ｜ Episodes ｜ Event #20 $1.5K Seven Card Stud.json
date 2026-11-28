@@ -1,0 +1,613 @@
+[
+ {
+  "time": "0:01:54",
+  "variant": "F7S",
+  "players": [
+   "THIPTINNAKON",
+   "VORNICU",
+   "PORTER",
+   "ZINNO",
+   "ELEZRA",
+   "SINGER"
+  ],
+  "starting_stacks": [
+   60000,
+   262000,
+   61000,
+   1219000,
+   1221000,
+   30000
+  ],
+  "antes": [
+   3000,
+   3000,
+   3000,
+   3000,
+   3000,
+   3000
+  ],
+  "small_bet": 12000,
+  "big_bet": 24000,
+  "bring_in": 3000,
+  "actions": [
+   "d dh p3 7s5s3c",
+   "d dh p5 Ks6h7h",
+   "p3 pb",
+   "p4 f",
+   "p5 cbr 12000",
+   "p6 f",
+   "p1 f",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 33000,
+  "error": null
+ },
+ {
+  "time": "0:03:04",
+  "variant": "F7S",
+  "players": [
+   "THIPTINNAKON",
+   "VORNICU",
+   "PORTER",
+   "ZINNO",
+   "ELEZRA",
+   "SINGER"
+  ],
+  "starting_stacks": [
+   48000,
+   250000,
+   46000,
+   1270000,
+   1224000,
+   15000
+  ],
+  "antes": [
+   3000,
+   3000,
+   3000,
+   3000,
+   3000,
+   3000
+  ],
+  "small_bet": 12000,
+  "big_bet": 24000,
+  "bring_in": 3000,
+  "actions": [
+   "d dh p1 ThTc5c",
+   "d dh p2 Jc2hKh",
+   "d dh p6 Ac3d6d",
+   "p1 pb",
+   "p2 cbr 12000",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cc",
+   "p1 cc",
+   "d dh p1 6c",
+   "d dh p2 Ah",
+   "d dh p6 5s",
+   "p2 cbr 12000",
+   "p1 cc",
+   "d dh p1 Jd",
+   "d dh p2 Kd",
+   "d dh p6 Td",
+   "p2 cbr 21000",
+   "p1 f",
+   "d dh p2 Ad",
+   "d dh p6 9c",
+   "d dh p2 As",
+   "d dh p6 7s"
+  ],
+  "pot": 78000,
+  "error": "KeyError(<Rank.UNKNOWN: '?'>)"
+ },
+ {
+  "time": "0:06:02",
+  "variant": "F7S",
+  "players": [
+   "THIPTINNAKON",
+   "VORNICU",
+   "PORTER",
+   "ZINNO",
+   "ELEZRA"
+  ],
+  "starting_stacks": [
+   39000,
+   181000,
+   43000,
+   1252000,
+   1338000
+  ],
+  "antes": [
+   3000,
+   3000,
+   3000,
+   3000,
+   3000
+  ],
+  "small_bet": 12000,
+  "big_bet": 24000,
+  "bring_in": 3000,
+  "actions": [
+   "d dh p3 5h5dJh",
+   "d dh p5 Ad8d3d",
+   "p5 pb",
+   "p1 f",
+   "p2 f",
+   "p3 cbr 12000",
+   "p4 f",
+   "p5 cc",
+   "d dh p3 Qd",
+   "d dh p5 9h",
+   "p3 cbr 12000",
+   "p5 cc",
+   "d dh p3 2h",
+   "d dh p5 4d",
+   "p3 cbr 16000",
+   "p5 cc",
+   "d dh p3 7s",
+   "d dh p5 6d",
+   "d dh p3 6c",
+   "d dh p5 9s"
+  ],
+  "pot": 95000,
+  "error": null
+ },
+ {
+  "time": "0:09:18",
+  "variant": "F7S",
+  "players": [
+   "VORNICU",
+   "ZINNO",
+   "ELEZRA"
+  ],
+  "starting_stacks": [
+   284000,
+   1117000,
+   1452000
+  ],
+  "antes": [
+   5000,
+   5000,
+   5000
+  ],
+  "small_bet": 20000,
+  "big_bet": 40000,
+  "bring_in": 5000,
+  "actions": [
+   "d dh p1 Ts6d7c",
+   "d dh p3 KhKc8s",
+   "p2 pb",
+   "p3 cbr 20000",
+   "p1 cbr 40000",
+   "p2 f",
+   "p3 cbr 60000",
+   "p1 cc",
+   "d dh p1 7h",
+   "d dh p3 4c",
+   "p1 cbr 40000",
+   "p3 cc",
+   "d dh p1 4s",
+   "d dh p3 4d",
+   "p1 cc",
+   "p3 cbr 40000",
+   "p1 cc",
+   "d dh p1 2h",
+   "d dh p3 9d",
+   "p1 cc",
+   "p3 cbr 40000",
+   "p1 cc",
+   "d dh p1 Th",
+   "d dh p3 Js",
+   "p1 cc",
+   "p3 cbr 40000",
+   "p1 cc"
+  ],
+  "pot": 460000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:13:34",
+  "variant": "F7S",
+  "players": [
+   "VORNICU",
+   "ZINNO",
+   "ELEZRA"
+  ],
+  "starting_stacks": [
+   69000,
+   852000,
+   1932000
+  ],
+  "antes": [
+   5000,
+   5000,
+   5000
+  ],
+  "small_bet": 20000,
+  "big_bet": 40000,
+  "bring_in": 5000,
+  "actions": [
+   "d dh p1 Ad5s8d",
+   "d dh p2 4h3s5h",
+   "d dh p3 KcThKh",
+   "p2 pb",
+   "p3 cbr 20000",
+   "p1 cbr 40000",
+   "p2 f",
+   "p3 cbr 60000",
+   "p1 cbr 64000",
+   "p3 cc",
+   "d dh p1 7h",
+   "d dh p3 7d",
+   "d dh p1 Td",
+   "d dh p3 8h",
+   "d dh p1 9d",
+   "d dh p3 Ah",
+   "d dh p1 8s",
+   "d dh p3 6d"
+  ],
+  "pot": 148000,
+  "error": null
+ },
+ {
+  "time": "0:17:02",
+  "variant": "F7S",
+  "players": [
+   "ZINNO",
+   "ELEZRA"
+  ],
+  "starting_stacks": [
+   917000,
+   1936000
+  ],
+  "antes": [
+   5000,
+   5000
+  ],
+  "small_bet": 20000,
+  "big_bet": 40000,
+  "bring_in": 5000,
+  "actions": [
+   "d dh p1 6c5h4h",
+   "d dh p2 9c5dTh",
+   "p1 pb",
+   "p2 cbr 20000",
+   "p1 cc",
+   "d dh p1 8s",
+   "d dh p2 Qd",
+   "p2 cbr 20000",
+   "p1 cc",
+   "d dh p1 7h",
+   "d dh p2 9d",
+   "p2 cbr 40000",
+   "p1 cc",
+   "d dh p1 6h",
+   "d dh p2 Tc",
+   "p2 cc",
+   "p1 cbr 40000",
+   "p2 cc",
+   "d dh p1 Js",
+   "d dh p2 As",
+   "p2 cc",
+   "p1 cbr 40000",
+   "p2 cc"
+  ],
+  "pot": 330000,
+  "error": null
+ },
+ {
+  "time": "0:20:38",
+  "variant": "F7S",
+  "players": [
+   "ZINNO",
+   "ELEZRA"
+  ],
+  "starting_stacks": [
+   1064000,
+   1789000
+  ],
+  "antes": [
+   5000,
+   5000
+  ],
+  "small_bet": 25000,
+  "big_bet": 50000,
+  "bring_in": 7000,
+  "actions": [
+   "d dh p1 Ad7d8d",
+   "d dh p2 Js7hKs",
+   "p1 pb",
+   "p2 cbr 25000",
+   "p1 cc",
+   "d dh p1 8h",
+   "d dh p2 As",
+   "p1 cbr 25000",
+   "p2 cc",
+   "d dh p1 6d",
+   "d dh p2 Ac",
+   "p2 cbr 50000",
+   "p1 cc",
+   "d dh p1 5c",
+   "d dh p2 Jc",
+   "p2 cbr 50000",
+   "p1 cbr 100000",
+   "p2 cc",
+   "d dh p1 Jd",
+   "d dh p2 7s",
+   "p2 cbr 50000",
+   "p1 cc"
+  ],
+  "pot": 510000,
+  "error": null
+ },
+ {
+  "time": "0:24:08",
+  "variant": "F7S",
+  "players": [
+   "ZINNO",
+   "ELEZRA"
+  ],
+  "starting_stacks": [
+   1473000,
+   1380000
+  ],
+  "antes": [
+   7000,
+   7000
+  ],
+  "small_bet": 30000,
+  "big_bet": 60000,
+  "bring_in": 10000,
+  "actions": [
+   "d dh p1 Ad3dQd",
+   "d dh p2 QhJh7s",
+   "p2 pb",
+   "p1 cbr 30000",
+   "p2 cbr 60000",
+   "p1 cbr 90000",
+   "p2 cc",
+   "d dh p1 9d",
+   "d dh p2 Qs",
+   "p1 cbr 30000",
+   "p2 cbr 60000",
+   "p1 cc",
+   "d dh p1 2s",
+   "d dh p2 6c",
+   "p1 cc",
+   "p2 cbr 60000",
+   "p1 cc",
+   "d dh p1 8d",
+   "d dh p2 3s",
+   "p1 cc",
+   "p2 cc",
+   "d dh p1 Tc",
+   "d dh p2 Ac",
+   "p1 cbr 60000",
+   "p2 f"
+  ],
+  "pot": 494000,
+  "error": null
+ },
+ {
+  "time": "0:26:42",
+  "variant": "F7S",
+  "players": [
+   "ZINNO",
+   "ELEZRA"
+  ],
+  "starting_stacks": [
+   1622000,
+   1231000
+  ],
+  "antes": [
+   7000,
+   7000
+  ],
+  "small_bet": 30000,
+  "big_bet": 60000,
+  "bring_in": 10000,
+  "actions": [
+   "d dh p1 JhTcQc",
+   "d dh p2 9d9c8c",
+   "p2 pb",
+   "p1 cbr 30000",
+   "p2 cbr 60000",
+   "p1 cc",
+   "d dh p1 Qd",
+   "d dh p2 9s",
+   "p1 cbr 60000",
+   "p2 cbr 120000",
+   "p1 cc",
+   "d dh p1 Kd",
+   "d dh p2 4h",
+   "p1 cc",
+   "p2 cbr 60000",
+   "p1 cc",
+   "d dh p1 6s",
+   "d dh p2 Js",
+   "p1 cc",
+   "p2 cbr 60000",
+   "p1 cc",
+   "d dh p1 Kc",
+   "d dh p2 5h",
+   "p1 cc",
+   "p2 cbr 60000",
+   "p1 f"
+  ],
+  "pot": 674000,
+  "error": "KeyError(<Rank.UNKNOWN: '?'>)"
+ },
+ {
+  "time": "0:30:06",
+  "variant": "F7S",
+  "players": [
+   "ZINNO",
+   "ELEZRA"
+  ],
+  "starting_stacks": [
+   1375000,
+   1478000
+  ],
+  "antes": [
+   10000,
+   10000
+  ],
+  "small_bet": 40000,
+  "big_bet": 80000,
+  "bring_in": 10000,
+  "actions": [
+   "d dh p1 QdTd9s",
+   "d dh p2 QhTsJc",
+   "p1 pb",
+   "p2 cbr 40000",
+   "p1 cc",
+   "d dh p1 Ah",
+   "d dh p2 4s",
+   "p1 cbr 40000",
+   "p2 cc",
+   "d dh p1 8h",
+   "d dh p2 8c",
+   "p1 cbr 80000",
+   "p2 cc",
+   "d dh p1 9h",
+   "d dh p2 Qs",
+   "p1 cbr 80000",
+   "p2 cc",
+   "d dh p1 6h",
+   "d dh p2 3h",
+   "p1 cbr 80000",
+   "p2 cc"
+  ],
+  "pot": 660000,
+  "error": null
+ },
+ {
+  "time": "0:31:56",
+  "variant": "F7S",
+  "players": [
+   "ZINNO",
+   "ELEZRA"
+  ],
+  "starting_stacks": [
+   1045000,
+   1808000
+  ],
+  "antes": [
+   10000,
+   10000
+  ],
+  "small_bet": 40000,
+  "big_bet": 80000,
+  "bring_in": 10000,
+  "actions": [
+   "d dh p1 8h3hKh",
+   "d dh p2 Js9hTs",
+   "p2 pb",
+   "p1 cbr 40000",
+   "p2 cc",
+   "d dh p1 8d",
+   "d dh p2 8c",
+   "p1 cbr 40000",
+   "p2 cbr 80000",
+   "p1 cc",
+   "d dh p1 3s",
+   "d dh p2 7h",
+   "p1 cc",
+   "p2 cbr 80000",
+   "p1 cc",
+   "d dh p1 Kc",
+   "d dh p2 7c",
+   "p1 cbr 80000",
+   "p2 cbr 160000",
+   "p1 cc",
+   "d dh p1 6d",
+   "d dh p2 Tc",
+   "p1 cc",
+   "p2 cbr 80000",
+   "p1 f"
+  ],
+  "pot": 820000,
+  "error": null
+ },
+ {
+  "time": "0:38:46",
+  "variant": "F7S",
+  "players": [
+   "ZINNO",
+   "ELEZRA"
+  ],
+  "starting_stacks": [
+   430000,
+   2425000
+  ],
+  "antes": [
+   10000,
+   10000
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "bring_in": 15000,
+  "actions": [
+   "d dh p1 Qh6dJs",
+   "d dh p2 As8s2d",
+   "p2 pb",
+   "p1 cbr 50000",
+   "p2 cc",
+   "d dh p1 Ts",
+   "d dh p2 Jh",
+   "p1 cbr 50000",
+   "p2 cc",
+   "d dh p1 4c",
+   "d dh p2 Ac",
+   "p2 cbr 100000",
+   "p1 f"
+  ],
+  "pot": 320000,
+  "error": null
+ },
+ {
+  "time": "0:40:14",
+  "variant": "F7S",
+  "players": [
+   "ZINNO",
+   "ELEZRA"
+  ],
+  "starting_stacks": [
+   340000,
+   2515000
+  ],
+  "antes": [
+   10000,
+   10000
+  ],
+  "small_bet": 50000,
+  "big_bet": 100000,
+  "bring_in": 15000,
+  "actions": [
+   "d dh p1 QsTdKs",
+   "d dh p2 6c5c4h",
+   "p2 pb",
+   "p1 cbr 50000",
+   "p2 cc",
+   "d dh p1 Jh",
+   "d dh p2 3s",
+   "p1 cbr 50000",
+   "p2 cbr 100000",
+   "p1 cbr 150000",
+   "p2 cbr 200000",
+   "p1 cbr 250000",
+   "p2 cbr 280000",
+   "p1 cc",
+   "d dh p1 2c",
+   "d dh p2 2d",
+   "d dh p1 Qd",
+   "d dh p2 4d",
+   "d dh p1 5s",
+   "d dh p2 Ac"
+  ],
+  "pot": 680000,
+  "error": "ValueError('Unable to repair the hand history')"
+ }
+]

@@ -1,0 +1,734 @@
+[0:00:00] -
+[0:01:54] TABLE: HEADER: LIMITS 30,000 / 60,000 ; MCCLELLAND 145,000 ; HELLMUTH 213,000 ; PAZ-GUTIERREZ 485,000 ; ZINNO 1,749,000 ; CHEN 1,128,000 ||  Gcp
+[0:01:56] Paz-Gutierrez | TOP ROW: 7s ?? ?? ?? / BOTTOM ROW: Qh 5s ?? | BRINGS IN 10,000 || POT: 45,000
+[0:01:58] PAZ-GUTIERREZ | 7s ?? ?? ?? / Qh 5s ?? | BRINGS IN 10,000 | 468K || POT: 45,000
+[0:02:00] ZINNO | 9d 9h 6d | COMPLETES 30,000 ; PAZ-GUTIERREZ | 7s Qh 5s | BRINGS IN 10,000 | 468K || POT: 75,000
+[0:02:02] ZINNO | 9h... wait, reading cards precisely: top row shows 9d face-up, and bottom row 9h and 6d. ; ZINNO | 9d / 9h 6d | COMPLETES 30,000 | 1.7M ; PAZ-GUTIERREZ | 7s / Qh 5s | BRINGS IN 10,000 | 468K || POT: 75,000
+[0:02:04] ZINNO | 9d 9h 6d | COMPLETES 30,000 | 1.7M ; PAZ-GUTIERREZ | 7s Qh 5s | BRINGS IN 10,000 | 468K || POT: 75,000
+[0:02:06] ZINNO | 9h 6d / 9d ?? ?? ?? ?? | COMPLETES 30,000 | 1.7M ; PAZ-GUTIERREZ | Qh 5s / 7s ?? ?? ?? ?? | BRINGS IN 10,000 | 468K || POT: 75,000
+[0:02:08] ZINNO | 9d / 9h 6d | COMPLETES 30,000 | 1.7M ; PAZ-GUTIERREZ | 7s / Qh 5s | BRINGS IN 10,000 | 468K || POT: 75,000
+[0:02:10] ZINNO | 9h 6d | COMPLETES 30,000 | 1.7M ; PAZ-GUTIERREZ | Qh 5s | BRINGS IN 10,000 | 468K || POT: 75,000
+[0:02:12] ZINNO | 9d 9h 6d ?? ?? | COMPLETES 30,000 | 1.7M ; PAZ-GUTIERREZ | 7s Qh 5s ?? ?? | BRINGS IN 10,000 | 468K || POT: 75,000
+[0:02:14] CHEN | Qc 5c... ; CHEN | Qd ?? ?? ?? / Qc 5c ?? ?? ?? | CALL 30,000 ; ZINNO | 9d ?? ?? ?? / 9h 6d ?? ?? ?? | COMPLETES 30,000 | 1.7M ; PAZ-GUTIERREZ | 7s ?? ?? ?? / Qh 5s ?? ?? ?? | BRINGS IN 10,000 | 468K || POT: 105,000
+[0:02:16] CHEN | Qd Qc 5c | CALL 30,000 | 1.1M ; ZINNO | 9d 9h 6d | COMPLETES 30,000 | 1.7M ; PAZ-GUTIERREZ | 7s Qh 5s | BRINGS IN 10,000 | 468K || POT: 105,000
+[0:02:18] CHEN | Qd Qc 5c ?? ?? | CALL 30,000 | 1.1M ; ZINNO | 9d 9h 6d ?? ?? | COMPLETES 30,000 | 1.7M ; PAZ-GUTIERREZ | 7s Qh 5s ?? ?? | BRINGS IN 10,000 | 468K || POT: 105,000
+[0:02:24] CHEN | Qd Qc 5c ?? ?? | CALL 30,000 | 1.1M ; ZINNO | 9d 9h 6d ?? ?? | COMPLETES 30,000 | 1.7M || POT: 105,000
+[0:02:26] CHEN | Qd Qc 5c ?? ?? | | 1.1M ; ZINNO | 9d 9h 6d ?? ?? | | 1.7M || POT: 105,000
+[0:02:28] CHEN | Qd 3h / Qc 5c | | 1.1M ; ZINNO | 9d 7h / 9h 6d | | 1.7M || POT: 105,000
+[0:02:30] CHEN | Qd 3h / Qc 5c || 1.1M ; ZINNO | 9d 7h / 9h 6d || 1.7M || POT: 105,000
+[0:02:36] CHEN | Qd 3h / Qc 5c | CHECK | 1.1M ; ZINNO | 9h 7h / 9h 6d | | 1.7M || POT: 105,000
+[0:02:38] CHEN | Qd 3h / Qc 5c | CHECK | 1.1M ; ZINNO | 9d 7h / 9h 6d | BET 30,000 | 1.7M || POT: 135,000
+[0:02:46] CHEN | Qd 3h / Qc 5c | CALL 30,000 | 1.1M ; ZINNO | 9d 7h / 9h 6d | BET 30,000 | 1.7M || POT: 165,000
+[0:02:48] CHEN | Qd 3h / Qc 5c | | 1.1M ; ZINNO | 9d 7h Ah / 9h 6d | | 1.7M || POT: 165,000
+[0:02:50] CHEN | Qd 3h Jd / Qc 5c ?? || 1.1M ; ZINNO | 9d 7h Ah / 9h 6d ?? || 1.7M || POT: 165,000
+[0:02:52] CHEN | Qd 3h Jd / Qc 5c || 1.1M ; ZINNO | 9d 7h Ah / 9h 6d || 1.7M || POT: 165,000
+[0:03:00] CHEN | Qd 3h Jd / Qc 5c ?? | | 1.1M ; ZINNO | 9d 7h Ah / 9h 6d ?? | CHECK | 1.7M || POT: 165,000
+[0:03:08] CHEN | Qd 3h Jd / Qc 5c ?? | BET 60,000 | 1M ; ZINNO | 9d 7h Ah / 9h 6d ?? | CHECK | 1.7M || POT: 225,000
+[0:03:14] CHEN | Qd 3h Jd / Qc 5c ?? | BET 60,000 | 1M ; ZINNO | 9d 7h Ad / 9h 6d ?? | CHECK | 1.7M || POT: 225,000
+[0:03:16] CHEN | Qd 3h Jd / Qc 5c ?? | BET 60,000 | 1M ; ZINNO | 9d 7h Ah / 9h 6d ?? | CALL 60,000 | 1.6M || POT: 285,000
+[0:03:18] CHEN | Qd 3h Jd ?? / Qc 5c ?? || 1M ; ZINNO | 9d 7h Ah ?? / 9h 6d ?? || 1.6M || POT: 285,000
+[0:03:20] CHEN | Qd 3h Jd 3d / Qc 5c ?? ?? | | 1M ; ZINNO | 9d 7h Ah Kh / 9h 6d ?? ?? | | 1.6M || POT: 285,000
+[0:03:24] CHEN | TOP ROW: Qd 3h Jd 3d / BOTTOM ROW: Qc 5c ?? | | 1M ; ZINNO | TOP ROW: 9d 7h Ah Kh / BOTTOM ROW: 9h 6d ?? | | 1.6M || POT: 285,000
+[0:03:26] CHEN | Qd 3h Jd 3d / Qc 5c ?? || 1M ; ZINNO | 9d 7h Ah Kh / 9h 6d ?? || 1.6M || POT: 285,000
+[0:03:28] CHEN | Qd 3h Jd 3d / Qc 5c ?? ?? || 1M ; ZINNO | 9d 7h Ah Kh / 9h 6d ?? ?? || 1.6M || POT: 285,000
+[0:03:34] CHEN | Qd 3h Jd 3d / Qc 5c ?? ?? | | 1M ; ZINNO | 9d 7h Ah Kh / 9h 6d ?? ?? | | 1.6M || POT: 285,000
+[0:03:36] CHEN | Qd 3h Jd 3d / Qc 5c ?? | BET 60,000 | 941K ; ZINNO | 9d 7h Ah Kh / 9h 6d ?? | | 1.6M || POT: 345,000
+[0:03:38] CHEN | TOP ROW: Qd 3h Jd 3d / BOTTOM ROW: Qc 5c ?? | BET 60,000 | 941K ; ZINNO | TOP ROW: 9d 7h Ah Kh / BOTTOM ROW: 9h 6d ?? | | 1.6M || POT: 345,000
+[0:03:40] CHEN | Qd 3h Jd 3d / Qc 5c ?? ?? | BET 60,000 | 941K ; ZINNO | 9d 7h Ah Kh / 9h 6d ?? ?? | | 1.6M || POT: 345,000
+[0:03:48] CHEN | Qd 3h Jd 3d / Qc 5c ?? ?? | BET 60,000 | 941K ; ZINNO | 9d 7h Ah Kh / 9h 6d ?? ?? | CALL 60,000 | 1.6M || POT: 405,000
+[0:03:50] CHEN | TOP ROW: Qd 3h Jd 3d / BOTTOM ROW: Qc 5c ?? || 941K ; ZINNO | TOP ROW: 9d 7h Ah Kh / BOTTOM ROW: 9h 6d ?? || 1.6M || POT: 405,000
+[0:03:52] CHEN | TOP ROW: Qd 3h Jd 3d / BOTTOM ROW: Qc 5c 8d || 941K ; ZINNO | TOP ROW: 9d 7h Ah Kh / BOTTOM ROW: 9h 6d Kd || 1.6M || POT: 405,000
+[0:04:02] CHEN | Qd 3h Jd 3d / Qc 5c 8d || 941K ; ZINNO | 9d 7h Ad Kh / 9h 6d Kd || 1.6M || POT: 405,000
+[0:04:06] CHEN | Qd 3h Jd 3d / Qc 5c 8d || 941K ; ZINNO | 9d 7h Ah Kh / 9h 6d Kd || 1.6M || POT: 405,000
+[0:04:08] CHEN | Qd 3h Jd 3d / Qc 5c 8d | CHECK | 941K ; ZINNO | 9d 7h Ah Kh / 9h 6d Kd | | 1.6M || POT: 405,000
+[0:04:16] CHEN | Qd 3h Jd 3d / Qc 5c 8d | CHECK | 941K ; ZINNO | 9d 7h Ah Kh / 9h 6d Kd | BET 60,000 || POT: 465,000
+[0:04:18] CHEN | Qd 3h Jd 3d / Qc 5c 8d ?? | CHECK | 941K ; ZINNO | 9d 7h Ad Kh / 9h 6d Kd ?? | BET 60,000 | 1.5M || POT: 465,000
+[0:04:20] CHEN | Qd 3h Jd 3d / Qc 5c 8d | CHECK | 941K ; ZINNO | 9d 7h Ah Kh / 9h 6d Kd | BET 60,000 | 1.5M || POT: 465,000
+[0:04:30] CHEN | Qd 3h Jd 3d / Qc 5c 8d ?? | CALL 60,000 | 881K ; ZINNO | 9d 7h Ah Kh / 9h 6d Kd ?? | | 1.5 || POT: 525,000
+[0:04:32] CHEN | Qd 3h Jd 3d / 9c 5c 8d ?? | | 881K ; ZINNO | 9d 7h Ah Kh / 9h 6d Kd ?? | ✓ | 2M +278K || POT: 525,000
+[0:04:34] CHEN | Qd 3h Jd 3d / 9c 5c 8d ?? | | 881K ; ZINNO | 9d 7h Ah Kh / 9h 6d Kd | ✓ | 2M +278K || POT: 525,000
+[0:04:36] CHEN | Qd 3h Jd 3d / Qc 5c 8d | | 881K ; ZINNO | 9d 7h Ah Kh / 9h 6d Kd | | 2M +278K || POT: 525,000
+[0:04:38] CHEN | TOP ROW: Qd 3h Jd 3d / BOTTOM ROW: Qc 5c 8d | | 881K ; ZINNO | TOP ROW: 9d 7h Ah Kh / BOTTOM ROW: 9h 6d Kd | +278K | 2M || POT: 525,000
+[0:04:40] CHEN | Qd 3h Jd 3d / Qc 5c 8d ?? | | 881K ; ZINNO | 9d 7h Ah Kh / 9h 6d Kd | +278K | 2M || POT: 525,000
+[0:04:42] CHEN | Qd 3h Jd 3d / Qc 5c 8d ?? | | 881K ; ZINNO | 9d 7h Ah Kh / 9h 6d Kd | ✓ | 2M +278K || POT: 525,000
+[0:04:44] CHEN | TOP ROW: Qd 3h Jd 3d / BOTTOM ROW: Qc 5c 8d | | 881K ; ZINNO | TOP ROW: 9d 7h Ah Kh / BOTTOM ROW: 9h 6d Kd | | 2M || POT: 525,000
+[0:04:46] -
+[0:04:48] TABLE: HEADER: LIMITS 30,000 / 60,000 ; MCCLELLAND 138,000 ; HELLMUTH 206,000 ; PAZ-GUTIERREZ 468,000 ; ZINNO 2,027,000 ; CHEN 881,000 || 
+[0:05:30] TABLE: HEADER: LIMITS 30,000 / 60,000 ; MCCLELLAND 33,000 ; HELLMUTH 151,000 ; PAZ-GUTIERREZ 563,000 ; ZINNO 2,007,000 ; CHEN 966,000 || 
+[0:05:34] MCCLELLAND | ?? ?? | B || POT: 4
+[0:05:36] MCCLELLAND | Tc 2d | BRINGS IN 10,000 || POT: 45,000
+[0:05:38] MCCLELLAND | Tc 2d | BRINGS IN 10,000 | 16K || POT: 45,000
+[0:05:48] PAZ-GUTIERREZ | ?? ?? ?? ?? / ?? ?? ?? ?? | CALL 10,000 ; MCCLELLAND | Tc 2d ?? ?? ?? ?? | BRINGS IN 10,000 | 16K || POT: 55,000
+[0:05:50] PAZ-GUTIERREZ | Js 6s | CALL 10,000 ; McCLELLAND | Tc 2d | BRINGS IN 10,000 | 16K || POT: 55,000
+[0:05:52] PAZ-GUTIERREZ | 6c / Js 6s | CALL 10,000 | 546K ; MCCLELLAND | Tc 2d | BRINGS IN 10,000 | 16K || POT: 55,000
+[0:05:54] PAZ-GUTIERREZ | 6c Js 6s | CALL 10,000 | 546K ; MCCLELLAND | Tc 2d | BRINGS IN 10,000 | 16K || POT: 55,000
+[0:05:56] PAZ-GUTIERREZ | Js 6s | CALL 10,000 | 546K ; MCCLELLAND | Tc 2d | BRINGS IN 10,000 | 16K || POT: 55,000
+[0:05:58] CHEN | As Qs 4c | CALL 10,000 ; PAZ-GUTIERREZ | 6c Js 6s | CALL 10,000 | 546K ; MCCLELLAND | Tc 2d | BRINGS IN 10,000 | 16K || POT: 65,000
+[0:06:00] CHEN | As Qs / 4c ?? ?? || 949K ; PAZ-GUTIERREZ | 6c ?? ?? ?? / Js 6s ?? || 546K ; MCCLELLAND | ?? ?? ?? ?? / Tc 2d ?? || 16K || POT: 65,000
+[0:06:02] CHEN | As Qs 4c | | 949K ; PAZ-GUTIERREZ | 6c Js 6s | | 546K ; MCCLELLAND | Tc 2d | | 16K || POT: 65,000
+[0:06:04] CHEN | As Qs 4c || 949K ; PAZ-GUTIERREZ | 6c Js 6s || 546K ; MCCLELLAND | Tc 2d || 16K || POT: 65,000
+[0:06:06] CHEN | Ah Qs 4c | | 949K ; PAZ-GUTIERREZ | 6c Js 6s | | 546K ; MCCLELLAND | 8d Tc 2d | | 16K || POT: 65,000
+[0:06:08] CHEN | As Qs 4c | | 949K ; PAZ-GUTIERREZ | 6c 5h / Js 6s | | 546K ; MCCLELLAND | Tc 2d / 8d | | 16K || POT: 65,000
+[0:06:10] CHEN | As4d / Qs 4c | | 949K ; PAZ-GUTIERREZ | 6c 5h / Js 6s | | 546K ; MCCLELLAND | ?? 8d / Tc 2d | | 16K || POT: 65,000
+[0:06:12] CHEN | As 4d / Qs 4c | | 949K ; PAZ-GUTIERREZ | 6c 5h / Js 6s | | 546K ; MCCLELLAND | 8d / Tc 2d | | 16K || POT: 65,000
+[0:06:14] CHEN | As 4d / Qs 4c | CHECK | 949K ; PAZ-GUTIERREZ | 6c 5h / Js 6s | | 546K ; MCCLELLAND | 8d / Tc 2d | | 16K || POT: 65,000
+[0:06:16] CHEN | As Qs 4d 4c | CHECK | 949K ; PAZ-GUTIERREZ | 6c 5h Js 6s | | 546K ; MCCLELLAND | 2c 8d Tc 2d | | 16K || POT: 65,000
+[0:06:18] CHEN | AS 4d / QS 4c | CHECK | 949K ; PAZ-GUTIERREZ | 6c 5h / JS 6s | | 546K ; MCCLELLAND | 2c 8d / Tc 2d | | 16K || POT: 65,000
+[0:06:20] CHEN | As 4d / Qs 4c | CHECK | 949K ; PAZ-GUTIERREZ | 6c 5h / Js 6s | | 546K ; MCCLELLAND | 2c 8d / Tc 2d | | 16K || POT: 65,000
+[0:06:22] CHEN | AS 4D / QS 4C | CHECK | 949K ; PAZ-GUTIERREZ | 6C 5H / JS 6S || 546K ; MCCLELLAND | 2C 8D / 10C 2D | ALL-IN 16,000 || POT: 81,000
+[0:06:24] CHEN | As Qs / 4d 4c | CHECK | 949K ; PAZ-GUTIERREZ | 6c 5h / Js 6s | | 546K ; MCCLELLAND | 2c 8d / Tc 2d | ALL-IN 16,000 || POT: 81,000
+[0:06:26] CHEN | As / 4d, Qs / 4c | CHECK | 949K ; PAZ-GUTIERREZ | 6c 5h, Js 6s | | 546K ; MCCLELLAND | 2c 8d, Tc 2d | ALL-IN 16,000 || POT: 81,000
+[0:06:28] CHEN | Ac 4d / Qs 4c | CHECK | 949K ; PAZ-GUTIERREZ | 6c 5h / Js 6s | CALL 16,000 | 530K ; MCCLELLAND | 2c 8d / Tc 2d | ALL-IN 16,000 || POT: 97,000
+[0:06:30] CHEN | As Qs 4d 4c | CHECK | 949K ; PAZ-GUTIERREZ | 6c 5h Js 6s | CALL 16,000 | 530K ; MCCLELLAND | 2c 8d Tc 2d | ALL-IN 16,000 || POT: 97,000
+[0:06:32] CHEN | As / 4d, Qs / 4c | CHECK | 949K ; PAZ-GUTIERREZ | 6c 5h, Js 6s | CALL 16,000 | 530K ; MCCLELLAND | 2c 8d, Tc 2d | ALL-IN 16,000 || POT: 97,000
+[0:06:34] CHEN | As Qs | CHECK | 949K ; PAZ-GUTIERREZ | 6c 5h / Js 6s | CALL 16,000 | 530K ; MCCLELLAND | 2c 8d / Tc 2d | ALL-IN 16,000 || POT: 97,000
+[0:06:36] CHEN | As4d / Qs 4c | CALL 16,000 | 933K ; PAZ-GUTIERREZ | 6c 5h / Js 6s | CALL 16,000 | 530K ; MCCLELLAND | 2c 8d / Tc 2d | ALL-IN 16,000 | - || POT: 113,000
+[0:06:38] CHEN | As 4d / Qs 4c | | 933K ; PAZ-GUTIERREZ | 6c 5h / Js 6s | | 530K ; MCCLELLAND | 2c 8d / Tc 2d | ALL-IN | - || POT: 113,000
+[0:06:40] CHEN | As Qs / 4d 4c | | 933K ; PAZ-GUTIERREZ | 6c 5h / Js 6s | | 530K ; MCCLELLAND | 2c 8d / Tc 2d | ALL-IN | - || POT: 113,000
+[0:06:42] CHEN | AS 4D / QS 4C | | 933K ; PAZ-GUTIERREZ | 6C 5H / JS 6S | | 530K ; MCCLELLAND | 2C 8D / 10C 2D | ALL-IN || POT: 113,000
+[0:06:44] CHEN | As / 4d, Qs / 4c | | 933K ; PAZ-GUTIERREZ | 6c / 5h, Js / 6s | | 530K ; MCCLELLAND | 2c / 8d, Tc / 2d | ALL-IN || POT: 113,000
+[0:06:46] CHEN | As Qs / 4d 4c | | 933K ; PAZ-GUTIERREZ | 6c 5h / Js 6s | | 530K ; MCCLELLAND | 2c 8d / Tc 2d | ALL-IN || POT: 113,000
+[0:06:54] CHEN | As Qs / 4d 4c | - | 933K ; PAZ-GUTIERREZ | 6c 5h / Js 6s | - | 530K ; MCCLELLAND | 2c 8d Kd / Tc 2d | ALL-IN | - || POT: 113,000
+[0:06:56] CHEN | As4d / Qs 4c | - | 933K ; PAZ-GUTIERREZ | 6c 5h 7c / Js 6s | - | 530K ; MCCLELLAND | 2c 8d Kd / Tc 2d | ALL-IN | - || POT: 113,000
+[0:07:00] CHEN | AS 4d Jd / Qs 4c | | 933K ; PAZ-GUTIERREZ | 6c 5h 7c / Js 6s | | 530K ; MCCLELLAND | 2c 8d Kd / Tc 2d | ALL-IN || POT: 113,000
+[0:07:02] CHEN | As 4d Jd / Qs 4c | - | 933K ; PAZ-GUTIERREZ | 6c 5h 7c / Js 6s | - | 530K ; MCCLELLAND | 2c 8d Kd / Tc 2d | ALL-IN | - || POT: 113,000
+[0:07:04] CHEN | As Qs / 4d 4c / Jd ?? | CHECK | 933K ; PAZ-GUTIERREZ | 6c 5h 7c / Js 6s ?? | | 530K ; MCCLELLAND | 2c 8d Kd / Tc 2d ?? | ALL-IN || POT: 113,000
+[0:07:06] CHEN | As Jd / Qs 4c | CHECK | 933K ; PAZ-GUTIERREZ | 6c 5h 7c / Js 6s | CHECK | 530K ; MCCLELLAND | 2c 8d Kd / Tc 2d | ALL-IN | - || POT: 113,000
+[0:07:08] CHEN | As, 4d, Jd / Qs, 4c | - | 933K ; PAZ-GUTIERREZ | 6c, 5h, 7c / Js, 6s | - | 530K ; MCCLELLAND | 2c, 8d, Kd, 4s / Tc, 2d | ALL-IN | - || POT: 113,000
+[0:07:10] CHEN | As 4d Jd / Qs 4c | - | 933K ; PAZ-GUTIERREZ | 6c 5h 7c 9s / Js 6s | - | 530K ; MCCLELLAND | 2c 8d Kd 4s / Tc 2d | ALL-IN | - || POT: 113,000
+[0:07:12] CHEN | As Qs / Ad 4c / Jd Ks... ; CHEN | As Qs / 4d 4c | | 933K ; PAZ-GUTIERREZ | 6c Js / 5h 6s | | 530K ; MCCLELLAND | 2c Tc / 8d 2d | ALL-IN ; CHEN | As 4d / Jd Ad | | 933K ; CHEN | TOP ROW: As 4d Jd Ad / BOTTOM ROW: Qs 4c ?? ?? || 933K ; PAZ-GUTIERREZ | TOP ROW: 6c 5h 7c 9s / BOTTOM ROW: Js 6s ?? ?? || 530K ; MCCLELLAND | TOP ROW: 2c 8d Kd 4s / BOTTOM ROW: Tc 2d ?? ?? | ALL-IN || POT: 113,000
+[0:07:14] CHEN | As Jd Ad / Qs 4c || 933K ; PAZ-GUTIERREZ | 6c 5h 7c 9s / Js 6s || 530K ; MCCLELLAND | 2c 8d Kd 4s / Tc 2d | ALL-IN || POT: 113,000
+[0:07:16] CHEN | As Jd Ad / Qs 4c | - | 933K ; PAZ-GUTIERREZ | 6c 5h 7c 9s / Js 6s | - | 530K ; MCCLELLAND | 2c 8d Kd 4s / Tc 2d | ALL-IN | - || POT: 113,000
+[0:07:18] CHEN | As Qs 4d Jd Ad 4c | CHECK | 933K ; PAZ-GUTIERREZ | 6c 5h 7c 9s Js 6s | | 530K ; MCCLELLAND | 2c 8d Kd 4s Tc 2d | ALL-IN || POT: 113,000
+[0:07:20] CHEN | As / 4d / Jd / Ad; Qs / 4c / ?? | CHECK | 933K ; PAZ-GUTIERREZ | 6c / 5h / 7c / 9s; Js / 6s / ?? | CHECK | 530K ; MCCLELLAND | 2c / 8d / Kd / 4s; Tc / 2d / ?? | ALL-IN || POT: 113,000
+[0:07:22] CHEN | As, 4d, Jd, Ad / Qs, 4c, ??, ?? | | 933K ; PAZ-GUTIERREZ | 6c, 5h, 7c, 9s / Js, 6s, ??, ?? | | 530K ; MCCLELLAND | 2c, 8d, Kd, 4s / Tc, 2d, 2s, ?? | ALL-IN | - || POT: 113,000
+[0:07:24] CHEN | TOP ROW: As 4d Id Ad / BOTTOM ROW: Qs 4c Kh | | 933K ; PAZ-GUTIERREZ | TOP ROW: 6c 5h 7c 9s / BOTTOM ROW: Js 6s 6h | | 530K ; MCCLELLAND | TOP ROW: 2c 8d Kd 4s / BOTTOM ROW: Tc 2d 2s | ALL-IN || POT: 113,000
+[0:07:26] CHEN | As 4d Jd Ad / Qs 4c Kh || 933K ; PAZ-GUTIERREZ | 6c 5h 7c 9s / Js 6s 6h || 530K ; MCCLELLAND | 2c 8d Kd 4s / Tc 2d 2s | ALL-IN || POT: 113,000
+[0:07:28] CHEN | As Ad Jd Ad / Qs 4c Kh ?? || 933K ; PAZ-GUTIERREZ | 6c 5h 7c 9s / Js 6s 6h || 530K ; MCCLELLAND | 2c 8d Kd 4s / Tc 2d 2s || ALL-IN || POT: 113,000
+[0:07:30] CHEN | As Qs / 4c 4d / Jd Kh | ... no — let me transcribe precisely: ; CHEN | As Qs Jd Ad / 4d 4c Kh || 933K ; PAZ-GUTIERREZ | 6c 5h 7c 9s / Js 6s 6h || 530K ; MCCLELLAND | 2c 8d Kd 4s / Tc 2d 2s || - | ALL-IN ; CHEN | As 4d Jd Ad / Qs 4c Kh || 933K ; PAZ-GUTIERREZ | 6c 5h 7c 9s / Js 6s 6h || 530K ; MCCLELLAND | 2c 8d Kd 4s / Tc 2d 2s | ALL-IN | - || POT: 113,000
+[0:07:32] CHEN | As Jd Ad / Qs 4c Kh || 933K ; PAZ-GUTIERREZ | 6c 5h 7c 9s / Js 6s 6h || 530K ; MCCLELLAND | 2c 8d Kd 4s / Tc 2d 2s || ALL-IN || POT: 113,000
+[0:07:34] CHEN | As 4d Jd Ad / Qs 4c Kh 0% | | 933K ; PAZ-GUTIERREZ | 6c 5h 7c 9s / Js 6s 6h || 530K ; MCCLELLAND | 2c 8d Kd 4s / Tc 2d 2s 0% | ALL-IN || POT: 113,000
+[0:07:36] CHEN | As Qs / 4d 4c / Jd Kh || 933K ; PAZ-GUTIERREZ | 6c 6s / Js 6s / 5h 6h / 7c 9s || 530K ; MCCLELLAND | 2c Tc / 8d 2d / Kd 2s / 4s || ALL-IN | - || POT: 113,000
+[0:07:38] CHEN | As Ad Jd Ad / Qs 4c Kh | CHECK | 933K ; PAZ-GUTIERREZ | 6c 5h 7c 9s / Js 6s 6h | | 530K ; MCCLELLAND | 2c 8d Kd 4s / Tc 2d 2s | ALL-IN || POT: 113,000
+[0:07:40] CHEN | As Qs / 4c 4d / Jd Kh / Ad ... ; CHEN | As 4d Jd Ad / Qs 4c Kh | CHECK | 933K ; PAZ-GUTIERREZ | 6c 5h 7c 9s / Js 6s 6h | | 530K ; MCCLELLAND | 2c 8d Kd 4s / Tc 2d 2s | ALL-IN || POT: 113,000
+[0:07:42] CHEN | Ah 4d Jd Ad / Qs 4c Kh | CHECK | 933K ; PAZ-GUTIERREZ | 6c 5h 7c 9s / Js 6s 6h | | 530K ; MCCLELLAND | 2c 8d Kd 4s / Tc 2d 2s | ALL-IN || POT: 113,000
+[0:07:44] CHEN | TOP ROW: As Ad Jd Ad / BOTTOM ROW: Qs 4c Kh | CHECK | 933K ; PAZ-GUTIERREZ | TOP ROW: 6c 5h 7c 9s / BOTTOM ROW: Js 6s 6h | | 530K ; MCCLELLAND | TOP ROW: 2c 8d Kd 4s / BOTTOM ROW: Tc 2d 2s | ALL-IN || POT: 113,000
+[0:07:46] CHEN | As Ad Js Ad / Qs 4c Kh 0% | CHECK | 933K ; PAZ-GUTIERREZ | 6c 5h 7c 9s / Js 6s 6h 100% | | 530K ; MCCLELLAND | 2c 8d Kd 4s / Tc 2d 2s 0% | ALL-IN || POT: 113,000
+[0:07:48] CHEN | TOP ROW: As 4d Jd Ad / BOTTOM ROW: Qs 4c Kh ?? | CHECK | 933K ; PAZ-GUTIERREZ | TOP ROW: 6c 5h 7c 9s / BOTTOM ROW: Js 6s 6h | +80,000 | 643K ; MCCLELLAND | TOP ROW: 2c 8d Kd 4s / BOTTOM ROW: Tc 2d 2s | ALL-IN || POT: 113,000
+[0:07:50] CHEN | TOP ROW: As 4d Jd Ad / BOTTOM ROW: Qs 4c Kh ?? |  | 933K ; PAZ-GUTIERREZ | TOP ROW: 6c 5h 7c 9s / BOTTOM ROW: Js 6s 6h | +80,000 | 643K ; MCCLELLAND | TOP ROW: 2c 8d Kd 4s / BOTTOM ROW: Tc 2d 2s || POT: 113,000
+[0:07:52] CHEN | As Qs / 4d 4c / Jd Kh / Ad ?? | | 933K ; PAZ-GUTIERREZ | 6c 5h / Jh 6s / 7c 6h / 9s ?? | +80,000 | 643K ; MCCLELLAND | 2c Tc / 8d 2d / Kd 2s / 4s ?? || POT: 113,000
+[0:07:54] CHEN | TOP ROW: As 4d Jd Ad / BOTTOM ROW: Qs 4c Kh | | 933K ; PAZ-GUTIERREZ | TOP ROW: 6c 5h 7c 9s / BOTTOM ROW: Js 6s 6h | +80,000 | 643K ; MCCLELLAND | TOP ROW: 2c 8d Kd 4s / BOTTOM ROW: Tc 2d 2s || POT: 113,000
+[0:07:56] CHEN | As Qs 4d 4c Kh Jd Ad? | | 933K ; PAZ-GUTIERREZ | 6c 5h 7c 9h / Js 6s 6h | +80,000 | 643K ; MCCLELLAND | 2c 8d Kd 4s / Tc 2d 2s || POT: 113,000
+[0:07:58] CHEN | As Qs / 4s? — see below ; CHEN | As 4d Jd Ad / Qs 4c Kh | | 933K ; PAZ-GUTIERREZ | 6c 5h 7c 9s / Js 6s 6h | +80,000 | 643K ; MCCLELLAND | 2c 8d Kd 4s / Tc 2d 2s || POT: 113,000
+[0:08:00] CHEN | As 4d Jd Ad / Qs 4c Kh | | 933K ; PAZ-GUTIERREZ | 6c 5h 7c 9d / Js 6s 6h | +80,000 | 643K ; MCCLELLAND | 2c 8d Kd 4s / Tc 2d 2s || POT: 113,000
+[0:08:02] CHEN | As Qs / 4d 4c / Jd Kh / Ad ?? | | 933K ; PAZ-GUTIERREZ | 6c Js / 5h 6s / 7c 6h / 9s ✓ | +80,000 | 643K ; MCCLELLAND | 2c Tc / 8d 2d / Kd 2s / 4s ?? || POT: 113,000
+[0:08:04] CHEN | Ah 4d Js Ad / Qs 4c Kh ?? | | 983K ; PAZ-GUTIERREZ | 6c 5h 7h 8h / Js 6s 6h ?? | | 643K ; MCCLELLAND | 2c 8d Kd 4s / Tc 2d 2s ?? || POT: 113,000
+[0:08:06] -
+[0:09:42] TABLE: HEADER: LIMITS 30,000/60,000 ; HELLMUTH 66,000 ; PAZ-GUTIERREZ 515,000 ; ZINNO 2,196,000 ; CHEN 943,000 ||  WSOP EVENT #19 - $10K 7-CARD STUD
+[0:09:42] HELLMUTH | 5d Ks / Qd ?? | COMPLETES 30,000 || POT: 58,000
+[0:09:44] HELLMUTH | 5d Kd ?? ... | COMPLETES 30,000 ; HELLMUTH | TOP ROW: 5d ?? ?? ?? / BOTTOM ROW: Ks Qd ?? | COMPLETES 30,000 || POT: 58,000
+[0:09:46] HELLMUTH | 5d Kd Qd ?? ?? | COMPLETES 30,000 | 29K || POT: 58,000
+[0:09:48] HELLMUTH | Ks Qd | COMPLETES 30,000 | 29K || POT: 58,000
+[0:09:50] PAZ-GUTIERREZ | Ad 7h | CALL 30,000 ; HELLMUTH | Ks Qd | COMPLETES 30,000 | 29K || POT: 88,000
+[0:09:52] PAZ-GUTIERREZ | Ad 7h | CALL 30,000 ; HELLMUTH | 5d ?? / Ks Qd | COMPLETES 30,000 | 29K || POT: 88,000
+[0:09:54] PAZ-GUTIERREZ | Ad 7h | CALL 30,000 | 478K ; HELLMUTH | 5d | KS QD | COMPLETES 30,000 | 29K || POT: 88,000
+[0:09:56] PAZ-GUTIERREZ | Ad 7h | CALL 30,000 | 478K ; HELLMUTH | 5d / Ks Qd | COMPLETES 30,000 | 29K || POT: 88,000
+[0:09:58] PAZ-GUTIERREZ | Ad 7h | CALL 30,000 | 478K ; HELLMUTH | Kс Qd | COMPLETES 30,000 | 29K ; PAZ-GUTIERREZ | Ad 7h | CALL 30,000 | 478K ; HELLMUTH | Ks Qd | COMPLETES 30,000 | 29K || POT: 88,000
+[0:10:00] PAZ-GUTIERREZ | Ad 7h | CALL 30,000 | 478K ; HELLMUTH | 5d ?? | K?? Qd | COMPLETES 30,000 | 29K ; HELLMUTH | 5d / Ks Qd | COMPLETES 30,000 | 29K || POT: 88,000
+[0:10:02] PAZ-GUTIERREZ | Ad 7h | CALL 30,000 | 478K ; HELLMUTH | 5d / Ks Qd | COMPLETES 30,000 | 29K || POT: 88,000
+[0:10:04] PAZ-GUTIERREZ | Ad 7h | CALL 30,000 | 478K ; HELLMUTH | Ks Qd | COMPLETES 30,000 | 29K || POT: 88,000
+[0:10:06] PAZ-GUTIERREZ | Ac 7h ?? ?? ?? | CALL 30,000 | 478K ; HELLMUTH | 5d Ks Qd ?? ?? | COMPLETES 30,000 | 29K || POT: 88,000
+[0:10:08] PAZ-GUTIERREZ | Tc ?? Ad 7h | CALL 30,000 | 478K ; HELLMUTH | 5d ?? Ks Qd | COMPLETES 30,000 | 29K || POT: 88,000
+[0:10:10] PAZ-GUTIERREZ | Ac Td... ; PAZ-GUTIERREZ | TOP ROW: Tc ?? ?? ?? / BOTTOM ROW: Ad 7h ?? ?? | CALL 30,000 | 478K ; HELLMUTH | TOP ROW: 5d ?? ?? ?? / BOTTOM ROW: Ks Qd ?? ?? | COMPLETES 30,000 | 29K || POT: 88,000
+[0:10:12] PAZ-GUTIERREZ | Ac Ad 7h ?? | CALL 30,000 | 478K ; HELLMUTH | 5d ?? | Kd ... wait. ; PAZ-GUTIERREZ | Ad 7h | CALL 30,000 | 478K ; HELLMUTH | Ks Qd | COMPLETES 30,000 | 29K || POT: 88,000
+[0:10:14] PAZ-GUTIERREZ | Ad 7h | | 478K ; HELLMUTH | Ks Qd | | 29K || POT: 88,000
+[0:10:16] PAZ-GUTIERREZ | Ac 7h ?? ?? ?? ?? || 478K ; PAZ-GUTIERREZ | TOP ROW: Tc ?? ?? / BOTTOM ROW: Ad 7h ?? || 478K ; HELLMUTH | TOP ROW: 5d ?? ?? / BOTTOM ROW: Ks Qd ?? || 29K || POT: 88,000
+[0:10:18] PAZ-GUTIERREZ | Ad 7h || 478K ; HELLMUTH | Ks Qd || 29K ; PAZ-GUTIERREZ | TOP ROW: Tc ?? ?? ?? / BOTTOM ROW: Ad 7h ?? | | 478K ; HELLMUTH | TOP ROW: 5d ?? ?? ?? / BOTTOM ROW: Ks Qd ?? | | 29K || POT: 88,000
+[0:10:20] PAZ-GUTIERREZ | Ad 7h Tc | | 478K ; HELLMUTH | Kd Qs 5d | | 29K || POT: 88,000
+[0:10:22] PAZ-GUTIERREZ | Tc ?? ?? ?? / Ad 7h ?? | | 478K ; HELLMUTH | 5d Ac ?? ?? / Ks Qd ?? | | 29K || POT: 88,000
+[0:10:24] PAZ-GUTIERREZ | TOP ROW: Tc 2c / BOTTOM ROW: Ad 7h |  | 478K ; HELLMUTH | TOP ROW: 5d Ac / BOTTOM ROW: Ks Qd |  | 29K || POT: 88,000
+[0:10:26] PAZ-GUTIERREZ | TOP ROW: Tc 2c / BOTTOM ROW: Ad 7h | | 478K ; HELLMUTH | TOP ROW: 5d Ac / BOTTOM ROW: Ks Qd | ALL-IN || POT: 117,
+[0:10:28] PAZ-GUTIERREZ | Ah 7h / Tc 2c || 478K ; HELLMUTH | 5d Ac / Ks Qd | ALL-IN 29,000 || POT: 11
+[0:10:30] PAZ-GUTIERREZ | TOP ROW: Tc 2c ?? ?? / BOTTOM ROW: Ad 7h ?? | | 449K ; HELLMUTH | TOP ROW: 5d Ac ?? ?? / BOTTOM ROW: Ks Qd ?? || POT: 146,000
+[0:10:32] PAZ-GUTIERREZ | TOP ROW: Tc 2c ?? ?? / BOTTOM ROW: Ad 7h ?? | | 449K ; HELLMUTH | TOP ROW: 5d Ac ?? ?? / BOTTOM ROW: Ks Qd ?? | ALL-IN || POT: 146,000
+[0:10:34] PAZ-GUTIERREZ | Tc 2c / Ad 7h | - | 449K ; HELLMUTH | 5d Ac / Ks Qd | ALL-IN | - || POT: 146,000
+[0:10:36] PAZ-GUTIERREZ | Ac 7h / Tc 2c | | 449K ; HELLMUTH | 5d Ac / Ks Qd | ALL-IN || POT: 146,000
+[0:10:38] PAZ-GUTIERREZ | Tc 2c / Ad 7h | | 449K ; HELLMUTH | 5d Ac / Ks Qd | ALL-IN || POT: 146,000
+[0:10:40] PAZ-GUTIERREZ | Tc 2c ?? ?? / Ad 7h ?? ?? || 449K ; HELLMUTH | 5d Ac ?? ?? / Ks Qd ?? ?? || ALL-IN || POT: 146,000
+[0:10:42] PAZ-GUTIERREZ | Tc 2c / Ad 7h || 449K ; HELLMUTH | 5d Ac / Ks Qd | ALL-IN || POT: 146,000
+[0:10:44] PAZ-GUTIERREZ | Tc 2c / Ad 7h | - | 449K ; HELLMUTH | 5d Ac / Ks Qd | ALL-IN | - || POT: 146,000
+[0:10:46] PAZ-GUTIERREZ | Ac 7h, Tc 2c | | 449K ; HELLMUTH | Kс... ; PAZ-GUTIERREZ | TOP ROW: Tc 2c / BOTTOM ROW: Ad 7h | | 449K ; HELLMUTH | TOP ROW: 5d Ac / BOTTOM ROW: Ks Qd | ALL-IN || POT: 146,000
+[0:10:48] PAZ-GUTIERREZ | Tc 2c / Ad 7h | | 449K ; HELLMUTH | 5d Ac / Ks Qd | ALL-IN || POT: 146,000
+[0:10:50] PAZ-GUTIERREZ | Ah 7h Tc 2c | - | 449K ; HELLMUTH | Kc Qd 5d Ac | ALL-IN || POT: 146,000
+[0:10:52] PAZ-GUTIERREZ | Tc 2c / Ad 7h || 449K ; HELLMUTH | 5d Ac / Ks Qd || ALL-IN || POT: 146,000
+[0:10:54] PAZ-GUTIERREZ | TOP ROW: Tc 2c ?? ?? / BOTTOM ROW: Ad 7h ?? ?? | | 449K ; HELLMUTH | TOP ROW: 5d Ac 3s ?? / BOTTOM ROW: Ks Qd ?? ?? | ALL-IN || POT: 146,000
+[0:10:56] PAZ-GUTIERREZ | Ac 7h / Tc 2c 2d || 449K ; HELLMUTH | 5d Ac 3s / Ks Qd | ALL-IN | - || POT: 146,000
+[0:10:58] PAZ-GUTIERREZ | Tc 2c 2d / Ad 7h || 449K ; HELLMUTH | 5d Ac 3s / Ks Qd | ALL-IN || POT: 146,000
+[0:11:00] PAZ-GUTIERREZ | Tc 2c 2d / Ad 7h | | 449K ; HELLMUTH | 5d Ac 3s / Ks Qd | ALL-IN || POT: 146,000
+[0:11:04] PAZ-GUTIERREZ | Tc 2c 2d / Ad 7h || 449K ; HELLMUTH | 5d Ac 3s / Ks Qd | ALL-IN | - || POT: 146,000
+[0:11:06] PAZ-GUTIERREZ | Tc 2c 2d / Ad 7h / 63% | | 449K ; HELLMUTH | 5d Ac 3s / Ks Qd / 37% | ALL-IN || POT: 146,000
+[0:11:08] PAZ-GUTIERREZ | Tc 2c 2d / Ad 7h ?? | ?? | 449K ; HELLMUTH | 5d Ac 3s / Ks Qd ?? | ALL-IN || POT: 146,000
+[0:11:10] PAZ-GUTIERREZ | As 7h | | 449K ; HELLMUTH | 5d Ac 3s 6h / Ks Qd | ALL-IN || POT: 146,000
+[0:11:12] PAZ-GUTIERREZ | Ac 7h / ?? ?? | | 449K ; HELLMUTH | Kс... ; PAZ-GUTIERREZ | Ad 7h / Tc 2c 2d Qc | | 449K ; HELLMUTH | Ks Qd / 5d Ac 3s 6h | ALL-IN || POT: 146,000
+[0:11:14] PAZ-GUTIERREZ | TOP ROW: Tc 2c 2d Qc / BOTTOM ROW: Ad 7h ?? ?? | | 449K ; HELLMUTH | TOP ROW: 5d Ac 3s 6h / BOTTOM ROW: Ks Qd ?? ?? | ALL-IN || POT: 146,000
+[0:11:16] PAZ-GUTIERREZ | Tc 2c 2d Qc / Ah 7h / ?? || 449K ; HELLMUTH | 5d Ac 3s 6h / Ks Qd / ?? | ALL-IN || POT: 146,000
+[0:11:18] PAZ-GUTIERREZ | Tc 2c 2d Qc / Ad 7h ?? | ?? | 449K ; HELLMUTH | 5d Ac 3s 6h / Ks Qd ?? | ALL-IN || POT: 146,000
+[0:11:20] PAZ-GUTIERREZ | TOP ROW: Tc 2c 2d Qc / BOTTOM ROW: Ad 7h ?? | | 449K ; HELLMUTH | TOP ROW: 5d Ac 3s 6h / BOTTOM ROW: Ks Qd ?? | ALL-IN || POT: 146,000
+[0:11:22] PAZ-GUTIERREZ | TOP ROW: Td 2c 2d Qc / BOTTOM ROW: Ad 7h ?? | | 449K ; HELLMUTH | TOP ROW: 5d Ac 3s 6h / BOTTOM ROW: Ks Qd ?? | ALL-IN || POT: 146,000
+[0:11:24] PAZ-GUTIERREZ | Tc 2c 2d Qc / Ad 7h ?? || 449K ; HELLMUTH | 5d Ac 3s 6h / Ks Qd ?? | ALL-IN || POT: 146,000
+[0:11:26] PAZ-GUTIERREZ | Tc 2c 2d Qc / Ad 7h || 449K ; HELLMUTH | 5d Ac Js 6h / Ks Qd || ALL-IN | - || POT: 146,000
+[0:11:28] PAZ-GUTIERREZ | TOP ROW: Tc 2c 2d Qc / BOTTOM ROW: Ad 7h 8s || 449K ; HELLMUTH | TOP ROW: 5d Ac 3s 6h / BOTTOM ROW: Ks Qd Js | ALL-IN | - || POT: 146,000
+[0:11:30] PAZ-GUTIERREZ | Ac 7h 8s / Tc 2c 2d Qc | | 449K ; HELLMUTH | 5d Ac 3s 6h / Ks Qd Js | ALL-IN ; PAZ-GUTIERREZ | Tc 2c 2d Qc / Ad 7h 8s | | 449K ; HELLMUTH | 5d Ac 3s 6h / Ks Qd Js | ALL-IN || POT: 146,000
+[0:11:32] PAZ-GUTIERREZ | Tc 2c 2d Qc / Ad 7h 8s | ✓ | 595K ; HELLMUTH | 5d Ac 3s 6h / Ks Qd Js | ALL-IN | - || POT: 146,000
+[0:11:34] PAZ-GUTIERREZ | Tc 2c 2d Qc / Ad 7h 8s ✓ | +80,000 | 595K ; HELLMUTH | 5d Ac 3s 6h / Ks Qd Js | ALL-IN || POT: 146,000
+[0:11:36] -
+[0:11:46]  || POT: $20,480
+[0:12:06] -
+[0:13:34] PAZ-GUTIERREZ | Ac 4d Ts / Kc 8h | BET 80,000 | 895K ; CHEN | 8d 5h 6s / As Qh | | 620K || POT: 200,000
+[0:13:36] TABLE: HEADER: LIMITS 40,000 / 80,000 ; PAZ-GUTIERREZ 1,025,000 ; ZINNO 2,025,000 ; CHEN 670,000 ||  WSOP EVENT #19 - $10K 7-CARD STUD
+[0:13:40] PAZ-GUTIERREZ | Ac 4d Th / Kc 8h ?? | BET 80,000 | 895K ; CHEN | 8d 5h 6s / As Qh ?? | | 620K || POT: 200,000
+[0:13:42] PAZ-GUTIERREZ | Ac 4d Th / Kc 8h | BET 80,000 | 895K ; CHEN | 8d 5h 6s / As Qh | CALL 80,000 | 540K || POT: 280,000
+[0:13:44] PAZ-GUTIERREZ | Ac 4d Th / Kc 8h || 895K ; CHEN | 8d 5h 6s / As Qh || 540K || POT: 280,000
+[0:13:46] PAZ-GUTIERREZ | Ac 4d Th Jd / Kc 8h ?? ?? | | 895K ; CHEN | 8d 5h 6s ?? / As Qh ?? ?? | | 540K || POT: 280,000
+[0:13:48] PAZ-GUTIERREZ | Ac 4d Th Jd / Kc 8h ?? | | 895K ; CHEN | 8d 5h 6s Ad / As Qh ?? | | 540K || POT: 280,000
+[0:13:56] PAZ-GUTIERREZ | Ac 4d Th Jd / Kc 8h ?? ?? | | 895K ; CHEN | 8d 5h 6s Ad / As Qh ?? ?? | | 540K || POT: 280,000
+[0:14:00] PAZ-GUTIERREZ | TOP ROW: Ac 4d Th Jd / BOTTOM ROW: Kc 8h ?? | BET 80,000 | 8 ; CHEN | TOP ROW: 8d 5h 6s Ad / BOTTOM ROW: As Qh ?? | | 540K || POT: 360,000
+[0:14:02] PAZ-GUTIERREZ | Ac 4d Th Jd / Kc 8h ?? | BET 80,000 | 815K ; CHEN | 8d 5h 6s Ad / As Qh ?? | | 540K || POT: 360,000
+[0:14:10] PAZ-GUTIERREZ | Ac 4d Th Jd / Kc 8h ?? ?? | BET 80,000 | 815K ; CHEN | 8d 5h 6s Ad / As Qh ?? ?? | | 540K || POT: 360,000
+[0:14:18] PAZ-GUTIERREZ | TOP ROW: Ac 4d Th Jd / BOTTOM ROW: Kc 8h ?? | BET 80,000 | 815K ; CHEN | TOP ROW: 8d 5h 6s Ad / BOTTOM ROW: As Qh ?? | | 540K || POT: 360,000
+[0:14:20] PAZ-GUTIERREZ | Ac 4d Th Jd / Kc 8h ?? | BET 80,000 | 815K ; CHEN | 8d 5h 6s Ad / As Qh ?? | CALL 80,000 | 460K || POT: 440,000
+[0:14:22] PAZ-GUTIERREZ | Ac 4d Th Jd / Kc 8h ?? | | 815K ; CHEN | 8d 5h 6s Ad / As Qh ?? | | 460K || POT: 440,000
+[0:14:24] PAZ-GUTIERREZ | TOP ROW: Ac 4d Th Jd / BOTTOM ROW: Kc 8h 5d | | 815K ; CHEN | TOP ROW: 8d 5h 6s Ad / BOTTOM ROW: As Qh ?? | | 460K || POT: 440,000
+[0:14:26] PAZ-GUTIERREZ | Ac 4d Th Jd / Kc 8h 5d || 815K ; CHEN | 8d 5h 6s Ad / As Qh Tc || 460K || POT: 440,000
+[0:14:30] PAZ-GUTIERREZ | Ac 4d Tc Jd / Kc 8h 5d | | 815K ; CHEN | 8d 5h 6s Ad / As Qh Tc | | 460K || POT: 440,000
+[0:14:32] PAZ-GUTIERREZ | 4c 4d... ; PAZ-GUTIERREZ | TOP ROW: Ac 4d Th Jd / BOTTOM ROW: Kc 8h 5d | | 815K ; CHEN | TOP ROW: 8d 5h 6s Ad / BOTTOM ROW: As Qh Tc | | 460K || POT: 440,000
+[0:14:34] PAZ-GUTIERREZ | Ac 4d Th Jd / Kc 8h 5d || 815K ; CHEN | 8d 5h 6s Ad / As Qh Tc || 460K || POT: 440,000
+[0:14:42] PAZ-GUTIERREZ | Ac 4d Th Jd / Kc 8h 5d | BET 80,000 ; CHEN | 8d 5h 6s Ad / As Qh Tc | | 460K || POT: 520,000
+[0:14:44] PAZ-GUTIERREZ | TOP ROW: Ac 4d Th Jd / BOTTOM ROW: Kc 8h 5d | BET 80,000 | 735K ; CHEN | TOP ROW: 8d 5h 6s Ad / BOTTOM ROW: As Qh Tc | | 460K || POT: 520,000
+[0:14:50] PAZ-GUTIERREZ | Ac 4d Th Jd / Kc 8h 5d | BET 80,000 | 735K ; CHEN | 8d 5h 6s Ad / As Qh Tc | | 460K || POT: 520,000
+[0:14:54] PAZ-GUTIERREZ | TOP ROW: Ac 4d Th Jd / BOTTOM ROW: Kc 8h 5d | BET 80,000 | 735K ; CHEN | TOP ROW: 8d 5h 6s Ad / BOTTOM ROW: As Qh Tc | | 460K || POT: 520,000
+[0:15:10] PAZ-GUTIERREZ | Ac 4d Th Jd / Kc 8h 5d | BET 80,000 | 735K ; CHEN | 8d 5h 6s Ad / As Qh Tc | | 460K || POT: 520,000
+[0:15:12] PAZ-GUTIERREZ | Ac 4d Th Jd / Kc 8h 5d | BET 80,000 | 735K ; CHEN | 8d 5h 6s Ad / As Qh Tc | CALL 80,000 | 380K || POT: 600,000
+[0:15:14] PAZ-GUTIERREZ | Ac 4d Th Jd / Kc 8h 5d ?? | | 735K ; CHEN | 8d 5h 6s Ad / As Qh Tc ✓ | | 980K || POT: 600,000
+[0:15:16] PAZ-GUTIERREZ | Ac 4d Th Jd / Kc 8h 5d | | 735K ; CHEN | 8d 5h 6s Ad / As Qh Tc | ✓ | 980K || POT: 600,000
+[0:15:18] PAZ-GUTIERREZ | Ac 4d Th Jd / Kc 8h 5d ?? | | 735K ; CHEN | As Qh Tc ?? / 8d 5h 6s Ad | ✓ | 980K +310K || POT: 600,000
+[0:15:20] PAZ-GUTIERREZ | Ac 4d Th Jd / Kc 8h 5d ?? | | 735K ; CHEN | 8d 5h 6s Ad / As Qh Tc ✓ | | 980K || POT: 600,000
+[0:15:22] PAZ-GUTIERREZ | Ac 4d Th Jd / Kc 8h 5d ?? | | 735K ; CHEN | 8d 5h 6s Ad / As Qh Tc ✓ | | 980K +310K || POT: 600,000
+[0:15:24] PAZ-GUTIERREZ | TOP ROW: Ac 4d Th Jd / BOTTOM ROW: Kc 8h 5d ?? | | 735K ; CHEN | TOP ROW: 8d 5h 6s Ad / BOTTOM ROW: As Qh Tc ?? | | 980K || POT: 600,000
+[0:15:26] -
+[0:16:22] PAZ-GUTIERREZ | Kc Kh | BRINGS IN 10,000 || POT: 40,000
+[0:16:24] TABLE: HEADER: LIMITS 40,000 / 80,000 ; PAZ-GUTIERREZ 785,000 ; ZINNO 1,935,000 ; CHEN 1,000,000 ||  WSOP EVENT #19 - $10K 7-CARD STUD
+[0:16:24] PAZ-GUTIERREZ | 4c Ks Kh | BRINGS IN 10,000 | 765K || POT: 40,000
+[0:16:26] PAZ-GUTIERREZ | 4c ?? ?? ?? | BRINGS IN 10,000 | 765K || POT: 40,000
+[0:16:28] ZINNO | TOP ROW: Js ??; ?? ?? | BOTTOM ROW: Tc 4h ?? | COMPLETES 40,000 ; PAZ-GUTIERREZ | TOP ROW: 4c ?? ?? | BOTTOM ROW: Ks Kh ?? | BRINGS IN 10,000 | 765K || POT: 80,000
+[0:16:30] ZINNO | Tc 4h | COMPLETES 40,000 | 1.9M ; PAZ-GUTIERREZ | Kh Ks | BRINGS IN 10,000 | 765K || POT: 80,000
+[0:16:32] ZINNO | Js Th 4c? — careful reading below. ; ZINNO | Js Tc 4h | COMPLETES 40,000 | 1.9M ; PAZ-GUTIERREZ | 4c Ks Kh | BRINGS IN 10,000 | 765K || POT: 80,000
+[0:16:34] ZINNO | Js ?? ?? / Tc 4h ?? ?? | COMPLETES 40,000 | 1.9M ; PAZ-GUTIERREZ | 4c ?? ?? / Ks Kh ?? ?? | BRINGS IN 10,000 | 765K || POT: 80,000
+[0:16:36] CHEN | 9c ?? ?? ?? | CALL 40,000 ; ZINNO | Js Tc 4h ?? ?? | COMPLETES 40,000 | 1.9M ; PAZ-GUTIERREZ | 4c Ks Kh ?? ?? | BRINGS IN 10,000 | 765K || POT: 120,000
+[0:16:38] CHEN | 6d ?? ?? ?? / 9c 6c ?? ?? | CALL 40,000 ; ZINNO | Js ?? ?? ?? / Tc 4h ?? ?? | COMPLETES 40,000 | 1.9M ; PAZ-GUTIERREZ | 4c ?? ?? ?? / Ks Kh ?? ?? | BRINGS IN 10,000 | 765K || POT: 120,000
+[0:16:40] CHEN | 9c 6c | CALL 40,000 | 950K ; ZINNO | Js Tc 4h | COMPLETES 40,000 | 1.9M ; PAZ-GUTIERREZ | 4c Ks Kh | RAISE TO 80,000 | 695K || POT: 190,000
+[0:16:42] CHEN | 9c 6c | CALL 40,000 | 950K ; ZINNO | Js Tc 4h | FOLD | 1.9M ; PAZ-GUTIERREZ | 4c Ks Kh | RAISE TO 80,000 | 695K || POT: 190,000
+[0:16:44] CHEN | 9c 6d / 9c 6c | CALL 40,000 | 950K ; PAZ-GUTIERREZ | Ks Kh / 4c | RAISE TO 80,000 | 695K || POT: 190,000
+[0:16:46] CHEN | 9c 6c | CALL 40,000 | 950K ; PAZ-GUTIERREZ | Kh Ks | RAISE TO 80,000 | 695K || POT: 190,000
+[0:16:48] CHEN | 9c 6c | CALL 40,000 | 950K ; PAZ-GUTIERREZ | Kс Kh | RAISE TO 80,000 | 695K ; CHEN | 9c 6c | CALL 40,000 | 950K ; PAZ-GUTIERREZ | Ks Kh | RAISE TO 80,000 | 695K || POT: 190,000
+[0:16:50] CHEN | 9c 6c / 6d ?? | CALL 40,000 | 950K ; PAZ-GUTIERREZ | Ks Kh / 4c ?? | RAISE TO 80,000 | 695K || POT: 190,000
+[0:16:52] CHEN | 6d ?? | CALL 40,000 | 950K ; PAZ-GUTIERREZ | Kс Kh | RAISE TO 80,000 | 695K ; CHEN | 6d 9c 6c | CALL 40,000 | 950K ; CHEN | TOP ROW: 6d / BOTTOM ROW: 9c 6c | CALL 40,000 | 950K ; PAZ-GUTIERREZ | Ks Kh | RAISE TO 80,000 | 695K || POT: 190,000
+[0:16:54] CHEN | 9c 6c / 6d ?? ?? | CALL 40,000 | 950K ; PAZ-GUTIERREZ | 4c / Ks Kh ?? | RAISE TO 80,000 | 695K || POT: 190,000
+[0:16:56] CHEN | 9c 6c | CALL 40,000 | 9 ; PAZ-GUTIERREZ | Ks Kh | RAISE TO 80,000 | 695K || POT: 23
+[0:16:58] CHEN | 9c 6c / 6d ?? ?? ?? | | 910K ; PAZ-GUTIERREZ | Kh Ks / 4c ?? ?? ?? | | 695K || POT: 230,000
+[0:17:00] CHEN | 9c 6c | | 910K ; PAZ-GUTIERREZ | Ks Kh | | 695K || POT: 230,000
+[0:17:02] CHEN | 9c 6c / 6d ?? ?? ?? | | 910K ; PAZ-GUTIERREZ | Ks Kh / 4c 7c ?? ?? ?? | | 695K || POT: 230,000
+[0:17:04] CHEN | 9c 6c / 6d 9d | | 910K ; PAZ-GUTIERREZ | Kc Kh / 4c 7c | | 695K || POT: 230,000
+[0:17:06] CHEN | 9c 6c / 6d 9d | | 910K ; PAZ-GUTIERREZ | 4c 7c / Ks Kh | | 695K || POT: 230,000
+[0:17:08] CHEN | 6d 9d / 9c 6c | | 910K ; PAZ-GUTIERREZ | 4c 7c / Ks Kh | | 695K || POT: 230,000
+[0:17:10] CHEN | TOP ROW: 6d 9d ?? ?? / BOTTOM ROW: 9c 6c ?? | | 910K ; PAZ-GUTIERREZ | TOP ROW: 4c 7c ?? ?? / BOTTOM ROW: Ks Kh ?? | | 695K || POT: 230,000
+[0:17:12] CHEN | TOP ROW: 6d 9d / BOTTOM ROW: 9c 6c | CHECK | 910K ; PAZ-GUTIERREZ | TOP ROW: 4c 7c / BOTTOM ROW: Ks Kh | BET 40,000 | 655K || POT: 270,000
+[0:17:14] CHEN | 6d 9d / 9c 6c | CHECK | 910K ; PAZ-GUTIERREZ | 4c 7c / Ks Kh | BET 40,000 | 655K || POT: 270,000
+[0:17:22] CHEN | 9c 6c / 6d 9d | CHECK | 910K ; PAZ-GUTIERREZ | 4c 7c / Ks Kh | BET 40,000 | 655K || POT: 270,000
+[0:17:24] CHEN | 6d 9d / 9c 6c | RAISE TO 80,000 | 830K ; PAZ-GUTIERREZ | 4c 7c / Ks Kh | BET 40,000 | 655K || POT: 350,000
+[0:17:30] CHEN | 6d 9d / 9c 6c | RAISE TO 80,000 | 830K ; PAZ-GUTIERREZ | 4c 7c / Ks Kh | | 65 || 
+[0:17:32] CHEN | 6d 9d / 9c 6c | RAISE TO 80,000 | 830K ; PAZ-GUTIERREZ | 4c 7c / Ks Kh | RE-RAISE TO 120K | 575K || POT: 430,000
+[0:17:38] CHEN | 9c 6c / 6d 9d | RAISE TO 80,000 | 830K ; PAZ-GUTIERREZ | 4c 7c / Ks Kh | RE-RAISE TO 120K | 575K || POT: 430,000
+[0:17:44] CHEN | 9c 6c / 6d 9d | | 830K ; PAZ-GUTIERREZ | Kс Kh / 4c 7c | RE-RAISE TO 120K | 575K || POT:
+[0:17:46] CHEN | 9c 6c / 6d 9d | C | 790K ; PAZ-GUTIERREZ | Kc Ks / 4c 7c | R | 575K || POT: 470,000
+[0:17:48] CHEN | 6d 9d / 9c 6c | | 790K ; PAZ-GUTIERREZ | 4c 7c / Ks Kh | | 575K || POT: 470,000
+[0:17:52] CHEN | 9c 6c / 6d 9d 7h | | 790K ; PAZ-GUTIERREZ | Kc Kh / 4c 7c 8h | | 575K || POT: 470,000
+[0:17:54] CHEN | 9c 6c / 6d 9d 7h || 790K ; PAZ-GUTIERREZ | Kc Ks / 4c 7c 8h || 575K || POT: 470,000
+[0:17:56] CHEN | 6d 9d 7h / 9c 6c ?? || 790K ; PAZ-GUTIERREZ | 4c 7c 8h / Ks Kh ?? || 575K || POT: 470,000
+[0:17:58] CHEN | 6d 9d 7h 9c 6c || 790K ; PAZ-GUTIERREZ | 4c 7c 8h Ks Kh || 575K || POT: 470,000
+[0:18:00] CHEN | TOP ROW: 6d 9d 7h / BOTTOM ROW: 9c 6c | | 790K ; PAZ-GUTIERREZ | TOP ROW: 4c 7c 8h / BOTTOM ROW: Ks Kh | | 575K || POT: 470,000
+[0:18:02] CHEN | 6d 9d 7h ?? / 9c 6c ?? ?? | | 790K ; PAZ-GUTIERREZ | 4c 7c 8h ?? / Ks Kh ?? ?? | | 575K || POT: 470,000
+[0:18:04] CHEN | 6d 9d 7h / 9c 6c ?? | CHECK | 790K ; PAZ-GUTIERREZ | 4c 7c 8h / Ks Kh ?? | | 575K || POT: 470,000
+[0:18:06] CHEN | 6d 9d 7h / 9c 6c | CHECK | 790K ; PAZ-GUTIERREZ | 4c 7c 8h / Ks Kh | BET 80,000 | 49 || POT: 550,000
+[0:18:08] CHEN | 6d 9d 7h / 9c 6c | CHECK | 790K ; PAZ-GUTIERREZ | 4c 7c 8h / Ks Kh | BET 80,000 | 495K || POT: 550,000
+[0:18:14] CHEN | 6d 9d 7h / 9c 6c ?? | CALL 80,000 | 710K ; PAZ-GUTIERREZ | 4c 7c 8h / Ks Kh ?? | BET 80,000 | 495K || POT: 630,000
+[0:18:16] CHEN | 6d 9d / 9c 6c || 710K ; PAZ-GUTIERREZ | 4c 7c 8h / Ks Kh || 495K || POT: 630,000
+[0:18:18] CHEN | 9c 6c / 6d 9d 7h / TOP ROW / BOTTOM ROW | | 710K ; PAZ-GUTIERREZ | Ks Kh / 4c 7c 8h Qs / TOP ROW / BOTTOM ROW | | 495K || POT: 630,000
+[0:18:20] CHEN | 6d 9d 7h 4s / 9c 6c ?? | | 710K ; PAZ-GUTIERREZ | 4c 7c 8h Qs / Ks Kh ?? | | 495K || POT: 630,000
+[0:18:22] CHEN | 6d 9d 7h 4s / 9c 6c ?? || 710K ; PAZ-GUTIERREZ | 4c 7c 8h Qs / Ks Kh ?? || 495K || POT: 630,000
+[0:18:28] CHEN | 6d 9d 7h 4s / 9c 6c ?? ?? | | 710K ; PAZ-GUTIERREZ | 4c 7c 8h Qs / Ks Kh ?? ?? | BET 80,000 | 415K || POT: 710,000
+[0:18:30] CHEN | 6d 9d 7h 4s / 9c 6c ?? | ?? | 710K ; PAZ-GUTIERREZ | 4c 7c 8h Qs / Ks Kh ?? | BET 80,000 | 415K || POT: 710,000
+[0:18:32] CHEN | 6d 9d 7h 4s / 9c 6c | | 710K ; PAZ-GUTIERREZ | 4c 7c 8h Qs / Ks Kh | BET 80,000 | 415K || POT: 710,000
+[0:18:34] CHEN | 6d 9d 7h 4s / 9c 6c ?? | | 710K ; PAZ-GUTIERREZ | 4c 7c 8h Qs / Ks Kh ?? | BET 80,000 | 415K || POT: 710,000
+[0:18:40] CHEN | TOP ROW: 6d 9d 7h 4s / BOTTOM ROW: 9c 6c ?? | | 710K ; PAZ-GUTIERREZ | TOP ROW: 4c 7c 8h Qs / BOTTOM ROW: Ks Kh ?? | BET 80,000 | 415K || POT: 710,000
+[0:18:42] CHEN | 6d 9d 7h 4s / 9c 6c ?? ?? | | 710K ; PAZ-GUTIERREZ | 4c 7c 8h Qs / Ks Kh ?? ?? | BET 80,000 | 415K || POT: 710,000
+[0:18:46] CHEN | 6d 9d 7h 4s / 9c 6c ?? ?? | CALL 80,000 | 630K ; PAZ-GUTIERREZ | 4c 7c 8h Qs / Ks Kh ?? ?? | BET 80,000 | 415K || POT: 790,000
+[0:18:48] CHEN | 6d 9d 7h 4s / 9c 6c ?? || 630K ; PAZ-GUTIERREZ | 4c 7c 8h Qs / Ks Kh ?? || 415K || POT: 790,000
+[0:18:50] CHEN | 6d 9d 7h 4s / 9c 6c ?? | | 630K ; PAZ-GUTIERREZ | 4c 7c 8h Qs / Ks Kh ?? | | 415K || POT: 790,000
+[0:18:52] CHEN | 6d 9d 7h 4s / 9c 6c Qh || 630K ; PAZ-GUTIERREZ | 4c 7c 8h Qs / Ks Kh 5h || 415K || POT: 790,000
+[0:18:58] CHEN | 6d 9d 7h 4s / 9c 6c Qh || 630K ; PAZ-GUTIERREZ | 4c 7c 8h Qs / Ks Kh 5h || 415K ; CHEN | TOP ROW: 6d 9d 7h 4s / BOTTOM ROW: 9c 6c Qh || 630K ; PAZ-GUTIERREZ | TOP ROW: 4c 7c 8h Qs / BOTTOM ROW: Ks Kh 5h | CHECK | 415K || POT: 790,000
+[0:19:00] CHEN | 6d 9d 7h 4s / 9c 6c Qh || 630K ; PAZ-GUTIERREZ | 4c 7c 8h Qs / Ks Kh 5h || CHECK | 415K || POT: 790,000
+[0:19:02] CHEN | 6d 9d 7h 4s / 9c 6c Qh || 630K ; PAZ-GUTIERREZ | 4c 7c 8h Qs / Ks Kh 5h || 415K || POT: 790,000
+[0:19:04] CHEN | TOP ROW: 6d 9d 7h 4s / BOTTOM ROW: 9c 6c Qh | CHECK | 630K ; PAZ-GUTIERREZ | TOP ROW: 4c 7c 8h Qs / BOTTOM ROW: Ks Kh 5h | CHECK | 415K || POT: 790,000
+[0:19:06] CHEN | TOP ROW: 6d 9d 7h 4s / BOTTOM ROW: 9c 6c Qh | ✓ | 1.4M ; PAZ-GUTIERREZ | TOP ROW: 4c 7c 8h Qs / BOTTOM ROW: Ks Kh 5h | | 415K || POT: 790,000
+[0:19:10] CHEN | TOP ROW: 6d 9d 7h 4s / BOTTOM ROW: 9c 6c Qh | | 1.4M ; PAZ-GUTIERREZ | TOP ROW: 4c 7c 8h Qs / BOTTOM ROW: Ks Kh 5h | | 415K || POT: 790,000
+[0:19:12] CHEN | TOP ROW: 6d 9d 7h 4s / BOTTOM ROW: 9c 6c Qh ✓ | ✓ | 1.4M ; PAZ-GUTIERREZ | TOP ROW: 4c 7c 8h Qs / BOTTOM ROW: Ks Kh 5h | | 415K || POT: 790,000
+[0:19:14] CHEN | 6d 9d 7h 4s / 9c 6c Qh | ✓ | 1.4M +420K ; PAZ-GUTIERREZ | 4c 7c 8h Qs / Ks Kh 5h | | 415K || POT: 790,000
+[0:19:16] -
+[0:19:18] TABLE: HEADER: LIMITS 40,000/80,000 ; PAZ-GUTIERREZ 415,000 ; ZINNO 1,885,000 ; CHEN 1,420,000 ||  GGPOKER
+[0:20:26] PAZ-GUTIERREZ | Th / Jh Ts | COMPLETES 50,000 | 385K ; CHEN | 6s / As Kh | BRINGS IN 20,000 | 970K || POT: 100,000
+[0:20:28] PAZ-GUTIERREZ | Th Jh / Ts ?? ?? ?? ?? | COMPLETES 50,000 | 385K ; CHEN | 6s Ah / Kh ?? ?? ?? ?? | BRINGS IN 20,000 | 970K || POT: 100,000
+[0:20:30] TABLE: HEADER: LIMITS 50K / 100K ; PAZ-GUTIERREZ 445,000 ; ZINNO 2,275,000 ; CHEN 1,000,000 ||  WSOP EVENT #19 - $10K 7-CARD STUD
+[0:20:30] PAZ-GUTIERREZ | Th / Jh Ts | COMPLETES 50,000 | 385K ; CHEN | 6s / As Kh | RAISE TO 100K || POT: 180,000
+[0:20:32] PAZ-GUTIERREZ | Th / Jh Ts | COMPLETES 50,000 | 385K ; CHEN | 6s / As Kh | RAISE TO 100K | 890K || POT: 180,000
+[0:20:34] PAZ-GUTIERREZ | Th Jh / Ts ?? | RE-RAISE TO 150K | 285K ; CHEN | 6s Ah Kh ?? | RAISE TO 100K | 890K || POT: 280,000
+[0:20:36] PAZ-GUTIERREZ | Th / Jh Ts | RE-RAISE TO 150K | 285K ; CHEN | 6s / As Kh | RAISE TO 100K | 890K || POT: 280,000
+[0:20:38] PAZ-GUTIERREZ | Th Jh / Ts | RE-RAISE TO 150K | 285K ; CHEN | 6s Ah Kh | RAISE TO 100K | 890K || POT: 280,000
+[0:20:40] PAZ-GUTIERREZ | Th / Jh Ts | RE-RAISE TO 150K | 285K ; CHEN | 6s / As Kh | CALL 50,000 | 840K || POT: 330,000
+[0:20:42] PAZ-GUTIERREZ | TOP ROW: Th ?? ?? ?? / BOTTOM ROW: Jh Ts | | 285K ; CHEN | 6s ?? ?? ?? / As Kh ?? | | 840K || POT: 330,000
+[0:20:44] PAZ-GUTIERREZ | TOP ROW: Th Jh / BOTTOM ROW: Ts | | 285K ; CHEN | TOP ROW: 6s / BOTTOM ROW: As Kh | | 840K || POT: 330,000
+[0:20:46] PAZ-GUTIERREZ | Th Jh / Ts ?? ?? | | 285K ; CHEN | Ah Ks / 6s ?? ?? | | 840K || POT: 330,000
+[0:20:48] PAZ-GUTIERREZ | Jh Ts | | 285K ; CHEN | As Kh | | 840K || POT: 330,000
+[0:20:50] PAZ-GUTIERREZ | TOP ROW: Th Jh / BOTTOM ROW: Ts | | 285K ; CHEN | TOP ROW: 6s / BOTTOM ROW: As Kh | | 840K || POT: 330,000
+[0:20:52] PAZ-GUTIERREZ | Jh Tc || 285K ; CHEN | As Kh || 840K || POT: 330,000
+[0:20:54] PAZ-GUTIERREZ | Jh Tc / ?? ?? ?? | | 285K ; CHEN | As Kh / ?? ?? ?? | | 840K ; PAZ-GUTIERREZ | Th ... Jh, Ts with 69% equity shown ; CHEN | 6s, Ks, Ah ... As, Kh with 31% equity shown ; PAZ-GUTIERREZ | TOP ROW: Th ?? ?? ?? / BOTTOM ROW: Jh Ts ?? | | 285K ; CHEN | TOP ROW: 6s ?? ?? ?? / BOTTOM ROW: As Kh ?? | | 840K || POT: 330,000
+[0:20:56] PAZ-GUTIERREZ | TOP ROW: Th ?? ?? ?? / BOTTOM ROW: Jh Ts ?? ?? | | 285K ; CHEN | TOP ROW: 6s ?? ?? ?? / BOTTOM ROW: As Kh ?? ?? | | 840K || POT: 330,000
+[0:20:58] PAZ-GUTIERREZ | TOP ROW: Th, ??, ?? / BOTTOM ROW: Jh, Ts, ?? | | 285K ; CHEN | TOP ROW: 6s, ??, ?? / BOTTOM ROW: As, Kh, ?? | | 840K || POT: 330,000
+[0:21:00] PAZ-GUTIERREZ | TOP ROW: Th 5h / BOTTOM ROW: Jh Ts |  | 285K ; CHEN | TOP ROW: 6s ?? ?? ?? / BOTTOM ROW: As Kh ?? |  | 840K || POT: 330,000
+[0:21:02] PAZ-GUTIERREZ | TOP ROW: Th 5h / BOTTOM ROW: Jh Ts | | 285K ; CHEN | TOP ROW: 6s Ah / BOTTOM ROW: As Kh | | 840K || POT: 330,000
+[0:21:04] PAZ-GUTIERREZ | Th 5h / Jh Ts | | 285K ; CHEN | 6s Ah / As Kh | | 840K || POT: 330,000
+[0:21:06] PAZ-GUTIERREZ | Th 5h / Jh Ts || 285K ; CHEN | 6s Ah / As Kh || 840K || POT: 330,000
+[0:21:08] PAZ-GUTIERREZ | TOP ROW: Th 5h / BOTTOM ROW: Jh Ts | | 285K ; CHEN | TOP ROW: 6s Ah / BOTTOM ROW: As Kh | BET 50,000 | 790K || POT: 380,000
+[0:21:10] PAZ-GUTIERREZ | Jh Ts | ?? | 285K ; CHEN | 6s Ah | BET 50,000 | 790K ; PAZ-GUTIERREZ | TOP ROW: Th 5h / BOTTOM ROW: Jh Ts | | 285K ; CHEN | TOP ROW: 6s Ah / BOTTOM ROW: As Kh | BET 50,000 | 790K || POT: 380,000
+[0:21:12] PAZ-GUTIERREZ | TOP ROW: Th 5h / BOTTOM ROW: Jh Ts | CALL 50,000 ; CHEN | TOP ROW: 6s Ah / BOTTOM ROW: As Kh | BET 50,000 | 790K || POT: 430,000
+[0:21:14] PAZ-GUTIERREZ | Jh Ts / Th 5h || 235K ; CHEN | As Kh / 6s Ah || 790K || POT: 430,000
+[0:21:16] PAZ-GUTIERREZ | Jh Tс ... ; PAZ-GUTIERREZ | TOP ROW: Th 5h / BOTTOM ROW: Jh Ts | | 235K ; CHEN | TOP ROW: 6s Ah / BOTTOM ROW: As Kh | | 790K || POT: 430,000
+[0:21:18] PAZ-GUTIERREZ | TOP ROW: Th 5h / BOTTOM ROW: Jh Ts | | 235K ; CHEN | TOP ROW: 6s Ah / BOTTOM ROW: As Kh | | 790K || POT: 430,000
+[0:21:24] PAZ-GUTIERREZ | Th 5h Tc / Jh Ts | | 235K ; CHEN | 6s Ah / As Kh | | 790K || POT: 430,000
+[0:21:26] PAZ-GUTIERREZ | Th 5h Tc / Jh Ts | | 235K ; CHEN | 6s Ah 2s / As Kh | | 790K || POT: 430,000
+[0:21:28] PAZ-GUTIERREZ | TOP ROW: Th 5h Tc / BOTTOM ROW: Jh Ts || 235K ; CHEN | TOP ROW: 6s Ah 2s / BOTTOM ROW: As Kh || 790K || POT: 430,000
+[0:21:30] PAZ-GUTIERREZ | Th 5h Tc / Jh Ts || 235K ; CHEN | 6s Ah 2s / As Kh || 790K || POT: 430,000
+[0:21:32] PAZ-GUTIERREZ | Jh Ts || 235K ; CHEN | Ah Kh || 790K || POT: 430,000
+[0:21:34] PAZ-GUTIERREZ | Th 5h Tc / Jh Ts | BET 100K ; CHEN | 6s Ah 2s / As Kh | | 790K || POT: 530,000
+[0:21:36] PAZ-GUTIERREZ | TOP ROW: Th 5h Tc ?? / BOTTOM ROW: Jh Ts ?? ?? | BET 100K | 135K ; CHEN | TOP ROW: 6s Ah 2s ?? / BOTTOM ROW: As Kh ?? ?? | | 790K || POT: 530,000
+[0:21:38] PAZ-GUTIERREZ | Jh Ts / Th 5h | BET 100K | 135K ; CHEN | 6s Ah / As Kh | | 790K || POT: 530,000
+[0:21:40] PAZ-GUTIERREZ | TOP ROW: Th 5h Tc / BOTTOM ROW: Jh Ts | BET 100K | 135K ; CHEN | 6s Ah 2s / Ah Kh | | 790K || POT: 530,000
+[0:21:42] PAZ-GUTIERREZ | TOP ROW: Th 5h Tc ?? / BOTTOM ROW: Jh Ts ?? ?? | BET 100K | 135K ; CHEN | 6s Ah 2s / As Kh ?? ?? | | 790K || POT: 530,000
+[0:21:44] PAZ-GUTIERREZ | TOP ROW: Th 5h Tc / BOTTOM ROW: Jh Ts | BET 100K | 135K ; CHEN | As Kh | | 790K || POT: 530,000
+[0:21:46] PAZ-GUTIERREZ | Th 5h Tc / Jh Ts | BET 100K | 135K ; CHEN | 6s Ah 2s / As Kh | | 790K || POT: 530,000
+[0:21:50] PAZ-GUTIERREZ | Jh Ts | BET 100K | 135K ; CHEN | Ah Ks | | 790K || POT: 530,000
+[0:21:52] PAZ-GUTIERREZ | TOP ROW: Th 5h Tc / BOTTOM ROW: Jh Ts | BET 100K | 135K ; CHEN | TOP ROW: 6s Ah 2s / BOTTOM ROW: As Kh | | 790K || 
+[0:21:54] PAZ-GUTIERREZ | TOP ROW: Th 5h Tc / BOTTOM ROW: Jh Ts || 135K ; CHEN | TOP ROW: 6s Ah 2s / BOTTOM ROW: As Kh || 690K || POT: 630,000
+[0:21:56] PAZ-GUTIERREZ | Th 5h Tc / Jh Ts || 135K ; CHEN | 6s Ah 2s / As Kh || 690K || POT: 630,000
+[0:21:58] PAZ-GUTIERREZ | Jh Ts / Ts 5h Tc || 135K ; CHEN | Ks Ah / 6s 2s Ah || 690K || POT: 630,000
+[0:22:00] PAZ-GUTIERREZ | TOP ROW: Th 5h Tc / BOTTOM ROW: Jh Ts | | 135K ; CHEN | TOP ROW: 6s Ah 2s / BOTTOM ROW: As Kh | | 690K || POT: 630,000
+[0:22:02] PAZ-GUTIERREZ | TOP ROW: Th 5h Tc / BOTTOM ROW: Jh Ts |  | 135K ; CHEN | TOP ROW: 6s Ah 2s / BOTTOM ROW: As Kh |  | 690K || POT: 630,000
+[0:22:04] PAZ-GUTIERREZ | Th 5h Tc / Jh Ts | | 135K ; CHEN | 6s Ah 2s / As Kh | | 690K || POT: 630,000
+[0:22:06] PAZ-GUTIERREZ | Th 5h / Jh Ts | | 135K ; CHEN | 6s Ah 2s / As Kh | | 690K || POT: 630,000
+[0:22:08] PAZ-GUTIERREZ | TOP ROW: Th 5h Tc Qd / BOTTOM ROW: Jh Ts | | 135K ; CHEN | TOP ROW: 6s Ah 2s ?? / BOTTOM ROW: As Kh ?? | | 690K || POT: 630,000
+[0:22:10] PAZ-GUTIERREZ | TOP ROW: Th 5h Tc Qd / BOTTOM ROW: Jh Ts | | 135K ; CHEN | TOP ROW: 6s Ah 2s 6c / BOTTOM ROW: As Kh | | 690K || POT: 630,000
+[0:22:12] PAZ-GUTIERREZ | Th 5h Tc Qd / Jh Ts | | 135K ; CHEN | 6s Ah 2s 6c / As Kh | | 690K || POT: 630,000
+[0:22:14] PAZ-GUTIERREZ | Th 5h Tc Qd / Jh Ts | | 135K ; CHEN | Ks 6s Ah 2s / As Kh 6c | | 690K || POT: 630,000
+[0:22:16] PAZ-GUTIERREZ | Th 5h Tc Qd / Jh Ts | BET 100K | 35K ; CHEN | 6s Ah 2s 6c / As Kh | | 690K || POT: 730,000
+[0:22:20] PAZ-GUTIERREZ | Jh Tc Th Qd Ts 5h Ts?? ... ; PAZ-GUTIERREZ | Th 5h Tc Qd / Jh Ts | BET 100K | 35K ; CHEN | 6s Ah 2s 6c / As Kh | | 690K || POT: 730,000
+[0:22:22] PAZ-GUTIERREZ | TOP ROW: Th 5h Tc Qd / BOTTOM ROW: Jh Ts ?? | BET 100K | 35K ; CHEN | TOP ROW: 6s Ah 2s 6c / BOTTOM ROW: As Kh ?? | | 690K || POT: 730,000
+[0:22:24] PAZ-GUTIERREZ | TOP ROW: Th 5h Tc Qd / BOTTOM ROW: Jh Ts | BET 100K | 35K ; CHEN | TOP ROW: 6s Ah 2s 6c / BOTTOM ROW: As Kh | | 690K || POT: 730,000
+[0:22:28] PAZ-GUTIERREZ | Th 5h Tc Qd / Jh Ts | CALL ALL-IN 35,000 ; CHEN | 6s Ah 2s 6c / As Kh | RAISE TO 135K | 555K || POT: 900,000
+[0:22:30] PAZ-GUTIERREZ | TOP ROW: Th 5h Tc Qd / BOTTOM ROW: Jh Ts | ALL-IN ; CHEN | 6s Ah 2s 6c / As Kh | | 555K || POT: 900,000
+[0:22:32] PAZ-GUTIERREZ | Th 5h Tc Qd / Jh Ts | ALL-IN ; CHEN | 6s Ah 2s 6c / As Kh | | 555K || POT: 900,000
+[0:22:34] PAZ-GUTIERREZ | Jh Ts ?? ?? | ALL-IN ; CHEN | As Kh ?? ?? | | 555K || POT: 900,000
+[0:22:36] PAZ-GUTIERREZ | TOP ROW: Th 5h Tc Qd / BOTTOM ROW: Jh Ts | ALL-IN ; CHEN | TOP ROW: 6s Ah 2s 6c / BOTTOM ROW: As Kh | | 555K || POT: 900,000
+[0:22:38] PAZ-GUTIERREZ | Th 5h Tc Qd / Jh Ts ?? ?? | ALL-IN ; CHEN | 6s Ah 2s 6c / As Kh ?? ?? | | 555K || POT: 900,000
+[0:22:40] PAZ-GUTIERREZ | Th 5h Tc Qd / Jh Ts | ALL-IN ; CHEN | 6s Ah 2s 6c / As Kh | | 555K || POT: 900,000
+[0:22:42] PAZ-GUTIERREZ | Th 5h Tc Qd / Jh Ts ?? | ALL-IN ; CHEN | 6s Ah 2s 6c / As Kh ?? | | 555K || POT: 900,000
+[0:22:44] PAZ-GUTIERREZ | TOP ROW: Th 5h Tc Qd / BOTTOM ROW: Jh Ts | ALL-IN ; CHEN | 6s Ah 2s 6c / As Kh | | 555K || POT: 900,000
+[0:22:46] PAZ-GUTIERREZ | TOP ROW: Th 5h Tc Qd / BOTTOM ROW: Jh Ts | ALL-IN ; CHEN | TOP ROW: 6s Ah 2s 6c / BOTTOM ROW: As Kh | | 555K || POT: 900,000
+[0:22:48] PAZ-GUTIERREZ | TOP ROW: Th 5h Tc Qd / BOTTOM ROW: Jh Ts ?? ?? | ALL-IN ; CHEN | TOP ROW: 6s Ah 2s 6c / BOTTOM ROW: As Kh ?? ?? | | 555K || POT: 900,000
+[0:22:50] PAZ-GUTIERREZ | Jh Ts ... ; PAZ-GUTIERREZ | TOP ROW / BOTTOM ROW: Th 5h Tc Qd / Jh Ts | ALL-IN ; CHEN | 6s Ah 2s 6c / As Kh | | 555K || POT: 900,000
+[0:22:52] PAZ-GUTIERREZ | Th 5h Tc Qd / Jh Ts | ALL-IN ; CHEN | 6s Ah 2s 6c / As Kh | | 555K || POT: 900,000
+[0:22:58] PAZ-GUTIERREZ | TOP ROW: Th 5h Tc Qd / BOTTOM ROW: Jh Ts 2d | ALL-IN ; CHEN | TOP ROW: 6s Ah 2s 6c / BOTTOM ROW: As Kh 3d | | 555K || POT: 900,000
+[0:23:00] PAZ-GUTIERREZ | TOP ROW: Th 5h Tc Qd / BOTTOM ROW: Jh Ts 2d | ALL-IN ; CHEN | As Kh 3d | | 555K || POT: 900,000
+[0:23:02] PAZ-GUTIERREZ | Th 5h Tc Qd / Jh Ts 2d | ALL-IN ; CHEN | 6s Ah 2s 6c / As Kh 3d || 555K || POT: 900,000
+[0:23:04] PAZ-GUTIERREZ | TOP ROW: Th 5h Tc Qd / BOTTOM ROW: Jh Ts 2d | ALL-IN ; CHEN | TOP ROW: 6s Ah 2s 6c / BOTTOM ROW: As Kh 3d | | 555K || POT: 900,000
+[0:23:06] PAZ-GUTIERREZ | TOP ROW: Th 5h Tc Qd / BOTTOM ROW: Jh Ts 2d ✓ | +455K | 900K ; CHEN | TOP ROW: 6s Ah 2s 6c / BOTTOM ROW: As Kh 3d | | 555K || POT: 900,000
+[0:23:08] PAZ-GUTIERREZ | TOP ROW / BOTTOM ROW: Th 5h Tc Qd / Jh Ts 2d | | 900K ; CHEN | TOP ROW / BOTTOM ROW: 6s Ah 2s 6c / As Kh 3d | | 555K || POT: 900,000
+[0:23:10] PAZ-GUTIERREZ | Th 5h Tc Qd / Jh Ts 2d | ✓ | 900K ; CHEN | 6s Ah 2s 6c / As Kh 3d | | 555K || POT: 900,000
+[0:23:12] PAZ-GUTIERREZ | TOP ROW: Th 5h Tc Qd / BOTTOM ROW: Jh Ts 2d | | 900K ; CHEN | TOP ROW: 6s Ah 2s 6c / BOTTOM ROW: As Kh 3d | | 555K || POT: 900,000
+[0:23:16] -
+[0:23:18] TABLE: HEADER: LIMITS 50K/100K ; PAZ-GUTIERREZ 900,000 ; ZINNO 2,265,000 ; CHEN 555,000 ||  GG POKER
+[0:23:44] PAZ-GUTIERREZ | Th 7s / Ac ?? | COMPLETES 50,000 | 550K ; ZINNO | 6c ?? / As 6s | BRINGS IN 20,000 | 2.2M || POT: 100,000
+[0:23:48] TABLE: HEADER: LIMITS 50K/100K ; PAZ-GUTIERREZ 610,000 ; ZINNO 2,245,000 ; CHEN 865,000 ||  WSOP EVENT #19 - $10K 7-CARD STUD
+[0:23:50] PAZ-GUTIERREZ | Ah Td / 7s ?? | COMPLETES 50,000 | 550K ; ZINNO | 6c ?? / As 6s | BRINGS IN 20,000 | 2.2M || POT: 100,000
+[0:23:52] PAZ-GUTIERREZ | TOP ROW: Th ?? ?? | BOTTOM ROW: Ac 7s ?? ?? | COMPLETES 50,000 | 550K ; ZINNO | TOP ROW: 6c ?? ?? | BOTTOM ROW: As 6s ?? | BRINGS IN 20,000 | 2.2M || POT: 100,000
+[0:23:54] PAZ-GUTIERREZ | Th Ac / 7s ?? | COMPLETES 50,000 | 550K ; ZINNO | 6c Kc? no ; ZINNO | 6c As / 6s ?? | BRINGS IN 20,000 | 2.2M || POT: 100,000
+[0:23:56] PAZ-GUTIERREZ | Th 7s / Ac ?? | COMPLETES 50,000 | 550K ; ZINNO | 6c ?? / As 6s | BRINGS IN 20,000 | 2.2M || POT: 100,000
+[0:23:58] PAZ-GUTIERREZ | Th Ac 7s | COMPLETES 50,000 | 550K ; ZINNO | 6c As 6s | RAISE TO 100K | 2 || POT: 180,000
+[0:24:00] PAZ-GUTIERREZ | Th / Ac 7s | COMPLETES 50,000 | 550K ; ZINNO | 6c / As 6s | RAISE TO 100K | 2.1M || POT: 180,000
+[0:24:02] PAZ-GUTIERREZ | Ac 7s | CALL 50,000 | 500K ; ZINNO | 6c 6s... ; PAZ-GUTIERREZ | Ac 7s | CALL 50,000 | 500K ; ZINNO | As 6s | RAISE TO 100K | 2.1M || POT: 230,000
+[0:24:04] PAZ-GUTIERREZ | Th / Ac 7s | | 500K ; ZINNO | 6c / As 6s | | 2.1M || POT: 230,000
+[0:24:06] PAZ-GUTIERREZ | Th / Ac 7s || 500K ; ZINNO | 6c / As 6s || 2.1M || POT: 230,000
+[0:24:08] PAZ-GUTIERREZ | Th Jh / As 7s | | 500K ; ZINNO | 6c / As 6s | | 2.1M || POT: 230,000
+[0:24:10] PAZ-GUTIERREZ | TOP ROW: Th Jh / BOTTOM ROW: Ac 7s || 500K ; ZINNO | TOP ROW: 6c Kd / BOTTOM ROW: As 6s || 2.1M || POT: 230,000
+[0:24:12] PAZ-GUTIERREZ | Ac 7s | | 500K ; ZINNO | 6c Kd / As 6s | CHECK | 2.1M || POT: 230,000
+[0:24:14] PAZ-GUTIERREZ | Ah 7s / Th Jh || 500K ; ZINNO | As 6s / 6c Kd | CHECK | 2.1M || POT: 230,000
+[0:24:16] PAZ-GUTIERREZ | Ah 7s | BET 50,000 | 450K ; ZINNO | Kc 6d... ; ZINNO | 6c Kd / As 6s | CALL 50,000 | 2.1M ; PAZ-GUTIERREZ | TOP ROW: Th Jh / BOTTOM ROW: Ac 7s | BET 50,000 | 450K ; ZINNO | TOP ROW: 6c Kd / BOTTOM ROW: As 6s | CALL 50,000 | 2.1M || POT: 330,000
+[0:24:18] PAZ-GUTIERREZ | TOP ROW: Ts Jh / BOTTOM ROW: Ac 7s | | 450K ; ZINNO | TOP ROW: 6c Kd / BOTTOM ROW: As 6s | | 2.1M || POT: 330,000
+[0:24:20] PAZ-GUTIERREZ | Ah 7s / Th Jh 8d | | 450K ; ZINNO | As 6s / 6c Kd 4d | | 2.1M || POT: 330,000
+[0:24:22] PAZ-GUTIERREZ | TOP ROW: Th Jh 8d / BOTTOM ROW: Ac 7s | | 450K ; ZINNO | TOP ROW: 6c Kd 4d / BOTTOM ROW: As 6s | | 2.1M || POT: 330,000
+[0:24:28] PAZ-GUTIERREZ | TOP ROW: Th Jh 8d / BOTTOM ROW: Ac 7s | CHECK | 450K ; ZINNO | TOP ROW: 6c Kd 4d / BOTTOM ROW: As 6s | CHECK | 2.1M || POT: 330,000
+[0:24:30] PAZ-GUTIERREZ | TOP ROW: Tc Jh 8d 7c / BOTTOM ROW: Ac 7s | | 450K ; ZINNO | TOP ROW: 6c Kd 4d | BOTTOM ROW: As 6s | | 2.1M || POT: 330,000
+[0:24:32] PAZ-GUTIERREZ | Ac 7s || 450K ; ZINNO | As 6s || 2.1M || POT: 330,000
+[0:24:34] PAZ-GUTIERREZ | TOP ROW: Th Jh 8d 7c / BOTTOM ROW: Ac 7s | | 450K ; ZINNO | TOP ROW: 6c Kd 4d 4h / BOTTOM ROW: As 6s | | 2.1M || POT: 330,000
+[0:24:36] PAZ-GUTIERREZ | TOP ROW: Th Jh 8d 7c / BOTTOM ROW: Ac 7s ?? || 450K ; ZINNO | TOP ROW: 6c Kd 4d 4h / BOTTOM ROW: As 6s ?? || 2.1M | CHECK || POT: 330,000
+[0:24:38] PAZ-GUTIERREZ | TOP ROW: Th Jh 8d 7c / BOTTOM ROW: Ac 7s ?? | CHECK | 450K ; ZINNO | TOP ROW: 6c Kd 4d 4h / BOTTOM ROW: As 6s ?? | CHECK | 2.1M || POT: 330,000
+[0:24:40] PAZ-GUTIERREZ | TOP ROW: Th Jh 8d 7c / BOTTOM ROW: Ac 7s Jc | | 450K ; ZINNO | TOP ROW: 6c Kd 4d 4h / BOTTOM ROW: As 6s 6d | | 2.1M || POT: 330,000
+[0:24:42] PAZ-GUTIERREZ | TOP ROW: Th Jh 8d 7c / BOTTOM ROW: Ac 7s Jc || 450K ; ZINNO | TOP ROW: 6c Kd 4d 4h / BOTTOM ROW: As 6s 6d || 2.1M || POT: 330,000
+[0:24:48] PAZ-GUTIERREZ | TOP ROW: Th Jh 8d 7c / BOTTOM ROW: Ac 7s Jc || 450K ; ZINNO | TOP ROW: 6c Kd 4s 4h / BOTTOM ROW: As 6s 6d || 2.1M || POT: 330,000
+[0:24:50] PAZ-GUTIERREZ | TOP ROW: Th Jh 8d 7c / BOTTOM ROW: Ac 7s Jc | | 450K ; ZINNO | TOP ROW: 6c Kd 4s 4h / BOTTOM ROW: As 6s 6d | | 2.1M || POT: 330,000
+[0:24:52] PAZ-GUTIERREZ | TOP ROW: Th Jh 8d 7c / BOTTOM ROW: Ac 7s Jc | | 450K ; ZINNO | TOP ROW: 6c Kd 4d 4h / BOTTOM ROW: As 6s 6d | | 2.1M || POT: 330,000
+[0:24:54] PAZ-GUTIERREZ | Th Jh 8d 7c / Ac 7s Jc || 450K ; ZINNO | 6c Kd 4s 4h / As 6s 6d || 2.1M || POT: 330,000
+[0:24:56] PAZ-GUTIERREZ | Th Jh 8d 7c / Ac 7s Jc | | 450K ; ZINNO | 6c Kd 4d 4h / As 6s 6d | BET 100K | 2M || POT: 430,000
+[0:24:58] PAZ-GUTIERREZ | Ac 7s Jc || 450K ; ZINNO | As 6s 6d / 6c Kd 4d 4h | BET 100K | 2M || POT: 430,000
+[0:25:00] PAZ-GUTIERREZ | TOP ROW: Th Jh 8d 7c / BOTTOM ROW: Ac 7s Jc | CALL 100K | 350K ; ZINNO | TOP ROW: 6c Kd 4d 4h / BOTTOM ROW: As 6s 6d | | 270K || POT: 530,000
+[0:25:02] PAZ-GUTIERREZ | Th Jh 8d 7c / Ac 7s Jc | | 350K ; ZINNO | 6c Kd 4d 4h / As 6s 6d | ✓ | 2.5M || POT: 530,000
+[0:25:04] PAZ-GUTIERREZ | Th Jh 8d 7c / Ac 7s Jc | | 350K ; ZINNO | 6c Kd 4d 4h / As 6s 6d | ✓ | 2.5M +270K || POT: 530,000
+[0:25:06] PAZ-GUTIERREZ | TOP ROW: Th Jh 8d 7c / BOTTOM ROW: Ac 7s Jc | | 350K ; ZINNO | TOP ROW: 6c Kd 4d 4h / BOTTOM ROW: As 6s 6d | +270K | 2.5M || POT: 530,000
+[0:25:08] PAZ-GUTIERREZ | TOP ROW: Th Jh 8d 7c / BOTTOM ROW: Ac 7s Jc | | 350K ; ZINNO | TOP ROW: 6c Kd 4d 4h / BOTTOM ROW: As 6s 6d | ✓ | 2.5M || POT: 530,000
+[0:25:10] PAZ-GUTIERREZ | Th Jh 8d 7c / Ac 7s Jc | | 350K ; ZINNO | 6c Kd 4d 4h / As 6s 6d | ✓ | 2.5M || POT: 530,000
+[0:25:12] -
+[0:25:18] TABLE: HEADER: LIMITS 50K/100K ; PAZ-GUTIERREZ 350,000 ; ZINNO 2,515,000 ; CHEN 855,000 ||  GG POKER
+[0:25:58] PAZ-GUTIERREZ | Ac 9s ?? ?? ?? | | 280K ; CHEN | Js 7d ?? ?? ?? | | 175K ; PAZ-GUTIERREZ | Kc Ad 9s | | 280K ; CHEN | Js Jc 7d | | 175K || POT: 250,000
+[0:26:00] TABLE: HEADER: LIMITS 50K / 100K ; PAZ-GUTIERREZ 390,000 ; ZINNO 3,045,000 ; CHEN 285,000 ||  WSOP EVENT #19 - $10K 7-CARD STUD
+[0:26:00] PAZ-GUTIERREZ | Ac Kd 9s?? || 280K ; CHEN | Js Jc 7d?? || 175K || POT: 250,000
+[0:26:02] PAZ-GUTIERREZ | Ac 9s / Kc 2c | | 280K ; CHEN | Js 7d / Jc 7d | | 175K ; PAZ-GUTIERREZ | Ad 9s / Kc 2c | | 280K ; CHEN | Js 7c / Jc 7d | | 175K || POT: 250,000
+[0:26:04] PAZ-GUTIERREZ | Ac 9s | | 280K ; CHEN | Js 7d | | 175K || POT: 250,000
+[0:26:06] PAZ-GUTIERREZ | Ac 9s ?? ?? | | 280K ; CHEN | Jc 7d ?? ?? | | 175K || POT: 250,000
+[0:26:08] PAZ-GUTIERREZ | Ad 9s | BET 50,000 | 230K ; CHEN | Js 3c / Jc 7d | | 175K || POT: 300,000
+[0:26:10] PAZ-GUTIERREZ | Ac Kd... ; PAZ-GUTIERREZ | Ad 9s / Kc 2c | BET 50,000 | 230K ; CHEN | Js 3c / Jc 7d | | 175K || POT: 300,000
+[0:26:12] PAZ-GUTIERREZ | Kc 2c / Ad 9s | BET 50,000 | 230K ; CHEN | Js 3c / Jc 7d | | 175K || POT: 300,000
+[0:26:14] PAZ-GUTIERREZ | Ac 2c ?? ?? / Ad 9s ?? ?? | BET 50,000 | 230K ; CHEN | Js 3c ?? ?? / Jc 7d ?? ?? | | 175K || POT: 300,000
+[0:26:16] PAZ-GUTIERREZ | Ad 9s / Kc 2c | BET 50,000 | 230K ; CHEN | Js 3c / Jc 7d | | 175K || POT: 300,000
+[0:26:18] PAZ-GUTIERREZ | Ad 9s / Kc 2c | BET 50,000 | 230K ; CHEN | Js 3c / Jc 7d | CALL 50,000 | 125 || POT: 350,000
+[0:26:20] PAZ-GUTIERREZ | Ac 2c / Ad 9s | | 230K ; CHEN | Js 3c / Jc 7d | | 125K || POT: 350,000
+[0:26:22] PAZ-GUTIERREZ | Ad 9s | | 230K ; CHEN | Js 3c / Jc 7d | | 125K || POT: 350,000
+[0:26:24] PAZ-GUTIERREZ | Ac 9s / Kc 2c ?? ?? | | 230K ; CHEN | Js 3c / Jc 7d ?? ?? | | 125K || POT: 350,000
+[0:26:26] PAZ-GUTIERREZ | Ac 2c / Ad 9s | | 230K ; CHEN | Js 3c / Jc 7d | | 125K || POT: 350,000
+[0:26:28] PAZ-GUTIERREZ | TOP ROW: Kc 2c 6d ?? / BOTTOM ROW: Ad 9s ?? ?? | | 230K ; CHEN | TOP ROW: Js 3c ?? ?? / BOTTOM ROW: Jc 7d ?? ?? | | 125K || POT: 350,000
+[0:26:30] PAZ-GUTIERREZ | Ad 9s | 2 cards shown: top row Kc 2c 6d, bottom row Ad 9s | 230K ; CHEN | Js 7d | top row Js 3c 6c, bottom row Jc 7d | 125K || POT: 350,000
+[0:26:32] PAZ-GUTIERREZ | Kc 2c 6d / Ad 9s | BET 100K | 130K ; CHEN | Js 3c 6c / Jc 7d | | 125K || POT: 450,000
+[0:26:34] PAZ-GUTIERREZ | Ac 2c 6d / Ad 9s | BET 100K | 130K ; CHEN | Js Kc... ; PAZ-GUTIERREZ | Kc 2c 6d / Ad 9s | BET 100K | 130K ; CHEN | Js 3c 6c / Jc 7d | | 125K || POT: 450,000
+[0:26:36] PAZ-GUTIERREZ | Ad 9s / Kc 2c 6d | BET 100K | 130K ; CHEN | Js 3c 6c / Jc 7d | | 125K || POT: 450,000
+[0:26:38] PAZ-GUTIERREZ | TOP ROW: Kc 2c 6d ?? / BOTTOM ROW: Ad 9s ?? ?? | BET 100K | 130K ; CHEN | TOP ROW: Js 3c 6c ?? / BOTTOM ROW: Jc 7d ?? ?? | | 125K || POT: 450,000
+[0:26:42] PAZ-GUTIERREZ | Ac Kc 2c 6d 9s 6d... ; PAZ-GUTIERREZ | TOP ROW: Kc 2c 6d ?? / BOTTOM ROW: Ad 9s ?? | BET 100K | 130K ; CHEN | TOP ROW: Js 3c 6c ?? / BOTTOM ROW: Jc 7d ?? | | 125K || POT: 450,000
+[0:26:44] PAZ-GUTIERREZ | Ad 9s / Kc 2c 6d | BET 100K | 130K ; CHEN | Js 3c 6c / Jc 7d | | 125K || POT: 450,000
+[0:26:46] PAZ-GUTIERREZ | Kc 2c 6d / Ad 9s | BET 100K | 130K ; CHEN | Js 3c 6c / Jc 7d | | 125K || POT: 450,000
+[0:26:48] PAZ-GUTIERREZ | Ac 2c 6d / Ad 9s ?? | BET 100K | 130K ; CHEN | Js Jc 3c 6c / Jc 7d ?? | | 125K || POT: 450,000
+[0:26:50] PAZ-GUTIERREZ | Ac 2c Kc / Ad 9s ?? | BET 100K | 130K ; CHEN | Jc 3c 6c / Js 7d ?? | | 125K || POT: 450,000
+[0:26:52] PAZ-GUTIERREZ | Ad 9s | BET 100K | 130K ; CHEN | Js 3c 6c / Jc 7d | | 125K || POT: 450,000
+[0:26:54] PAZ-GUTIERREZ | TOP ROW: Kc 2c 6d ?? / BOTTOM ROW: Ad 9s ?? | BET 100K | 130K ; CHEN | TOP ROW: Js 3c 6c ?? / BOTTOM ROW: Jc 7d ?? | | 125K || POT: 450,000
+[0:26:56] PAZ-GUTIERREZ | Ac 9s / Kc 2c 6d ?? | BET 100K | 130K ; CHEN | Js 7d / Jc 3c 6c ?? | | 125K || POT: 450,000
+[0:26:58] PAZ-GUTIERREZ | Ad 9s / Kc 2c 6d | BET 100K | 130K ; CHEN | Js 7d / Jc 3c 6c | | 125K || POT: 450,000
+[0:27:00] PAZ-GUTIERREZ | Ad 9s / Kc 2c 6d | BET 100K | 130K ; CHEN | Js 3c 6c / Jc 7d | | 125K || POT: 450,000
+[0:27:02] PAZ-GUTIERREZ | Ad 9s | BET 100K | 130K ; CHEN | Js Jc 3c 6c 7d | | 125K || POT: 450,000
+[0:27:04] PAZ-GUTIERREZ | Ac 2c 6d / Ad 9s | BET 100K | 130K ; CHEN | Js 3c 6c / Jc 7d | | 125K || POT: 450,000
+[0:27:06] PAZ-GUTIERREZ | Ac 9s / Kc 2c 6d | BET 100K | 130K ; CHEN | Js 3c 6c / Jc 7d | | 125K || POT: 450,000
+[0:27:08] PAZ-GUTIERREZ | Ad 9s / Kc 2c 6d | BET 100K | 130K ; CHEN | Js 7d / Jc 3c 6c | | 125K || POT: 450,000
+[0:27:10] PAZ-GUTIERREZ | Ac 9s / Kc 2c 6d | BET 100K | 130K ; CHEN | Js 7d / Jc 3c 6c | | 125K || POT: 450,000
+[0:27:12] PAZ-GUTIERREZ | Ac 9s / Kc 2c 6d | BET 100K | 130K ; CHEN | Js 3c 6c / Jc 7d | | 125K || POT: 450,000
+[0:27:14] PAZ-GUTIERREZ | Ac/Ad... ; PAZ-GUTIERREZ | TOP ROW: Kc 2c 6d / BOTTOM ROW: Ad 9s | BET 100K | 130K ; CHEN | TOP ROW: Js 3c 6c / BOTTOM ROW: Jc 7d | | 125K || POT: 450,000
+[0:27:16] PAZ-GUTIERREZ | Ac 9s / Kc 2c 6d ?? | BET 100K | 130K ; CHEN | Js 3c 6c / Jc 7d ?? | | 125K || POT: 450,000
+[0:27:18] PAZ-GUTIERREZ | Ac 2c 6d / Ad 9s | BET 100K | 130K ; CHEN | Js 3c 6c / Jc 7d | | 125K || POT: 450,000
+[0:27:20] PAZ-GUTIERREZ | Ad 9s | B | 130K ; CHEN | Js 7d | RAISE ALL-IN 125K || POT: 5
+[0:27:22] PAZ-GUTIERREZ | Ad 9s / Kc 2c 6d | CALL 25,000 | 105K ; CHEN | Js 7d / Jc 3c 6c | RAISE ALL-IN 125K || POT: 600,000
+[0:27:24] PAZ-GUTIERREZ | Ad 9s / Kc 2c 6d | - | 105K ; CHEN | Js 7d / Jc 3c 6c | ALL-IN | - || POT: 600,000
+[0:27:26] PAZ-GUTIERREZ | Kc 2c 6d / Ad 9s | | 105K ; CHEN | Js 3c 6c / Jc 7d | ALL-IN || POT: 600,000
+[0:27:28] PAZ-GUTIERREZ | Ac 2c 6d / Ad 9s | | 105K ; CHEN | Js 3c 6c / Jc 7d | ALL-IN | - || POT: 600,000
+[0:27:30] PAZ-GUTIERREZ | Kc 2c 6d / Ad 9s | | 105K ; CHEN | Js 3c 6c / Jc 7d | ALL-IN | - || POT: 600,000
+[0:27:36] PAZ-GUTIERREZ | Ac 2c 6d ?? / Ad 9s ?? | | 105K ; CHEN | Js 3c 6c ?? / Jc 7d ?? | ALL-IN || POT: 600,000
+[0:27:38] PAZ-GUTIERREZ | Ac 9s / Kc 2c 6d | | 105K ; CHEN | Js 3c 6c / Jc 7d | ALL-IN | - || POT: 600,000
+[0:27:40] PAZ-GUTIERREZ | Ac 9s / Kc 2c 6d | - | 105K ; CHEN | Js 3c 6c / Jc 7d | ALL-IN | - || POT: 600,000
+[0:27:42] PAZ-GUTIERREZ | Ac 9s / Kc 2c 6d | | 105K ; CHEN | Js 7d / Jc 3c 6c | ALL-IN || POT: 600,000
+[0:27:44] PAZ-GUTIERREZ | Ac 9s / Kc 2c 6d | | 105K ; CHEN | Js 3c 6c / Jc 7d | ALL-IN | - || POT: 600,000
+[0:27:46] PAZ-GUTIERREZ | Ad 9s | | 105K ; CHEN | Js 3c 6c / Jc 7d | ALL-IN || POT: 600,000
+[0:27:48] PAZ-GUTIERREZ | Ad 9s | | 105K ; CHEN | Js 3c 6s / Jc 7d | ALL-IN || POT: 600,000
+[0:27:52] PAZ-GUTIERREZ | Ad 9s / Kc 2c 6d | | 105K ; CHEN | Js 3c 6c / Jc 7d | ALL-IN | - || POT: 600,000
+[0:27:54] PAZ-GUTIERREZ | Ad 9s | | 105K ; CHEN | Js 3c 6c / Jc 7d | ALL-IN | - || POT: 600,000
+[0:27:56] PAZ-GUTIERREZ | Kc 2c 6d 3d / Ad 9s ?? ?? | ?? | 105K ; CHEN | Js 3c 6c Jh / Jc 7d ?? ?? | ALL-IN || POT: 600,000
+[0:27:58] PAZ-GUTIERREZ | Ad 9s ?? ?? | | 105K ; CHEN | Js 3c 6c Jh / Jc 7d ?? | ALL-IN ; PAZ-GUTIERREZ | TOP ROW: Kc 2c 6d 3d / BOTTOM ROW: Ad 9s ?? || 105K ; CHEN | TOP ROW: Js 3c 6c Jh / BOTTOM ROW: Jc 7d ?? | ALL-IN || POT: 600,000
+[0:28:00] PAZ-GUTIERREZ | Ad 9s / Kc 2c 6d 3d | | 105K ; CHEN | Js 7d / Jh 3c 6c Js... ; PAZ-GUTIERREZ | Ad 9s | | 105K ; CHEN | Jc 7d | ALL-IN || POT: 600,000
+[0:28:02] PAZ-GUTIERREZ | Kc 2c 6d 3d / Ad 9s ?? ?? | | 105K ; CHEN | Js 3c 6c Jh / Jc 7d ?? ?? | ALL-IN || POT: 600,000
+[0:28:04] PAZ-GUTIERREZ | Ad 9s | | 105K ; CHEN | Js 7d | ALL-IN || POT: 600,000
+[0:28:06] PAZ-GUTIERREZ | Kc 2c 6d 3d / Ad 9s ?? | | 105K ; CHEN | Js 3c 6c Jh / Jc 7d 2h | ALL-IN || POT: 600,000
+[0:28:12] PAZ-GUTIERREZ | Kc 2c 6d 3d / Ad 9s ?? ?? || 105K ; CHEN | Js 3c 6c Jh / Jc 7d 2h | ALL-IN | - || POT: 600,000
+[0:28:14] PAZ-GUTIERREZ | Kc 2c 6d 3d / Ad 9s ?? ?? | | 105K ; CHEN | Js 3c 6c Jh / Jc 7d 2h | ALL-IN || POT: 600,000
+[0:28:16] PAZ-GUTIERREZ | Ac Ad 9s Qh? || 105K ; CHEN | Js 3c 6c Jh / Jc 7d 2h || ALL-IN || POT: 600,000
+[0:28:18] PAZ-GUTIERREZ | KC 2C 6D 3D / AD 9S QH ?? | | 105K ; CHEN | JS 3C 6C JH / JC 7D 2H ✓ | | 600K +315K || POT: 600,000
+[0:28:20] PAZ-GUTIERREZ | Ad 9s Qh | | 105K ; CHEN | Js 3c 6c Jh / Jc 7d 2h | ✓ | 600K +315K || POT: 600,000
+[0:28:22] PAZ-GUTIERREZ | Ad 9s Qh / ?? | | 105K ; CHEN | Js 3c 6c Jh / Jc 7d 2h | ✓ | 600K +315K || POT: 600,000
+[0:28:24] PAZ-GUTIERREZ | Ad 9s Qh | | 105K ; CHEN | Js 3c 6c Jh / Jc 7d 2h | ✓ | 600K || POT: 600,000
+[0:28:26] PAZ-GUTIERREZ | Ad 9s Qh / Kc 2c 6d 3d | | 105K ; CHEN | Js 3c 6c Jh / Jc 7d 2h | ✓ | 600K +315K || POT: 600,000
+[0:28:28] PAZ-GUTIERREZ | Ac 9s Qh ?? | | 105K ; CHEN | Js 3c 6c Jh | | 600K ; PAZ-GUTIERREZ | TOP ROW: Kc 2c 6d 3d / BOTTOM ROW: Ad 9s Qh ?? | | 105K ; CHEN | TOP ROW: Js 3c 6c Jh / BOTTOM ROW: Jc 7d 2h ?? | | 600K || POT: 600,000
+[0:28:30] TABLE: HEADER: LIMITS 50K / 100K ; PAZ-GUTIERREZ 1 ; ZINNO 3 ; CHEN 6 ||  GGPOKER
+[0:28:30] -
+[0:28:50] ZINNO | Js 5s / 7c ?? ?? | BRINGS IN 20,000 | 2.9M ; ZINNO | 5s / Jh 7c ?? ?? | BRINGS IN 20,000 | 2.9M || POT: 50,000
+[0:28:52] ZINNO | TOP ROW: 5s ?? ?? ?? / BOTTOM ROW: Jh 7c ?? | BRINGS IN 20,000 | 2.9M || POT: 50,000
+[0:28:54] TABLE: HEADER: LIMITS 50K/100K ; PAZ-GUTIERREZ 240,000 ; ZINNO 2,910,000 ; CHEN 570,000 ||  WSOP EVENT #19 - $10K 7-CARD STUD
+[0:28:54] CHEN | Kh 7h / 4h ?? | COMPLETES 50,000 ; ZINNO | 5s Jh / 7c ?? | BRINGS IN 20,000 | 2.9M || POT: 100,000
+[0:28:56] CHEN | Kh 7h / 4h ?? ?? ?? ?? | COMPLETES 50,000 | 510K ; ZINNO | Js 5s / Jh 7c ?? ?? ?? ?? | BRINGS IN 20,000 | 2.9M || POT: 100,000
+[0:28:58] CHEN | Kh 7h / 4h ?? ?? ?? | COMPLETES 50,000 | 510K ; ZINNO | Js 5s ?? ?? ?? | BRINGS IN 20,000 | 2.9M || POT: 100,000
+[0:29:00] CHEN | TOP ROW: Kh 7h 4h ... | COMPLETES 50,000 | 510K ; CHEN | TOP ROW: Kh ?? ?? / BOTTOM ROW: 7h 4h ?? ?? | COMPLETES 50,000 | 510K ; ZINNO | TOP ROW: 5s ?? ?? ?? / BOTTOM ROW: Jh 7c ?? | BRINGS IN 20,000 | 2.9M || POT: 100,000
+[0:29:02] CHEN | Kh 7h 4h ?? ?? | COMPLETES 50,000 | 510K ; CHEN | Kh 7h 4h ?? ?? | COMPLETES 50,000 | 510K ; ZINNO | 5s Jh 7c ?? ?? | BRINGS IN 20,000 | 2.9M || POT: 100,000
+[0:29:04] Chen | Kh 7h / 4h ?? ?? ?? | COMPLETES 50,000 | 510K ; Zinno | 5s ?? ?? ?? / Jh 7c ?? ?? | BRINGS IN 20,000 | 2.9M || POT: 100
+[0:29:06] PAZ-GUTIERREZ | Ts / Js 9s | RAISE TO 100K ; CHEN | Kh / 7h 4h | COMPLETES 50,000 | 510K ; ZINNO | 5s / Jh 7c | BRINGS IN 20,000 | 2.9M || POT: 200,000
+[0:29:08] PAZ-GUTIERREZ | Ts / Js 9s | RAISE TO 100K | 130K ; CHEN | Kh / 7h 4h | COMPLETES 50,000 | 510K ; ZINNO | 5s / Jh 7c | BRINGS IN 20,000 | 2.9M || POT: 200,000
+[0:29:10] PAZ-GUTIERREZ | Js 9s Ts | RAISE TO 100K | 130K ; CHEN | Kh 7h 4h | COMPLETES 50,000 | 510K ; ZINNO | Jh 7c 5s | FOLD | 2.9M || POT: 200,000
+[0:29:12] PAZ-GUTIERREZ | Js 9s / Ts | RAISE TO 100K | 130K ; CHEN | 7h 4h / Kh | COMPLETES 50,000 | 510K || POT: 200,000
+[0:29:14] PAZ-GUTIERREZ | TOP ROW: Ts ?? ??  / BOTTOM ROW: Js 9s ?? | RAISE TO 100K | 130K ; CHEN | TOP ROW: Kh ?? ??  / BOTTOM ROW: 7h 4h ?? | COMPLETES 50,000 | 510K || POT: 200,000
+[0:29:16] PAZ-GUTIERREZ | Js 9s | RAISE TO 100K | 130K ; CHEN | 7h 4h | COMPLETES 50,000 | 510K || POT: 200,000
+[0:29:18] PAZ-GUTIERREZ | Js 9s Ts | RAISE TO 100K | 130K ; CHEN | 7h 4h Kh | CALL 50,000 | 460K || POT: 250,000
+[0:29:20] PAZ-GUTIERREZ | Ts Js 9s || 130K ; CHEN | Kh 7h 4h || 460K || POT: 250,000
+[0:29:22] PAZ-GUTIERREZ | Js 9s | | 130K ; CHEN | Kh 7h | | 460K ; PAZ-GUTIERREZ | Ts / Js 9s | | 130K ; CHEN | Kh / 7h 4h | | 460K || POT: 250,000
+[0:29:24] PAZ-GUTIERREZ | TOP ROW: Ts ?? ?? ?? / BOTTOM ROW: Js 9s ?? | | 130K ; CHEN | TOP ROW: Kh ?? ?? ?? / BOTTOM ROW: 7h 4h ?? | | 460K || POT: 250,000
+[0:29:26] PAZ-GUTIERREZ | Js 9s | | 130K ; CHEN | Kh 7h 4h | | 460K || POT: 250,000
+[0:29:28] PAZ-GUTIERREZ | TOP ROW: Ts / BOTTOM ROW: Js 9s | | 130K ; CHEN | TOP ROW: Kh / BOTTOM ROW: 7h 4h | | 460K || POT: 250,000
+[0:29:30] PAZ-GUTIERREZ | Js 9s | Ts | 130K ; CHEN | 7h 4h | Kh | 460K || POT: 250,000
+[0:29:32] PAZ-GUTIERREZ | TOP ROW: Ts Qs / BOTTOM ROW: Js 9s | | 130K ; CHEN | TOP ROW: Kh / BOTTOM ROW: 7h 4h | | 460K || POT: 250,000
+[0:29:34] PAZ-GUTIERREZ | Th Qs / Js 9s | | 130K ; CHEN | Kh 3h / 7h 4h | | 460K || POT: 250,000
+[0:29:36] PAZ-GUTIERREZ | TOP ROW: Ts Qs / BOTTOM ROW: Js 9s | | 130K ; CHEN | TOP ROW: Kh 3h / BOTTOM ROW: 7h 4h | | 460K || POT: 250,000
+[0:29:38] PAZ-GUTIERREZ | Ts Qs / Js 9s | | 130K ; CHEN | Kh 3h / 7h 4h | CHECK | 460K || POT: 250,000
+[0:29:40] PAZ-GUTIERREZ | Ts Qs / Js 9s | BET 50,000 | 80K ; CHEN | Kh 3h / 7h 4h | CHECK | 460K || POT: 300,000
+[0:29:42] PAZ-GUTIERREZ | Js 9s / Ts Qs | BET 50,000 | 80K ; CHEN | 7h 4h / Kh 3h | CHECK | 460K || POT: 300,000
+[0:29:44] PAZ-GUTIERREZ | TOP ROW: Ts Qs / BOTTOM ROW: Js 9s | BET 50,000 | 80K ; CHEN | TOP ROW: Kh 3h / BOTTOM ROW: 7h 4h | CHECK | 460K || POT: 300,000
+[0:29:48] PAZ-GUTIERREZ | Ts Qs / Js 9s | BET 50,000 | 80K ; CHEN | Kh 3h / 7h 4h | CHECK | 460K || POT: 300,000
+[0:29:50] PAZ-GUTIERREZ | TOP ROW: Ts Qs ?? ?? / BOTTOM ROW: Js 9s ?? | BET 50,000 | 80K ; CHEN | TOP ROW: Kh 3h ?? ?? / BOTTOM ROW: 7h 4h ?? | CHECK | 460K || POT: 300,000
+[0:29:52] PAZ-GUTIERREZ | TOP ROW: Ts Qs ?? ?? / BOTTOM ROW: Js 9s ?? | RAISE ALL-IN 130K ; CHEN | TOP ROW: Kh 3h ?? ?? / BOTTOM ROW: 7h 4h ?? | RAISE TO 100K | 360K || POT: 480,000
+[0:29:54] PAZ-GUTIERREZ | Ts Qs / Js 9s | RAISE ALL-IN 130K ; CHEN | Kh 3h / 7h 4h | CALL 30,000 | 330K || POT: 510,000
+[0:29:56] PAZ-GUTIERREZ | Ts Qs / Js 9s | ALL-IN ; CHEN | Kh 3h / 7h 4h | | 330K || POT: 510,000
+[0:30:08] PAZ-GUTIERREZ | TOP ROW: Ts Qs / BOTTOM ROW: Js 9s | ALL-IN ; CHEN | TOP ROW: Kh 3h / BOTTOM ROW: 7h 4h | | 330K || POT: 510,000
+[0:30:12] PAZ-GUTIERREZ | TOP ROW: Ts Qs 2d ?? / BOTTOM ROW: Js 9s ?? ?? | ALL-IN ; CHEN | TOP ROW: Kh 3h 4s ?? / BOTTOM ROW: 7h 4h ?? ?? | | 330K || POT: 510,000
+[0:30:14] PAZ-GUTIERREZ | Ts Qs 2d / Js 9s ?? | ALL-IN ; CHEN | Kh 3h 4s / 7h 4h ?? | | 330K || POT: 510,000
+[0:30:22] PAZ-GUTIERREZ | Jc 9s / Ts Qs 2d | ALL-IN ; CHEN | 7h 4h / Kh 3h 4s | | 330K || POT: 510,000
+[0:30:24] PAZ-GUTIERREZ | TOP ROW: Ts Qs 2d / BOTTOM ROW: Js 9s | ALL-IN ; CHEN | TOP ROW: Kh 3h 4s / BOTTOM ROW: 7h 4h | | 330K || POT: 510,000
+[0:30:26] PAZ-GUTIERREZ | TOP ROW: Ts Qs 2d ?? / BOTTOM ROW: Js 9s ?? ?? | ALL-IN ; CHEN | TOP ROW: Kh 3h 4s ?? / BOTTOM ROW: 7h 4h ?? ?? | | 330K || POT: 510,000
+[0:30:28] PAZ-GUTIERREZ | Jc 9s / Ts Qs 2d | ALL-IN ; CHEN | 7h 4h / Kh 3h 4s | | 330K || POT: 510,000
+[0:30:30] PAZ-GUTIERREZ | TOP ROW: Ts Qs 2d 4c / BOTTOM ROW: Js 9s ?? | ALL-IN ; CHEN | TOP ROW: Kh 3h 4s Qh / BOTTOM ROW: 7h 4h ?? | | 330K || POT: 510,000
+[0:30:36] PAZ-GUTIERREZ | TOP ROW: Ts Qs 2d 4c / BOTTOM ROW: Js 9s ?? ?? | ALL-IN ; CHEN | TOP ROW: Kh 3h 4s Qh / BOTTOM ROW: 7h 4h ?? ?? | | 330K || POT: 510,000
+[0:30:38] PAZ-GUTIERREZ | TOP ROW: Th Qs 2d 4c / BOTTOM ROW: Js 9s ?? | ALL-IN ; CHEN | TOP ROW: Kh 3h 4s Qh / BOTTOM ROW: 7h 4h ?? | | 330K || POT: 510,000
+[0:30:40] PAZ-GUTIERREZ | Ts Qs 2d 4c / Js 9s ?? ?? | ALL-IN ; CHEN | Kh 3h 4s Qh / 7h 4h ?? ?? | | 330K || POT: 510,000
+[0:30:42] PAZ-GUTIERREZ | TOP ROW: Ts Qs 2d 4c / BOTTOM ROW: Js 9s ?? | ALL-IN ; CHEN | TOP ROW: Kh 3h 4s Qh / BOTTOM ROW: 7h 4h ?? | | 330K || POT: 510,000
+[0:30:44] PAZ-GUTIERREZ | Js 9s | ALL-IN ; CHEN | 7h 4h | ALL-IN | 330K || POT: 510,000
+[0:30:46] PAZ-GUTIERREZ | Ts Qs 2d 4c / Js 9s ?? | ALL-IN ; CHEN | Kh 3h 4s Qh / 7h 4h ?? | | 330K || POT: 510,000
+[0:30:48] PAZ-GUTIERREZ | TOP ROW: Th Qs 2d 4c / BOTTOM ROW: Js 9s ?? | ALL-IN ; CHEN | TOP ROW: Kh 3h 4s Qh / BOTTOM ROW: 7h 4h ?? | | 330K || POT: 510,000
+[0:30:50] PAZ-GUTIERREZ | TOP ROW: Ts Qs 2d 4c / BOTTOM ROW: Js 9s ?? | ALL-IN ; CHEN | TOP ROW: Kh 3h 4s Qh / BOTTOM ROW: 7h 4h ?? | | 330K || POT: 510,000
+[0:30:52] PAZ-GUTIERREZ | Jd 9s 9h / Th Qs 2d 4c | ALL-IN ; CHEN | Kh 3h 4s Qh / 7h 4h ?? | | 330K || POT: 510,000
+[0:30:54] PAZ-GUTIERREZ | TOP ROW: Ts Qs 2d 4c / BOTTOM ROW: Js 9s 9h | ALL-IN ; CHEN | TOP ROW: Kh 3h 4s Qh / BOTTOM ROW: 7h 4h 5c | | 330K || POT: 510,000
+[0:30:56] PAZ-GUTIERREZ | Ts Qs 2d 4c / Js 9s 9h | ALL-IN ; CHEN | Kh 3h 4s Qh / 7h 4h 5c | | 330K || POT: 510,000
+[0:30:58] PAZ-GUTIERREZ | Th Qs 2d 4c / Jс 9s 9h ?? | ALL-IN ; CHEN | Kh 3h 4s Qh / 7h 4h 5c ?? | ✓ | 840K || POT: 510,000
+[0:31:00] PAZ-GUTIERREZ | Ts Qs 2d 4c / Js 9s 9h ?? | ALL-IN ; CHEN | Kh 3h 4s Qh / 7h 4h 5c ?? | ✓ | 840K || POT: 510,000
+[0:31:02] PAZ-GUTIERREZ | Ts Qs 2d 4c / Js 9s 9h / ?? | ALL-IN ; CHEN | Kh 3h 4s Qh / 7h 4h 5c | | 840K || POT: 510,000
+[0:31:04] PAZ-GUTIERREZ | Ts Qs 2d 4c / Js 9s 9h ?? | ALL-IN ; CHEN | Kh 3h 4s Qh / 7h 4h 5c ✓ | | 840K || POT: 510,000
+[0:31:06] PAZ-GUTIERREZ | Ts Qs 2d 4c / Js 9s 9h ?? | ALL-IN ; CHEN | Kh 3h 4s Qh / 7h 4h 5c ✓ | +270K | 840K || POT: 510,000
+[0:31:08] -
+[0:31:56] CHEN | 9s 4s Th / Ks 6c | | 1.5M ; ZINNO | 4d 5s Jc / 7h 6h | BET 100K | 1.8M || POT: 420,000
+[0:31:58] CHEN | 9s 4s Th ?? / Ks 6c ?? | | 1.5M ; ZINNO | 4d 5s Jc ?? / 7h 6h ?? | BET 100K | 1.8M || POT: 420,000
+[0:32:00] TABLE: HEADER: LIMITS 50K/100K ; ZINNO 2,060,000 ; CHEN 1,660,000 ||  WSOP EVENT #19 - $10K 7-CARD STUD
+[0:32:00] CHEN | 9s 4s Th / Ks 6c ?? | | 1.5M ; ZINNO | 4d 5s Jc / 7h 6h ?? | BET 100K | 1.8M || POT: 420,000
+[0:32:02] CHEN | 9s 4s Th / Ks 6c || 1.5M ; ZINNO | 4d 5s Jc / 7h 6h | BET 100K | 1.8M || POT: 420,000
+[0:32:04] CHEN | 9s 4s Th / Ks 6c | | 1.5M ; ZINNO | 4d 5s Jc / 7h 6h | BET 100K | 1.8M || POT: 420,000
+[0:32:08] CHEN | 9s 4s Th ?? / Ks 6c ?? | | 1.5M ; ZINNO | 4d 5s Jc ?? / 7h 6h ?? | BET 100K | 1.8M || POT: 420,000
+[0:32:10] CHEN | 9s 4s Th / Ks 6c ?? | | 1.5M ; ZINNO | 4d 5s Jc / 7h 6h ?? | BET 100K | 1.8M || POT: 420,000
+[0:32:14] CHEN | 9s 4s Th / Ks 6c ?? | RAISE TO 200K | 1.3M ; ZINNO | 4d 5s Jc / 7h 6h ?? | BET 100K | 1.8M || POT: 620,000
+[0:32:16] CHEN | 9s 4s Th / Ks 6c | RAISE TO 200K | 1.3M ; ZINNO | 4d 5s Jc / 7h 6h | BET 100K | 1.8M || POT: 620,000
+[0:32:24] CHEN | 9s 4s Th / Ks 6c | RAISE TO 200K | 1.3M ; ZINNO | 4d 5s Jc / 7h 6h | | 1.8M || 
+[0:32:26] CHEN | 9s 4s Th / Ks 6c || 1.3M ; ZINNO | 4d 5s Jc / 7h 6h || 1.7M || POT: 720,000
+[0:32:36] CHEN | 9s 4s Th / Ks 6c ?? | | 1.3M ; ZINNO | 4d 5s Jc As / 7h 6h ?? | | 1.7M || POT: 720,000
+[0:32:38] CHEN | 9s 4s / Ks 6c || 1.3M ; ZINNO | 4d 5s / 7h 6h || 1.7M || POT: 720,000
+[0:32:40] CHEN | Ks 6c ?? | 1.3M ; ZINNO | 4d 5s Jc As / 7h 6h ?? | 1.7M ; CHEN | 9s 4s Th Ah / Ks 6c ?? | 1.3M ; ZINNO | 4d 5s Jc As / 7h 6h ?? | 1.7M || POT: 720,000
+[0:32:42] CHEN | 9s 4s Th Ah / Ks 6c ?? ?? | | 1.3M ; ZINNO | 4d 5s Jc As / 7h 6h ?? ?? | | 1.7M || POT: 720,000
+[0:32:44] CHEN | 9s 4s Th Ah / Ks 6c ?? ?? | | 1.3M ; ZINNO | 4d 5s Jc As / 7h 6h ?? ?? | CHECK | 1.7M || POT: 720,000
+[0:32:46] -
+[0:32:56] CHEN | 9s 4s Th Ah / Ks 6c ?? ?? | | 1.3M ; ZINNO | 4d 5s Jc As / 7h 6h ?? ?? | CHECK | 1.7M || POT: 720,000
+[0:33:02] CHEN | 9s 4s Th Ah / Ks 6c ?? ?? | CHECK | 1.3M ; ZINNO | 4d 5s Jc As / 7h 6h ?? ?? | CHECK | 1.7M || POT: 720,000
+[0:33:04] CHEN | 9s 4s Th Ah / Ks 6c ?? ?? | | 1.3M ; ZINNO | 4d 5s Jc As / 7h 6h 9d ?? | | 1.7M || POT: 720,000
+[0:33:06] CHEN | TOP ROW: 9s 4s Th Ah / BOTTOM ROW: Ks 6c Tc || 1.3M ; ZINNO | TOP ROW: 4d 5s Jc As / BOTTOM ROW: 7h 6h 9d || 1.7M || POT: 720,000
+[0:33:08] CHEN | TOP ROW: 9s 4s Th Ah / BOTTOM ROW: Ks 6c Tc | | 1.3M ; ZINNO | TOP ROW: 4d 5s Jc As / BOTTOM ROW: 7h 6h 9d | | 1.7M || POT: 720,000
+[0:33:10] CHEN | 9s 4s Th Ah / Ks 6c Tc ?? | | 1.3M ; ZINNO | 4d 5s Jc As / 7h 6h 9d ?? | | 1.7M || POT: 720,000
+[0:33:12] CHEN | 9s 4s Th Ah / Ks 6c Tc ?? || 1.3M ; ZINNO | 4d 5s Jc As / 7h 6h 9d ?? || 1.7M || POT: 720,000
+[0:33:14] CHEN | TOP ROW: 9s 4s Th Ah / BOTTOM ROW: Ks 6c Tc | | 1.3M ; ZINNO | TOP ROW: 4d 5s Jc As / BOTTOM ROW: 7h 6h 9d | | 1.7M || POT: 720,000
+[0:33:16] CHEN | TOP ROW: 9s 4s Th As / BOTTOM ROW: Ks 6c Tc | | 1.3M ; ZINNO | TOP ROW: 4d 5s Jc As / BOTTOM ROW: 7h 6h 9d | | 1.7M || POT: 720,000
+[0:33:18] CHEN | 9s 4s Th Ah / Ks 6c Tc || 1.3M ; ZINNO | 4d 5s Jc As / 7h 6h 9d || 1.7M || POT: 720,000
+[0:33:20] CHEN | 9s 4s / Kс... ; CHEN | 9s 4s Th Ah / Ks 6c Tc | | 1.3M ; ZINNO | 4d 5s Jc As / 7h 6h 9d | | 1.7M || POT: 720,000
+[0:33:22] CHEN | 9s 4s / Kh 6c Tc || 1.3M ; ZINNO | 4d 5s / 7h 6h 9d || 1.7M ; CHEN | TOP ROW: 9s 4s Th Ah / BOTTOM ROW: Ks 6c Tc || 1.3M ; ZINNO | TOP ROW: 4d 5s Jc As / BOTTOM ROW: 7h 6h 9d || 1.7M || POT: 720,000
+[0:33:24] CHEN | 9s 4s Th Ah / Ks 6c Tc || 1.3M ; ZINNO | 4d 5s Jc As / 7h 6h 9d || 1.7M || POT: 720,000
+[0:33:26] CHEN | TOP ROW: 9s 4s Th Ah / BOTTOM ROW: Ks 6c Tc | | 1.3M ; ZINNO | TOP ROW: 4d 5s Jc As / BOTTOM ROW: 7h 6h 9d | | 1.7M || POT: 720,000
+[0:33:28] CHEN | 9s 4s Th As / Ks 6c Tc || 1.3M ; ZINNO | 4d 5s Jc As / 7h 6h 9d || CHECK | 1.7M || POT: 720,000
+[0:33:30] CHEN | TOP ROW: 9s 4s Th Ah / BOTTOM ROW: Ks 6c Tc | | 1.3M ; ZINNO | TOP ROW: 4d 5s Jc As / BOTTOM ROW: 7h 6h 9d | CHECK | 1.7M || POT: 720,000
+[0:33:32] CHEN | 9s 4s Th Ah / Ks 6c Tc || 1.3M ; ZINNO | 4d 5s Jc As / 7h 6h 9d | CHECK | 1.7M || POT: 720,000
+[0:33:42] CHEN | 9s 4s Th Ah / Ks 6c Tc ✓ | ✓ | +360K ; ZINNO | 4d 5s Jc As / 7h 6h 9d | CHECK | 1.7M || POT: 720,000
+[0:33:44] CHEN | TOP ROW: 9s 4s Th Ah / BOTTOM ROW: Ks 6c Tc | ✓ | 2M ; ZINNO | TOP ROW: 4d 5s Jc As / BOTTOM ROW: 7h 6h 9d | | 1.7M || POT: 720,000
+[0:33:46] CHEN | TOP ROW: 9s 4s Th Ah / BOTTOM ROW: Ks 6c Tc | | 2M ; ZINNO | TOP ROW: 4d 5s Jc As / BOTTOM ROW: 7h 6h 9d | | 1.7M || POT: 720,000
+[0:33:48] CHEN | TOP ROW: 9s 4s Tc Ah / BOTTOM ROW: Ks 6c Tc | | 2M +360K ; ZINNO | TOP ROW: 4d 5s Jc As / BOTTOM ROW: 7h 6h 9d | | 1.7M || POT: 720,000
+[0:33:50] CHEN | TOP ROW: 9s 4s Th Ah / BOTTOM ROW: Ks 6c Tc ✓ | ✓ | 2M +360K ; ZINNO | TOP ROW: 4d 5s Jc As / BOTTOM ROW: 7h 6h 9d | | 1.7M || POT: 720,000
+[0:33:52] CHEN | TOP ROW: 9s 4s Td Ah / BOTTOM ROW: Ks 6c Tc ✓ | +360K | 2M ; ZINNO | TOP ROW: 4d 5s Jc As / BOTTOM ROW: 7h 6h 9d | | 1.7M || POT: 720,000
+[0:33:54] CHEN | 9s 4? ; ZINNO | 4s 5? || 
+[0:33:56] -
+[0:34:30] TABLE: HEADER: NONE ||  STUD. PIC  HAD A RED  ARE TOO
+[0:34:34] CHEN | 6h Ts Kc 8c / Kh Js ?? || 1.9M ; ZINNO | 6c Kd Qd 7d / 9h 8d ?? || 1.5M || POT: 320,000
+[0:34:36] TABLE: HEADER: LIMITS 50K/100K ; ZINNO 1,700,000 ; CHEN 2,020,000 ||  WSOP EVENT #19 - $10K 7-CARD STUD
+[0:34:36] CHEN | TOP ROW: 6h Ts Kc 8c / BOTTOM ROW: Kh Js ?? || 1.9M ; ZINNO | TOP ROW: 6c Kd Qd 7d / BOTTOM ROW: 9h 8d ?? || 1.5M || POT: 320,000
+[0:34:38] CHEN | 6h Ts Kc 8c / Kh Js ?? ?? || 1.9M ; ZINNO | 6c Kd Qd 7d / 9h 8d ?? ?? || 1.5M || POT: 320,000
+[0:34:40] CHEN | Kh Js 6h Ts Kc 8c / ... ; CHEN | 6h Ts Kc 8c / Kh Js || 1.9M ; ZINNO | 6c Kd Qd 7d / 9h 8d || 1.5M || POT: 320,000
+[0:34:42] CHEN | Kh Jc → wait, reading carefully: the top row for CHEN is 6h Ts Kc 8c, bottom row is Kh Js and a face-down card. ; CHEN | 6h Ts Kc 8c / Kh Js ?? | | 1.9M ; ZINNO | 6c Kd Qd 7d / 9h 8d ?? | BET 100K | 1.4M || POT: 420,000
+[0:34:44] CHEN | 6h Ts Kc 8c / Kh Js ?? ?? | ? | 1.9M ; ZINNO | 6c Kd Qd 7d / 9h 8d ?? ?? | BET 100K | 1.4M || POT: 420,000
+[0:34:46] CHEN | 6h Ts Kc 8c / Kh Js ?? ?? | | 1.9M ; ZINNO | 6c Kd Qd 7d / 9h 8d ?? ?? | BET 100K | 1.4M ; CHEN | TOP ROW: 6h Ts Kc 8c / BOTTOM ROW: Kh Js ?? | | 1.9M ; ZINNO | TOP ROW: 6c Kd Qd 7d / BOTTOM ROW: 9h 8d ?? | BET 100K | 1.4M || POT: 420,000
+[0:34:48] CHEN | 6h Ts Kc 8c / Kh Js ?? ?? | | 1.9M ; ZINNO | 6c Kd Qd 7d / 9h 8d ?? ?? | BET 100K | 1.4M || POT: 420,000
+[0:34:52] CHEN | 6h Ts Kc 8c / Kh Js ?? ?? || 1.9M ; ZINNO | 6c Kd Qd 7d / 9h 8d ?? ?? | BET 100K | 1.4M || POT: 420,000
+[0:34:54] CHEN | 6h Ts Kc 8c / Kh Js ?? | | 1.9M ; ZINNO | 6c Kd Qd 7d / 9h 8d ?? | BET 100K | 1.4M || POT: 420,000
+[0:34:56] CHEN | 6h Ts Kc 8c / Kh Js ?? ?? | | 1.9M ; ZINNO | 6c Kd Qd 7d / 9h 8d ?? ?? | BET 100K | 1.4M || POT: 420,000
+[0:34:58] CHEN | Kh Jh / 6h Ts Kc 8c | | 1.9M ; ZINNO | 9h 8d / 6c Kd Qd 7d | BET 100K | 1.4M || POT: 420,000
+[0:35:00] CHEN | Kh Jс... ; CHEN | 6h Ts Kc 8c / Kh Js ?? | | 1.9M ; ZINNO | 6c Kd Qd 7d / 9h 8d ?? | BET 100K | 1.4M || POT: 420,000
+[0:35:02] CHEN | 6h Ts Kc 8c / Kh Js ?? | | 1.9M ; ZINNO | 6c Kd Qd 7d / 9h 8d ?? | BET 100K | 1.4M || POT: 420,000
+[0:35:04] CHEN | 6h Ts Kc 8c / Kh Js ?? ?? || 1.9M ; ZINNO | 6c Kd Qd 7d / 9h 8d ?? ?? | BET 100K | 1.4M || POT: 420,000
+[0:35:06] CHEN | 6h Ts Kc 8c / Kh Js ?? ?? | | 1.9M ; ZINNO | 6c Kd Qd 7d / 9h 8d ?? ?? | BET 100K | 1.4M || POT: 420,000
+[0:35:08] CHEN | Kh 6h Ts 8c / Kh Js ?? | RAISE TO 200K ; ZINNO | 9h 8d | BET 100K | 1.4M || POT: 620,000
+[0:35:10] CHEN | TOP ROW: 6h Ts Kc 8c / BOTTOM ROW: Kh Js ?? | RAISE TO 200K | 1.7M ; ZINNO | TOP ROW: 6c Kd Qd 7d / BOTTOM ROW: 9h 8d ?? | BET 100K | 1.4M || POT: 620,000
+[0:35:14] CHEN | 6h Ts Kc 8c / Kh Js ?? ?? | RAISE TO 200K | 1.7M ; ZINNO | 6c Kd Qd 7d / 9h 8d ?? ?? | BET 100K | 1.4M || POT: 620,000
+[0:35:18] CHEN | 6h Ts Kc 8c / Kh Js ?? | RAISE TO 200K | 1.7M ; ZINNO | 6c Kd Qd 7d / 9h 8d ?? | BET 100K | 1.4M || POT: 620,000
+[0:35:24] CHEN | 6h Ts Kc 8c / Kh Jс ?? | RAISE TO 200K | 1.7M ; ZINNO | 6c Kd Qd 7d / 9h 8d ?? | BET 100K | 1.4M || POT: 620,000
+[0:35:26] CHEN | Kh Jh 6h Ts Kc 8c ?? | ... ; CHEN | TOP ROW / BOTTOM ROW | RAISE TO 200K | 1.7M ; CHEN | 6h Ts Kc 8c / Kh Js | RAISE TO 200K | 1.7M ; ZINNO | 6c Kd Qd 7d / 9h 8d | BET 100K | 1.4M || POT: 620,000
+[0:35:28] CHEN | 6h Tc Kc 8c / Kh Js ?? ?? | RAISE TO 200K | 1.7M ; ZINNO | 6c Kd Qd 7d / 9h 8d ?? ?? | BET 100K | 1.4M || POT: 620,000
+[0:35:30] CHEN | TOP ROW: 6h Th Kc 8c / BOTTOM ROW: Kh Js ?? ?? | RAISE TO 200K | 1.7M ; ZINNO | TOP ROW: 6c Kd Qd 7d / BOTTOM ROW: 9h 8d ?? ?? | BET 100K | 1.4M || POT: 620,000
+[0:35:32] CHEN | Kh Jh 6h Ts Kc 8c | RAISE TO 200K | 1.7M ; ZINNO | 9h 8d 6c Kd Qd 7d | BET 100K | 1.4M || POT: 620,000
+[0:35:34] CHEN | 6h Ts Kc 8c / Kh Js ?? ?? | RAISE TO 200K | 1.7M ; ZINNO | 6c Kd Qd 7d / 9h 8d ?? ?? | BET 100K | 1.4M || POT: 620,000
+[0:35:40] CHEN | 6h Td Kc 8s / Kh Js ?? | RAISE TO 200K | 1.7M ; ZINNO | 6c Kd Qd 7d / 9h 8d ?? | CALL 100K | 1.3M || POT: 720,000
+[0:35:42] CHEN | 6h Ts Kc 8c / Kh Js ?? || 1.7M ; ZINNO | 6c Kd Qd 7d / 9h 8d ?? || 1.3M || POT: 720,000
+[0:35:44] CHEN | Kh Jс... ; CHEN | TOP ROW: 6h Ts Kc 8c / BOTTOM ROW: Kh Js ?? || 1.7M ; ZINNO | TOP ROW: 6c Kd Qd 7d / BOTTOM ROW: 9h 8d ?? || 1.3M || POT: 720,000
+[0:35:46] CHEN | Kh Jd ?? ?? || 1.7M ; ZINNO | 9h 8d ?? ?? || 1.3M || POT: 720,000
+[0:35:48] CHEN | 6h Ts Kc 8c / Kh Js ?? || 1.7M ; ZINNO | 6c Kd Qd 7d / 9h 8d ?? || 1.3M || POT: 720,000
+[0:35:54] CHEN | 6h Ts Kc 8c / Kh Js ?? || 1.7M ; ZINNO | 6c Kd Qd 7d / 9h 8d 9d || 1.3M || POT: 720,000
+[0:35:56] CHEN | Kh Js 6h Ts 6d 8c | | 1.7M ; ZINNO | 9h 8d 9d 6c Kd Qd 7d | | 1.3M || POT: 720,000
+[0:35:58] CHEN | 6h Ts Kc 8c / Kh Js 6d || 1.7M ; ZINNO | 6c Kd Qd 7d / 9h 8d 9d || 1.3M || POT: 720,000
+[0:36:00] CHEN | 6h Ts Kc 8c / Kh Js 6d | | 1.7M ; ZINNO | 6c Kd Qd 7d / 9h 8d 9d | CHECK | 1.3M || POT: 720,000
+[0:36:12] CHEN | 6h Ts Kc 8c / Kh Js 6d || 1.7M ; ZINNO | 6c Kd Qd 7d / 9h 8d 9d || 1.3M || POT: 720,000
+[0:36:14] CHEN | 6h Tc Kc 8c / Kh Js 6d | | 1.7M ; ZINNO | 6c Kd Qd 7d / 9h 8d 9d | CHECK | 1.3M || POT: 720,000
+[0:36:16] CHEN | Kh Jс 6d / 6h Ts Kc 8c... ; CHEN | 6h Ts Kc 8c / Kh Js 6d | | 1.7M ; ZINNO | 6c Kd Qc 7d / 9h 8d 9d | CHECK | 1.3M || POT: 720,000
+[0:36:18] CHEN | 6h Ts Kc 8c / Kh Js 6d || 1.7M ; ZINNO | 6c Kd Qd 7d / 9h 8d 9d | 100% CHECK | 1.3M || POT: 720,000
+[0:36:20] CHEN | 6h Ts Kc 8c / Kh Js 6d | | 1.7M ; ZINNO | 6c Kd Qd 7d / 9h 8d 9d | CHECK | 1.3M || POT: 720,000
+[0:36:24] CHEN | TOP ROW: 6h Tc Kc 8c / BOTTOM ROW: Kh Js 6d | BET 100K | 1.6M ; ZINNO | TOP ROW: 6c Kd Qc 7d / BOTTOM ROW: 9h 8d 9d | CHECK | 1.3M || POT: 820,000
+[0:36:26] CHEN | 6h Tc Kc 8c / Kh Js 6d | BET 100K | 1.6M ; ZINNO | 6c Kd Qd 7d / 9h 8d 9d | CHECK | 1.3M || POT: 820,000
+[0:36:28] CHEN | TOP ROW: 6h Ts Kc 8c / BOTTOM ROW: Kh Js 6d | BET 100K | 1.6M ; ZINNO | TOP ROW: 6c Kd Qd 7d / BOTTOM ROW: 9h 8d 9d | CHECK | 1.3M || POT: 820,000
+[0:36:34] CHEN | 6h Ts Kc 8c / Kh Js 6d | BET 100K | 1.6M ; ZINNO | 6c Kd Qd 7d / 9h 8d 9d | CHECK | 1.3M || POT: 820,000
+[0:36:38] CHEN | 6h Ts Kc 8c / Kh Js 6d | BET 100K | 1.6M ; ZINNO | 6c Kd Qd 7d / 9h 8d 9d | RAISE TO 200K || POT: 1,020,000
+[0:36:40] CHEN | 6h Ts Kc 8c / Kh Js 6d | BET 100K | 1.6M ; ZINNO | 6c Kd Qd 7d / 9h 8d 9d | RAISE TO 200K | 1.1M || POT: 1,020,000
+[0:36:46] CHEN | Kh Jc 6d / 6h Ts Kc 8h | CALL 100K | 1 ; ZINNO | 6c Kd Qd 7d / 9h 8d 9d | RAISE TO 200K | 1.1M || POT: 1,120,000
+[0:36:48] CHEN | 6h Ts Kc 8c / Kh Js 6d | | 1.5M ; ZINNO | 6c Kd Qd 7d / 9h 8d 9d | +560K | 2.3M || POT: 1,120,000
+[0:36:50] CHEN | 6h Ts Kc 8c / Kh Js 6d | | 1.5M ; ZINNO | 6c Kd Qd 7d / 9h 8d 9d | ✓ | 2.3M || POT: 1,120,000
+[0:36:52] CHEN | 6h Ts Kc 8c / Kh Js 6d | | 1.5M ; ZINNO | 6c Kd Qd 7d / 9h 8d 9d | ✓ | 2.3M +560K || POT: 1,120,000
+[0:36:54] CHEN | TOP ROW: 6h Ts Kc 8c / BOTTOM ROW: Kh Js 6d | | 1.5M ; ZINNO | TOP ROW: 6c Kd Qd 7d / BOTTOM ROW: 9h 8d 9d | ✓ | 2.3M || POT: 1,120,000
+[0:36:56] CHEN | 6h Ts Kc 8c / Kh Js 6d | | 1.5M ; ZINNO | 6c Kd Qd 7d / 9h 8d 9d | | 2.3M +560K || POT: 1,120,000
+[0:36:58] -
+[0:37:46] ZINNO | 3s 3h Ks 3c ?? | CHECK | 2.5M ; CHEN | 5s Qc Ad 6c ?? | | 1.1M || POT: 150,000
+[0:37:48] TABLE: HEADER: LIMITS 60K/120K ; ZINNO 2,550,000 ; CHEN 1,170,000 ||  WSOP EVENT #19 - $10K 7-CARD STUD
+[0:37:48] CHEN | 5s Qc / Ad 6c | | 1.1M ; ZINNO | 3s 3h / Ks 3c | CHECK | 2.5M || POT: 150,000
+[0:37:50] CHEN | 5s Qc / Ad 6c | CHECK | 1.1M ; ZINNO | 3s 3h / Ks 3c | CHECK | 2.5M || POT: 150,000
+[0:37:52] CHEN | 5s Qc / Ad 6c || 1.1M ; ZINNO | 3s 3h / Ks 3c || 2.5M || POT: 150,000
+[0:37:54] CHEN | 5s Qc / Ad 6c | | 1.1M ; ZINNO | 3s 3h Jh / Ks 3c | | 2.5M || POT: 150,000
+[0:37:56] CHEN | 5s Qc Qd / Ad 6c || 1.1M ; ZINNO | 3s 3h Jh / Ks 3c || 2.5M || POT: 150,000
+[0:37:58] CHEN | TOP ROW: 5s Qc Qd 🂠 / BOTTOM ROW: Ad 6c 🂠 🂠 || 1.1M ; ZINNO | TOP ROW: 3s 3h Jh 🂠 / BOTTOM ROW: Ks 3c 🂠 🂠 || 2.5M || POT: 150,000
+[0:38:00] CHEN | 5s Qc Qd / Ad 6c | | 1.1M ; ZINNO | 3s 3h Jh / Ks 3c | | 2.5M || POT: 150,000
+[0:38:04] CHEN | 5s Qc Qd / Ad 6c || 1.1M ; ZINNO | 3s 3h Jh / Ks 3c || 2.5M || POT: 150,000
+[0:38:06] CHEN | TOP ROW: 5s Qc Qd ?? / BOTTOM ROW: Ad 6c ?? ?? | BET 120K | 975K ; ZINNO | TOP ROW: 3s 3h Jh ?? / BOTTOM ROW: Ks 3c ?? ?? | | 2.5M || POT: 270,000
+[0:38:08] CHEN | TOP ROW: 5s Qc Qd ?? / BOTTOM ROW: Ad 6c ?? ?? | BET 120K | 975K ; ZINNO | 3s 3h Jh Ks 3c ?? | | 2.5M || POT: 270,000
+[0:38:10] CHEN | Ad 6c / 5s Qc Qd | BET 120K | 975K ; ZINNO | Ks 3c / 3s 3h Jh | | 2.5M || POT: 270,000
+[0:38:12] CHEN | 5s Qc Qd / Ad 6c | BET 120K | 975K ; ZINNO | 3s 3h Jh / Ks 3c | | 2.5M || POT: 270,000
+[0:38:22] CHEN | TOP ROW: 5s Qc Qd ?? / BOTTOM ROW: Ad 6c ?? ?? | BET 120K | 975K ; ZINNO | TOP ROW: 3s 3h Jh ?? / BOTTOM ROW: Ks 3c ?? ?? | | 2.5M || POT: 270,000
+[0:38:24] CHEN | 5s Qc Qd / Ad 6c | BET 120K | 975K ; ZINNO | 3s 3h Jh / Ks 3c || 2.5M || POT: 270,000
+[0:38:26] CHEN | TOP ROW: 5s Qc Qd ?? / BOTTOM ROW: Ad 6c ?? | BET 120K | 975K ; ZINNO | 3s 3h Jh / Ks 3c ?? | | 2.5M || POT: 270,000
+[0:38:28] CHEN | As 6c | BET 120K | 975K ; ZINNO | Ks 3c | | 2.5M || POT: 270,000
+[0:38:30] CHEN | Ad 6c ?? ?? / 5s Qc Qd ?? | BET 120K | 975K ; ZINNO | 3s 3h Jh ?? / Ks 3c ?? ?? | CALL 120K | 2.4M || POT: 390,000
+[0:38:32] CHEN | 5s Qc Qd / Ad 6c || 975K ; ZINNO | 3s 3h Jh / Ks 3c || 2.4M || POT: 390,000
+[0:38:44] CHEN | 5s Qc Qd / Ad 6c | | 975K ; ZINNO | 3s 3h Jh Qh / Ks 3c | | 2.4M || POT: 390,000
+[0:38:46] CHEN | 5s Qc Qd 9s / Ad 6c ?? || 975K ; ZINNO | 3s 3h Jh Qh / Ks 3c ?? || 2.4M || POT: 390,000
+[0:38:48] CHEN | 5s Qc Qd 9s / Ad 6c || 975K ; ZINNO | 3s 3h Jh Qh / Ks 3c || 2.4M || POT: 390,000
+[0:38:50] CHEN | 5s Qc Qd 9s / Ad 6c ?? ?? || 975K ; ZINNO | 3s 3h Jh Qh / Ks 3c ?? ?? || 2.4M || POT: 390,000
+[0:38:52] CHEN | TOP ROW: 5s Qc Qd 9s / BOTTOM ROW: Ad 6c ?? || 975K ; ZINNO | TOP ROW: 3s 3h Jh Qh / BOTTOM ROW: Ks 3c ?? || 2.4M || POT: 390,000
+[0:38:54] CHEN | 5s Qc Qd 9s / Ad 6c || 975K ; ZINNO | 3s 3h Jh Qh / Ks 3c || 2.4M || POT: 390,000
+[0:38:56] CHEN | 5s Qc Qd 9s / Ad 6c ?? | CHECK | 975K ; ZINNO | 3s 3h Jh Qh / Ks 3c ?? | | 2.4M || POT: 390,000
+[0:39:00] CHEN | 5s Qc Qd 9s / Ad 6c ?? ?? | CHECK | 975K ; ZINNO | 3s 3h Jh Qh / Ks 3c ?? ?? | | 2.4M || POT: 390,000
+[0:39:06] CHEN | 5s Qc Qd 9s / Ad 6c ?? ?? | CHECK | 975K ; ZINNO | 3s 3h Jh Qh / Ks 3c ?? ?? | BET 120K | 2.2M || POT: 510,000
+[0:39:12] CHEN | 5s Qc Qd 9s / Ad 6c ?? | CHECK | 975K ; ZINNO | 3s 3h Jh Qh / Ks 3c ?? | BET 120K | 2.2M || POT: 510,000
+[0:39:14] CHEN | 5s Qc Qd 9s / Ad 6c ?? ?? | CALL 120K ; ZINNO | 3s 3h Jh Qh / Ks 3c ?? ?? | BET 120K | 2.2M || POT: 630,000
+[0:39:16] CHEN | 5s Qc Qd 9s / Ad 6c ?? || 855K ; ZINNO | 3s 3h Jh Qh / Ks 3c ?? || 2.2M || POT: 630,000
+[0:39:18] CHEN | 5s Qc Qd 9s / Ad 6c || 855K ; ZINNO | 3s 3h Jh Qh / Ks 3c || 2.2M || POT: 630,000
+[0:39:26] CHEN | TOP ROW: 5s Qc Qd 9s / BOTTOM ROW: Ad 6c ||  | 855K ; ZINNO | TOP ROW: 3s 3h Jh Qh / BOTTOM ROW: Ks 3c ||  | 2.2M || POT: 630,000
+[0:39:28] CHEN | 5s Qc Qd 9s / Ad 6c ?? ?? | | 855K ; ZINNO | 3s 3h Jh Qh / Ks 3c 9h ?? | | 2.2M || POT: 630,000
+[0:39:30] CHEN | TOP ROW: 5s Qc Qd 9s / BOTTOM ROW: Ad 6c 5d || 855K ; ZINNO | TOP ROW: 3s 3h Jh Qh / BOTTOM ROW: Ks 3c 9h || 2.2M || POT: 630,000
+[0:39:34] CHEN | 5s Qc Qd 9s / Ad 6c 5d || 855K ; ZINNO | 3s 3h Jh Qh / Ks 3c 9h || 2.2M || POT: 630,000
+[0:39:36] CHEN | 5s Qc Qd 9s / Ad 6c 5d | CHECK | 855K ; ZINNO | 3s 3h Jh Qh / Ks 3c 9h | | 2.2M || POT: 630,000
+[0:39:40] CHEN | TOP ROW: 5s Qc Qd 9s / BOTTOM ROW: Ad 6c 5d | CHECK | 855K ; ZINNO | TOP ROW: 3s 3h Jh Qh / BOTTOM ROW: Ks 3c 9h | | 2.2M || POT: 630,000
+[0:39:42] CHEN | 5s Qc Qd 9s / Ad 6c 5d | CHECK | 855K ; ZINNO | 3s 3h Jh Qh / Ks 3c 9h | BET 120K | 2.1M || POT: 750,000
+[0:39:52] CHEN | TOP ROW: 5s Qc Qd 9s / BOTTOM ROW: Ad 6c 5d | CHECK | 855K ; ZINNO | TOP ROW: 3s 3h Jh Qh / BOTTOM ROW: Ks 3c 9h | BET 120K | 2.1M || POT: 750,000
+[0:39:54] CHEN | As Qd 9s / 5s 6c 5d || 85 ; ZINNO | 3s 3h Jh Qh / Ks 3c 9h | BET 120K | 2.1M || 
+[0:39:56] CHEN | 5s Qc Qd 9s / Ad 6c 5d ?? | | 735K ; ZINNO | 3s 3h Jh Qh / Ks 3c 9h ✓ | | 3M +435K || POT: 870,000
+[0:39:58] CHEN | 5s Qc Qd 9s / Ad 6c 5d ?? | | 735K ; ZINNO | 3s 3h Jh Qh / Ks 3c 9h ✓ | +435K | 3M || POT: 870,000
+[0:40:00] CHEN | 5s Qc Qd 9s / Ad 6c 5d ?? | | 735K ; ZINNO | 3s 3h Jh Qh / Ks 3c 9h ?? | ✓ | 3M +435K || POT: 870,000
+[0:40:02] CHEN | 5s Qc Qd 9s / Ad 6c 5d | | 735K ; ZINNO | 3s 3h Jh Qh / Ks 3c 9h | ✓ | 3M +435K || POT: 870,000
+[0:40:06] CHEN | 5s Qc Qd 9s / Ad 6c 5d ?? | | 735K ; ZINNO | 3s 3h Jh Qh / Ks 3c 9h [checkmark] | | 3M +435K || POT: 870,000
+[0:40:08] CHEN | 5s Qc Qd 9s / Ad 6c 5d ?? | | 735K ; ZINNO | 3s 3h Jh Qh / Ks 3c 9h ?? | +435K | 3M || POT: 870,000
+[0:40:10] -
+[0:40:12] TABLE: HEADER: LIMITS 60K / 120K ; ZINNO 2,985,000 ; CHEN 735,000 || 
+[0:40:42] TABLE: HEADER: LIMITS 60K / 120K ; ZINNO 3,405,000 ; CHEN 315,000 ||  WSOP EVENT #19 - $10K 7-CARD STUD
+[0:40:42] ZINNO | TOP ROW: Ah 3s Tc ?? / BOTTOM ROW: Jd 3h ?? ?? |  | 3.3M ; CHEN | TOP ROW: Ad Ts 7h ?? / BOTTOM ROW: 9s 6s ?? ?? | BET 120K | 100K || POT: 310,000
+[0:40:44] ZINNO | Ah 3s Tc / Jd 3h ?? | | 3.3M ; CHEN | Ad Ts 7h / 9s 6s ?? | BET 120K | 100K || POT: 310,000
+[0:40:46] ZINNO | TOP ROW: Ah 3s Tc ?? / BOTTOM ROW: Jd 3h ?? | | 3.3M ; CHEN | TOP ROW: Ad Ts 7h ?? / BOTTOM ROW: 9s 6s ?? | BET 120K | 100K || POT: 310,000
+[0:40:50] ZINNO | Ah 3s Tc / Jd 3h ?? | | 3.3M ; CHEN | Ad Ts 7h / 9s 6s ?? | BET 120K | 100K || POT: 310,000
+[0:40:52] ZINNO | Ah 3s Tc ?? / Jd 3h ?? ?? | | 3.3M ; CHEN | Ad Ts 7h ?? / 9s 6s ?? ?? | BET 120K | 100K || POT: 310,000
+[0:40:54] ZINNO | Ah 3s Tc ?? / Jd 3h ?? ?? | ?? | 3.3M ; CHEN | Ad Ts 7h ?? / 9s 6s ?? ?? | BET 120K | 100K || POT: 310,000
+[0:40:56] ZINNO | TOP ROW: Ah 3s Tc / BOTTOM ROW: Jd 3h | | 3.3M ; CHEN | TOP ROW: Ad Ts 7h / BOTTOM ROW: 9s 6s | BET 120K | 100K || POT: 310,000
+[0:40:58] ZINNO | Ah 3s Tc / Jd 3h ?? ; CHEN | Ad Ts 7h / 9s 6s ?? || BET 120K | 100K || POT:
+[0:41:00] ZINNO | TOP ROW: Ah 3s Tc ?? / BOTTOM ROW: Jd 3h ?? ?? | RAISE TO 220K | 3.1M ; CHEN | TOP ROW: Ad Ts 7h ?? / BOTTOM ROW: 9s 6s ?? ?? | BET 120K | 100K || POT: 530,000
+[0:41:02] ZINNO | TOP ROW: Ah 3s Tc ?? / BOTTOM ROW: Jd 3h ?? | RAISE TO 220K | 3.1M ; CHEN | TOP ROW: Ad Ts 7h ?? / BOTTOM ROW: 9s 6s ?? | BET 120K | 100K || POT: 530,000
+[0:41:04] ZINNO | Ad 3s Tc / Jd 3h ?? | RAISE TO 220K | 3.1M ; CHEN | Ad Ts 7h / 9s 6s ?? | BET 120K | 100K || POT: 530,000
+[0:41:06] ZINNO | TOP ROW: Ah 3s Tc / BOTTOM ROW: Jd 3h | RAISE TO 220K | 3.1M ; CHEN | TOP ROW: Ad Ts 7h / BOTTOM ROW: 9s 6s || POT: 63
+[0:41:08] ZINNO | Ah 3s Tc / Jd 3h ?? || 3.1M ; CHEN | Ad Ts 7h / 9s 6s ?? || POT: 630,000
+[0:41:10] ZINNO | Ah 3s Tc / Jd 3h ?? | - | 3.1M ; CHEN | Ad Ts 7h / 9s 6s ?? | ALL-IN | - || POT: 630,000
+[0:41:12] ZINNO | Ah 3s Tc / Jd 3h ?? || 3.1M ; CHEN | Ad Ts 7h / 9s 6s ?? || ALL-IN | - || POT: 630,000
+[0:41:14] ZINNO | Ah 3s Tc / Jd 3h ?? || 3.1M ; CHEN | Ad Ts 7h / 9s 6s ?? || ALL-IN || POT: 630,000
+[0:41:16] ZINNO | Ah 3s Tc / Jd 3h | - | 3.1M ; CHEN | Ad Ts 7h / 9s 6s | ALL-IN | - || POT: 630,000
+[0:41:18] ZINNO | Ah 3s Tc / Jd 3h | | 3.1M ; CHEN | Ad Ts 7h / 9s 6s | ALL-IN || POT: 630,000
+[0:41:20] ZINNO | Ah 3s Tc / Jd 3h ?? | ?? | 3.1M ; CHEN | Ad Ts 7h / 9s 6s ?? | ALL-IN || POT: 630,000
+[0:41:22] ZINNO | Ah 3s Tc ?? / Jd 3h ?? | - | 3.1M ; CHEN | Ad Ts 7h ?? / 9s 6s ?? | ALL-IN || POT: 630,000
+[0:41:24] ZINNO | Ah 3s Tc / Jd 3h | | 3.1M ; CHEN | Ad Ts 7h / 9s 6s | ALL-IN || POT: 630,000
+[0:41:26] ZINNO | Ah 3s Tc / Jd 3h ?? || 3.1M ; CHEN | Ad Ts 7h / 9s 6s ?? || ALL-IN || POT: 630,000
+[0:41:28] ZINNO | Ah 3s Tc / Jd 3h || 3.1M ; CHEN | Ad Ts 7h / 9s 6s || ALL-IN || POT: 630,000
+[0:41:30] ZINNO | Ah 3s Tc / Jd 3h | - | 3.1M ; CHEN | Ad Ts 7h / 9s 6s | ALL-IN | - || POT: 630,000
+[0:41:34] ZINNO | TOP ROW: Ah 3s Tc ?? / BOTTOM ROW: Jd 3h ?? ?? | | 3.1M ; CHEN | TOP ROW: Ad Ts 7h ?? / BOTTOM ROW: 9s 6s ?? ?? | ALL-IN | - || POT: 630,000
+[0:41:36] ZINNO | TOP ROW: Ah 3s Tc / BOTTOM ROW: Jd 3h ?? | | 3.1M ; CHEN | TOP ROW: Ad Ts 7h / BOTTOM ROW: 9s 6s ?? | ALL-IN || POT: 630,000
+[0:41:38] ZINNO | TOP ROW: Ah 3s Tc 7d / BOTTOM ROW: Jd 3h | | 3.1M ; CHEN | TOP ROW: Ad Ts 7h 5d / BOTTOM ROW: 9s 6s | ALL-IN || POT: 630,000
+[0:41:40] ZINNO | Ah 3s Tc 7d / Jd 3h ?? ?? | - | 3.1M ; CHEN | Ad Ts 7h 5d / 9s 6s ?? ?? | ALL-IN | - || POT: 630,000
+[0:41:42] ZINNO | Ah 3s Tc 7d / Jd 3h ?? | | 3.1M ; CHEN | Ad Ts 7h 5d / 9s 6s ?? | ALL-IN || POT: 630,000
+[0:41:46] ZINNO | Ah 3s Tc 7d / Jd 3h ?? ?? | - | 3.1M ; CHEN | Ad Ts 7h 5d / 9s 6s ?? ?? | ALL-IN | - || POT: 630,000
+[0:41:58] ZINNO | AhJd / 3s3h / ?? / 7d... ; ZINNO | Ah 3s Tc 7d / Jd 3h ?? | | 3.1M ; CHEN | Ad Ts 7h 5d / 9s 6s ?? | ALL-IN | - || POT: 630,000
+[0:42:00] ZINNO | Ah 3s Tc 7d / Jd 3h ?? || 3.1M ; CHEN | Ad Ts 7h 5d / 9s 6s ?? || POT: 630,000
+[0:42:02] ZINNO | Ah 3s Tc 7d / Jd 3h ?? ?? | - | 3.1M ; CHEN | Ad Ts 7h 5d / 9s 6s ?? ?? | ALL-IN || POT: 630,000
+[0:42:04] ZINNO | Ah 3s Tc 7d / Jd 3h || 3.1M ; CHEN | Ad Ts 7h 5d / 9s 6s | ALL-IN || POT: 630,000
+[0:42:06] ZINNO | Ah 3s Tc 7d / Jd 3h 2s | - | 3.1M ; CHEN | Ad Ts 7h 5d / 9s 6s Js | ALL-IN || POT: 630,000
+[0:42:08] ZINNO | Ah 3s Tc 7d / Jd 3h 2s || 3.1M ; CHEN | Ad Ts 7h 5d / 9s 6s Js || ALL-IN || POT: 630,000
+[0:42:10] ZINNO | TOP ROW: Ah 3s Tc 7d / BOTTOM ROW: Jd 3h 2s | | 3.1M ; CHEN | TOP ROW: Ad Ts 7h 5d / BOTTOM ROW: 9s 6s Js | ALL-IN | - || POT: 630,000
+[0:42:12] ZINNO | TOP ROW: Ah 3s Tc 7d / BOTTOM ROW: Jd 3h 2s | ✓ | 3.7M ; CHEN | TOP ROW: Ad Ts 7h 5d / BOTTOM ROW: 9s 6s Js | ALL-IN | - || POT: 630,000
+[0:42:14] ZINNO | Ah 3s Tc 7d / Jd 3h 2s ✓ | ✓ | 3.7M +315K ; CHEN | Ad Tc 7h 5d / 9s 6s Js | ALL-IN || POT: 630,000
+[0:42:16] ZINNO | TOP ROW: Ah 3s Tc 7d / BOTTOM ROW: Jd 3h 2s ✓ | +315K | 3.7M ; CHEN | TOP ROW: Ad Ts 7h 5d / BOTTOM ROW: 9s 6s Js | ALL-IN | - || POT: 630,000
+[0:42:18] ZINNO | Ah 3s Tc 7d / Jd 3h 2s ✓ | ✓ | 3.7M ; CHEN | Ad Ts 7h 5d / 9s 6s Js | ALL-IN || POT: 630,000
+[0:42:20] -
+[0:43:16]  || POT: $20,480
+[0:43:38] -

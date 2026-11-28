@@ -1,0 +1,161 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [3155000, 1265000, 4050000, 5190000, 2700000, 7585000]
+actions = ['d dh p1 Kh7s', 'd dh p2 Ts5s', 'd dh p3 9h2s', 'd dh p4 AsQc', 'd dh p5 Qh2c', 'd dh p6 9s7d', 'p3 f', 'p4 cbr 200000', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db Th4hAd', 'p2 cc', 'p4 cbr 100000', 'p2 cbr 965000', 'p4 cc', 'p2 sm Ts5s', 'p4 sm AsQc', 'd db 5d', 'd db 4c']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #70 $5K No-Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 1
+players = ['CADA', 'HUTTER', 'BUSQUET', '''O'CONNOR''', 'CALAMUSA', 'VIEIRA']
+finishing_stacks = [3105000, 0, 4050000, 6505000, 2700000, 7585000]
+_time = '0:01:58'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [6580000, 4615000, 6995000, 1710000, 4045000]
+actions = ['d dh p1 9d7c', 'd dh p2 AcKs', 'd dh p3 Td9c', 'd dh p4 AhQs', 'd dh p5 Tc9h', 'p3 f', 'p4 cbr 1710000', 'p5 f', 'p1 f', 'p2 cc', 'p4 sm AhQs', 'p2 sm AcKs', 'd db AsQc7d', 'd db 5h', 'd db 3d']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #70 $5K No-Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 2
+players = ['''O'CONNOR''', 'CALAMUSA', 'VIEIRA', 'CADA', 'BUSQUET']
+finishing_stacks = [6500000, 2745000, 6995000, 3660000, 4045000]
+_time = '0:06:00'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [3340000, 4120000, 6500000, 3390000, 6595000]
+actions = ['d dh p1 Th9h', 'd dh p2 8d7c', 'd dh p3 5c3c', 'd dh p4 Tc9s', 'd dh p5 KdJd', 'p3 f', 'p4 f', 'p5 cbr 340000', 'p1 cbr 3340000', 'p2 f', 'p5 f']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #70 $5K No-Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 3
+players = ['CADA', 'BUSQUET', '''O'CONNOR''', 'CALAMUSA', 'VIEIRA']
+finishing_stacks = [4000000, 3800000, 6500000, 3390000, 6255000]
+_time = '0:08:42'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [4370000, 6090000, 3015000, 6870000, 3600000]
+actions = ['d dh p1 7s7d', 'd dh p2 8s3c', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 KdKc', 'p3 f', 'p4 f', 'p5 cbr 350000', 'p1 cbr 4370000', 'p2 f', 'p5 cc', 'p1 sm 7s7d', 'p5 sm KdKc', 'd db Qh3h5d', 'd db 2h', 'd db Jd']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #70 $5K No-Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 4
+players = ['BUSQUET', '''O'CONNOR''', 'CALAMUSA', 'VIEIRA', 'CADA']
+finishing_stacks = [770000, 5770000, 3015000, 6870000, 7520000]
+_time = '0:12:02'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [850000, 5770000, 3015000, 6870000, 7520000]
+actions = ['d dh p1 Kh4c', 'd dh p2 KdQc', 'd dh p3 3d2c', 'd dh p4 Qs6h', 'd dh p5 Tc2h', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 850000', 'p2 cc', 'p1 sm Kh4c', 'p2 sm KdQc', 'd db 5cKc2d', 'd db Ts', 'd db Ad']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #70 $5K No-Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 5
+players = ['BUSQUET', '''O'CONNOR''', 'CALAMUSA', 'VIEIRA', 'CADA']
+finishing_stacks = [0, 6620000, 3015000, 6870000, 7520000]
+_time = '0:15:16'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [12125000, 7150000, 4800000]
+actions = ['d dh p1 8c5s', 'd dh p2 Ad6s', 'd dh p3 ????', 'p3 f', 'p1 cbr 675000', 'p2 cc', 'd db 4s6d4d', 'p1 cbr 550000', 'p2 cbr 1500000', 'p1 cc', 'd db Ac', 'p1 cc', 'p2 cbr 1600000', 'p1 f']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #70 $5K No-Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 6
+players = ['VIEIRA', 'CADA', '''O'CONNOR''']
+finishing_stacks = [9950000, 9325000, 4800000]
+_time = '0:17:44'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0]
+blinds_or_straddles = [125000, 250000, 0]
+min_bet = 250000
+starting_stacks = [13325000, 3300000, 7450000]
+actions = ['d dh p1 Jh5c', 'd dh p2 Ac4d', 'd dh p3 KdQd', 'p3 cc', 'p1 f', 'p2 cbr 3050000', 'p3 cc', 'p2 sm Ac4d', 'p3 sm KdQd', 'd db 5s9s4c', 'd db Qh', 'd db 9c']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #70 $5K No-Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 7
+players = ['CADA', '''O'CONNOR''', 'VIEIRA']
+finishing_stacks = [13200000, 0, 10875000]
+_time = '0:22:04'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [14500000, 9575000]
+actions = ['d dh p1 Ah5s', 'd dh p2 4c3c', 'p2 cbr 575000', 'p1 cc', 'd db 5h2d4h', 'p1 cc', 'p2 cbr 550000', 'p1 cbr 1880000', 'p2 cc', 'd db Kc', 'p1 cc', 'p2 cc', 'd db Ac', 'p1 cbr 2000000', 'p2 cbr 5200000', 'p1 cc', 'p2 sm 4c3c', 'p1 sm']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #70 $5K No-Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 8
+players = ['CADA', 'VIEIRA']
+finishing_stacks = [6595000, 17480000]
+_time = '0:25:36'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [6575000, 17500000]
+actions = ['d dh p1 AsQd', 'd dh p2 AcKh', 'p2 cbr 600000', 'p1 cbr 1950000', 'p2 cbr 6325000', 'p1 cc', 'p2 sm AcKh', 'p1 sm AsQd', 'd db 9d6hJc', 'd db 7c', 'd db 5c']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #70 $5K No-Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 9
+players = ['CADA', 'VIEIRA']
+finishing_stacks = [0, 24075000]
+_time = '0:39:02'

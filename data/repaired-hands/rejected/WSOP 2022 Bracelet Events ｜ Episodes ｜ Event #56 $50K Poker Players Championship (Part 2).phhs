@@ -1,0 +1,17 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [26550000, 7050000]
+actions = ['d dh p1 KdJh4h4d', 'd dh p2 TsTd3d2d', 'p2 cc', 'p1 cbr 600000', 'p2 cc', 'd db TcQh6h', 'p1 cbr 800000', 'p2 cbr 3800000', 'p1 cbr 6800000', 'p2 cc', 'p1 sm KdJh4h4d', 'p2 sm TsTd3d2d', 'd db 4c', 'd db 3s']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #56 $50K Poker Players Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['CATES', 'DZIVIELEVSKI']
+finishing_stacks = [19300000, 14300000]
+_time = '0:12:44'
+_note = '''Cates' flop re-raise is shown as 3-BET TO 6.45M (0:14:02), the all-in total of Dzivielevski, who had only 2.65M left after RAISE POT TO 3.8M (0:13:40) and called all-in; 6.45M is below the 6.8M minimum re-raise, so it is written as 6.8M and PokerKit returns the uncalled 350K. Turn 4c (0:15:00) and river 3s (0:15:20); Dzivielevski wins 14.3M (0:15:26).'''

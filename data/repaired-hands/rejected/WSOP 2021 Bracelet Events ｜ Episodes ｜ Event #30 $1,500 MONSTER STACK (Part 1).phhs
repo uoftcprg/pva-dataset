@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [500000, 1000000, 0, 0, 0, 0, 0]
+min_bet = 1000000
+starting_stacks = [14200000, 13700000, 47100000, 21100000, 38200000, 8200000, 33500000]
+actions = ['d dh p1 Jc3c', 'd dh p2 4c2c', 'd dh p3 Qs7s', 'd dh p4 3s3h', 'd dh p5 5h4h', 'd dh p6 QcTc', 'd dh p7 KhKc', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 8200000', 'p7 cbr 15400000', 'p1 f', 'p2 f', 'p7 sm KhKc', 'p6 sm QcTc', 'd db 6d5s8h', 'd db Ks', 'd db Ts']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #30 $1,500 MONSTER STACK (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['DAWSON', 'NOORI', 'REIS', 'ANDLER', 'LENG', 'FORTIER', 'HAZAN']
+finishing_stacks = [13700000, 11700000, 47100000, 21100000, 38200000, 0, 44200000]
+_time = '0:16:48'
+_note = '''Hazan's 3-bet is shown as 3-BET TO 14.2M (0:18:30), which is capped at Dawson's 14.2M stack and then drops to 12.7M once only Noori (13.7M less the 1M BB ante) can call (0:18:34); it is below the legal minimum after Fortier's all-in for 8.2M, so it is written as the minimum raise to 15.4M, and PokerKit returns the uncalled part. The pot is set to the 18,900,000 shown after the blinds fold (0:18:36-0:19:34), and Hazan ends with 44.2M (0:19:32).'''

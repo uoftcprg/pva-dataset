@@ -1,0 +1,251 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [10500000, 13600000, 19650000]
+actions = ['d dh p1 AcTdTc7d', 'd dh p2 9d8s4h2h', 'd dh p3 KhQcTh3s', 'p3 cbr 1200000', 'p1 cc', 'p2 f', 'd db KsKd6s', 'p1 cc', 'p3 cbr 800000', 'p1 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #50 $10K Pot-Limit Omaha Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 1
+players = ['MORRIS', 'GARZA', 'HALATENKO']
+finishing_stacks = [9300000, 12600000, 21850000]
+_time = '0:01:24'
+
+[2]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [22100000, 9300000, 12350000]
+actions = ['d dh p1 Qd5h3c2s', 'd dh p2 AcJh7h7d', 'd dh p3 AsAh8d6h', 'p3 cbr 1300000', 'p1 f', 'p2 cc', 'd db Kh9h9d', 'p2 cc', 'p3 cc', 'd db Ad', 'p2 cc', 'p3 cbr 1300000', 'p2 cc', 'd db Th', 'p2 cc', 'p3 cbr 3300000', 'p2 cc', 'p3 sm AsAh8d6h', 'p2 sm']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #50 $10K Pot-Limit Omaha Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 2
+players = ['HALATENKO', 'MORRIS', 'GARZA']
+finishing_stacks = [21850000, 2900000, 19000000]
+_time = '0:02:54'
+
+[3]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [2900000, 19000000, 21850000]
+actions = ['d dh p1 KhJs7h5s', 'd dh p2 7s6h2s2h', 'd dh p3 9h5d2d2c', 'p3 f', 'p1 cc', 'p2 cc', 'd db Qh3h4h', 'p1 cc', 'p2 cc', 'd db Jc', 'p1 cbr 600000', 'p2 cc', 'd db 3d', 'p1 cbr 1800000', 'p2 cc', 'p1 sm KhJs7h5s', 'p2 sm 7s6h2s2h']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #50 $10K Pot-Limit Omaha Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 3
+players = ['MORRIS', 'GARZA', 'HALATENKO']
+finishing_stacks = [6300000, 15600000, 21850000]
+_time = '0:06:18'
+
+[4]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [12100000, 12850000, 18800000]
+actions = ['d dh p1 KcJh4c3c', 'd dh p2 Th9d8s2h', 'd dh p3 KhKd8d4d', 'p3 cc', 'p1 f', 'p2 cc', 'd db Ts3d7h', 'p2 cc', 'p3 cbr 1000000', 'p2 cc', 'd db Ah', 'p2 cc', 'p3 cbr 1800000', 'p2 cbr 8175000', 'p3 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #50 $10K Pot-Limit Omaha Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 4
+players = ['MORRIS', 'GARZA', 'HALATENKO']
+finishing_stacks = [11850000, 16400000, 15500000]
+_time = '0:09:42'
+
+[5]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [16400000, 15500000, 11850000]
+actions = ['d dh p1 TsTc8s3d', 'd dh p2 Ah4d4c2s', 'd dh p3 ????????', 'p3 f', 'p1 cc', 'p2 cc', 'd db Jd9d5c', 'p1 cc', 'p2 cc', 'd db Kd', 'p1 cbr 700000', 'p2 cc', 'd db Qd', 'p1 cc', 'p2 cbr 2300000', 'p1 cc', 'p2 sm Ah4d4c2s', 'p1 sm TsTc8s3d']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #50 $10K Pot-Limit Omaha Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 5
+players = ['GARZA', 'HALATENKO', 'MORRIS']
+finishing_stacks = [20400000, 11500000, 11850000]
+_time = '0:12:06'
+
+[6]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000, 0]
+blinds_or_straddles = [300000, 600000, 0]
+min_bet = 600000
+starting_stacks = [21800000, 11450000, 10500000]
+actions = ['d dh p1 ????????', 'd dh p2 Jc9d3h3c', 'd dh p3 AcKh4h2s', 'p3 cbr 1500000', 'p1 f', 'p2 cc', 'd db 8c9s4d', 'p2 cc', 'p3 cc', 'd db 4s', 'p2 cbr 900000', 'p3 cbr 6600000', 'p2 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #50 $10K Pot-Limit Omaha Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 6
+players = ['GARZA', 'HALATENKO', 'MORRIS']
+finishing_stacks = [21500000, 8450000, 13800000]
+_time = '0:16:50'
+
+[7]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000, 0]
+blinds_or_straddles = [300000, 600000, 0]
+min_bet = 600000
+starting_stacks = [8450000, 13800000, 21500000]
+actions = ['d dh p1 Jh9d7d6h', 'd dh p2 Js8s8d2c', 'd dh p3 KcJcTsTh', 'p3 cbr 1200000', 'p1 cbr 4200000', 'p2 f', 'p3 cc', 'd db 2s3cAd', 'p1 cbr 1800000', 'p3 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #50 $10K Pot-Limit Omaha Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 7
+players = ['HALATENKO', 'MORRIS', 'GARZA']
+finishing_stacks = [13850000, 12600000, 17300000]
+_time = '0:17:54'
+
+[8]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000, 0]
+blinds_or_straddles = [300000, 600000, 0]
+min_bet = 600000
+starting_stacks = [18500000, 13250000, 12000000]
+actions = ['d dh p1 ????????', 'd dh p2 Ks9d4h2h', 'd dh p3 AhTc9c8s', 'p3 cc', 'p1 f', 'p2 cc', 'd db 9s2d7c', 'p2 cc', 'p3 cbr 1500000', 'p2 cbr 6600000', 'p3 cbr 11400000', 'p2 cc', 'p3 sm AhTc9c8s', 'p2 sm Ks9d4h2h', 'd db 8d', 'd db 5c']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #50 $10K Pot-Limit Omaha Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 8
+players = ['GARZA', 'HALATENKO', 'MORRIS']
+finishing_stacks = [18200000, 650000, 24900000]
+_time = '0:22:18'
+
+[9]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000, 0]
+blinds_or_straddles = [300000, 600000, 0]
+min_bet = 600000
+starting_stacks = [650000, 24900000, 18200000]
+actions = ['d dh p1 KhQh8d4h', 'd dh p2 QsQdJcTh', 'd dh p3 KsQc8h2s', 'p3 cc', 'p1 cbr 650000', 'p2 cc', 'p3 cc', 'd db 9s6h3s', 'p2 cc', 'p3 cc', 'd db 7c', 'p2 cc', 'p3 cc', 'd db 5s', 'p2 cc', 'p3 cc', 'p1 sm KhQh8d4h', 'p2 sm QsQdJcTh', 'p3 sm KsQc8h2s']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #50 $10K Pot-Limit Omaha Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 9
+players = ['HALATENKO', 'MORRIS', 'GARZA']
+finishing_stacks = [0, 23650000, 20100000]
+_time = '0:24:18'
+
+[10]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [20100000, 23650000]
+actions = ['d dh p1 AcKsQc8s', 'd dh p2 KhTd3h2c', 'p2 cc', 'p1 cbr 1800000', 'p2 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #50 $10K Pot-Limit Omaha Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 10
+players = ['GARZA', 'MORRIS']
+finishing_stacks = [20700000, 23050000]
+_time = '0:28:30'
+
+[11]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [23050000, 20700000]
+actions = ['d dh p1 Ah4s4c2s', 'd dh p2 Kc7h2h2d', 'p2 cc', 'p1 cc', 'd db Jh2cAs', 'p1 cbr 1000000', 'p2 cbr 2800000', 'p1 cc', 'd db 9d', 'p1 cc', 'p2 cbr 4500000', 'p1 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #50 $10K Pot-Limit Omaha Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 11
+players = ['MORRIS', 'GARZA']
+finishing_stacks = [19050000, 24700000]
+_time = '0:29:00'
+
+[12]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [24700000, 19050000]
+actions = ['d dh p1 AsQc9s5c', 'd dh p2 Kd6s5s3c', 'p2 cbr 1500000', 'p1 cbr 4500000', 'p2 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #50 $10K Pot-Limit Omaha Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 12
+players = ['GARZA', 'MORRIS']
+finishing_stacks = [26200000, 17550000]
+_time = '0:31:36'
+
+[13]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [12850000, 30900000]
+actions = ['d dh p1 Tc9h7s5c', 'd dh p2 AdAcTd6s', 'p2 cbr 1800000', 'p1 cc', 'd db 2c3s4d', 'p1 cc', 'p2 cc', 'd db Jh', 'p1 cbr 2200000', 'p2 cc', 'd db 5h', 'p1 cbr 8250000', 'p2 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #50 $10K Pot-Limit Omaha Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 13
+players = ['MORRIS', 'GARZA']
+finishing_stacks = [16850000, 26900000]
+_time = '0:33:22'
+
+[14]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [17350000, 26400000]
+actions = ['d dh p1 AdQc9d9c', 'd dh p2 As4s3h3d', 'p2 cc', 'p1 cbr 2400000', 'p2 cc', 'd db 4d2sQs', 'p1 cbr 5600000', 'p2 cbr 14200000', 'p1 cc', 'p2 sm As4s3h3d', 'p1 sm AdQc9d9c', 'd db 8c', 'd db 4c']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #50 $10K Pot-Limit Omaha Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 14
+players = ['MORRIS', 'GARZA']
+finishing_stacks = [0, 43750000]
+_time = '0:38:26'

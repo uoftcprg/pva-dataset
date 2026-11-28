@@ -1,0 +1,35 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [2330000, 8665000, 14790000, 815000, 4950000, 6830000]
+actions = ['d dh p1 ????', 'd dh p2 Jc8c', 'd dh p3 9d5d', 'd dh p4 Ad7c', 'd dh p5 4c3c', 'd dh p6 Qh9h', 'p3 f', 'p4 cbr 795000', 'p5 f', 'p6 f', 'p1 f', 'p2 cbr 1430000', 'p4 cc', 'p2 sm Jc8c', 'p4 sm Ad7c', 'd db Kd4h9s', 'd db Qc', 'd db 8h']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['DAVIDSON', 'STRELITZ', 'NATIVIDAD', 'DIXON', 'SEPIOL', 'AUSMUS']
+finishing_stacks = [2250000, 9560000, 14790000, 0, 4950000, 6830000]
+_time = '1:14:54'
+_note = '''Strelitz's 3-BET TO 815K (1:16:44) is only Dixon's all-in total (Dixon raised to 795K with 20K behind, 1:16:12) and below the 1.43M minimum re-raise; Dixon then calls ALL IN 815K (1:16:46), so the 3-bet is written as the minimum 1.43M and PokerKit returns the uncalled part. The pot of 1,870,000 (1:16:46) and Strelitz's 9,560,000 in the 1:18:06 TABLE match.'''
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [21575000, 16800000]
+actions = ['d dh p1 QsTs', 'd dh p2 Ah9h', 'p2 cc', 'p1 cc', 'd db 7h8sQc', 'p1 cc', 'p2 cbr 750000', 'p1 cbr 2300000', 'p2 cbr 3900000', 'p1 cbr 5500000', 'p2 cbr 16300000', 'p1 cc', 'p2 sm Ah9h', 'p1 sm QsTs', 'd db Js', 'd db 7s']
+event = '''WSOP 2024 Bracelet Events ｜ Event #23 $1.5K No-Limit Hold'em Shootout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['SEPIOL', 'NATIVIDAD']
+finishing_stacks = [38375000, 0]
+_time = '4:44:06'
+_note = '''Sepiol's flop 4-bet is shown first as 4-BET TO 4.6M (4:48:38-4:50:08), then the graphic resets to his RAISE TO 2.3M (4:50:10) and shows 4-BET TO 5.4M (4:50:38, pot 23,200,000); both are below the 5.5M minimum over Natividad's 3-bet to 3.9M, so it is written as 5.5M. Nothing after depends on it: Natividad shoves 16.3M and Sepiol calls (4:50:42, pot 34,100,000); turn Js (4:51:18), river 7s (4:51:34), Sepiol 38,375,000 in the 4:51:48 TABLE.'''

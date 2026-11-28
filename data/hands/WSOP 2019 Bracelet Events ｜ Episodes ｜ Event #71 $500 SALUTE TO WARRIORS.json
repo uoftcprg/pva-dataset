@@ -1,0 +1,576 @@
+[
+ {
+  "time": "0:01:48",
+  "variant": "NT",
+  "players": [
+   "YOON",
+   "SINGH",
+   "CANAN",
+   "KNACKSTEDT",
+   "ANNALORO",
+   "FABER",
+   "STARK",
+   "CARROLL"
+  ],
+  "starting_stacks": [
+   6850000,
+   2250000,
+   6175000,
+   2050000,
+   1275000,
+   7275000,
+   3650000,
+   13575000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 9d8h",
+   "d dh p2 Ad4h",
+   "d dh p3 KdTs",
+   "d dh p4 Kh7h",
+   "d dh p5 Ah5d",
+   "d dh p6 QhJs",
+   "d dh p7 9h5c",
+   "d dh p8 Kc2c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 600000",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1100000,
+  "error": null
+ },
+ {
+  "time": "0:03:30",
+  "variant": "NT",
+  "players": [
+   "CARROLL",
+   "YOON",
+   "SINGH",
+   "CANAN",
+   "KNACKSTEDT",
+   "ANNALORO",
+   "FABER",
+   "STARK"
+  ],
+  "starting_stacks": [
+   13175000,
+   7250000,
+   2750000,
+   5675000,
+   1550000,
+   775000,
+   8175000,
+   3750000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 6s4d",
+   "d dh p2 9c4h",
+   "d dh p3 Tc8s",
+   "d dh p4 Qd5s",
+   "d dh p5 8c6d",
+   "d dh p6 Js6h",
+   "d dh p7 3s3h",
+   "d dh p8 Ac7h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 600000",
+   "p8 cbr 3750000",
+   "p1 f",
+   "p2 f",
+   "p7 f"
+  ],
+  "pot": 4850000,
+  "error": null
+ },
+ {
+  "time": "0:05:54",
+  "variant": "NT",
+  "players": [
+   "YOON",
+   "SINGH",
+   "CANAN",
+   "KNACKSTEDT",
+   "ANNALORO",
+   "FABER",
+   "STARK",
+   "CARROLL"
+  ],
+  "starting_stacks": [
+   6850000,
+   2750000,
+   5675000,
+   1550000,
+   775000,
+   7575000,
+   4850000,
+   13075000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 3h2h",
+   "d dh p2 TsTd",
+   "d dh p3 KcQd",
+   "d dh p4 8c4d",
+   "d dh p5 Kd7c",
+   "d dh p6 JsJc",
+   "d dh p7 Qs9d",
+   "d dh p8 Tc8d",
+   "p3 cbr 500000",
+   "p4 f",
+   "p5 f",
+   "p6 cc",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 cbr 2550000",
+   "p3 f",
+   "p6 cc",
+   "d db 7s5s6s",
+   "d db Ah",
+   "d db 9s"
+  ],
+  "pot": 5900000,
+  "error": null
+ },
+ {
+  "time": "0:10:40",
+  "variant": "NT",
+  "players": [
+   "CANAN",
+   "KNACKSTEDT",
+   "FABER",
+   "STARK",
+   "CARROLL",
+   "YOON"
+  ],
+  "starting_stacks": [
+   4300000,
+   2300000,
+   10550000,
+   8300000,
+   13725000,
+   3925000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Jh8s",
+   "d dh p2 Ks8c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 2050000",
+   "p2 cc",
+   "d db 8d5c9h",
+   "d db Jd",
+   "d db Tc"
+  ],
+  "pot": 4350000,
+  "error": null
+ },
+ {
+  "time": "0:13:52",
+  "variant": "NT",
+  "players": [
+   "STARK",
+   "CARROLL",
+   "YOON",
+   "CANAN",
+   "FABER"
+  ],
+  "starting_stacks": [
+   7800000,
+   13725000,
+   4550000,
+   7875000,
+   9150000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Kh8c",
+   "d dh p2 6d5c",
+   "d dh p3 Qd8d",
+   "d dh p4 4h2d",
+   "d dh p5 KsJc",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 800000",
+   "p1 cc",
+   "p2 f",
+   "d db Jh3s5d",
+   "p1 cc",
+   "p5 cbr 800000",
+   "p1 cbr 2200000",
+   "p5 cbr 7000000",
+   "p1 f"
+  ],
+  "pot": 11300000,
+  "error": null
+ },
+ {
+  "time": "0:18:10",
+  "variant": "NT",
+  "players": [
+   "FABER",
+   "STARK",
+   "CARROLL",
+   "YOON",
+   "CANAN"
+  ],
+  "starting_stacks": [
+   13600000,
+   7225000,
+   11925000,
+   3925000,
+   6425000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p2 Ks5d",
+   "d dh p3 Ad6d",
+   "p3 cbr 625000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db Td4s5h",
+   "p2 cbr 775000",
+   "p3 cc",
+   "d db 5s",
+   "p2 cc",
+   "p3 cc",
+   "d db 2h",
+   "p2 cbr 2500000",
+   "p3 cc"
+  ],
+  "pot": 8175000,
+  "error": null
+ },
+ {
+  "time": "0:23:18",
+  "variant": "NT",
+  "players": [
+   "STARK",
+   "CARROLL",
+   "YOON",
+   "CANAN",
+   "FABER"
+  ],
+  "starting_stacks": [
+   11250000,
+   8025000,
+   3925000,
+   6425000,
+   13475000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 ThTd",
+   "d dh p2 7s7h",
+   "d dh p3 8h2s",
+   "d dh p4 6s3s",
+   "d dh p5 AhAd",
+   "p3 f",
+   "p4 f",
+   "p5 cc",
+   "p1 cbr 850000",
+   "p2 cbr 7725000",
+   "p5 cc",
+   "p1 f",
+   "d db 2h4dJd",
+   "d db 2d",
+   "d db 8d"
+  ],
+  "pot": 16600000,
+  "error": null
+ },
+ {
+  "time": "0:27:24",
+  "variant": "NT",
+  "players": [
+   "CANAN",
+   "FABER",
+   "STARK",
+   "YOON"
+  ],
+  "starting_stacks": [
+   6775000,
+   22350000,
+   10775000,
+   3175000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 6h6d",
+   "d dh p2 AsTd",
+   "d dh p3 KdJh",
+   "d dh p4 Js5h",
+   "p3 cbr 875000",
+   "p4 f",
+   "p1 cbr 6775000",
+   "p2 f",
+   "p3 cc",
+   "d db 4c2c7s",
+   "d db 3s",
+   "d db Th"
+  ],
+  "pot": 14200000,
+  "error": null
+ },
+ {
+  "time": "0:31:30",
+  "variant": "NT",
+  "players": [
+   "STARK",
+   "YOON",
+   "CANAN",
+   "FABER"
+  ],
+  "starting_stacks": [
+   7125000,
+   3000000,
+   14675000,
+   18300000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Qd5c",
+   "d dh p2 As4h",
+   "d dh p3 KsKh",
+   "d dh p4 Th9d",
+   "p3 cbr 800000",
+   "p4 cbr 1600000",
+   "p1 f",
+   "p2 f",
+   "p3 cbr 4800000",
+   "p4 cc",
+   "d db 7d3hTd",
+   "p3 cbr 9875000",
+   "p4 cc",
+   "d db 8c",
+   "d db 6s"
+  ],
+  "pot": 30350000,
+  "error": null
+ },
+ {
+  "time": "0:37:10",
+  "variant": "NT",
+  "players": [
+   "YOON",
+   "FABER",
+   "STARK"
+  ],
+  "starting_stacks": [
+   1675000,
+   33725000,
+   7700000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ks8h",
+   "d dh p2 6d2d",
+   "d dh p3 7d6s",
+   "p3 f",
+   "p1 cbr 1675000",
+   "p2 cc",
+   "d db 9hAs9s",
+   "d db 5c",
+   "d db 6h"
+  ],
+  "pot": 3850000,
+  "error": null
+ },
+ {
+  "time": "0:40:18",
+  "variant": "NT",
+  "players": [
+   "FABER",
+   "STARK"
+  ],
+  "starting_stacks": [
+   37050000,
+   6050000
+  ],
+  "antes": [
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   250000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 5h5c",
+   "d dh p2 7c3d",
+   "p2 cbr 6050000",
+   "p1 cc",
+   "d db 2c6d8s",
+   "d db 6s",
+   "d db 4d"
+  ],
+  "pot": 12600000,
+  "error": null
+ }
+]

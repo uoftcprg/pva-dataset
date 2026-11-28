@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000, 0, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [500000, 1000000, 0, 0, 0, 0, 0, 0, 0]
+min_bet = 1000000
+starting_stacks = [16500000, 14225000, 32950000, 12850000, 10650000, 7900000, 20200000, 22200000, 33100000]
+actions = ['d dh p1 QsQh', 'd dh p2 Jd8c', 'd dh p3 8s6d', 'd dh p4 9d4h', 'd dh p5 AdTd', 'd dh p6 Ac7c', 'd dh p7 Kd3s', 'd dh p8 8h6c', 'd dh p9 Ks5c', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 7900000', 'p7 f', 'p8 f', 'p9 f', 'p1 cc', 'p2 f', 'p6 sm Ac7c', 'p1 sm QsQh', 'd db 2dKc3d', 'd db 4s', 'd db 6s']
+event = '''WSOP 2024 Bracelet Events ｜ Event #36 $800 No-Limit Hold'em Deepstack'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['BABAYEV', 'MACHADO', 'MARGOLIN', 'COUDEN', 'RIOSVALLEJO', 'CHEN', 'HENDRIX', 'UVILA', 'ALLEN']
+finishing_stacks = [26400000, 12225000, 32950000, 12850000, 10650000, 0, 20200000, 22200000, 33100000]
+_time = '0:32:24'
+_note = '''Added the board, shown only on the full-screen GG Poker graphic: flop 2d Kc 3d (0:35:06), turn 4s (0:35:14), river 6s (0:35:42). Babayev's queens win; the header at 0:36:10 shows Babayev 26,400,000 and Chen gone.'''

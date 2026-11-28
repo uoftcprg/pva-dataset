@@ -1,0 +1,1000 @@
+{"frame": 5001, "corner": "OTHER: Monkey's Fist Poker Series? (partially visible text: \"Monkey's Fist\" with \"Poker Series\" beneath; reads \"Monkey's Fist\" / \"Poker Series\")", "players": "NONE"}
+{"frame": 5002, "players": "NONE", "corner": "OTHER: Monkey's Fist (partially visible sponsor text on table rail)", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 33,300,000 D\nKORNUTH 3,900,000 SB\nBLOM 15,900,000 BB"}
+{"frame": 5003, "corner": "OTHER: Monkey's Fist (poker room/sponsor logo text, \"Monkey Fist\" with \"Pun's Gaming\"-style subtext not fully legible)", "players": "NONE"}
+{"frame": 5004, "players": "NONE", "corner": "OTHER: 888poker, PokerGO"}
+{"frame": 5005, "players": "NONE", "table": "NONE", "corner": "OTHER: 888 poker"}
+{"frame": 5006, "players": "NONE", "corner": "OTHER: GGPoker"}
+{"frame": 5007, "corner": "OTHER: 888poker, GGPoker", "players": "NONE"}
+{"frame": 5008, "table": "NONE", "corner": "OTHER: 888poker", "players": "NONE"}
+{"frame": 5009, "corner": "OTHER: poker", "players": "NONE"}
+{"frame": 5010, "corner": "NONE", "players": "NONE"}
+{"frame": 5011, "players": "NONE", "corner": "NONE", "table": "NONE"}
+{"frame": 5012, "players": "NONE", "corner": "NONE"}
+{"frame": 5013, "players": "NONE", "corner": "NONE"}
+{"frame": 5014, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 33,300,000 D\nKORNUTH 3,900,000 SB\nBLOM 15,900,000 BB", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | 9s 8c | | 33M"}
+{"frame": 5015, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | 9s 8c | | 33M"}
+{"frame": 5016, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | ?? ?? | | \nAIDO | 9s 8c | RAISE TO 600K | 33M"}
+{"frame": 5017, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Ks 7d | 57% | \nAIDO | 9s 8c | RAISE TO 600K | 33M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 33,300,000 D\nKORNUTH 3,900,000 SB\nBLOM 15,900,000 BB"}
+{"frame": 5018, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Ks 7d | 57% | 3.8M\nAIDO | 9s 8c | RAISE TO 600K | 33M"}
+{"frame": 5019, "players": "KORNUTH | Ks 7d | | 3.8M\nAIDO | 9s 8c | RAISE TO 600K | 33M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5020, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 33,300,000 D\nKORNUTH 3,900,000 SB\nBLOM 15,900,000 BB", "players": "KORNUTH | Ks 7d | | 3.8M\nAIDO | 9s 8c | RAISE TO 600K | 33M"}
+{"frame": 5021, "players": "KORNUTH | Ks 7d | 57% | 3.8M\nAIDO | 9s 8c | RAISE TO 600K | 33M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5022, "players": "KORNUTH | Ks 7d | 3.8M\nAIDO | 9s 8c | RAISE TO 600K | 33M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5023, "players": "KORNUTH | Ks 7d | | 3.8M\nAIDO | 9s 8c | RAISE TO 600K | 33M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 33,300,000 D\nKORNUTH 3,900,000 SB\nBLOM 15,900,000 BB"}
+{"frame": 5024, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Ks 7d | FOLD | 3.8M\nBLOM | ?? ?? | | \nAIDO | 9s 8c | RAISE TO 600K | 33M"}
+{"frame": 5025, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 3c | | \nAIDO | 9s 8c | RAISE TO 600K | 33M"}
+{"frame": 5026, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 33,300,000 D\nKORNUTH 3,900,000 SB\nBLOM 15,900,000 BB", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 3c | | 15M\nAIDO | 9s 8c | RAISE TO 600K | 33M"}
+{"frame": 5027, "players": "BLOM | Ad 3c | CALL 300K | 15M\nAIDO | 9s 8c | RAISE TO 600K | 33M", "corner": "POT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5028, "players": "BLOM | Ad 3c | CALL 300K | 15M\nAIDO | 9s 8c | RAISE TO 600K | 33M", "corner": "POT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5029, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 33,300,000 D\nKORNUTH 3,900,000 SB\nBLOM 15,900,000 BB", "corner": "POT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 3c | CALL 300K | 15M\nAIDO | 9s 8c | RAISE TO 600K | 33M"}
+{"frame": 5030, "corner": "POT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 3c | CALL 300K | 15M\nAIDO | 9s 8c | RAISE TO 600K | 33M"}
+{"frame": 5031, "players": "NONE", "corner": "NONE"}
+{"frame": 5032, "corner": "BOARD: 9d Qc 4d\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 3c | 18% | 15M\nAIDO | 9s 8c | 82% | 33M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 33,300,000 D\nKORNUTH 3,900,000 SB\nBLOM 15,900,000 BB"}
+{"frame": 5033, "players": "BLOM | Ad 3c | CHECK | 15M\nAIDO | 9s 8c | (none) | 33M", "corner": "BOARD: 9d Qc 4d\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5034, "corner": "BOARD: 9d Qc 4d\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 3c | CHECK | 15M\nAIDO | 9s 8c | (empty) | 33M"}
+{"frame": 5035, "players": "BLOM | Ad 3c | CHECK | 15M\nAIDO | 9s 8c | (empty) | 33M", "corner": "BOARD: 9d Qc 4d\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 33,300,000 D\nKORNUTH 3,900,000 SB\nBLOM 15,900,000 BB"}
+{"frame": 5036, "corner": "BOARD: 9d Qc 4d\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 3c | CHECK | 15M\nAIDO | 9s 8c | (empty) | 33M"}
+{"frame": 5037, "corner": "BOARD: 9d Qc 4d\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 3c | CHECK | 15M\nAIDO | 9s 8c | (none) | 33M"}
+{"frame": 5038, "table": "NONE", "players": "The visible portion shows a WSOP logo and a partial card (a 4 of diamonds), but no player box with a name, action, or stack is visible in this frame. The frame is cropped to the lower-left corner, and the player information would need to appear here to transcribe it.\n\nNONE", "corner": "NONE"}
+{"frame": 5039, "players": "The frame shows only a fragment of a single graphic: a white rounded tag with \"WSOP\" written vertically, next to a partially visible card showing a red \"4\" and a diamond symbol. There is no name, action text, or stack count visible, and the rest of the box is cut off at the right edge of the frame.\n\nBecause this is not a complete player box, I can't reliably transcribe a player line. Partial read:\n\n| | | |\n|---|---|---|\n| (name not visible) | 4d (partially cut off; rank 4 and diamond suit visible) | (none visible) | (none visible) |\n\nIf you can provide a frame where the full player box is in view, I can transcribe it.", "corner": "NONE"}
+{"frame": 5040, "players": "BLOM | Ad 3c | BB | 15M\nAIDO | 9s 8c | D | 33M", "corner": "BOARD: 9d Qc 4d 9c\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5041, "players": "BLOM | Ad 3c | CHECK | 15M\nAIDO | 9s 8c | 100% | 33M", "corner": "BOARD: 9d Qc 4d 9c\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 33,300,000 D\nKORNUTH 3,900,000 SB\nBLOM 15,900,000 BB"}
+{"frame": 5042, "corner": "BOARD: 9d Qc 4d 9c\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 3c | CHECK | 15M\nAIDO | 9s 8c | 100% | 33M"}
+{"frame": 5043, "corner": "BOARD: 9d Qc 4d 9c\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 3c | CHECK | 15M\nAIDO | 9s 8c | (empty) | 33M"}
+{"frame": 5044, "players": "BLOM | Ad 3c | CHECK | 15M\nAIDO | 9s 8c | 33M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 33,300,000 D\nKORNUTH 3,900,000 SB\nBLOM 15,900,000 BB", "corner": "BOARD: 9d Qc 4d 9c\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5045, "corner": "BOARD: 9d Qc 4d 9c\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 3c | CHECK | 15M\nAIDO | 9s 8c | CHECK | 33M"}
+{"frame": 5046, "players": "The frame shows only a fragment of a WSOP-branded graphic at the right edge: a white box with \"WSOP\" written vertically and a partial card showing a red \"4\" with a diamond suit symbol. There is no visible player name, action text, or stack count, and the box is cut off at the edge of the frame, so I cannot read a complete player box.\n\nSince this crop does not contain a player box with a name, cards, action, or stack, my transcription is:\n\nNONE", "corner": "NONE"}
+{"frame": 5047, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 33,300,000 D\nKORNUTH 3,900,000 SB\nBLOM 15,900,000 BB", "corner": "BOARD: 9d Qc 4d 9c 6h\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 3c | | 15M\nAIDO | 9s 8c | | 33M"}
+{"frame": 5048, "players": "BLOM | Ad 3c | | 15M\nAIDO | 9s 8c | | 33M", "corner": "BOARD: 9d Qc 4d 9c 6h\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5049, "corner": "BOARD: 9d Qc 4d 9c 6h\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 3c | CHECK | 15M\nAIDO | 9s 8c | (none) | 33M"}
+{"frame": 5050, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 33,300,000 D\nKORNUTH 3,900,000 SB\nBLOM 15,900,000 BB", "corner": "BOARD: 9d Qc 4d 9c 6h\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 3c | CHECK | 15M\nAIDO | 9s 8c | (none) | 33M"}
+{"frame": 5051, "corner": "BOARD: 9d Qc 4d 9c 6h\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 3c | CHECK | 15M\nAIDO | 9s 8c | (none) | 33M"}
+{"frame": 5052, "corner": "BOARD: 9d Qc 4d 9c 6h\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 3c | CHECK | 15M\nAIDO | 9s 8c | (empty) | 33M"}
+{"frame": 5053, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 33,300,000 D\nKORNUTH 3,900,000 SB\nBLOM 15,900,000 BB", "players": "BLOM | Ad 3c | CHECK | 15M\nAIDO | 9s 8c | (none) | 33M", "corner": "BOARD: 9d Qc 4d 9c 6h\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5054, "players": "BLOM | Ad 3c | CHECK | 15M\nAIDO | 9s 8c | (empty) | 33M", "corner": "BOARD: 9d Qc 4d 9c 6h\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5055, "corner": "BOARD: 9d Qc 4d 9c 6h\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 3c | CHECK | 15M\nAIDO | 9s 8c | (none) | 33M"}
+{"frame": 5056, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 33,300,000 D\nKORNUTH 3,900,000 SB\nBLOM 15,900,000 BB", "corner": "BOARD: 9d Qc 4d 9c 6h\nPOT: 2,850,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 3c | CHECK | 15M\nAIDO | 9s 8c | BET 1.2M | 32M"}
+{"frame": 5057, "players": "BLOM | Ad 3c | CHECK | 15M\nAIDO | 9s 8c | BET 1.2M | 32M", "corner": "BOARD: 9d Qc 4d 9c 6h\nPOT: 2,850,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5058, "corner": "BOARD: 9d Qc 4d 9c 6h\nPOT: 2,850,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 3c | CHECK | 15M\nAIDO | 9s 8c | BET 1.2M | 32M"}
+{"frame": 5059, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 33,300,000 D\nKORNUTH 3,900,000 SB\nBLOM 15,900,000 BB", "players": "BLOM | Ad 3c | CHECK | 15M\nAIDO | 9s 8c | BET 1.2M | 32M", "corner": "BOARD: 9d Qc 4d 9c 6h\nPOT: 2,850,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5060, "corner": "BOARD: 9d Qc 4d 9c 6h\nPOT: 2,850,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 3c | CHECK | 15M\nAIDO | 9s 8c | BET 1.2M | 32M"}
+{"frame": 5061, "corner": "BOARD: 9d Qc 4d 9c 6h\nPOT: 2,850,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 3c | CHECK | 15M\nAIDO | 9s 8c | BET 1.2M | 32M"}
+{"frame": 5062, "corner": "BOARD: 9d Qc 4d 9c 6h\nPOT: 4,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 33,300,000 D\nKORNUTH 3,900,000 SB\nBLOM 15,900,000 BB", "players": "BLOM | Ad 3c | CALL 1.2M | 14M\nAIDO | 9s 8c | \u2713 2.25M | 36M"}
+{"frame": 5063, "corner": "BOARD: 9d Qc 4d 9c 6h\nPOT: 4,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 3c | CALL 1.2M | 14M\nAIDO | 9s 8c | \u2713 2.25M | 36M"}
+{"frame": 5064, "corner": "BOARD: 9d Qc 4d 9c 6h\nPOT: 4,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 3c | CALL 1.2M | 14M\nAIDO | 9s 8c | \u2713 2.25M | 36M"}
+{"frame": 5065, "players": "BLOM | Ad 3c | CALL 1.2M | 14M\nAIDO | 9s 8c | \u2713 2.25M | 36M", "corner": "BOARD: 9d Qc 4d 9c 6h\nPOT: 4,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 33,300,000 D\nKORNUTH 3,900,000 SB\nBLOM 15,900,000 BB"}
+{"frame": 5066, "players": "BLOM | Ad 3c | CALL 1.2M | 14M\nAIDO | 9s 8c | \u2713 2.25M | 36M", "corner": "BOARD: 9d Qc 4d 9c 6h\nPOT: 4,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5067, "players": "BLOM | Ad 3c | CALL 1.2M | 14M\nAIDO | 9s 8c | \u2713 2.25M | 36M", "corner": "BOARD: 9d Qc 4d 9c 6h\nPOT: 4,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5068, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,550,000 BB\nKORNUTH 3,750,000 D\nBLOM 13,800,000 SB", "players": "BLOM | Ad 3c | CALL 1.2M | 14M\nAIDO | 9s 8c | \u2713 2.25M | 36M", "corner": "OTHER: DOUBLE TAP POKER"}
+{"frame": 5069, "corner": "NONE", "players": "NONE"}
+{"frame": 5070, "corner": "NONE", "players": "NONE"}
+{"frame": 5071, "players": "NONE", "corner": "OTHER: Monkey Fight (sponsor logo \"MonkeyFight Really Fantasy Sports\" repeated on the table rail)", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,550,000 BB\nKORNUTH 3,750,000 D\nBLOM 13,800,000 SB"}
+{"frame": 5072, "players": "NONE", "corner": "OTHER: MonkeyKill (partially visible sponsor text, likely \"MonkeyBall\" or similar; not fully legible)"}
+{"frame": 5073, "players": "NONE", "corner": "OTHER: Monkey Vault (Monkey Vault Poker Series)"}
+{"frame": 5074, "corner": "OTHER: MonkeyKing Poker (sponsor text, partially visible: \"MonkeyVault\" / \"Monkey Vault\", \"Media Creating Sponsors\" style small caption)", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,550,000 BB\nKORNUTH 3,750,000 D\nBLOM 13,800,000 SB", "players": "NONE"}
+{"frame": 5075, "corner": "OTHER: Monkey Fist Poker Sponsors", "players": "NONE"}
+{"frame": 5076, "corner": "OTHER: OCTOPI POKER", "players": "NONE"}
+{"frame": 5077, "players": "NONE", "corner": "NONE", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,550,000 BB\nKORNUTH 3,750,000 D\nBLOM 13,800,000 SB"}
+{"frame": 5078, "players": "NONE", "corner": "NONE"}
+{"frame": 5079, "corner": "NONE", "players": "NONE"}
+{"frame": 5080, "corner": "OTHER: GG POKER", "players": "The lower-left corner of this frame shows no player boxes with names, cards, actions, or stacks. The visible overlays are only the \"GG POKER\" branding strips on the table edge, so my reply is:\n\nNONE", "table": "HEADER: BLINDS 150K/300K - 300K (BB)\nAIDO 35,550,000 BB\nKORNUTH 3,750,000 D\nBLOM 13,800,000 SB"}
+{"frame": 5081, "players": "NONE", "corner": "OTHER: GG POKER"}
+{"frame": 5082, "players": "KORNUTH | Jd 2s | |", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5083, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,550,000 BB\nKORNUTH 3,750,000 D\nBLOM 13,800,000 SB", "players": "KORNUTH | Jd 2s | | 3.8M"}
+{"frame": 5084, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "Kornuth | Jd 2s | | 3.8M"}
+{"frame": 5085, "players": "KORNUTH | Jd 2s | FOLD | 3.8M", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5086, "players": "BLOM | Qc 4s | | SB", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,550,000 BB\nKORNUTH 3,750,000 D\nBLOM 13,800,000 SB", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5087, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Qc 4s | | 14M"}
+{"frame": 5088, "players": "BLOM | Qc 4s | | 14M", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5089, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,550,000 BB\nKORNUTH 3,750,000 D\nBLOM 13,800,000 SB", "players": "BLOM | Qc 4s | CALL 150K | 14M\nAIDO | 10s 7d | |", "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5090, "players": "BLOM | Qc 4s | CALL 150K | 14M\nAIDO | 10s 7d | (none) | 35M", "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5091, "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Qc 4s | CALL 150K | 14M\nAIDO | 10s 7d | (empty) | 35M"}
+{"frame": 5092, "players": "BLOM | Qc 4s | CALL 150K | 14M\nAIDO | 10s 7d | (none) | 35M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,550,000 BB\nKORNUTH 3,750,000 D\nBLOM 13,800,000 SB", "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5093, "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Qc 4s | CALL 150K | 14M\nAIDO | 10s 7d | (none) | 35M"}
+{"frame": 5094, "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Qc 4s | CALL 150K | 14M\nAIDO | 10s 7d | (none) | 35M"}
+{"frame": 5095, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,550,000 BB\nKORNUTH 3,750,000 D\nBLOM 13,800,000 SB", "players": "BLOM | Qc 4s | CALL 150K | 14M\nAIDO | 10s 7d | RAISE TO 1M | 34M", "corner": "POT: 1,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5096, "players": "BLOM | Qc 4s | FOLD | 14M\nAIDO | 10s 7d | \u2713 300K | 36M", "corner": "POT: 1,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5097, "players": "BLOM | Qc 4s | FOLD | 14M\nAIDO | 10s 7d | \u2713 300K | 36M", "corner": "POT: 1,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5098, "players": "NONE", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,850,000 SB\nKORNUTH 3,750,000 BB\nBLOM 13,500,000 D", "corner": "OTHER: Monkey Fat (Monkey Fist?) \u2014 text on table rail reads \"Monkey Fist\" / \"Monkey Fat\" with partial logo; best reading: Monkey Fist"}
+{"frame": 5099, "corner": "OTHER: Mothers Fat (Mother's Cookies?) \u2014 text on table rail reads \"Mothers Fat\" with smaller text below, partially legible", "players": "NONE"}
+{"frame": 5100, "players": "The visible portion shows a man in dark clothing and glasses seated at a table, with red-and-black card-back graphics and a partial banner reading \"Montecasino\" or similar along the bottom edge. The lower-left corner of this frame does not contain a readable player box: the only overlay text visible is a partial fragment (\"TY\") and the bottom banner, with no name, cards, action, or stack legible in a player box.\n\nNONE", "corner": "OTHER: Mont Ca... (partial text on the table rail, e.g. \"MonteCarlo\" logo, partially visible)"}
+{"frame": 5101, "corner": "OTHER: OCTOPI POKER", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,850,000 SB\nKORNUTH 3,750,000 BB\nBLOM 13,500,000 D", "players": "NONE"}
+{"frame": 5102, "corner": "OTHER: POKER (partial logos visible, e.g. \"...POKER\" at top)", "players": "NONE"}
+{"frame": 5103, "corner": "OTHER: PokerStars / POKER (partial, cropped text along the top edge)", "players": "NONE"}
+{"frame": 5104, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,850,000 SB\nKORNUTH 3,750,000 BB\nBLOM 13,500,000 D", "corner": "OTHER: OCTOPI POKER", "players": "NONE"}
+{"frame": 5105, "players": "NONE", "corner": "OTHER: OCTOPI POKER"}
+{"frame": 5106, "corner": "OTHER: OCTOPI POKER", "players": "NONE"}
+{"frame": 5107, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,850,000 SB\nKORNUTH 3,750,000 BB\nBLOM 13,500,000 D", "corner": "OTHER: MoneyWell (partial logo text, \"...Money...\", \"...Money Well\" with tagline \"...Cash Gaming Sports\" or similar)", "players": "The frame shows only a player seated at a table with red card-back graphics and a partial \"MauDven\"-style logo at the bottom right. There is no visible player box in the lower-left corner with name, cards, action, or stack text. The only readable text is a partial \"ITY\" fragment on the red graphic, which is not a player box.\n\nNONE"}
+{"frame": 5108, "players": "NONE", "corner": "OTHER: MoneyGuts (partial logo text, likely \"MoneyGuts\")"}
+{"frame": 5109, "corner": "OTHER: Monkey Fist (Monkey Fist Poker sponsor logo text, e.g. \"Monkey Fist\" / \"Poker Gaming Spotlight\" style branding)", "players": "NONE"}
+{"frame": 5110, "corner": "OTHER: Monkey Fist (partial sponsor logo, \"Monkey Fist\" text visible on the table rail)", "players": "NONE", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,850,000 SB\nKORNUTH 3,750,000 BB\nBLOM 13,500,000 D"}
+{"frame": 5111, "players": "BLOM | ?? | |", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5112, "players": "BLOM | 9h 5h | |", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5113, "players": "BLOM | 9h 5h | | 14M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,850,000 SB\nKORNUTH 3,750,000 BB\nBLOM 13,500,000 D", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5114, "players": "BLOM | 9h 5h | | 14M", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5115, "players": "BLOM | 9h 5h | | 14M", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5116, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | 9h 5h | | 14M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,850,000 SB\nKORNUTH 3,750,000 BB\nBLOM 13,500,000 D"}
+{"frame": 5117, "players": "AIDO | Qh Js | 64% | \nBLOM | 9h 5h | RAISE TO 600K | 13M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5118, "players": "AIDO | Qh Js | 64% | 36M\nBLOM | 9h 5h | 35% RAISE TO 600K | 13M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5119, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,850,000 SB\nKORNUTH 3,750,000 BB\nBLOM 13,500,000 D", "players": "AIDO | Qh Js | (none) | 36M\nBLOM | 9h 5h | RAISE TO 600K | 13M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5120, "players": "AIDO | Qh Js | | 36M\nBLOM | 9h 5h | RAISE TO 600K | 13M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5121, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qh Js | | 36M\nBLOM | 9h 5h | RAISE TO 600K | 13M"}
+{"frame": 5122, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,850,000 SB\nKORNUTH 3,750,000 BB\nBLOM 13,500,000 D", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jh 2h | | \nBLOM | 9h 5h | RAISE TO 600K | 13M"}
+{"frame": 5123, "players": "KORNUTH | Jh 2h | 59% | 3.2M\nBLOM | 9h 5h | RAISE TO 600K | 13M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5124, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jh 2h | 59% | 3.2M\nBLOM | 9h 5h | RAISE TO 600K | 13M"}
+{"frame": 5125, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,850,000 SB\nKORNUTH 3,750,000 BB\nBLOM 13,500,000 D", "players": "KORNUTH | Jh 2h | 59% | 3.2M\nBLOM | 9h 5h | RAISE TO 600K | 13M"}
+{"frame": 5126, "players": "KORNUTH | Jh 2h | 59% | 3.2M\nBLOM | 9h 5h | RAISE TO 600K | 13M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5127, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jh 2h | 59% | 3.2M\nBLOM | 9h 5h | RAISE TO 600K | 13M"}
+{"frame": 5128, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,850,000 SB\nKORNUTH 3,750,000 BB\nBLOM 13,500,000 D", "players": "KORNUTH | Jh 2h | 59% | 3.2M\nBLOM | 9h 5h | RAISE TO 600K | 13M"}
+{"frame": 5129, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jh 2h | (none) | 3.2M\nBLOM | 9h 5h | RAISE TO 600K | 13M"}
+{"frame": 5130, "players": "KORNUTH | Jh 2h | | 3.2M\nBLOM | 9h 5h | RAISE TO 600K | 13M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5131, "players": "KORNUTH | Jh 2h | CALL 300K | 2.9M\nBLOM | 9h 5h | RAISE TO 600K | 13M", "corner": "POT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,850,000 SB\nKORNUTH 3,750,000 BB\nBLOM 13,500,000 D"}
+{"frame": 5132, "corner": "POT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jh 2h | CALL 300K | 2.9M\nBLOM | 9h 5h | RAISE TO 600K | 13M"}
+{"frame": 5133, "players": "KORNUTH | Jh 2h | CALL 300K | 2.9M\nBLOM | 9h 5h | RAISE TO 600K | 13M", "corner": "POT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5134, "table": "NONE", "players": "The image shows only a small part of the frame: a WSOP-branded card-protector/dealer button area on the right, with a partially visible King of Diamonds and a hand. There are no player name boxes, action text, or stack counts visible in this crop.\n\nNONE", "corner": "NONE"}
+{"frame": 5135, "corner": "NONE", "players": "The visible portion shows only a partial WSOP logo and a sliver of a card (a 5 of clubs) at the right edge. There are no player name boxes, actions, or stack counts visible in this frame.\n\nNONE"}
+{"frame": 5136, "corner": "BOARD: Kd 2d 5c\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jh 2h | CHECK | 2.9M\nBLOM | 9h 5h | | 13M"}
+{"frame": 5137, "players": "KORNUTH | Jh 2h | CHECK | 2.9M\nBLOM | 9h 5h | (none) | 13M", "corner": "BOARD: Kd 2d 5c\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,850,000 SB\nKORNUTH 3,750,000 BB\nBLOM 13,500,000 D"}
+{"frame": 5138, "players": "KORNUTH | Jh 2h | CHECK | 2.9M\nBLOM | 9h 5h | | 13M", "corner": "BOARD: Kd 2d 5c\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K No-Limit Hold'em"}
+{"frame": 5139, "corner": "BOARD: Kd 2d 5c\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jh 2h | CHECK | 2.9M\nBLOM | 9h 5h | (no action shown) | 13M"}
+{"frame": 5140, "corner": "BOARD: Kd 2d 5c\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,850,000 SB\nKORNUTH 3,750,000 BB\nBLOM 13,500,000 D", "players": "KORNUTH | Jh 2h | CHECK | 2.9M\nBLOM | 9h 5h | (none) | 13M"}
+{"frame": 5141, "players": "KORNUTH | Jh 2h | CHECK | 2.9M\nBLOM | 9h 5h | (none) | 13M", "corner": "BOARD: Kd 2d 5c\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5142, "corner": "BOARD: Kd 2d 5c\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jh 2h | CHECK | 2.9M\nBLOM | 9h 5h | BET 450K | 12M"}
+{"frame": 5143, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,850,000 SB\nKORNUTH 3,750,000 BB\nBLOM 13,500,000 D", "players": "KORNUTH | Jh 2h | CHECK | 2.9M\nBLOM | 9h 5h | BET 450K | 12M", "corner": "BOARD: Kd 2d 5c\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5144, "players": "KORNUTH | Jh 2h | CHECK | 2.9M\nBLOM | 9h 5h | BET 450K | 12M", "corner": "BOARD: Kd 2d 5c\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5145, "corner": "BOARD: Kd 2d 5c\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jh 2h | CHECK | 2.9M\nBLOM | 9h 5h | BET 450K | 12M"}
+{"frame": 5146, "corner": "BOARD: Kd 2d 5c\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jh 2h | CHECK | 2.9M\nBLOM | 9h 5h | BET 450K | 12M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,850,000 SB\nKORNUTH 3,750,000 BB\nBLOM 13,500,000 D"}
+{"frame": 5147, "players": "KORNUTH | Jh 2h | CHECK | 2.9M\nBLOM | 9h 5h | BET 450K | 12M", "corner": "BOARD: Kd 2d 5c\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5148, "players": "KORNUTH | Jh 2h | CHECK | 2.9M\nBLOM | 9h 5h | BET 450K | 12M", "corner": "BOARD: Kd 2d 5c\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5149, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,850,000 SB\nKORNUTH 3,750,000 BB\nBLOM 13,500,000 D", "corner": "BOARD: Kd 2d 5c\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jh 2h | CHECK | 2.9M\nBLOM | 9h 5h | BET 450K | 12M"}
+{"frame": 5150, "corner": "BOARD: Kd 2d 5c\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jh 2h | CHECK | 2.9M\nBLOM | 9h 5h | BET 450K | 12M"}
+{"frame": 5151, "players": "KORNUTH | Jh 2h | ALL IN 2.85M | \nBLOM | 9h 5h | BET 450K | 12M", "corner": "BOARD: Kd 2d 5c\nPOT: 4,950,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5152, "corner": "BOARD: Kd 2d 5c\nPOT: 4,950,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jh 2h | ALL IN 2.85M | \nBLOM | 9h 5h | BET 450K | 12M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,850,000 SB\nKORNUTH 3,750,000 BB\nBLOM 13,500,000 D"}
+{"frame": 5153, "corner": "BOARD: Kd 2d 5c\nPOT: 4,950,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jh 2h | ALL IN 2.85M |\nBLOM | 9h 5h | BET 450K | 12M"}
+{"frame": 5154, "corner": "BOARD: Kd 2d 5c\nPOT: 4,950,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jh 2h | ALL IN 2.85M | \nBLOM | 9h 5h | BET 450K | 12M"}
+{"frame": 5155, "players": "KORNUTH | Jh 2h | ALL IN 2.85M |\nBLOM | 9h 5h | BET 450K | 12M", "corner": "BOARD: Kd 2d 5c\nPOT: 4,950,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,850,000 SB\nKORNUTH 3,750,000 BB\nBLOM 13,500,000 D"}
+{"frame": 5156, "corner": "BOARD: Kd 2d 5c\nPOT: 4,950,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jh 2h | ALL IN 2.85M | BB\nBLOM | 9h 5h | BET 450K | 12M"}
+{"frame": 5157, "players": "KORNUTH | Jh 2h | ALL IN 2.85M |\nBLOM | 9h 5h | BET 450K | 12M", "corner": "BOARD: Kd 2d 5c\nPOT: 4,950,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5158, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,850,000 SB\nKORNUTH 3,750,000 BB\nBLOM 13,500,000 D", "players": "KORNUTH | Jh 2h | ALL IN 2.85M | \nBLOM | 9h 5h | BET 450K | 12M", "corner": "BOARD: Kd 2d 5c\nPOT: 4,950,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5159, "players": "KORNUTH | Jh 2h | ALL IN 2.85M | \nBLOM | 9h 5h | BET 450K | 12M", "corner": "BOARD: Kd 2d 5c\nPOT: 4,950,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5160, "corner": "BOARD: Kd 2d 5c\nPOT: 4,950,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jh 2h | ALL IN 2.85M | \nBLOM | 9h 5h | BET 450K | 12M"}
+{"frame": 5161, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,850,000 SB\nKORNUTH 3,750,000 BB\nBLOM 13,500,000 D", "corner": "BOARD: Kd 2d 5c\nPOT: 4,950,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jh 2h | ALL IN 2.85M | \nBLOM | 9h 5h | BET 450K | 12M"}
+{"frame": 5162, "corner": "BOARD: Kd 2d 5c\nPOT: 4,950,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jh 2h | ALL IN 2.85M | \nBLOM | 9h 5h | BET 450K | 12M"}
+{"frame": 5163, "corner": "BOARD: Kd 2d 5c\nPOT: 4,950,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jh 2h | \u2713 1.2M | 5M\nBLOM | 9h 5h | FOLD | 12M"}
+{"frame": 5164, "corner": "BOARD: Kd 2d 5c\nPOT: 4,950,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jh 2h | \u2713 1.2M | 5M\nBLOM | 9h 5h | FOLD | 12M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,850,000 SB\nKORNUTH 3,750,000 BB\nBLOM 13,500,000 D"}
+{"frame": 5165, "corner": "BOARD: Kd 2d 5c\nPOT: 4,950,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jh 2h | \u2713 1.2M | 5M\nBLOM | 9h 5h | FOLD | 12M"}
+{"frame": 5166, "players": "KORNUTH | Jh 2h | \u2713 1.2M | 5M\nBLOM | 9h 5h | FOLD | 12M", "corner": "BOARD: Kd 2d 5c\nPOT: 4,950,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5167, "table": "NONE", "players": "NONE", "corner": "OTHER: Monkey's Fist Mothership Poker (partial sponsor logo text)"}
+{"frame": 5168, "corner": "OTHER: Monkey Gold (sponsor logo)", "players": "NONE"}
+{"frame": 5169, "players": "NONE", "corner": "OTHER: Monkey's Fist (sponsor logo on table)"}
+{"frame": 5170, "players": "NONE", "table": "NONE", "corner": "OTHER: Motley's Grill (sponsor logo, \"Motley's Grill\" with tagline text)"}
+{"frame": 5171, "corner": "OTHER: Monkey Circle (partial logo, likely \"Monkey Ca...\" / \"Monkey Zone\" style sponsor) \u2014 cannot read fully", "players": "NONE"}
+{"frame": 5172, "corner": "NONE", "players": "NONE"}
+{"frame": 5173, "table": "NONE", "players": "I can't make out any player boxes in this frame. What's visible is a vertical strip of four white card-like shapes on a dark red background, plus a dark panel on the right with partial text reading \"CA...\", \"FIN...\", \"WI...\", and \"BR...\", and a small \"POKER\" logo at the top. The text is cut off and the card shapes contain no readable ranks or suits, so I can't transcribe names, cards, actions, or stacks.\n\nNONE", "corner": "NONE"}
+{"frame": 5174, "players": "NONE", "corner": "NONE"}
+{"frame": 5175, "corner": "NONE", "players": "NONE"}
+{"frame": 5176, "corner": "NONE", "players": "I can't make out any player boxes in this frame. The image shows a vertical strip of white rounded shapes on the left (apparently a chip or bar-like graphic, not readable text or cards), and on the right a dark panel with partial letters \"CA\", \"FIN\", \"WI\", \"BR\" and a \"POKER\" logo, cut off at the frame edge. There are no legible player names, cards, actions, or stacks.\n\nNONE", "table": "NONE"}
+{"frame": 5177, "corner": "NONE", "players": "NONE"}
+{"frame": 5178, "players": "NONE", "corner": "NONE"}
+{"frame": 5179, "corner": "NONE", "table": "NONE", "players": "NONE"}
+{"frame": 5180, "players": "NONE", "corner": "NONE"}
+{"frame": 5181, "corner": "NONE", "players": "The visible portion shows only fragments of text on the right edge: \"CA\", \"FIN\", \"WI\", \"BR\" along a dark panel with a \"POKER\" logo above. There are no complete player boxes, names, cards, actions, or stacks legible in this crop, and the red vertical strip on the left is an unrelated lit element.\n\nI can't reliably reconstruct the full player boxes from these partial letters, so I can't transcribe them accurately. A wider or uncropped frame would allow a proper transcription."}
+{"frame": 5182, "table": "NONE", "players": "NONE", "corner": "NONE"}
+{"frame": 5183, "players": "NONE", "corner": "NONE"}
+{"frame": 5184, "players": "NONE", "corner": "NONE"}
+{"frame": 5185, "corner": "OTHER: GGPOKER", "players": "NONE", "table": "NONE"}
+{"frame": 5186, "players": "KORNUTH | 9c 8c | SB | 4.8M", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5187, "players": "KORNUTH | 9c 8c | | 4.8M", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5188, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB", "players": "KORNUTH | 9c 8c | CALL 150K | 4.7M\nBLOM | 4c 2d | (none) | (none)", "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5189, "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CALL 150K | 4.7M\nBLOM | 4c 2d | | 12M"}
+{"frame": 5190, "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CALL 150K | 4.7M\nBLOM | 4c 2d | (empty) | 12M"}
+{"frame": 5191, "players": "KORNUTH | 9c 8c | CALL 150K | 4.7M\nBLOM | 4c 2d | (none) | 12M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB", "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5192, "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CALL 150K | 4.7M\nBLOM | 4c 2d | | 12M"}
+{"frame": 5193, "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CALL 150K | 4.7M\nBLOM | 4c 2d | | 12M"}
+{"frame": 5194, "corner": "POT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CALL 150K | 4.7M\nBLOM | 4c 2d | RAISE TO 1.05 | 11M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB"}
+{"frame": 5195, "corner": "POT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CALL 150K | 4.7M\nBLOM | 4c 2d | RAISE TO 1.05M | 11M"}
+{"frame": 5196, "corner": "POT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CALL 150K | 4.7M\nBLOM | 4c 2d | RAISE TO 1.05M | 11M"}
+{"frame": 5197, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB", "players": "KORNUTH | 9c 8c | CALL 150K | 4.7M\nBLOM | 4c 2d | RAISE TO 1.05M | 11M", "corner": "POT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5198, "players": "KORNUTH | 9c 8c | CALL 150K | 4.7M\nBLOM | 4c 2d | RAISE TO 1.05M | 11M", "corner": "POT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5199, "players": "KORNUTH | 9c 8c | CALL 150K | 4.7M\nBLOM | 4c 2d | RAISE TO 1.05M | 11M", "corner": "POT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5200, "corner": "POT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB", "players": "KORNUTH | 9c 8c | CALL 150K | 4.7M\nBLOM | 4c 2d | RAISE TO 1.05M | 11M"}
+{"frame": 5201, "corner": "POT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CALL 150K | 4.7M\nBLOM | 4c 2d | RAISE TO 1.05M | 11M"}
+{"frame": 5202, "players": "KORNUTH | 9\u2663 8\u2663 | CALL 150K | 4.7M\nBLOM | 4\u2663 2\u2666 | RAISE TO 1.05M | 11M", "corner": "POT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5203, "corner": "POT: 2,400,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB", "players": "KORNUTH | 9c 8c | CALL 750K | 3.9M\nBLOM | 4c 2d | RAISE TO 1.05M | 11M"}
+{"frame": 5204, "corner": "POT: 2,400,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CALL 750K | 3.9M\nBLOM | 4c 2d | RAISE TO 1.05M | 11M"}
+{"frame": 5205, "corner": "POT: 2,400,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CALL 750K | 3.9M\nBLOM | 4c 2d | RAISE TO 1.05M | 11M"}
+{"frame": 5206, "corner": "POT: 2,400,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CALL 750K | 3.9M\nBLOM | 4c 2d | RAISE TO 1.05M | 11M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB"}
+{"frame": 5207, "corner": "NONE", "players": "The frame shows only a fragment: a \"WSOP\" logo on a white panel and part of a box with a partially visible card (a jack of spades, \"J\u2660\", cut off at the right edge). There is no visible player name, action text, or stack count, and the box is cropped at the frame's right edge, so a full player box cannot be read.\n\nSince this is the lower-left corner per your description, the visible content doesn't include a complete player box. Here is the best partial read:\n\n| NAME | CARDS | ACTION | STACK |\n|---|---|---|---|\n| | Js (partially visible, cropped) | | |\n\nIf you can share the full frame or a frame showing the complete player box, I can transcribe it properly."}
+{"frame": 5208, "players": "The visible portion shows only a partial WSOP logo and the edge of a card box with a partially visible card (an \"8\" with a heart). There is no readable player name, action text, or stack count in this frame, and the box is cut off at the right edge of the image.\n\nBecause this is only a corner of the frame and the player box is cropped, I can't reliably transcribe a full player entry. The only partial card visible is an 8 of hearts (8h), but the box is cut off, so I can't confirm it belongs to a complete player line.\n\nNONE", "corner": "NONE"}
+{"frame": 5209, "corner": "BOARD: 10c Js 8h\nPOT: 2,400,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | 96% | 3.9M\nBLOM | 4c 2d | 2% | 11M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB"}
+{"frame": 5210, "players": "KORNUTH | 9c 8c | 96% | 3.9M\nBLOM | 4c 2d | 2% | 11M", "corner": "BOARD: 10c Js 8h\nPOT: 2,400,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5211, "players": "KORNUTH | 9c 8c | 96% | 3.9M\nBLOM | 4c 2d | 2% | 11M", "corner": "BOARD: 10c Js 8h\nPOT: 2,400,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5212, "corner": "BOARD: 10c Js 8h\nPOT: 2,400,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB", "players": "KORNUTH | 9c 8c | 96% | 3.9M\nBLOM | 4c 2d | 2% | 11M"}
+{"frame": 5213, "players": "KORNUTH | 9c 8c | 96% | 3.9M\nBLOM | 4c 2d | 2% | 11M", "corner": "BOARD: 10c Js 8h\nPOT: 2,400,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5214, "players": "KORNUTH | 9\u2663 8\u2663 | CHECK | 3.9M\nBLOM | 4\u2663 2\u2666 | | 11M", "corner": "BOARD: 10c Js 8h\nPOT: 2,400,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5215, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB", "corner": "BOARD: 10c Js 8h\nPOT: 2,400,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.9M\nBLOM | 4c 2d | | 11M"}
+{"frame": 5216, "players": "KORNUTH | 9c 8c | CHECK | 3.9M\nBLOM | 4c 2d | | 11M", "corner": "BOARD: 10c Js 8h\nPOT: 2,400,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5217, "corner": "BOARD: 10c Js 8h\nPOT: 2,400,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.9M\nBLOM | 4c 2d | | 11M"}
+{"frame": 5218, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB", "corner": "BOARD: 10c Js 8h\nPOT: 3,000,0\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.9M\nBLOM | 4c 2d | BET 600K | 11M"}
+{"frame": 5219, "corner": "BOARD: 10c Js 8h\nPOT: 3,000,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.9M\nBLOM | 4c 2d | BET 600K | 11M"}
+{"frame": 5220, "players": "KORNUTH | 9c 8c | CHECK | 3.9M\nBLOM | 4c 2d | BET 600K | 11M", "corner": "BOARD: 10c Js 8h\nPOT: 3,000,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5221, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB", "players": "KORNUTH | 9c 8c | CHECK | 3.9M\nBLOM | 4c 2d | BET 600K | 11M", "corner": "BOARD: 10c Js 8h\nPOT: 3,000,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5222, "corner": "BOARD: 10c Js 8h\nPOT: 3,000,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.9M\nBLOM | 4c 2d | BET 600K | 11M"}
+{"frame": 5223, "players": "KORNUTH | 9c 8c | CHECK | 3.9M\nBLOM | 4c 2d | BET 600K | 11M", "corner": "BOARD: 10c Jc 8h\nPOT: 3,000,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5224, "corner": "BOARD: 10c Js 8h\nPOT: 3,000,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.9M\nBLOM | 4c 2d | BET 600K | 11M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB"}
+{"frame": 5225, "players": "KORNUTH | 9c 8c | CHECK | 3.9M\nBLOM | 4c 2d | BET 600K | 11M", "corner": "BOARD: 10c Js 8h\nPOT: 3,000,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5226, "players": "KORNUTH | 9c 8c | CHECK | 3.9M\nBLOM | 4c 2d | BET 600K | 11M", "corner": "BOARD: 10c Js 8h\nPOT: 3,000,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5227, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB", "corner": "BOARD: 10c Js 8h\nPOT: 3,000,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.9M\nBLOM | 4c 2d | BET 600K | 11M"}
+{"frame": 5228, "corner": "BOARD: 10c Js 8h\nPOT: 3,000,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.9M\nBLOM | 4c 2d | BET 600K | 11M"}
+{"frame": 5229, "players": "KORNUTH | 9c 8c | CHECK | 3.9M\nBLOM | 4c 2d | BET 600K | 11M", "corner": "BOARD: 10c Js 8h\nPOT: 3,000,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5230, "table": "HEADER: BLINDS 150K/300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB", "corner": "BOARD: 10c Js 8h\nPOT: 3,000,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.9M\nBLOM | 4c 2d | BET 600K | 11M"}
+{"frame": 5231, "corner": "BOARD: 10c Js 8h\nPOT: 3,000,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.9M\nBLOM | 4c 2d | BET 600K | 11M"}
+{"frame": 5232, "players": "KORNUTH | 9c 8c | CALL 600K | 3.3M\nBLOM | 4c 2d | BET 600K | 11M", "corner": "BOARD: 10c Js 8h\nPOT: 3,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5233, "corner": "NONE", "players": "The visible portion shows a WSOP-branded card graphic with an 8 of hearts (8\u2665) partially visible, but this is not a player box. There is no player name, action text, or stack count visible in this frame, and the image is cropped so the rest of the card is cut off.\n\nNONE", "table": "NONE"}
+{"frame": 5234, "corner": "BOARD: 10c Js 8h 6s\nPOT: 3,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | 100% | 3.3M\nBLOM | 4c 2d | | 11M"}
+{"frame": 5235, "corner": "BOARD: 10c Js 8h 6s\nPOT: 3,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | 100% | 3.3M\nBLOM | 4c 2d | | 11M"}
+{"frame": 5236, "corner": "BOARD: 10c Js 8h 6s\nPOT: 3,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | | 11M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB"}
+{"frame": 5237, "players": "NONE", "corner": "NONE"}
+{"frame": 5238, "corner": "NONE", "players": "NONE"}
+{"frame": 5239, "table": "NONE", "players": "NONE", "corner": "NONE"}
+{"frame": 5240, "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | | 11M", "corner": "BOARD: 10c Js 8h 6s\nPOT: 3,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5241, "corner": "BOARD: 10c Js 8h 6s\nPOT: 3,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | (none) | 11M"}
+{"frame": 5242, "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | | 11M", "corner": "BOARD: 10c Js 8h 6s\nPOT: 3,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB"}
+{"frame": 5243, "corner": "BOARD: 10c Js 8h 6s\nPOT: 3,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | | 11M"}
+{"frame": 5244, "corner": "BOARD: 10c Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9\u2663 8\u2663 | CHECK | 3.3M\nBLOM | 4\u2663 2\u2666 | BET 1.45M | 9.1M"}
+{"frame": 5245, "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | BET 1.45M | 9.1M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB", "corner": "BOARD: 10c Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5246, "corner": "BOARD: 10c Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | BET 1.45M | 9.1M"}
+{"frame": 5247, "corner": "BOARD: 10c Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | BET 1.45M | 9.1M"}
+{"frame": 5248, "corner": "BOARD: 10c Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | BET 1.45M | 9.1M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB"}
+{"frame": 5249, "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | BET 1.45M | 9.1M", "corner": "BOARD: 10c Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5250, "corner": "BOARD: 10c Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | BET 1.45M | 9.1M"}
+{"frame": 5251, "corner": "BOARD: 10c Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9\u2663 8\u2663 | CHECK | 3.3M\nBLOM | 4\u2663 2\u2666 | BET 1.45M | 9.1M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB"}
+{"frame": 5252, "corner": "BOARD: 10c Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | BET 1.45M | 9.1M"}
+{"frame": 5253, "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | BET 1.45M | 9.1M", "corner": "BOARD: 10c Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5254, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB", "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | BET 1.45M | 9.1M", "corner": "BOARD: 10c Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5255, "corner": "BOARD: 10c Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | BET 1.45M | 9.1M"}
+{"frame": 5256, "corner": "BOARD: 10c Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | BET 1.45M | 9.1M"}
+{"frame": 5257, "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | BET 1.45M | 9.1M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB", "corner": "BOARD: Tc Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5258, "corner": "BOARD: 10c Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | BET 1.45M | 9.1M"}
+{"frame": 5259, "corner": "BOARD: 10c Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | BET 1.45M | 9.1M"}
+{"frame": 5260, "corner": "BOARD: 10c Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K/300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB", "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | BET 1.45M | 9.1M"}
+{"frame": 5261, "corner": "BOARD: 10c Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | BET 1.45M | 9.1M"}
+{"frame": 5262, "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | BET 1.45M | 9.1M", "corner": "BOARD: 10c Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5263, "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | BET 1.45M | 9.1M", "corner": "BOARD: Tc Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB"}
+{"frame": 5264, "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | BET 1.45M | 9.1M", "corner": "BOARD: 10c Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5265, "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | BET 1.45M | 9.1M", "corner": "BOARD: 10c Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5266, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB", "corner": "BOARD: 10c Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | BET 1.45M | 9.1M"}
+{"frame": 5267, "players": "KORNUTH | 9c 8c | CHECK | 3.3M\nBLOM | 4c 2d | BET 1.45M | 9.1M", "corner": "BOARD: 10c Js 8h 6s\nPOT: 5,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5268, "corner": "BOARD: 10c Js 8h 6s\nPOT: 6,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CALL 1.45M | 1.9M\nBLOM | 4c 2d | BET 1.45M | 9.1M"}
+{"frame": 5269, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB", "corner": "BOARD: 10c Js 8h 6s\nPOT: 6,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CALL 1.45M | 1.9M\nBLOM | 4c 2d | BET 1.45M | 9.1M"}
+{"frame": 5270, "corner": "BOARD: 10c Js 8h 6s\nPOT: 6,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | CALL 1.45M | 1.9M\nBLOM | 4c 2d | BET 1.45M | 9.1M"}
+{"frame": 5271, "corner": "NONE", "players": "The visible frame shows only a WSOP logo and a partial card (8 of hearts, with what appears to be another heart at the edge), not a player box. The lower-left corner of the frame is dark with no name, action, or stack text.\n\nNONE"}
+{"frame": 5272, "players": "The frame shows only a WSOP logo and a partial card (8 of hearts, cut off at the right edge). There are no player boxes visible in this crop of the lower-left corner.\n\nNONE", "corner": "NONE", "table": "NONE"}
+{"frame": 5273, "players": "The frame shows only a WSOP logo tile with a partial card (an 8 of hearts, with the rest cut off at the right edge). There are no player name boxes, action text, or stack values visible in this crop.\n\nNONE", "corner": "NONE"}
+{"frame": 5274, "players": "KORNUTH | 9c 8c | 100% | 1.9M\nBLOM | 4c 2d | | 9.1M", "corner": "BOARD: 10c Js 8h 6s Qd\nPOT: 6,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5275, "corner": "BOARD: 10c Js 8h 6s Qd\nPOT: 6,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | SB | 1.9M\nBLOM | 4c 2d | BB | 9.1M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB"}
+{"frame": 5276, "corner": "BOARD: 10c Js 8h 6s Qd\nPOT: 6,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | 100% | 1.9M\nBLOM | 4c 2d | | 9.1M"}
+{"frame": 5277, "players": "KORNUTH | 9c 8c | 100% | 1.9M\nBLOM | 4c 2d | | 9.1M", "corner": "BOARD: 10c Js 8h 6s Qd\nPOT: 6,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5278, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB", "players": "KORNUTH | 9c 8c | 100% | 1.9M\nBLOM | 4c 2d | | 9.1M", "corner": "BOARD: 10c Js 8h 6s Qd\nPOT: 6,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5279, "players": "KORNUTH | 9c 8c | 100% | 1.9M\nBLOM | 4c 2d | | 9.1M", "corner": "BOARD: 10c Js 8h 6s Qd\nPOT: 6,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5280, "corner": "BOARD: 10c Js 8h 6s Qd\nPOT: 6,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | SB | 1.9M\nBLOM | 4c 2d | BB | 9.1M"}
+{"frame": 5281, "players": "KORNUTH | 9c 8c | 100% | 1.9M\nBLOM | 4c 2d | | 9.1M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB", "corner": "BOARD: 10c Js 8h 6s Qd\nPOT: 6,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5282, "corner": "BOARD: 10c Js 8h 6s Qd\nPOT: 6,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | SB | 1.9M\nBLOM | 4c 2d | BB | 9.1M"}
+{"frame": 5283, "corner": "BOARD: 10c Js 8h 6s Qd\nPOT: 6,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | SB | 1.9M\nBLOM | 4c 2d | BB | 9.1M"}
+{"frame": 5284, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB", "corner": "BOARD: 10c Js 8h 6s Qd\nPOT: 6,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | SB | 1.9M\nBLOM | 4c 2d | BB | 9.1M"}
+{"frame": 5285, "corner": "BOARD: 10c Js 8h 6s Qd\nPOT: 6,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | SB | 1.9M\nBLOM | 4c 2d | BB | 9.1M"}
+{"frame": 5286, "players": "KORNUTH | 9c 8c | | 1.9M\nBLOM | 4c 2d | | 9.1M", "corner": "BOARD: 10c Js 8h 6s Qd\nPOT: 6,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5287, "players": "KORNUTH | 9c 8c | 100% | 1.9M\nBLOM | 4c 2d | | 9.1M", "corner": "BOARD: 10c Js 8h 6s Qd\nPOT: 6,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB"}
+{"frame": 5288, "corner": "BOARD: 10c Js 8h 6s Qd\nPOT: 6,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | 100% | 1.9M\nBLOM | 4c 2d | | 9.1M"}
+{"frame": 5289, "corner": "BOARD: Tc Js 8h 6s Qd\nPOT: 8,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | BET 1.8M | 50K\nBLOM | 4c 2d | | 9.1M"}
+{"frame": 5290, "corner": "BOARD: Tc Js 8h 6s Qd\nPOT: 8,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | \u2713 3.4M | 8.4M\nBLOM | 4c 2d | FOLD | 9.1M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 4,950,000 SB\nBLOM 12,450,000 BB"}
+{"frame": 5291, "players": "KORNUTH | 9c 8c | \u2713 3.4M | 8.4M\nBLOM | 4c 2d | FOLD | 9.1M", "corner": "BOARD: 10c Js 8h 6s Qd\nPOT: 8,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5292, "corner": "POT: 8,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9c 8c | \u2713 3.4M | 8.4M\nBLOM | 4c 2d | FOLD | 9.1M"}
+{"frame": 5293, "players": "NONE", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 BB\nKORNUTH 8,350,000 D\nBLOM 9,050,000 SB", "corner": "NONE"}
+{"frame": 5294, "players": "NONE", "corner": "NONE"}
+{"frame": 5295, "players": "NONE", "corner": "NONE"}
+{"frame": 5296, "players": "NONE", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 BB\nKORNUTH 8,350,000 D\nBLOM 9,050,000 SB", "corner": "NONE"}
+{"frame": 5297, "players": "NONE", "corner": "NONE"}
+{"frame": 5298, "players": "NONE", "corner": "OTHER: OCTO POKER"}
+{"frame": 5299, "corner": "OTHER: Mothers Hill (partial, sponsor banner text)", "players": "NONE", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 BB\nKORNUTH 8,350,000 D\nBLOM 9,050,000 SB"}
+{"frame": 5300, "players": "NONE", "corner": "OTHER: Mother's Hill Poker (partial text: \"Mother's Hill\" / \"Mother's Hill Poker\")"}
+{"frame": 5301, "players": "NONE", "corner": "OTHER: Mother's Hill (partial sponsor text across the top)"}
+{"frame": 5302, "corner": "OTHER: Mothers Hill (sponsor signage, top of frame)", "table": "HEADER: BLINDS 150K/300K - 300K (BB)\nAIDO 35,700,000 BB\nKORNUTH 8,350,000 D\nBLOM 9,050,000 SB", "players": "NONE"}
+{"frame": 5303, "players": "NONE", "corner": "OTHER: Mothey Hill (sponsor banner, partially visible)"}
+{"frame": 5304, "players": "NONE", "corner": "OTHER: Mothey's Gift / Mothey's Gift Smoke Sports (partially legible branding on the table mat and rail)"}
+{"frame": 5305, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 BB\nKORNUTH 8,350,000 D\nBLOM 9,050,000 SB", "players": "KORNUTH | ?? ?? | |", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5306, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9h 7h | |"}
+{"frame": 5307, "players": "KORNUTH | 9h 7h | | 8.4M", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5308, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9h 7h | | 8.4M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 BB\nKORNUTH 8,350,000 D\nBLOM 9,050,000 SB"}
+{"frame": 5309, "players": "KORNUTH | 9h 7h | | 8.4M", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5310, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9h 7h | | 8.4M"}
+{"frame": 5311, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9h 7h | | 8.4M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 BB\nKORNUTH 8,350,000 D\nBLOM 9,050,000 SB"}
+{"frame": 5312, "players": "KORNUTH | 9h 7h |  | 8.4M", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5313, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 9h 7h | | 8.4M"}
+{"frame": 5314, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 BB\nKORNUTH 8,350,000 D\nBLOM 9,050,000 SB", "players": "BLOM |  | SB |\nKORNUTH | 9h 7h | RAISE TO 600K | 7.8M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5315, "players": "BLOM | Jh 7c | | \nKORNUTH | 9h 7h | RAISE TO 600K | 7.8M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5316, "players": "BLOM | Jh 7c | | 8.9M\nKORNUTH | 9h 7h | RAISE TO 600K | 7.8M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5317, "players": "BLOM | Jh 7c | FOLD | 8.9M\nAIDO | Ah 2s | | \nKORNUTH | 9h 7h | RAISE TO 600K | 7.8M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 BB\nKORNUTH 8,350,000 D\nBLOM 9,050,000 SB", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5318, "players": "AIDO | Ah 2s | | 35M\nKORNUTH | 9h 7h | RAISE TO 600K | 7.8M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5319, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Ah 2s | | 35M\nKORNUTH | 9h 7h | RAISE TO 600K | 7.8M"}
+{"frame": 5320, "players": "AIDO | Ah 2s | | 35M\nKORNUTH | 9h 7h | RAISE TO 600K | 7.8M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 BB\nKORNUTH 8,350,000 D\nBLOM 9,050,000 SB"}
+{"frame": 5321, "players": "AIDO | Ah 2s | | 35M\nKORNUTH | 9h 7h | RAISE TO 600K | 7.8M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5322, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Ah 2s | | 35M\nKORNUTH | 9h 7h | RAISE TO 600K | 7.8M"}
+{"frame": 5323, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Ah 2s | | 35M\nKORNUTH | 9h 7h | RAISE TO 600K | 7.8M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 BB\nKORNUTH 8,350,000 D\nBLOM 9,050,000 SB"}
+{"frame": 5324, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Ah 2s | | 35M\nKORNUTH | 9h 7h | RAISE TO 600K | 7.8M"}
+{"frame": 5325, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Ah 2s | | 35M\nKORNUTH | 9h 7h | RAISE TO 600K | 7.8M"}
+{"frame": 5326, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Ah 2s | | 35M\nKORNUTH | 9h 7h | RAISE TO 600K | 7.8M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 BB\nKORNUTH 8,350,000 D\nBLOM 9,050,000 SB"}
+{"frame": 5327, "players": "AIDO | Ah 2s | | 35M\nKORNUTH | 9h 7h | RAISE TO 600K | 7.8M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5328, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Ah 2s | | 35M\nKORNUTH | 9h 7h | RAISE TO 600K | 7.8M"}
+{"frame": 5329, "players": "AIDO | Ah 2s | | 35M\nKORNUTH | 9h 7h | RAISE TO 600K | 7.8M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 BB\nKORNUTH 8,350,000 D\nBLOM 9,050,000 SB", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5330, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Ah 2s | (none) | 35M\nKORNUTH | 9h 7h | RAISE TO 600K | 7.8M"}
+{"frame": 5331, "corner": "POT: 3,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Ah 2s | 3-BET TO 2M | 33M\nKORNUTH | 9h 7h | RAISE TO 600K | 7.8M"}
+{"frame": 5332, "corner": "POT: 3,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Ah 2s | 3-BET TO 2M | 33M\nKORNUTH | 9h 7h | RAISE TO 600K | 7.8M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 BB\nKORNUTH 8,350,000 D\nBLOM 9,050,000 SB"}
+{"frame": 5333, "corner": "POT: 3,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Ah 2s | 3-BET TO 2M | 33M\nKORNUTH | 9h 7h | RAISE TO 600K | 7.8M"}
+{"frame": 5334, "players": "AIDO | Ah 2s | 3-BET TO 2M | 33M\nKORNUTH | 9h 7h | RAISE TO 600K | 7.8M", "corner": "POT: 3,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5335, "corner": "POT: 3,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 BB\nKORNUTH 8,350,000 D\nBLOM 9,050,000 SB", "players": "AIDO | Ah 2s | 3-BET TO 2M | 33M\nKORNUTH | 9h 7h | RAISE TO 600K | 7.8M"}
+{"frame": 5336, "players": "AIDO | Ah 2s | 3-BET TO 2M | 33M\nKORNUTH | 9h 7h | RAISE TO 600K | 7.8M", "corner": "POT: 3,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5337, "players": "AIDO | Ah 2s | 750K | 36M\nKORNUTH | 9h 7h | FOLD | 7.8M", "corner": "POT: 3,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5338, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 BB\nKORNUTH 8,350,000 D\nBLOM 9,050,000 SB", "corner": "POT: 3,050,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Ah 2s | \u2713 750K | 36M\nKORNUTH | 9h 7h | FOLD | 7.8M"}
+{"frame": 5339, "corner": "OTHER: partially visible sponsor/logo text on the left (not legible)", "players": "NONE"}
+{"frame": 5340, "corner": "NONE", "players": "NONE"}
+{"frame": 5341, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 36,450,000 SB\nKORNUTH 7,750,000 BB\nBLOM 8,900,000 D", "corner": "NONE", "players": "NONE"}
+{"frame": 5342, "corner": "OTHER: OCTOPI POKER", "players": "NONE"}
+{"frame": 5343, "players": "NONE", "corner": "OTHER: OCTOPI POKER"}
+{"frame": 5344, "corner": "OTHER: OCTOPI POKER", "players": "NONE", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 36,450,000 SB\nKORNUTH 7,750,000 BB\nBLOM 8,900,000 D"}
+{"frame": 5345, "corner": "OTHER: OCTOPI POKER", "players": "NONE"}
+{"frame": 5346, "players": "NONE", "corner": "OTHER: OCTOPI POKER"}
+{"frame": 5347, "table": "NONE", "players": "The visible portion shows a player in the lower-left area with red card backs and a partial logo reading \"Mother...\" at the bottom right edge, but no player name boxes, card faces, action text, or stack counts are visible in this frame.\n\nNONE", "corner": "OTHER: MonkeyFish (partial text on table rail, \"Monkey\" and \"Fish\" visible)"}
+{"frame": 5348, "corner": "OTHER: MoneyGRAM / Poker branding (partial text, e.g. \"Money... World's Leading Sports\")", "players": "NONE"}
+{"frame": 5349, "corner": "OTHER: MoneyGram Poker / MoneyGram Online Poker Sports", "players": "NONE"}
+{"frame": 5350, "table": "NONE", "corner": "OTHER: MoneyGuy Poker Sports", "players": "NONE"}
+{"frame": 5351, "corner": "OTHER: MonkeyKnife Fights / MonkeyKnife Fights? Not legible; the visible text reads \"MonkeyVault\" with the subtext \"Monkey Vault Sports\" appearing on the table rail.\n\nCorrection, transcribing only what is clearly visible:\n\nOTHER: MonkeyVault (MonkeyVault Sports)", "players": "NONE"}
+{"frame": 5352, "corner": "NONE", "players": "NONE"}
+{"frame": 5353, "table": "NONE", "corner": "NONE", "players": "NONE"}
+{"frame": 5354, "players": "NONE", "corner": "NONE"}
+{"frame": 5355, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Kh 6c | | 8.9M"}
+{"frame": 5356, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 36,450,000 SB\nKORNUTH 7,750,000 BB\nBLOM 8,900,000 D", "players": "AIDO | ?? ?? | | \nBLOM | Kh 6c | FOLD | 8.9M"}
+{"frame": 5357, "players": "AIDO | Jc 6d | |", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5358, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Jc 6d | | 36M"}
+{"frame": 5359, "players": "AIDO | Jc 6d | | 36M", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 36,450,000 SB\nKORNUTH 7,750,000 BB\nBLOM 8,900,000 D"}
+{"frame": 5360, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Jc 6d | SB | 36M"}
+{"frame": 5361, "players": "AIDO | Jc 6d | (none) | 36M", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5362, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 36,450,000 SB\nKORNUTH 7,750,000 BB\nBLOM 8,900,000 D", "players": "AIDO | Jc 6d | | 36M", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5363, "players": "AIDO | Jc 6d | CALL 150K | 36M\nKORNUTH | ?? ?? | (no action) |", "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5364, "players": "AIDO | Jc 6d | CALL 150K | 36M\nKORNUTH | 10c 8h | (none) |", "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5365, "players": "AIDO | Jc 6d | CALL 150K | 36M\nKORNUTH | 10c 8h | (none) | 7.2M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 36,450,000 SB\nKORNUTH 7,750,000 BB\nBLOM 8,900,000 D", "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5366, "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Jc 6d | CALL 150K | 36M\nKORNUTH | 10c 8h | (none) | 7.2M"}
+{"frame": 5367, "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Jc 6d | CALL 150K | 36M\nKORNUTH | 10c 8h | CHECK | 7.2M"}
+{"frame": 5368, "players": "AIDO | Jc 6d | CALL 150K | 36M\nKORNUTH | 10c 8h | CHECK | 7.2M", "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 36,450,000 SB\nKORNUTH 7,750,000 BB\nBLOM 8,900,000 D"}
+{"frame": 5369, "players": "AIDO | Jc 6d | CALL 150K | 36M\nKORNUTH | 10c 8h | CHECK | 7.2M", "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5370, "players": "NONE", "corner": "NONE"}
+{"frame": 5371, "table": "NONE", "players": "The frame shows only a partial graphic: a white-and-black WSOP logo panel on the left and a card with an ace of hearts (partially cut off) at the edge. There is no visible player name, action text, or stack count, and the cards are cut off at the right edge of the frame, so no player box is fully visible.\n\nNONE", "corner": "NONE"}
+{"frame": 5372, "corner": "BOARD: 4h 10s Ah\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Jc 6d | 13% | 36M\nKORNUTH | 10c 8h | 87% | 7.2M"}
+{"frame": 5373, "corner": "BOARD: 4h 10s Ah\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Jc 6d | 13% | 36M\nKORNUTH | 10c 8h | 87% | 7.2M"}
+{"frame": 5374, "players": "AIDO | Js 6d | (none) | 36M\nKORNUTH | Tc 8h | (none) | 7.2M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 36,450,000 SB\nKORNUTH 7,750,000 BB\nBLOM 8,900,000 D", "corner": "BOARD: 4h 10s Ah\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5375, "corner": "BOARD: 4h 10s Ah\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Jc 6d | 13% | 36M\nKORNUTH | Tc 8h | 87% | 7.2M"}
+{"frame": 5376, "corner": "BOARD: 4h 10s Ah\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Jc 6d | 13% | 36M\nKORNUTH | 10c 8h | 87% | 7.2M"}
+{"frame": 5377, "corner": "BOARD: 4h 10s Ah\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 36,450,000 SB\nKORNUTH 7,750,000 BB\nBLOM 8,900,000 D", "players": "AIDO | Jc 6d | 13% | 36M\nKORNUTH | 10c 8h | 87% | 7.2M"}
+{"frame": 5378, "corner": "BOARD: 4h 10s Ah\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Js 6d | | 36M\nKORNUTH | 10c 8h | | 7.2M"}
+{"frame": 5379, "players": "AIDO | Jc 6d | CHECK | 36M\nKORNUTH | 10c 8h | (no action shown) | 7.2M", "corner": "BOARD: 4h 10s Ah\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5380, "players": "AIDO | Jc 6d | 7% | 36M\nKORNUTH | Tc 8h | 93% | 7.2M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 36,450,000 SB\nKORNUTH 7,750,000 BB\nBLOM 8,900,000 D", "corner": "BOARD: 4h 10s Ah 5c\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5381, "players": "The visible portion shows a WSOP logo badge and a partial card (Ace of hearts), but no player boxes with names, actions, or stacks are visible in this frame. The image is cropped to the upper-right area of what appears to be a graphic, and the lower-left region shows only a dark background with a red line.\n\nNONE", "corner": "NONE"}
+{"frame": 5382, "players": "AIDO | Jc 6d | 7% | 36M\nKORNUTH | 10c 8h | 93% | 7.2M", "corner": "BOARD: 4h Ts Ah 5c\nPOT: 900,000\nOTHER: 2024 WSOP - $50K No-Limit Hold'em"}
+{"frame": 5383, "players": "AIDO | Jc 6d | 7% | 36M\nKORNUTH | 10c 8h | 93% | 7.2M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 36,450,000 SB\nKORNUTH 7,750,000 BB\nBLOM 8,900,000 D", "corner": "BOARD: 4h Ts Ah 5c\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5384, "corner": "BOARD: 4h 10s Ah 5c\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Jc 6d | 7% | 36M\nKORNUTH | 10c 8h | 93% | 7.2M"}
+{"frame": 5385, "corner": "BOARD: 4h Ts Ah 5c\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Jc 6d | 7% | 36M\nKORNUTH | 10c 8h | 93% | 7.2M"}
+{"frame": 5386, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 36,450,000 SB\nKORNUTH 7,750,000 BB\nBLOM 8,900,000 D", "players": "AIDO | Js 6d | 7% | 36M\nKORNUTH | 10c 8h | 93% | 7.2M", "corner": "BOARD: 4h Ts Ah 5c\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5387, "players": "AIDO | Jc 6d | 7% | 36M\nKORNUTH | 10c 8h | 93% | 7.2M", "corner": "BOARD: 4h Ts Ah 5c\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5388, "corner": "BOARD: 4h Ts Ah 5c\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Jc 6d | 7% | 36M\nKORNUTH | 10c 8h | 93% | 7.2M"}
+{"frame": 5389, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 36,450,000 SB\nKORNUTH 7,750,000 BB\nBLOM 8,900,000 D", "corner": "BOARD: 4h Ts Ah 5c\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Jc 6d | 7% | 36M\nKORNUTH | 10c 8h | 93% | 7.2M"}
+{"frame": 5390, "players": "AIDO | Jc 6d | 7% | 36M\nKORNUTH | Tc 8h | 93% | 7.2M", "corner": "BOARD: 4h Ts Ah 5c\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5391, "players": "AIDO | Jc 6d | 7% | 36M\nKORNUTH | 10c 8h | 93% | 7.2M", "corner": "BOARD: 4h Ts Ah 5c\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5392, "corner": "BOARD: 4h 10s Ah 5c\nPOT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 36,450,000 SB\nKORNUTH 7,750,000 BB\nBLOM 8,900,000 D", "players": "AIDO | Jc 6d | BET 450K | 36M\nKORNUTH | 10c 8h | (no action shown) | 7.2M"}
+{"frame": 5393, "players": "AIDO | Jc 6d | BET 450K | 36M\nKORNUTH | 10c 8h | (none) | 7.2M", "corner": "BOARD: 4h Tc Ah 5c\nPOT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5394, "corner": "BOARD: 4h Ts Ah 5c\nPOT: 1,350,000\nOTHER: OCTOPOKER; 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Jc 6d | BET 450K | 36M\nKORNUTH | 10c 8h | (none) | 7.2M"}
+{"frame": 5395, "players": "AIDO | Jc 6d | BET 450K | 36M\nKORNUTH | 10c 8h | (none) | 7.2M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 36,450,000 SB\nKORNUTH 7,750,000 BB\nBLOM 8,900,000 D", "corner": "BOARD: 4h 10s Ah 5c\nPOT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5396, "players": "AIDO | Jc 6d | BET 450K | 36M\nKORNUTH | 10c 8h | (none) | 7.2M", "corner": "BOARD: 4h Ts Ah 5c\nPOT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5397, "corner": "BOARD: 4h 10s Ah 5c\nPOT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Jc 6d | BET 450K | 36M\nKORNUTH | 10c 8h | (none) | 7.2M"}
+{"frame": 5398, "players": "AIDO | Jc 6d | BET 450K | 36M\nKORNUTH | 10c 8h | CALL 450K | 6.7M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 36,450,000 SB\nKORNUTH 7,750,000 BB\nBLOM 8,900,000 D", "corner": "BOARD: 4h Th As 5c\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5399, "corner": "BOARD: 4h 10s Ah 5c\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Jc 6d | BET 450K | 36M\nKORNUTH | 10c 8h | CALL 450K | 6.7M"}
+{"frame": 5400, "corner": "NONE", "players": "The visible portion shows a WSOP logo and a partial card with an ace of hearts, but no player name, action text, or stack count is visible in this frame. This appears to be a graphic element rather than a player box.\n\nNONE"}
+{"frame": 5401, "corner": "NONE", "players": "The visible portion shows a WSOP logo tab and a card with an ace of hearts (Ah), but no player name, action text, or stack count is visible. This appears to be a graphic element rather than a player box, and the frame is cropped so the rest of the content is out of view.\n\nNONE", "table": "NONE"}
+{"frame": 5402, "corner": "BOARD: 4h Ts Ah 5c 3s\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Jc 6d | | 36M\nKORNUTH | 10c 8h | | 6.7M"}
+{"frame": 5403, "players": "AIDO | Jc 6d | | 36M\nKORNUTH | 10c 8h | | 6.7M", "corner": "BOARD: 4h Ts Ah 5c 3s\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5404, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 36,450,000 SB\nKORNUTH 7,750,000 BB\nBLOM 8,900,000 D", "players": "AIDO | Jc 6d | | 36M\nKORNUTH | 10c 8h | | 6.7M", "corner": "BOARD: 4h 10s Ah 5c 3s\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5405, "players": "AIDO | Jc 6d | | 36M\nKORNUTH | 10c 8h | | 6.7M", "corner": "BOARD: 4h Ts Ah 5c 3s\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5406, "corner": "BOARD: 4h Ts Ah 5c 3s\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Jc 6d | SB | 36M\nKORNUTH | 10c 8h | BB | 6.7M"}
+{"frame": 5407, "players": "AIDO | Jc 6d | | 36M\nKORNUTH | 10c 8h | | 6.7M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 36,450,000 SB\nKORNUTH 7,750,000 BB\nBLOM 8,900,000 D", "corner": "BOARD: 4h Ts Ah 5c 3s\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5408, "corner": "BOARD: 4h Ts Ah 5c 3s\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Jc 6d | | 36M\nKORNUTH | 10c 8h | | 6.7M"}
+{"frame": 5409, "players": "AIDO | Jc 6d | | 36M\nKORNUTH | 10c 8h | | 6.7M", "corner": "BOARD: 4h Ts Ah 5c 3s\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5410, "corner": "BOARD: 4h Ts Ah 5c 3s\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Jc 6d | CHECK | 36M\nKORNUTH | 10c 8h | \u2713 750K | 8.5M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 36,450,000 SB\nKORNUTH 7,750,000 BB\nBLOM 8,900,000 D"}
+{"frame": 5411, "players": "AIDO | Jc 6d | CHECK | 36M\nKORNUTH | 10c 8h | \u2713 750K | 8.5M", "corner": "BOARD: 4h Ts Ah 5c 3s\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5412, "corner": "BOARD: 4h Td Ah 5c 3s\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Jc 6d | CHECK | 36M\nKORNUTH | 10c 8h | \u2713 750K | 8.5M"}
+{"frame": 5413, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 36,450,000 SB\nKORNUTH 7,750,000 BB\nBLOM 8,900,000 D", "players": "AIDO | Jc 6d | CHECK | 36M\nKORNUTH | 10c 8h | 750K | 8.5M", "corner": "BOARD: 4h Th As 5c 3s\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5414, "corner": "BOARD: 4h Ts Ah 5c 3s\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Jc 6d | CHECK | 36M\nKORNUTH | 10c 8h | \u2713 750K | 8.5M"}
+{"frame": 5415, "players": "NONE", "corner": "OTHER: OCTOPI POKER"}
+{"frame": 5416, "players": "NONE", "corner": "OTHER: OCTOPI POKER", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 8,500,000 SB\nBLOM 8,900,000 BB"}
+{"frame": 5417, "players": "NONE", "corner": "OTHER: OCTOPI POKER"}
+{"frame": 5418, "corner": "OTHER: OCTOPI POKER", "players": "NONE"}
+{"frame": 5419, "players": "NONE", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 8,500,000 SB\nBLOM 8,900,000 BB", "corner": "OTHER: Mohegan Sun (partial, \"Mohegan Sun\" logo on table rail)"}
+{"frame": 5420, "corner": "OTHER: Monkey Ball (partial sponsor text)", "players": "NONE"}
+{"frame": 5421, "players": "NONE", "corner": "OTHER: Monkey Fill (poker hand/table sponsor logo on table rail)"}
+{"frame": 5422, "corner": "OTHER: Mothers Hill Poker / Mothers Hill (sponsor text on the table rail)", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 8,500,000 SB\nBLOM 8,900,000 BB", "players": "NONE"}
+{"frame": 5423, "players": "NONE", "corner": "OTHER: MonkeyKnife Fight (partially visible, \"Monkey\" and \"Fight\" text on table rail)"}
+{"frame": 5424, "corner": "OTHER: MonkeyTilt Poker Sports", "players": "The frame shows only a partial view of a player seated at a table, with a red-and-black card-back graphic and a small partial logo (\"Monte...\" / \"Hea...\" text) in the lower right. No player name box, cards, action text, or stack count is visible in this crop.\n\nNONE"}
+{"frame": 5425, "corner": "OTHER: OCTOPI POKER", "players": "NONE", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 8,500,000 SB\nBLOM 8,900,000 BB"}
+{"frame": 5426, "corner": "NONE", "players": "NONE"}
+{"frame": 5427, "corner": "NONE", "players": "NONE"}
+{"frame": 5428, "corner": "NONE", "players": "NONE", "table": "HEADER: BLINDS 150K/300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 8,500,000 SB\nBLOM 8,900,000 BB"}
+{"frame": 5429, "players": "AIDO | Qh Jh | |", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5430, "players": "AIDO | Qh Jh | (none) | 36M", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5431, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qh Jh | (none) | 36M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 8,500,000 SB\nBLOM 8,900,000 BB"}
+{"frame": 5432, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qh Jh | | 36M"}
+{"frame": 5433, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | ?? ?? | 33% | \nAIDO | Qh Jh | RAISE TO 600K | 35M"}
+{"frame": 5434, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 8,500,000 SB\nBLOM 8,900,000 BB", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 5h 2h | 33% | \nAIDO | Qh Jh | RAISE TO 600K | 35M"}
+{"frame": 5435, "players": "KORNUTH | 5\u2665 2\u2665 | 33% | 8.4M\nAIDO | Q\u2665 J\u2665 | RAISE TO 600K | 35M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5436, "players": "KORNUTH | 5h 2h | 33% | 8.4M\nAIDO | Qh Jh | RAISE TO 600K | 35M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5437, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 5h 2h | 33% | 8.4M\nAIDO | Qh Jh | RAISE TO 600K | 35M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 8,500,000 SB\nBLOM 8,900,000 BB"}
+{"frame": 5438, "players": "KORNUTH | 5h 2h | 33% | 8.4M\nAIDO | Qh Jh | 66%, RAISE TO 600K | 35M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5439, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 5h 2h | 33% | 8.4M\nAIDO | Qh Jh | RAISE TO 600K | 35M"}
+{"frame": 5440, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 8,500,000 SB\nBLOM 8,900,000 BB", "players": "KORNUTH | 5h 2h | 33% | 8.4M\nAIDO | Qh Jh | RAISE TO 600K | 35M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5441, "players": "KORNUTH | 5\u2665 2\u2665 | (none) | 8.4M\nAIDO | Q\u2665 J\u2665 | RAISE TO 600K | 35M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5442, "players": "KORNUTH | 5h 2h | 33% | 8.4M\nAIDO | Qh Jh | RAISE TO 600K | 35M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5443, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 5h 2h | 33% | 8.4M\nAIDO | Qh Jh | RAISE TO 600K | 35M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 8,500,000 SB\nBLOM 8,900,000 BB"}
+{"frame": 5444, "players": "KORNUTH | 5h 2h | SB | 8.4M\nAIDO | Qh Jh | RAISE TO 600K | 35M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5445, "players": "KORNUTH | 5h 2h | 33% | 8.4M\nAIDO | Qh Jh | RAISE TO 600K | 35M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5446, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 5h 2h | FOLD | 8.4M\nBLOM | Ad 2c | | \nAIDO | Qh Jh | RAISE TO 600K | 35M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 8,500,000 SB\nBLOM 8,900,000 BB"}
+{"frame": 5447, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 2c | | 8.3M\nAIDO | Qh Jh | RAISE TO 600K | 35M"}
+{"frame": 5448, "players": "BLOM | Ad 2c | | 8.3M\nAIDO | Qh Jh | RAISE TO 600K | 35M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5449, "players": "BLOM | Ad 2c | | 8.3M\nAIDO | Qh Jh | RAISE TO 600K | 35M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 8,500,000 SB\nBLOM 8,900,000 BB"}
+{"frame": 5450, "players": "BLOM | Ad 2c | CALL 300K | 8M\nAIDO | Qh Jh | RAISE TO 600K | 35M", "corner": "POT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5451, "players": "BLOM | Ad 2c | CALL 300K | 8M\nAIDO | Qh Jh | RAISE TO 600K | 35M", "corner": "POT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5452, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 8,500,000 SB\nBLOM 8,900,000 BB", "players": "BLOM | Ad 2c | CALL 300K | 8M\nAIDO | Qh Jh | RAISE TO 600K | 35M", "corner": "POT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5453, "corner": "POT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 2c | CALL 300K | 8M\nAIDO | Qh Jh | RAISE TO 600K | 35M"}
+{"frame": 5454, "players": "BLOM | Ad 2c | CALL 300K | 8M\nAIDO | Qh Jh | RAISE TO 600K | 35M", "corner": "POT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5455, "players": "The visible portion shows a WSOP logo and a partial card (a red 7 with diamond suits), but no player box with a name, action, or stack is visible in this frame. The image is cropped to the lower-left corner region of the broadcast, and the player boxes are not present in what's shown.\n\nNONE", "corner": "NONE", "table": "NONE"}
+{"frame": 5456, "players": "BLOM | Ad 2c | 74% | 8M\nAIDO | Qh Jh | 26% | 35M", "corner": "BOARD: 10d 3s 7d\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5457, "corner": "BOARD: 10d 3s 7d\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | (none) | 35M"}
+{"frame": 5458, "corner": "BOARD: 10d 3s 7d\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 8,500,000 SB\nBLOM 8,900,000 BB", "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | (none) | 35M"}
+{"frame": 5459, "corner": "BOARD: 10d 3s 7d\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | (none) | 35M"}
+{"frame": 5460, "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | AIDO | 35M", "corner": "BOARD: 10d 3s 7d\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5461, "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | (none) | 35M", "corner": "BOARD: 10d 3s 7d\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 8,500,000 SB\nBLOM 8,900,000 BB"}
+{"frame": 5462, "corner": "BOARD: 10d 3s 7d\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | (none) | 35M"}
+{"frame": 5463, "corner": "BOARD: 10d 3s 7d\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | (none) | 35M"}
+{"frame": 5464, "corner": "BOARD: 10d 3s 7d\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | (no action shown) | 35M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 8,500,000 SB\nBLOM 8,900,000 BB"}
+{"frame": 5465, "corner": "BOARD: 10d 3s 7d\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | (none) | 35M"}
+{"frame": 5466, "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | (no action shown) | 35M", "corner": "BOARD: 10d 3s 7d\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5467, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 8,500,000 SB\nBLOM 8,900,000 BB", "corner": "BOARD: 10d 3s 7d\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | AIDO | 35M"}
+{"frame": 5468, "corner": "BOARD: 10d 3s 7d\nPOT: 2,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | BET 700K | 34M"}
+{"frame": 5469, "players": "BLOM | Ad 2c | BLOM / CHECK | 8M\nAIDO | Qh Jh | BET 700K | 34M", "corner": "BOARD: 10d 3s 7d\nPOT: 2,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5470, "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | BET 700K | 34M", "corner": "BOARD: 10d 3s 7d\nPOT: 2,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 8,500,000 SB\nBLOM 8,900,000 BB"}
+{"frame": 5471, "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | BET 700K | 34M", "corner": "BOARD: 10d 3s 7d\nPOT: 2,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5472, "corner": "BOARD: 10d 3s 7d\nPOT: 2,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | BET 700K | 34M"}
+{"frame": 5473, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 8,500,000 SB\nBLOM 8,900,000 BB", "corner": "BOARD: Td 3s 7d\nPOT: 2,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | BET 700K | 34M"}
+{"frame": 5474, "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | BET 700K | 34M", "corner": "BOARD: 10d 3s 7d\nPOT: 2,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5475, "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | BET 700K | 34M", "corner": "BOARD: Td 3s 7d\nPOT: 2,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5476, "corner": "BOARD: 10d 3s 7d\nPOT: 2,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 8,500,000 SB\nBLOM 8,900,000 BB", "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | BET 700K | 34M"}
+{"frame": 5477, "corner": "BOARD: 10d 3s 7d\nPOT: 2,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | BET 700K | 34M"}
+{"frame": 5478, "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | BET 700K | 34M", "corner": "BOARD: 10d 3s 7d\nPOT: 2,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5479, "corner": "BOARD: 10d 3s 7d\nPOT: 2,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | BET 700K | 34M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 8,500,000 SB\nBLOM 8,900,000 BB"}
+{"frame": 5480, "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | BET 700K | 34M", "corner": "BOARD: 10d 3s 7d\nPOT: 2,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5481, "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | BET 700K | 34M", "corner": "BOARD: 10d 3s 7d\nPOT: 2,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5482, "players": "BLOM | Ad 2c | CHECK | 8M\nAIDO | Qh Jh | BET 700K | 34M", "corner": "BOARD: 10d 3s 7d\nPOT: 2,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 8,500,000 SB\nBLOM 8,900,000 BB"}
+{"frame": 5483, "corner": "BOARD: 10d 3s 7d\nPOT: 4,700,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 2c | RAISE TO 2.35M | 5.7M\nAIDO | Qh Jh | BET 700K | 34M"}
+{"frame": 5484, "players": "BLOM | Ad 2c | RAISE TO 2.35M | 5.7M\nAIDO | Qh Jh | BET 700K | 34M", "corner": "BOARD: 10d 3s 7d\nPOT: 4,700,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5485, "players": "BLOM | Ad 2c | \u2713 1.45M | 10M\nAIDO | Qh Jh | FOLD | 34M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 35,700,000 D\nKORNUTH 8,500,000 SB\nBLOM 8,900,000 BB", "corner": "BOARD: 10d 3s 7d\nPOT: 4,700,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5486, "corner": "BOARD: 10d 3s 7d\nPOT: 4,700,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ad 2c | \u2713 1.45M | 10M\nAIDO | Qh Jh | FOLD | 34M"}
+{"frame": 5487, "players": "BLOM | Ad 2c | \u2713 1.45M | 10M\nAIDO | Qh Jh | FOLD | 34M", "corner": "BOARD: 10d 3s 7d\nPOT: 4,700,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5488, "players": "NONE", "corner": "NONE", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,400,000 BB\nKORNUTH 8,350,000 D\nBLOM 10,350,000 SB"}
+{"frame": 5489, "players": "NONE", "corner": "NONE"}
+{"frame": 5490, "players": "NONE", "corner": "NONE"}
+{"frame": 5491, "players": "The visible portion shows a man in a white cap and gray t-shirt with his hand on his face, along with a partial red and white graphic at the top left. There are no player boxes, names, cards, actions, or stack counts visible in this crop.\n\nNONE", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,400,000 BB\nKORNUTH 8,350,000 D\nBLOM 10,350,000 SB", "corner": "NONE"}
+{"frame": 5492, "players": "NONE", "corner": "NONE"}
+{"frame": 5493, "corner": "NONE", "players": "NONE"}
+{"frame": 5494, "players": "NONE", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,400,000 BB\nKORNUTH 8,350,000 D\nBLOM 10,350,000 SB", "corner": "OTHER: Storm"}
+{"frame": 5495, "corner": "OTHER: Storm", "players": "The visible region shows only the lower edge of the table area: two dark nameplate strips at the bottom reading \"Mortheyi..\" style branding (the text is partially cut off and not a readable player name), with no cards, action text, or stack counts visible. The player seated at left is partially shown but no player box with a readable name is clearly visible.\n\nNONE"}
+{"frame": 5496, "players": "NONE", "corner": "OTHER: Stor"}
+{"frame": 5497, "corner": "NONE", "players": "NONE", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,400,000 BB\nKORNUTH 8,350,000 D\nBLOM 10,350,000 SB"}
+{"frame": 5498, "corner": "NONE", "players": "NONE"}
+{"frame": 5499, "corner": "OTHER: OCTOPI POKER", "players": "NONE"}
+{"frame": 5500, "corner": "OTHER: OCTOPUS POKER", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,400,000 BB\nKORNUTH 8,350,000 D\nBLOM 10,350,000 SB", "players": "KORNUTH | ?? ?? | |"}
+{"frame": 5501, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 6h 4s | |"}
+{"frame": 5502, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 6h 4s |  | 8.4M"}
+{"frame": 5503, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,400,000 BB\nKORNUTH 8,350,000 D\nBLOM 10,350,000 SB", "players": "KORNUTH | 6h 4s | | 8.4M"}
+{"frame": 5504, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 6h 4s | | 8.4M"}
+{"frame": 5505, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 6h 4s | | 8.4M"}
+{"frame": 5506, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,400,000 BB\nKORNUTH 8,350,000 D\nBLOM 10,350,000 SB", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 6h 4s | | 8.4M"}
+{"frame": 5507, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | 9s 3s | | SB"}
+{"frame": 5508, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | 9s 3s | SB | 10M"}
+{"frame": 5509, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,400,000 BB\nKORNUTH 8,350,000 D\nBLOM 10,350,000 SB", "players": "BLOM | 9s 3s |  | 10M", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5510, "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | 9s 3s | CALL 150K | 10M\nAIDO | As 7d | (none) |"}
+{"frame": 5511, "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | 9s 3s | CALL 150K | 10M\nAIDO | As 7d | (no action shown) | 34M"}
+{"frame": 5512, "players": "BLOM | 9s 3s | CALL 150K | 10M\nAIDO | As 7d | (none) | 34M", "table": "HEADER: BLINDS 150K/300K - 300K (BB)\nAIDO 34,400,000 BB\nKORNUTH 8,350,000 D\nBLOM 10,350,000 SB", "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5513, "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | 9s 3s | CALL 150K | 10M\nAIDO | As 7d | (none) | 34M"}
+{"frame": 5514, "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | 9s 3s | CALL 150K | 10M\nAIDO | As 7d | | 34M"}
+{"frame": 5515, "players": "BLOM | 9s 3s | CALL 150K | 10M\nAIDO | As 7d | | 34M", "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,400,000 BB\nKORNUTH 8,350,000 D\nBLOM 10,350,000 SB"}
+{"frame": 5516, "corner": "POT: 10,950,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | 9s 3s | CALL 150K | 10M\nAIDO | As 7d | RAISE TO 10.35M | 24M"}
+{"frame": 5517, "players": "BLOM | 9s 3s | CALL 150K | 10M\nAIDO | As 7d | RAISE TO 10.35M | 24M", "corner": "POT: 10,950,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5518, "corner": "POT: 10,950,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | 9s 3s | FOLD | 10M\nAIDO | As 7d | \u2713 300K | 35M", "table": "HEADER: BLINDS 150K/300K - 300K (BB)\nAIDO 34,400,000 BB\nKORNUTH 8,350,000 D\nBLOM 10,350,000 SB"}
+{"frame": 5519, "players": "BLOM | 9s 3s | FOLD | 10M\nAIDO | As 7d | 300K | 35M", "corner": "POT: 10,950,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5520, "corner": "POT: 10,950,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | 9s 3s | FOLD | 10M\nAIDO | As 7d | \u2713 300K | 35M"}
+{"frame": 5521, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 8,350,000 BB\nBLOM 10,050,000 D", "players": "NONE", "corner": "NONE"}
+{"frame": 5522, "corner": "OTHER: CAESARS SPORTSBOOK & CASINO", "players": "NONE"}
+{"frame": 5523, "corner": "OTHER: CAESARS SPORTSBOOK & CASINO", "players": "NONE"}
+{"frame": 5524, "table": "NONE", "players": "NONE", "corner": "OTHER: PokerGO"}
+{"frame": 5525, "corner": "OTHER: 888 poker", "players": "NONE"}
+{"frame": 5526, "players": "NONE", "corner": "NONE"}
+{"frame": 5527, "players": "NONE", "table": "NONE", "corner": "NONE"}
+{"frame": 5528, "players": "NONE", "corner": "NONE"}
+{"frame": 5529, "corner": "NONE", "players": "NONE"}
+{"frame": 5530, "corner": "NONE", "players": "NONE", "table": "NONE"}
+{"frame": 5531, "players": "The lower-left corner shown here contains no player boxes. The frame shows a nighttime aerial view of a city with illuminated buildings, a street, and palm trees, plus a promotional banner reading \"PLAY IN THE P... / MULTIPLE WA... / PGT.COM/DRE...\" and a teal checkmark graphic. There are no player names, cards, actions, or stack counts visible.\n\nNONE", "corner": "NONE"}
+{"frame": 5532, "corner": "NONE", "players": "NONE"}
+{"frame": 5533, "table": "NONE", "players": "NONE", "corner": "NONE"}
+{"frame": 5534, "players": "NONE", "corner": "NONE"}
+{"frame": 5535, "corner": "OTHER: TRUE CLASSIC", "players": "NONE"}
+{"frame": 5536, "corner": "OTHER: Card Player", "table": "NONE", "players": "NONE"}
+{"frame": 5537, "corner": "NONE", "players": "NONE"}
+{"frame": 5538, "players": "BLOM | Kh 9d | |", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5539, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Kh 9d | | 10M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 8,350,000 BB\nBLOM 10,050,000 D"}
+{"frame": 5540, "players": "BLOM | Kh 9d | | 10M", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5541, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Kh 9d | | 10M"}
+{"frame": 5542, "players": "BLOM | Kh 9d | | 10M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 8,350,000 BB\nBLOM 10,050,000 D", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5543, "players": "AIDO | Ad 6c | | \nBLOM | Kh 9d | RAISE TO 600K | 9.5M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5544, "players": "AIDO | Ad 6c | | 35M\nBLOM | Kh 9d | RAISE TO 600K | 9.5M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5545, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 8,350,000 BB\nBLOM 10,050,000 D", "players": "AIDO | Ad 6c | | 35M\nBLOM | Kh 9d | RAISE TO 600K | 9.5M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5546, "players": "AIDO | Ad 6c | | 35M\nBLOM | Kh 9d | RAISE TO 600K | 9.5M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5547, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Ad 6c | FOLD | 35M\nKORNUTH | Jd 8c | (none) | (none)\nBLOM | Kh 9d | RAISE TO 600K | 9.5M"}
+{"frame": 5548, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 8,350,000 BB\nBLOM 10,050,000 D", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jd 8c | | 7.8M\nBLOM | Kh 9d | RAISE TO 600K | 9.5M"}
+{"frame": 5549, "players": "KORNUTH | Jd 8c | (none) | 7.8M\nBLOM | Kh 9d | RAISE TO 600K | 9.5M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5550, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jd 8c | 37% | 7.8M\nBLOM | Kh 9d | RAISE TO 600K | 9.5M"}
+{"frame": 5551, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jd 8c | | 7.8M\nBLOM | Kh 9d | RAISE TO 600K | 9.5M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 8,350,000 BB\nBLOM 10,050,000 D"}
+{"frame": 5552, "players": "KORNUTH | Jd 8c | | 7.8M\nBLOM | Kh 9d | RAISE TO 600K | 9.5M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5553, "players": "KORNUTH | Jd 8c | 7.8M\nBLOM | Kh 9d | RAISE TO 600K | 9.5M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5554, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 8,350,000 BB\nBLOM 10,050,000 D", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jd 8c | | 7.8M\nBLOM | Kh 9d | RAISE TO 600K | 9.5M"}
+{"frame": 5555, "corner": "POT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jd 8c | CALL 300K | 7.5M\nBLOM | Kh 9d | RAISE TO 600K | 9.5M"}
+{"frame": 5556, "corner": "NONE", "players": "NONE"}
+{"frame": 5557, "corner": "NONE", "table": "NONE", "players": "NONE"}
+{"frame": 5558, "players": "KORNUTH | Jd 8c | 28% | 7.5M\nBLOM | Kh 9d | 72% | 9.5M", "corner": "BOARD: 7c Qc 5s\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5559, "players": "KORNUTH | Jd 8c | CHECK | 7.5M\nBLOM | Kh 9d | | 9.5M", "corner": "BOARD: 7c Qc 5s\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5560, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 8,350,000 BB\nBLOM 10,050,000 D", "players": "KORNUTH | Jd 8c | CHECK | 7.5M\nBLOM | Kh 9d | | 9.5M", "corner": "BOARD: 7c Qc 5s\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5561, "players": "KORNUTH | Jd 8c | CHECK | 7.5M\nBLOM | Kh 9d | (empty) | 9.5M", "corner": "BOARD: 7c Qc 5s\nPOT: 1,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5562, "players": "KORNUTH | Jd 8c | CHECK | 7.5M\nBLOM | Kh 9d | BET 450K | 9M", "corner": "BOARD: 7c Qc 5s\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5563, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 8,350,000 BB\nBLOM 10,050,000 D", "corner": "BOARD: 7c Qc 5s\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jd 8c | CHECK | 7.5M\nBLOM | Kh 9d | BET 450K | 9M"}
+{"frame": 5564, "players": "KORNUTH | Jd 8c | CHECK | 7.5M\nBLOM | Kh 9d | BET 450K | 9M", "corner": "BOARD: 7c Qc 5s\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5565, "players": "KORNUTH | Jd 8c | CHECK | 7.5M\nBLOM | Kh 9d | BET 450K | 9M", "corner": "BOARD: 7c Qc 5s\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5566, "players": "KORNUTH | Jd 8c | CHECK | 7.5M\nBLOM | Kh 9d | BET 450K | 9M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 8,350,000 BB\nBLOM 10,050,000 D", "corner": "BOARD: 7c Qc 5s\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5567, "players": "KORNUTH | Jd 8c | CHECK | 7.5M\nBLOM | Kh 9d | BET 450K | 9M", "corner": "BOARD: 7c Qc 5s\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5568, "players": "KORNUTH | Jd 8c | CHECK | 7.5M\nBLOM | Kh 9d | BET 450K | 9M", "corner": "BOARD: 7c Qc 5s\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5569, "corner": "BOARD: 7c Qc 5s\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 8,350,000 BB\nBLOM 10,050,000 D", "players": "KORNUTH | Jd 8c | CHECK | 7.5M\nBLOM | Kh 9d | BET 450K | 9M"}
+{"frame": 5570, "players": "KORNUTH | Jd 8c | CHECK | 7.5M\nBLOM | Kh 9d | BET 450K | 9M", "corner": "BOARD: 7c Qc 5s\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5571, "players": "KORNUTH | Jd 8c | CHECK | 7.5M\nBLOM | Kh 9d | BET 450K | 9M", "corner": "BOARD: 7c Qc 5s\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5572, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 8,350,000 BB\nBLOM 10,050,000 D", "players": "KORNUTH | Jd 8c | CHECK | 7.5M\nBLOM | Kh 9d | BET 450K | 9M", "corner": "BOARD: 7c Qc 5s\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5573, "corner": "BOARD: 7c Qc 5s\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jd 8c | CHECK | 7.5M\nBLOM | Kh 9d | BET 450K | 9M"}
+{"frame": 5574, "players": "KORNUTH | Js 8c | CHECK | 7.5M\nBLOM | Kh 9d | BET 450K | 9M", "corner": "BOARD: 7c Qc 5s\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5575, "players": "KORNUTH | Jd 8c | CHECK | 7.5M\nBLOM | Kh 9d | BET 450K | 9M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 8,350,000 BB\nBLOM 10,050,000 D", "corner": "BOARD: 7c Qc 5s\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5576, "corner": "BOARD: 7c Qc 5s\nPOT: 3,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jd 8c | RAISE TO 1.7M | 5.8M\nBLOM | Kh 9d | BET 450K | 9M"}
+{"frame": 5577, "corner": "BOARD: 7c Qc 5s\nPOT: 3,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jd 8c | RAISE TO 1.7M | 5.8M\nBLOM | Kh 9d | BET 450K | 9M"}
+{"frame": 5578, "corner": "BOARD: 7c Qc 5s\nPOT: 3,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 8,350,000 BB\nBLOM 10,050,000 D", "players": "KORNUTH | Jd 8c | 1.2M | 9.6M\nBLOM | Kh 9d | FOLD | 9M"}
+{"frame": 5579, "corner": "BOARD: 7c Qc 5s\nPOT: 3,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jd 8c | 1.2M | 9.6M\nBLOM | Kh 9d | FOLD | 9M"}
+{"frame": 5580, "corner": "BOARD: 7c Qc 5s\nPOT: 3,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Jd 8c | \u2713 1.2M | 9.6M\nBLOM | Kh 9d | FOLD | 9M"}
+{"frame": 5581, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB", "players": "NONE", "corner": "NONE"}
+{"frame": 5582, "players": "NONE", "corner": "NONE"}
+{"frame": 5583, "players": "NONE", "corner": "OTHER: OCTOPI POKER"}
+{"frame": 5584, "table": "HEADER: BLINDS 150K/300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB", "players": "NONE", "corner": "OTHER: POKER (partially visible logo text at top)"}
+{"frame": 5585, "players": "NONE", "corner": "OTHER: OCTOPI POKER"}
+{"frame": 5586, "corner": "OTHER: OCTOPI POKER", "players": "NONE"}
+{"frame": 5587, "players": "NONE", "table": "NONE", "corner": "NONE"}
+{"frame": 5588, "players": "NONE", "corner": "OTHER: Mouthy Cafe (partial sponsor text on felt/banner)"}
+{"frame": 5589, "corner": "OTHER: Monkey Fist Poker", "players": "NONE"}
+{"frame": 5590, "players": "The visible text is cut off at the right edge of the frame, so I can only read the first letters of each name, and no cards, actions, or stacks are visible. Here is what I can make out:\n\nS |  |  |\nO |  |  |\nV |  |  |\nA |  |  |\nJ |  |  |\nJ |  |  |\nJ |  |  |\nB |  |  |\nL |  |  |\n\nNine numbered rows are present (1 through 9) with the header \"OCTO POKER\" or similar at the top, but the full names, card fields, action text, and stack counts are outside the frame.", "corner": "POT: 12,423\nOTHER: 65,849", "table": "NONE"}
+{"frame": 5591, "corner": "POT: 12,423\nOTHER: 65,849", "players": "The visible text in this frame is cut off at the right edge, so I can only see the numbers 1 through 9 and the first letter of each name (S, C, V, A, J, J, J, B, L). There are no cards, actions, or stack values visible, and the rest of each name is not in the frame.\n\nPartial reads, one per line:\n\nS | | |\nC | | |\nV | | |\nA | | |\nJ | | |\nJ | | |\nJ | | |\nB | | |\nL | | |"}
+{"frame": 5592, "players": "The visible portion shows a leaderboard-style list rather than player boxes with cards, actions, or stacks. The list is cut off at the right edge of the frame, so the names are truncated:\n\n1. S...\n2. C...\n3. V...\n4. A...\n5. J...\n6. J...\n7. J...\n8. B...\n9. L...\n\nSince these are standings entries (numbered rows with no cards, action text, or chip counts), I can't fill in the NAME | CARDS | ACTION | STACK format from this frame. The visible name fragments are too incomplete to transcribe reliably.", "corner": "POT: 12,423\nOTHER: 65,849"}
+{"frame": 5593, "table": "NONE", "players": "NONE", "corner": "POT: 12,423\nOTHER: 65,849"}
+{"frame": 5594, "players": "The visible part of this frame shows a leaderboard-style panel with numbered rows (1 through 9), but the names are cut off at the right edge of the image. There are no cards, actions, or stack counts visible, and this doesn't look like the player-box format of a live hand broadcast.\n\nPartial visible text per row:\n1. S...\n2. C...\n3. V...\n4. A...\n5. J...\n6. J...\n7. J...\n8. B...\n9. L...\n\nIf you can share a frame that includes the full right side, I can transcribe the complete player boxes.", "corner": "POT: 12,423\nOTHER: 65,849"}
+{"frame": 5595, "corner": "POT: 12,423\nOTHER: 65,849", "players": "The image shows a leaderboard-style list, not player boxes with cards, actions, or stacks. The visible content is a numbered list (1 through 9) with names cut off at the right edge of the frame, and the header reads \"OC... PO...\" (likely \"World Series of Poker\" style branding, partially cropped).\n\nSince the list only shows rank numbers and truncated name fragments, and there are no cards, actions, or stack counts, I can't produce the requested NAME | CARDS | ACTION | STACK lines. The names themselves are cut off too much to transcribe reliably.\n\nNONE"}
+{"frame": 5596, "corner": "POT: 12,423\nOTHER: 65,849", "table": "NONE", "players": "The visible portion shows a leaderboard-style list rather than player boxes with cards, actions, or stacks. It has the header \"OC... PO...\" (likely \"Ocean Poker\" or similar, cut off) and numbered rows 1 through 9, but the names are cut off at the right edge of the frame, and no cards, actions, or stack counts are visible.\n\nSince the requested fields are absent and the names are truncated, I can't reliably transcribe them. The only partial text visible is the list numbers:\n\n1. S...\n2. O...\n3. V...\n4. A...\n5. J...\n6. J...\n7. J...\n8. B...\n9. L..."}
+{"frame": 5597, "corner": "OTHER: Ocean Poker (logo, partially visible)", "players": "NONE"}
+{"frame": 5598, "players": "NONE", "corner": "OTHER: Octopi Poker"}
+{"frame": 5599, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | | 9.4M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB"}
+{"frame": 5600, "players": "KORNUTH | Qh Th | CALL 150K | 9.3M\nBLOM | ?? ?? | (none) | (none)", "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5601, "players": "KORNUTH | Qh Th | CALL 150K | 9.3M\nBLOM | Kc Qd | (none) | (none)", "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5602, "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | CALL 150K | 9.3M\nBLOM | Kc Qd | (none) | 8.4M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB"}
+{"frame": 5603, "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | CALL 150K | 9.3M\nBLOM | Kc Qd | (empty) | 8.4M"}
+{"frame": 5604, "players": "KORNUTH | Qh 10h | CALL 150K | 9.3M\nBLOM | Kc Qd | CHECK | 8.4M", "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5605, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB", "players": "KORNUTH | Qh Th | CALL 150K | 9.3M\nBLOM | Kc Qd | CHECK | 8.4M", "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5606, "players": "KORNUTH | Qh Th | CALL 150K | 9.3M\nBLOM | Kc Qd | CHECK | 8.4M", "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5607, "players": "The image shows only the lower-left corner of a broadcast frame, with a WSOP-branded card/box at upper right partially cut off, a 10 of spades visible, and chips and a face-down card at the bottom. There is no readable player name, action text, or stack count visible.\n\nNONE", "corner": "NONE"}
+{"frame": 5608, "table": "NONE", "players": "The image shows the lower-left corner region of the frame, but the player boxes are not in the lower-left corner. What's visible is a WSOP-branded card/seat element on the right side with a partially visible jack of spades (J\u2660), plus poker chips and a red card back at the bottom. There are no readable player name, action, or stack text in the visible area.\n\nNONE", "corner": "NONE"}
+{"frame": 5609, "players": "KORNUTH | Qh Th | 59% | 9.3M\nBLOM | Kc Qd | 39% | 8.4M", "corner": "BOARD: 7h Ts Js\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5610, "corner": "BOARD: 7h Ts Js\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh 10h | CHECK | 9.3M\nBLOM | Kc Qd | (empty) | 8.4M"}
+{"frame": 5611, "players": "KORNUTH | Qh Th | CHECK | 9.3M\nBLOM | Kc Qd | (none) | 8.4M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB", "corner": "BOARD: 7h 10s Js\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5612, "players": "KORNUTH | Qh Th | CHECK | 9.3M\nBLOM | Kc Qd | BET 300K | 8.1M", "corner": "BOARD: 7h Ts Js\nPOT: 1,200,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5613, "corner": "BOARD: 7h Tc Js\nPOT: 1,200,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | CHECK | 9.3M\nBLOM | Kc Qd | BET 300K | 8.1M"}
+{"frame": 5614, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB", "players": "KORNUTH | Qh Th | CHECK | 9.3M\nBLOM | Kc Qd | BET 300K | 8.1M", "corner": "BOARD: 7h Ts Js\nPOT: 1,200,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5615, "players": "KORNUTH | Qh Th | CHECK | 9.3M\nBLOM | Kc Qd | BET 300K | 8.1M", "corner": "BOARD: 7h Ts Js\nPOT: 1,200,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5616, "players": "KORNUTH | Qh Th | CALL 300K | 9M\nBLOM | Kc Qd | BET 300K | 8.1M", "corner": "BOARD: 7h Ts Js\nPOT: 1,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5617, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB", "players": "KORNUTH | Qh Th | CALL 300K | 9M\nBLOM | Kc Qd | BET 300K | 8.1M", "corner": "BOARD: 7h Ts Js\nPOT: 1,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5618, "players": "NONE", "corner": "NONE"}
+{"frame": 5619, "players": "NONE", "corner": "NONE"}
+{"frame": 5620, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB", "corner": "BOARD: 7h Ts Js Ah\nPOT: 1,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | 20% | 9M\nBLOM | Kc Qd | 75% | 8.1M"}
+{"frame": 5621, "players": "KORNUTH | Qh Th | CHECK | 9M\nBLOM | Kc Qd | | 8.1M", "corner": "BOARD: 7h Ts Js Ah\nPOT: 1,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5622, "corner": "BOARD: 7h Ts Js Ah\nPOT: 1,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh 10h | CHECK | 9M\nBLOM | Kc Qd | (empty) | 8.1M"}
+{"frame": 5623, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB", "corner": "BOARD: 7h Ts Js Ah\nPOT: 1,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | CHECK | 9M\nBLOM | Kc Qd | (none) | 8.1M"}
+{"frame": 5624, "players": "KORNUTH | Qh 10h | CHECK | 9M\nBLOM | Kc Qd | | 8.1M", "corner": "BOARD: 7h Ts Js Ah\nPOT: 1,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5625, "corner": "BOARD: 7h Ts Js Ah\nPOT: 1,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | CHECK | 9M\nBLOM | Kc Qd | | 8.1M"}
+{"frame": 5626, "players": "KORNUTH | Qh Th | CHECK | 9M\nBLOM | Kc Qd | | 8.1M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB", "corner": "BOARD: 7h Ts Js Ah\nPOT: 1,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5627, "players": "KORNUTH | Qh Th | CHECK | 9M\nBLOM | Kc Qd | (none) | 8.1M", "corner": "BOARD: 7h Ts Js Ah\nPOT: 1,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5628, "players": "NONE", "corner": "NONE"}
+{"frame": 5629, "table": "NONE", "players": "NONE", "corner": "NONE"}
+{"frame": 5630, "players": "NONE", "corner": "NONE"}
+{"frame": 5631, "corner": "NONE", "players": "NONE"}
+{"frame": 5632, "table": "NONE", "corner": "NONE", "players": "NONE"}
+{"frame": 5633, "players": "NONE", "corner": "NONE"}
+{"frame": 5634, "players": "NONE", "corner": "NONE"}
+{"frame": 5635, "corner": "BOARD: 7h 10s Js Ah\nPOT: 2,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB", "players": "KORNUTH | Qh Th | CHECK | 9M\nBLOM | Kc Qd | BET 1.15M | 7M"}
+{"frame": 5636, "players": "KORNUTH | Qh Th | CHECK | 9M\nBLOM | Kc Qd | BET 1.15M | 7M", "corner": "BOARD: 7h Ts Js Ah\nPOT: 2,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5637, "players": "KORNUTH | Qh Th | CHECK | 9M\nBLOM | Kc Qd | BET 1.15M | 7M", "corner": "BOARD: 7h Ts Js Ah\nPOT: 2,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5638, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB", "corner": "BOARD: 7h Td Js Ah\n\nWait, I need to correct that. The cards shown read: 7 of hearts, 10 of spades, Jack of spades, Ace of hearts.\n\nBOARD: 7h Ts Js Ah\nPOT: 2,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | CHECK | 9M\nBLOM | Kc Qd | BET 1.15M | 7M"}
+{"frame": 5639, "corner": "BOARD: 7h Tc Js Ah\nPOT: 2,650,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | CHECK | 9M\nBLOM | Kc Qd | BET 1.15M | 7M"}
+{"frame": 5640, "players": "KORNUTH | Qh Th | CALL 1.15M | 7.8M\nBLOM | Kc Qd | BET 1.15M | 7M", "corner": "BOARD: 7h 10s Js Ah\nPOT: 3,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5641, "corner": "BOARD: 7h Ts Js Ah\nPOT: 3,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | CALL 1.15M | 7.8M\nBLOM | Kc Qd | BET 1.15M | 7M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB"}
+{"frame": 5642, "corner": "BOARD: 7h Th Js Ah\nPOT: 3,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | CALL 1.15M | 7.8M\nBLOM | Kc Qd | BET 1.15M | 7M"}
+{"frame": 5643, "players": "NONE", "corner": "NONE"}
+{"frame": 5644, "players": "KORNUTH | Qh Th | | 7.8M\nBLOM | Kc Qd | 100% | 7M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB", "corner": "BOARD: 7h Td Js Ah 3d\nPOT: 3,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5645, "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 3,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | SB | 7.8M\nBLOM | Kc Qd | 100% | 7M"}
+{"frame": 5646, "corner": "BOARD: 7h Tc Js Ah 3d\nPOT: 3,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | | 7.8M\nBLOM | Kc Qd | 100% | 7M"}
+{"frame": 5647, "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | | 7M", "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 3,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB"}
+{"frame": 5648, "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 3,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | 100% | 7M"}
+{"frame": 5649, "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 3,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | | 7M"}
+{"frame": 5650, "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | 100% | 7M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB", "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 3,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5651, "corner": "BOARD: 7h Td Js Ah 3d\nPOT: 3,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | 100% | 7M"}
+{"frame": 5652, "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 3,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | 100% | 7M"}
+{"frame": 5653, "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | (none) | 7M", "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 3,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB"}
+{"frame": 5654, "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | 100% | 7M", "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 3,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5655, "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 3,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | 100% | 7M"}
+{"frame": 5656, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB", "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 3,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | 100% | 7M"}
+{"frame": 5657, "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 8,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | BET 4.5M | 2.5M"}
+{"frame": 5658, "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 8,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | BET 4.5M | 2.5M"}
+{"frame": 5659, "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | BET 4.5M | 2.5M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB", "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 8,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5660, "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 8,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh 10h | CHECK | 7.8M\nBLOM | Kc Qd | BET 4.5M | 2.5M"}
+{"frame": 5661, "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | BET 4.5M | 2.5M", "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 8,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5662, "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | BET 4.5M | 2.5M", "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 8,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB"}
+{"frame": 5663, "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 8,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | BET 4.5M | 2.5M"}
+{"frame": 5664, "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 8,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | BET 4.5M | 2.5M"}
+{"frame": 5665, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB", "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 8,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | BET 4.5M | 2.5M"}
+{"frame": 5666, "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | BET 4.5M | 2.5M", "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 8,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5667, "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | BET 4.5M | 2.5M", "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 8,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5668, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB", "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 8,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | BET 4.5M | 2.5M"}
+{"frame": 5669, "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | BET 4.5M | 2.5M", "corner": "BOARD: 7h Tc Js Ah 3d\nPOT: 8,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5670, "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 8,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | BET 4.5M | 2.5M"}
+{"frame": 5671, "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 8,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB", "players": "KORNUTH | Qh Th | CHECK | 7.8M\nBLOM | Kc Qd | BET 4.5M | 2.5M"}
+{"frame": 5672, "players": "KORNUTH | Qh Th | FOLD | 7.8M\nBLOM | Kc Qd | \u2713 1. | 11M", "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 8,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5673, "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 8,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | FOLD | 7.8M\nBLOM | Kc Qd | \u2713 1.75M | 11M"}
+{"frame": 5674, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 D\nKORNUTH 9,550,000 SB\nBLOM 9,000,000 BB", "corner": "BOARD: 7h Ts Js Ah 3d\nPOT: 8,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Qh Th | FOLD | 7.8M\nBLOM | Kc Qd | \u2713 1.75M | 11M"}
+{"frame": 5675, "players": "NONE", "corner": "OTHER: MoneyGame (partially visible sponsor text, repeated on the background banners)"}
+{"frame": 5676, "players": "NONE", "corner": "OTHER: Mosney Hill"}
+{"frame": 5677, "table": "NONE", "players": "NONE", "corner": "NONE"}
+{"frame": 5678, "corner": "OTHER: OCTOPI POKER", "players": "NONE"}
+{"frame": 5679, "players": "NONE", "corner": "OTHER: OCTOPUS POKER"}
+{"frame": 5680, "table": "NONE", "players": "NONE", "corner": "OTHER: OCTOPUS POKER"}
+{"frame": 5681, "players": "NONE", "corner": "OTHER: OCTOPI POKER"}
+{"frame": 5682, "players": "NONE", "corner": "OTHER: OCTOPI POKER"}
+{"frame": 5683, "corner": "NONE", "table": "NONE", "players": "NONE"}
+{"frame": 5684, "corner": "OTHER: MoneyGame (partially visible logo text, \"MoOney\" with a flame-style emblem)", "players": "NONE"}
+{"frame": 5685, "corner": "OTHER: Monkey Fish, Monk... (partially visible, cut off)", "players": "NONE"}
+{"frame": 5686, "corner": "OTHER: Money Lab / Poker Stars style branding text visible on table rail (\"Money Lab\" with \"Tournament\" style wordmark)", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 BB\nKORNUTH 7,800,000 D\nBLOM 10,750,000 SB", "players": "NONE"}
+{"frame": 5687, "players": "NONE", "corner": "OTHER: Mother's Cruise / Mother Lode Poker (partial logo text visible on table rail)"}
+{"frame": 5688, "players": "NONE", "corner": "OTHER: Mothey Fitt (sponsor logo text, partially legible)"}
+{"frame": 5689, "players": "The visible portion of this frame shows only a partial \"CLA\" and \"...AY\u2122 RAR\" text on a dark panel, a red and dark patterned backdrop, and the edge of a person's head and arm at the left. There are no visible player boxes in the lower-left corner: no player names, cards, actions, or stack counts are legible.\n\nNONE", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 BB\nKORNUTH 7,800,000 D\nBLOM 10,750,000 SB", "corner": "NONE"}
+{"frame": 5690, "players": "KORNUTH | 10h 4s | |", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5691, "players": "KORNUTH | 10h 4s | | 7.8M", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5692, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | | | \nKORNUTH | 10h 4s | FOLD | 7.8M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 BB\nKORNUTH 7,800,000 D\nBLOM 10,750,000 SB"}
+{"frame": 5693, "players": "BLOM | 10s 3c | SB |", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5694, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | 10s 3c | | 11M"}
+{"frame": 5695, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,550,000 BB\nKORNUTH 7,800,000 D\nBLOM 10,750,000 SB", "players": "BLOM | 10s 3c | | 11M", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5696, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | 10s 3c | FOLD | 11M\nAIDO | Kc Jd | \u2713 | 150K"}
+{"frame": 5697, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | 10s 3c | FOLD | 11M\nAIDO | Kc Jd | \u2713 150K | 35M"}
+{"frame": 5698, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600 D", "players": "BLOM | 10s 3c | FOLD | 11M\nAIDO | Kc Jd | \u2713 150K | 35M"}
+{"frame": 5699, "players": "NONE", "corner": "OTHER: MoneyGRAM / MoneyGram Poker branding text visible on table rail (\"MoneyGRAM\" with \"Money Gram Sports\" style logo)"}
+{"frame": 5700, "players": "NONE", "corner": "NONE"}
+{"frame": 5701, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D", "players": "NONE", "corner": "NONE"}
+{"frame": 5702, "corner": "NONE", "players": "NONE"}
+{"frame": 5703, "players": "NONE", "corner": "NONE"}
+{"frame": 5704, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D", "players": "NONE", "corner": "OTHER: OCTOPI POKER"}
+{"frame": 5705, "corner": "OTHER: OCTOPI POKER", "players": "NONE"}
+{"frame": 5706, "players": "NONE", "corner": "OTHER: OCTOPI POKER"}
+{"frame": 5707, "table": "NONE", "corner": "NONE", "players": "NONE"}
+{"frame": 5708, "players": "The image shows only a blurred background and a single WSOP Bracelet Events chip graphic in the lower-left area. There are no player boxes, names, cards, actions, or stack counts visible.\n\nNONE", "corner": "NONE"}
+{"frame": 5709, "corner": "NONE", "players": "NONE"}
+{"frame": 5710, "table": "NONE", "players": "The visible frame shows only a blurred hand gesture and a WSOP Bracelet Events chip logo overlay. There are no player boxes in this corner of the frame.\n\nNONE", "corner": "NONE"}
+{"frame": 5711, "corner": "NONE", "players": "The visible content is a WSOP \"Bracelet Events\" chip graphic in the lower-left area, with a blurred background. There are no player boxes, names, cards, actions, or stacks visible in this frame.\n\nNONE"}
+{"frame": 5712, "corner": "OTHER: MoneyGram / World Poker Tour style sponsor text (\"MoneyGram\", \"World Feedback Sports\" area)", "players": "NONE"}
+{"frame": 5713, "players": "NONE", "table": "NONE", "corner": "NONE"}
+{"frame": 5714, "corner": "OTHER: OCTOPI POKER", "players": "NONE"}
+{"frame": 5715, "corner": "OTHER: OCTOPI POKER", "players": "NONE"}
+{"frame": 5716, "players": "NONE", "corner": "OTHER: OCTOPI POKER", "table": "NONE"}
+{"frame": 5717, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | SB | 35M"}
+{"frame": 5718, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | | 35M"}
+{"frame": 5719, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D", "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | (none) | 35M"}
+{"frame": 5720, "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | CALL 150K | 34M\nKORNUTH | 9c 8c | (none) |"}
+{"frame": 5721, "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | CALL 150K | 34M\nKORNUTH | 9c 8c | (none) | 7.2M"}
+{"frame": 5722, "players": "AIDO | Qs 7s | CALL 150K | 34M\nKORNUTH | 9c 8c | (none) | 7.2M", "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D"}
+{"frame": 5723, "players": "AIDO | Qs 7s | CALL 150K | 34M\nKORNUTH | 9c 8c | (none) | 7.2M", "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5724, "players": "AIDO | Qs 7s | CALL 150K | 34M\nKORNUTH | 9c 8c | (no action shown) | 7.2M", "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5725, "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D", "players": "AIDO | Qs 7s | CALL 150K | 34M\nKORNUTH | 9c 8c | | 7.2M"}
+{"frame": 5726, "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | CALL 150K | 34M\nKORNUTH | 9c 8c | | 7.2M"}
+{"frame": 5727, "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | CALL 150K | 34M\nKORNUTH | 9c 8c | CHECK | 7.2M"}
+{"frame": 5728, "players": "AIDO | Qs 7s | CALL 150K | 34M\nKORNUTH | 9c 8c | CHECK | 7.2M", "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D"}
+{"frame": 5729, "corner": "POT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | CALL 150K | 34M\nKORNUTH | 9c 8c | CHECK | 7.2M"}
+{"frame": 5730, "corner": "NONE", "players": "NONE"}
+{"frame": 5731, "corner": "BOARD: 7h 2c 6d\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | SB | 34M\nKORNUTH | 9c 8c | BB | 7.2M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D"}
+{"frame": 5732, "players": "AIDO | Qs 7s | 47% | 34M\nKORNUTH | 9c 8c | 53% | 7.2M", "corner": "BOARD: 7h 2c 6d\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5733, "corner": "BOARD: 7h 2c 6d\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | 47% | 34M\nKORNUTH | 9c 8c | 53% | 7.2M"}
+{"frame": 5734, "players": "AIDO | Qs 7s | (none) | 34M\nKORNUTH | 9c 8c | (none) | 7.2M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D", "corner": "BOARD: 7h 2c 6d\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5735, "corner": "BOARD: 7h 2c 6d\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | 47% | 34M\nKORNUTH | 9c 8c | 53% | 7.2M"}
+{"frame": 5736, "players": "AIDO | Qs 7s | 47% | 34M\nKORNUTH | 9c 8c | 53% | 7.2M", "corner": "BOARD: 7h 2c 6d\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5737, "corner": "BOARD: 7h 2c 6d\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | 47% | 34M\nKORNUTH | 9c 8c | 53% | 7.2M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D"}
+{"frame": 5738, "corner": "BOARD: 7h 2c 6d\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | | 34M\nKORNUTH | 9c 8c | | 7.2M"}
+{"frame": 5739, "corner": "BOARD: 7h 2c 6d\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | | 34M\nKORNUTH | 9c 8c | | 7.2M"}
+{"frame": 5740, "players": "AIDO | Qs 7s | (none) | 34M\nKORNUTH | 9c 8c | (none) | 7.2M", "corner": "BOARD: 7h 2c 6d\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D"}
+{"frame": 5741, "corner": "BOARD: 7h 2c 6d\nPOT: 900,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | | 34M\nKORNUTH | 9c 8c | | 7.2M"}
+{"frame": 5742, "corner": "BOARD: 7h 2c 6d\nPOT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | BET 450K | 34M\nKORNUTH | 9c 8c | | 7.2M"}
+{"frame": 5743, "players": "AIDO | Qs 7s | BET 450K | 34M\nKORNUTH | 9c 8c | (none) | 7.2M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D", "corner": "BOARD: 7h 2c 6d\nPOT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5744, "corner": "BOARD: 7h 2c 6d\nPOT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | BET 450K | 34M\nKORNUTH | 9c 8c | (none) | 7.2M"}
+{"frame": 5745, "players": "AIDO | Qs 7s | BET 450K | 34M\nKORNUTH | 9c 8c | | 7.2M", "corner": "BOARD: 7h 2c 6d\nPOT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5746, "corner": "BOARD: 7h 2c 6d\nPOT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | BET 450K | 34M\nKORNUTH | 9c 8c | (no action shown) | 7.2M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D"}
+{"frame": 5747, "players": "AIDO | Qs 7s | BET 450K | 34M\nKORNUTH | 9c 8c | (none) | 7.2M", "corner": "BOARD: 7h 2c 6d\nPOT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5748, "corner": "BOARD: 7h 2c 6d\nPOT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | BET 450K | 34M\nKORNUTH | 9c 8c | | 7.2M"}
+{"frame": 5749, "corner": "BOARD: 7h 2c 6d\nPOT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D", "players": "AIDO | Qs 7s | BET 450K | 34M\nKORNUTH | 9c 8c | | 7.2M"}
+{"frame": 5750, "corner": "BOARD: 7h 2c 6d\nPOT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | BET 450K | 34M\nKORNUTH | 9c 8c | (none) | 7.2M"}
+{"frame": 5751, "players": "AIDO | Qs 7s | BET 450K | 34M\nKORNUTH | 9c 8c | CALL 450K | 6.8M", "corner": "BOARD: 7h 2c 6d\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5752, "players": "AIDO | Qs 7s | BET 450K | 34M\nKORNUTH | 9c 8c | CALL 450K | 6.8M", "corner": "BOARD: 7h 2c 6d\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D"}
+{"frame": 5753, "players": "AIDO | Qs 7s | BET 450K | 34M\nKORNUTH | 9c 8c | CALL 450K | 6.8M", "corner": "BOARD: 7h 2c 6d\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5754, "players": "NONE", "corner": "NONE"}
+{"frame": 5755, "players": "AIDO | Qs 7s | 82% | 34M\nKORNUTH | 9c 8c | 18% | 6.8M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D", "corner": "BOARD: 7h 2c 6d Qd\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5756, "corner": "BOARD: 7h 2c 6d Qd\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | 82% | 34M\nKORNUTH | 9c 8c | 18% | 6.8M"}
+{"frame": 5757, "players": "AIDO | Qs 7s | | 34M\nKORNUTH | 9c 8c | | 6.8M", "corner": "BOARD: 7h 2c 6d Qd\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5758, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D", "corner": "BOARD: 7h 2c 6d Qd\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | (none) | 34M\nKORNUTH | 9c 8c | (none) | 6.8M"}
+{"frame": 5759, "corner": "BOARD: 7h 2c 6d Qd\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | 82% | 34M\nKORNUTH | 9c 8c | 18% | 6.8M"}
+{"frame": 5760, "corner": "BOARD: 7h 2c 6d Qd\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | (none) | 34M\nKORNUTH | 9c 8c | (none) | 6.8M"}
+{"frame": 5761, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D", "players": "AIDO | Qs 7s | 82% | 34M\nKORNUTH | 9c 8c | 18% | 6.8M", "corner": "BOARD: 7h 2c 6d Qd\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5762, "corner": "BOARD: 7h 2c 6d Qd\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | 82% | 34M\nKORNUTH | 9c 8c | 18% | 6.8M"}
+{"frame": 5763, "corner": "BOARD: 7h 2c 6d Qd\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | 82% | 34M\nKORNUTH | 9c 8c | 18% | 6.8M"}
+{"frame": 5764, "players": "AIDO | Qs 7s | 82% | 34M\nKORNUTH | 9c 8c | 18% | 6.8M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D", "corner": "BOARD: 7h 2c 6d Qd\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5765, "players": "AIDO | Qs 7s | 82% | 34M\nKORNUTH | 9c 8c | 18% | 6.8M", "corner": "BOARD: 7h 2c 6d Qd\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5766, "corner": "BOARD: 7h 2c 6d Qd\nPOT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | 82% | 34M\nKORNUTH | 9c 8c | 18% | 6.8M"}
+{"frame": 5767, "corner": "BOARD: 7h 2c 6d Qd\nPOT: 3,200,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D", "players": "AIDO | Qs 7s | BET 1.4M | 33M\nKORNUTH | 9c 8c | | 6.8M"}
+{"frame": 5768, "corner": "BOARD: 7h 2c 6d Qd\nPOT: 3,200,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | BET 1.4M | 33M\nKORNUTH | 9c 8c | | 6.8M"}
+{"frame": 5769, "players": "AIDO | Qs 7s | BET 1.4M | 33M\nKORNUTH | 9c 8c | | 6.8M", "corner": "BOARD: 7h 2c 6d Qd\nPOT: 3,200,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5770, "corner": "BOARD: 7h 2c 6d Qd\nPOT: 3,200,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | BET 1.4M | 33M\nKORNUTH | 9c 8c | (none) | 6.8M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D"}
+{"frame": 5771, "corner": "BOARD: 7h 2c 6d Qd\nPOT: 3,200,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | BET 1.4M | 33M\nKORNUTH | 9c 8c | (empty) | 6.8M"}
+{"frame": 5772, "corner": "BOARD: 7h 2c 6d Qd\nPOT: 3,200,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | BET 1.4M | 33M\nKORNUTH | 9c 8c | | 6.8M"}
+{"frame": 5773, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D", "corner": "BOARD: 7h 2c 6d Qd\nPOT: 3,200,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | BET 1.4M | 33M\nKORNUTH | 9c 8c | | 6.8M"}
+{"frame": 5774, "players": "AIDO | Qs 7s | BET 1.4M | 33M\nKORNUTH | 9c 8c | | 6.8M", "corner": "BOARD: 7h 2c 6d Qd\nPOT: 3,200,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5775, "players": "AIDO | Qs 7s | BET 1.4M | 33M\nKORNUTH | 9c 8c | (none) | 6.8M", "corner": "BOARD: 7h 2c 6d Qd\nPOT: 3,200,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5776, "corner": "BOARD: 7h 2c 6d Qd\nPOT: 3,200,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D", "players": "AIDO | Qs 7s | BET 1.4M | 33M\nKORNUTH | 9c 8c | (none) | 6.8M"}
+{"frame": 5777, "corner": "BOARD: 7h 2c 6d Qd\nPOT: 3,200,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | BET 1.4M | 33M\nKORNUTH | 9c 8c | | 6.8M"}
+{"frame": 5778, "corner": "BOARD: 7h 2c 6d Qd\nPOT: 3,200,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | BET 1.4M | 33M\nKORNUTH | 9c 8c | (none) | 6.8M"}
+{"frame": 5779, "players": "AIDO | Qs 7s | BET 1.4M | 33M\nKORNUTH | 9c 8c | (no action shown) | 6.8M", "corner": "BOARD: 7h 2c 6d Qd\nPOT: 3,200,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D"}
+{"frame": 5780, "players": "AIDO | Qs 7s | BET 1.4M | 33M\nKORNUTH | 9c 8c | CALL 1.4M | 5.4M", "corner": "BOARD: 7h 2c 6d Qd\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5781, "corner": "BOARD: 7h 2c 6d Qd\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | BET 1.4M | 33M\nKORNUTH | 9c 8c | CALL 1.4M | 5.4M"}
+{"frame": 5782, "corner": "NONE", "table": "NONE", "players": "The frame shows only a partial WSOP logo card with a 6 of diamonds, and chips in the lower-left corner. There are no player boxes with names, actions, or stacks visible.\n\nNONE"}
+{"frame": 5783, "players": "The frame shows only the lower-left corner of the broadcast, and the visible card with the WSOP logo is a partial card face (a 6 of diamonds) that is cut off at the right edge, with no name, action, or stack text visible in any player box.\n\nNONE", "corner": "NONE"}
+{"frame": 5784, "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | | 33M\nKORNUTH | 9c 8c | | 5.4M"}
+{"frame": 5785, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D", "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | | 33M\nKORNUTH | 9c 8c | | 5.4M"}
+{"frame": 5786, "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | | 33M\nKORNUTH | 9c 8c | | 5.4M"}
+{"frame": 5787, "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | | 33M\nKORNUTH | 9c 8c | | 5.4M"}
+{"frame": 5788, "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | | 33M\nKORNUTH | 9c 8c | | 5.4M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D"}
+{"frame": 5789, "players": "AIDO | Qs 7s | | 33M\nKORNUTH | 9c 8c | 100% | 5.4M", "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5790, "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | | 33M\nKORNUTH | 9c 8c | | 5.4M"}
+{"frame": 5791, "players": "AIDO | Qs 7s | | 33M\nKORNUTH | 9c 8c | | 5.4M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D", "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5792, "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | SB | 33M\nKORNUTH | 9c 8c | BB | 5.4M"}
+{"frame": 5793, "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | | 33M\nKORNUTH | 9c 8c | | 5.4M"}
+{"frame": 5794, "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D", "players": "AIDO | Qs 7s | | 33M\nKORNUTH | 9c 8c | 100% | 5.4M"}
+{"frame": 5795, "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | | 33M\nKORNUTH | 9c 8c | | 5.4M"}
+{"frame": 5796, "players": "AIDO | Qs 7s | | 33M\nKORNUTH | 9c 8c | | 5.4M", "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5797, "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | | 33M\nKORNUTH | 9c 8c | | 5.4M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D"}
+{"frame": 5798, "players": "AIDO | Qs 7s | | 33M\nKORNUTH | 9c 8c | | 5.4M", "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5799, "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | SB | 33M\nKORNUTH | 9c 8c | BB | 5.4M"}
+{"frame": 5800, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D", "players": "AIDO | Qs 7s | (none) | 33M\nKORNUTH | 9c 8c | (none) | 5.4M", "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5801, "players": "AIDO | Qs 7s | | 33M\nKORNUTH | 9c 8c | | 5.4M", "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5802, "players": "AIDO | Qs 7s | | 33M\nKORNUTH | 9c 8c | | 5.4M", "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5803, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D", "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | SB | 33M\nKORNUTH | 9c 8c | BB | 5.4M"}
+{"frame": 5804, "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | SB | 33M\nKORNUTH | 9c 8c | BB | 5.4M"}
+{"frame": 5805, "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | | 33M\nKORNUTH | 9c 8c | | 5.4M"}
+{"frame": 5806, "players": "AIDO | Qs 7s | SB | 33M\nKORNUTH | 9c 8c | BB | 5.4M", "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 4,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D"}
+{"frame": 5807, "players": "AIDO | Qs 7s | BET 5.35M | 27M\nKORNUTH | 9c 8c | 100% | 5.4M", "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 9,950,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5808, "players": "AIDO | Qs 7s | BET 5.35M | 27M\nKORNUTH | 9c 8c | \u2713 7.5M | 15M", "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 15,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5809, "players": "AIDO | Qs 7s | BET 5.35M | 27M\nKORNUTH | 9c 8c | \u2713 7.5M | 15M", "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 15,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D"}
+{"frame": 5810, "corner": "BOARD: 7h 2c 6d 0d 10c\nPOT: 15,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | BET 5.35M | 27M\nKORNUTH | 9c 8c | \u2713 7.5M | 15M"}
+{"frame": 5811, "players": "AIDO | Qs 7s | BET 5.35M | 27M\nKORNUTH | 9c 8c | \u2713 7.5M | 15M", "corner": "BOARD: 7h 2c 6d 0d Tc\nPOT: 15,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5812, "players": "AIDO | Qs 7s | BET 5.35M | 27M\nKORNUTH | 9c 8c | \u2713 7.5M | 15M", "corner": "BOARD: 7h 2c 6d 0d 10c\nPOT: 15,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D"}
+{"frame": 5813, "corner": "BOARD: 7h 2c 6d Od 10c\nPOT: 15,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | BET 5.35M | 27M\nKORNUTH | 9c 8c | \u2713 7.5M | 15M"}
+{"frame": 5814, "players": "AIDO | Qs 7s | BET 5.35M | 27M\nKORNUTH | 9c 8c | \u2713 7.5M | 15M", "corner": "BOARD: 7h 2c 6d 0d 10c\nPOT: 15,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5815, "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 15,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D", "players": "AIDO | Qs 7s | BET 5.35M | 27M\nKORNUTH | 9c 8c | \u2713 7.5M | 15M"}
+{"frame": 5816, "players": "AIDO | Qs 7s | BET 5.35M | 27M\nKORNUTH | 9c 8c | \u2713 7.5M | 15M", "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 15,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5817, "players": "AIDO | Qs 7s | BET 5.35M | 27M\nKORNUTH | 9c 8c | \u2713 7.5M | 15M", "corner": "BOARD: 7h 2c 6d Qd 10c\nPOT: 15,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5818, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 34,700,000 SB\nKORNUTH 7,800,000 BB\nBLOM 10,600,000 D", "corner": "BOARD: 7h 2c 6d 9d Tc\nPOT: 15,300,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Qs 7s | BET 5.35M | 27M\nKORNUTH | 9c 8c | \u2713 7.5M | 15M"}
+{"frame": 5819, "players": "NONE", "corner": "NONE"}
+{"frame": 5820, "players": "NONE", "corner": "NONE"}
+{"frame": 5821, "corner": "NONE", "players": "NONE", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB"}
+{"frame": 5822, "corner": "NONE", "players": "NONE"}
+{"frame": 5823, "players": "NONE", "corner": "NONE"}
+{"frame": 5824, "corner": "OTHER: OCTOPI POKER", "table": "NONE", "players": "NONE"}
+{"frame": 5825, "players": "NONE", "corner": "OTHER: OCTOPI POKER"}
+{"frame": 5826, "players": "NONE", "corner": "OTHER: OCTOPI POKER"}
+{"frame": 5827, "table": "NONE", "players": "NONE", "corner": "OTHER: OCTOPI POKER"}
+{"frame": 5828, "players": "NONE", "corner": "OTHER: OCTOPI POKER"}
+{"frame": 5829, "corner": "OTHER: Mother's Gift (Poker Tournament / Sponsor text)", "players": "NONE"}
+{"frame": 5830, "players": "NONE", "corner": "OTHER: MoneyWall (Multi-Gaming Sports)", "table": "NONE"}
+{"frame": 5831, "players": "NONE", "corner": "OTHER: Monkey Tilt (partial text on table rail)"}
+{"frame": 5832, "corner": "OTHER: ME3CL... (HIGH-STAKES?) \u2014 text is too blurred to read fully", "players": "The visible frame shows a dealer or player in a black top at the left, with cards lying face-up on the table at the bottom. There are no player name boxes, action text, or stack counts visible in this lower-left corner.\n\nNONE"}
+{"frame": 5833, "players": "NONE", "corner": "OTHER: MR2GLA (text on felt, likely \"MERGE\" or similar sponsor logo)", "table": "NONE"}
+{"frame": 5834, "corner": "OTHER: WSOP-style poker table branding (partial logo text, not legible)", "players": "NONE"}
+{"frame": 5835, "players": "NONE", "corner": "NONE"}
+{"frame": 5836, "table": "NONE", "corner": "POT: 12,423\nOTHER: 65,849", "players": "The visible portion shows a leaderboard-style list (numbered 1 through 9) with names cut off at the frame's right edge. It contains no cards, actions, or stack counts, and it is not a set of player boxes with that information.\n\nTranscription, top to bottom:\n1. S | | |\n2. C | | |\n3. V | | |\n4. A | | |\n5. J | | |\n6. J | | |\n7. J | | |\n8. B | | |\n9. L | | |\n\nThe names are truncated, so only their first letters are legible."}
+{"frame": 5837, "corner": "POT: 12,423\nOTHER: 65,849", "players": "The visible portion of this frame shows a leaderboard-style list, not player boxes with cards, actions, or stacks. The names are cut off at the right edge, and no cards, action text, or chip counts are visible.\n\nVisible entries (names truncated):\n1. S...\n2. C...\n3. V...\n4. A...\n5. J...\n6. J...\n7. J...\n8. B...\n9. L...\n\nSince this is a numbered standings list rather than player boxes, the requested transcription doesn't apply."}
+{"frame": 5838, "players": "The visible portion shows a leaderboard-style list rather than player boxes with cards, actions, or stacks. The names are cut off at the right edge of the frame, so I can't read them. The list shows numbered rows 1 through 9 with partial names (S, C, V, A, J, J, J, B, L), but there are no card, action, or stack fields visible.\n\nTranscription, with the cut-off names left as they appear:\n\nS | | |\nC | | |\nV | | |\nA | | |\nJ | | |\nJ | | |\nJ | | |\nB | | |\nL | | |", "corner": "POT: 12,423\nOTHER: 65,849"}
+{"frame": 5839, "players": "The visible text is cut off at the right edge of the frame, so I can only see the first letter or two of each entry. The list shows numbered rows 1 through 9 with partial names (S, C, V, A, J, J, J, B, L), but no cards, actions, or stack counts are visible.\n\nTranscription (partial names only, everything else unreadable/absent):\n\nS | | |\nC | | |\nV | | |\nA | | |\nJ | | |\nJ | | |\nJ | | |\nB | | |\nL | | |", "corner": "POT: 12,423\nOTHER: 65,849", "table": "NONE"}
+{"frame": 5840, "corner": "POT: 12,423\nOTHER: 65,849", "players": "The visible portion of the frame shows a leaderboard-style list with numbered rows 1 through 9, but the names are cut off at the right edge of the image. There are no cards, actions, or stack counts visible, and the rows are only partially legible, so I can't reliably transcribe the player names.\n\nGiven that this is a leaderboard list rather than player boxes with cards and actions, my transcription would be:\n\n1. S... | | |\n2. C... | | |\n3. V... | | |\n4. A... | | |\n5. J... | | |\n6. J... | | |\n7. J... | | |\n8. B... | | |\n9. L... | | |\n\nIf you can share a wider crop that includes the full names, I can transcribe them accurately."}
+{"frame": 5841, "corner": "POT: 12,423\nOTHER: 65,849", "players": "The visible portion shows a leaderboard-style list rather than player boxes with cards, actions, or stacks. The names are cut off at the right edge of the frame, so I can't read them, and there are no card, action, or stack fields visible.\n\nNONE"}
+{"frame": 5842, "players": "The visible leaderboard shows only partial names cut off at the right edge, with numbered rows 1 through 9. There are no cards, actions, or stack values visible, so I can only transcribe the partial names:\n\nS |  |  | \nC |  |  | \nV |  |  | \nA |  |  | \nJ |  |  | \nJ |  |  | \nJ |  |  | \nB |  |  | \nL |  |  |", "table": "NONE", "corner": "POT: 12,423\nOTHER: 65,849"}
+{"frame": 5843, "corner": "POT: 12,423\nOTHER: 65,849", "players": "The visible portion of the image shows a leaderboard-style list (numbered 1 through 9) with names cut off at the right edge. It does not show cards, actions, or stacks, and the names are truncated to single letters, so I can't reliably transcribe them.\n\nVisible list entries (partial names only):\n\n1. S |  |  | \n2. C |  |  | \n3. V |  |  | \n4. A |  |  | \n5. J |  |  | \n6. J |  |  | \n7. J |  |  | \n8. B |  |  | \n9. L |  |  | \n\nIf you can share a frame where the full boxes are visible, I can transcribe them in the requested format."}
+{"frame": 5844, "corner": "POT: 12,423\nOTHER: 65,849", "players": "The visible portion shows a leaderboard-style list rather than player boxes with cards, actions, or stacks. The names are cut off at the right edge of the frame, so only their first letters are visible:\n\n1. S...\n2. C...\n3. V...\n4. A...\n5. J...\n6. J...\n7. J...\n8. B...\n9. L...\n\nThere are no cards, actions, or stack counts visible in this crop, so I can't fill those fields. The full names and any further details would require the rest of the frame."}
+{"frame": 5845, "players": "The visible portion shows a leaderboard-style list rather than player boxes with cards, actions, or stacks. The names are cut off at the frame edge, so I can only read the numbering:\n\n1. S\n2. C\n3. V\n4. A\n5. J\n6. J\n7. J\n8. B\n9. L\n\nNo cards, actions, or stack counts are visible, so the CARDS, ACTION, and STACK fields would all be empty. The partial names are not complete enough to transcribe reliably.", "table": "NONE", "corner": "POT: 12,423\nOTHER: 65,849"}
+{"frame": 5846, "players": "The lower-left corner of this frame shows a red-lit stage area with a partial player box at the left edge, but the visible text is too cropped and blurred to read a name, cards, action, or stack reliably. The box on the far left shows only a poker chip logo and a small strip of text that I cannot make out.\n\nNONE", "corner": "NONE"}
+{"frame": 5847, "corner": "NONE", "players": "NONE"}
+{"frame": 5848, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Ks Jc | | 27M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB"}
+{"frame": 5849, "corner": "POT: 750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "AIDO | Ks Jc | | 27M"}
+{"frame": 5850, "players": "KORNUTH | 10c 9c | 38% | \nAIDO | Ks Jc | RAISE TO 600K | 27M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5851, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | | 15M\nAIDO | Ks Jc | RAISE TO 600K | 27M"}
+{"frame": 5852, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | | 15M\nAIDO | Ks Jc | RAISE TO 600K | 27M"}
+{"frame": 5853, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | | 15M\nAIDO | Ks Jc | RAISE TO 600K | 27M"}
+{"frame": 5854, "players": "KORNUTH | 10c 9c | | 15M\nAIDO | Ks Jc | RAISE TO 600K | 27M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5855, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | | 15M\nAIDO | Ks Jc | RAISE TO 600K | 27M"}
+{"frame": 5856, "players": "KORNUTH | 10c 9c | 38% | 15M\nAIDO | Ks Jc | RAISE TO 600K | 27M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5857, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | | 15M\nAIDO | Ks Jc | RAISE TO 600K | 27M"}
+{"frame": 5858, "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | | 15M\nAIDO | Ks Jc | RAISE TO 600K | 27M"}
+{"frame": 5859, "players": "KORNUTH | 10c 9c | 38% | 15M\nAIDO | Ks Jc | RAISE TO 600K | 27M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5860, "players": "KORNUTH | 10c 9c | 38% | 15M\nAIDO | Ks Jc | RAISE TO 600K | 27M", "corner": "POT: 1,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB"}
+{"frame": 5861, "players": "KORNUTH | 10c 9c | CALL 450K | 15M\nBLOM | ?? ?? | (no action shown) |\nAIDO | Ks Jc | RAISE TO 600K | 27M", "corner": "POT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5862, "corner": "POT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CALL 450K | 15M\nBLOM | 10s 8d | | \nAIDO | Ks Jc | RAISE TO 600K | 27M"}
+{"frame": 5863, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB", "players": "KORNUTH | 10c 9c | CALL 450K | 15M\nBLOM | 10s 8d | (none) | 10M\nAIDO | Ks Jc | RAISE TO 600K | 27M", "corner": "POT: 1,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5864, "corner": "POT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CALL 450K | 15M\nBLOM | 10s 8d | CALL 300K | 9.7M\nAIDO | Ks Jc | RAISE TO 600K | 27M"}
+{"frame": 5865, "corner": "POT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CALL 450K | 15M\nBLOM | 10s 8d | CALL 300K | 9.7M\nAIDO | Ks Jc | RAISE TO 600K | 27M"}
+{"frame": 5866, "players": "KORNUTH | 10c 9c | CALL 450K | 15M\nBLOM | 10s 8d | CALL 300K | 9.7M\nAIDO | Ks Jc | RAISE TO 600K | 27M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB", "corner": "POT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5867, "players": "NONE", "corner": "NONE"}
+{"frame": 5868, "corner": "NONE", "players": "NONE"}
+{"frame": 5869, "players": "KORNUTH | 10c 9c | | 15M\nBLOM | 10s 8d | | 9.7M\nAIDO | Ks Jc | | 27M", "corner": "BOARD: 5d 8c 5s\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB"}
+{"frame": 5870, "players": "KORNUTH | 10c 9c | CHECK | 15M\nBLOM | 10s 8d | CHECK | 9.7M\nAIDO | Ks Jc | | 27M", "corner": "BOARD: 5d 8c 5s\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5871, "corner": "BOARD: 5d 8c 5s\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 15M\nBLOM | 10s 8d | CHECK | 9.7M\nAIDO | Ks Jc | | 27M"}
+{"frame": 5872, "players": "KORNUTH | 10c 9c | CHECK | 15M\nBLOM | 10s 8d | CHECK | 9.7M\nAIDO | Ks Jc | | 27M", "corner": "BOARD: 5d 8c 5s\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K/300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB"}
+{"frame": 5873, "players": "KORNUTH | 10c 9c | CHECK | 15M\nBLOM | 10s 8d | CHECK | 9.7M\nAIDO | Ks Jc | CHECK | 27M", "corner": "BOARD: 5d 8c 5s\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5874, "corner": "BOARD: 5d 8c 5s\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 15M\nBLOM | 10s 8d | CHECK | 9.7M\nAIDO | Ks Jc | CHECK | 27M"}
+{"frame": 5875, "corner": "NONE", "table": "NONE", "players": "NONE"}
+{"frame": 5876, "corner": "NONE", "players": "NONE"}
+{"frame": 5877, "corner": "BOARD: 5d 8c 5s 2c\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | 24% | 15M\nBLOM | 10s 8d | 64% | 9.7M\nAIDO | Ks Jc | 12% | 27M"}
+{"frame": 5878, "players": "KORNUTH | 10c 9c | 24% | 15M\nBLOM | 10s 8d | 64% | 9.7M\nAIDO | Ks Jc | 12% | 27M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB", "corner": "BOARD: 5d 8c 5s 2c\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5879, "players": "KORNUTH | 10c 9c | 24% | 15M\nBLOM | 10s 8d | 64% | 9.7M\nAIDO | Ks Jc | 12% | 27M", "corner": "BOARD: 5d 8c 5s 2c\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5880, "corner": "BOARD: 5d 8c 5s 2c\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | 24% | 15M\nBLOM | 10s 8d | 64% | 9.7M\nAIDO | Ks Jc | 12% | 27M"}
+{"frame": 5881, "players": "KORNUTH | 10c 9s | 24% | 15M\nBLOM | 10s 8d | 64% | 9.7M\nAIDO | Ks Jc | 12% | 27M", "corner": "BOARD: 5d 8c 5s 2c\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB"}
+{"frame": 5882, "corner": "BOARD: 5d 8c 5s 2c\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | 24% | 15M\nBLOM | 10s 8d | 64% | 9.7M\nAIDO | Ks Jc | 12% | 27M"}
+{"frame": 5883, "corner": "BOARD: 5d 8c 5s 2c\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | 24% | 15M\nBLOM | 10s 8d | 64% | 9.7M\nAIDO | Ks Jc | 12% | 27M"}
+{"frame": 5884, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB", "corner": "BOARD: 5d 8c 5s 2c\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | 24% | 15M\nBLOM | 10s 8d | 64% | 9.7M\nAIDO | Ks Jc | 12% | 27M"}
+{"frame": 5885, "corner": "BOARD: 5d 8c 5s 2c\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | | 15M\nBLOM | 10s 8d | | 9.7M\nAIDO | Ks Jc | | 27M"}
+{"frame": 5886, "corner": "BOARD: 5d 8c 5s 2c\nPOT: 2,100,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | | 15M\nBLOM | 10s 8d | | 9.7M\nAIDO | Ks Jc | | 27M"}
+{"frame": 5887, "corner": "BOARD: 5d 8c 5s 2c\nPOT: 2,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | BET 700K | 14M\nBLOM | 10s 8d | | 9.7M\nAIDO | Ks Jc | | 27M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB"}
+{"frame": 5888, "corner": "BOARD: 5d 8c 5s 2c\nPOT: 2,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | BET 700K | 14M\nBLOM | 10s 8d | | 9.7M\nAIDO | Ks Jc | | 27M"}
+{"frame": 5889, "corner": "BOARD: 5d 8c 5s 2c\nPOT: 2,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | BET 700K | 14M\nBLOM | 10s 8d | | 9.7M\nAIDO | Ks Jc | | 27M"}
+{"frame": 5890, "corner": "BOARD: 5d 8c 5s 2c\nPOT: 2,800,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | BET 700K | 14M\nBLOM | 10s 8d | | 9.7M\nAIDO | Ks Jc | | 27M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB"}
+{"frame": 5891, "corner": "BOARD: 5d 8c 5s 2c\nPOT: 3,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | BET 700K | 14M\nBLOM | 10s 8d | CALL 700K | 9M\nAIDO | Ks Jc | | 27M"}
+{"frame": 5892, "corner": "BOARD: 5d 8c 5s 2c\nPOT: 3,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | BET 700K | 14M\nBLOM | 10s 8d | CALL 700K | 9M\nAIDO | Ks Jc | FO | 27M"}
+{"frame": 5893, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB", "players": "KORNUTH | 10c 9c | BET 700K | 14M\nBLOM | 10s 8d | CALL 700K | 9M", "corner": "BOARD: 5d 8c 5s 2c\nPOT: 3,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5894, "corner": "BOARD: 5d 8c 5s 2c\nPOT: 3,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | BET 700K | 14M\nBLOM | 10s 8d | CALL 700K | 9M"}
+{"frame": 5895, "corner": "BOARD: 5d 8c 5s 2c\nPOT: 3,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | BET 700K | 14M\nBLOM | 10s 8d | CALL 700K | 9M"}
+{"frame": 5896, "corner": "NONE", "table": "NONE", "players": "NONE"}
+{"frame": 5897, "players": "KORNUTH | 10c 9c | | 14M\nBLOM | 10s 8d | | 9M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 3,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5898, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 3,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | Tc 9c | | 14M\nBLOM | Ts 8d | 100% | 9M"}
+{"frame": 5899, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB", "players": "KORNUTH | 10c 9c | SB | 14M\nBLOM | 10s 8d | BB | 9M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 3,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5900, "players": "KORNUTH | 10c 9c | SB | 14M\nBLOM | 10s 8d | BB | 9M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 3,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5901, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 3,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | | 14M\nBLOM | 10s 8d | | 9M"}
+{"frame": 5902, "players": "KORNUTH | 10c 9c |  | 14M\nBLOM | 10s 8d |  | 9M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 3,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5903, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 3,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | (no action shown) | 9M"}
+{"frame": 5904, "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | \u2713 1.9M | 13M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 3,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5905, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 3,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | 100% | 9M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB"}
+{"frame": 5906, "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | 100% | 9M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 3,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5907, "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | 100% | 9M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 3,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5908, "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | 100% | 9M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 3,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5909, "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | | 9M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 3,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5910, "players": "KORNUTH | Tc 9c | CHECK | 14M\nBLOM | Ts 8d | 100% | 9M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 3,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5911, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 3,500,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | 100% | 9M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB"}
+{"frame": 5912, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M"}
+{"frame": 5913, "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5914, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB"}
+{"frame": 5915, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M"}
+{"frame": 5916, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M"}
+{"frame": 5917, "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5918, "players": "KORNUTH | Tc 9c | CHECK | 14M\nBLOM | Ts 8d | BET 1.85M | 7.2M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5919, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M"}
+{"frame": 5920, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5921, "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5922, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M"}
+{"frame": 5923, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M"}
+{"frame": 5924, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M"}
+{"frame": 5925, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M"}
+{"frame": 5926, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB"}
+{"frame": 5927, "players": "KORNUTH | Jc 9c | CHECK | 14M\nBLOM | Ts 8d | BET 1.85M | 7.2M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5928, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M"}
+{"frame": 5929, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M"}
+{"frame": 5930, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M"}
+{"frame": 5931, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M"}
+{"frame": 5932, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M"}
+{"frame": 5933, "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5934, "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5935, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5936, "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5937, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M"}
+{"frame": 5938, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5939, "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5940, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M"}
+{"frame": 5941, "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M"}
+{"frame": 5942, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M"}
+{"frame": 5943, "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5944, "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5945, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M"}
+{"frame": 5946, "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5947, "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB"}
+{"frame": 5948, "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5949, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M"}
+{"frame": 5950, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M"}
+{"frame": 5951, "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5952, "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5953, "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB"}
+{"frame": 5954, "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5955, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M"}
+{"frame": 5956, "players": "KORNUTH | 10c 9c | CHECK | 14M\nBLOM | 10s 8d | BET 1.85M | 7.2M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5957, "players": "KORNUTH | 10c 9c | FOLD | 14M\nBLOM | 10s 8d | \u2713 1.9M | 13M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5958, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | FOLD | 14M\nBLOM | 10s 8d | \u2713 1.9M | 13M"}
+{"frame": 5959, "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "KORNUTH | 10c 9c | FOLD | 14M\nBLOM | 10s 8d | \u2713 1.9M | 13M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 27,200,000 D\nKORNUTH 15,300,000 SB\nBLOM 10,600,000 BB"}
+{"frame": 5960, "players": "KORNUTH | 10c 9c | FOLD | 14M\nBLOM | 10s 8d | \u2713 1.9M | 13M", "corner": "BOARD: 5d 8c 5s 2c 5h\nPOT: 5,350,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5961, "players": "NONE", "corner": "OTHER: WSOP"}
+{"frame": 5962, "corner": "NONE", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 26,600,000 BB\nKORNUTH 14,000,000 D\nBLOM 12,500,000 SB", "players": "NONE"}
+{"frame": 5963, "players": "NONE", "corner": "OTHER: ..., but the visible text is too blurred and partial to read reliably. I can make out a faint word like \"PLAYERS\" or similar, but I can't confirm it.\n\nNONE"}
+{"frame": 5964, "corner": "OTHER: CardPlayer", "players": "NONE"}
+{"frame": 5965, "corner": "NONE", "table": "NONE", "players": "NONE"}
+{"frame": 5966, "corner": "OTHER: pokerGO", "players": "The visible lower-left corner shows only partial logo boxes at the bottom edge (\"GGPOKER\" and \"CardPlayer\" branding), with no readable player name, cards, action text, or stack counts in any player box.\n\nNONE"}
+{"frame": 5967, "corner": "OTHER: ...", "players": "NONE"}
+{"frame": 5968, "players": "NONE", "table": "NONE", "corner": "NONE"}
+{"frame": 5969, "players": "NONE", "corner": "OTHER: Bravo Poker"}
+{"frame": 5970, "corner": "OTHER: DAY 2", "players": "NONE"}
+{"frame": 5971, "table": "NONE", "players": "NONE", "corner": "OTHER: DAY 2\nOTHER: Bravo POKER"}
+{"frame": 5972, "players": "NONE", "corner": "OTHER: Bravo Poker\nOTHER: DAY 2"}
+{"frame": 5973, "players": "NONE", "corner": "OTHER: DAY 2\nOTHER: Bravo Poker"}
+{"frame": 5974, "table": "NONE", "players": "NONE", "corner": "OTHER: DAY 2\nOTHER: Bravo Poker"}
+{"frame": 5975, "players": "NONE", "corner": "NONE"}
+{"frame": 5976, "players": "NONE", "corner": "NONE"}
+{"frame": 5977, "players": "NONE", "corner": "NONE", "table": "NONE"}
+{"frame": 5978, "players": "NONE", "corner": "NONE"}
+{"frame": 5979, "corner": "NONE", "players": "NONE"}
+{"frame": 5980, "corner": "NONE", "table": "NONE", "players": "NONE"}
+{"frame": 5981, "players": "NONE", "corner": "NONE"}
+{"frame": 5982, "players": "NONE", "corner": "NONE"}
+{"frame": 5983, "corner": "NONE", "table": "NONE", "players": "NONE"}
+{"frame": 5984, "corner": "NONE", "players": "NONE"}
+{"frame": 5985, "corner": "NONE", "players": "NONE"}
+{"frame": 5986, "corner": "NONE", "players": "NONE", "table": "NONE"}
+{"frame": 5987, "players": "NONE", "corner": "NONE"}
+{"frame": 5988, "corner": "NONE", "players": "NONE"}
+{"frame": 5989, "table": "NONE", "players": "NONE", "corner": "NONE"}
+{"frame": 5990, "players": "NONE", "corner": "NONE"}
+{"frame": 5991, "corner": "NONE", "players": "NONE"}
+{"frame": 5992, "players": "NONE", "corner": "NONE", "table": "NONE"}
+{"frame": 5993, "players": "BLOM | Ks Th | CALL 150K | 12M\nAIDO | 6d 2c | RAISE TO 1.15M | 25M", "corner": "POT: 1,750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5994, "corner": "POT: 1,750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ks 10h | CALL 150K | 12M\nAIDO | 6d 2c | RAISE TO 1.15M | 25M"}
+{"frame": 5995, "players": "BLOM | Ks Th | CALL 150K | 12M\nAIDO | 6d 2c | RAISE TO 1.15M | 25M", "corner": "POT: 1,750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 26,600,000 BB\nKORNUTH 14,000,000 D\nBLOM 12,500,000 SB"}
+{"frame": 5996, "corner": "POT: 1,750,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ks 10h | CALL 150K | 12M\nAIDO | 6d 2c | RAISE TO 1.15M | 25M"}
+{"frame": 5997, "players": "BLOM | Ks Th | CALL | 11M\nAIDO | 6d 2c | RAISE TO 1.15M | 25M", "corner": "POT: 2,6(partially obscured)\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM"}
+{"frame": 5998, "corner": "POT: 2,600,000\nOTHER: 2024 WSOP - $50K NO-LIMIT HOLD'EM", "players": "BLOM | Ks 10h | CALL 850K | 11M\nAIDO | 6d 2c | RAISE TO 1.15M | 25M", "table": "HEADER: BLINDS 150K / 300K - 300K (BB)\nAIDO 26,600,000 BB\nKORNUTH 14,000,000 D\nBLOM 12,500,000 SB"}
+{"frame": 5999, "players": "NONE", "corner": "NONE"}
+{"frame": 6000, "players": "NONE", "corner": "NONE"}

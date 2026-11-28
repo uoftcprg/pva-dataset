@@ -1,0 +1,513 @@
+[
+ {
+  "time": "0:01:18",
+  "variant": "NT",
+  "players": [
+   "JUKICH",
+   "ZARRIN",
+   "ANDERSON",
+   "SIMAO",
+   "MOOLHUIZEN",
+   "SPINELLA"
+  ],
+  "starting_stacks": [
+   104800000,
+   12400000,
+   73800000,
+   43800000,
+   52900000,
+   37300000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1200000,
+   2500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 Jh2h",
+   "d dh p2 7h4d",
+   "d dh p5 Qh9h",
+   "d dh p6 Th7s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 9900000",
+   "p2 f"
+  ],
+  "pot": 14900000,
+  "error": null
+ },
+ {
+  "time": "0:02:24",
+  "variant": "NT",
+  "players": [
+   "ANDERSON",
+   "SIMAO",
+   "MOOLHUIZEN",
+   "SPINELLA",
+   "JUKICH",
+   "ZARRIN"
+  ],
+  "starting_stacks": [
+   75000000,
+   43800000,
+   52900000,
+   37300000,
+   109800000,
+   6200000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1200000,
+   2500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 Qd4h",
+   "d dh p2 Qs5s",
+   "d dh p3 9d6d",
+   "d dh p4 Kd5d",
+   "d dh p5 Js3c",
+   "d dh p6 Ks4c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 6200000",
+   "p1 f",
+   "p2 cc",
+   "d db Jh7h8c",
+   "d db 2s",
+   "d db Qc"
+  ],
+  "pot": 16100000,
+  "error": null
+ },
+ {
+  "time": "0:05:42",
+  "variant": "NT",
+  "players": [
+   "SIMAO",
+   "MOOLHUIZEN",
+   "SPINELLA",
+   "JUKICH",
+   "ANDERSON"
+  ],
+  "starting_stacks": [
+   51200000,
+   52900000,
+   37300000,
+   109800000,
+   73800000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1200000,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 AdKh",
+   "d dh p2 5s5d",
+   "d dh p4 Kc2c",
+   "p3 f",
+   "p4 cbr 5000000",
+   "p5 f",
+   "p1 cbr 51200000",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 61200000,
+  "error": null
+ },
+ {
+  "time": "0:07:00",
+  "variant": "NT",
+  "players": [
+   "SIMAO",
+   "MOOLHUIZEN",
+   "SPINELLA",
+   "JUKICH",
+   "ANDERSON"
+  ],
+  "starting_stacks": [
+   50000000,
+   44200000,
+   28600000,
+   97200000,
+   105000000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1200000,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 9c4c",
+   "d dh p2 Kh8h",
+   "d dh p3 Td6c",
+   "d dh p4 Ad5d",
+   "d dh p5 Qc6h",
+   "p3 f",
+   "p4 cbr 5000000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 7hThKs",
+   "p2 cc",
+   "p4 cbr 3500000",
+   "p2 cc",
+   "d db 9d",
+   "p2 cc",
+   "p4 cc",
+   "d db Jh",
+   "p2 cc",
+   "p4 cbr 15000000",
+   "p2 cbr 33200000",
+   "p4 f"
+  ],
+  "pot": 68900000,
+  "error": null
+ },
+ {
+  "time": "0:12:12",
+  "variant": "NT",
+  "players": [
+   "SIMAO",
+   "MOOLHUIZEN",
+   "SPINELLA",
+   "JUKICH",
+   "ANDERSON"
+  ],
+  "starting_stacks": [
+   51500000,
+   78500000,
+   22500000,
+   93500000,
+   79000000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Qc6c",
+   "d dh p2 Qd7h",
+   "d dh p3 JcTs",
+   "d dh p4 6s5d",
+   "d dh p5 8s8h",
+   "p3 cbr 22500000",
+   "p4 f",
+   "p5 cc",
+   "p1 f",
+   "p2 f",
+   "d db 8cJd3s",
+   "d db Kh"
+  ],
+  "pot": 52500000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "0:14:54",
+  "variant": "NT",
+  "players": [
+   "JUKICH",
+   "ANDERSON",
+   "SIMAO",
+   "MOOLHUIZEN"
+  ],
+  "starting_stacks": [
+   95000000,
+   109000000,
+   50000000,
+   71000000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 As9s",
+   "d dh p2 Qh4c",
+   "d dh p3 7s4d",
+   "d dh p4 6d3s",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cbr 10000000",
+   "p1 cc",
+   "d db 6h4s5c",
+   "p1 cc",
+   "p2 cc",
+   "d db Js",
+   "p1 cbr 5000000",
+   "p2 cc",
+   "d db Ts",
+   "p1 cbr 20000000",
+   "p2 f"
+  ],
+  "pot": 53000000,
+  "error": null
+ },
+ {
+  "time": "0:19:24",
+  "variant": "NT",
+  "players": [
+   "MOOLHUIZEN",
+   "JUKICH",
+   "ANDERSON",
+   "SIMAO"
+  ],
+  "starting_stacks": [
+   60000000,
+   113000000,
+   97000000,
+   55000000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 AhAd",
+   "d dh p2 Qs8c",
+   "d dh p4 TsTh",
+   "p3 f",
+   "p4 cbr 6000000",
+   "p1 cbr 16000000",
+   "p2 f",
+   "p4 cbr 55000000",
+   "p1 cc",
+   "d db Jh8dAs",
+   "d db 4s",
+   "d db 2d"
+  ],
+  "pot": 116000000,
+  "error": null
+ },
+ {
+  "time": "0:25:38",
+  "variant": "NT",
+  "players": [
+   "JUKICH",
+   "ANDERSON",
+   "MOOLHUIZEN"
+  ],
+  "starting_stacks": [
+   104500000,
+   92500000,
+   128000000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 9c4c",
+   "d dh p2 Ad3c",
+   "d dh p3 AsJc",
+   "p3 cbr 6000000",
+   "p1 f",
+   "p2 cbr 20000000",
+   "p3 cc",
+   "d db 8dKs5d",
+   "p2 cbr 12000000",
+   "p3 cc",
+   "d db 6d",
+   "p2 cbr 57500000",
+   "p3 f"
+  ],
+  "pot": 126000000,
+  "error": null
+ },
+ {
+  "time": "0:29:48",
+  "variant": "NT",
+  "players": [
+   "JUKICH",
+   "ANDERSON",
+   "MOOLHUIZEN"
+  ],
+  "starting_stacks": [
+   99500000,
+   99000000,
+   126500000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 7h2h",
+   "d dh p2 AhKc",
+   "d dh p3 JsJd",
+   "p3 cbr 6000000",
+   "p1 f",
+   "p2 cbr 20000000",
+   "p3 cbr 96000000",
+   "p2 cc",
+   "d db TdTs9h",
+   "d db 3c",
+   "d db 7d"
+  ],
+  "pot": 196500000,
+  "error": null
+ },
+ {
+  "time": "0:34:10",
+  "variant": "NT",
+  "players": [
+   "MOOLHUIZEN",
+   "JUKICH"
+  ],
+  "starting_stacks": [
+   189000000,
+   136000000
+  ],
+  "antes": [
+   0,
+   4000000
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 6c2c",
+   "d dh p2 KsQh",
+   "p2 cbr 8000000",
+   "p1 cc",
+   "d db 2dKc6d",
+   "p1 cc",
+   "p2 cbr 6000000",
+   "p1 cbr 19000000",
+   "p2 cc",
+   "d db 2h",
+   "p1 cbr 20000000",
+   "p2 cbr 109000000",
+   "p1 cc",
+   "d db Kh"
+  ],
+  "pot": 276000000,
+  "error": null
+ },
+ {
+  "time": "0:40:00",
+  "variant": "NT",
+  "players": [
+   "JUKICH",
+   "MOOLHUIZEN"
+  ],
+  "starting_stacks": [
+   276000000,
+   49000000
+  ],
+  "antes": [
+   0,
+   4000000
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 Ah8c",
+   "d dh p2 KcQc",
+   "p2 cc",
+   "p1 cbr 49000000",
+   "p2 cc",
+   "d db JcTh5s",
+   "d db 3d",
+   "d db 5c"
+  ],
+  "pot": 102000000,
+  "error": null
+ }
+]

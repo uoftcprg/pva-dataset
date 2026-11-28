@@ -1,0 +1,143 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1200000, 0, 0, 0, 0]
+blinds_or_straddles = [600000, 1200000, 0, 0, 0, 0]
+min_bet = 1200000
+starting_stacks = [40600000, 55100000, 36700000, 17000000, 68300000, 84300000]
+actions = ['d dh p1 Ks7h', 'd dh p2 6s6c', 'd dh p3 Kc9h', 'd dh p4 8h5d', 'd dh p5 Kd4s', 'd dh p6 4d3s', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 2500000', 'p1 f', 'p2 cc', 'd db 2sThQd', 'p2 cc', 'p6 cbr 2100000', 'p2 cc', 'd db 6d', 'p2 cc', 'p6 cbr 11000000', 'p2 cc', 'd db Kh', 'p2 cc', 'p6 cbr 38300000', 'p2 cc', 'p6 sm 4d3s', 'p2 sm 6s6c']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #50 $1.5K Monster Stack'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 1
+players = ['HANSON', 'KATAYAMA', 'CHAUVE', 'YAROSHEVSKYY', 'MCCUE-UNCIANO', 'ECTOR']
+finishing_stacks = [40000000, 109600000, 36700000, 17000000, 68300000, 30400000]
+_time = '0:01:30'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0, 0]
+min_bet = 1600000
+starting_stacks = [96900000, 52200000, 117100000, 12200000, 23600000]
+actions = ['d dh p1 QcTc', 'd dh p2 Ac7c', 'd dh p3 KsJc', 'd dh p4 Qd8h', 'd dh p5 Td5c', 'p3 cbr 3200000', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db 8c3d4h', 'p1 cc', 'p2 cc', 'p3 cbr 4300000', 'p1 f', 'p2 cc', 'd db 9s', 'p2 cc', 'p3 cc', 'd db 3c', 'p2 cc', 'p3 cc', 'p2 sm Ac7c', 'p3 sm']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #50 $1.5K Monster Stack'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 2
+players = ['KATAYAMA', 'CHAUVE', 'MCCUE-UNCIANO', 'ECTOR', 'HANSON']
+finishing_stacks = [93700000, 62900000, 109600000, 12200000, 23600000]
+_time = '0:06:10'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0]
+blinds_or_straddles = [1000000, 2000000, 0]
+min_bet = 2000000
+starting_stacks = [34200000, 142200000, 125600000]
+actions = ['d dh p1 Qd6h', 'd dh p2 4d3s', 'd dh p3 ThTd', 'p3 cbr 4000000', 'p1 f', 'p2 cc', 'd db 2h9d6s', 'p2 cc', 'p3 cbr 4000000', 'p2 cbr 9500000', 'p3 cc', 'd db Tc', 'p2 cbr 12500000', 'p3 cc', 'd db 5s', 'p2 cbr 60000000', 'p3 cc', 'p2 sm 4d3s', 'p3 sm']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #50 $1.5K Monster Stack'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 3
+players = ['CHAUVE', 'MCCUE-UNCIANO', 'KATAYAMA']
+finishing_stacks = [33200000, 229200000, 39600000]
+_time = '0:14:54'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0]
+blinds_or_straddles = [1000000, 2000000, 0]
+min_bet = 2000000
+starting_stacks = [263200000, 25600000, 13200000]
+actions = ['d dh p1 Js3c', 'd dh p2 Kc9h', 'd dh p3 Ac8s', 'p3 cbr 13200000', 'p1 f', 'p2 cc', 'p3 sm Ac8s', 'p2 sm Kc9h', 'd db 7sAd7h', 'd db 7d', 'd db 2d']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #50 $1.5K Monster Stack'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 4
+players = ['MCCUE-UNCIANO', 'KATAYAMA', 'CHAUVE']
+finishing_stacks = [262200000, 10400000, 29400000]
+_time = '0:19:32'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000]
+blinds_or_straddles = [1000000, 2000000]
+min_bet = 2000000
+starting_stacks = [32800000, 269200000]
+actions = ['d dh p1 Ac5s', 'd dh p2 Kc7c', 'p2 cbr 30800000', 'p1 cc', 'p2 sm Kc7c', 'p1 sm Ac5s', 'd db As9sTh', 'd db 7d', 'd db 6s']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #50 $1.5K Monster Stack'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 5
+players = ['CHAUVE', 'MCCUE-UNCIANO']
+finishing_stacks = [63600000, 238400000]
+_time = '0:23:54'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2400000]
+blinds_or_straddles = [1200000, 2400000]
+min_bet = 2400000
+starting_stacks = [220400000, 81600000]
+actions = ['d dh p1 As4s', 'd dh p2 4d4c', 'p2 cc', 'p1 cbr 9400000', 'p2 cc', 'd db 5dJdJs', 'p1 cbr 6200000', 'p2 cc', 'd db 3s', 'p1 cc', 'p2 cbr 9000000', 'p1 cbr 66000000', 'p2 cc', 'p1 sm As4s', 'p2 sm 4d4c', 'd db Td']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #50 $1.5K Monster Stack'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 6
+players = ['MCCUE-UNCIANO', 'CHAUVE']
+finishing_stacks = [136400000, 165600000]
+_time = '0:26:18'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000]
+blinds_or_straddles = [2500000, 5000000]
+min_bet = 5000000
+starting_stacks = [179500000, 122500000]
+actions = ['d dh p1 Ks3d', 'd dh p2 AsKd', 'p2 cbr 12500000', 'p1 cbr 39000000', 'p2 cbr 122500000', 'p1 f']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #50 $1.5K Monster Stack'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 7
+players = ['CHAUVE', 'MCCUE-UNCIANO']
+finishing_stacks = [135500000, 166500000]
+_time = '0:34:30'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 5000000]
+blinds_or_straddles = [2500000, 5000000]
+min_bet = 5000000
+starting_stacks = [228000000, 74000000]
+actions = ['d dh p1 Kd5c', 'd dh p2 Th2d', 'p2 cc', 'p1 cc', 'd db Jh9h5s', 'p1 cc', 'p2 cbr 8000000', 'p1 cc', 'd db Js', 'p1 cc', 'p2 cc', 'd db 2s', 'p1 cbr 18000000', 'p2 cc', 'p1 sm Kd5c', 'p2 sm']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #50 $1.5K Monster Stack'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 8
+players = ['MCCUE-UNCIANO', 'CHAUVE']
+finishing_stacks = [259000000, 43000000]
+_time = '0:36:58'

@@ -1,0 +1,4295 @@
+[
+ {
+  "time": "0:01:16",
+  "variant": "NT",
+  "players": [
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "CHEN",
+   "HENDRIX"
+  ],
+  "starting_stacks": [
+   8500000,
+   31400000,
+   13500000,
+   16225000,
+   44350000,
+   12850000,
+   14650000,
+   14900000,
+   14200000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 3h3d",
+   "d dh p2 Ah7c",
+   "d dh p3 Jc8s",
+   "d dh p4 8d5c",
+   "d dh p5 6d4d",
+   "d dh p6 9c8c",
+   "d dh p7 Ts3s",
+   "d dh p8 3c2d",
+   "d dh p9 AdQh",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 1600000",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p9 cbr 14200000",
+   "p1 f",
+   "p2 f",
+   "p5 f"
+  ],
+  "pot": 17800000,
+  "error": null
+ },
+ {
+  "time": "0:03:12",
+  "variant": "NT",
+  "players": [
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "CHEN",
+   "HENDRIX",
+   "UVILA"
+  ],
+  "starting_stacks": [
+   29800000,
+   13500000,
+   16225000,
+   42750000,
+   12850000,
+   14650000,
+   14900000,
+   17800000,
+   8100000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 8h5d",
+   "d dh p2 Ah6h",
+   "d dh p4 Qs3c",
+   "d dh p5 Jd5s",
+   "d dh p6 Jc4d",
+   "d dh p7 AdJh",
+   "d dh p8 Kd8s",
+   "d dh p9 Th6c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 1600000",
+   "p8 f",
+   "p9 f",
+   "p1 f",
+   "p2 cc",
+   "d db 9h6d2h",
+   "p2 cc",
+   "p7 cc",
+   "d db 9c",
+   "p2 cbr 1500000",
+   "p7 cc",
+   "d db 2c",
+   "p2 cbr 1900000",
+   "p7 cc"
+  ],
+  "pot": 11200000,
+  "error": null
+ },
+ {
+  "time": "0:09:00",
+  "variant": "NT",
+  "players": [
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "CHEN",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN"
+  ],
+  "starting_stacks": [
+   18900000,
+   16225000,
+   42750000,
+   12850000,
+   14650000,
+   9900000,
+   17800000,
+   8100000,
+   29400000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Kd7s",
+   "d dh p2 9c6d",
+   "d dh p3 Ad2s",
+   "d dh p4 Jc2h",
+   "d dh p5 4d3s",
+   "d dh p6 Tc8s",
+   "d dh p7 Kc4c",
+   "d dh p8 8h8d",
+   "d dh p9 4h3d",
+   "p3 cbr 1600000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 cbr 8100000",
+   "p9 f",
+   "p1 f",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 11700000,
+  "error": null
+ },
+ {
+  "time": "0:11:00",
+  "variant": "NT",
+  "players": [
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "CHEN",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV"
+  ],
+  "starting_stacks": [
+   14625000,
+   41150000,
+   12850000,
+   14650000,
+   9900000,
+   17800000,
+   11700000,
+   29400000,
+   18500000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 6c5s",
+   "d dh p2 8h2s",
+   "d dh p3 9d5d",
+   "d dh p4 Ts9c",
+   "d dh p5 AcTd",
+   "d dh p6 KcQd",
+   "d dh p7 KdTh",
+   "d dh p8 Jc4d",
+   "d dh p9 Jh9h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 1600000",
+   "p7 f",
+   "p8 f",
+   "p9 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 3600000,
+  "error": null
+ },
+ {
+  "time": "0:13:54",
+  "variant": "NT",
+  "players": [
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "CHEN",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO"
+  ],
+  "starting_stacks": [
+   39550000,
+   12850000,
+   14650000,
+   9900000,
+   19800000,
+   11700000,
+   29400000,
+   18500000,
+   14225000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Qc7d",
+   "d dh p2 4c2s",
+   "d dh p3 Qd4h",
+   "d dh p4 Qh3h",
+   "d dh p6 AdTh",
+   "d dh p7 9s5s",
+   "d dh p8 Js6s",
+   "d dh p9 Tc6c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 1600000",
+   "p7 f",
+   "p8 f",
+   "p9 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 3600000,
+  "error": null
+ },
+ {
+  "time": "0:15:42",
+  "variant": "NT",
+  "players": [
+   "COUDEN",
+   "RIOSVALLEJO",
+   "CHEN",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN"
+  ],
+  "starting_stacks": [
+   11250000,
+   14650000,
+   9900000,
+   19800000,
+   13700000,
+   29400000,
+   18500000,
+   14225000,
+   39150000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 JdTs",
+   "d dh p2 AdQc",
+   "d dh p3 Ac5h",
+   "d dh p4 Qd2d",
+   "d dh p5 8d3d",
+   "d dh p6 KsKd",
+   "d dh p7 4s2h",
+   "d dh p8 7h6d",
+   "d dh p9 QsJc",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 1700000",
+   "p7 f",
+   "p8 f",
+   "p9 cbr 4200000",
+   "p1 f",
+   "p2 f",
+   "p6 cbr 9700000",
+   "p9 f"
+  ],
+  "pot": 15900000,
+  "error": null
+ },
+ {
+  "time": "0:20:06",
+  "variant": "NT",
+  "players": [
+   "RIOSVALLEJO",
+   "CHEN",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN"
+  ],
+  "starting_stacks": [
+   13050000,
+   9900000,
+   19800000,
+   13700000,
+   35600000,
+   18500000,
+   14225000,
+   34950000,
+   10850000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 AsQd",
+   "d dh p2 JhTh",
+   "d dh p5 8d4c",
+   "d dh p6 Ah2s",
+   "d dh p7 Qc2h",
+   "d dh p8 Ks4h",
+   "d dh p9 Ac7c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 cbr 2000000",
+   "p9 cbr 10850000",
+   "p1 f",
+   "p2 f",
+   "p8 f"
+  ],
+  "pot": 14850000,
+  "error": null
+ },
+ {
+  "time": "0:24:00",
+  "variant": "NT",
+  "players": [
+   "CHEN",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO"
+  ],
+  "starting_stacks": [
+   8300000,
+   19800000,
+   13700000,
+   35600000,
+   18500000,
+   14225000,
+   32950000,
+   14850000,
+   12650000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 6c4c",
+   "d dh p2 3c2s",
+   "d dh p3 AdQh",
+   "d dh p4 7h5s",
+   "d dh p5 As4s",
+   "d dh p6 5h3s",
+   "d dh p7 Ks2c",
+   "d dh p8 Jd8d",
+   "d dh p9 7s5c",
+   "p3 cbr 2000000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p9 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 4000000,
+  "error": null
+ },
+ {
+  "time": "0:26:06",
+  "variant": "NT",
+  "players": [
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "CHEN"
+  ],
+  "starting_stacks": [
+   18200000,
+   15700000,
+   35600000,
+   18500000,
+   14225000,
+   32950000,
+   14850000,
+   12650000,
+   7900000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Th8d",
+   "d dh p2 AhJh",
+   "d dh p3 KhTs",
+   "d dh p4 Jc8h",
+   "d dh p5 Qd7c",
+   "d dh p6 Qh7s",
+   "d dh p7 Qc6s",
+   "d dh p8 Tc9c",
+   "d dh p9 Td4h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 cbr 2000000",
+   "p9 f",
+   "p1 f",
+   "p2 cbr 12650000",
+   "p8 f"
+  ],
+  "pot": 16150000,
+  "error": null
+ },
+ {
+  "time": "0:28:12",
+  "variant": "NT",
+  "players": [
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "CHEN",
+   "HENDRIX"
+  ],
+  "starting_stacks": [
+   18200000,
+   35600000,
+   18500000,
+   14225000,
+   32950000,
+   14850000,
+   10650000,
+   7900000,
+   17700000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 7h6h",
+   "d dh p2 9c3c",
+   "d dh p3 Kc2c",
+   "d dh p4 4d2d",
+   "d dh p5 Ks2h",
+   "d dh p6 3h3d",
+   "d dh p7 Td4s",
+   "d dh p8 Jc6s",
+   "d dh p9 AdQc",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p9 cbr 9000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 11500000,
+  "error": null
+ },
+ {
+  "time": "0:30:30",
+  "variant": "NT",
+  "players": [
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "CHEN",
+   "HENDRIX",
+   "UVILA"
+  ],
+  "starting_stacks": [
+   33600000,
+   18500000,
+   14225000,
+   32950000,
+   14850000,
+   10650000,
+   7900000,
+   20200000,
+   17700000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Qh2h",
+   "d dh p2 4s3d",
+   "d dh p3 Td4h",
+   "d dh p4 7s6h",
+   "d dh p5 7h7c",
+   "d dh p6 Ah6c",
+   "d dh p7 4d2d",
+   "d dh p8 Jd8s",
+   "d dh p9 AdJs",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 2000000",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p9 cbr 4400000",
+   "p1 f",
+   "p2 f",
+   "p5 f"
+  ],
+  "pot": 8900000,
+  "error": null
+ },
+ {
+  "time": "0:32:24",
+  "variant": "NT",
+  "players": [
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "CHEN",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN"
+  ],
+  "starting_stacks": [
+   16500000,
+   14225000,
+   32950000,
+   12850000,
+   10650000,
+   7900000,
+   20200000,
+   22200000,
+   33100000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 QsQh",
+   "d dh p2 Jd8c",
+   "d dh p3 8s6d",
+   "d dh p4 9d4h",
+   "d dh p5 AdTd",
+   "d dh p6 Ac7c",
+   "d dh p7 Kd3s",
+   "d dh p8 8h6c",
+   "d dh p9 Ks5c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 7900000",
+   "p7 f",
+   "p8 f",
+   "p9 f",
+   "p1 cc",
+   "p2 f"
+  ],
+  "pot": 17800000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "0:36:12",
+  "variant": "NT",
+  "players": [
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV"
+  ],
+  "starting_stacks": [
+   12225000,
+   32950000,
+   12850000,
+   10650000,
+   20200000,
+   22200000,
+   33100000,
+   26400000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Ad5d",
+   "d dh p2 4s4d",
+   "d dh p3 2s2h",
+   "d dh p4 9s5s",
+   "d dh p5 8s6d",
+   "d dh p6 AcJh",
+   "d dh p7 KsTs",
+   "d dh p8 3s3c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 2000000",
+   "p7 cbr 4700000",
+   "p8 f",
+   "p1 f",
+   "p2 f",
+   "p6 f"
+  ],
+  "pot": 9200000,
+  "error": null
+ },
+ {
+  "time": "0:39:30",
+  "variant": "NT",
+  "players": [
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO"
+  ],
+  "starting_stacks": [
+   30950000,
+   12850000,
+   10650000,
+   20200000,
+   20200000,
+   37600000,
+   26400000,
+   11725000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 JdTh",
+   "d dh p2 Jc4h",
+   "d dh p3 8s5c",
+   "d dh p4 Ah5d",
+   "d dh p5 Td4d",
+   "d dh p6 KdTc",
+   "d dh p7 7d3h",
+   "d dh p8 As5h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 2100000",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 4600000,
+  "error": null
+ },
+ {
+  "time": "0:41:36",
+  "variant": "NT",
+  "players": [
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN"
+  ],
+  "starting_stacks": [
+   10850000,
+   10650000,
+   20200000,
+   20200000,
+   40100000,
+   26400000,
+   11725000,
+   30450000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Qc2s",
+   "d dh p2 9h3c",
+   "d dh p3 Th8h",
+   "d dh p4 9s2h",
+   "d dh p5 Ad2d",
+   "d dh p6 KcJd",
+   "d dh p7 3h3d",
+   "d dh p8 Ah4d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 2100000",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 4600000,
+  "error": null
+ },
+ {
+  "time": "0:43:48",
+  "variant": "NT",
+  "players": [
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN"
+  ],
+  "starting_stacks": [
+   8650000,
+   20200000,
+   20200000,
+   42600000,
+   26400000,
+   11725000,
+   30450000,
+   10350000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 9d4s",
+   "d dh p2 Td2s",
+   "d dh p3 8h6c",
+   "d dh p4 Js8c",
+   "d dh p5 AdKh",
+   "d dh p6 Ks5h",
+   "d dh p7 JcTh",
+   "d dh p8 5c2h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 2000000",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 4500000,
+  "error": null
+ },
+ {
+  "time": "0:45:48",
+  "variant": "NT",
+  "players": [
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO"
+  ],
+  "starting_stacks": [
+   18200000,
+   20200000,
+   42600000,
+   28900000,
+   11725000,
+   30450000,
+   10350000,
+   8150000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Ac3d",
+   "d dh p2 KsJd",
+   "d dh p3 Qs5c",
+   "d dh p4 9d8s",
+   "d dh p5 Tc6s",
+   "d dh p6 Ts4s",
+   "d dh p7 8h7c",
+   "d dh p8 4c3h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 2000000",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 cc",
+   "d db 2s7sAd",
+   "p2 cc",
+   "p6 cbr 1500000",
+   "p2 f"
+  ],
+  "pot": 7000000,
+  "error": null
+ },
+ {
+  "time": "0:49:12",
+  "variant": "NT",
+  "players": [
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX"
+  ],
+  "starting_stacks": [
+   17200000,
+   42600000,
+   29025000,
+   11725000,
+   34450000,
+   10850000,
+   8050000,
+   17800000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 Qc6d",
+   "d dh p2 Ac3d",
+   "d dh p3 Ah9c",
+   "d dh p4 KcTc",
+   "d dh p5 6s5c",
+   "d dh p6 8c3h",
+   "d dh p7 4c2d",
+   "d dh p8 7d2c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f"
+  ],
+  "pot": 3000000,
+  "error": null
+ },
+ {
+  "time": "0:50:30",
+  "variant": "NT",
+  "players": [
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA"
+  ],
+  "starting_stacks": [
+   43200000,
+   29025000,
+   11725000,
+   34450000,
+   10850000,
+   8050000,
+   17800000,
+   16600000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 Qs2d",
+   "d dh p2 Qd7d",
+   "d dh p3 9c8c",
+   "d dh p4 Ah4h",
+   "d dh p5 7h2s",
+   "d dh p6 KsTs",
+   "d dh p7 9h6s",
+   "d dh p8 Kc5h",
+   "p3 f",
+   "p4 cbr 2500000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 cc",
+   "d db 5cJs3d",
+   "p2 cc",
+   "p4 cbr 1400000",
+   "p2 f"
+  ],
+  "pot": 8200000,
+  "error": null
+ },
+ {
+  "time": "0:54:18",
+  "variant": "NT",
+  "players": [
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN"
+  ],
+  "starting_stacks": [
+   25325000,
+   11725000,
+   38750000,
+   10850000,
+   8050000,
+   17800000,
+   16600000,
+   42600000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 Jd3h",
+   "d dh p2 7d3s",
+   "d dh p3 8s4h",
+   "d dh p4 5c4d",
+   "d dh p5 6s6c",
+   "d dh p6 Td9s",
+   "d dh p7 7h6d",
+   "d dh p8 8h7s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 cbr 10525000",
+   "p2 f"
+  ],
+  "pot": 12925000,
+  "error": null
+ },
+ {
+  "time": "0:56:54",
+  "variant": "NT",
+  "players": [
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV"
+  ],
+  "starting_stacks": [
+   9325000,
+   38750000,
+   10850000,
+   8050000,
+   17800000,
+   16600000,
+   42600000,
+   27725000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 8h4c",
+   "d dh p2 Td4d",
+   "d dh p3 Ts9c",
+   "d dh p4 AdAc",
+   "d dh p5 Qs7s",
+   "d dh p6 Ks5c",
+   "d dh p7 KdQc",
+   "d dh p8 AhJs",
+   "p3 f",
+   "p4 cbr 3600000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 cbr 9000000",
+   "p1 f",
+   "p2 f",
+   "p4 cbr 8050000",
+   "p8 cc"
+  ],
+  "pot": 19100000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "1:01:36",
+  "variant": "NT",
+  "players": [
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO"
+  ],
+  "starting_stacks": [
+   36350000,
+   10850000,
+   19100000,
+   17800000,
+   16600000,
+   42600000,
+   19675000,
+   8725000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 Th7s",
+   "d dh p2 5s5h",
+   "d dh p3 KhQh",
+   "d dh p4 8d3s",
+   "d dh p5 8s7c",
+   "d dh p6 Jh4s",
+   "d dh p7 Ts3d",
+   "d dh p8 7h4h",
+   "p3 cbr 2400000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 cc",
+   "d db 6s5c9c",
+   "p2 cc",
+   "p3 cc"
+  ],
+  "pot": 6600000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "1:03:48",
+  "variant": "NT",
+  "players": [
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO"
+  ],
+  "starting_stacks": [
+   36350000,
+   10850000,
+   19100000,
+   17800000,
+   16600000,
+   42600000,
+   19675000,
+   8725000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p2 5s5h",
+   "d dh p3 KhQh",
+   "p3 cbr 2400000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 cc",
+   "d db 6s5c9c",
+   "p2 cc",
+   "p3 cc",
+   "d db 7d",
+   "p2 cbr 1200000",
+   "p3 f"
+  ],
+  "pot": 7800000,
+  "error": null
+ },
+ {
+  "time": "1:04:06",
+  "variant": "NT",
+  "players": [
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN"
+  ],
+  "starting_stacks": [
+   13850000,
+   16700000,
+   17800000,
+   16600000,
+   42600000,
+   19675000,
+   8725000,
+   35750000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 6c5c",
+   "d dh p2 7h3c",
+   "d dh p3 Kh8h",
+   "d dh p4 9s5d",
+   "d dh p5 Kd2d",
+   "d dh p6 Qc4s",
+   "d dh p7 Qh7c",
+   "d dh p8 9d4c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 cbr 2700000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 5700000,
+  "error": null
+ },
+ {
+  "time": "1:06:36",
+  "variant": "NT",
+  "players": [
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN"
+  ],
+  "starting_stacks": [
+   14300000,
+   17800000,
+   16600000,
+   42600000,
+   19675000,
+   8725000,
+   38750000,
+   13250000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 Ts7c",
+   "d dh p2 6s2d",
+   "d dh p3 Qh6c",
+   "d dh p4 6h2h",
+   "d dh p5 8s8h",
+   "d dh p6 9h5h",
+   "d dh p7 Ks5s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 2400000",
+   "p6 f",
+   "p7 cbr 5800000",
+   "p8 f",
+   "p1 f",
+   "p2 f",
+   "p5 cbr 19675000",
+   "p7 f"
+  ],
+  "pot": 28475000,
+  "error": null
+ },
+ {
+  "time": "1:09:06",
+  "variant": "NT",
+  "players": [
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO"
+  ],
+  "starting_stacks": [
+   15400000,
+   16600000,
+   42600000,
+   28475000,
+   8725000,
+   32950000,
+   13250000,
+   13700000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 Qh7h",
+   "d dh p2 Qc8c",
+   "d dh p3 7d4h",
+   "d dh p4 7c2h",
+   "d dh p5 Jd6s",
+   "d dh p6 Kd4d",
+   "d dh p7 6d2d",
+   "d dh p8 KcTd",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 2400000",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 5400000,
+  "error": null
+ },
+ {
+  "time": "1:10:54",
+  "variant": "NT",
+  "players": [
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX"
+  ],
+  "starting_stacks": [
+   14200000,
+   42600000,
+   28475000,
+   8725000,
+   35950000,
+   13250000,
+   13700000,
+   14800000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p2 8c7s",
+   "d dh p3 6c2h",
+   "d dh p4 Qd6s",
+   "d dh p5 Ks4s",
+   "d dh p6 Jc2s",
+   "d dh p7 AdAc",
+   "d dh p8 9c8h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 2400000",
+   "p6 f",
+   "p7 cbr 8500000",
+   "p8 f",
+   "p1 f",
+   "p2 f",
+   "p5 f"
+  ],
+  "pot": 13900000,
+  "error": null
+ },
+ {
+  "time": "1:12:48",
+  "variant": "NT",
+  "players": [
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA"
+  ],
+  "starting_stacks": [
+   40200000,
+   28500000,
+   8700000,
+   33600000,
+   13300000,
+   19100000,
+   14800000,
+   13600000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 Kh6s",
+   "d dh p2 QhJc",
+   "d dh p3 Qc6d",
+   "d dh p4 Kc5c",
+   "d dh p5 Js4h",
+   "d dh p6 AhJd",
+   "d dh p7 AdTd",
+   "d dh p8 9s2d",
+   "p3 f",
+   "p4 cbr 2700000",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 9000000",
+   "p8 f",
+   "p1 f",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 14700000,
+  "error": null
+ },
+ {
+  "time": "1:15:00",
+  "variant": "NT",
+  "players": [
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN"
+  ],
+  "starting_stacks": [
+   26100000,
+   8700000,
+   30900000,
+   13300000,
+   19100000,
+   20500000,
+   13600000,
+   39600000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 ThTd",
+   "d dh p2 As4h",
+   "d dh p3 Ts9d",
+   "d dh p4 5d2s",
+   "d dh p5 Jd3s",
+   "d dh p6 Qh6d",
+   "d dh p7 9h2h",
+   "d dh p8 Kh9s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 cbr 2500000",
+   "p1 cbr 26100000",
+   "p2 f",
+   "p8 f"
+  ],
+  "pot": 31000000,
+  "error": null
+ },
+ {
+  "time": "1:17:24",
+  "variant": "NT",
+  "players": [
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV"
+  ],
+  "starting_stacks": [
+   6300000,
+   30900000,
+   13300000,
+   19100000,
+   20500000,
+   13600000,
+   37100000,
+   31000000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 Jh7h",
+   "d dh p2 Qs5c",
+   "d dh p3 9h4d",
+   "d dh p4 Qc8c",
+   "d dh p5 4h2c",
+   "d dh p6 Ts9s",
+   "d dh p7 Qd3c",
+   "d dh p8 Ks5s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 cbr 2400000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 5400000,
+  "error": null
+ },
+ {
+  "time": "1:19:36",
+  "variant": "NT",
+  "players": [
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO"
+  ],
+  "starting_stacks": [
+   28500000,
+   13300000,
+   19100000,
+   20500000,
+   13600000,
+   37100000,
+   34000000,
+   5700000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 Kh9s",
+   "d dh p3 KdQd",
+   "d dh p4 Qs5c",
+   "d dh p5 4s4d",
+   "d dh p6 AdTd",
+   "d dh p7 9c3c",
+   "d dh p8 As8h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 2500000",
+   "p7 f",
+   "p8 cbr 5700000",
+   "p1 f",
+   "p2 f",
+   "p6 cc",
+   "d db 2s4c6d",
+   "d db 9h",
+   "d db 8d"
+  ],
+  "pot": 14400000,
+  "error": null
+ },
+ {
+  "time": "1:22:54",
+  "variant": "NT",
+  "players": [
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN"
+  ],
+  "starting_stacks": [
+   10900000,
+   19100000,
+   20500000,
+   13600000,
+   31400000,
+   34000000,
+   14400000,
+   27900000
+  ],
+  "antes": [
+   0,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1500000,
+  "actions": [
+   "d dh p1 Td3c",
+   "d dh p2 AdKs",
+   "d dh p3 6c2c",
+   "d dh p4 Js3d",
+   "d dh p5 KcJd",
+   "d dh p6 JcTc",
+   "d dh p8 AsQs",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 3000000",
+   "p6 cbr 7500000",
+   "p7 f",
+   "p8 cbr 22000000",
+   "p1 f",
+   "p2 f",
+   "p5 f",
+   "p6 f"
+  ],
+  "pot": 36500000,
+  "error": null
+ },
+ {
+  "time": "1:27:42",
+  "variant": "NT",
+  "players": [
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN"
+  ],
+  "starting_stacks": [
+   16100000,
+   20500000,
+   13600000,
+   28400000,
+   26500000,
+   14400000,
+   42400000,
+   9900000
+  ],
+  "antes": [
+   0,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1500000,
+  "actions": [
+   "d dh p1 Th8h",
+   "d dh p2 Ad2d",
+   "d dh p3 8d7c",
+   "d dh p4 As8s",
+   "d dh p5 7s6h",
+   "d dh p6 4s4h",
+   "d dh p7 Qs3c",
+   "d dh p8 KdTs",
+   "p3 f",
+   "p4 cbr 3100000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 7100000,
+  "error": null
+ },
+ {
+  "time": "1:30:24",
+  "variant": "NT",
+  "players": [
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO"
+  ],
+  "starting_stacks": [
+   17500000,
+   13600000,
+   32400000,
+   26500000,
+   14400000,
+   42400000,
+   9900000,
+   15100000
+  ],
+  "antes": [
+   0,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1500000,
+  "actions": [
+   "d dh p1 Kh6h",
+   "d dh p2 Jc9h",
+   "d dh p3 Js6s",
+   "d dh p4 7c3h",
+   "d dh p5 8d5c",
+   "d dh p6 4d4c",
+   "d dh p7 7s2h",
+   "d dh p8 6c5s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 17500000",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 21500000,
+  "error": null
+ },
+ {
+  "time": "1:31:48",
+  "variant": "NT",
+  "players": [
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX"
+  ],
+  "starting_stacks": [
+   10600000,
+   32400000,
+   26500000,
+   14400000,
+   46400000,
+   9900000,
+   15100000,
+   16500000
+  ],
+  "antes": [
+   0,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1500000,
+  "actions": [
+   "d dh p1 7d2c",
+   "d dh p2 Ad6d",
+   "d dh p3 8d2s",
+   "d dh p4 9d8c",
+   "d dh p5 Ts9h",
+   "d dh p6 Jh3s",
+   "d dh p7 Qh7c",
+   "d dh p8 4s4c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 3000000",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 cc",
+   "d db Th3hJc",
+   "p2 cc",
+   "p5 cbr 2600000",
+   "p2 f"
+  ],
+  "pot": 11100000,
+  "error": null
+ },
+ {
+  "time": "1:34:30",
+  "variant": "NT",
+  "players": [
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA"
+  ],
+  "starting_stacks": [
+   27900000,
+   26500000,
+   14400000,
+   51900000,
+   9900000,
+   15100000,
+   16500000,
+   9600000
+  ],
+  "antes": [
+   0,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1500000,
+  "actions": [
+   "d dh p1 KhJc",
+   "d dh p2 9h8d",
+   "d dh p3 Ts7h",
+   "d dh p4 Js8s",
+   "d dh p5 3c2s",
+   "d dh p6 Qh3s",
+   "d dh p7 Td4d",
+   "d dh p8 Kc9c",
+   "p3 f",
+   "p4 cbr 3000000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 7000000,
+  "error": null
+ },
+ {
+  "time": "1:36:42",
+  "variant": "NT",
+  "players": [
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN"
+  ],
+  "starting_stacks": [
+   23500000,
+   14400000,
+   55900000,
+   9900000,
+   15100000,
+   16500000,
+   9600000,
+   26900000
+  ],
+  "antes": [
+   0,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1500000,
+  "actions": [
+   "d dh p1 9d3c",
+   "d dh p2 Th5c",
+   "d dh p3 8c5s",
+   "d dh p4 Td3h",
+   "d dh p5 Ks5h",
+   "d dh p6 AdJh",
+   "d dh p7 Jc2s",
+   "d dh p8 AsTc",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 7500000",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 11500000,
+  "error": null
+ },
+ {
+  "time": "1:38:42",
+  "variant": "NT",
+  "players": [
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV"
+  ],
+  "starting_stacks": [
+   11400000,
+   55900000,
+   9900000,
+   15100000,
+   20500000,
+   9600000,
+   26900000,
+   22500000
+  ],
+  "antes": [
+   0,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1500000,
+  "actions": [
+   "d dh p1 7c6d",
+   "d dh p2 9s2c",
+   "d dh p3 Ks9h",
+   "d dh p4 JhTc",
+   "d dh p5 9c7h",
+   "d dh p6 Kd4c",
+   "d dh p7 KhKc",
+   "d dh p8 JdTh",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 3100000",
+   "p8 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 7100000,
+  "error": null
+ },
+ {
+  "time": "1:40:24",
+  "variant": "NT",
+  "players": [
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO"
+  ],
+  "starting_stacks": [
+   52900000,
+   9900000,
+   15100000,
+   20500000,
+   9600000,
+   30900000,
+   22500000,
+   10400000
+  ],
+  "antes": [
+   0,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1500000,
+  "actions": [
+   "d dh p1 KcJc",
+   "d dh p2 Qd5s",
+   "d dh p3 7c2h",
+   "d dh p4 Jd6d",
+   "d dh p5 6c4s",
+   "d dh p6 Ts8s",
+   "d dh p7 7h3c",
+   "d dh p8 7s6s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 cbr 8400000",
+   "p2 f"
+  ],
+  "pot": 11400000,
+  "error": null
+ },
+ {
+  "time": "1:41:42",
+  "variant": "NT",
+  "players": [
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN"
+  ],
+  "starting_stacks": [
+   6900000,
+   15100000,
+   20500000,
+   9600000,
+   30900000,
+   22500000,
+   10400000,
+   55900000
+  ],
+  "antes": [
+   0,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1500000,
+  "actions": [
+   "d dh p1 9h5s",
+   "d dh p2 8c7d",
+   "d dh p3 Tc7h",
+   "d dh p4 Jd4h",
+   "d dh p5 KdQh",
+   "d dh p6 Jh5d",
+   "d dh p7 Qs2h",
+   "d dh p8 9c3s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 3100000",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 7100000,
+  "error": null
+ },
+ {
+  "time": "1:43:30",
+  "variant": "NT",
+  "players": [
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN"
+  ],
+  "starting_stacks": [
+   12100000,
+   20500000,
+   9600000,
+   34900000,
+   22500000,
+   10400000,
+   55900000,
+   5900000
+  ],
+  "antes": [
+   0,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1500000,
+  "actions": [
+   "d dh p1 Kc8c",
+   "d dh p2 Ah2d",
+   "d dh p3 Jc3h",
+   "d dh p4 Jd9d",
+   "d dh p5 Ts5c",
+   "d dh p6 Qc7c",
+   "d dh p7 9s3d",
+   "d dh p8 5s4h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 3000000",
+   "p8 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 7000000,
+  "error": null
+ },
+ {
+  "time": "1:45:42",
+  "variant": "NT",
+  "players": [
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO"
+  ],
+  "starting_stacks": [
+   17500000,
+   9600000,
+   34900000,
+   22500000,
+   10400000,
+   59900000,
+   5900000,
+   11100000
+  ],
+  "antes": [
+   0,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1500000,
+  "actions": [
+   "d dh p1 Ac2c",
+   "d dh p2 Jh8d",
+   "d dh p3 KsJs",
+   "d dh p4 Ad5c",
+   "d dh p5 Td6s",
+   "d dh p6 Kd7s",
+   "d dh p7 QhTh",
+   "d dh p8 Jc4s",
+   "p3 cbr 3600000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 7600000,
+  "error": null
+ },
+ {
+  "time": "1:48:24",
+  "variant": "NT",
+  "players": [
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX"
+  ],
+  "starting_stacks": [
+   6600000,
+   38900000,
+   22500000,
+   10400000,
+   59900000,
+   5900000,
+   11100000,
+   16500000
+  ],
+  "antes": [
+   0,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   1500000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1500000,
+  "actions": [
+   "d dh p1 9c3c",
+   "d dh p2 Js7d",
+   "d dh p3 Ac8c",
+   "d dh p4 Jd3h",
+   "d dh p5 Ks3d",
+   "d dh p6 5d2c",
+   "d dh p7 Td3s",
+   "d dh p8 6s6c",
+   "p3 cbr 3000000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 7000000,
+  "error": null
+ },
+ {
+  "time": "1:50:12",
+  "variant": "NT",
+  "players": [
+   "ALLEN",
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA"
+  ],
+  "starting_stacks": [
+   35900000,
+   26500000,
+   10400000,
+   59900000,
+   5900000,
+   11100000,
+   16500000,
+   5600000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 QcTs",
+   "d dh p2 9d4d",
+   "d dh p3 8d6h",
+   "d dh p4 6s3d",
+   "d dh p5 Jh2d",
+   "d dh p6 Qs7s",
+   "d dh p7 9s4c",
+   "d dh p8 8h7h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 cbr 24500000",
+   "p2 f"
+  ],
+  "pot": 28500000,
+  "error": null
+ },
+ {
+  "time": "1:51:54",
+  "variant": "NT",
+  "players": [
+   "BABAYEV",
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN"
+  ],
+  "starting_stacks": [
+   22500000,
+   10400000,
+   59900000,
+   5900000,
+   11100000,
+   16500000,
+   5600000,
+   39900000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 5d2c",
+   "d dh p2 Jc8s",
+   "d dh p3 Kc8d",
+   "d dh p4 6s2h",
+   "d dh p5 Ks9h",
+   "d dh p6 Ac9c",
+   "d dh p7 4c2s",
+   "d dh p8 7h6c",
+   "p3 cbr 4000000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 9000000,
+  "error": null
+ },
+ {
+  "time": "1:53:00",
+  "variant": "NT",
+  "players": [
+   "MACHADO",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV"
+  ],
+  "starting_stacks": [
+   6400000,
+   64900000,
+   5900000,
+   11100000,
+   16500000,
+   5600000,
+   39900000,
+   21500000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 As4h",
+   "d dh p2 7d5h",
+   "d dh p3 9d2h",
+   "d dh p4 Ts3c",
+   "d dh p5 KdTd",
+   "d dh p6 Th4s",
+   "d dh p7 Qs8s",
+   "d dh p8 6d2d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 cbr 6400000",
+   "p2 cc",
+   "d db Tc7c8h",
+   "d db 3h",
+   "d db Ks"
+  ],
+  "pot": 14800000,
+  "error": null
+ },
+ {
+  "time": "1:56:42",
+  "variant": "NT",
+  "players": [
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV"
+  ],
+  "starting_stacks": [
+   71300000,
+   5900000,
+   11100000,
+   16500000,
+   5600000,
+   39900000,
+   21500000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 AhTs",
+   "d dh p2 Kh7s",
+   "d dh p3 9c5c",
+   "d dh p5 Qs3d",
+   "d dh p6 Qh9d",
+   "d dh p7 5h3c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 3900000",
+   "p2 cc",
+   "d db 7h2hKd",
+   "d db 8d",
+   "d db 6s"
+  ],
+  "pot": 9800000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "1:58:36",
+  "variant": "NT",
+  "players": [
+   "COUDEN",
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MARGOLIN"
+  ],
+  "starting_stacks": [
+   9800000,
+   11100000,
+   16500000,
+   5600000,
+   39900000,
+   21500000,
+   67400000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 8h5s",
+   "d dh p2 Kh3d",
+   "d dh p3 7d3c",
+   "d dh p4 Qd5c",
+   "d dh p5 Js2s",
+   "d dh p6 Tc9s",
+   "d dh p7 7h5d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 9800000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 14800000,
+  "error": null
+ },
+ {
+  "time": "2:00:18",
+  "variant": "NT",
+  "players": [
+   "RIOSVALLEJO",
+   "HENDRIX",
+   "UVILA",
+   "ALLEN",
+   "BABAYEV",
+   "MARGOLIN",
+   "COUDEN"
+  ],
+  "starting_stacks": [
+   7100000,
+   16500000,
+   5600000,
+   39900000,
+   21500000,
+   72400000,
+   8800000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 Qd6d",
+   "d dh p2 Qs6s",
+   "d dh p3 Qh8c",
+   "d dh p4 Td9s",
+   "d dh p5 Ah7s",
+   "d dh p6 JsJh",
+   "d dh p7 6c4h",
+   "p3 cbr 5600000",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 14500000",
+   "p7 f",
+   "p1 f",
+   "p2 f",
+   "d db 7d4d3h",
+   "d db 5s",
+   "d db 2s"
+  ],
+  "pot": 25100000,
+  "error": null
+ },
+ {
+  "time": "2:03:48",
+  "variant": "NT",
+  "players": [
+   "HENDRIX",
+   "ALLEN",
+   "BABAYEV",
+   "MARGOLIN",
+   "COUDEN",
+   "RIOSVALLEJO"
+  ],
+  "starting_stacks": [
+   12500000,
+   39900000,
+   21500000,
+   83000000,
+   8800000,
+   6100000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 9h8s",
+   "d dh p2 Ts5h",
+   "d dh p3 Ac3d",
+   "d dh p4 3h3c",
+   "d dh p5 5s2h",
+   "d dh p6 Ah9c",
+   "p3 f",
+   "p4 cbr 37900000",
+   "p5 f",
+   "p6 cbr 6100000",
+   "p1 f",
+   "p2 f",
+   "d db Tc4hQh",
+   "d db Kc",
+   "d db Qc"
+  ],
+  "pot": 49000000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "2:06:12",
+  "variant": "NT",
+  "players": [
+   "ALLEN",
+   "BABAYEV",
+   "MARGOLIN",
+   "COUDEN",
+   "HENDRIX"
+  ],
+  "starting_stacks": [
+   35900000,
+   21500000,
+   94100000,
+   8800000,
+   11500000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 KcQs",
+   "d dh p2 8h6s",
+   "d dh p3 4h4d",
+   "d dh p4 Ah9s",
+   "d dh p5 9c6d",
+   "p3 cbr 35900000",
+   "p4 cbr 8800000",
+   "p5 f",
+   "p1 f",
+   "p2 f",
+   "d db Tc4cQh",
+   "d db 5h",
+   "d db Kh"
+  ],
+  "pot": 49700000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "2:09:06",
+  "variant": "NT",
+  "players": [
+   "BABAYEV",
+   "MARGOLIN",
+   "HENDRIX",
+   "ALLEN"
+  ],
+  "starting_stacks": [
+   17500000,
+   107900000,
+   11500000,
+   34900000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 Ah3c",
+   "d dh p3 Qd2s",
+   "d dh p4 5h3s",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 17500000",
+   "p2 f"
+  ],
+  "pot": 21500000,
+  "error": null
+ },
+ {
+  "time": "2:10:30",
+  "variant": "NT",
+  "players": [
+   "MARGOLIN",
+   "HENDRIX",
+   "ALLEN",
+   "BABAYEV"
+  ],
+  "starting_stacks": [
+   103900000,
+   11500000,
+   34900000,
+   21500000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 Ah4s",
+   "d dh p2 7s5s",
+   "d dh p3 As9d",
+   "d dh p4 Qd8s",
+   "p3 cbr 4700000",
+   "p4 f",
+   "p1 cbr 34900000",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 43600000,
+  "error": null
+ },
+ {
+  "time": "2:11:54",
+  "variant": "NT",
+  "players": [
+   "HENDRIX",
+   "ALLEN",
+   "BABAYEV",
+   "MARGOLIN"
+  ],
+  "starting_stacks": [
+   7500000,
+   30200000,
+   21500000,
+   112600000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 5d2d",
+   "d dh p2 4h2s",
+   "d dh p3 7d2h",
+   "d dh p4 As5h",
+   "p3 f",
+   "p4 cbr 28200000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 33200000,
+  "error": null
+ },
+ {
+  "time": "2:13:20",
+  "variant": "NT",
+  "players": [
+   "ALLEN",
+   "BABAYEV",
+   "MARGOLIN",
+   "HENDRIX"
+  ],
+  "starting_stacks": [
+   26200000,
+   21500000,
+   117600000,
+   6500000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 5c3d",
+   "d dh p2 6c2h",
+   "d dh p3 8h3h",
+   "d dh p4 4c2d",
+   "p3 cbr 4000000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 9000000,
+  "error": null
+ },
+ {
+  "time": "2:14:06",
+  "variant": "NT",
+  "players": [
+   "BABAYEV",
+   "MARGOLIN",
+   "HENDRIX",
+   "ALLEN"
+  ],
+  "starting_stacks": [
+   17500000,
+   122600000,
+   6500000,
+   25200000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 4d3c",
+   "d dh p2 Ad9d",
+   "d dh p3 5h2h",
+   "d dh p4 Tc6s",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 5000000,
+  "error": null
+ },
+ {
+  "time": "2:15:06",
+  "variant": "NT",
+  "players": [
+   "MARGOLIN",
+   "HENDRIX",
+   "ALLEN",
+   "BABAYEV"
+  ],
+  "starting_stacks": [
+   123600000,
+   6500000,
+   25200000,
+   16500000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 AsKc",
+   "d dh p2 7h2d",
+   "d dh p3 5s3s",
+   "d dh p4 Td6c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 4500000",
+   "p2 cc",
+   "d db 4h4c5c",
+   "d db 4d",
+   "d db 2s"
+  ],
+  "pot": 11000000,
+  "error": null
+ },
+ {
+  "time": "2:17:24",
+  "variant": "NT",
+  "players": [
+   "HENDRIX",
+   "ALLEN",
+   "BABAYEV",
+   "MARGOLIN"
+  ],
+  "starting_stacks": [
+   11000000,
+   25200000,
+   16500000,
+   119100000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 QhJc",
+   "d dh p2 Kh8d",
+   "d dh p3 6c5s",
+   "d dh p4 Tc3d",
+   "p3 f",
+   "p4 cbr 4000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 9000000,
+  "error": null
+ },
+ {
+  "time": "2:19:24",
+  "variant": "NT",
+  "players": [
+   "ALLEN",
+   "BABAYEV",
+   "MARGOLIN",
+   "HENDRIX"
+  ],
+  "starting_stacks": [
+   21200000,
+   16500000,
+   124100000,
+   10000000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 KhQc",
+   "d dh p2 7s5s",
+   "d dh p3 Ts3s",
+   "d dh p4 Qh3c",
+   "p3 cbr 4000000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 9000000,
+  "error": null
+ },
+ {
+  "time": "2:20:54",
+  "variant": "NT",
+  "players": [
+   "BABAYEV",
+   "MARGOLIN",
+   "HENDRIX",
+   "ALLEN"
+  ],
+  "starting_stacks": [
+   12500000,
+   129100000,
+   10000000,
+   20200000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 8d3c",
+   "d dh p2 Qs9h",
+   "d dh p3 Ts5c",
+   "d dh p4 Ks2c",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 6300000,
+  "error": null
+ },
+ {
+  "time": "2:23:06",
+  "variant": "NT",
+  "players": [
+   "MARGOLIN",
+   "HENDRIX",
+   "ALLEN",
+   "BABAYEV"
+  ],
+  "starting_stacks": [
+   130400000,
+   10000000,
+   20200000,
+   11200000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 9d6h",
+   "d dh p2 Qs4s",
+   "d dh p3 Qd2c",
+   "d dh p4 KdKc",
+   "p3 f",
+   "p4 cbr 11200000",
+   "p1 f",
+   "p2 cc",
+   "d db 7sAc8s",
+   "d db 8d",
+   "d db Ah"
+  ],
+  "pot": 18800000,
+  "error": null
+ },
+ {
+  "time": "2:26:32",
+  "variant": "NT",
+  "players": [
+   "ALLEN",
+   "BABAYEV",
+   "MARGOLIN"
+  ],
+  "starting_stacks": [
+   20200000,
+   22500000,
+   129100000
+  ],
+  "antes": [
+   2500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 8h7d",
+   "d dh p2 Tc2c",
+   "p2 f",
+   "p3 cbr 17700000",
+   "p1 f"
+  ],
+  "pot": 22700000,
+  "error": null
+ },
+ {
+  "time": "2:27:06",
+  "variant": "NT",
+  "players": [
+   "ALLEN",
+   "BABAYEV",
+   "MARGOLIN"
+  ],
+  "starting_stacks": [
+   15200000,
+   22500000,
+   134100000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 8s4h",
+   "d dh p2 Ks7h",
+   "d dh p3 AhKd",
+   "p3 cbr 5000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 11300000,
+  "error": null
+ },
+ {
+  "time": "2:28:54",
+  "variant": "NT",
+  "players": [
+   "BABAYEV",
+   "MARGOLIN",
+   "ALLEN"
+  ],
+  "starting_stacks": [
+   17500000,
+   140400000,
+   13900000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 5d2s",
+   "d dh p2 8c4d",
+   "d dh p3 QdTd",
+   "p3 cbr 8200000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 14500000,
+  "error": null
+ },
+ {
+  "time": "2:29:54",
+  "variant": "NT",
+  "players": [
+   "MARGOLIN",
+   "ALLEN",
+   "BABAYEV"
+  ],
+  "starting_stacks": [
+   135400000,
+   20200000,
+   16200000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 KsJc",
+   "d dh p2 Ah3s",
+   "d dh p3 Kc4d",
+   "p3 f",
+   "p1 cbr 17700000",
+   "p2 cc",
+   "d db 3h4h2h",
+   "d db 7h",
+   "d db 8c"
+  ],
+  "pot": 37900000,
+  "error": null
+ },
+ {
+  "time": "2:32:42",
+  "variant": "NT",
+  "players": [
+   "ALLEN",
+   "BABAYEV",
+   "MARGOLIN"
+  ],
+  "starting_stacks": [
+   37900000,
+   16200000,
+   117700000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 Ac5c",
+   "d dh p2 9h2d",
+   "p3 f",
+   "p1 cbr 13700000",
+   "p2 f"
+  ],
+  "pot": 18700000,
+  "error": null
+ },
+ {
+  "time": "2:34:36",
+  "variant": "NT",
+  "players": [
+   "BABAYEV",
+   "MARGOLIN",
+   "ALLEN"
+  ],
+  "starting_stacks": [
+   11200000,
+   117700000,
+   42900000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 Ks9d",
+   "d dh p2 Js4s",
+   "d dh p3 Qd3s",
+   "p3 f",
+   "p1 cbr 11200000",
+   "p2 f"
+  ],
+  "pot": 16200000,
+  "error": null
+ },
+ {
+  "time": "2:36:06",
+  "variant": "NT",
+  "players": [
+   "MARGOLIN",
+   "ALLEN",
+   "BABAYEV"
+  ],
+  "starting_stacks": [
+   112700000,
+   42900000,
+   16200000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 Ts5h",
+   "d dh p2 Js8s",
+   "d dh p3 4c2c",
+   "p3 f",
+   "p1 cbr 6500000",
+   "p2 f"
+  ],
+  "pot": 11500000,
+  "error": null
+ },
+ {
+  "time": "2:37:48",
+  "variant": "NT",
+  "players": [
+   "ALLEN",
+   "BABAYEV",
+   "MARGOLIN"
+  ],
+  "starting_stacks": [
+   37900000,
+   16200000,
+   117700000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 4s3h",
+   "d dh p2 Qc6s",
+   "d dh p3 7d5h",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 6300000,
+  "error": null
+ },
+ {
+  "time": "2:38:42",
+  "variant": "NT",
+  "players": [
+   "BABAYEV",
+   "MARGOLIN",
+   "ALLEN"
+  ],
+  "starting_stacks": [
+   17500000,
+   117700000,
+   36600000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 5h4s",
+   "d dh p2 Jc8c",
+   "d dh p3 Ks7d",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 6300000,
+  "error": null
+ },
+ {
+  "time": "2:39:48",
+  "variant": "NT",
+  "players": [
+   "MARGOLIN",
+   "ALLEN",
+   "BABAYEV"
+  ],
+  "starting_stacks": [
+   119000000,
+   36600000,
+   16200000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 AdQs",
+   "d dh p2 Ac3d",
+   "d dh p3 9s4c",
+   "p3 f",
+   "p1 cbr 6500000",
+   "p2 cbr 34100000",
+   "p1 cc",
+   "d db Jh8d8c",
+   "d db Th",
+   "d db 6d"
+  ],
+  "pot": 70700000,
+  "error": null
+ },
+ {
+  "time": "2:45:22",
+  "variant": "NT",
+  "players": [
+   "BABAYEV",
+   "MARGOLIN"
+  ],
+  "starting_stacks": [
+   17500000,
+   153700000
+  ],
+  "antes": [
+   0,
+   2500000
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 Jc3s",
+   "p2 cbr 15000000",
+   "p1 f"
+  ],
+  "pot": 20000000,
+  "error": null
+ },
+ {
+  "time": "2:46:24",
+  "variant": "NT",
+  "players": [
+   "MARGOLIN",
+   "BABAYEV"
+  ],
+  "starting_stacks": [
+   158700000,
+   12500000
+  ],
+  "antes": [
+   0,
+   2500000
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 Js2h",
+   "d dh p2 9h5s",
+   "p2 cc",
+   "p1 cc",
+   "d db 4dQdJc",
+   "p1 cc",
+   "p2 cbr 2500000",
+   "p1 cc",
+   "d db Ac",
+   "p1 cc",
+   "p2 cc",
+   "d db 4s",
+   "p1 cbr 2500000",
+   "p2 f"
+  ],
+  "pot": 15000000,
+  "error": null
+ },
+ {
+  "time": "2:49:48",
+  "variant": "NT",
+  "players": [
+   "BABAYEV",
+   "MARGOLIN"
+  ],
+  "starting_stacks": [
+   7500000,
+   163700000
+  ],
+  "antes": [
+   0,
+   2500000
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 9d3c",
+   "d dh p2 4c3d",
+   "p2 cbr 5000000",
+   "p1 cc",
+   "d db 6h6s2c",
+   "d db Tc",
+   "d db 8h"
+  ],
+  "pot": 12500000,
+  "error": null
+ },
+ {
+  "time": "2:53:48",
+  "variant": "NT",
+  "players": [
+   "MARGOLIN",
+   "BABAYEV"
+  ],
+  "starting_stacks": [
+   158700000,
+   12500000
+  ],
+  "antes": [
+   0,
+   3000000
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Jc6d",
+   "d dh p2 8h8d",
+   "p2 cc",
+   "p1 cc",
+   "d db 6c5dJh",
+   "p1 cc",
+   "p2 cbr 3000000",
+   "p1 cc",
+   "d db 2c",
+   "p1 cc",
+   "p2 cbr 6500000",
+   "p1 cc",
+   "d db Qc"
+  ],
+  "pot": 28000000,
+  "error": null
+ }
+]

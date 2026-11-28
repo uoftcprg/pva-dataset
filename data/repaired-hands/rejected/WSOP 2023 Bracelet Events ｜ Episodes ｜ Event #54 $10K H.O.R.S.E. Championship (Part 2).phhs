@@ -1,0 +1,37 @@
+[1]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0]
+small_bet = 100000
+big_bet = 200000
+starting_stacks = [1575000, 1790000, 7340000, 395000]
+actions = ['d dh p1 Kd6h5c3d', 'd dh p2 AcJh6d5d', 'd dh p3 JcTs9s9c', 'd dh p4 AdQdTh4d', 'p3 cbr 200000', 'p4 cbr 300000', 'p1 f', 'p2 f', 'p3 cbr 400000', 'p4 cc', 'p3 sm JcTs9s9c', 'p4 sm AdQdTh4d', 'd db 8hAs8c', 'd db 6s', 'd db 3c']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #54 $10K H.O.R.S.E. Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['LIVINGSTON', 'RUBEN', 'GORODINSKY', 'YOON']
+finishing_stacks = [1525000, 1690000, 6945000, 940000]
+_time = '0:13:18'
+_note = '''Gorodinsky's preflop RE-RAISE TO 395K (0:14:14) is only Yoon's all-in total after Yoon's RE-RAISE TO 300K left him 95K (0:14:02); in limit it is a full raise to 400K, Yoon calls all-in 95,000 (0:14:16) and the uncalled 5K returns (pot 940,000). Cards and the board 8hAs8c 6s 3c checked at 0:13:56-0:15:36; Yoon SCOOPS +545K to 940K and Gorodinsky shows 6.95M (0:15:36), as computed.'''
+
+[2]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [30000, 30000, 30000, 30000]
+bring_in = 30000
+small_bet = 120000
+big_bet = 240000
+starting_stacks = [1670000, 7215000, 940000, 1275000]
+actions = ['d dh p1 Ac2h7h', 'd dh p2 8d7dQd', 'd dh p3 Kc8sKs', 'd dh p4 Qs9dAs', 'p1 pb', 'p2 cbr 120000', 'p3 cbr 240000', 'p4 f', 'p1 f', 'p2 cc', 'd dh p2 5d', 'd dh p3 Js', 'p3 cbr 120000', 'p2 cc', 'd dh p2 4d', 'd dh p3 6h', 'p3 cc', 'p2 cbr 240000', 'p3 cc', 'd dh p2 8c', 'd dh p3 3h', 'p3 cc', 'p2 cbr 240000', 'p3 cc', 'd dh p2 Td', 'd dh p3 8h', 'p3 cc', 'p2 cbr 240000', 'p3 cc', 'p2 sm 8d7dQd5d4d8cTd', 'p3 sm Kc8sKsJs6h3h8h']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #54 $10K H.O.R.S.E. Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['RUBEN', 'GORODINSKY', 'YOON', 'LIVINGSTON']
+finishing_stacks = [1610000, 8245000, 0, 1245000]
+_time = '0:23:42'
+_note = '''Gorodinsky's seventh-street BET 70,000 (0:27:30) is only Yoon's all-in amount (Yoon had 70K left after calling 240K on sixth, 0:26:48-0:26:50); in limit it is the full 240K bet, Yoon calls all-in and the uncalled 170K returns (pot 1,970,000). All up and down cards checked at 0:24:12-0:27:36; Gorodinsky's diamond flush wins, 8.25M (+1.03M) at 0:27:36, and the next TABLE (0:28:54: Ruben 1,610,000, Gorodinsky 8,245,000, Livingston 1,245,000, Yoon gone) matches.'''

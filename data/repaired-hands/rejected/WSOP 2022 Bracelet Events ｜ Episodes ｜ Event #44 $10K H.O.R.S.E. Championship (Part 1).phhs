@@ -1,0 +1,18 @@
+[1]
+variant = 'F7S/8'
+ante_trimming_status = false
+antes = [20000, 20000, 20000, 20000, 20000]
+bring_in = 30000
+small_bet = 100000
+big_bet = 200000
+starting_stacks = [830000, 5090000, 1185000, 2125000, 3315000]
+actions = ['d dh p1 Kd7sKh', 'd dh p2 Ks3c9h', 'd dh p3 Ad4sQh', 'd dh p4 5s2d2c', 'd dh p5 Ac5hQs', 'p4 pb', 'p5 f', 'p1 cbr 100000', 'p2 f', 'p3 f', 'p4 cc', 'd dh p1 Td', 'd dh p4 5d', 'p1 cc', 'p4 cbr 100000', 'p1 cc', 'd dh p1 2h', 'd dh p4 Js', 'p1 cbr 200000', 'p4 cc', 'd dh p1 Qd', 'd dh p4 Ts', 'p1 cbr 200000', 'p4 cbr 400000', 'p1 cc', 'd dh p1 6d', 'd dh p4 2s', 'p1 cc', 'p4 cbr 200000', 'p1 cc', 'p4 sm 5s2d2c5dJsTs2s', 'p1 sm Kd7sKhTd2hQd6d']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #44 $10K H.O.R.S.E. Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['RACENER', 'YEH', 'LONG', 'YOCKEY', 'CHAIT']
+finishing_stacks = [0, 5070000, 1165000, 3015000, 3295000]
+_time = '0:23:48'
+_note = '''Yockey's seventh-street BET 10,000 (0:26:00) is only the effective amount, since Racener had 10K left and called all-in; in limit it is the full 200K bet, and PokerKit returns the uncalled 190K. Added the third-street cards of Yeh (Ks 3c down, 9h up, 0:23:58) and Long (Ad 4s down, Qh up, 0:24:00), who folded; Yockey +890K to 3M (0:26:04) matches the finishing stack.'''

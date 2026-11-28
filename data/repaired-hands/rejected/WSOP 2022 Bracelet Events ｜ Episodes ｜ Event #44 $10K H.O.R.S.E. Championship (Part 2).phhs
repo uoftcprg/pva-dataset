@@ -1,0 +1,18 @@
+[1]
+variant = 'FR'
+ante_trimming_status = false
+antes = [50000, 50000, 50000]
+bring_in = 50000
+small_bet = 200000
+big_bet = 400000
+starting_stacks = [7600000, 2175000, 2775000]
+actions = ['d dh p1 8c5s9c', 'd dh p2 9h4h7s', 'd dh p3 Kc4s3h', 'p1 pb', 'p2 cbr 200000', 'p3 f', 'p1 cc', 'd dh p1 3d', 'd dh p2 8s', 'p2 cbr 200000', 'p1 cc', 'd dh p1 Kh', 'd dh p2 Jd', 'p2 cbr 400000', 'p1 cc', 'd dh p1 Jc', 'd dh p2 Th', 'p2 cbr 400000', 'p1 cc', 'd dh p1 7h', 'd dh p2 Js', 'p2 cc', 'p1 cbr 400000', 'p2 cc', 'p1 sm 8c5s9c3dKhJc7h', 'p2 sm']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #44 $10K H.O.R.S.E. Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['YEH', 'LONG', 'CHAIT']
+finishing_stacks = [9300000, 525000, 2725000]
+_time = '0:10:30'
+_note = '''Chait's up card is the 3h, with Kc 4s down (top and bottom rows of his box at 0:10:32), not the Kc, so Yeh's 9c is the highest up card and his bring-in is valid. The rest was checked in the frames (Long completes 0:10:30, Yeh CALL 150K 0:10:38, the later bets 0:10:48-0:12:10); Yeh +1.7M to 9.3M (0:12:16) matches the finishing stack.'''

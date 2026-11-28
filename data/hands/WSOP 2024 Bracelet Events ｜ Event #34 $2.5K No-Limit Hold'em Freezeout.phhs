@@ -1,0 +1,2897 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [1675000, 6025000, 7250000, 2250000, 4250000, 18650000, 4300000]
+actions = ['d dh p1 QdJc', 'd dh p2 Ah8h', 'd dh p3 9s6h', 'd dh p4 5s3h', 'd dh p5 Qc7c', 'd dh p6 Kc9c', 'd dh p7 2s2h', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 500000', 'p7 cbr 4300000', 'p1 f', 'p2 f', 'p6 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 1
+players = ['LEONARD', 'AUSMUS', 'LEWIS', 'GUILBERT', 'REICHARD', 'GALIANA', 'HELPPI']
+finishing_stacks = [1550000, 5525000, 7250000, 2250000, 4250000, 18150000, 5425000]
+_time = '0:01:38'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [5525000, 7250000, 2250000, 4250000, 18150000, 5425000, 1550000]
+actions = ['d dh p1 KdTs', 'd dh p2 AdTc', 'd dh p3 KhTh', 'd dh p4 4d2c', 'd dh p5 7c6s', 'd dh p6 Qh9h', 'd dh p7 Kc4s', 'p3 cbr 2250000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 2
+players = ['AUSMUS', 'LEWIS', 'GUILBERT', 'REICHARD', 'GALIANA', 'HELPPI', 'LEONARD']
+finishing_stacks = [5400000, 6750000, 2875000, 4250000, 18150000, 5425000, 1550000]
+_time = '0:03:22'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [2375000, 4250000, 18150000, 7600000, 5400000, 6625000]
+actions = ['d dh p1 ????', 'd dh p2 Th8d', 'd dh p3 8s7h', 'd dh p4 Kd5h', 'd dh p5 Ts3c', 'd dh p6 Ad2d', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 4000000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 3
+players = ['GUILBERT', 'REICHARD', 'GALIANA', 'HELPPI', 'AUSMUS', 'LEWIS']
+finishing_stacks = [2250000, 3750000, 18150000, 7600000, 5400000, 7250000]
+_time = '0:12:24'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [3750000, 18150000, 7600000, 5400000, 7250000, 2250000]
+actions = ['d dh p1 QhTs', 'd dh p2 5c4c', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 Jc8s', 'd dh p6 Kh6s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cc', 'p2 cc', 'd db Ks4h4d', 'p1 cc', 'p2 cc', 'd db Ad', 'p1 cc', 'p2 cbr 325000', 'p1 cc', 'd db 6h', 'p1 cc', 'p2 cbr 3175000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 4
+players = ['REICHARD', 'GALIANA', 'HELPPI', 'AUSMUS', 'LEWIS', 'GUILBERT']
+finishing_stacks = [3175000, 18725000, 7600000, 5400000, 7250000, 2250000]
+_time = '0:13:30'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [18725000, 7600000, 5400000, 7250000, 2250000, 3175000]
+actions = ['d dh p1 6c2c', 'd dh p2 As5h', 'd dh p3 Jd9d', 'd dh p4 Qd7s', 'd dh p5 AdTs', 'd dh p6 Kc4c', 'p3 f', 'p4 f', 'p5 cbr 2250000', 'p6 f', 'p1 f', 'p2 cc', 'p5 sm AdTs', 'p2 sm As5h', 'd db 3cAhQc', 'd db 9h', 'd db Ac']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 5
+players = ['GALIANA', 'HELPPI', 'AUSMUS', 'LEWIS', 'GUILBERT', 'REICHARD']
+finishing_stacks = [18600000, 5100000, 5400000, 7250000, 4875000, 3175000]
+_time = '0:18:24'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [5100000, 5400000, 7250000, 4875000, 3175000, 18600000]
+actions = ['d dh p1 9h8c', 'd dh p2 6s2d', 'd dh p3 Js8s', 'd dh p4 9s8h', 'd dh p5 Qs3h', 'd dh p6 8d2h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cc', 'p2 cc', 'd db Jc2sJd', 'p1 cc', 'p2 cbr 300000', 'p1 cc', 'd db Tc', 'p1 cc', 'p2 cc', 'd db 7s', 'p1 cc', 'p2 cc', 'p1 sm 9h8c', 'p2 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 6
+players = ['HELPPI', 'AUSMUS', 'LEWIS', 'GUILBERT', 'REICHARD', 'GALIANA']
+finishing_stacks = [5900000, 4600000, 7250000, 4875000, 3175000, 18600000]
+_time = '0:22:30'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [4600000, 7250000, 4875000, 3175000, 18600000, 5900000]
+actions = ['d dh p1 8c5s', 'd dh p2 Td7h', 'd dh p3 ????', 'd dh p4 5d3h', 'd dh p5 7c6d', 'd dh p6 Tc2d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 7
+players = ['AUSMUS', 'LEWIS', 'GUILBERT', 'REICHARD', 'GALIANA', 'HELPPI']
+finishing_stacks = [4475000, 7375000, 4875000, 3175000, 18600000, 5900000]
+_time = '0:26:48'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [7375000, 4875000, 3175000, 18600000, 5900000, 4475000]
+actions = ['d dh p1 7h3s', 'd dh p2 6d4s', 'd dh p3 QsTc', 'd dh p4 Kh4c', 'd dh p5 Ks7s', 'd dh p6 Td5d', 'p3 f', 'p4 f', 'p5 cbr 500000', 'p6 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 8
+players = ['LEWIS', 'GUILBERT', 'REICHARD', 'GALIANA', 'HELPPI', 'AUSMUS']
+finishing_stacks = [7250000, 4375000, 3175000, 18600000, 6525000, 4475000]
+_time = '0:27:54'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [4375000, 3175000, 18600000, 6525000, 4475000, 7250000]
+actions = ['d dh p1 Ts9s', 'd dh p2 Jh8c', 'd dh p3 8s7h', 'd dh p4 8h7c', 'd dh p5 AhQh', 'd dh p6 Jd6s', 'p3 f', 'p4 f', 'p5 cbr 500000', 'p6 f', 'p1 f', 'p2 cc', 'd db 3cTc2c', 'p2 cc', 'p5 cbr 300000', 'p2 cc', 'd db 7s', 'p2 cc', 'p5 cc', 'd db 2s', 'p2 cbr 2100000', 'p5 cc', 'p2 sm Jh8c', 'p5 sm AhQh']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 9
+players = ['GUILBERT', 'REICHARD', 'GALIANA', 'HELPPI', 'AUSMUS', 'LEWIS']
+finishing_stacks = [4250000, 25000, 18600000, 6525000, 7750000, 7250000]
+_time = '0:28:54'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0]
+blinds_or_straddles = [25000, 250000, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [25000, 18600000, 6525000, 7750000, 7250000, 4250000]
+actions = ['d dh p1 Tc2s', 'd dh p2 Jc6c', 'd dh p3 9c7c', 'd dh p4 Th2c', 'd dh p5 Js4c', 'd dh p6 QhTs', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 500000', 'p2 cc', 'd db 8sQcJh', 'p2 cc', 'p6 cc', 'd db 3h', 'p2 cc', 'p6 cc', 'd db 8h', 'p2 cc', 'p6 cbr 775000', 'p2 cc', 'p6 sm QhTs', 'p1 sm Tc2s', 'p2 sm Jc6c']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 10
+players = ['REICHARD', 'GALIANA', 'HELPPI', 'AUSMUS', 'LEWIS', 'GUILBERT']
+finishing_stacks = [0, 17075000, 6525000, 7750000, 7250000, 5800000]
+_time = '0:34:36'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [17075000, 6525000, 7750000, 7250000, 5800000]
+actions = ['d dh p1 9h4s', 'd dh p2 8c5c', 'd dh p3 Tc2h', 'd dh p4 9d4d', 'd dh p5 QsJd', 'p3 f', 'p4 f', 'p5 cbr 550000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 11
+players = ['GALIANA', 'HELPPI', 'AUSMUS', 'LEWIS', 'GUILBERT']
+finishing_stacks = [16950000, 6025000, 7750000, 7250000, 6425000]
+_time = '0:39:54'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [6025000, 7750000, 7250000, 6425000, 16950000]
+actions = ['d dh p1 8s5h', 'd dh p2 Qh8h', 'd dh p3 Kd5c', 'd dh p4 Jd8d', 'd dh p5 7d7c', 'p3 f', 'p4 f', 'p5 cbr 500000', 'p1 f', 'p2 cc', 'd db 4sTd7s', 'p2 cc', 'p5 cbr 650000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 12
+players = ['HELPPI', 'AUSMUS', 'LEWIS', 'GUILBERT', 'GALIANA']
+finishing_stacks = [5900000, 7000000, 7250000, 6425000, 17825000]
+_time = '0:40:36'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [7000000, 7250000, 6425000, 17825000, 5900000]
+actions = ['d dh p1 JsTh', 'd dh p2 Ts9c', 'd dh p3 Kc6s', 'd dh p4 Ah6d', 'd dh p5 Qs2h', 'p3 f', 'p4 cbr 500000', 'p5 f', 'p1 f', 'p2 cc', 'd db 4hTdKs', 'p2 cc', 'p4 cbr 350000', 'p2 cc', 'd db 7d', 'p2 cc', 'p4 cc', 'd db 9d', 'p2 cbr 625000', 'p4 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 13
+players = ['AUSMUS', 'LEWIS', 'GUILBERT', 'GALIANA', 'HELPPI']
+finishing_stacks = [6875000, 8225000, 6425000, 16975000, 5900000]
+_time = '0:43:00'
+
+[14]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [8225000, 6425000, 16975000, 5900000, 6875000]
+actions = ['d dh p1 Qd6d', 'd dh p2 Kc8c', 'd dh p3 Ts2c', 'd dh p4 3h3d', 'd dh p5 Qs2s', 'p3 f', 'p4 cbr 500000', 'p5 f', 'p1 f', 'p2 cc', 'd db As9s2h', 'p2 cc', 'p4 cbr 325000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 14
+players = ['LEWIS', 'GUILBERT', 'GALIANA', 'HELPPI', 'AUSMUS']
+finishing_stacks = [8100000, 5675000, 16975000, 6775000, 6875000]
+_time = '0:47:54'
+
+[15]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [5675000, 16975000, 6775000, 6875000, 8100000]
+actions = ['d dh p1 Jh3s', 'd dh p2 6s6c', 'd dh p3 Ah7s', 'd dh p4 Tc2s', 'd dh p5 AsQs', 'p3 f', 'p4 f', 'p5 cbr 500000', 'p1 f', 'p2 cbr 8100000', 'p5 cc', 'p2 sm 6s6c', 'p5 sm AsQs', 'd db 6dQd9d', 'd db Js', 'd db 9h']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 15
+players = ['GUILBERT', 'GALIANA', 'HELPPI', 'AUSMUS', 'LEWIS']
+finishing_stacks = [5550000, 25200000, 6775000, 6875000, 0]
+_time = '0:49:48'
+
+[16]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [25200000, 6775000, 6875000, 5550000]
+actions = ['d dh p1 Ts6h', 'd dh p2 QsJc', 'd dh p3 ????', 'd dh p4 AdJh', 'p3 f', 'p4 cbr 550000', 'p1 f', 'p2 cc', 'd db 2h8s5d', 'p2 cc', 'p4 cbr 475000', 'p2 cbr 1200000', 'p4 cc', 'd db 7d', 'p2 cc', 'p4 cc', 'd db Js', 'p2 cbr 2000000', 'p4 cc', 'p2 sm QsJc', 'p4 sm AdJh']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 16
+players = ['GALIANA', 'HELPPI', 'AUSMUS', 'GUILBERT']
+finishing_stacks = [25075000, 2775000, 6875000, 9675000]
+_time = '0:54:10'
+
+[17]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0]
+min_bet = 300000
+starting_stacks = [2775000, 6875000, 9675000, 25075000]
+actions = ['d dh p1 Th8h', 'd dh p2 QhTs', 'd dh p3 ????', 'd dh p4 Jc3s', 'p3 f', 'p4 f', 'p1 cbr 2775000', 'p2 cc', 'p1 sm Th8h', 'p2 sm QhTs', 'd db 9h5s5c', 'd db Td', 'd db Jd']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 17
+players = ['HELPPI', 'AUSMUS', 'GUILBERT', 'GALIANA']
+finishing_stacks = [0, 9650000, 9675000, 25075000]
+_time = '1:02:00'
+
+[18]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [9650000, 9675000, 25075000]
+actions = ['d dh p1 6s6h', 'd dh p2 Tc4c', 'd dh p3 ????', 'p3 f', 'p1 cc', 'p2 cc', 'd db KcJc2h', 'p1 cbr 300000', 'p2 cc', 'd db Ac', 'p1 cc', 'p2 cc', 'd db 4d', 'p1 cc', 'p2 cbr 2925000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 18
+players = ['AUSMUS', 'GUILBERT', 'GALIANA']
+finishing_stacks = [9050000, 10275000, 25075000]
+_time = '1:04:54'
+
+[19]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [10275000, 25075000, 9050000]
+actions = ['d dh p1 8s8d', 'd dh p2 9h8c', 'd dh p3 ????', 'p3 f', 'p1 cc', 'p2 cc', 'd db 5hJc9s', 'p1 cc', 'p2 cc', 'd db 7h', 'p1 cc', 'p2 cbr 1150000', 'p1 cc', 'd db Tc', 'p1 cc', 'p2 cbr 475000', 'p1 cbr 2500000', 'p2 cc', 'p1 sm 8s8d', 'p2 sm 9h8c']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 19
+players = ['GUILBERT', 'GALIANA', 'AUSMUS']
+finishing_stacks = [10425000, 24925000, 9050000]
+_time = '1:10:00'
+
+[20]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [24925000, 9050000, 10425000]
+actions = ['d dh p1 7c2d', 'd dh p2 8c3c', 'd dh p3 6d4s', 'p3 f', 'p1 cbr 600000', 'p2 cc', 'd db 7sJcKd', 'p1 cbr 300000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 20
+players = ['GALIANA', 'AUSMUS', 'GUILBERT']
+finishing_stacks = [25825000, 8150000, 10425000]
+_time = '1:16:32'
+
+[21]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [8150000, 10425000, 25825000]
+actions = ['d dh p1 Jh3s', 'd dh p2 5h3c', 'd dh p3 Kh9c', 'p3 cbr 600000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 21
+players = ['AUSMUS', 'GUILBERT', 'GALIANA']
+finishing_stacks = [8000000, 9825000, 26575000]
+_time = '1:18:12'
+
+[22]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [9825000, 26575000, 8000000]
+actions = ['d dh p1 Ah2h', 'd dh p2 Tc5c', 'd dh p3 Ad8s', 'p3 cbr 650000', 'p1 cc', 'p2 cc', 'd db Jh7dKc', 'p1 cc', 'p2 cc', 'p3 cbr 700000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 22
+players = ['GUILBERT', 'GALIANA', 'AUSMUS']
+finishing_stacks = [9175000, 25625000, 9600000]
+_time = '1:18:54'
+
+[23]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [25625000, 9600000, 9175000]
+actions = ['d dh p1 3c2s', 'd dh p2 9d8c', 'd dh p3 ????', 'p3 f', 'p1 cc', 'p2 cc', 'd db 8hQhKd', 'p1 cbr 300000', 'p2 cc', 'd db Kc', 'p1 cc', 'p2 cc', 'd db Jd', 'p1 cc', 'p2 cc', 'p1 sm 3c2s', 'p2 sm 9d8c']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 23
+players = ['GALIANA', 'AUSMUS', 'GUILBERT']
+finishing_stacks = [25025000, 10200000, 9175000]
+_time = '1:20:54'
+
+[24]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [10200000, 9175000, 25025000]
+actions = ['d dh p1 8c6s', 'd dh p2 6d3s', 'd dh p3 ????', 'p3 f', 'p1 cc', 'p2 cbr 1200000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 24
+players = ['AUSMUS', 'GUILBERT', 'GALIANA']
+finishing_stacks = [9900000, 9475000, 25025000]
+_time = '1:23:42'
+
+[25]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [25325000, 9900000, 9175000]
+actions = ['d dh p1 ThTd', 'd dh p2 KhTs', 'd dh p3 8s5d', 'p3 f', 'p1 cbr 1200000', 'p2 cc', 'd db Js5s7d', 'p1 cbr 1350000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 25
+players = ['GALIANA', 'AUSMUS', 'GUILBERT']
+finishing_stacks = [26825000, 8400000, 9175000]
+_time = '1:26:36'
+
+[26]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [8400000, 9175000, 26825000]
+actions = ['d dh p1 6d2d', 'd dh p2 Ks6c', 'd dh p3 5d4d', 'p3 cbr 600000', 'p1 f', 'p2 cc', 'd db 3dKd3s', 'p2 cc', 'p3 cbr 400000', 'p2 cc', 'd db 6h', 'p2 cc', 'p3 cbr 800000', 'p2 cc', 'd db 4c', 'p2 cc', 'p3 cc', 'p2 sm Ks6c', 'p3 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 26
+players = ['AUSMUS', 'GUILBERT', 'GALIANA']
+finishing_stacks = [8250000, 11125000, 25025000]
+_time = '1:28:54'
+
+[27]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [11125000, 25025000, 8250000]
+actions = ['d dh p1 9d7c', 'd dh p2 Kc9c', 'd dh p3 3h2h', 'p3 f', 'p1 cc', 'p2 cbr 1050000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 27
+players = ['GUILBERT', 'GALIANA', 'AUSMUS']
+finishing_stacks = [10825000, 25325000, 8250000]
+_time = '1:32:00'
+
+[28]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [25325000, 8250000, 10825000]
+actions = ['d dh p1 Ks5c', 'd dh p2 Th8d', 'd dh p3 Kc5d', 'p3 f', 'p1 cc', 'p2 cc', 'd db Ts2d8c', 'p1 cc', 'p2 cbr 400000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 28
+players = ['GALIANA', 'AUSMUS', 'GUILBERT']
+finishing_stacks = [25025000, 8550000, 10825000]
+_time = '1:33:06'
+
+[29]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [10225000, 25025000, 9150000]
+actions = ['d dh p1 AsKc', 'd dh p2 Jh9s', 'd dh p3 Ad6c', 'p3 cbr 650000', 'p1 cbr 2500000', 'p2 f', 'p3 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 29
+players = ['GUILBERT', 'GALIANA', 'AUSMUS']
+finishing_stacks = [11475000, 24425000, 8500000]
+_time = '1:36:00'
+
+[30]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [24425000, 8500000, 11475000]
+actions = ['d dh p1 Kh3h', 'd dh p2 Kc6h', 'd dh p3 ????', 'p3 f', 'p1 cc', 'p2 cbr 975000', 'p1 cbr 2700000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 30
+players = ['GALIANA', 'AUSMUS', 'GUILBERT']
+finishing_stacks = [25700000, 7225000, 11475000]
+_time = '1:37:30'
+
+[31]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [7225000, 11475000, 25700000]
+actions = ['d dh p1 Ts9s', 'd dh p2 Tc3h', 'd dh p3 Qh7d', 'p3 f', 'p1 cc', 'p2 cbr 1100000', 'p1 cc', 'd db 2c5hAd', 'p1 cc', 'p2 cbr 650000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 31
+players = ['AUSMUS', 'GUILBERT', 'GALIANA']
+finishing_stacks = [6125000, 12575000, 25700000]
+_time = '1:39:54'
+
+[32]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [12575000, 25700000, 6125000]
+actions = ['d dh p1 Qs5s', 'd dh p2 KdTc', 'd dh p3 ????', 'p3 f', 'p1 cc', 'p2 cc', 'd db As7d5d', 'p1 cc', 'p2 cc', 'd db Kh', 'p1 cc', 'p2 cbr 725000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 32
+players = ['GUILBERT', 'GALIANA', 'AUSMUS']
+finishing_stacks = [12275000, 26000000, 6125000]
+_time = '1:42:42'
+
+[33]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [26000000, 6125000, 12275000]
+actions = ['d dh p1 AcJc', 'd dh p2 Qs8c', 'd dh p3 As8h', 'p3 cbr 650000', 'p1 cbr 1950000', 'p2 f', 'p3 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 33
+players = ['GALIANA', 'AUSMUS', 'GUILBERT']
+finishing_stacks = [27250000, 5525000, 11625000]
+_time = '1:44:42'
+
+[34]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [5525000, 11625000, 27250000]
+actions = ['d dh p1 7h2s', 'd dh p2 Ac8d', 'd dh p3 AdQh', 'p3 cbr 600000', 'p1 f', 'p2 cc', 'd db Kd5h8s', 'p2 cc', 'p3 cbr 400000', 'p2 cc', 'd db 3d', 'p2 cc', 'p3 cc', 'd db 5d', 'p2 cbr 1000000', 'p3 cc', 'p2 sm Ac8d', 'p3 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 34
+players = ['AUSMUS', 'GUILBERT', 'GALIANA']
+finishing_stacks = [5375000, 13775000, 25250000]
+_time = '1:46:12'
+
+[35]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [13775000, 25250000, 5375000]
+actions = ['d dh p1 Jh4h', 'd dh p2 Ah3d', 'd dh p3 Kd2c', 'p3 f', 'p1 cc', 'p2 cc', 'd db 2h6c9d', 'p1 cc', 'p2 cc', 'd db 6s', 'p1 cc', 'p2 cbr 300000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 35
+players = ['GUILBERT', 'GALIANA', 'AUSMUS']
+finishing_stacks = [13475000, 25550000, 5375000]
+_time = '1:49:12'
+
+[36]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [25550000, 5375000, 13475000]
+actions = ['d dh p1 8c6c', 'd dh p2 Ah2c', 'd dh p3 AsAd', 'p3 cbr 650000', 'p1 f', 'p2 cbr 5075000', 'p3 cc', 'p2 sm Ah2c', 'p3 sm AsAd', 'd db 7sTsKc', 'd db Td', 'd db 6h']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 36
+players = ['GALIANA', 'AUSMUS', 'GUILBERT']
+finishing_stacks = [25400000, 0, 19000000]
+_time = '1:51:06'
+
+[37]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [19000000, 25400000]
+actions = ['d dh p1 AsTh', 'd dh p2 7c2s', 'p2 cc', 'p1 cbr 1400000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 37
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [19300000, 25100000]
+_time = '1:55:34'
+
+[38]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [25100000, 19300000]
+actions = ['d dh p1 Jc6d', 'd dh p2 8s2s', 'p2 cc', 'p1 cc', 'd db JdTcKs', 'p1 cc', 'p2 cc', 'd db 9d', 'p1 cc', 'p2 cc', 'd db 3c', 'p1 cbr 350000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 38
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [25400000, 19000000]
+_time = '1:56:12'
+
+[39]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [19000000, 25400000]
+actions = ['d dh p1 Qc9d', 'd dh p2 7s2h', 'p2 cc', 'p1 cc', 'd db 3dJdTh', 'p1 cc', 'p2 cbr 300000', 'p1 cc', 'd db Kh', 'p1 cc', 'p2 cbr 1800000', 'p1 cc', 'd db 5h', 'p1 cc', 'p2 cc', 'p1 sm Qc9d', 'p2 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 39
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [21400000, 23000000]
+_time = '1:57:54'
+
+[40]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [21250000, 23150000]
+actions = ['d dh p1 Tc3h', 'd dh p2 Th7d', 'p2 cbr 750000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 40
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [20650000, 23750000]
+_time = '2:01:42'
+
+[41]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [23750000, 20650000]
+actions = ['d dh p1 As7d', 'd dh p2 AhQc', 'p2 cc', 'p1 cc', 'd db Jc3s8h', 'p1 cc', 'p2 cbr 300000', 'p1 cc', 'd db Jd', 'p1 cc', 'p2 cc', 'd db 5h', 'p1 cc', 'p2 cbr 750000', 'p1 cc', 'p2 sm AhQc', 'p1 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 41
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [22100000, 22300000]
+_time = '2:02:36'
+
+[42]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [22300000, 22100000]
+actions = ['d dh p1 5h3h', 'd dh p2 7c4h', 'p2 cbr 1000000', 'p1 cc', 'd db Kc8c5d', 'p1 cc', 'p2 cbr 800000', 'p1 cc', 'd db 7h', 'p1 cc', 'p2 cc', 'd db Ac', 'p1 cbr 2200000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 42
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [24100000, 20300000]
+_time = '2:05:18'
+
+[43]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [20300000, 24100000]
+actions = ['d dh p1 Qh9d', 'd dh p2 Ts6d', 'p2 cc', 'p1 cc', 'd db 2c6hQs', 'p1 cc', 'p2 cc', 'd db Kc', 'p1 cc', 'p2 cc', 'd db Js', 'p1 cc', 'p2 cc', 'p1 sm Qh9d', 'p2 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 43
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [20700000, 23700000]
+_time = '2:09:24'
+
+[44]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [23700000, 20700000]
+actions = ['d dh p1 Qh9h', 'd dh p2 Js7s', 'p2 cbr 1000000', 'p1 cc', 'd db TsTcAh', 'p1 cc', 'p2 cbr 600000', 'p1 cc', 'd db 3s', 'p1 cc', 'p2 cbr 2200000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 44
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [21700000, 22700000]
+_time = '2:11:24'
+
+[45]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [22700000, 21700000]
+actions = ['d dh p1 4s2s', 'd dh p2 Ts7d', 'p2 cc', 'p1 cc', 'd db 8hAcJc', 'p1 cc', 'p2 cbr 400000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 45
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [21900000, 22500000]
+_time = '2:14:30'
+
+[46]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [22500000, 21900000]
+actions = ['d dh p1 6s3c', 'd dh p2 4s2h', 'p2 cc', 'p1 cc', 'd db 2cTcJd', 'p1 cc', 'p2 cc', 'd db 5h', 'p1 cbr 700000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 46
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [22900000, 21500000]
+_time = '2:15:42'
+
+[47]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [21500000, 22900000]
+actions = ['d dh p1 7s5h', 'd dh p2 Js2d', 'p2 cc', 'p1 cc', 'd db Tc6c3c', 'p1 cc', 'p2 cc', 'd db 8c', 'p1 cc', 'p2 cc', 'd db 2c', 'p1 cbr 900000', 'p2 cbr 1950000', 'p1 cbr 6300000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 47
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [23850000, 20550000]
+_time = '2:18:04'
+
+[48]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [11850000, 32550000]
+actions = ['d dh p1 KcQd', 'd dh p2 Ac6h', 'p2 cc', 'p1 cc', 'd db 5s2d8c', 'p1 cc', 'p2 cbr 400000', 'p1 cc', 'd db Qs', 'p1 cc', 'p2 cc', 'd db 8h', 'p1 cbr 2950000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 48
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [12650000, 31750000]
+_time = '2:26:18'
+
+[49]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [31750000, 12650000]
+actions = ['d dh p1 AcTs', 'd dh p2 Ad2c', 'p2 cc', 'p1 cbr 1400000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 49
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [32150000, 12250000]
+_time = '2:29:30'
+
+[50]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [12450000, 31950000]
+actions = ['d dh p1 Jc8d', 'd dh p2 As2c', 'p2 cc', 'p1 cc', 'd db Kd4s8s', 'p1 cc', 'p2 cbr 400000', 'p1 cc', 'd db 6c', 'p1 cc', 'p2 cc', 'd db 7c', 'p1 cc', 'p2 cc', 'p1 sm Jc8d', 'p2 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 50
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [13250000, 31150000]
+_time = '2:30:42'
+
+[51]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [31150000, 13250000]
+actions = ['d dh p1 QhJs', 'd dh p2 8c6d', 'p2 cc', 'p1 cbr 1400000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 51
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [31550000, 12850000]
+_time = '2:32:24'
+
+[52]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [12850000, 31550000]
+actions = ['d dh p1 KsQs', 'd dh p2 AsTd', 'p2 cbr 1000000', 'p1 cc', 'd db Ac5h9c', 'p1 cc', 'p2 cbr 800000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 52
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [11450000, 32950000]
+_time = '2:33:24'
+
+[53]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [32950000, 11450000]
+actions = ['d dh p1 8s2s', 'd dh p2 Td9c', 'p2 cc', 'p1 cc', 'd db 7cQhJd', 'p1 cc', 'p2 cbr 400000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 53
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [32150000, 12250000]
+_time = '2:34:48'
+
+[54]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [12250000, 32150000]
+actions = ['d dh p1 Qc8c', 'd dh p2 Kc2h', 'p2 cc', 'p1 cc', 'd db 7cQsAh', 'p1 cc', 'p2 cbr 400000', 'p1 cc', 'd db 9h', 'p1 cc', 'p2 cc', 'd db 8s', 'p1 cc', 'p2 cbr 1050000', 'p1 cbr 2700000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 54
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [14100000, 30300000]
+_time = '2:35:54'
+
+[55]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [30300000, 14100000]
+actions = ['d dh p1 Ks2c', 'd dh p2 9c4s', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 55
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [30500000, 13900000]
+_time = '2:39:36'
+
+[56]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [13900000, 30500000]
+actions = ['d dh p1 6h4d', 'd dh p2 2h2c', 'p2 cc', 'p1 cc', 'd db 5h3h4c', 'p1 cc', 'p2 cc', 'd db 6s', 'p1 cc', 'p2 cc', 'd db Jd', 'p1 cbr 950000', 'p2 cc', 'p1 sm 6h4d', 'p2 sm 2h2c']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 56
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [12150000, 32250000]
+_time = '2:40:18'
+
+[57]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [32250000, 12150000]
+actions = ['d dh p1 Ts2d', 'd dh p2 Th8c', 'p2 cc', 'p1 cc', 'd db 2s6d6s', 'p1 cc', 'p2 cc', 'd db 3s', 'p1 cbr 425000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 57
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [32650000, 11750000]
+_time = '2:42:12'
+
+[58]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [11750000, 32650000]
+actions = ['d dh p1 Ac7d', 'd dh p2 6h2d', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 58
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [11950000, 32450000]
+_time = '2:43:36'
+
+[59]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [32450000, 11950000]
+actions = ['d dh p1 Ac8d', 'd dh p2 9d4d', 'p2 cc', 'p1 cc', 'd db 5s6h2d', 'p1 cc', 'p2 cbr 400000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 59
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [31650000, 12750000]
+_time = '2:44:12'
+
+[60]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [12750000, 31650000]
+actions = ['d dh p1 Jh7c', 'd dh p2 Js6c', 'p2 cbr 1000000', 'p1 cc', 'd db 4hQd5c', 'p1 cc', 'p2 cbr 800000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 60
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [11350000, 33050000]
+_time = '2:45:24'
+
+[61]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [33050000, 11350000]
+actions = ['d dh p1 Ac2d', 'd dh p2 5s3d', 'p2 cc', 'p1 cc', 'd db 9d7dTd', 'p1 cc', 'p2 cc', 'd db 7s', 'p1 cc', 'p2 cbr 800000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 61
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [32250000, 12150000]
+_time = '2:46:42'
+
+[62]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [12150000, 32250000]
+actions = ['d dh p1 Kh7d', 'd dh p2 Td6s', 'p2 cc', 'p1 cc', 'd db Ts3dKc', 'p1 cc', 'p2 cbr 400000', 'p1 cc', 'd db Qs', 'p1 cc', 'p2 cc', 'd db As', 'p1 cc', 'p2 cc', 'p1 sm Kh7d', 'p2 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 62
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [12950000, 31450000]
+_time = '2:47:54'
+
+[63]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [31450000, 12950000]
+actions = ['d dh p1 7s5d', 'd dh p2 AsQh', 'p2 cc', 'p1 cc', 'd db Jd8c6d', 'p1 cc', 'p2 cc', 'd db 7d', 'p1 cc', 'p2 cc', 'd db Jh', 'p1 cbr 650000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 63
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [31850000, 12550000]
+_time = '2:49:48'
+
+[64]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [12550000, 31850000]
+actions = ['d dh p1 5c3d', 'd dh p2 Ah5h', 'p2 cbr 1000000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 64
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [11750000, 32650000]
+_time = '2:51:30'
+
+[65]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [32650000, 11750000]
+actions = ['d dh p1 9h3c', 'd dh p2 7c2h', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 65
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [32850000, 11550000]
+_time = '2:52:18'
+
+[66]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [11550000, 32850000]
+actions = ['d dh p1 Qh7s', 'd dh p2 9s9d', 'p2 cbr 1000000', 'p1 cc', 'd db 2s3sTc', 'p1 cc', 'p2 cbr 800000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 66
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [10150000, 34250000]
+_time = '2:52:42'
+
+[67]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [34250000, 10150000]
+actions = ['d dh p1 Ac8c', 'd dh p2 9h2d', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 67
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [34450000, 9950000]
+_time = '2:54:06'
+
+[68]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [9950000, 34450000]
+actions = ['d dh p1 Tc2h', 'd dh p2 8d5s', 'p2 cc', 'p1 cc', 'd db 9cQd8c', 'p1 cc', 'p2 cc', 'd db 4s', 'p1 cbr 800000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 68
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [10350000, 34050000]
+_time = '2:54:36'
+
+[69]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [34050000, 10350000]
+actions = ['d dh p1 KhQd', 'd dh p2 KsKc', 'p2 cc', 'p1 cbr 1400000', 'p2 cc', 'd db Td8c3d', 'p1 cbr 1600000', 'p2 cc', 'd db 3h', 'p1 cbr 900000', 'p2 cc', 'd db 4h', 'p1 cc', 'p2 cc', 'p1 sm KhQd', 'p2 sm KsKc']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 69
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [29750000, 14650000]
+_time = '2:56:06'
+
+[70]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [14650000, 29750000]
+actions = ['d dh p1 6h3h', 'd dh p2 Jc9h', 'p2 cc', 'p1 cc', 'd db 5d7cAh', 'p1 cc', 'p2 cbr 400000', 'p1 cc', 'd db 3s', 'p1 cc', 'p2 cc', 'd db Tc', 'p1 cc', 'p2 cbr 1600000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 70
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [13450000, 30950000]
+_time = '3:01:12'
+
+[71]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [30950000, 13450000]
+actions = ['d dh p1 Ah7s', 'd dh p2 Qh3s', 'p2 cc', 'p1 cbr 13450000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 71
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [31450000, 12950000]
+_time = '3:03:42'
+
+[72]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [12950000, 31450000]
+actions = ['d dh p1 Kh7s', 'd dh p2 Jd7c', 'p2 cc', 'p1 cc', 'd db AcTc8s', 'p1 cc', 'p2 cbr 500000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 72
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [11950000, 32450000]
+_time = '3:04:42'
+
+[73]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [32450000, 11950000]
+actions = ['d dh p1 6s6c', 'd dh p2 As7s', 'p2 cc', 'p1 cbr 11950000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 73
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [32950000, 11450000]
+_time = '3:05:36'
+
+[74]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [11450000, 32950000]
+actions = ['d dh p1 Js5c', 'd dh p2 8s5s', 'p2 cbr 1000000', 'p1 cc', 'd db 9h6cKd', 'p1 cc', 'p2 cbr 625000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 74
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [9950000, 34450000]
+_time = '3:07:38'
+
+[75]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [34450000, 9950000]
+actions = ['d dh p1 7h5s', 'd dh p2 Kc4c', 'p2 cc', 'p1 cc', 'd db As6s7d', 'p1 cc', 'p2 cc', 'd db 6c', 'p1 cc', 'p2 cc', 'd db 9s', 'p1 cc', 'p2 cc', 'p1 sm 7h5s', 'p2 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 75
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [34950000, 9450000]
+_time = '3:08:48'
+
+[76]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [9450000, 34950000]
+actions = ['d dh p1 Ts5c', 'd dh p2 AhJd', 'p2 cbr 1000000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 76
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [8450000, 35950000]
+_time = '3:10:20'
+
+[77]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [35950000, 8450000]
+actions = ['d dh p1 Ks9c', 'd dh p2 6s4c', 'p2 cc', 'p1 cc', 'd db JcQsJh', 'p1 cc', 'p2 cc', 'd db 3s', 'p1 cc', 'p2 cc', 'd db Kd', 'p1 cc', 'p2 cbr 500000', 'p1 cbr 2500000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 77
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [36950000, 7450000]
+_time = '3:11:00'
+
+[78]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [7450000, 36950000]
+actions = ['d dh p1 JhTs', 'd dh p2 Ks4d', 'p2 cc', 'p1 cc', 'd db 9hKhJs', 'p1 cc', 'p2 cbr 500000', 'p1 cc', 'd db 4s', 'p1 cc', 'p2 cbr 1700000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 78
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [5950000, 38450000]
+_time = '3:13:00'
+
+[79]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [38450000, 5950000]
+actions = ['d dh p1 6s2c', 'd dh p2 8d4c', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 79
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [38700000, 5700000]
+_time = '3:15:24'
+
+[80]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [5700000, 38700000]
+actions = ['d dh p1 5h3h', 'd dh p2 Qd7s', 'p2 cc', 'p1 cc', 'd db 8s5s4s', 'p1 cc', 'p2 cc', 'd db 3s', 'p1 cc', 'p2 cc', 'd db Kh', 'p1 cbr 500000', 'p2 cc', 'p1 sm 5h3h', 'p2 sm Qd7s']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 80
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [4200000, 40200000]
+_time = '3:15:54'
+
+[81]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [40200000, 4200000]
+actions = ['d dh p1 8s6c', 'd dh p2 9d9c', 'p2 cbr 4200000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 81
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [39200000, 5200000]
+_time = '3:17:48'
+
+[82]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [5200000, 39200000]
+actions = ['d dh p1 7c3s', 'd dh p2 AcQs', 'p2 cc', 'p1 cc', 'd db KhKsJd', 'p1 cc', 'p2 cbr 500000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 82
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [4200000, 40200000]
+_time = '3:18:48'
+
+[83]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [40200000, 4200000]
+actions = ['d dh p1 5c4d', 'd dh p2 6d4c', 'p2 cc', 'p1 cc', 'd db Kd7hKc', 'p1 cc', 'p2 cc', 'd db 7c', 'p1 cc', 'p2 cbr 900000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 83
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [39200000, 5200000]
+_time = '3:19:54'
+
+[84]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [5200000, 39200000]
+actions = ['d dh p1 AhTc', 'd dh p2 JsTs', 'p2 cbr 4700000', 'p1 cc', 'p2 sm JsTs', 'p1 sm AhTc', 'd db 9h5hQh', 'd db 4d', 'd db 6s']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 84
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [9900000, 34500000]
+_time = '3:21:18'
+
+[85]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [34500000, 9900000]
+actions = ['d dh p1 QsTh', 'd dh p2 Jc4s', 'p2 cc', 'p1 cc', 'd db 9s5sQd', 'p1 cc', 'p2 cc', 'd db As', 'p1 cc', 'p2 cbr 900000', 'p1 cc', 'd db Td', 'p1 cc', 'p2 cbr 2850000', 'p1 cbr 8500000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 85
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [38750000, 5650000]
+_time = '3:23:24'
+
+[86]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [5650000, 38750000]
+actions = ['d dh p1 Kh2s', 'd dh p2 8d7s', 'p2 cbr 1000000', 'p1 cc', 'd db 6hAh3h', 'p1 cc', 'p2 cbr 600000', 'p1 cc', 'd db 8s', 'p1 cc', 'p2 cbr 1100000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 86
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [3550000, 40850000]
+_time = '3:27:06'
+
+[87]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [40850000, 3550000]
+actions = ['d dh p1 Ts5d', 'd dh p2 QhJd', 'p2 cbr 3550000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 87
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [39850000, 4550000]
+_time = '3:30:00'
+
+[88]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [4550000, 39850000]
+actions = ['d dh p1 Jd4c', 'd dh p2 7h2c', 'p2 cc', 'p1 cc', 'd db As3s2d', 'p1 cc', 'p2 cc', 'd db Jc', 'p1 cc', 'p2 cbr 500000', 'p1 cc', 'd db Tc', 'p1 cc', 'p2 cc', 'p1 sm Jd4c', 'p2 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 88
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [5550000, 38850000]
+_time = '3:30:36'
+
+[89]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [38850000, 5550000]
+actions = ['d dh p1 Kd5d', 'd dh p2 7c5s', 'p2 cc', 'p1 cbr 5550000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 89
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [39350000, 5050000]
+_time = '3:32:12'
+
+[90]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [5050000, 39350000]
+actions = ['d dh p1 QhTd', 'd dh p2 Js4d', 'p2 cc', 'p1 cc', 'd db 4sAc3h', 'p1 cc', 'p2 cbr 500000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 90
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [4050000, 40350000]
+_time = '3:33:24'
+
+[91]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [40350000, 4050000]
+actions = ['d dh p1 8c5d', 'd dh p2 Kh9h', 'p2 cbr 4050000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 91
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [39350000, 5050000]
+_time = '3:34:42'
+
+[92]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [5050000, 39350000]
+actions = ['d dh p1 Ts8h', 'd dh p2 Th7h', 'p2 cc', 'p1 cc', 'd db 4h8dAc', 'p1 cc', 'p2 cbr 500000', 'p1 cc', 'd db 7d', 'p1 cc', 'p2 cc', 'd db 5d', 'p1 cc', 'p2 cc', 'p1 sm Ts8h', 'p2 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 92
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [6050000, 38350000]
+_time = '3:35:18'
+
+[93]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [38350000, 6050000]
+actions = ['d dh p1 Qs6h', 'd dh p2 Ks8s', 'p2 cc', 'p1 cbr 1500000', 'p2 cc', 'd db 8c3c4c', 'p1 cbr 1000000', 'p2 cbr 4550000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 93
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [35350000, 9050000]
+_time = '3:37:06'
+
+[94]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [9050000, 35350000]
+actions = ['d dh p1 Ks3s', 'd dh p2 6c3d', 'p2 cbr 1250000', 'p1 cc', 'd db 7c5sJh', 'p1 cc', 'p2 cbr 1000000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 94
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [7300000, 37100000]
+_time = '3:39:24'
+
+[95]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [37100000, 7300000]
+actions = ['d dh p1 Ts2h', 'd dh p2 Jc6h', 'p2 cc', 'p1 cc', 'd db 5d7d6c', 'p1 cc', 'p2 cbr 500000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 95
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [36100000, 8300000]
+_time = '3:42:06'
+
+[96]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [8300000, 36100000]
+actions = ['d dh p1 7c2h', 'd dh p2 Th3c', 'p2 cbr 1000000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 96
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [7300000, 37100000]
+_time = '3:43:24'
+
+[97]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [14200000, 29700000]
+actions = ['d dh p1 9s8s', 'd dh p2 Kh9d', 'p2 cbr 1250000', 'p1 cc', 'd db 8c3sQh', 'p1 cc', 'p2 cbr 2500000', 'p1 cc', 'd db Td', 'p1 cc', 'p2 cbr 3000000', 'p1 cc', 'd db 7c', 'p1 cc', 'p2 cc', 'p1 sm 9s8s', 'p2 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 97
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [20950000, 22950000]
+_time = '3:55:24'
+
+[98]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [22950000, 20950000]
+actions = ['d dh p1 As9s', 'd dh p2 AhQs', 'p2 cbr 1250000', 'p1 cc', 'd db 7cTh9h', 'p1 cc', 'p2 cc', 'd db Ts', 'p1 cc', 'p2 cc', 'd db Jd', 'p1 cbr 700000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 98
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [24200000, 19700000]
+_time = '4:00:06'
+
+[99]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [19700000, 24200000]
+actions = ['d dh p1 Kc3h', 'd dh p2 9d7d', 'p2 cbr 1250000', 'p1 cc', 'd db 4h2dKh', 'p1 cc', 'p2 cbr 1000000', 'p1 cc', 'd db 4s', 'p1 cbr 1700000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 99
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [21950000, 21950000]
+_time = '4:03:00'
+
+[100]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [21950000, 22450000]
+actions = ['d dh p1 Jd4c', 'd dh p2 Td4h', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 100
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [22250000, 22150000]
+_time = '4:07:08'
+
+[101]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [22150000, 22250000]
+actions = ['d dh p1 9c7d', 'd dh p2 4d3d', 'p2 cc', 'p1 cc', 'd db JdTdTh', 'p1 cc', 'p2 cc', 'd db Qc', 'p1 cbr 1200000', 'p2 cc', 'd db 2s', 'p1 cc', 'p2 cc', 'p1 sm 9c7d', 'p2 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 101
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [23950000, 20450000]
+_time = '4:07:18'
+
+[102]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [20450000, 23950000]
+actions = ['d dh p1 6c2h', 'd dh p2 9s8d', 'p2 cc', 'p1 cc', 'd db 7c9hTh', 'p1 cc', 'p2 cc', 'd db 4h', 'p1 cbr 1200000', 'p2 cc', 'd db Qs', 'p1 cc', 'p2 cc', 'p1 sm 6c2h', 'p2 sm 9s8d']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 102
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [18050000, 26350000]
+_time = '4:09:54'
+
+[103]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [26350000, 18050000]
+actions = ['d dh p1 Kc6s', 'd dh p2 8s2c', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 103
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [26650000, 17750000]
+_time = '4:12:00'
+
+[104]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [17750000, 26650000]
+actions = ['d dh p1 Ac3s', 'd dh p2 Td5s', 'p2 cc', 'p1 cc', 'd db 9sAsKd', 'p1 cc', 'p2 cbr 600000', 'p1 cc', 'd db 8d', 'p1 cc', 'p2 cc', 'd db Qd', 'p1 cc', 'p2 cc', 'p1 sm Ac3s', 'p2 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 104
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [18950000, 25450000]
+_time = '4:12:30'
+
+[105]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [25450000, 18950000]
+actions = ['d dh p1 Tc4s', 'd dh p2 5d2d', 'p2 cc', 'p1 cbr 2000000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 105
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [26050000, 18350000]
+_time = '4:14:42'
+
+[106]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [18350000, 26050000]
+actions = ['d dh p1 9d7c', 'd dh p2 4h2d', 'p2 cc', 'p1 cc', 'd db 8cAdAs', 'p1 cc', 'p2 cbr 600000', 'p1 cc', 'd db 3s', 'p1 cc', 'p2 cc', 'd db Td', 'p1 cbr 2300000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 106
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [19550000, 24850000]
+_time = '4:15:36'
+
+[107]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [24850000, 19550000]
+actions = ['d dh p1 Qh4c', 'd dh p2 Qs8h', 'p2 cc', 'p1 cc', 'd db 6cJcJh', 'p1 cc', 'p2 cbr 600000', 'p1 cbr 1500000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 107
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [26050000, 18350000]
+_time = '4:17:54'
+
+[108]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [18350000, 26050000]
+actions = ['d dh p1 Kd6s', 'd dh p2 Kc5d', 'p2 cc', 'p1 cc', 'd db QcAs4c', 'p1 cc', 'p2 cbr 600000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 108
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [17150000, 27250000]
+_time = '4:19:24'
+
+[109]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [27250000, 17150000]
+actions = ['d dh p1 Js9h', 'd dh p2 Th7c', 'p2 cc', 'p1 cc', 'd db 2cAs7d', 'p1 cc', 'p2 cbr 600000', 'p1 cbr 1600000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 109
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [28450000, 15950000]
+_time = '4:20:36'
+
+[110]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [15950000, 28450000]
+actions = ['d dh p1 Ad7s', 'd dh p2 6s3c', 'p2 cc', 'p1 cc', 'd db AsQs2d', 'p1 cc', 'p2 cbr 600000', 'p1 cbr 1900000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 110
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [17150000, 27250000]
+_time = '4:22:00'
+
+[111]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [27250000, 17150000]
+actions = ['d dh p1 8h4h', 'd dh p2 Qs6c', 'p2 cc', 'p1 cc', 'd db Ks3c6d', 'p1 cc', 'p2 cbr 600000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 111
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [26050000, 18350000]
+_time = '4:23:36'
+
+[112]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [18350000, 26050000]
+actions = ['d dh p1 7s2s', 'd dh p2 8s5h', 'p2 cc', 'p1 cc', 'd db Kd9s4d', 'p1 cc', 'p2 cc', 'd db 2d', 'p1 cc', 'p2 cc', 'd db 3d', 'p1 cc', 'p2 cc', 'p1 sm 7s2s', 'p2 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 112
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [18950000, 25450000]
+_time = '4:24:36'
+
+[113]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [25450000, 18950000]
+actions = ['d dh p1 As7s', 'd dh p2 Jc4d', 'p2 cc', 'p1 cbr 2000000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 113
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [26050000, 18350000]
+_time = '4:26:06'
+
+[114]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [18350000, 26050000]
+actions = ['d dh p1 Js8h', 'd dh p2 Kc9s', 'p2 cbr 1500000', 'p1 cc', 'd db Qc3d6d', 'p1 cc', 'p2 cbr 1200000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 114
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [16250000, 28150000]
+_time = '4:26:54'
+
+[115]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [28150000, 16250000]
+actions = ['d dh p1 Tc4d', 'd dh p2 9d8s', 'p2 cc', 'p1 cc', 'd db 5s8c9h', 'p1 cc', 'p2 cc', 'd db Qh', 'p1 cc', 'p2 cbr 1800000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 115
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [26950000, 17450000]
+_time = '4:28:06'
+
+[116]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [17450000, 26950000]
+actions = ['d dh p1 Jh5d', 'd dh p2 QhQd', 'p2 cbr 2000000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 116
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [16250000, 28150000]
+_time = '4:29:24'
+
+[117]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [28150000, 16250000]
+actions = ['d dh p1 9c5h', 'd dh p2 Js9d', 'p2 cc', 'p1 cc', 'd db 6d6c9s', 'p1 cc', 'p2 cc', 'd db 8s', 'p1 cbr 600000', 'p2 cc', 'd db 4d', 'p1 cc', 'p2 cbr 2300000', 'p1 cc', 'p2 sm Js9d', 'p1 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 117
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [24050000, 20350000]
+_time = '4:30:00'
+
+[118]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [20350000, 24050000]
+actions = ['d dh p1 Td7c', 'd dh p2 AhKh', 'p2 cbr 2000000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 118
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [19150000, 25250000]
+_time = '4:32:06'
+
+[119]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [25250000, 19150000]
+actions = ['d dh p1 Js4h', 'd dh p2 Th3s', 'p2 cc', 'p1 cc', 'd db QcTcQs', 'p1 cc', 'p2 cbr 600000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 119
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [24050000, 20350000]
+_time = '4:33:06'
+
+[120]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [20350000, 24050000]
+actions = ['d dh p1 Qd7d', 'd dh p2 Js6c', 'p2 cc', 'p1 cc', 'd db Kd5h5d', 'p1 cc', 'p2 cc', 'd db 5s', 'p1 cc', 'p2 cc', 'd db Ks', 'p1 cbr 3200000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 120
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [20950000, 23450000]
+_time = '4:34:00'
+
+[121]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [23450000, 20950000]
+actions = ['d dh p1 Qs8h', 'd dh p2 Th9s', 'p2 cc', 'p1 cbr 2000000', 'p2 cc', 'd db Kc9c6s', 'p1 cbr 1500000', 'p2 cc', 'd db 7c', 'p1 cc', 'p2 cc', 'd db 5s', 'p1 cc', 'p2 cc', 'p1 sm Qs8h', 'p2 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 121
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [26950000, 17450000]
+_time = '4:36:00'
+
+[122]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [17450000, 26950000]
+actions = ['d dh p1 6h5h', 'd dh p2 QcTc', 'p2 cbr 2000000', 'p1 cc', 'd db JsAd3d', 'p1 cc', 'p2 cbr 1500000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 122
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [14850000, 29550000]
+_time = '4:38:54'
+
+[123]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [29550000, 14850000]
+actions = ['d dh p1 Ks9c', 'd dh p2 AdKc', 'p2 cc', 'p1 cc', 'd db Jc7dJd', 'p1 cc', 'p2 cbr 600000', 'p1 cc', 'd db 4s', 'p1 cc', 'p2 cc', 'd db 7s', 'p1 cbr 1000000', 'p2 cc', 'p1 sm Ks9c', 'p2 sm AdKc']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 123
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [26750000, 17650000]
+_time = '4:40:36'
+
+[124]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [17650000, 26750000]
+actions = ['d dh p1 KcQd', 'd dh p2 Tc9h', 'p2 cc', 'p1 cbr 2100000', 'p2 cc', 'd db As8s3s', 'p1 cbr 600000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 124
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [19750000, 24650000]
+_time = '4:42:24'
+
+[125]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [24650000, 19750000]
+actions = ['d dh p1 Td7h', 'd dh p2 As5s', 'p2 cc', 'p1 cc', 'd db 5dTs4d', 'p1 cc', 'p2 cbr 600000', 'p1 cc', 'd db 4c', 'p1 cc', 'p2 cc', 'd db 8s', 'p1 cbr 2000000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 125
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [25850000, 18550000]
+_time = '4:44:30'
+
+[126]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [18550000, 25850000]
+actions = ['d dh p1 Ac7d', 'd dh p2 Jd5d', 'p2 cc', 'p1 cc', 'd db TcAh8d', 'p1 cc', 'p2 cbr 600000', 'p1 cc', 'd db Ks', 'p1 cc', 'p2 cbr 2000000', 'p1 cc', 'd db Jh', 'p1 cc', 'p2 cbr 5000000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 126
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [14750000, 29650000]
+_time = '4:46:24'
+
+[127]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [29650000, 14750000]
+actions = ['d dh p1 Qd6h', 'd dh p2 3s2h', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 127
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [29950000, 14450000]
+_time = '4:52:36'
+
+[128]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [14450000, 29950000]
+actions = ['d dh p1 AhTc', 'd dh p2 Qc7s', 'p2 cc', 'p1 cbr 2100000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 128
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [15050000, 29350000]
+_time = '4:53:30'
+
+[129]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [29350000, 15050000]
+actions = ['d dh p1 Tc9s', 'd dh p2 9h6h', 'p2 cc', 'p1 cc', 'd db 9c8s4d', 'p1 cc', 'p2 cbr 600000', 'p1 cc', 'd db 2d', 'p1 cc', 'p2 cbr 2500000', 'p1 cc', 'd db As', 'p1 cc', 'p2 cc', 'p1 sm Tc9s', 'p2 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 129
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [33050000, 11350000]
+_time = '4:54:24'
+
+[130]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [11350000, 33050000]
+actions = ['d dh p1 As4c', 'd dh p2 Kd3c', 'p2 cc', 'p1 cbr 10750000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 130
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [11950000, 32450000]
+_time = '4:56:54'
+
+[131]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [32450000, 11950000]
+actions = ['d dh p1 AsTh', 'd dh p2 Qs6h', 'p2 cc', 'p1 cbr 1200000', 'p2 cc', 'd db Kh3s2d', 'p1 cbr 1000000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 131
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [33650000, 10750000]
+_time = '4:58:06'
+
+[132]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [10750000, 33650000]
+actions = ['d dh p1 Tc2h', 'd dh p2 8s5c', 'p2 cc', 'p1 cc', 'd db 5h7c2c', 'p1 cc', 'p2 cc', 'd db As', 'p1 cc', 'p2 cbr 600000', 'p1 cc', 'd db 3d', 'p1 cc', 'p2 cc', 'p1 sm Tc2h', 'p2 sm 8s5c']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 132
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [8950000, 35450000]
+_time = '4:59:24'
+
+[133]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [35450000, 8950000]
+actions = ['d dh p1 Jc6d', 'd dh p2 JhTd', 'p2 cc', 'p1 cc', 'd db 4sQd8s', 'p1 cc', 'p2 cbr 600000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 133
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [34250000, 10150000]
+_time = '5:00:54'
+
+[134]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [10150000, 34250000]
+actions = ['d dh p1 AdJd', 'd dh p2 As6h', 'p2 cc', 'p1 cbr 2100000', 'p2 cbr 9550000', 'p1 cc', 'p2 sm As6h', 'p1 sm AdJd', 'd db TdTc4c', 'd db Kh', 'd db 9h']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 134
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [19700000, 24700000]
+_time = '5:02:00'
+
+[135]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [24700000, 19700000]
+actions = ['d dh p1 KcJc', 'd dh p2 Ac9h', 'p2 cc', 'p1 cbr 2000000', 'p2 cc', 'd db JsAsQs', 'p1 cbr 1000000', 'p2 cc', 'd db Kd', 'p1 cc', 'p2 cc', 'd db 5h', 'p1 cbr 1100000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 135
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [27700000, 16700000]
+_time = '5:04:24'
+
+[136]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [16700000, 27700000]
+actions = ['d dh p1 4c3h', 'd dh p2 Tc6h', 'p2 cc', 'p1 cc', 'd db QcJh9h', 'p1 cc', 'p2 cbr 800000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 136
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [15100000, 29300000]
+_time = '5:10:42'
+
+[137]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [29300000, 15100000]
+actions = ['d dh p1 Jh6c', 'd dh p2 9s6d', 'p2 cc', 'p1 cc', 'd db Kh6h2c', 'p1 cc', 'p2 cbr 800000', 'p1 cc', 'd db 8c', 'p1 cc', 'p2 cc', 'd db 5h', 'p1 cbr 800000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 137
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [30900000, 13500000]
+_time = '5:12:00'
+
+[138]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [13500000, 30900000]
+actions = ['d dh p1 As7d', 'd dh p2 KdJc', 'p2 cbr 1600000', 'p1 cc', 'd db Tc6hTh', 'p1 cc', 'p2 cc', 'd db 2d', 'p1 cc', 'p2 cc', 'd db 6d', 'p1 cbr 2300000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 138
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [15100000, 29300000]
+_time = '5:14:30'
+
+[139]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [14700000, 29700000]
+actions = ['d dh p1 4s3s', 'd dh p2 8c6h', 'p2 cc', 'p1 cc', 'd db 5s6dQc', 'p1 cc', 'p2 cbr 800000', 'p1 cc', 'd db Ah', 'p1 cc', 'p2 cc', 'd db Th', 'p1 cc', 'p2 cc', 'p1 sm 4s3s', 'p2 sm 8c6h']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 139
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [12300000, 32100000]
+_time = '5:18:18'
+
+[140]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [32100000, 12300000]
+actions = ['d dh p1 8d5d', 'd dh p2 Kc8h', 'p2 cc', 'p1 cc', 'd db 4s9c9s', 'p1 cc', 'p2 cc', 'd db Ad', 'p1 cc', 'p2 cc', 'd db 7d', 'p1 cbr 2500000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 140
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [32900000, 11500000]
+_time = '5:20:06'
+
+[141]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [11500000, 32900000]
+actions = ['d dh p1 QhJc', 'd dh p2 Qc7h', 'p2 cc', 'p1 cc', 'd db 7dTcKh', 'p1 cc', 'p2 cc', 'd db Ad', 'p1 cc', 'p2 cc', 'd db 9h', 'p1 cbr 1200000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 141
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [12300000, 32100000]
+_time = '5:21:36'
+
+[142]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [32100000, 12300000]
+actions = ['d dh p1 Ac6d', 'd dh p2 8s7c', 'p2 cc', 'p1 cbr 12300000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 142
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [32900000, 11500000]
+_time = '5:24:12'
+
+[143]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [11500000, 32900000]
+actions = ['d dh p1 As9c', 'd dh p2 5d2c', 'p2 cbr 2000000', 'p1 cbr 10700000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 143
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [13500000, 30900000]
+_time = '5:25:24'
+
+[144]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [30900000, 13500000]
+actions = ['d dh p1 7d6s', 'd dh p2 As5s', 'p2 cc', 'p1 cc', 'd db Ad9dKh', 'p1 cc', 'p2 cbr 2000000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 144
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [29300000, 15100000]
+_time = '5:25:54'
+
+[145]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [15100000, 29300000]
+actions = ['d dh p1 9s9c', 'd dh p2 Qd9h', 'p2 cc', 'p1 cbr 2800000', 'p2 cc', 'd db 5hJh2c', 'p1 cc', 'p2 cc', 'd db 6d', 'p1 cc', 'p2 cc', 'd db Ah', 'p1 cbr 1700000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 145
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [17900000, 26500000]
+_time = '5:27:30'
+
+[146]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [26500000, 17900000]
+actions = ['d dh p1 Qs7d', 'd dh p2 Jd4c', 'p2 cbr 1800000', 'p1 cc', 'd db Qd2c3d', 'p1 cc', 'p2 cbr 3200000', 'p1 cc', 'd db 2s', 'p1 cc', 'p2 cc', 'd db Ts', 'p1 cbr 5500000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 146
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [31500000, 12900000]
+_time = '5:30:42'
+
+[147]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [12900000, 31500000]
+actions = ['d dh p1 Qd6c', 'd dh p2 9h6d', 'p2 cc', 'p1 cc', 'd db 4sAcTc', 'p1 cc', 'p2 cbr 800000', 'p1 cc', 'd db Qs', 'p1 cc', 'p2 cbr 2600000', 'p1 cc', 'd db 3h', 'p1 cc', 'p2 cbr 1400000', 'p1 cc', 'p2 sm 9h6d', 'p1 sm Qd6c']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 147
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [18500000, 25900000]
+_time = '5:34:16'
+
+[148]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [25900000, 18500000]
+actions = ['d dh p1 Ts2c', 'd dh p2 9d3s', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 148
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [26300000, 18100000]
+_time = '5:37:18'
+
+[149]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [18100000, 26300000]
+actions = ['d dh p1 Td3c', 'd dh p2 KsKc', 'p2 cbr 2200000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 149
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [16500000, 27900000]
+_time = '5:38:06'
+
+[150]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [27900000, 16500000]
+actions = ['d dh p1 6h6c', 'd dh p2 Qs9s', 'p2 cc', 'p1 cbr 16500000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 150
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [28700000, 15700000]
+_time = '5:39:00'
+
+[151]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [15700000, 28700000]
+actions = ['d dh p1 AcJd', 'd dh p2 9h4c', 'p2 cc', 'p1 cbr 2800000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 151
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [16500000, 27900000]
+_time = '5:39:54'
+
+[152]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [27900000, 16500000]
+actions = ['d dh p1 9h4d', 'd dh p2 8c4s', 'p2 cc', 'p1 cc', 'd db JhTc3s', 'p1 cc', 'p2 cc', 'd db 6s', 'p1 cc', 'p2 cc', 'd db 2s', 'p1 cc', 'p2 cbr 800000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 152
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [26300000, 18100000]
+_time = '5:40:48'
+
+[153]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [18100000, 26300000]
+actions = ['d dh p1 Td6s', 'd dh p2 Jd8h', 'p2 cc', 'p1 cc', 'd db 3cQdQh', 'p1 cc', 'p2 cbr 800000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 153
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [16500000, 27900000]
+_time = '5:42:00'
+
+[154]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [27900000, 16500000]
+actions = ['d dh p1 9s7h', 'd dh p2 6h5d', 'p2 cc', 'p1 cc', 'd db Qd6d6c', 'p1 cc', 'p2 cbr 800000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 154
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [26300000, 18100000]
+_time = '5:43:18'
+
+[155]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [18100000, 26300000]
+actions = ['d dh p1 Ts5h', 'd dh p2 6c5d', 'p2 cc', 'p1 cc', 'd db Kd4s7c', 'p1 cc', 'p2 cbr 800000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 155
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [16500000, 27900000]
+_time = '5:44:18'
+
+[156]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [27900000, 16500000]
+actions = ['d dh p1 8s3h', 'd dh p2 KcQs', 'p2 cc', 'p1 cc', 'd db 3d3sTh', 'p1 cc', 'p2 cc', 'd db 9s', 'p1 cbr 1200000', 'p2 cc', 'd db 4s', 'p1 cbr 2100000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 156
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [29900000, 14500000]
+_time = '5:45:24'
+
+[157]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [14500000, 29900000]
+actions = ['d dh p1 Kd5h', 'd dh p2 Js7s', 'p2 cc', 'p1 cc', 'd db Jd9d9c', 'p1 cc', 'p2 cc', 'd db Tc', 'p1 cc', 'p2 cbr 1000000', 'p1 cc', 'd db 7h', 'p1 cc', 'p2 cc', 'p1 sm Kd5h', 'p2 sm Js7s']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 157
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [11900000, 32500000]
+_time = '5:51:00'
+
+[158]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [32500000, 11900000]
+actions = ['d dh p1 Qc8c', 'd dh p2 Kc9s', 'p2 cc', 'p1 cc', 'd db 4s2h2d', 'p1 cc', 'p2 cc', 'd db 8h', 'p1 cbr 1000000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 158
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [33300000, 11100000]
+_time = '5:52:54'
+
+[159]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [11100000, 33300000]
+actions = ['d dh p1 Ts4h', 'd dh p2 Jd8c', 'p2 cc', 'p1 cc', 'd db 2c8dAd', 'p1 cc', 'p2 cbr 800000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 159
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [9500000, 34900000]
+_time = '5:54:06'
+
+[160]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [34900000, 9500000]
+actions = ['d dh p1 Jh3c', 'd dh p2 Jd7h', 'p2 cc', 'p1 cc', 'd db Qh6d7s', 'p1 cc', 'p2 cc', 'd db 9s', 'p1 cc', 'p2 cc', 'd db As', 'p1 cc', 'p2 cbr 1200000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 160
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [33300000, 11100000]
+_time = '5:55:06'
+
+[161]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [11100000, 33300000]
+actions = ['d dh p1 Ah5d', 'd dh p2 Qs9s', 'p2 cc', 'p1 cbr 10300000', 'p2 cc', 'p1 sm Ah5d', 'p2 sm Qs9s', 'd db JdQcTh', 'd db 4h', 'd db 6s']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 161
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [0, 44400000]
+_time = '5:56:18'

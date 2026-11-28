@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [21575000, 3600000, 12025000]
+actions = ['d dh p1 Js9d', 'd dh p2 Ad8d', 'd dh p3 QhJh', 'p3 cc', 'p1 cc', 'p2 cbr 3300000', 'p3 cc', 'p1 f', 'p2 sm Ad8d', 'p3 sm QhJh', 'd db 3h6s5s', 'd db Qd', 'd db 9h']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #42 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['PONAKOVS', 'HEATH', 'IVEY']
+finishing_stacks = [21275000, 0, 15925000]
+_time = '0:17:12'
+_note = '''Added the missing river 9h, shown only on the board graphic at 0:19:34 (3h 6s 5s Qd 9h, Heath 0%, Ivey 100%), followed by Heath's 3rd-place elimination graphic at 0:19:38. The rest was checked against the frames (Heath RAISE ALL-IN 3.3M 0:17:54, Ivey CALL 3M 0:18:30, Ponakovs gone 0:18:32); finishing stacks match the next TABLE at 0:22:12 (Ponakovs 21,275,000, Ivey 15,925,000).'''

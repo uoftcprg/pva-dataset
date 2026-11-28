@@ -1,0 +1,435 @@
+[
+ {
+  "time": "0:05:16",
+  "variant": "PO",
+  "players": [
+   "BECKER",
+   "KIHARA",
+   "GLASER",
+   "DZIVIELEVSKI",
+   "CATES"
+  ],
+  "starting_stacks": [
+   5470000,
+   3265000,
+   8260000,
+   7535000,
+   9075000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 JsJh6s6h",
+   "d dh p2 As9c5h4h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 160000",
+   "p2 cc",
+   "d db 3h8c2s",
+   "p1 cc",
+   "p2 cc",
+   "d db Jc",
+   "p1 cbr 240000",
+   "p2 cc",
+   "d db 5c",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 880000,
+  "error": null
+ },
+ {
+  "time": "0:08:14",
+  "variant": "PO",
+  "players": [
+   "BECKER",
+   "DZIVIELEVSKI",
+   "CATES",
+   "KIHARA",
+   "GLASER"
+  ],
+  "starting_stacks": [
+   4750000,
+   7535000,
+   9275000,
+   3625000,
+   8420000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 KhQh5h3h",
+   "d dh p2 As9s5c2s",
+   "d dh p3 AdTh4h2d",
+   "d dh p4 Ks7s6s6c",
+   "d dh p5 KcJcTd6d",
+   "p3 cbr 240000",
+   "p4 f",
+   "p5 cc",
+   "p1 f",
+   "p2 f",
+   "d db 3c5dTc",
+   "p3 cbr 400000",
+   "p5 cc",
+   "d db 5s",
+   "p3 cc",
+   "p5 cc",
+   "d db 8c",
+   "p3 cc",
+   "p5 cbr 925000",
+   "p3 f"
+  ],
+  "pot": 2405000,
+  "error": null
+ },
+ {
+  "time": "0:13:46",
+  "variant": "PO",
+  "players": [
+   "DZIVIELEVSKI",
+   "CATES",
+   "KIHARA",
+   "GLASER",
+   "BECKER"
+  ],
+  "starting_stacks": [
+   7375000,
+   8635000,
+   3625000,
+   9260000,
+   4710000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 Td8h8d7c",
+   "d dh p2 JcTh6h3h",
+   "d dh p3 KcQd8s3c",
+   "d dh p4 Ks5d4c2s",
+   "d dh p5 KhQcJh3d",
+   "p3 f",
+   "p4 f",
+   "p5 cc",
+   "p1 cc",
+   "p2 cc",
+   "d db Ad8cAh",
+   "p1 cc",
+   "p2 cc",
+   "p5 cbr 100000",
+   "p1 cc",
+   "p2 f",
+   "d db 7s",
+   "p1 cc",
+   "p5 cc",
+   "d db 2d",
+   "p1 cbr 260000",
+   "p5 f"
+  ],
+  "pot": 780000,
+  "error": null
+ },
+ {
+  "time": "0:17:48",
+  "variant": "F2L3D",
+  "players": [
+   "GLASER",
+   "BECKER",
+   "DZIVIELEVSKI",
+   "CATES",
+   "KIHARA"
+  ],
+  "starting_stacks": [
+   8375000,
+   875000,
+   7600000,
+   12850000,
+   3900000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 200000,
+  "big_bet": 400000,
+  "actions": [
+   "d dh p1 AsQcJh4s2c",
+   "d dh p2 Tc9s9d9c3c",
+   "d dh p3 KdJs7h6c4h",
+   "d dh p4 JdJc5c4d3s",
+   "d dh p5 Qs9h8s5d3d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "p1 sd AsQcJh",
+   "p2 sd 9d9c",
+   "d dh p1 Th7d6s",
+   "d dh p2 Ah2s",
+   "p1 cbr 200000",
+   "p2 cc",
+   "p1 sd Th",
+   "p2 sd AhTc",
+   "d dh p1 5s",
+   "d dh p2 Qh2d",
+   "p1 cbr 400000",
+   "p2 cc",
+   "p1 sd",
+   "p2 sd Qh2d",
+   "d dh p2 Qd2h",
+   "p1 cbr 75000",
+   "p2 f"
+  ],
+  "pot": 1675000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:22:42",
+  "variant": "F7S",
+  "players": [
+   "KIHARA",
+   "GLASER",
+   "DZIVIELEVSKI",
+   "CATES"
+  ],
+  "starting_stacks": [
+   3875000,
+   11175000,
+   7575000,
+   10975000
+  ],
+  "antes": [
+   50000,
+   50000,
+   50000,
+   50000
+  ],
+  "small_bet": 200000,
+  "big_bet": 400000,
+  "bring_in": 50000,
+  "actions": [
+   "d dh p1 AsQhTd",
+   "d dh p2 5d4d3s",
+   "p4 pb",
+   "p1 cbr 200000",
+   "p2 cbr 400000",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "d dh p1 9d",
+   "d dh p2 2h",
+   "p1 cbr 200000",
+   "p2 cc",
+   "d dh p1 Jh",
+   "d dh p2 Ah",
+   "p2 cc",
+   "p1 cbr 400000",
+   "p2 cbr 800000",
+   "p1 cc",
+   "d dh p1 7c",
+   "d dh p2 Kc",
+   "p2 cbr 400000",
+   "p1 cc",
+   "d dh p1 3h",
+   "d dh p2 8c",
+   "p2 cbr 400000",
+   "p1 f"
+  ],
+  "pot": 4250000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:27:26",
+  "variant": "PO",
+  "players": [
+   "DZIVIELEVSKI",
+   "CATES",
+   "KIHARA",
+   "GLASER"
+  ],
+  "starting_stacks": [
+   5275000,
+   12475000,
+   3725000,
+   12125000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 QsJsTs4s",
+   "d dh p2 QhJh8h6c",
+   "d dh p3 Kh7d7c4h",
+   "d dh p4 AhJc6s6h",
+   "p3 f",
+   "p4 cc",
+   "p1 cc",
+   "p2 cc",
+   "d db 3c6d8d",
+   "p1 cc",
+   "p2 cbr 250000",
+   "p4 cbr 1000000",
+   "p1 f",
+   "p2 cc",
+   "d db 7s",
+   "p2 cc",
+   "p4 cc",
+   "d db 9d",
+   "p2 cbr 1800000",
+   "p4 f"
+  ],
+  "pot": 4200000,
+  "error": null
+ },
+ {
+  "time": "0:33:08",
+  "variant": "N2L1D",
+  "players": [
+   "GLASER",
+   "DZIVIELEVSKI",
+   "CATES",
+   "KIHARA"
+  ],
+  "starting_stacks": [
+   8325000,
+   6175000,
+   14725000,
+   4375000
+  ],
+  "antes": [
+   0,
+   225000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   75000,
+   150000,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 Th9s7d3h2s",
+   "d dh p2 KsQhJd4s3d",
+   "d dh p3 8h6s6h4d2c",
+   "p3 cbr 400000",
+   "p4 f",
+   "p1 cbr 1675000",
+   "p2 f",
+   "p3 cc",
+   "p1 sd",
+   "p3 sd 6h",
+   "d dh p3 7h",
+   "p1 cc",
+   "p3 cbr 3125000",
+   "p1 cc"
+  ],
+  "pot": 9975000,
+  "error": null
+ },
+ {
+  "time": "0:38:12",
+  "variant": "N2L1D",
+  "players": [
+   "DZIVIELEVSKI",
+   "CATES",
+   "KIHARA",
+   "GLASER"
+  ],
+  "starting_stacks": [
+   5800000,
+   19900000,
+   4375000,
+   3525000
+  ],
+  "antes": [
+   0,
+   225000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   75000,
+   150000,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 Qh9c6d5s3h",
+   "d dh p2 AcKhKcQc9s",
+   "d dh p3 8s7c6c5h2s",
+   "d dh p4 9h8c7d6s4h",
+   "p3 cbr 450000",
+   "p4 cbr 3525000",
+   "p1 f",
+   "p2 f",
+   "p3 cc",
+   "p3 sd",
+   "p4 sd"
+  ],
+  "pot": 7500000,
+  "error": null
+ }
+]

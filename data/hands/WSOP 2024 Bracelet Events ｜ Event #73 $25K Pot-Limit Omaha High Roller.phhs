@@ -1,0 +1,2015 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [23400000, 8775000, 17550000, 12275000, 9450000]
+actions = ['d dh p1 ????????', 'd dh p2 KsQh9s5h', 'd dh p3 ????????', 'd dh p4 AhAcTh9d', 'd dh p5 Ts9h4d3c', 'p3 f', 'p4 cbr 875000', 'p5 f', 'p1 f', 'p2 cc', 'd db Kh4cJc', 'p2 cc', 'p4 cc', 'd db 5s', 'p2 cbr 1500000', 'p4 cc', 'd db 3h', 'p2 cc', 'p4 cc', 'p2 sm KsQh9s5h', 'p4 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 1
+players = ['ELDRIDGE', 'HELPPI', 'CAHN', 'WANG', 'RAST']
+finishing_stacks = [23275000, 11275000, 17550000, 9900000, 9450000]
+_time = '0:01:08'
+
+[2]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [11275000, 17550000, 9900000, 9450000, 23275000]
+actions = ['d dh p1 Kc9s9c3c', 'd dh p2 AsKd9d4h', 'd dh p3 AcQsJc6s', 'd dh p4 QdJd7h5h', 'd dh p5 Qh8d7d2c', 'p3 cbr 800000', 'p4 f', 'p5 f', 'p1 f', 'p2 cc', 'd db Ad3sJs', 'p2 cc', 'p3 cbr 1600000', 'p2 cc', 'd db 6h', 'p2 cc', 'p3 cbr 5175000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 2
+players = ['HELPPI', 'CAHN', 'WANG', 'RAST', 'ELDRIDGE']
+finishing_stacks = [11150000, 14900000, 12675000, 9450000, 23275000]
+_time = '0:03:48'
+
+[3]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [14900000, 12675000, 9450000, 23275000, 11150000]
+actions = ['d dh p1 Qh5s4d3h', 'd dh p2 Jd6c5h2h', 'd dh p3 ????????', 'd dh p4 AsAh7d4s', 'd dh p5 ????????', 'p3 f', 'p4 cbr 900000', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 3
+players = ['CAHN', 'WANG', 'RAST', 'ELDRIDGE', 'HELPPI']
+finishing_stacks = [14750000, 12075000, 9450000, 24025000, 11150000]
+_time = '0:09:00'
+
+[4]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [12075000, 9450000, 24025000, 11150000, 14750000]
+actions = ['d dh p1 QdTsTh8d', 'd dh p2 9c6s3s2c', 'd dh p3 9d8c6d2h', 'd dh p4 Qc9h7h7c', 'd dh p5 8s5s5c2d', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db JsKs8h', 'p1 cc', 'p2 cc', 'd db 7s', 'p1 cc', 'p2 cc', 'd db 6h', 'p1 cc', 'p2 cbr 500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 4
+players = ['WANG', 'RAST', 'ELDRIDGE', 'HELPPI', 'CAHN']
+finishing_stacks = [11775000, 9750000, 24025000, 11150000, 14750000]
+_time = '0:09:54'
+
+[5]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [9750000, 24025000, 11150000, 14750000, 11775000]
+actions = ['d dh p1 Ad9h7c5h', 'd dh p2 Qc8d6h4s', 'd dh p3 ????????', 'd dh p4 ????????', 'd dh p5 6c5d4h2d', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cbr 900000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 5
+players = ['RAST', 'ELDRIDGE', 'HELPPI', 'CAHN', 'WANG']
+finishing_stacks = [9450000, 24325000, 11150000, 14750000, 11775000]
+_time = '0:12:54'
+
+[6]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [24325000, 11150000, 14750000, 11775000, 9450000]
+actions = ['d dh p1 Td9s9h3h', 'd dh p2 Qs8d5c3d', 'd dh p3 Js8s8h5s', 'd dh p4 ????????', 'd dh p5 ????????', 'p3 f', 'p4 cbr 1000000', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 6
+players = ['ELDRIDGE', 'HELPPI', 'CAHN', 'WANG', 'RAST']
+finishing_stacks = [24175000, 10550000, 14750000, 12525000, 9450000]
+_time = '0:14:36'
+
+[7]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [15800000, 12525000, 9450000, 23275000, 10400000]
+actions = ['d dh p1 Tc6h5s5d', 'd dh p2 As9s6d2d', 'd dh p3 KcJh8c3h', 'd dh p4 Js9h9c7c', 'd dh p5 9d4h3c2s', 'p3 f', 'p4 cbr 900000', 'p5 f', 'p1 f', 'p2 cc', 'd db 4dAdKs', 'p2 cc', 'p4 cbr 1800000', 'p2 cc', 'd db Ts', 'p2 cc', 'p4 cc', 'd db 2h', 'p2 cc', 'p4 cbr 4500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 7
+players = ['CAHN', 'WANG', 'RAST', 'ELDRIDGE', 'HELPPI']
+finishing_stacks = [15650000, 9525000, 9450000, 26425000, 10400000]
+_time = '0:18:42'
+
+[8]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [9525000, 9450000, 26425000, 10400000, 15650000]
+actions = ['d dh p1 QcThTc5s', 'd dh p2 AcKhJd3h', 'd dh p3 9d8h6h5h', 'd dh p4 Ks7h4c2c', 'd dh p5 ????????', 'p3 cbr 1000000', 'p4 f', 'p5 f', 'p1 f', 'p2 cc', 'd db 2s4s3d', 'p2 cc', 'p3 cbr 1100000', 'p2 cc', 'd db Qh', 'p2 cc', 'p3 cbr 4000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 8
+players = ['WANG', 'RAST', 'ELDRIDGE', 'HELPPI', 'CAHN']
+finishing_stacks = [9375000, 7050000, 28975000, 10400000, 15650000]
+_time = '0:22:48'
+
+[9]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [7050000, 28975000, 10400000, 15650000, 9375000]
+actions = ['d dh p1 KdQs6s2d', 'd dh p2 AhAd2s2h', 'd dh p3 ????????', 'd dh p4 ????????', 'd dh p5 ????????', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cbr 900000', 'p1 cc', 'd db 6hKs2c', 'p1 cc', 'p2 cbr 1000000', 'p1 cbr 2500000', 'p2 cbr 6150000', 'p1 cc', 'p2 sm AhAd2s2h', 'p1 sm KdQs6s2d', 'd db Js', 'd db 3s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 9
+players = ['RAST', 'ELDRIDGE', 'HELPPI', 'CAHN', 'WANG']
+finishing_stacks = [14400000, 21625000, 10400000, 15650000, 9375000]
+_time = '0:27:30'
+
+[10]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [21625000, 10400000, 15650000, 9375000, 14400000]
+actions = ['d dh p1 AcQc4c3d', 'd dh p2 8d5s3s3h', 'd dh p3 Ts9c4s2c', 'd dh p4 ????????', 'd dh p5 Jh8c6d5d', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 900000', 'p2 cc', 'd db Th9sJs', 'p1 cbr 1600000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 10
+players = ['ELDRIDGE', 'HELPPI', 'CAHN', 'WANG', 'RAST']
+finishing_stacks = [22825000, 9200000, 15650000, 9375000, 14400000]
+_time = '0:32:12'
+
+[11]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [9200000, 15650000, 9375000, 14400000, 22825000]
+actions = ['d dh p1 AhKc5h5d', 'd dh p2 AcKs7c6h', 'd dh p3 ????????', 'd dh p4 JcThTc4c', 'd dh p5 KdQh9c6s', 'p3 f', 'p4 f', 'p5 cc', 'p1 cc', 'p2 cc', 'd db 3s8s2c', 'p1 cc', 'p2 cc', 'p5 cc', 'd db 4d', 'p1 cc', 'p2 cbr 900000', 'p5 f', 'p1 cc', 'd db 7s', 'p1 cc', 'p2 cbr 2500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 11
+players = ['HELPPI', 'CAHN', 'WANG', 'RAST', 'ELDRIDGE']
+finishing_stacks = [8000000, 17150000, 9375000, 14400000, 22525000]
+_time = '0:35:42'
+
+[12]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [17150000, 9375000, 14400000, 22525000, 8000000]
+actions = ['d dh p1 AhAc6c4d', 'd dh p2 Th8c6d5c', 'd dh p3 Ad7h7d4s', 'd dh p4 ????????', 'd dh p5 Qh6h5s3d', 'p3 cc', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db QdJsKc', 'p1 cc', 'p2 cc', 'p3 cbr 400000', 'p1 cc', 'p2 f', 'd db Qs', 'p1 cc', 'p3 cc', 'd db 5d', 'p1 cc', 'p3 cc', 'p1 sm AhAc6c4d', 'p3 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 12
+players = ['CAHN', 'WANG', 'RAST', 'ELDRIDGE', 'HELPPI']
+finishing_stacks = [18450000, 8775000, 13700000, 22525000, 8000000]
+_time = '0:40:36'
+
+[13]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [8775000, 13700000, 22525000, 8000000, 18450000]
+actions = ['d dh p1 KsJd9h6h', 'd dh p2 Td8s5h4c', 'd dh p3 Ah9d6s4d', 'd dh p4 KhTs7d4s', 'd dh p5 ????????', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db As5c2h', 'p1 cbr 700000', 'p2 cc', 'd db 8d', 'p1 cc', 'p2 cc', 'd db Kc', 'p1 cc', 'p2 cbr 1250000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 13
+players = ['WANG', 'RAST', 'ELDRIDGE', 'HELPPI', 'CAHN']
+finishing_stacks = [7775000, 14700000, 22525000, 8000000, 18450000]
+_time = '0:44:36'
+
+[14]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [14700000, 22525000, 8000000, 18450000, 7775000]
+actions = ['d dh p1 AsKdTh8c', 'd dh p2 QhJd8h6h', 'd dh p3 7c4h4d2d', 'd dh p4 Js9d7h4s', 'd dh p5 Kc8s6c3s', 'p3 f', 'p4 f', 'p5 cbr 1000000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 14
+players = ['RAST', 'ELDRIDGE', 'HELPPI', 'CAHN', 'WANG']
+finishing_stacks = [14550000, 21925000, 8000000, 18450000, 8525000]
+_time = '0:48:18'
+
+[15]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [21925000, 8000000, 18450000, 8525000, 14550000]
+actions = ['d dh p1 KcJh8d2h', 'd dh p2 AdTs7d2c', 'd dh p3 ????????', 'd dh p4 ????????', 'd dh p5 9h6d4c3h', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db 9s4d7s', 'p1 cbr 500000', 'p2 cc', 'd db Qh', 'p1 cc', 'p2 cbr 1200000', 'p1 cc', 'd db 2s', 'p1 cbr 3500000', 'p2 cc', 'p1 sm KcJh8d2h', 'p2 sm AdTs7d2c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 15
+players = ['ELDRIDGE', 'HELPPI', 'CAHN', 'WANG', 'RAST']
+finishing_stacks = [16425000, 13500000, 18450000, 8525000, 14550000]
+_time = '0:49:54'
+
+[16]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [13500000, 18450000, 8525000, 14550000, 16425000]
+actions = ['d dh p1 KcTs5c2d', 'd dh p2 TdTc7d4d', 'd dh p3 As9d8c3h', 'd dh p4 8d6s5d2h', 'd dh p5 Ac6h6c3c', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db 9hKsQh', 'p1 cbr 400000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 16
+players = ['HELPPI', 'CAHN', 'WANG', 'RAST', 'ELDRIDGE']
+finishing_stacks = [14100000, 17850000, 8525000, 14550000, 16425000]
+_time = '0:55:54'
+
+[17]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [9425000, 14550000, 16425000, 14100000, 16950000]
+actions = ['d dh p1 Kc9c7s5d', 'd dh p2 KhJd3d2h', 'd dh p3 Qs8d4d2c', 'd dh p4 KdJsThTd', 'd dh p5 Qh7h6c4c', 'p3 f', 'p4 cbr 1000000', 'p5 f', 'p1 f', 'p2 cc', 'd db 4hAhTs', 'p2 cc', 'p4 cbr 1000000', 'p2 cbr 5450000', 'p4 cbr 13100000', 'p2 cc', 'p4 sm KdJsThTd', 'p2 sm KhJd3d2h', 'd db 9s', 'd db 5c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 17
+players = ['WANG', 'RAST', 'ELDRIDGE', 'HELPPI', 'CAHN']
+finishing_stacks = [9275000, 28800000, 16425000, 0, 16950000]
+_time = '1:00:42'
+
+[18]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0]
+min_bet = 300000
+starting_stacks = [28800000, 16425000, 16950000, 9275000]
+actions = ['d dh p1 QdJhJdTc', 'd dh p2 7s7h7c5s', 'd dh p3 Js9s9h4h', 'd dh p4 Ks9d8d5c', 'p3 f', 'p4 f', 'p1 cbr 900000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 18
+players = ['RAST', 'ELDRIDGE', 'CAHN', 'WANG']
+finishing_stacks = [29400000, 15825000, 16950000, 9275000]
+_time = '1:04:42'
+
+[19]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0]
+min_bet = 300000
+starting_stacks = [15825000, 16950000, 9275000, 29400000]
+actions = ['d dh p1 AdKhQc6h', 'd dh p2 QsTs3s2h', 'd dh p3 ????????', 'd dh p4 AcTd9h7d', 'p3 f', 'p4 cbr 1050000', 'p1 cc', 'p2 f', 'd db 9cJh3c', 'p1 cc', 'p4 cbr 1350000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 19
+players = ['ELDRIDGE', 'CAHN', 'WANG', 'RAST']
+finishing_stacks = [14775000, 16350000, 9275000, 31050000]
+_time = '1:08:12'
+
+[20]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [16350000, 9275000, 31050000, 14775000]
+actions = ['d dh p1 Qs7s7d3s', 'd dh p2 JsJh4h2c', 'd dh p3 KdTc9d8c', 'd dh p4 KcQhJd8h', 'p3 cbr 1400000', 'p4 cc', 'p1 f', 'p2 f', 'd db 2dKh5c', 'p3 cc', 'p4 cc', 'd db 7c', 'p3 cc', 'p4 cc', 'd db Ks', 'p3 cbr 2600000', 'p4 cc', 'p3 sm KdTc9d8c', 'p4 sm KcQhJd8h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 20
+players = ['CAHN', 'WANG', 'RAST', 'ELDRIDGE']
+finishing_stacks = [16150000, 8475000, 27050000, 19775000]
+_time = '1:11:18'
+
+[21]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [8475000, 27050000, 19775000, 16150000]
+actions = ['d dh p1 KdJc4h3d', 'd dh p2 AcKsKh7h', 'd dh p3 AdQdTsTc', 'd dh p4 Qh6d5d3h', 'p3 cbr 1200000', 'p4 f', 'p1 f', 'p2 cc', 'd db 8dJd7d', 'p2 cc', 'p3 cc', 'd db 8h', 'p2 cc', 'p3 cc', 'd db 9d', 'p2 cc', 'p3 cbr 1100000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 21
+players = ['WANG', 'RAST', 'ELDRIDGE', 'CAHN']
+finishing_stacks = [8275000, 25450000, 21575000, 16150000]
+_time = '1:15:14'
+
+[22]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [25450000, 21575000, 16150000, 8275000]
+actions = ['d dh p1 ????????', 'd dh p2 AsAh8h4s', 'd dh p3 ????????', 'd dh p4 Tc9c7h5h', 'p3 f', 'p4 cbr 1300000', 'p1 f', 'p2 cbr 4100000', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 22
+players = ['RAST', 'ELDRIDGE', 'CAHN', 'WANG']
+finishing_stacks = [25250000, 23075000, 16150000, 6975000]
+_time = '1:18:48'
+
+[23]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [23075000, 16150000, 6975000, 25250000]
+actions = ['d dh p1 AdJd6d4s', 'd dh p2 Tc9h5d3c', 'd dh p3 ????????', 'd dh p4 ????????', 'p3 f', 'p4 f', 'p1 cc', 'p2 cc', 'd db Qd3s7d', 'p1 cbr 1000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 23
+players = ['ELDRIDGE', 'CAHN', 'WANG', 'RAST']
+finishing_stacks = [23875000, 15350000, 6975000, 25250000]
+_time = '1:21:12'
+
+[24]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [15350000, 6975000, 25250000, 23875000]
+actions = ['d dh p1 AcKdJd8c', 'd dh p2 9d8d6c3c', 'd dh p3 KsKh9s7d', 'd dh p4 AdKc6d4s', 'p3 cbr 1000000', 'p4 cc', 'p1 cc', 'p2 cc', 'd db 2cTh7h', 'p1 cc', 'p2 cbr 4400000', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 24
+players = ['CAHN', 'WANG', 'RAST', 'ELDRIDGE']
+finishing_stacks = [14350000, 9975000, 24250000, 22875000]
+_time = '1:23:06'
+
+[25]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [9975000, 24250000, 22875000, 14350000]
+actions = ['d dh p1 AsKdJc7c', 'd dh p2 Td7s4s2s', 'd dh p3 AhQsJs6c', 'd dh p4 9h6h4h2d', 'p3 cbr 1200000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 25
+players = ['WANG', 'RAST', 'ELDRIDGE', 'CAHN']
+finishing_stacks = [9775000, 23450000, 23875000, 14350000]
+_time = '1:25:00'
+
+[26]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [23450000, 23875000, 14350000, 9775000]
+actions = ['d dh p1 AsAh8s3d', 'd dh p2 Qh8c7h5d', 'd dh p3 QdTdTc5c', 'd dh p4 AdKd8h3s', 'p3 cc', 'p4 cc', 'p1 cbr 2000000', 'p2 f', 'p3 f', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 26
+players = ['RAST', 'ELDRIDGE', 'CAHN', 'WANG']
+finishing_stacks = [25050000, 23075000, 13950000, 9375000]
+_time = '1:26:06'
+
+[27]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [23075000, 13950000, 9375000, 25050000]
+actions = ['d dh p1 Qc7d6d2s', 'd dh p2 AsTc5h5c', 'd dh p3 AdQh8d8c', 'd dh p4 KhQdJh3h', 'p3 cbr 1400000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 27
+players = ['ELDRIDGE', 'CAHN', 'WANG', 'RAST']
+finishing_stacks = [22875000, 13150000, 10375000, 25050000]
+_time = '1:28:24'
+
+[28]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [13150000, 10375000, 25050000, 22875000]
+actions = ['d dh p1 9s6s3s2d', 'd dh p2 Qs9h9c3d', 'd dh p3 ????????', 'd dh p4 ????????', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 28
+players = ['CAHN', 'WANG', 'RAST', 'ELDRIDGE']
+finishing_stacks = [12950000, 10575000, 25050000, 22875000]
+_time = '1:29:30'
+
+[29]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [10575000, 25050000, 22875000, 12950000]
+actions = ['d dh p1 ????????', 'd dh p2 AcKd9d6s', 'd dh p3 JsJc4h4d', 'd dh p4 Ad8d7h3h', 'p3 cbr 1200000', 'p4 cc', 'p1 f', 'p2 f', 'd db 2c8c4c', 'p3 cc', 'p4 cc', 'd db Th', 'p3 cbr 1500000', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 29
+players = ['WANG', 'RAST', 'ELDRIDGE', 'CAHN']
+finishing_stacks = [10375000, 24250000, 25075000, 11750000]
+_time = '1:30:48'
+
+[30]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [24250000, 25075000, 11750000, 10375000]
+actions = ['d dh p1 AsKdQd9h', 'd dh p2 8c7d5s3d', 'd dh p3 8h5d4h2d', 'd dh p4 JsTsTh3h', 'p3 f', 'p4 cbr 800000', 'p1 cbr 2800000', 'p2 f', 'p4 cc', 'd db 5h7cQh', 'p1 cbr 6200000', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 30
+players = ['RAST', 'ELDRIDGE', 'CAHN', 'WANG']
+finishing_stacks = [27850000, 24275000, 11750000, 7575000]
+_time = '1:33:06'
+
+[31]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [24275000, 11750000, 7575000, 27850000]
+actions = ['d dh p1 Qs9c7h6d', 'd dh p2 Ks8h4d4c', 'd dh p3 Js9s3s2s', 'd dh p4 9h7c5c4s', 'p3 f', 'p4 cbr 1000000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 31
+players = ['ELDRIDGE', 'CAHN', 'WANG', 'RAST']
+finishing_stacks = [24075000, 10950000, 7575000, 28850000]
+_time = '1:35:54'
+
+[32]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [10950000, 7575000, 28850000, 24075000]
+actions = ['d dh p1 ????????', 'd dh p2 QcJc7d2d', 'd dh p3 ????????', 'd dh p4 Ts7s3c2s', 'p3 f', 'p4 cbr 1200000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 32
+players = ['CAHN', 'WANG', 'RAST', 'ELDRIDGE']
+finishing_stacks = [10750000, 6775000, 28850000, 25075000]
+_time = '1:37:12'
+
+[33]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [6775000, 28850000, 25075000, 10750000]
+actions = ['d dh p1 Js9s9c8d', 'd dh p2 8h5c4c3c', 'd dh p3 7s4h3s2d', 'd dh p4 ????????', 'p3 f', 'p4 f', 'p1 cc', 'p2 cc', 'd db Qc4dAh', 'p1 cc', 'p2 cc', 'd db 2c', 'p1 cc', 'p2 cbr 600000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 33
+players = ['WANG', 'RAST', 'ELDRIDGE', 'CAHN']
+finishing_stacks = [6375000, 29250000, 25075000, 10750000]
+_time = '1:38:18'
+
+[34]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [29250000, 25075000, 10750000, 6375000]
+actions = ['d dh p1 Js4d3d2d', 'd dh p2 7s3s2s2c', 'd dh p3 ????????', 'd dh p4 ????????', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 34
+players = ['RAST', 'ELDRIDGE', 'CAHN', 'WANG']
+finishing_stacks = [29050000, 25275000, 10750000, 6375000]
+_time = '1:40:42'
+
+[35]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [25275000, 10750000, 6375000, 29050000]
+actions = ['d dh p1 9d4d3h2d', 'd dh p2 Kd9c8c7c', 'd dh p3 ????????', 'd dh p4 Td9h5s4h', 'p3 f', 'p4 f', 'p1 cc', 'p2 cc', 'd db Jd8dJs', 'p1 cc', 'p2 cbr 400000', 'p1 cc', 'd db Qc', 'p1 cc', 'p2 cbr 1250000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 35
+players = ['ELDRIDGE', 'CAHN', 'WANG', 'RAST']
+finishing_stacks = [24475000, 11550000, 6375000, 29050000]
+_time = '1:41:30'
+
+[36]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [11550000, 6375000, 29050000, 24475000]
+actions = ['d dh p1 ????????', 'd dh p2 AcKsQh5h', 'd dh p3 ????????', 'd dh p4 JsTd7s7d', 'p3 f', 'p4 cbr 1200000', 'p1 f', 'p2 cbr 3800000', 'p4 cc', 'd db 6sJdTh', 'p2 cbr 2175000', 'p4 cc', 'p2 sm AcKsQh5h', 'p4 sm JsTd7s7d', 'd db Jh', 'd db 6c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 36
+players = ['CAHN', 'WANG', 'RAST', 'ELDRIDGE']
+finishing_stacks = [11350000, 0, 29050000, 31050000]
+_time = '1:44:18'
+
+[37]
+variant = 'PO'
+ante_trimming_status = false
+antes = [400000, 0, 0]
+blinds_or_straddles = [400000, 0, 0]
+min_bet = 400000
+starting_stacks = [29050000, 31050000, 11350000]
+actions = ['d dh p1 AcKcJsJh', 'd dh p2 ????????', 'd dh p3 Th9d5c4s', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 37
+players = ['RAST', 'ELDRIDGE', 'CAHN']
+finishing_stacks = [29050000, 31050000, 11350000]
+_time = '1:47:48'
+
+[38]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [29050000, 31050000, 11350000]
+actions = ['d dh p1 Ac9s9c6c', 'd dh p2 QdJd8c4s', 'd dh p3 AsTs3c2c', 'p3 cc', 'p1 cc', 'p2 cc', 'd db 9h7d3h', 'p1 cbr 600000', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 38
+players = ['RAST', 'ELDRIDGE', 'CAHN']
+finishing_stacks = [30250000, 30250000, 10950000]
+_time = '1:49:18'
+
+[39]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [30250000, 10950000, 30250000]
+actions = ['d dh p1 AcJs5h3d', 'd dh p2 Kc9h8s2h', 'd dh p3 JhJc8d6d', 'p3 cbr 800000', 'p1 f', 'p2 cc', 'd db 3s7sAd', 'p2 cc', 'p3 cbr 850000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 39
+players = ['ELDRIDGE', 'CAHN', 'RAST']
+finishing_stacks = [30050000, 9750000, 31650000]
+_time = '1:51:06'
+
+[40]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [30850000, 20300000, 20300000]
+actions = ['d dh p1 QsJd7c4h', 'd dh p2 Jh9s5h4s', 'd dh p3 ????????', 'p3 f', 'p1 cc', 'p2 cc', 'd db 9dQd2h', 'p1 cbr 500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 40
+players = ['RAST', 'ELDRIDGE', 'CAHN']
+finishing_stacks = [31650000, 19500000, 20300000]
+_time = '1:56:18'
+
+[41]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [19500000, 20300000, 31650000]
+actions = ['d dh p1 QdTd6s4h', 'd dh p2 Kh6h5h2c', 'd dh p3 Tc9d8s7h', 'p3 cbr 1200000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 41
+players = ['ELDRIDGE', 'CAHN', 'RAST']
+finishing_stacks = [19300000, 19500000, 32650000]
+_time = '1:59:24'
+
+[42]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [19500000, 32650000, 19300000]
+actions = ['d dh p1 Kd6h6c5h', 'd dh p2 Kc7h3c2s', 'd dh p3 QdJc8s3h', 'p3 f', 'p1 cc', 'p2 cc', 'd db 6dJhTd', 'p1 cc', 'p2 cc', 'd db 2h', 'p1 cbr 1200000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 42
+players = ['CAHN', 'RAST', 'ELDRIDGE']
+finishing_stacks = [20300000, 31850000, 19300000]
+_time = '2:00:36'
+
+[43]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [31850000, 19300000, 20300000]
+actions = ['d dh p1 JsJh6s2h', 'd dh p2 As7s6d2d', 'd dh p3 ????????', 'p3 f', 'p1 cc', 'p2 cbr 1200000', 'p1 cc', 'd db AdKh3h', 'p1 cc', 'p2 cbr 1200000', 'p1 cc', 'd db Ah', 'p1 cc', 'p2 cc', 'd db 3c', 'p1 cbr 400000', 'p2 cc', 'p1 sm JsJh6s2h', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 43
+players = ['RAST', 'ELDRIDGE', 'CAHN']
+finishing_stacks = [35050000, 16100000, 20300000]
+_time = '2:02:54'
+
+[44]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [16100000, 20300000, 35050000]
+actions = ['d dh p1 Kh7h4c2h', 'd dh p2 8s6s2d2c', 'd dh p3 ????????', 'p3 f', 'p1 cc', 'p2 cc', 'd db Qc3hJs', 'p1 cbr 700000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 44
+players = ['ELDRIDGE', 'CAHN', 'RAST']
+finishing_stacks = [16900000, 19500000, 35050000]
+_time = '2:07:06'
+
+[45]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [19500000, 35050000, 16875000]
+actions = ['d dh p1 AcKh4d2d', 'd dh p2 Jd8s5s4h', 'd dh p3 JhTh6s2s', 'p3 f', 'p1 cc', 'p2 cbr 1500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 45
+players = ['CAHN', 'RAST', 'ELDRIDGE']
+finishing_stacks = [19000000, 35550000, 16875000]
+_time = '2:09:42'
+
+[46]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [35550000, 16875000, 19000000]
+actions = ['d dh p1 AsQs6s3s', 'd dh p2 ????????', 'd dh p3 Ks4s3d2h', 'p3 f', 'p1 cbr 1500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 46
+players = ['RAST', 'ELDRIDGE', 'CAHN']
+finishing_stacks = [36550000, 15875000, 19000000]
+_time = '2:11:24'
+
+[47]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [15875000, 19000000, 36550000]
+actions = ['d dh p1 KhTs8s4s', 'd dh p2 9c8c7h6c', 'd dh p3 QhJcTc7c', 'p3 cbr 1400000', 'p1 f', 'p2 cc', 'd db Ah3dTh', 'p2 cc', 'p3 cbr 1250000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 47
+players = ['ELDRIDGE', 'CAHN', 'RAST']
+finishing_stacks = [15625000, 17100000, 38700000]
+_time = '2:12:42'
+
+[48]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [17100000, 38700000, 15625000]
+actions = ['d dh p1 As8d3s3h', 'd dh p2 KsJh5h4c', 'd dh p3 ????????', 'p3 cbr 1300000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 48
+players = ['CAHN', 'RAST', 'ELDRIDGE']
+finishing_stacks = [16850000, 37700000, 16875000]
+_time = '2:14:54'
+
+[49]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [37700000, 16875000, 16850000]
+actions = ['d dh p1 AcKhJcTh', 'd dh p2 Qh9s7s4s', 'd dh p3 Kd4h3s3c', 'p3 f', 'p1 cbr 1500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 49
+players = ['RAST', 'ELDRIDGE', 'CAHN']
+finishing_stacks = [38700000, 15875000, 16850000]
+_time = '2:16:12'
+
+[50]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [15875000, 16850000, 38700000]
+actions = ['d dh p1 ????????', 'd dh p2 AcKhJc2d', 'd dh p3 AhTc5s3c', 'p3 cbr 1750000', 'p1 f', 'p2 cc', 'd db Qs7sAs', 'p2 cc', 'p3 cc', 'd db 7c', 'p2 cc', 'p3 cbr 800000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 50
+players = ['ELDRIDGE', 'CAHN', 'RAST']
+finishing_stacks = [15625000, 14600000, 41200000]
+_time = '2:17:36'
+
+[51]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [14600000, 41200000, 15625000]
+actions = ['d dh p1 ????????', 'd dh p2 KhKdTd2s', 'd dh p3 AsTs9c3c', 'p3 cc', 'p1 f', 'p2 cc', 'd db 4c5d6c', 'p2 cc', 'p3 cc', 'd db 8c', 'p2 cc', 'p3 cbr 1000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 51
+players = ['CAHN', 'RAST', 'ELDRIDGE']
+finishing_stacks = [14350000, 40200000, 16875000]
+_time = '2:20:48'
+
+[52]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [40200000, 16875000, 14350000]
+actions = ['d dh p1 KhTc5c3s', 'd dh p2 AsAcTd8c', 'd dh p3 ????????', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 52
+players = ['RAST', 'ELDRIDGE', 'CAHN']
+finishing_stacks = [39950000, 17125000, 14350000]
+_time = '2:23:42'
+
+[53]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [17125000, 14350000, 39950000]
+actions = ['d dh p1 ????????', 'd dh p2 AhKs7d4s', 'd dh p3 QdTd5h3h', 'p3 cbr 1250000', 'p1 f', 'p2 cc', 'd db KhJh6d', 'p2 cc', 'p3 cc', 'd db Ad', 'p2 cc', 'p3 cbr 2000000', 'p2 cc', 'd db 8c', 'p2 cc', 'p3 cbr 5400000', 'p2 cc', 'p3 sm QdTd5h3h', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 53
+players = ['ELDRIDGE', 'CAHN', 'RAST']
+finishing_stacks = [16875000, 5200000, 49350000]
+_time = '2:24:54'
+
+[54]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [43650000, 16875000, 10900000]
+actions = ['d dh p1 KsKdQd2h', 'd dh p2 QcTd5c4c', 'd dh p3 ????????', 'p3 f', 'p1 cbr 1500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 54
+players = ['RAST', 'ELDRIDGE', 'CAHN']
+finishing_stacks = [44650000, 15875000, 10900000]
+_time = '2:33:36'
+
+[55]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [15875000, 10900000, 44650000]
+actions = ['d dh p1 ????????', 'd dh p2 9d8s6d2s', 'd dh p3 Td9h8c7c', 'p3 cbr 1300000', 'p1 f', 'p2 cc', 'd db ThAsAd', 'p2 cc', 'p3 cbr 1100000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 55
+players = ['ELDRIDGE', 'CAHN', 'RAST']
+finishing_stacks = [15625000, 9100000, 46700000]
+_time = '2:35:42'
+
+[56]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [9100000, 46700000, 15625000]
+actions = ['d dh p1 ????????', 'd dh p2 AhJc8h6d', 'd dh p3 QsQh6c5d', 'p3 cc', 'p1 f', 'p2 cc', 'd db 5s6s8s', 'p2 cc', 'p3 cc', 'd db Qc', 'p2 cbr 875000', 'p3 cc', 'd db Ac', 'p2 cc', 'p3 cc', 'p2 sm AhJc8h6d', 'p3 sm QsQh6c5d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 56
+players = ['CAHN', 'RAST', 'ELDRIDGE']
+finishing_stacks = [8850000, 44825000, 17750000]
+_time = '2:37:18'
+
+[57]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [44825000, 17750000, 8850000]
+actions = ['d dh p1 Jh8h7c6s', 'd dh p2 Ac9c3h2c', 'd dh p3 Js5s2h2d', 'p3 f', 'p1 cbr 1500000', 'p2 cbr 4500000', 'p1 cc', 'd db 8d3dTc', 'p1 cbr 9500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 57
+players = ['RAST', 'ELDRIDGE', 'CAHN']
+finishing_stacks = [49825000, 12750000, 8850000]
+_time = '2:40:36'
+
+[58]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [12750000, 8850000, 49825000]
+actions = ['d dh p1 KhJs9d5d', 'd dh p2 Jc9c7h5s', 'd dh p3 QhTc4h2d', 'p3 cbr 1300000', 'p1 f', 'p2 cc', 'd db 8hKs4c', 'p2 cc', 'p3 cc', 'd db 6c', 'p2 cc', 'p3 cbr 2000000', 'p2 cbr 7050000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 58
+players = ['ELDRIDGE', 'CAHN', 'RAST']
+finishing_stacks = [12500000, 12400000, 46525000]
+_time = '2:43:12'
+
+[59]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [12400000, 46525000, 12500000]
+actions = ['d dh p1 9d7s6s5s', 'd dh p2 AcQcJs5d', 'd dh p3 ????????', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 59
+players = ['CAHN', 'RAST', 'ELDRIDGE']
+finishing_stacks = [12150000, 46775000, 12500000]
+_time = '2:46:06'
+
+[60]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [46775000, 12500000, 12150000]
+actions = ['d dh p1 9c7d5h2c', 'd dh p2 AsKcQs7c', 'd dh p3 KsQd9d7h', 'p3 cbr 1750000', 'p1 f', 'p2 cc', 'd db Jc8dQc', 'p2 cc', 'p3 cbr 2100000', 'p2 cbr 10000000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 60
+players = ['RAST', 'ELDRIDGE', 'CAHN']
+finishing_stacks = [46525000, 16600000, 8300000]
+_time = '2:47:18'
+
+[61]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [16600000, 8300000, 46525000]
+actions = ['d dh p1 AhQhQdJs', 'd dh p2 9c7s6s2d', 'd dh p3 AdAc9h7c', 'p3 cbr 1750000', 'p1 cc', 'p2 f', 'd db Kc2h8c', 'p1 cc', 'p3 cbr 2400000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 61
+players = ['ELDRIDGE', 'CAHN', 'RAST']
+finishing_stacks = [14850000, 7300000, 49275000]
+_time = '2:50:42'
+
+[62]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [7300000, 49275000, 14850000]
+actions = ['d dh p1 AdTs6s4d', 'd dh p2 Ks8c7d6h', 'd dh p3 ????????', 'p3 f', 'p1 cc', 'p2 cc', 'd db 8sKhKd', 'p1 cc', 'p2 cc', 'd db 8d', 'p1 cc', 'p2 cc', 'd db 2c', 'p1 cc', 'p2 cbr 1500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 62
+players = ['CAHN', 'RAST', 'ELDRIDGE']
+finishing_stacks = [6800000, 49775000, 14850000]
+_time = '2:53:12'
+
+[63]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [49775000, 14850000, 6800000]
+actions = ['d dh p1 Qd9c2d2c', 'd dh p2 AhAcTd5c', 'd dh p3 Js7c3s3c', 'p3 f', 'p1 cbr 1500000', 'p2 cc', 'd db 9s8h6s', 'p1 cc', 'p2 cbr 1500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 63
+players = ['RAST', 'ELDRIDGE', 'CAHN']
+finishing_stacks = [48275000, 16350000, 6800000]
+_time = '2:55:48'
+
+[64]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [16100000, 55325000]
+actions = ['d dh p1 QhTh9h2h', 'd dh p2 AsKhJsTd', 'p2 cbr 1500000', 'p1 cc', 'd db Qs7d4h', 'p1 cc', 'p2 cc', 'd db Jc', 'p1 cc', 'p2 cbr 2300000', 'p1 cc', 'd db 7s', 'p1 cc', 'p2 cc', 'p1 sm QhTh9h2h', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 64
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [19900000, 51525000]
+_time = '3:02:18'
+
+[65]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [51525000, 19900000]
+actions = ['d dh p1 Ad9d8h7s', 'd dh p2 9s8s6s4h', 'p2 cc', 'p1 cbr 1500000', 'p2 cc', 'd db Ts2sQh', 'p1 cbr 1800000', 'p2 cc', 'd db Ac', 'p1 cbr 3500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 65
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [54825000, 16600000]
+_time = '3:05:24'
+
+[66]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [16600000, 54825000]
+actions = ['d dh p1 AdTd9d7d', 'd dh p2 AsKhKd6c', 'p2 cbr 1500000', 'p1 cc', 'd db 5h9h5c', 'p1 cc', 'p2 cc', 'd db 7s', 'p1 cc', 'p2 cc', 'd db 3c', 'p1 cc', 'p2 cbr 2200000', 'p1 cc', 'p2 sm AsKhKd6c', 'p1 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 66
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [12400000, 59025000]
+_time = '3:08:54'
+
+[67]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [59025000, 12400000]
+actions = ['d dh p1 AsQd7c4d', 'd dh p2 Jh6c3s3c', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 67
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [59275000, 12150000]
+_time = '3:12:24'
+
+[68]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [12150000, 59275000]
+actions = ['d dh p1 JdJcTs3d', 'd dh p2 AdKc9h3h', 'p2 cbr 1800000', 'p1 cc', 'd db 4c5sJs', 'p1 cc', 'p2 cbr 1400000', 'p1 cbr 4000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 68
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [15350000, 56075000]
+_time = '3:13:18'
+
+[69]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [56075000, 15350000]
+actions = ['d dh p1 As6c4c2d', 'd dh p2 Qs8h8d7c', 'p2 cbr 1800000', 'p1 cc', 'd db QhJsQd', 'p1 cc', 'p2 cc', 'd db 6h', 'p1 cc', 'p2 cbr 1500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 69
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [53675000, 17750000]
+_time = '3:16:00'
+
+[70]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [17750000, 53675000]
+actions = ['d dh p1 Ks6c5s5h', 'd dh p2 Qc8s7d4h', 'p2 cc', 'p1 cc', 'd db 6dAd3s', 'p1 cc', 'p2 cbr 900000', 'p1 cbr 3000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 70
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [19250000, 52175000]
+_time = '3:18:54'
+
+[71]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [52175000, 19250000]
+actions = ['d dh p1 Ks6s6c2c', 'd dh p2 AdJh9c6h', 'p2 cc', 'p1 cc', 'd db Js4hQd', 'p1 cc', 'p2 cc', 'd db 7c', 'p1 cc', 'p2 cc', 'd db 5c', 'p1 cc', 'p2 cc', 'p1 sm Ks6s6c2c', 'p2 sm AdJh9c6h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 71
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [50975000, 20450000]
+_time = '3:21:36'
+
+[72]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [20450000, 50975000]
+actions = ['d dh p1 7d4s3c2d', 'd dh p2 AsKcQc6h', 'p2 cc', 'p1 cc', 'd db 5h4c9d', 'p1 cbr 1200000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 72
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [21050000, 50375000]
+_time = '3:24:24'
+
+[73]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [50375000, 21050000]
+actions = ['d dh p1 Qh7h7d6s', 'd dh p2 Js6h5c3h', 'p2 cc', 'p1 cc', 'd db 5dThTs', 'p1 cc', 'p2 cc', 'd db 3c', 'p1 cbr 750000', 'p2 cc', 'd db Td', 'p1 cbr 1600000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 73
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [51725000, 19700000]
+_time = '3:26:30'
+
+[74]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [19700000, 51725000]
+actions = ['d dh p1 AcKdJh8d', 'd dh p2 9c8c4h4c', 'p2 cc', 'p1 cbr 1800000', 'p2 cc', 'd db Jd9d2s', 'p1 cbr 2600000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 74
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [21500000, 49925000]
+_time = '3:29:48'
+
+[75]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [49925000, 21500000]
+actions = ['d dh p1 Ts4h3s3d', 'd dh p2 KsJsJh6s', 'p2 cbr 1800000', 'p1 cc', 'd db 3hThJc', 'p1 cc', 'p2 cbr 2200000', 'p1 cbr 10800000', 'p2 cbr 19700000', 'p1 cc', 'p2 sm KsJsJh6s', 'p1 sm Ts4h3s3d', 'd db 7h', 'd db 5s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 75
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [27825000, 43600000]
+_time = '3:32:40'
+
+[76]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [43600000, 27825000]
+actions = ['d dh p1 AsJd5c2s', 'd dh p2 Ac8d8c5h', 'p2 cbr 1800000', 'p1 cc', 'd db Ts5sTh', 'p1 cc', 'p2 cbr 1400000', 'p1 cc', 'd db 3s', 'p1 cc', 'p2 cc', 'd db 7d', 'p1 cbr 3500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 76
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [46800000, 24625000]
+_time = '3:36:06'
+
+[77]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [24625000, 46800000]
+actions = ['d dh p1 AdTh7d3d', 'd dh p2 AhAc9c5d', 'p2 cbr 1800000', 'p1 cc', 'd db 9h3sQc', 'p1 cc', 'p2 cbr 2500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 77
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [22225000, 49200000]
+_time = '3:41:54'
+
+[78]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [49200000, 22225000]
+actions = ['d dh p1 Td9h7s3c', 'd dh p2 JhJdTh4c', 'p2 cc', 'p1 cc', 'd db 5s3hKh', 'p1 cc', 'p2 cbr 750000', 'p1 cc', 'd db Qh', 'p1 cc', 'p2 cbr 2000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 78
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [47250000, 24175000]
+_time = '3:44:24'
+
+[79]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [24175000, 47250000]
+actions = ['d dh p1 Ks9h6h5s', 'd dh p2 KcJsJc6c', 'p2 cbr 1800000', 'p1 cbr 5400000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 79
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [25975000, 45450000]
+_time = '3:47:42'
+
+[80]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [45450000, 25975000]
+actions = ['d dh p1 Jd6s6h4s', 'd dh p2 AsJcTd5c', 'p2 cc', 'p1 cc', 'd db 3c4c9c', 'p1 cc', 'p2 cbr 750000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 80
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [44250000, 27175000]
+_time = '3:49:48'
+
+[81]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [27175000, 44250000]
+actions = ['d dh p1 Jd9c4h2d', 'd dh p2 AsKcQh2s', 'p2 cbr 1800000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 81
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [25975000, 45450000]
+_time = '3:51:24'
+
+[82]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [45450000, 25975000]
+actions = ['d dh p1 AhJhJd3c', 'd dh p2 Qd9d8d3h', 'p2 cbr 1800000', 'p1 cc', 'd db 4s8s8h', 'p1 cc', 'p2 cbr 1300000', 'p1 cc', 'd db 9h', 'p1 cc', 'p2 cbr 3400000', 'p1 cc', 'd db Td', 'p1 cc', 'p2 cbr 10800000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 82
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [38350000, 33075000]
+_time = '3:52:36'
+
+[83]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [33075000, 38350000]
+actions = ['d dh p1 KhTd8h4d', 'd dh p2 AdJc9s7c', 'p2 cbr 1800000', 'p1 cc', 'd db 6c3cTh', 'p1 cc', 'p2 cbr 1500000', 'p1 cbr 6000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 83
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [36375000, 35050000]
+_time = '3:56:54'
+
+[84]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [35050000, 36375000]
+actions = ['d dh p1 Ks6c4h2d', 'd dh p2 AdQs8h8d', 'p2 cbr 1800000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 84
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [33850000, 37575000]
+_time = '3:59:48'
+
+[85]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [37575000, 33850000]
+actions = ['d dh p1 ????????', 'd dh p2 Qh4d3c2d', 'p2 cc', 'p1 cc', 'd db 9cKs7h', 'p1 cc', 'p2 cbr 1000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 85
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [36375000, 35050000]
+_time = '4:01:02'
+
+[86]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [35050000, 36375000]
+actions = ['d dh p1 JsTh8c3h', 'd dh p2 Td6s3d2c', 'p2 cc', 'p1 cc', 'd db 3sAh8s', 'p1 cc', 'p2 cbr 750000', 'p1 cc', 'd db 2d', 'p1 cc', 'p2 cbr 2200000', 'p1 cc', 'd db 5s', 'p1 cc', 'p2 cc', 'p1 sm JsTh8c3h', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 86
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [38600000, 32825000]
+_time = '4:02:24'
+
+[87]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [32825000, 38600000]
+actions = ['d dh p1 QdJd9d8c', 'd dh p2 KhTd7h5h', 'p2 cbr 1600000', 'p1 cc', 'd db 5dJc6d', 'p1 cbr 2100000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 87
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [34425000, 37000000]
+_time = '4:05:48'
+
+[88]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [37000000, 34425000]
+actions = ['d dh p1 KsJh8s4h', 'd dh p2 8d6c5s2h', 'p2 cc', 'p1 cbr 1800000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 88
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [37600000, 33825000]
+_time = '4:07:54'
+
+[89]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [33825000, 37600000]
+actions = ['d dh p1 Kh9h7s4h', 'd dh p2 ThTd3h2h', 'p2 cc', 'p1 cc', 'd db 6cJs4s', 'p1 cbr 1000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 89
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [34425000, 37000000]
+_time = '4:09:00'
+
+[90]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [37000000, 34425000]
+actions = ['d dh p1 Qh7s5h4s', 'd dh p2 8d7h6s3c', 'p2 cc', 'p1 cc', 'd db 3hTd3d', 'p1 cbr 1000000', 'p2 cc', 'd db Js', 'p1 cc', 'p2 cc', 'd db Kc', 'p1 cc', 'p2 cbr 2100000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 90
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [34400000, 37025000]
+_time = '4:10:36'
+
+[91]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [37025000, 34400000]
+actions = ['d dh p1 Kh9h8c7c', 'd dh p2 Jd9d7h5d', 'p2 cbr 2000000', 'p1 cc', 'd db 8s6sAc', 'p1 cc', 'p2 cbr 1800000', 'p1 cc', 'd db Td', 'p1 cc', 'p2 cbr 4300000', 'p1 cbr 21300000', 'p2 cbr 30600000', 'p1 cc', 'p2 sm Jd9d7h5d', 'p1 sm Kh9h8c7c', 'd db 5s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 91
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [36625000, 34800000]
+_time = '4:14:24'
+
+[92]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [34800000, 36625000]
+actions = ['d dh p1 9h4s3h2h', 'd dh p2 QdJc5d2c', 'p2 cc', 'p1 cc', 'd db 4d3s9s', 'p1 cbr 1000000', 'p2 cc', 'd db 6d', 'p1 cc', 'p2 cbr 3300000', 'p1 cc', 'd db Ks', 'p1 cbr 6300000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 92
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [39900000, 31525000]
+_time = '4:20:18'
+
+[93]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [31525000, 39900000]
+actions = ['d dh p1 Jd8d7d7c', 'd dh p2 Ac8c4d3s', 'p2 cbr 1800000', 'p1 cc', 'd db 3h9cJs', 'p1 cc', 'p2 cc', 'd db 3d', 'p1 cbr 1400000', 'p2 cc', 'd db 2s', 'p1 cc', 'p2 cbr 5500000', 'p1 cc', 'p2 sm Ac8c4d3s', 'p1 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 93
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [22025000, 49400000]
+_time = '4:25:00'
+
+[94]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [49400000, 22025000]
+actions = ['d dh p1 AdKd8d3c', 'd dh p2 7s5d4c2s', 'p2 cc', 'p1 cbr 2400000', 'p2 cc', 'd db QsAc4s', 'p1 cbr 3500000', 'p2 cc', 'd db 7h', 'p1 cc', 'p2 cbr 11500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 94
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [42700000, 28725000]
+_time = '4:30:42'
+
+[95]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [28725000, 42700000]
+actions = ['d dh p1 KsQd8s6s', 'd dh p2 Jh4c3c2d', 'p2 cc', 'p1 cc', 'd db 3sQc8d', 'p1 cc', 'p2 cc', 'd db Ac', 'p1 cc', 'p2 cbr 1500000', 'p1 cc', 'd db As', 'p1 cc', 'p2 cbr 5400000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 95
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [25625000, 45800000]
+_time = '4:36:06'
+
+[96]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [45800000, 25625000]
+actions = ['d dh p1 5h5d4h3c', 'd dh p2 KdTsTd5s', 'p2 cbr 2400000', 'p1 cc', 'd db 3h3sJs', 'p1 cc', 'p2 cc', 'd db 9s', 'p1 cc', 'p2 cc', 'd db 7d', 'p1 cbr 2000000', 'p2 cc', 'p1 sm 5h5d4h3c', 'p2 sm KdTsTd5s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 96
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [40600000, 30825000]
+_time = '4:41:42'
+
+[97]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [30825000, 40600000]
+actions = ['d dh p1 AhKh6d4d', 'd dh p2 Td6s5d2h', 'p2 cbr 2400000', 'p1 cc', 'd db Qh5cKc', 'p1 cc', 'p2 cbr 3500000', 'p1 cc', 'd db 4s', 'p1 cc', 'p2 cbr 12600000', 'p1 cbr 24125000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 97
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [49325000, 22100000]
+_time = '4:44:42'
+
+[98]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [22100000, 49325000]
+actions = ['d dh p1 AdQdTs5s', 'd dh p2 KcJsTc2c', 'p2 cc', 'p1 cbr 2400000', 'p2 cc', 'd db 6c2d4h', 'p1 cc', 'p2 cbr 2200000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 98
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [18900000, 52525000]
+_time = '4:49:06'
+
+[99]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [52525000, 18900000]
+actions = ['d dh p1 KcJsTc5d', 'd dh p2 Ad3s3c2d', 'p2 cc', 'p1 cc', 'd db Ah4cJc', 'p1 cc', 'p2 cbr 1500000', 'p1 cc', 'd db 4s', 'p1 cc', 'p2 cc', 'd db Ts', 'p1 cc', 'p2 cc', 'p1 sm KcJsTc5d', 'p2 sm Ad3s3c2d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 99
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [49425000, 22000000]
+_time = '4:52:00'
+
+[100]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [22000000, 49425000]
+actions = ['d dh p1 Th8h8c3d', 'd dh p2 KsTd9d2h', 'p2 cc', 'p1 cc', 'd db Kc3s4s', 'p1 cc', 'p2 cbr 1000000', 'p1 cc', 'd db Qd', 'p1 cc', 'p2 cbr 2700000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 100
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [19400000, 52025000]
+_time = '4:55:12'
+
+[101]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [52025000, 19400000]
+actions = ['d dh p1 Ts9d9c4d', 'd dh p2 9s8c7c5d', 'p2 cbr 2400000', 'p1 cc', 'd db QhAdKc', 'p1 cc', 'p2 cbr 2500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 101
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [48825000, 22600000]
+_time = '4:57:48'
+
+[102]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [22600000, 48825000]
+actions = ['d dh p1 KcQsQh6h', 'd dh p2 Qd5h3s2s', 'p2 cc', 'p1 cbr 2400000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 102
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [23400000, 48025000]
+_time = '4:59:48'
+
+[103]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [48025000, 23400000]
+actions = ['d dh p1 ????????', 'd dh p2 Ah7d5c2h', 'p2 cbr 2400000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 103
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [46425000, 25000000]
+_time = '5:00:54'
+
+[104]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [22225000, 49200000]
+actions = ['d dh p1 Kd9c8s5d', 'd dh p2 AdJhJc6h', 'p2 cbr 2400000', 'p1 cc', 'd db As5h9d', 'p1 cc', 'p2 cc', 'd db 3c', 'p1 cbr 3800000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 104
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [24625000, 46800000]
+_time = '5:07:06'
+
+[105]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 800000]
+blinds_or_straddles = [400000, 800000]
+min_bet = 800000
+starting_stacks = [46800000, 24625000]
+actions = ['d dh p1 Jd6s3h2c', 'd dh p2 Kh7h5c4s', 'p2 cbr 2400000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 105
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [45200000, 26225000]
+_time = '5:10:48'
+
+[106]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 1000000]
+blinds_or_straddles = [500000, 1000000]
+min_bet = 1000000
+starting_stacks = [26225000, 45200000]
+actions = ['d dh p1 KcTc6s3s', 'd dh p2 AdTs7s7d', 'p2 cbr 3000000', 'p1 cc', 'd db 6h2c9d', 'p1 cc', 'p2 cc', 'd db 4s', 'p1 cbr 2500000', 'p2 cc', 'd db 5d', 'p1 cbr 7000000', 'p2 cbr 19725000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 106
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [12725000, 58700000]
+_time = '5:11:36'
+
+[107]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 1000000]
+blinds_or_straddles = [500000, 1000000]
+min_bet = 1000000
+starting_stacks = [58700000, 12725000]
+actions = ['d dh p1 ????????', 'd dh p2 KsQsQhJc', 'p2 cbr 3000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 107
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [56700000, 14725000]
+_time = '5:17:34'
+
+[108]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 1000000]
+blinds_or_straddles = [500000, 1000000]
+min_bet = 1000000
+starting_stacks = [14725000, 56700000]
+actions = ['d dh p1 9h8c7c4h', 'd dh p2 Qs7d5c3c', 'p2 cc', 'p1 cc', 'd db 8d4dJc', 'p1 cbr 3000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 108
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [15725000, 55700000]
+_time = '5:18:12'
+
+[109]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 1000000]
+blinds_or_straddles = [500000, 1000000]
+min_bet = 1000000
+starting_stacks = [55700000, 15725000]
+actions = ['d dh p1 KhJh8c5d', 'd dh p2 TsTh9h3s', 'p2 cc', 'p1 cc', 'd db 5sKcAc', 'p1 cc', 'p2 cc', 'd db 8d', 'p1 cbr 3000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 109
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [56700000, 14725000]
+_time = '5:19:36'
+
+[110]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 1000000]
+blinds_or_straddles = [500000, 1000000]
+min_bet = 1000000
+starting_stacks = [14725000, 56700000]
+actions = ['d dh p1 Tc8s5h5d', 'd dh p2 Jh5c4d2c', 'p2 cbr 3000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 110
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [12725000, 58700000]
+_time = '5:21:18'
+
+[111]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 1000000]
+blinds_or_straddles = [500000, 1000000]
+min_bet = 1000000
+starting_stacks = [58700000, 12725000]
+actions = ['d dh p1 Jh9s8d3c', 'd dh p2 AsQcTsTh', 'p2 cbr 3000000', 'p1 cc', 'd db 7h2sKh', 'p1 cc', 'p2 cbr 5000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 111
+players = ['ELDRIDGE', 'RAST']
+finishing_stacks = [54700000, 16725000]
+_time = '5:22:30'
+
+[112]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 1000000]
+blinds_or_straddles = [500000, 1000000]
+min_bet = 1000000
+starting_stacks = [16725000, 54700000]
+actions = ['d dh p1 QsJs4h3h', 'd dh p2 KdKc5c2d', 'p2 cbr 3000000', 'p1 cc', 'd db QcKs7c', 'p1 cc', 'p2 cbr 2000000', 'p1 cc', 'd db Kh', 'p1 cc', 'p2 cc', 'd db 7s', 'p1 cc', 'p2 cbr 6000000', 'p1 cc', 'p2 sm KdKc5c2d', 'p1 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 112
+players = ['RAST', 'ELDRIDGE']
+finishing_stacks = [4725000, 66700000]
+_time = '5:24:24'

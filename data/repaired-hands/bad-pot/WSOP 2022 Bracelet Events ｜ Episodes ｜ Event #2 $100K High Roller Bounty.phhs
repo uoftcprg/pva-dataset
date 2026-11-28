@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0]
+blinds_or_straddles = [50000, 100000, 0]
+min_bet = 100000
+starting_stacks = [10725000, 1690000, 15185000]
+actions = ['d dh p1 8s7d', 'd dh p2 KsTc', 'd dh p3 7c2s', 'p3 f', 'p1 cbr 1590000', 'p2 cc', 'p1 sm 8s7d', 'p2 sm KsTc', 'd db 4sJsAc', 'd db As', 'd db Td']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #2 $100K High Roller Bounty'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['PETERS', 'SAMMARTINO', 'KORNUTH']
+finishing_stacks = [9135000, 3280000, 15185000]
+_time = '0:12:24'
+_note = '''The positions were wrong: the TABLE graphic is corrected at 0:13:02 to Kornuth D, Peters SB, Sammartino BB, as the boxes' markers also show (0:13:12-0:13:42), so the players are reordered with Sammartino posting the big blind and the BB ante. Peters's RAISE TO 1.59M and Sammartino's CALL ALL-IN 1.49M then give the pots shown, 1,790,000 (0:13:40) and 3,280,000 (0:13:42), and the finishing stacks match the next TABLE (0:15:06: Sammartino 3,280,000, Kornuth 15,185,000, Peters 9,135,000).'''

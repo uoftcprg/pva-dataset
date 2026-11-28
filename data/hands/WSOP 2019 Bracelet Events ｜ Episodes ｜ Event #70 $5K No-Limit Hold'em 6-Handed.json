@@ -1,0 +1,415 @@
+[
+ {
+  "time": "0:01:58",
+  "variant": "NT",
+  "players": [
+   "CADA",
+   "HUTTER",
+   "BUSQUET",
+   "O'CONNOR",
+   "CALAMUSA",
+   "VIEIRA"
+  ],
+  "starting_stacks": [
+   3155000,
+   1265000,
+   4050000,
+   5190000,
+   2700000,
+   7585000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Kh7s",
+   "d dh p2 Ts5s",
+   "d dh p3 9h2s",
+   "d dh p4 AsQc",
+   "d dh p5 Qh2c",
+   "d dh p6 9s7d",
+   "p3 f",
+   "p4 cbr 200000",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 cc",
+   "d db Th4hAd",
+   "p2 cc",
+   "p4 cbr 100000",
+   "p2 cbr 965000",
+   "p4 cc",
+   "d db 5d",
+   "d db 4c"
+  ],
+  "pot": 2480000,
+  "error": null
+ },
+ {
+  "time": "0:06:00",
+  "variant": "NT",
+  "players": [
+   "O'CONNOR",
+   "CALAMUSA",
+   "VIEIRA",
+   "CADA",
+   "BUSQUET"
+  ],
+  "starting_stacks": [
+   6580000,
+   4615000,
+   6995000,
+   1710000,
+   4045000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 9d7c",
+   "d dh p2 AcKs",
+   "d dh p3 Td9c",
+   "d dh p4 AhQs",
+   "d dh p5 Tc9h",
+   "p3 f",
+   "p4 cbr 1710000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db AsQc7d",
+   "d db 5h",
+   "d db 3d"
+  ],
+  "pot": 3660000,
+  "error": null
+ },
+ {
+  "time": "0:08:42",
+  "variant": "NT",
+  "players": [
+   "CADA",
+   "BUSQUET",
+   "O'CONNOR",
+   "CALAMUSA",
+   "VIEIRA"
+  ],
+  "starting_stacks": [
+   3340000,
+   4120000,
+   6500000,
+   3390000,
+   6595000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Th9h",
+   "d dh p2 8d7c",
+   "d dh p3 5c3c",
+   "d dh p4 Tc9s",
+   "d dh p5 KdJd",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 340000",
+   "p1 cbr 3340000",
+   "p2 f",
+   "p5 f"
+  ],
+  "pot": 4000000,
+  "error": null
+ },
+ {
+  "time": "0:12:02",
+  "variant": "NT",
+  "players": [
+   "BUSQUET",
+   "O'CONNOR",
+   "CALAMUSA",
+   "VIEIRA",
+   "CADA"
+  ],
+  "starting_stacks": [
+   4370000,
+   6090000,
+   3015000,
+   6870000,
+   3600000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 7s7d",
+   "d dh p2 8s3c",
+   "d dh p5 KdKc",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 350000",
+   "p1 cbr 4370000",
+   "p2 f",
+   "p5 cc",
+   "d db Qh3h5d",
+   "d db 2h",
+   "d db Jd"
+  ],
+  "pot": 7520000,
+  "error": null
+ },
+ {
+  "time": "0:15:16",
+  "variant": "NT",
+  "players": [
+   "BUSQUET",
+   "O'CONNOR",
+   "CALAMUSA",
+   "VIEIRA",
+   "CADA"
+  ],
+  "starting_stacks": [
+   850000,
+   5770000,
+   3015000,
+   6870000,
+   7520000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Kh4c",
+   "d dh p2 KdQc",
+   "d dh p3 3d2c",
+   "d dh p4 Qs6h",
+   "d dh p5 Tc2h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 850000",
+   "p2 cc",
+   "d db 5cKc2d",
+   "d db Ts",
+   "d db Ad"
+  ],
+  "pot": 1860000,
+  "error": null
+ },
+ {
+  "time": "0:17:44",
+  "variant": "NT",
+  "players": [
+   "VIEIRA",
+   "CADA",
+   "O'CONNOR"
+  ],
+  "starting_stacks": [
+   12125000,
+   7150000,
+   4800000
+  ],
+  "antes": [
+   0,
+   200000,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 8c5s",
+   "d dh p2 Ad6s",
+   "p3 f",
+   "p1 cbr 675000",
+   "p2 cc",
+   "d db 4s6d4d",
+   "p1 cbr 550000",
+   "p2 cbr 1500000",
+   "p1 cc",
+   "d db Ac",
+   "p1 cc",
+   "p2 cbr 1600000",
+   "p1 f"
+  ],
+  "pot": 6150000,
+  "error": null
+ },
+ {
+  "time": "0:22:04",
+  "variant": "NT",
+  "players": [
+   "CADA",
+   "O'CONNOR",
+   "VIEIRA"
+  ],
+  "starting_stacks": [
+   13325000,
+   3300000,
+   7450000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Jh5c",
+   "d dh p2 Ac4d",
+   "d dh p3 KdQd",
+   "p3 cc",
+   "p1 f",
+   "p2 cbr 3050000",
+   "p3 cc",
+   "d db 5s9s4c",
+   "d db Qh",
+   "d db 9c"
+  ],
+  "pot": 6475000,
+  "error": null
+ },
+ {
+  "time": "0:25:36",
+  "variant": "NT",
+  "players": [
+   "CADA",
+   "VIEIRA"
+  ],
+  "starting_stacks": [
+   14500000,
+   9575000
+  ],
+  "antes": [
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   125000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Ah5s",
+   "d dh p2 4c3c",
+   "p2 cbr 575000",
+   "p1 cc",
+   "d db 5h2d4h",
+   "p1 cc",
+   "p2 cbr 550000",
+   "p1 cbr 1880000",
+   "p2 cc",
+   "d db Kc",
+   "p1 cc",
+   "p2 cc",
+   "d db Ac",
+   "p1 cbr 2000000",
+   "p2 cbr 5200000",
+   "p1 cc"
+  ],
+  "pot": 15550000,
+  "error": null
+ },
+ {
+  "time": "0:39:02",
+  "variant": "NT",
+  "players": [
+   "CADA",
+   "VIEIRA"
+  ],
+  "starting_stacks": [
+   6575000,
+   17500000
+  ],
+  "antes": [
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   125000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 AsQd",
+   "d dh p2 AcKh",
+   "p2 cbr 600000",
+   "p1 cbr 1950000",
+   "p2 cbr 6325000",
+   "p1 cc",
+   "d db 9d6hJc",
+   "d db 7c",
+   "d db 5c"
+  ],
+  "pot": 12900000,
+  "error": null
+ }
+]

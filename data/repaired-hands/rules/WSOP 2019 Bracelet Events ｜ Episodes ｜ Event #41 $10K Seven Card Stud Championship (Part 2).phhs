@@ -1,0 +1,19 @@
+[1]
+variant = 'F7S'
+ante_trimming_status = false
+open_pair_big_betting_status = true
+antes = [10000, 10000]
+bring_in = 20000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3680000, 1605000]
+actions = ['d dh p1 QsQd4s', 'd dh p2 Ah2c2d', 'p2 pb', 'p1 cbr 50000', 'p2 cbr 100000', 'p1 cbr 150000', 'p2 cc', 'd dh p1 3d', 'd dh p2 2s', 'p2 cbr 100000', 'p1 cc', 'd dh p1 Ts', 'd dh p2 Ad', 'p2 cbr 100000', 'p1 cc', 'd dh p1 9h', 'd dh p2 8s', 'p2 cbr 100000', 'p1 cc', 'd dh p1 Td', 'd dh p2 Th', 'p2 cbr 100000', 'p1 cc', 'p2 sm Ah2c2d2sAd8sTh', 'p1 sm']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #41 $10K Seven Card Stud Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['NEGREANU', 'HENNIGAN']
+finishing_stacks = [3120000, 2165000]
+_time = '0:23:42'
+_note = '''Live Action Rule 230 (open pair on fourth street): Hennigan, showing 2d 2s, bets the big bet, BET 100K (0:24:12; his stack 1.4M to 1.3M, pot 320,000 to 420,000), and Negreanu calls (0:24:16, pot 520,000). Otherwise the pipeline's hand is as broadcast (third street at 0:23:43-0:23:51, then Hennigan bets 100K and Negreanu calls on every street); only the bring-in is rewritten as a plain pb.'''

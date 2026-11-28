@@ -1,0 +1,687 @@
+[
+ {
+  "time": "0:02:10",
+  "variant": "FO/8",
+  "players": [
+   "BRONSHTEIN",
+   "DIRKSEN",
+   "LIEBESKIND",
+   "DEHKHARGHANI",
+   "ZACK"
+  ],
+  "starting_stacks": [
+   4175000,
+   3165000,
+   295000,
+   1695000,
+   2440000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 80000,
+  "big_bet": 160000,
+  "actions": [
+   "d dh p1 Ac8h5h4h",
+   "d dh p2 QhJs6h2s",
+   "d dh p3 AsKd9d7s",
+   "d dh p4 Qs6s5s4s",
+   "d dh p5 QdTh2h2d",
+   "p3 cbr 160000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 3hKc5d",
+   "p2 cc",
+   "p3 cbr 80000",
+   "p2 cbr 160000",
+   "p3 cc",
+   "d db Tc",
+   "d db 7h"
+  ],
+  "pot": 630000,
+  "error": null
+ },
+ {
+  "time": "0:05:14",
+  "variant": "FO/8",
+  "players": [
+   "DIRKSEN",
+   "LIEBESKIND",
+   "DEHKHARGHANI",
+   "ZACK",
+   "BRONSHTEIN"
+  ],
+  "starting_stacks": [
+   3185000,
+   315000,
+   1695000,
+   2440000,
+   4135000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 80000,
+  "big_bet": 160000,
+  "actions": [
+   "d dh p1 KsKdJc3s",
+   "d dh p2 Qs9d3d2c",
+   "d dh p3 Js9c8d4h",
+   "d dh p4 QdTh9s2d",
+   "d dh p5 Qc8h4d3c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 160000",
+   "p2 cc",
+   "d db 4sKc2s",
+   "p1 cbr 80000",
+   "p2 cbr 155000",
+   "p1 cc",
+   "d db 7h",
+   "d db 3h"
+  ],
+  "pot": 630000,
+  "error": null
+ },
+ {
+  "time": "0:08:46",
+  "variant": "FO/8",
+  "players": [
+   "ZACK",
+   "BRONSHTEIN",
+   "DIRKSEN",
+   "DEHKHARGHANI"
+  ],
+  "starting_stacks": [
+   2200000,
+   4275000,
+   3640000,
+   1655000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "small_bet": 80000,
+  "big_bet": 160000,
+  "actions": [
+   "d dh p1 KhQsTsTh",
+   "d dh p2 AhJhJc9d",
+   "d dh p3 8s7h6c2h",
+   "d dh p4 9s5d3s2s",
+   "p3 f",
+   "p4 cbr 160000",
+   "p1 cc",
+   "p2 cc",
+   "d db Ks6dAc",
+   "p1 cc",
+   "p2 cc",
+   "p4 cc",
+   "d db Qc",
+   "p1 cbr 160000",
+   "p2 f",
+   "p4 cc",
+   "d db Qh",
+   "p1 cbr 160000",
+   "p4 cbr 320000",
+   "p1 cc"
+  ],
+  "pot": 1440000,
+  "error": null
+ },
+ {
+  "time": "0:13:10",
+  "variant": "FO/8",
+  "players": [
+   "ZACK",
+   "BRONSHTEIN",
+   "DIRKSEN",
+   "DEHKHARGHANI"
+  ],
+  "starting_stacks": [
+   2880000,
+   3475000,
+   3800000,
+   1615000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "small_bet": 80000,
+  "big_bet": 160000,
+  "actions": [
+   "d dh p1 KdJdTh2c",
+   "d dh p2 8s7d4h2h",
+   "d dh p3 AsAd7s6s",
+   "d dh p4 KcQh6h3d",
+   "p3 cbr 160000",
+   "p4 f",
+   "p1 f",
+   "p2 cc",
+   "d db Qd3h5s",
+   "p2 cc",
+   "p3 cbr 80000",
+   "p2 cc",
+   "d db 3c",
+   "p2 cc",
+   "p3 cbr 160000",
+   "p2 f"
+  ],
+  "pot": 680000,
+  "error": null
+ },
+ {
+  "time": "0:15:40",
+  "variant": "FO/8",
+  "players": [
+   "DIRKSEN",
+   "DEHKHARGHANI",
+   "ZACK",
+   "BRONSHTEIN"
+  ],
+  "starting_stacks": [
+   4800000,
+   1695000,
+   2720000,
+   2555000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "small_bet": 80000,
+  "big_bet": 160000,
+  "actions": [
+   "d dh p1 4d3h3d2c",
+   "d dh p2 Kd9d7c2d",
+   "d dh p3 AsQd8d6s",
+   "d dh p4 QcTd6d4h",
+   "p3 cbr 160000",
+   "p4 f",
+   "p1 cc",
+   "p2 f",
+   "d db Qh3s6c",
+   "p1 cc",
+   "p3 cbr 80000",
+   "p1 cbr 160000",
+   "p3 cc",
+   "d db Ah",
+   "p1 cbr 160000",
+   "p3 cc",
+   "d db 7d",
+   "p1 cbr 160000",
+   "p3 cc"
+  ],
+  "pot": 1360000,
+  "error": null
+ },
+ {
+  "time": "0:18:24",
+  "variant": "FO/8",
+  "players": [
+   "DIRKSEN",
+   "DEHKHARGHANI",
+   "ZACK",
+   "BRONSHTEIN"
+  ],
+  "starting_stacks": [
+   4950000,
+   1865000,
+   700000,
+   4255000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0
+  ],
+  "small_bet": 100000,
+  "big_bet": 200000,
+  "actions": [
+   "d dh p1 Jc8h4s4h",
+   "d dh p2 Td8c7s6h",
+   "d dh p3 QhQc7c6d",
+   "d dh p4 9s9d2h2c",
+   "p3 cbr 200000",
+   "p4 f",
+   "p1 f",
+   "p2 cc",
+   "d db Kc4d5h",
+   "p2 cc",
+   "p3 cbr 100000",
+   "p2 cc",
+   "d db Th",
+   "p2 cbr 200000",
+   "p3 cc",
+   "d db Ah",
+   "p2 cbr 200000",
+   "p3 cc"
+  ],
+  "pot": 1450000,
+  "error": "ValueError('the pot is 1250000, but 1450000 is shown')"
+ },
+ {
+  "time": "0:22:12",
+  "variant": "FO/8",
+  "players": [
+   "ZACK",
+   "BRONSHTEIN",
+   "DIRKSEN",
+   "DEHKHARGHANI"
+  ],
+  "starting_stacks": [
+   1720000,
+   3255000,
+   5265000,
+   1530000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0
+  ],
+  "small_bet": 100000,
+  "big_bet": 200000,
+  "actions": [
+   "d dh p1 AsKsQhJc",
+   "d dh p2 KhQcTd6c",
+   "d dh p3 Ac6s6h2h",
+   "d dh p4 Ah7s7h5d",
+   "p3 cbr 200000",
+   "p4 cbr 300000",
+   "p1 cc",
+   "p2 f",
+   "p3 cc",
+   "d db 8hQsKc",
+   "p1 cc",
+   "p3 cc",
+   "p4 cc",
+   "d db Th",
+   "p1 cbr 200000",
+   "p3 cc",
+   "p4 cc",
+   "d db Ts",
+   "p1 cc",
+   "p3 cc",
+   "p4 cc"
+  ],
+  "pot": 1600000,
+  "error": null
+ },
+ {
+  "time": "0:25:30",
+  "variant": "FO/8",
+  "players": [
+   "BRONSHTEIN",
+   "DIRKSEN",
+   "DEHKHARGHANI",
+   "ZACK"
+  ],
+  "starting_stacks": [
+   3155000,
+   4765000,
+   1030000,
+   2820000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0
+  ],
+  "small_bet": 100000,
+  "big_bet": 200000,
+  "actions": [
+   "d dh p1 AcJs5s3s",
+   "d dh p2 Ah9d6h4s",
+   "d dh p3 QdJhJc9s",
+   "d dh p4 AsTh8d8c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 200000",
+   "p2 cbr 300000",
+   "p1 cc",
+   "d db 3h9c6d",
+   "p1 cc",
+   "p2 cbr 100000",
+   "p1 cc",
+   "d db Kh",
+   "p1 cc",
+   "p2 cbr 200000",
+   "p1 f"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "0:27:12",
+  "variant": "FO/8",
+  "players": [
+   "ZACK",
+   "BRONSHTEIN",
+   "DIRKSEN",
+   "DEHKHARGHANI"
+  ],
+  "starting_stacks": [
+   2720000,
+   2780000,
+   5265000,
+   1005000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0
+  ],
+  "small_bet": 100000,
+  "big_bet": 200000,
+  "actions": [
+   "d dh p1 9s5c4h3s",
+   "d dh p2 ThTc8h8d",
+   "d dh p3 AsKdJc7d",
+   "d dh p4 KsTd3c2c",
+   "p3 cbr 200000",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 7sJs9c",
+   "p1 cc",
+   "p2 cbr 100000",
+   "p3 cbr 200000",
+   "p1 cc",
+   "p2 cc",
+   "d db Kh",
+   "p1 cc",
+   "p2 cbr 200000",
+   "p3 cc",
+   "p1 cc",
+   "d db 4d",
+   "p1 cc",
+   "p2 cbr 200000",
+   "p3 cc",
+   "p1 f"
+  ],
+  "pot": 2200000,
+  "error": null
+ },
+ {
+  "time": "0:30:54",
+  "variant": "FO/8",
+  "players": [
+   "DIRKSEN",
+   "DEHKHARGHANI",
+   "ZACK",
+   "BRONSHTEIN"
+  ],
+  "starting_stacks": [
+   4640000,
+   905000,
+   2445000,
+   3780000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0
+  ],
+  "small_bet": 100000,
+  "big_bet": 200000,
+  "actions": [
+   "d dh p1 KsTsTh4h",
+   "d dh p2 Td9s3h2d",
+   "d dh p3 9h8h6h3s",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db Qd9dKc",
+   "p1 cbr 100000",
+   "p2 cbr 200000",
+   "p1 cc",
+   "d db 8s",
+   "p1 cc",
+   "p2 cc",
+   "d db Ah",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 600000,
+  "error": null
+ },
+ {
+  "time": "0:33:58",
+  "variant": "FO/8",
+  "players": [
+   "DEHKHARGHANI",
+   "ZACK",
+   "BRONSHTEIN",
+   "DIRKSEN"
+  ],
+  "starting_stacks": [
+   605000,
+   2445000,
+   3780000,
+   4940000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0
+  ],
+  "small_bet": 120000,
+  "big_bet": 240000,
+  "actions": [
+   "d dh p1 AhKs8c5d",
+   "d dh p2 Qh6c4d3h",
+   "d dh p3 AcQc7h2s",
+   "d dh p4 Jd7s6h4h",
+   "p3 cbr 240000",
+   "p4 f",
+   "p1 cbr 360000",
+   "p2 f",
+   "p3 cbr 480000",
+   "p1 cbr 600000",
+   "p3 cc",
+   "d db Ad9d6d",
+   "p1 cbr 5000",
+   "p3 cc",
+   "d db 3s",
+   "d db 9c"
+  ],
+  "pot": 1330000,
+  "error": null
+ },
+ {
+  "time": "0:36:18",
+  "variant": "FO/8",
+  "players": [
+   "ZACK",
+   "BRONSHTEIN",
+   "DIRKSEN",
+   "DEHKHARGHANI"
+  ],
+  "starting_stacks": [
+   2325000,
+   3840000,
+   4940000,
+   665000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0
+  ],
+  "small_bet": 120000,
+  "big_bet": 240000,
+  "actions": [
+   "d dh p1 9c8h5d3s",
+   "d dh p2 KdJh5c3c",
+   "d dh p3 KsTh6d3d",
+   "d dh p4 As8d6h3h",
+   "p3 f",
+   "p4 cbr 240000",
+   "p1 f",
+   "p2 cc",
+   "d db 9sJs2h",
+   "p2 cbr 120000",
+   "p4 f"
+  ],
+  "pot": 660000,
+  "error": null
+ },
+ {
+  "time": "0:39:38",
+  "variant": "FO/8",
+  "players": [
+   "BRONSHTEIN",
+   "DIRKSEN",
+   "DEHKHARGHANI",
+   "ZACK"
+  ],
+  "starting_stacks": [
+   4140000,
+   4940000,
+   425000,
+   2265000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0
+  ],
+  "small_bet": 120000,
+  "big_bet": 240000,
+  "actions": [
+   "d dh p1 AsKd4h3h",
+   "d dh p2 AhAdJd5d",
+   "d dh p3 Ac7h7c2s",
+   "d dh p4 Kc8s8h6h",
+   "p3 cbr 240000",
+   "p4 f",
+   "p1 cbr 360000",
+   "p2 cbr 480000",
+   "p3 cc",
+   "p1 cc",
+   "d db 9c3c6d",
+   "p1 cc",
+   "p2 cbr 120000",
+   "p1 cc",
+   "d db Ks",
+   "p1 cc",
+   "p2 cbr 240000",
+   "p1 cbr 480000",
+   "p2 cc",
+   "d db 9d",
+   "p1 cc",
+   "p2 cbr 240000",
+   "p1 cc"
+  ],
+  "pot": 3065000,
+  "error": null
+ }
+]

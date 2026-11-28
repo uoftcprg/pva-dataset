@@ -1,0 +1,37 @@
+[1]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [15000, 30000, 0, 0, 0]
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [600000, 285000, 1995000, 1670000, 970000]
+actions = ['d dh p1 9c5h', 'd dh p2 QsQc', 'd dh p3 7c6c', 'd dh p4 Th3c', 'd dh p5 Qh8d', 'p3 cbr 60000', 'p4 f', 'p5 f', 'p1 f', 'p2 cc', 'd db 7sJc2s', 'p2 cc', 'p3 cbr 30000', 'p2 cbr 60000', 'p3 cbr 90000', 'p2 cbr 120000', 'p3 cc', 'd db 2d', 'p2 cbr 60000', 'p3 cbr 120000', 'p2 cc', 'p3 sm 7c6c', 'p2 sm QsQc', 'd db 6s']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #16 $10K Limit Hold'em Championship (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['SILVER', 'SOMERVILLE', 'KURTZMAN', 'CHAN', 'MONNETTE']
+finishing_stacks = [585000, 585000, 1710000, 1670000, 970000]
+_time = '0:16:40'
+_note = '''Kurtzman's turn raise is shown as RAISE TO 105K (0:18:30), Somerville's all-in total, because Somerville had only 45K left after his BET 60,000 (0:18:08); in limit it is a full raise to 120K, and Somerville's CALL ALL-IN 45,000 (0:18:32) is a call for less, so 15K is returned. The pot won, 585,000 (0:18:32), and Somerville's 585K (+300K) and Kurtzman's 1.7M at 0:18:46 match.'''
+
+[2]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0]
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [1980000, 180000, 1380000, 1980000]
+actions = ['d dh p1 Qd6h', 'd dh p2 KhJh', 'd dh p3 AhKd', 'd dh p4 Qs8h', 'p3 cbr 80000', 'p4 f', 'p1 f', 'p2 cc', 'd db Jd2c9s', 'p2 cc', 'p3 cbr 40000', 'p2 cbr 80000', 'p3 cbr 120000', 'p2 cc', 'p3 sm AhKd', 'p2 sm KhJh', 'd db Ad', 'd db Qc']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #16 $10K Limit Hold'em Championship (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['KURTZMAN', 'CHAN', 'MONNETTE', 'SILVER']
+finishing_stacks = [1960000, 0, 1580000, 1980000]
+_time = '0:40:22'
+_note = '''Monnette's flop re-raise is shown as RE-RAISE TO 100K (0:40:58), Chan's all-in total, because Chan had only 20K left after his RAISE TO 80,000 (0:40:54); in limit it is a full raise to 120K, and Chan's CALL ALL-IN 20,000 (0:40:58) is a call for less, so 20K is returned. Pot 380,000 and Monnette's 1.6M (+200K) at 0:41:42 match.'''

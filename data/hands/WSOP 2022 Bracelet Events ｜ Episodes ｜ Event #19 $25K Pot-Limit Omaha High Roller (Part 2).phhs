@@ -1,0 +1,215 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [9375000, 15075000, 15150000]
+actions = ['d dh p1 AdJh9s8d', 'd dh p2 AcJs5d2d', 'd dh p3 AhQs3d3c', 'p3 f', 'p1 cbr 650000', 'p2 cc', 'd db 8h6s2s', 'p1 cc', 'p2 cbr 750000', 'p1 cc', 'd db Jd', 'p1 cc', 'p2 cbr 2100000', 'p1 cbr 7975000', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #19 $25K Pot-Limit Omaha High Roller (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 1
+players = ['LI', 'ARIEH', 'BRANDES']
+finishing_stacks = [13175000, 11275000, 15150000]
+_time = '0:01:30'
+
+[2]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [11275000, 15150000, 13175000]
+actions = ['d dh p1 TsTh5s4d', 'd dh p2 Jc6d4h3h', 'd dh p3 ????????', 'p3 f', 'p1 cc', 'p2 cc', 'd db 7h3cTd', 'p1 cc', 'p2 cbr 600000', 'p1 cc', 'd db 7s', 'p1 cc', 'p2 cbr 1300000', 'p1 cc', 'd db 2c', 'p1 cc', 'p2 cbr 3500000', 'p1 cbr 9075000', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #19 $25K Pot-Limit Omaha High Roller (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 2
+players = ['ARIEH', 'BRANDES', 'LI']
+finishing_stacks = [17275000, 9150000, 13175000]
+_time = '0:05:00'
+
+[3]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [19325000, 8250000, 12025000]
+actions = ['d dh p1 Ad8c7d5c', 'd dh p2 KsQd9d9c', 'd dh p3 AcKc6c5d', 'p3 cbr 700000', 'p1 cc', 'p2 cc', 'd db 3cAh8s', 'p1 cbr 1300000', 'p2 f', 'p3 cc', 'd db Tc', 'p1 cc', 'p3 cc', 'd db 4c', 'p1 cc', 'p3 cbr 1600000', 'p1 cc', 'p3 sm AcKc6c5d', 'p1 sm']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #19 $25K Pot-Limit Omaha High Roller (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 3
+players = ['ARIEH', 'BRANDES', 'LI']
+finishing_stacks = [15725000, 7250000, 16625000]
+_time = '0:10:00'
+
+[4]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [7250000, 16625000, 15725000]
+actions = ['d dh p1 KdQsJc9d', 'd dh p2 Ks9c8c2s', 'd dh p3 Th6c4d2d', 'p3 f', 'p1 cbr 900000', 'p2 cc', 'd db 9s5cTc', 'p1 cc', 'p2 cc', 'd db 3h', 'p1 cbr 2000000', 'p2 cc', 'd db Ac', 'p1 cc', 'p2 cc', 'p1 sm KdQsJc9d', 'p2 sm Ks9c8c2s']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #19 $25K Pot-Limit Omaha High Roller (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 4
+players = ['BRANDES', 'LI', 'ARIEH']
+finishing_stacks = [4350000, 19525000, 15725000]
+_time = '0:13:24'
+
+[5]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [14800000, 7025000, 17775000]
+actions = ['d dh p1 AdTd9s8c', 'd dh p2 KcQdJh5c', 'd dh p3 Ah8s6s2s', 'p3 f', 'p1 cbr 850000', 'p2 cc', 'd db 3h4h9c', 'p1 cbr 800000', 'p2 cbr 2100000', 'p1 cc', 'd db 8h', 'p1 cc', 'p2 cc', 'd db 2c', 'p1 cc', 'p2 cbr 3775000', 'p1 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #19 $25K Pot-Limit Omaha High Roller (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 5
+players = ['ARIEH', 'BRANDES', 'LI']
+finishing_stacks = [11850000, 9975000, 17775000]
+_time = '0:19:24'
+
+[6]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [12000000, 8475000, 19125000]
+actions = ['d dh p1 Js8d8c5c', 'd dh p2 Ts7h5s2d', 'd dh p3 Ks9s9h4h', 'p3 cbr 600000', 'p1 f', 'p2 cc', 'd db 3hAdQs', 'p2 cc', 'p3 cbr 800000', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #19 $25K Pot-Limit Omaha High Roller (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 6
+players = ['ARIEH', 'BRANDES', 'LI']
+finishing_stacks = [11850000, 7575000, 20175000]
+_time = '0:24:38'
+
+[7]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [7575000, 20175000, 11850000]
+actions = ['d dh p1 KsQd9c6d', 'd dh p2 KdKc8c3c', 'd dh p3 Ah8s6s5s', 'p3 cbr 700000', 'p1 f', 'p2 cc', 'd db Tc3h5h', 'p2 cc', 'p3 cbr 600000', 'p2 cc', 'd db 3d', 'p2 cc', 'p3 cbr 1700000', 'p2 cc', 'd db 3s', 'p2 cc', 'p3 cc', 'p2 sm KdKc8c3c', 'p3 sm']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #19 $25K Pot-Limit Omaha High Roller (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 7
+players = ['BRANDES', 'LI', 'ARIEH']
+finishing_stacks = [7425000, 23325000, 8850000]
+_time = '0:25:36'
+
+[8]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [9625000, 21025000, 8950000]
+actions = ['d dh p1 AdKs8s3s', 'd dh p2 AhAcQd5s', 'd dh p3 Jd9h9c2d', 'p3 cbr 800000', 'p1 f', 'p2 cc', 'd db 4d4h9d', 'p2 cc', 'p3 cbr 600000', 'p2 cc', 'd db As', 'p2 cc', 'p3 cbr 2000000', 'p2 cc', 'd db 7d', 'p2 cc', 'p3 cbr 5550000', 'p2 cc', 'p3 sm Jd9h9c2d', 'p2 sm AhAcQd5s']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #19 $25K Pot-Limit Omaha High Roller (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 8
+players = ['BRANDES', 'LI', 'ARIEH']
+finishing_stacks = [9425000, 30175000, 0]
+_time = '0:29:08'
+
+[9]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [9425000, 30175000]
+actions = ['d dh p1 KcTs6s4h', 'd dh p2 Qd6h4s2c', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #19 $25K Pot-Limit Omaha High Roller (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 9
+players = ['BRANDES', 'LI']
+finishing_stacks = [9625000, 29975000]
+_time = '0:34:34'
+
+[10]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [29975000, 9625000]
+actions = ['d dh p1 KhJs9c5s', 'd dh p2 Kd9h7s7h', 'p2 cc', 'p1 cc', 'd db 6h8sTc', 'p1 cc', 'p2 cbr 800000', 'p1 cc', 'd db 4h', 'p1 cc', 'p2 cbr 2500000', 'p1 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #19 $25K Pot-Limit Omaha High Roller (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 10
+players = ['LI', 'BRANDES']
+finishing_stacks = [28375000, 11225000]
+_time = '0:34:48'
+
+[11]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [8425000, 31175000]
+actions = ['d dh p1 KdTh8h3h', 'd dh p2 Ad8c6s3c', 'p2 cc', 'p1 cc', 'd db 6cAsAh', 'p1 cc', 'p2 cc', 'd db 4h', 'p1 cbr 800000', 'p2 cc', 'd db 9h', 'p1 cbr 800000', 'p2 cbr 5200000', 'p1 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #19 $25K Pot-Limit Omaha High Roller (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 11
+players = ['BRANDES', 'LI']
+finishing_stacks = [6025000, 33575000]
+_time = '0:37:12'
+
+[12]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [7425000, 32175000]
+actions = ['d dh p1 AcQd9d8c', 'd dh p2 AhKsTd3c', 'p2 cbr 1000000', 'p1 cbr 3000000', 'p2 cc', 'd db 7hTcTh', 'p1 cbr 4025000', 'p2 cc', 'p1 sm AcQd9d8c', 'p2 sm AhKsTd3c', 'd db 7c', 'd db Kh']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #19 $25K Pot-Limit Omaha High Roller (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 12
+players = ['BRANDES', 'LI']
+finishing_stacks = [0, 39600000]
+_time = '0:40:06'

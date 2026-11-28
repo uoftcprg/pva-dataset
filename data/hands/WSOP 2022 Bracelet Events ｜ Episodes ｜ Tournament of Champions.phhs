@@ -1,0 +1,233 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 50000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [25000, 50000, 0, 0, 0, 0, 0]
+min_bet = 50000
+starting_stacks = [1855000, 1365000, 2680000, 970000, 3470000, 2580000, 1175000]
+actions = ['d dh p1 KcQh', 'd dh p2 9h7c', 'd dh p3 Td8h', 'd dh p4 8s5s', 'd dh p5 Tc9s', 'd dh p6 Kd3d', 'd dh p7 Ad6h', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 105000', 'p7 f', 'p1 cc', 'p2 f', 'd db 9dKh8c', 'p1 cc', 'p6 cbr 80000', 'p1 cc', 'd db 5d', 'p1 cc', 'p6 cc', 'd db Qc', 'p1 cbr 300000', 'p6 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Tournament of Champions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 1
+players = ['MESSICK', 'KAUPP', 'GARZA', 'WISH', 'COWEN', 'KOLEV', 'ESLAMI']
+finishing_stacks = [2140000, 1265000, 2680000, 970000, 3470000, 2395000, 1175000]
+_time = '0:02:18'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 50000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [25000, 50000, 0, 0, 0, 0, 0]
+min_bet = 50000
+starting_stacks = [2705000, 970000, 3470000, 2395000, 1175000, 2140000, 1240000]
+actions = ['d dh p1 Qs8c', 'd dh p2 9s2h', 'd dh p3 ????', 'd dh p4 ThTc', 'd dh p5 Td6h', 'd dh p6 KhKd', 'd dh p7 8s6d', 'p3 f', 'p4 cbr 105000', 'p5 f', 'p6 cbr 280000', 'p7 f', 'p1 f', 'p2 f', 'p4 cc', 'd db 3s4sJh', 'p4 cc', 'p6 cbr 250000', 'p4 cc', 'd db 3c', 'p4 cc', 'p6 cbr 1610000', 'p4 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Tournament of Champions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 2
+players = ['GARZA', 'WISH', 'COWEN', 'KOLEV', 'ESLAMI', 'MESSICK', 'KAUPP']
+finishing_stacks = [2680000, 870000, 3470000, 1865000, 1175000, 2795000, 1240000]
+_time = '0:05:50'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 50000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [25000, 50000, 0, 0, 0, 0, 0]
+min_bet = 50000
+starting_stacks = [2695000, 1465000, 2940000, 845000, 3145000, 1830000, 1175000]
+actions = ['d dh p1 AcKc', 'd dh p2 AsAh', 'd dh p3 ????', 'd dh p4 Qd4d', 'd dh p5 Th4c', 'd dh p6 Jd2h', 'd dh p7 Jc5c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cc', 'p1 cbr 200000', 'p2 cbr 1415000', 'p7 f', 'p1 cc', 'p2 sm AsAh', 'p1 sm AcKc', 'd db 6cKh9h', 'd db 9s', 'd db Js']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Tournament of Champions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 3
+players = ['MESSICK', 'KAUPP', 'GARZA', 'WISH', 'COWEN', 'KOLEV', 'ESLAMI']
+finishing_stacks = [1280000, 2930000, 2940000, 845000, 3145000, 1830000, 1125000]
+_time = '0:11:10'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 60000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [30000, 60000, 0, 0, 0, 0, 0]
+min_bet = 60000
+starting_stacks = [3095000, 3215000, 720000, 3335000, 1575000, 725000, 1430000]
+actions = ['d dh p1 QsQc', 'd dh p2 7d3d', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 8s8h', 'd dh p6 Ah7c', 'd dh p7 Kd6c', 'p3 f', 'p4 f', 'p5 cbr 125000', 'p6 f', 'p7 f', 'p1 cbr 415000', 'p2 f', 'p5 cbr 1575000', 'p1 cc', 'p5 sm 8s8h', 'p1 sm QsQc', 'd db As6sKc', 'd db 6d', 'd db 4d']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Tournament of Champions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 4
+players = ['KAUPP', 'GARZA', 'WISH', 'COWEN', 'KOLEV', 'ESLAMI', 'MESSICK']
+finishing_stacks = [4790000, 3095000, 720000, 3335000, 0, 725000, 1430000]
+_time = '0:14:00'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 60000, 0, 0, 0]
+blinds_or_straddles = [5000, 60000, 0, 0, 0]
+min_bet = 60000
+starting_stacks = [5000, 2330000, 4790000, 3785000, 3185000]
+actions = ['d dh p1 KhJd', 'd dh p2 8c3c', 'd dh p3 Kc4d', 'd dh p4 Qd9d', 'd dh p5 Ad9s', 'p3 f', 'p4 cc', 'p5 cc', 'p2 cc', 'd db Tc3s7h', 'p2 cc', 'p4 cc', 'p5 cbr 160000', 'p2 f', 'p4 f', 'p5 sm Ad9s', 'p1 sm KhJd', 'd db 8h', 'd db 6d']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Tournament of Champions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 5
+players = ['ESLAMI', 'MESSICK', 'KAUPP', 'GARZA', 'COWEN']
+finishing_stacks = [0, 2210000, 4790000, 3725000, 3370000]
+_time = '0:19:00'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 80000, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0]
+min_bet = 80000
+starting_stacks = [2355000, 3795000, 3945000, 4000000]
+actions = ['d dh p1 9h9d', 'd dh p2 7s4c', 'd dh p3 ????', 'd dh p4 KsKh', 'p3 f', 'p4 cbr 160000', 'p1 cbr 2355000', 'p2 f', 'p4 cc', 'p1 sm 9h9d', 'p4 sm KsKh', 'd db 8c6c3h', 'd db 9c', 'd db Jc']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Tournament of Champions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 6
+players = ['KAUPP', 'GARZA', 'COWEN', 'MESSICK']
+finishing_stacks = [4870000, 3635000, 3945000, 1645000]
+_time = '0:22:40'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0]
+min_bet = 100000
+starting_stacks = [2565000, 5615000, 2020000, 3895000]
+actions = ['d dh p1 Qd5s', 'd dh p2 Ac5c', 'd dh p3 KcQc', 'd dh p4 7h7c', 'p3 cbr 200000', 'p4 cbr 600000', 'p1 f', 'p2 f', 'p3 cc', 'd db Qs6h3c', 'p3 cc', 'p4 cbr 1420000', 'p3 cc', 'p4 sm 7h7c', 'p3 sm KcQc', 'd db 9d', 'd db 2h']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Tournament of Champions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 7
+players = ['MESSICK', 'KAUPP', 'GARZA', 'COWEN']
+finishing_stacks = [2515000, 5415000, 4290000, 1875000]
+_time = '0:25:02'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0]
+min_bet = 100000
+starting_stacks = [4090000, 1875000, 2515000, 5615000]
+actions = ['d dh p1 Td6c', 'd dh p2 AdJc', 'd dh p3 9s9c', 'd dh p4 8c5h', 'p3 cbr 200000', 'p4 f', 'p1 f', 'p2 cbr 1775000', 'p3 cc', 'p2 sm AdJc', 'p3 sm 9s9c', 'd db Qh7c2h', 'd db Ts', 'd db Qc']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Tournament of Champions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 8
+players = ['GARZA', 'COWEN', 'MESSICK', 'KAUPP']
+finishing_stacks = [4040000, 0, 4440000, 5615000]
+_time = '0:28:58'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0]
+blinds_or_straddles = [60000, 120000, 0]
+min_bet = 120000
+starting_stacks = [3885000, 6170000, 4040000]
+actions = ['d dh p1 Ac4d', 'd dh p2 Js9d', 'd dh p3 9c6c', 'p3 cbr 250000', 'p1 f', 'p2 cc', 'd db QsJd7h', 'p2 cc', 'p3 cbr 200000', 'p2 cc', 'd db 2h', 'p2 cc', 'p3 cbr 500000', 'p2 cc', 'd db Tc', 'p2 cc', 'p3 cbr 1200000', 'p2 cc', 'p3 sm 9c6c', 'p2 sm Js9d']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Tournament of Champions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 9
+players = ['MESSICK', 'KAUPP', 'GARZA']
+finishing_stacks = [3825000, 8380000, 1890000]
+_time = '0:31:50'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 150000, 0]
+blinds_or_straddles = [100000, 150000, 0]
+min_bet = 150000
+starting_stacks = [1900000, 10665000, 1530000]
+actions = ['d dh p1 Ac4c', 'd dh p2 KcTc', 'd dh p3 7c2c', 'p3 f', 'p1 cbr 1900000', 'p2 cc', 'p1 sm Ac4c', 'p2 sm KcTc', 'd db QdTdKs', 'd db 4h', 'd db 9d']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Tournament of Champions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 10
+players = ['MESSICK', 'KAUPP', 'GARZA']
+finishing_stacks = [0, 12565000, 1530000]
+_time = '0:34:30'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 150000]
+blinds_or_straddles = [100000, 150000]
+min_bet = 150000
+starting_stacks = [1550000, 12550000]
+actions = ['d dh p1 7s5h', 'd dh p2 KhKd', 'p2 cbr 325000', 'p1 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Tournament of Champions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 11
+players = ['GARZA', 'KAUPP']
+finishing_stacks = [1250000, 12850000]
+_time = '0:38:22'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 150000]
+blinds_or_straddles = [100000, 150000]
+min_bet = 150000
+starting_stacks = [1150000, 12950000]
+actions = ['d dh p1 AsJh', 'd dh p2 Ts4s', 'p2 cbr 1000000', 'p1 cc', 'p2 sm Ts4s', 'p1 sm AsJh', 'd db Qd2dJc', 'd db 8d', 'd db 2c']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Tournament of Champions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 12
+players = ['GARZA', 'KAUPP']
+finishing_stacks = [2150000, 11950000]
+_time = '0:39:00'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 150000]
+blinds_or_straddles = [100000, 150000]
+min_bet = 150000
+starting_stacks = [11950000, 2150000]
+actions = ['d dh p1 Ac6c', 'd dh p2 KcJd', 'p2 cbr 2150000', 'p1 cc', 'p2 sm KcJd', 'p1 sm Ac6c', 'd db Tc8s2d', 'd db Th', 'd db 5s']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Tournament of Champions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 13
+players = ['KAUPP', 'GARZA']
+finishing_stacks = [14100000, 0]
+_time = '0:40:50'

@@ -1,0 +1,17 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [3750000, 19375000, 16475000]
+actions = ['d dh p1 JdTd9c8d', 'd dh p2 Kc8s6d5d', 'd dh p3 AcJc3d2s', 'p3 cbr 600000', 'p1 cc', 'p2 f', 'd db 8h3sJs', 'p1 cbr 1800000', 'p3 cbr 3600000', 'p1 cc', 'p3 sm AcJc3d2s', 'p1 sm JdTd9c8d', 'd db Ts', 'd db Th']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #19 $25K Pot-Limit Omaha High Roller (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['BRANDES', 'LI', 'ARIEH']
+finishing_stacks = [8100000, 18775000, 12725000]
+_time = '0:16:32'
+_note = '''Arieh's flop raise is shown as RAISE TO 3.15M (0:17:24), Brandes's all-in total after Brandes's pot bet of 1.8M, which is below the 3.6M minimum raise; it is written as a raise to 3.6M and PokerKit returns the uncalled 450K, leaving Arieh 12.7M as shown. Brandes calls all-in (0:17:28), the turn Ts (0:18:08) and river Th (0:18:20) give him tens full, and he wins the 8,100,000 pot (+4.35M, 8.1M at 0:18:22; next TABLE 0:18:30 shows 8,100,000 / 18,775,000 / 12,725,000).'''

@@ -1,0 +1,56 @@
+[1]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [3495000, 860000, 2070000]
+actions = ['d dh p1 6c5sQs', 'd dh p2 7s4c8s', 'd dh p3 As6dKd', 'p2 pb', 'p3 cbr 40000', 'p1 f', 'p2 cc', 'd dh p2 Jd', 'd dh p3 Kc', 'p3 cc', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3485000, 810000, 2130000]
+_time = '3:03:18'
+_note = '''On fourth street Volpe checks (3:04:09.5-3:04:10.5, between stored frames) and Daly folds (3:04:10.8) with the pot still 110,000; the pipeline's 40K bet by Volpe is not in the broadcast. Folding when not facing a bet is legal (PokerKit only warns). Stacks match the TABLE at 3:04:18.'''
+
+[2]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [5350000, 1075000]
+actions = ['d dh p1 AhAd4h', 'd dh p2 Qs3h3d', 'p2 pb', 'p1 cc', 'd dh p1 5s', 'd dh p2 9c', 'p2 cc', 'p1 cbr 80000', 'p2 cc', 'd dh p1 6d', 'd dh p2 6h', 'p2 cc', 'p1 cbr 160000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5470000, 955000]
+_time = '6:58:06'
+_note = '''Only the pot changed: the POT graphic reads 400,000 after Obst's fifth-street 160K bet (6:59:20-6:59:44); the 460,000 in the log is a misread of that box fading out at 6:59:46. The actions and cards check out against the frames, and the next TABLE (6:59:48) shows Obst 5,470,000 and Volpe 955,000.'''
+
+[3]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [6170000, 255000]
+actions = ['d dh p1 Js4h4s', 'd dh p2 ????As', 'p1 pb', 'p2 cbr 80000', 'p1 cbr 160000', 'p2 cbr 235000', 'p1 cc', 'p2 sm ??????', 'p1 sm Js4h4s', 'd dh p1 Qs', 'd dh p2 6s', 'p2 sm ????????', 'd dh p1 8d', 'd dh p2 7s', 'p2 sm ??????????', 'd dh p1 5d', 'd dh p2 Ks', 'p2 sm ????????????', 'd dh p1 Ts', 'd dh p2 ??', 'p1 sm Js4h4sQs8d5dTs', 'p2 sm ??????????????']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['OBST', 'VOLPE']
+finishing_stacks = [6425000, 0]
+_time = '7:16:42'
+_note = '''Volpe's down cards are never shown (his box's bottom row stays empty, 7:17:10-7:19:30), so they are unknown; Obst wins the title (7:19:36). The pot after the call (510,000) is never shown: the graphic's 470,000 leaves out the 40K of antes. Obst's seventh card is Ts (7:19:12).'''

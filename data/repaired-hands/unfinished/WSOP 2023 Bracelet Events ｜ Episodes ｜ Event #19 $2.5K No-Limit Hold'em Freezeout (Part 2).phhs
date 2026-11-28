@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [12125000, 27675000]
+actions = ['d dh p1 6s6d', 'd dh p2 As7s', 'p2 cc', 'p1 cbr 1750000', 'p2 cbr 11625000', 'p1 cc', 'p2 sm As7s', 'p1 sm 6s6d', 'd db Ks8c9d', 'd db 3h', 'd db 5s']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #19 $2.5K No-Limit Hold'em Freezeout (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['KONAKCHIEV', 'KORN']
+finishing_stacks = [23750000, 16050000]
+_time = '0:27:48'
+_note = '''Korn's 3-bet, shown rounded as 3-BET TO 11.6M (0:28:14), was exactly 11.625M, Konakchiev's whole stack after his ante: the pot 13,875,000 (0:28:14) = 1.75M + 0.5M ante + 11.625M, and Konakchiev's CALL ALL-IN 9.875M (0:28:16) brings him to 11.625M. With 11.6M he kept 25K and the hand never finished; now the pot 23,750,000 and Konakchiev's 23.8M (+11.6M) at 0:29:24 match (the next TABLE at 0:30:00 comes after an edit cut at 0:29:50 and off-camera hands).'''

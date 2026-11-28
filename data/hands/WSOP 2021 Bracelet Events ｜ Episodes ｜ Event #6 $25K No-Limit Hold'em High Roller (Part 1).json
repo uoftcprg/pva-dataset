@@ -1,0 +1,707 @@
+[
+ {
+  "time": "0:02:12",
+  "variant": "NT",
+  "players": [
+   "LIANG",
+   "JAFFE",
+   "MATEOS",
+   "KANIT",
+   "CORNELL"
+  ],
+  "starting_stacks": [
+   5140000,
+   3650000,
+   2180000,
+   2630000,
+   7455000
+  ],
+  "antes": [
+   0,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 8h7c",
+   "d dh p2 Ks6h",
+   "d dh p3 Kh9s",
+   "d dh p4 QdTc",
+   "d dh p5 8c4d",
+   "p3 f",
+   "p4 cbr 125000",
+   "p5 f",
+   "p1 f",
+   "p2 cbr 400000",
+   "p4 f"
+  ],
+  "pot": 615000,
+  "error": null
+ },
+ {
+  "time": "0:03:36",
+  "variant": "NT",
+  "players": [
+   "JAFFE",
+   "MATEOS",
+   "KANIT",
+   "CORNELL",
+   "LIANG"
+  ],
+  "starting_stacks": [
+   3805000,
+   2180000,
+   2505000,
+   7455000,
+   5110000
+  ],
+  "antes": [
+   0,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 AsQh",
+   "d dh p2 9h6h",
+   "d dh p3 3c2s",
+   "d dh p4 KcJd",
+   "d dh p5 9c4d",
+   "p3 f",
+   "p4 cbr 135000",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 8h8sTs",
+   "p1 cc",
+   "p2 cc",
+   "p4 cc",
+   "d db Qd",
+   "p1 cc",
+   "p2 cc",
+   "p4 cbr 175000",
+   "p1 cc",
+   "p2 f",
+   "d db 5h",
+   "p1 cbr 150000",
+   "p4 f"
+  ],
+  "pot": 965000,
+  "error": null
+ },
+ {
+  "time": "0:07:00",
+  "variant": "NT",
+  "players": [
+   "KANIT",
+   "CORNELL",
+   "LIANG",
+   "JAFFE",
+   "MATEOS"
+  ],
+  "starting_stacks": [
+   2670000,
+   7295000,
+   4960000,
+   4185000,
+   1945000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 AsKh",
+   "d dh p2 5h4d",
+   "d dh p3 Js7h",
+   "d dh p4 QcTc",
+   "d dh p5 8s7d",
+   "p3 f",
+   "p4 cbr 175000",
+   "p5 f",
+   "p1 cbr 630000",
+   "p2 f",
+   "p4 cc",
+   "d db QdJh6s",
+   "p1 cbr 340000",
+   "p4 cbr 2040000",
+   "p1 cc",
+   "d db 9c",
+   "d db 4h"
+  ],
+  "pot": 5500000,
+  "error": null
+ },
+ {
+  "time": "0:12:02",
+  "variant": "NT",
+  "players": [
+   "CORNELL",
+   "LIANG",
+   "JAFFE",
+   "MATEOS"
+  ],
+  "starting_stacks": [
+   7135000,
+   4960000,
+   7015000,
+   1945000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 KhTs",
+   "d dh p2 As8d",
+   "d dh p3 Jh5s",
+   "d dh p4 4s4c",
+   "p3 f",
+   "p4 cbr 160000",
+   "p1 cbr 500000",
+   "p2 f",
+   "p4 cc",
+   "d db 5h4d3s",
+   "p1 cbr 250000",
+   "p4 cc",
+   "d db Js",
+   "p1 cc",
+   "p4 cbr 350000",
+   "p1 f"
+  ],
+  "pot": 2010000,
+  "error": null
+ },
+ {
+  "time": "0:15:28",
+  "variant": "NT",
+  "players": [
+   "JAFFE",
+   "MATEOS",
+   "CORNELL",
+   "LIANG"
+  ],
+  "starting_stacks": [
+   7055000,
+   2855000,
+   6385000,
+   4760000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 QsJh",
+   "d dh p2 Ah6c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 250000",
+   "p2 cbr 680000",
+   "p1 cbr 2775000",
+   "p2 f"
+  ],
+  "pot": 3535000,
+  "error": null
+ },
+ {
+  "time": "0:17:44",
+  "variant": "NT",
+  "players": [
+   "MATEOS",
+   "CORNELL",
+   "JAFFE",
+   "LIANG"
+  ],
+  "starting_stacks": [
+   3140000,
+   6005000,
+   7735000,
+   4175000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 5s5d",
+   "d dh p2 Jh8h",
+   "d dh p4 Jd4d",
+   "p3 f",
+   "p4 cbr 165000",
+   "p1 cc",
+   "p2 cc",
+   "d db KcTs6h",
+   "p1 cc",
+   "p2 cc",
+   "p4 cc",
+   "d db 6s",
+   "p1 cc",
+   "p2 cc",
+   "p4 cc",
+   "d db Ac",
+   "p1 cc",
+   "p2 cc",
+   "p4 cc"
+  ],
+  "pot": 575000,
+  "error": null
+ },
+ {
+  "time": "0:18:42",
+  "variant": "NT",
+  "players": [
+   "CORNELL",
+   "LIANG",
+   "JAFFE",
+   "MATEOS"
+  ],
+  "starting_stacks": [
+   5760000,
+   4010000,
+   7735000,
+   3550000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 5s5d",
+   "d dh p2 As7c",
+   "d dh p4 Ks3s",
+   "p3 f",
+   "p4 cbr 160000",
+   "p1 cc",
+   "p2 cc",
+   "d db Jh2sJc",
+   "p1 cc",
+   "p2 cc",
+   "p4 cbr 140000",
+   "p1 cc",
+   "p2 f",
+   "d db 3c",
+   "p1 cc",
+   "p4 cc",
+   "d db 8h",
+   "p1 cbr 285000",
+   "p4 cbr 2200000",
+   "p1 f"
+  ],
+  "pot": 3325000,
+  "error": null
+ },
+ {
+  "time": "0:21:48",
+  "variant": "NT",
+  "players": [
+   "LIANG",
+   "JAFFE",
+   "MATEOS",
+   "CORNELL"
+  ],
+  "starting_stacks": [
+   3770000,
+   7735000,
+   4375000,
+   5175000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p2 AsTd",
+   "d dh p3 Ac9d",
+   "p3 cbr 160000",
+   "p4 f",
+   "p1 f",
+   "p2 cc",
+   "d db 9s7c5h",
+   "p2 cc",
+   "p3 cbr 325000",
+   "p2 cc",
+   "d db 9c",
+   "p2 cc",
+   "p3 cbr 825000",
+   "p2 cc",
+   "d db Jd",
+   "p2 cc",
+   "p3 cbr 2900000",
+   "p2 f"
+  ],
+  "pot": 5640000,
+  "error": null
+ },
+ {
+  "time": "0:25:12",
+  "variant": "NT",
+  "players": [
+   "JAFFE",
+   "MATEOS",
+   "CORNELL",
+   "LIANG"
+  ],
+  "starting_stacks": [
+   6345000,
+   5805000,
+   5175000,
+   3730000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 KhKc",
+   "d dh p2 Jh7c",
+   "d dh p3 Ac6c",
+   "p3 cbr 175000",
+   "p4 f",
+   "p1 cbr 580000",
+   "p2 f",
+   "p3 cc",
+   "d db 3c2d4h",
+   "p1 cbr 550000",
+   "p3 cc",
+   "d db 5d",
+   "p1 cc",
+   "p3 cc",
+   "d db 4s",
+   "p1 cbr 400000",
+   "p3 cbr 1700000",
+   "p1 f"
+  ],
+  "pot": 4520000,
+  "error": null
+ },
+ {
+  "time": "0:28:34",
+  "variant": "NT",
+  "players": [
+   "CORNELL",
+   "LIANG",
+   "JAFFE",
+   "MATEOS"
+  ],
+  "starting_stacks": [
+   6165000,
+   3780000,
+   4365000,
+   6745000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p2 Kd5s",
+   "d dh p4 Jd5d",
+   "p3 f",
+   "p4 cbr 200000",
+   "p1 f",
+   "p2 cc",
+   "d db Kh5c8d",
+   "p2 cc",
+   "p4 cbr 135000",
+   "p2 cbr 465000",
+   "p4 cc",
+   "d db 7s",
+   "p2 cc",
+   "p4 cc",
+   "d db Js",
+   "p2 cbr 1770000",
+   "p4 cc"
+  ],
+  "pot": 5020000,
+  "error": null
+ },
+ {
+  "time": "0:32:28",
+  "variant": "NT",
+  "players": [
+   "MATEOS",
+   "CORNELL",
+   "JAFFE",
+   "LIANG"
+  ],
+  "starting_stacks": [
+   5435000,
+   7460000,
+   2035000,
+   5925000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Kc9h",
+   "d dh p2 AcTc",
+   "d dh p3 Js7s",
+   "d dh p4 Kd9c",
+   "p3 f",
+   "p4 cbr 240000",
+   "p1 f",
+   "p2 cc",
+   "d db 8sAd2c",
+   "p2 cc",
+   "p4 cbr 225000",
+   "p2 cc",
+   "d db 2d",
+   "p2 cc",
+   "p4 cc",
+   "d db Kh",
+   "p2 cbr 250000",
+   "p4 f"
+  ],
+  "pot": 1360000,
+  "error": null
+ },
+ {
+  "time": "0:34:56",
+  "variant": "NT",
+  "players": [
+   "CORNELL",
+   "LIANG",
+   "JAFFE",
+   "MATEOS"
+  ],
+  "starting_stacks": [
+   7985000,
+   5460000,
+   2035000,
+   5375000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 8s5h",
+   "d dh p2 AhAc",
+   "d dh p4 AdQh",
+   "p3 f",
+   "p4 cbr 240000",
+   "p1 f",
+   "p2 cbr 865000",
+   "p4 cc",
+   "d db JhJdTc",
+   "p2 cbr 480000",
+   "p4 cc",
+   "d db 9d",
+   "p2 cc",
+   "p4 cc",
+   "d db 9h",
+   "p2 cbr 600000",
+   "p4 cc"
+  ],
+  "pot": 4070000,
+  "error": null
+ },
+ {
+  "time": "0:38:16",
+  "variant": "NT",
+  "players": [
+   "MATEOS",
+   "CORNELL",
+   "LIANG",
+   "JAFFE"
+  ],
+  "starting_stacks": [
+   3490000,
+   7625000,
+   7825000,
+   1915000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p2 Ad2c",
+   "d dh p4 Kd7h",
+   "p3 f",
+   "p4 cbr 240000",
+   "p1 f",
+   "p2 cc",
+   "d db Jc2d8s",
+   "p2 cc",
+   "p4 cbr 120000",
+   "p2 cc",
+   "d db Ah",
+   "p2 cc",
+   "p4 cbr 475000",
+   "p2 cc",
+   "d db Tc",
+   "p2 cc",
+   "p4 cbr 900000",
+   "p2 cc"
+  ],
+  "pot": 3650000,
+  "error": null
+ },
+ {
+  "time": "0:41:34",
+  "variant": "NT",
+  "players": [
+   "CORNELL",
+   "LIANG",
+   "JAFFE",
+   "MATEOS"
+  ],
+  "starting_stacks": [
+   9420000,
+   7825000,
+   180000,
+   3430000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p2 AcKc",
+   "d dh p3 Kh5h",
+   "d dh p4 Qd3h",
+   "p3 cbr 180000",
+   "p4 f",
+   "p1 cbr 480000",
+   "p2 cbr 1480000",
+   "p1 f",
+   "d db 3s4sJc",
+   "d db 9s",
+   "d db 6h"
+  ],
+  "pot": 2260000,
+  "error": null
+ }
+]

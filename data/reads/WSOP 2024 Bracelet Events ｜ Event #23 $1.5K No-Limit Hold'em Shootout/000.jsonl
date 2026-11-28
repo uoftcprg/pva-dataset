@@ -1,0 +1,1000 @@
+{"frame": 1, "table": "NONE", "corner": "NONE", "players": "NONE"}
+{"frame": 2, "corner": "NONE", "players": "NONE"}
+{"frame": 3, "corner": "NONE", "players": "NONE"}
+{"frame": 4, "players": "NONE", "corner": "NONE", "table": "NONE"}
+{"frame": 5, "corner": "NONE", "players": "NONE"}
+{"frame": 6, "corner": "NONE", "players": "NONE"}
+{"frame": 7, "corner": "NONE", "players": "NONE", "table": "NONE"}
+{"frame": 8, "corner": "NONE", "players": "NONE"}
+{"frame": 9, "corner": "NONE", "players": "NONE"}
+{"frame": 10, "players": "NONE", "corner": "NONE", "table": "NONE"}
+{"frame": 11, "players": "NONE", "corner": "NONE"}
+{"frame": 12, "corner": "NONE", "players": "The visible player boxes show names only, with no cards, action text, or stack counts.\n\nREPKO RINKEMA | | |\nDONNIE PETERS | | |"}
+{"frame": 13, "table": "NONE", "players": "REPKO RINKEMA | | |\nDONNIE PETERS | | |", "corner": "NONE"}
+{"frame": 14, "corner": "NONE", "players": "The visible name tags are:\n\nREPKO RINKEMA | | |\nDONNIE PETERS | | |"}
+{"frame": 15, "players": "NONE", "corner": "NONE"}
+{"frame": 16, "table": "NONE", "players": "NONE", "corner": "NONE"}
+{"frame": 17, "players": "REPKO RINKEMA | ?? ?? | | \nBEN LUDLOW | ?? ?? | |", "corner": "NONE"}
+{"frame": 18, "corner": "NONE", "players": "REPKO RINKEMA | | |\nBEN LUDLOW | | |"}
+{"frame": 19, "corner": "NONE", "table": "NONE", "players": "NONE"}
+{"frame": 20, "corner": "NONE", "players": "NONE"}
+{"frame": 21, "players": "NONE", "corner": "OTHER: SHOOTOUT"}
+{"frame": 22, "table": "NONE", "corner": "OTHER: SHOOTOUT", "players": "NONE"}
+{"frame": 23, "players": "NONE", "corner": "OTHER: SHOOTOUT"}
+{"frame": 24, "corner": "NONE", "players": "NONE"}
+{"frame": 25, "table": "NONE", "players": "NONE", "corner": "NONE"}
+{"frame": 26, "corner": "NONE", "players": "NONE"}
+{"frame": 27, "players": "NONE", "corner": "NONE"}
+{"frame": 28, "table": "NONE", "players": "NONE", "corner": "NONE"}
+{"frame": 29, "players": "NONE", "corner": "NONE"}
+{"frame": 30, "players": "AUSMUS | 9c 6d | - | -", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 31, "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 2,010,000 BB\nAUSMUS 2,520,000\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000 D\nSEPIOL 4,000,000 SB", "players": "AUSMUS | 9c 6d | - | 2.5M", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 32, "players": "AUSMUS | 9c 6d | \u2014 | 2.5M", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 33, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | 9c 6d | FOLD | 2.5M\nDAVIDSON | ?? ?? | |"}
+{"frame": 34, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 2,010,000 BB\nAUSMUS 2,520,000\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000 D\nSEPIOL 4,000,000 SB", "players": "DAVIDSON | Jd Tc | |"}
+{"frame": 35, "players": "DAVIDSON | Jd Tc | | 6.2M", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 36, "players": "DAVIDSON | Jd 10c | | 6.2M", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 37, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | Jd 10c | FOLD | 6.2M\nSTRELITZ | ?? ?? | (empty) |", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGZZINI 2,010,000 BB\nAUSMUS 2,520,000\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000 D\nSEPIOL 4,000,000 SB"}
+{"frame": 38, "players": "STRELITZ | 6c 3s | |", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 39, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | 6c 3s | FOLD | 10M\nNATIVIDAD | Js 8h |  |"}
+{"frame": 40, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 2,010,000 BB\nAUSMUS 2,520,000\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000 D\nSEPIOL 4,000,000 SB", "players": "Natividad | Js 8h | | 12M"}
+{"frame": 41, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | Js 8h | | 12M"}
+{"frame": 42, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | Js 8h | FOLD | 12M\nDIXON | ?? ?? | |"}
+{"frame": 43, "players": "DIXON | Jh 7s | - | -", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 2,010,000 BB\nAUSMUS 2,520,000\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000 D\nSEPIOL 4,000,000 SB"}
+{"frame": 44, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Jh 7s | | 1.4M"}
+{"frame": 45, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Jh 7s | | 1.4M"}
+{"frame": 46, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Jh 7s | | 1.4M", "table": "HEADER: BLINDS 50K / 100K - 100K (BB)\nRAGOZZINI 2,010,000 BB\nAUSMUS 2,520,000\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000 D\nSEPIOL 4,000,000 SB"}
+{"frame": 47, "players": "SEPIOL | 10s 8s | (empty) | (empty)\nDIXON | Js 7h | FOLD | 1.4M\n\nNote on the transcription: the card suits were read from the symbol shapes as displayed (spade, heart), so Dixon's cards are Jh 7s, and Sepiol's are 10s 8s.\n\nCorrected:\nSEPIOL | 10s 8s | (empty) | (empty)\nDIXON | Jh 7s | FOLD | 1.4M", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 48, "players": "SEPIOL | 10s 8s | (none) | 4M", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 49, "players": "SEPIOL | 10s 8s | (none) | 4M", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGZZINI 2,010,000 BB\nAUSMUS 2,520,000\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000 D\nSEPIOL 4,000,000 SB", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 50, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | 10s 8s | | 4M"}
+{"frame": 51, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | 10s 8s | | 4M"}
+{"frame": 52, "players": "SEPIOL | 10s 8s | SB | 4M", "table": "HEADER: BLINDS 50K / 100K - 100K (BB)\nRAGOZZINI 2,010,000 BB\nAUSMUS 2,520,000\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000 D\nSEPIOL 4,000,000 SB", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 53, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | 10s 8s | | 4M"}
+{"frame": 54, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "Sepiol | 10s 8s | | 4M"}
+{"frame": 55, "players": "SEPIOL | 10s 8s | | 4M", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 2,010,000 BB\nAUSMUS 2,520,000\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000 D\nSEPIOL 4,000,000 SB"}
+{"frame": 56, "corner": "POT: 2,110,(partially obscured)\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | 10s 8s | RAISE | 2.1M"}
+{"frame": 57, "corner": "POT: 2,110,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | 10s 8s | RAISE TO 1.91M | 2.1M\nRAGOZZINI | 10d 5s | |"}
+{"frame": 58, "players": "SEPIOL | Ts 8s | RAISE TO 1.91M | 2.1M\nRAGOZZINI | Td 5s | | 1.8M", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGZZINI 2,010,000 BB\nAUSMUS 2,520,000\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000 D\nSEPIOL 4,000,000 SB", "corner": "POT: 2,110,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 59, "players": "SEPIOL | 10s 8s | 200K | 4.2M\nRAGOZZINI | 10d 5s | FOLD | 1.8M", "corner": "POT: 2,110,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 60, "players": "SEPIOL | 10s 8s | 200K | 4.2M\nRAGOZZINI | 10d 5s | FOLD | 1.8M", "corner": "POT: 2,110,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 61, "table": "HEADER: BLINDS 50K / 100K - 100K (BB)\nRAGOZZINI 2,010,000 BB\nAUSMUS 2,520,000\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000 D\nSEPIOL 4,000,000 SB", "corner": "POT: 2,110,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | 10s 8s | 200K | 4.2M\nRAGOZZINI | 10d 5s | FOLD | 1.8M"}
+{"frame": 62, "corner": "NONE", "players": "NONE"}
+{"frame": 63, "players": "NONE", "corner": "NONE"}
+{"frame": 64, "players": "NONE", "corner": "NONE", "table": "HEADER: BLINDS 50K / 100K - 100K (BB)\nRAGOZZINI 1,810,000 SB\nAUSMUS 2,520,000 BB\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,200,000 D"}
+{"frame": 65, "players": "NONE", "corner": "OTHER: POKER"}
+{"frame": 66, "corner": "NONE", "players": "NONE"}
+{"frame": 67, "corner": "NONE", "players": "NONE", "table": "HEADER: BLINDS 50K / 100K - 100K (BB)\nRAGOZZINI 1,810,000 SB\nAUSMUS 2,520,000 BB\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,200,000 D"}
+{"frame": 68, "players": "NONE", "corner": "NONE"}
+{"frame": 69, "corner": "NONE", "players": "NONE"}
+{"frame": 70, "players": "NONE", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,810,000 SB\nAUSMUS 2,520,000 BB\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,200,000 D", "corner": "NONE"}
+{"frame": 71, "corner": "NONE", "players": "NONE"}
+{"frame": 72, "players": "NONE", "corner": "NONE"}
+{"frame": 73, "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,810,000 SB\nAUSMUS 2,520,000 BB\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,200,000 D", "corner": "NONE", "players": "NONE"}
+{"frame": 74, "corner": "NONE", "players": "NONE"}
+{"frame": 75, "corner": "NONE", "players": "NONE"}
+{"frame": 76, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,810,000 SB\nAUSMUS 2,520,000 BB\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,200,000 D", "players": "DAVIDSON | Ah 4c | |"}
+{"frame": 77, "players": "DAVIDSON | Ah 4c | | 6.2M", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 78, "players": "DAVIDSON | Ah 4c | | 6.2M", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 79, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGAZZINI 1,810,000 SB\nAUSMUS 2,520,000 BB\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,200,000 D", "players": "DAVIDSON | Ah 4c | F | 6.2M"}
+{"frame": 80, "players": "STRELITZ | Qc 2s | ? | ?", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 81, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qc 2s | FOLD | 10M\nNATIVIDAD | ?? ?? | (none) | (none)"}
+{"frame": 82, "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,810,000 SB\nAUSMUS 2,520,000 BB\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,200,000 D", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | Ac 6s | |"}
+{"frame": 83, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | Ac 6s | | 12M"}
+{"frame": 84, "players": "NATIVIDAD | Ac 6s | FOLD | 12M\nDIXON |  |  |", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 85, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 50K / 100K - 100K (BB)\nRAGOZZINI 1,810,000 SB\nAUSMUS 2,520,000 BB\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,200,000 D", "players": "DIXON | 9h 3d | (none) | (none)"}
+{"frame": 86, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | 9h 3d | (none) | 1.4M"}
+{"frame": 87, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | 9h 3d | | 1.4M"}
+{"frame": 88, "table": "HEADER: BLINDS 50K / 100K - 100K (BB)\nRAGOZZINI 1,810,000 SB\nAUSMUS 2,520,000 BB\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,200,000 D", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | 8h 8c | - | -"}
+{"frame": 89, "players": "SEPIOL | 8h 8c | | 4.2M", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 90, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | 8h 8c | | 4.2M"}
+{"frame": 91, "players": "SEPIOL | 8h 8c | | 4.2M", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGZZINI 1,810,000 SB\nAUSMUS 2,520,000 BB\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,200,000 D", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 92, "players": "SEPIOL | 8h 8c | | 4.2M", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 93, "players": "SEPIOL | 8h 8c | | 4.2M", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 94, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,810,000 SB\nAUSMUS 2,520,000 BB\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,200,000 D", "players": "SEPIOL | 8h 8c | | 4.2M"}
+{"frame": 95, "players": "SEPIOL | 8h 8c | | 4.2M", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 96, "players": "SEPIOL | 8h 8c | ?? | 4M", "corner": "POT: 45(partially obscured)\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 97, "corner": "POT: 450,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "RAGOZZINI | 10s 3s | | \nSEPIOL | 8h 8c | RAISE TO 200K | 4M", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,810,000 SB\nAUSMUS 2,520,000 BB\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,200,000 D"}
+{"frame": 98, "players": "RAGOZZINI | 10s 3s | | 1.8M\nSEPIOL | 8h 8c | RAISE TO 200K | 4M", "corner": "POT: 450,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 99, "players": "RAGOZZINI | 10s 3s | FOLD | 1.8M\nAUSMUS | ?? ?? | | \nSEPIOL | 8h 8c | RAISE TO 200K | 4M", "corner": "POT: 450,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 100, "players": "AUSMUS | 6c 4s | FOLD |\nSEPIOL | 8h 8c | \u2713 250K | 4.5M", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,810,000 SB\nAUSMUS 2,520,000 BB\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,200,000 D", "corner": "POT: 450,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 101, "players": "AUSMUS | 6c 4s | FOLD | 2.3M\nSEPIOL | 8h 8c | \u2713 250K | 4.5M", "corner": "POT: 450,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 102, "corner": "POT: 450,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | 6c 4s | FOLD | 2.3M\nSEPIOL | 8h 8c | \u2713 250K | 4.5M"}
+{"frame": 103, "corner": "POT: 450,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,810,000 SB\nAUSMUS 2,520,000 BB\nDAVIDSON 6,190,000\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,200,000 D", "players": "AUSMUS | 6c 4s | FOLD | 2.3M\nSEPIOL | 8h 8c | \u2713 250K | 4.5M"}
+{"frame": 104, "corner": "POT: 450,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | 6c 4s | FOLD | 2.3M\nSEPIOL | 8h 8c | \u2713 250K | 4.5M"}
+{"frame": 105, "corner": "NONE", "players": "NONE"}
+{"frame": 106, "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,760,000 D\nAUSMUS 2,320,000 SB\nDAVIDSON 6,190,000 BB\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "corner": "NONE", "players": "NONE"}
+{"frame": 107, "corner": "NONE", "players": "NONE"}
+{"frame": 108, "players": "NONE", "corner": "NONE"}
+{"frame": 109, "corner": "NONE", "players": "NONE", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGAZZINI 1,760,000 D\nAUSMUS 2,320,000 SB\nDAVIDSON 6,190,000 BB\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000"}
+{"frame": 110, "corner": "OTHER: pokerstars (partial, cut off at edge)", "players": "NONE"}
+{"frame": 111, "corner": "NONE", "players": "NONE"}
+{"frame": 112, "corner": "NONE", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,760,000 D\nAUSMUS 2,320,000 SB\nDAVIDSON 6,190,000 BB\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "players": "NONE"}
+{"frame": 113, "players": "NONE", "corner": "NONE"}
+{"frame": 114, "players": "NONE", "corner": "OTHER: pokerGO"}
+{"frame": 115, "corner": "OTHER: pokerGO", "table": "HEADER: BLINDS 50K / 100K - 100K (BB)\nRAGOZZINI 1,760,000 D\nAUSMUS 2,320,000 SB\nDAVIDSON 6,190,000 BB\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "players": "NONE"}
+{"frame": 116, "players": "NONE", "corner": "NONE"}
+{"frame": 117, "players": "STRELITZ | 10c 7s | |", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 118, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | 10c 7s | | 10M", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGZZINI 1,760,000 D\nAUSMUS 2,320,000 SB\nDAVIDSON 6,190,000 BB\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000"}
+{"frame": 119, "players": "STRELITZ | 10c 7s | FOLD | 10M\nNATIVIDAD | Kd 10s | |", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 120, "players": "NATIVIDAD | Kd 10s | | 12M", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 121, "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGAZZINI 1,760,000 D\nAUSMUS 2,320,000 SB\nDAVIDSON 6,190,000 BB\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "players": "NATIVIDAD | Kd 10s | | 12M", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 122, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | Kd 10s | FOLD | 12M\nDIXON | ?? ?? | |"}
+{"frame": 123, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | 9d 2h | |"}
+{"frame": 124, "table": "HEADER: BLINDS 50K / 100K - 100K (BB)\nRAGOZZINI 1,760,000 D\nAUSMUS 2,320,000 SB\nDAVIDSON 6,190,000 BB\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | 9d 2h | (none) | 1.4M"}
+{"frame": 125, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | 9d 2h | | 1.4M"}
+{"frame": 126, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | 10h 2s | FOLD |\nRAGOZZINI | ?? ?? | ? |"}
+{"frame": 127, "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,760,000 D\nAUSMUS 2,320,000 SB\nDAVIDSON 6,190,000 BB\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "RAGOZZINI | 8s 5d | |"}
+{"frame": 128, "players": "RAGOZZINI | 8s 5d | | 1.8M", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 129, "players": "RAGOZZINI | 8s 5d | | 1.8M", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 130, "players": "RAGOZZINI | 8s 5d | | 1.8M", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,760,000 D\nAUSMUS 2,320,000 SB\nDAVIDSON 6,190,000 BB\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000"}
+{"frame": 131, "players": "RAGOZZINI | 8s 5d | | 1.8M", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 132, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "RAGOZZINI | 8s 5d | | 1.8M"}
+{"frame": 133, "players": "RAGOZZINI | 8s 5d | | 1.8M", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,760,000 D\nAUSMUS 2,320,000 SB\nDAVIDSON 6,190,000 BB\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 134, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "RAGOZZINI | 8s 5d | - | 1.8M"}
+{"frame": 135, "players": "AUSMUS | Ks Jd | | \nRAGOZZINI | 8s 5d | FOLD | 1.8M", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 136, "players": "AUSMUS | Ks Jd | | 2.3M", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,760,000 D\nAUSMUS 2,320,000 SB\nDAVIDSON 6,190,000 BB\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000"}
+{"frame": 137, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Ks Jd | | 2.3M"}
+{"frame": 138, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | K\u0441 Jd | | 2.3M"}
+{"frame": 139, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGAZZINI 1,760,000 D\nAUSMUS 2,320,000 SB\nDAVIDSON 6,190,000 BB\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "players": "AUSMUS | Ks Jd | | 2.3M"}
+{"frame": 140, "players": "AUSMUS | Ks Jd | | 2.3M", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 141, "players": "AUSMUS | Ks Jd | | 2.3M", "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 142, "corner": "POT: 250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Ks Jd | | 2.3M", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGAZZINI 1,760,000 D\nAUSMUS 2,320,000 SB\nDAVIDSON 6,190,000 BB\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000"}
+{"frame": 143, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Ks Jd | CALL 50K | 2.2M"}
+{"frame": 144, "players": "AUSMUS | Ks Jd | CALL 50K | 2.2M\nDAVIDSON | Kh 3d | CHECK |", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 145, "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,760,000 D\nAUSMUS 2,320,000 SB\nDAVIDSON 6,190,000 BB\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Ks Jd | CALL 50K | 2.2M\nDAVIDSON | Kh 3d | CHECK | 6M"}
+{"frame": 146, "corner": "NONE", "players": "NONE"}
+{"frame": 147, "corner": "NONE", "players": "NONE"}
+{"frame": 148, "corner": "BOARD: 7c 8d Qd\nPOT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Ks Jd | 81% | 2.2M\nDAVIDSON | Kh 3d | 12% | 6M", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,760,000 D\nAUSMUS 2,320,000 SB\nDAVIDSON 6,190,000 BB\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000"}
+{"frame": 149, "players": "AUSMUS | Ks Jd | 81% | 2.2M\nDAVIDSON | Kh 3d | 12% | 6M", "corner": "BOARD: 7c 8d Qd\nPOT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 150, "players": "AUSMUS | Ks Jd | | 2.2M\nDAVIDSON | Kh 3d | | 6M", "corner": "BOARD: 7c 8d Qd\nPOT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 151, "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,760,000 D\nAUSMUS 2,320,000 SB\nDAVIDSON 6,190,000 BB\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "corner": "BOARD: 7c 8d Qd\nPOT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Ks Jd | CHECK | 2.2M\nDAVIDSON | Kh 3d | | 6M"}
+{"frame": 152, "corner": "BOARD: 7c 8d Qd\nPOT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Ks Jd | CHECK | 2.2M\nDAVIDSON | Kh 3d | CHECK | 6M"}
+{"frame": 153, "players": "NONE", "corner": "NONE"}
+{"frame": 154, "table": "NONE", "players": "The frame shows only the lower-left corner of the broadcast, with poker chips, two face-down cards, and a partial WSOP logo. There are no player boxes visible in this portion of the frame.\n\nNONE", "corner": "NONE"}
+{"frame": 155, "players": "AUSMUS | Ks Jd | 80% | 2.2M\nDAVIDSON | Kh 3d | 7% | 6M", "corner": "BOARD: 7c 8d Qd Qs\nPOT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 156, "corner": "BOARD: 7c 8d Qd Qs\nPOT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Ks Jd | 80% | 2.2M\nDAVIDSON | Kh 3d | 7% | 6M"}
+{"frame": 157, "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,760,000 D\nAUSMUS 2,320,000 SB\nDAVIDSON 6,190,000 BB\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "players": "AUSMUS | Ks Jd | 80% | 2.2M\nDAVIDSON | Kh 3d | 7% | 6M", "corner": "BOARD: 7c 8d Qd Qs\nPOT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 158, "players": "AUSMUS | Ks Jd | 80% | 2.2M\nDAVIDSON | Kh 3d | 7% | 6M", "corner": "BOARD: 7c 8d Qd Qs\nPOT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 159, "players": "AUSMUS | Ks Jd | CHECK | 2.2M\nDAVIDSON | Kh 3d | CHECK | 6M", "corner": "BOARD: 7c 8d Qd Qs\nPOT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 160, "table": "NONE", "players": "NONE", "corner": "NONE"}
+{"frame": 161, "corner": "BOARD: 7c 8d Qd Qs Kc\nPOT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Ks Jd | 100% | 2.2M\nDAVIDSON | Kh 3d | | 6M"}
+{"frame": 162, "players": "AUSMUS | Ks Jd | | 2.2M\nDAVIDSON | Kh 3d | | 6M", "corner": "BOARD: 7c 8d Qd Qs Kc\nPOT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 163, "corner": "BOARD: 7c 8d Qd Qs Kc\nPOT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,760,000 D\nAUSMUS 2,320,000 SB\nDAVIDSON 6,190,000 BB\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "players": "AUSMUS | Ks Jd | 100% | 2.2M\nDAVIDSON | Kh 3d | | 6M"}
+{"frame": 164, "players": "AUSMUS | Ks Jd | 100% | 2.2M\nDAVIDSON | Kh 3d | | 6M", "corner": "BOARD: 7c 8d Qd Qs Kc\nPOT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 165, "players": "AUSMUS | Ks Jd | 100% | 2.2M\nDAVIDSON | Kh 3d | | 6M", "corner": "BOARD: 7c 8d Qd Qs Kc\nPOT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 166, "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,760,000 D\nAUSMUS 2,320,000 SB\nDAVIDSON 6,190,000 BB\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "players": "AUSMUS | Ks Jd | | 2.2M\nDAVIDSON | Kh 3d | | 6M", "corner": "BOARD: 7c 8d Qd Qs Kc\nPOT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 167, "players": "AUSMUS | Ks Jd | | 2.2M\nDAVIDSON | Kh 3d | | 6M", "corner": "BOARD: 7c 8d Qd Qs Kc\nPOT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 168, "corner": "BOARD: 7c 8d Qd Qs Kc\nPOT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Ks Jd | | 2.2M\nDAVIDSON | Kh 3d | | 6M"}
+{"frame": 169, "corner": "BOARD: 7c 8d Qd Qs Kc\nPOT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Ks Jd | | 2.2M\nDAVIDSON | Kh 3d | | 6M", "table": "HEADER: BLINDS 50K / 100K - 100K (BB)\nRAGOZZINI 1,760,000 D\nAUSMUS 2,320,000 SB\nDAVIDSON 6,190,000 BB\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000"}
+{"frame": 170, "players": "AUSMUS | Ks Jd | 100% | 2.2M\nDAVIDSON | Kh 3d | | 6M", "corner": "BOARD: 7c 8d Qd Qs Kc\nPOT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 171, "players": "AUSMUS | Ks Jd | (none) | 2.2M\nDAVIDSON | Kh 3d | (none) | 6M", "corner": "BOARD: 7c 8d Qd Qs Kc\nPOT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 172, "players": "AUSMUS | Ks Jd | | 2.2M\nDAVIDSON | Kh 3d | | 6M", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,760,000 D\nAUSMUS 2,320,000 SB\nDAVIDSON 6,190,000 BB\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "corner": "BOARD: 7c 8d Qd Qs Kc\nPOT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 173, "corner": "BOARD: 7c 8d Qd Qs Kc\nPOT: 500,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Ks Jd | BET 200K | 2M\nDAVIDSON | Kh 3d | | 6M"}
+{"frame": 174, "players": "AUSMUS | Ks Jd | \u2713 400K | 2.7M\nDAVIDSON | Kh 3d | CALL 200K | 5.8M", "corner": "BOARD: 7c 8d Qd Qs Kc\nPOT: 700,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 175, "corner": "BOARD: 7c 8d Qd Qs Kc\nPOT: 700,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,760,000 D\nAUSMUS 2,320,000 SB\nDAVIDSON 6,190,000 BB\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "players": "AUSMUS | Ks Jd | \u2713 400K | 2.7M\nDAVIDSON | Kh 3d | CALL 200K | 5.8M"}
+{"frame": 176, "players": "AUSMUS | Ks Jd | \u2713 400K | 2.7M\nDAVIDSON | Kh 3d | CALL 200K | 5.8M", "corner": "BOARD: 7c 8d Qd Qs Kc\nPOT: 700,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 177, "players": "AUSMUS | Ks Jd | \u2713 400K | 2.7M\nDAVIDSON | Kh 3d | CALL 200K | 5.8M", "corner": "BOARD: 7c 8d Qd Qs Kc\nPOT: 700,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 178, "players": "AUSMUS | Ks Jd | \u2713 400K | 2.7M\nDAVIDSON | Kh 3d | CALL 200K | 5.8M", "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,760,000 D\nAUSMUS 2,320,000 SB\nDAVIDSON 6,190,000 BB\nSTRELITZ 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "corner": "BOARD: 7c 8d Qd Qs Kc\nPOT: 700,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 179, "players": "NONE", "corner": "NONE"}
+{"frame": 180, "corner": "NONE", "players": "NONE"}
+{"frame": 181, "table": "HEADER: BLINDS 50K/100K - 100K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,790,000 SB\nSTRELITZ 10,145,000 BB\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "corner": "NONE", "players": "NONE"}
+{"frame": 182, "players": "NONE", "corner": "NONE"}
+{"frame": 183, "corner": "OTHER: 90", "players": "NONE"}
+{"frame": 184, "players": "NONE", "table": "NONE", "corner": "NONE"}
+{"frame": 185, "corner": "NONE", "players": "NONE"}
+{"frame": 186, "players": "NONE", "corner": "NONE"}
+{"frame": 187, "table": "NONE", "players": "NONE", "corner": "NONE"}
+{"frame": 188, "corner": "NONE", "players": "NONE"}
+{"frame": 189, "corner": "NONE", "players": "NONE"}
+{"frame": 190, "table": "NONE", "players": "NONE", "corner": "NONE"}
+{"frame": 191, "corner": "NONE", "players": "NONE"}
+{"frame": 192, "players": "NONE", "corner": "NONE"}
+{"frame": 193, "corner": "I can't make out any community cards, pot amount, or readable overlay text in this frame. The visible elements are chip stacks, table rail branding (\"pokerGO\" logos), and a partial card edge, but no graphics that fit the requested fields.\n\nNONE", "table": "HEADER: BLINDS 50K / 100K - 100K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,790,000 SB\nSTRELITZ 10,145,000 BB\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "players": "NONE"}
+{"frame": 194, "corner": "OTHER: pokerGO", "players": "NONE"}
+{"frame": 195, "corner": "OTHER: PokerGO", "players": "NONE"}
+{"frame": 196, "corner": "OTHER: pokerGO", "players": "NONE", "table": "HEADER: BLINDS 60K / 100K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,790,000 SB\nSTRELITZ 10,145,000 BB\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000"}
+{"frame": 197, "corner": "I can't make out any readable graphics in this lower-right corner. The visible text is only the \"pokerGO\" logo on the table felt and the logo at the bottom edge, which is not a board, pot, or event label. The felt area shows no community cards, and no pot amount is legible.\n\nNONE", "players": "NONE"}
+{"frame": 198, "corner": "I can't make out any readable community card ranks or suits, pot amount, or other graphic text clearly enough to transcribe reliably. The lower-right area shows a dark felt table with a faint card-like element and a partially visible chip graphic, but no legible overlay text.\n\nNONE", "players": "NONE"}
+{"frame": 199, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,790,000 SB\nSTRELITZ 10,145,000 BB\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | 9d 4h | - | -"}
+{"frame": 200, "players": "NATIVIDAD | ?? ?? | FOLD | 12M\nDIXON | Jc 2c | |", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 201, "players": "DIXON | Jc 2c | - | 1.4M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 202, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,790,000 SB\nSTRELITZ 10,145,000 BB\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Jc 2c | FOLD | 1.4M\nSEPIOL |  ?? ?? |  |"}
+{"frame": 203, "players": "SEPIOL | Kd 7d | |", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 204, "players": "SEPIOL | Kd 7d | | 4.5M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 205, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,790,000 SB\nSTRELITZ 10,145,000 BB\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Kd 7d | | 4.5M"}
+{"frame": 206, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Kd 7d | | 4.5M"}
+{"frame": 207, "players": "SEPIOL | Kd 7d | | 4.5M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 208, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,790,000 SB\nSTRELITZ 10,145,000 BB\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Kd 7d | | 4.5M"}
+{"frame": 209, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Kd 7d | | 4.5M"}
+{"frame": 210, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Kd 7d | | 4.5M"}
+{"frame": 211, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,790,000 SB\nSTRELITZ 10,145,000 BB\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "players": "SEPIOL | Kd 7d | RAISE TO 250K | 4.2M\nRAGOZZINI | 8c 4s | |"}
+{"frame": 212, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Kd 7d | RAISE TO 250K | 4.2M\nRAGOZZINI | 8c 4s | | 1.8M"}
+{"frame": 213, "players": "SEPIOL | Kd 7d | RAISE TO 250K | 4.2M\nRAGOZZINI | 8c 4s | FOLD | 1.8M\nAUSMUS | ?? ?? | |", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 214, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,790,000 SB\nSTRELITZ 10,145,000 BB\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "players": "DAVIDSON | Kc 4d | ? | ?\nSEPIOL | Kd 7d | RAISE TO 250K | 4.2M"}
+{"frame": 215, "players": "DAVIDSON | Kc 4d | FOL | 5.7M\nSEPIOL | Kd 7d | RAISE TO 250K | 4.2M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 216, "players": "STRELITZ | As 9s | 61% | \nSEPIOL | Kd 7d | RAISE TO 250K | 4.2M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 217, "players": "STRELITZ | As 9s | | 9.9M\nSEPIOL | Kd 7d | RAISE TO 250K | 4.2M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,790,000 SB\nSTRELITZ 10,145,000 BB\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000"}
+{"frame": 218, "players": "STRELITZ | As 9s | | 9.9M\nSEPIOL | Kd 7d | RAISE TO 250K | 4.2M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 219, "players": "STRELITZ | As 9s | | 9.9M\nSEPIOL | Kd 7d | RAISE TO 250K | 4.2M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 220, "players": "STRELITZ | As 9s | | 9.9M\nSEPIOL | Kd 7d | RAISE TO 250K | 4.2M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,790,000 SB\nSTRELITZ 10,145,000 BB\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 221, "players": "STRELITZ | As 9s | | 9.9M\nSEPIOL | Kd 7d | RAISE TO 250K | 4.2M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 222, "players": "STRELITZ | As 9s | CALL 130K | 9.8M\nSEPIOL | Kd 7d | RAISE TO 250K | 4.2M", "corner": "POT: 680,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 223, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS D 2,720,000\nDAVIDSON SB 5,790,000\nSTRELITZ BB 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "corner": "POT: 680,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | As 9s | CALL 130K | 9.8M\nSEPIOL | Kd 7d | RAISE TO 250K | 4.2M"}
+{"frame": 224, "players": "NONE", "corner": "NONE"}
+{"frame": 225, "corner": "BOARD: 7c 8h 3c\nPOT: 680,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | As 9s | 27% | 9.8M\nSEPIOL | Kd 7d | 73% | 4.2M"}
+{"frame": 226, "players": "STRELITZ | As 9s | CHECK | 9.8M\nSEPIOL | Kd 7d | | 4.2M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGAZZINI 1,760,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,790,000 SB\nSTRELITZ 10,145,000 BB\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "corner": "BOARD: 7c 8h 3c\nPOT: 680,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 227, "corner": "BOARD: 7c 8h 3c\nPOT: 680,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | As 9s | CHECK | 9.8M\nSEPIOL | Kd 7d | | 4.2M"}
+{"frame": 228, "players": "STRELITZ | As 9s | CHECK | 9.8M\nSEPIOL | Kd 7d | | 4.2M", "corner": "BOARD: 7c 8h 3c\nPOT: 680,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 229, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGAZZINI 1,760,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,790,000 SB\nSTRELITZ 10,145,000 BB\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "players": "STRELITZ | As 9s | CHECK | 9.8M\nSEPIOL | Kd 7d | | 4.2M", "corner": "BOARD: 7c 8h 3c\nPOT: 680,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 230, "corner": "BOARD: 7c 8h 3c\nPOT: 680,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | As 9s | CHECK | 9.8M\nSEPIOL | Kd 7d | | 4.2M"}
+{"frame": 231, "corner": "BOARD: 7c 8h 3c\nPOT: 680,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | As 9s | CHECK | 9.8M\nSEPIOL | Kd 7d | | 4.2M"}
+{"frame": 232, "corner": "BOARD: 7c 8h 3c\nPOT: 680,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | As 9s | CHECK | 9.8M\nSEPIOL | Kd 7d | | 4.2M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS D 2,720,000\nDAVIDSON SB 5,790,000\nSTRELITZ BB 10,145,000\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000"}
+{"frame": 233, "players": "STRELITZ | As 9s | CHECK | 9.8M\nSEPIOL | Kd 7d | | 4.2M", "corner": "BOARD: 7c 8h 3c\nPOT: 680,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 234, "players": "STRELITZ | As 9s | CHECK | 9.8M\nSEPIOL | Kd 7d | | 4.2M", "corner": "BOARD: 7c 8h 3c\nPOT: 680,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 235, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,790,000 SB\nSTRELITZ 10,145,000 BB\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "players": "STRELITZ | As 9s | CHECK | 9.8M\nSEPIOL | Kd 7d | | 4.2M", "corner": "BOARD: 7c 8h 3c\nPOT: 680,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 236, "corner": "BOARD: 7c 8h 3c\nPOT: 680,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | As 9s | CHECK | 9.8M\nSEPIOL | Kd 7d | | 4.2M"}
+{"frame": 237, "corner": "BOARD: 7c 8h 3c\nPOT: 680,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | As 9s | CHECK | 9.8M\nSEPIOL | Kd 7d | | 4.2M"}
+{"frame": 238, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGAZZINI 1,760,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,790,000 SB\nSTRELITZ 10,145,000 BB\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000", "players": "STRELITZ | As 9s | CHECK | 9.8M\nSEPIOL | Kd 7d | | 4.2M", "corner": "BOARD: 7c 8h 3c\nPOT: 680,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 239, "corner": "BOARD: 7c 8h 3c\nPOT: 680,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | As 9s | CHECK | 9.8M\nSEPIOL | Kd 7d | | 4.2M"}
+{"frame": 240, "players": "STRELITZ | As 9s | CHECK | 9.8M\nSEPIOL | Kd 7d | BET 325K | 3.9M", "corner": "BOARD: 7c 8h 3c\nPOT: 1,005,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 241, "corner": "BOARD: 7c 8h 3c\nPOT: 1,005,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | As 9s | FOLD | 9.8M\nSEPIOL | Kd 7d | \u2713 430K | 4.9M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,790,000 SB\nSTRELITZ 10,145,000 BB\nNATIVIDAD 12,080,000\nDIXON 1,435,000\nSEPIOL 4,450,000"}
+{"frame": 242, "players": "STRELITZ | As 9s | FOLD | 9.8M\nSEPIOL | Kd 7d | \u2713 430K | 4.9M", "corner": "BOARD: 7c 8h 3c\nPOT: 1,005,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 243, "corner": "POT: 1,005,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | As 9s | FOLD | 9.8M\nSEPIOL | Kd 7d | \u2713 430K | 4.9M"}
+{"frame": 244, "corner": "OTHER: PokerStars", "players": "NONE", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000"}
+{"frame": 245, "corner": "OTHER: pokerGO", "players": "NONE"}
+{"frame": 246, "corner": "OTHER: poker", "players": "NONE"}
+{"frame": 247, "players": "NONE", "corner": "NONE", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000"}
+{"frame": 248, "players": "NONE", "corner": "NONE"}
+{"frame": 249, "players": "NONE", "corner": "NONE"}
+{"frame": 250, "players": "NONE", "corner": "OTHER: PokerGO (partial, cropped)", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000"}
+{"frame": 251, "corner": "NONE", "players": "NONE"}
+{"frame": 252, "players": "NONE", "corner": "OTHER: PokerGO (partial, cut off)"}
+{"frame": 253, "players": "NONE", "corner": "OTHER: PokerGO (partially visible, \"...our\" / \"poker\" logos on the table rail)", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 5,730,000 D\nSTRELITZ 9,775,000 SB\nNATIVIDAD 12,080,000 BB\nDIXON 1,435,000\nSEPIOL 4,880,000"}
+{"frame": 254, "corner": "OTHER: PokerGO", "players": "NONE"}
+{"frame": 255, "players": "NONE", "corner": "OTHER: PokerGO-style table branding (partial, illegible)"}
+{"frame": 256, "players": "NONE", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000", "corner": "OTHER: PokerGO (partial, cropped)"}
+{"frame": 257, "players": "NONE", "corner": "OTHER: PokerGO (partially visible logo text, cropped)"}
+{"frame": 258, "corner": "OTHER: PokerGO\nOTHER: pokerGO (partial, repeated branding on wall)", "players": "NONE"}
+{"frame": 259, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000", "players": "NONE", "corner": "NONE"}
+{"frame": 260, "players": "NONE", "corner": "OTHER: PokerGO (partial text, cut off at top-left)"}
+{"frame": 261, "corner": "NONE", "players": "DIXON | ?? ?? | |"}
+{"frame": 262, "players": "DIXON | Ah 3h | |", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON (D) 5,730,000\nSTRELITZ (SB) 9,775,000\nNATIVIDAD (BB) 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000"}
+{"frame": 263, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ad 3h | | 1.4M"}
+{"frame": 264, "players": "DIXON | Ah 3h | (empty) | 1.4M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 265, "players": "DIXON | Ah 3h | | 1.4M", "corner": "POT: 300,000\nOTHER: POT / 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000"}
+{"frame": 266, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ah 3h | | 1.4M"}
+{"frame": 267, "players": "DIXON | Ah 3h | (empty) | 1.4M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 268, "players": "DIXON | Ah 3h | | 1.4M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 5,730,000 D\nSTRELITZ 9,775,000 SB\nNATIVIDAD 12,080,000 BB\nDIXON 1,435,000\nSEPIOL 4,880,000"}
+{"frame": 269, "players": "DIXON | Ah 3h | | 1.4M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 270, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ah 3h | | 1.4M"}
+{"frame": 271, "players": "DIXON | Ah 3h | | 1.4M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000"}
+{"frame": 272, "players": "DIXON | Ah 3h | | 1.4M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 273, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ah 3h | | 1.4M"}
+{"frame": 274, "players": "DIXON | Ah 3h | FOLD | 1.4M\nSEPIOL | ?? ?? | |", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 5,730,000 D\nSTRELITZ 9,775,000 SB\nNATIVIDAD 12,080,000 BB\nDIXON 1,435,000\nSEPIOL 4,880,000", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 275, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | 10c 5c |  |"}
+{"frame": 276, "players": "DIXON | Ah 3h | | 1.4M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 277, "players": "DIXON | Ah 3h | CALL 120K | 1.3M\nSEPIOL | 10c 5c | FOLD |\nRAGOZZINI | ?? ?? | |", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON (D) 5,730,000\nSTRELITZ (SB) 9,775,000\nNATIVIDAD (BB) 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000", "corner": "POT: 420,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 278, "players": "DIXON | Ah 3h | CALL 120K | 1.3M\nRAGOZZINI | Qc 8s | FOLD |\nAUSMUS | ?? ?? | 45% |", "corner": "POT: 420,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 279, "players": "DIXON | Ah 3h | CALL 120K | 1.3M\nAUSMUS | 8c 6c | FOLD |\nDAVIDSON | ?? ?? | |", "corner": "POT: 420,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 280, "players": "DIXON | Ah 3h | CALL 120K | 1.3M\nDAVIDSON | 8h 6d | |", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000", "corner": "POT: 420,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 281, "corner": "POT: 420,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ah 3h | CALL 120K | 1.3M\nDAVIDSON | 8h 6d | | 5.7M"}
+{"frame": 282, "corner": "POT: 420,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ah 3h | CALL 120K | 1.3M\nDAVIDSON | 8h 6d | | 5.7M"}
+{"frame": 283, "players": "STRELITZ | Qs Jc | | \nDIXON | Ah 3h | CALL 120K | 1.3M\nDAVIDSON | 8h 6d | FOLD | 5.7M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000", "corner": "POT: 420,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 284, "players": "STRELITZ | Qs Jc | 41% | 9.7M\nDIXON | Ah 3h | CALL 120K | 1.3M", "corner": "POT: 420,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 285, "players": "STRELITZ | Qs Jc | 41% | 9.7M\nDIXON | Ah 3h | 59% | 1.3M | CALL 120K", "corner": "POT: 420,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 286, "corner": "POT: 420,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000", "players": "STRELITZ | Qs Jc | | 9.7M\nDIXON | Ah 3h | CALL 120K | 1.3M"}
+{"frame": 287, "players": "STRELITZ | Qs Jc | 41% | 9.7M\nDIXON | Ah 3h | 59% CALL 120K | 1.3M", "corner": "POT: 420,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 288, "players": "STRELITZ | Qs Jc | 41% | 9.7M\nDIXON | Ah 3h | CALL 120K | 1.3M", "corner": "POT: 420,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 289, "players": "STRELITZ | Qs Jc | 41% | 9.7M\nDIXON | Ah 3h | 59% | 1.3M | CALL 120K", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 5,730,000 D\nSTRELITZ 9,775,000 SB\nNATIVIDAD 12,080,000 BB\nDIXON 1,435,000\nSEPIOL 4,880,000", "corner": "POT: 420,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 290, "corner": "POT: 420,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qs Jc | 41% | 9.7M\nDIXON | Ah 3h | CALL 120K | 1.3M"}
+{"frame": 291, "players": "STRELITZ | Qs Jc | 41% | 9.7M\nDIXON | Ah 3h | CALL 120K | 1.3M", "corner": "POT: 420,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 292, "players": "STRELITZ | Qs Jc | 41% | 9.7M\nDIXON | Ah 3h | CALL 120K | 1.3M", "table": "HEADER: BLINDS 60K/120K | BB ANTE 120K\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000", "corner": "POT: 420,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 293, "players": "STRELITZ | Qs Jc | | 9.7M\nDIXON | Ah 3h | CALL 120K | 1.3M", "corner": "POT: 420,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 294, "corner": "POT: 420,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qs Jc | | 9.7M\nDIXON | Ah 3h | CALL 120K | 1.3M"}
+{"frame": 295, "corner": "POT: 420,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000", "players": "STRELITZ | Qs Jc | | 9.7M\nDIXON | Ah 3h | CALL 120K | 1.3M"}
+{"frame": 296, "players": "STRELITZ | Qs Jc | | 9.7M\nDIXON | Ah 3h | CALL 120K | 1.3M", "corner": "POT: 420,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 297, "players": "STRELITZ | Qs Jc | 41% | 9.7M\nDIXON | Ah 3h | 59% CALL 120K | 1.3M", "corner": "POT: 420,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 298, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000", "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | (none) | (none)\nDIXON | Ah 3h | CALL 120K | 1.3M"}
+{"frame": 299, "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M", "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 300, "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M"}
+{"frame": 301, "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000"}
+{"frame": 302, "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M"}
+{"frame": 303, "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | (none) | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M"}
+{"frame": 304, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000", "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M", "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 305, "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M"}
+{"frame": 306, "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | (none) | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M", "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 307, "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000", "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 308, "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M"}
+{"frame": 309, "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | (none) | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M"}
+{"frame": 310, "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000", "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 311, "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M"}
+{"frame": 312, "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M"}
+{"frame": 313, "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M", "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000"}
+{"frame": 314, "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M", "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 315, "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M", "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 316, "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000", "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | (no action shown) | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M"}
+{"frame": 317, "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M", "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 318, "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M"}
+{"frame": 319, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000", "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M", "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 320, "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M", "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 321, "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M", "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 322, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000", "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M"}
+{"frame": 323, "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M"}
+{"frame": 324, "corner": "POT: 480,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | | 12M\nDIXON | Ah 3h | CALL 120K | 1.3M"}
+{"frame": 325, "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | RAISE TO 725K | 11M\nDIXON | Ah 3h | CALL 120K | 1.3M", "corner": "POT: 1,085,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000"}
+{"frame": 326, "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | RAISE TO 725K | 11M\nDIXON | Ah 3h | CALL 120K | 1.3M", "corner": "POT: 1,085,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 327, "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | RAISE TO 725K | 11M\nDIXON | Ah 3h | CALL 120K | 1.3M", "corner": "POT: 1,085,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 328, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000", "corner": "POT: 1,085,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | RAISE TO 725K | 11M\nDIXON | Ah 3h | CALL 120K | 1.3M"}
+{"frame": 329, "corner": "POT: 1,085,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | RAISE TO 725K | 11M\nDIXON | Ah 3h | CALL 120K | 1.3M"}
+{"frame": 330, "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | RAISE TO 725K | 11M\nDIXON | Ah 3h | CALL 120K | 1.3M", "corner": "POT: 1,085,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 331, "corner": "POT: 1,085,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | RAISE TO 725K | 11M\nDIXON | Ah 3h | CALL 120K | 1.3M", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000"}
+{"frame": 332, "corner": "POT: 1,085,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | RAISE TO 725K | 11M\nDIXON | Ah 3h | CALL 120K | 1.3M"}
+{"frame": 333, "corner": "POT: 1,085,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | RAISE TO 725K | 11M\nDIXON | Ah 3h | CALL 120K | 1.3M"}
+{"frame": 334, "table": "HEADER: BLINDS 60K/120K | BB 120K\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON D 5,730,000\nSTRELITZ SB 9,775,000\nNATIVIDAD BB 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000", "corner": "POT: 1,085,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | RAISE TO 725K | 11M\nDIXON | Ah 3h | CALL 120K | 1.3M"}
+{"frame": 335, "players": "STRELITZ | Qs Jc | CALL 60K | 9.7M\nNATIVIDAD | As Kc | RAISE TO 725K | 11M\nDIXON | Ah 3h | FOLD | 1.3M", "corner": "POT: 1,085,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 336, "corner": "POT: 1,085,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Qs Jc | FOLD | 9.7M\nNATIVIDAD | As Kc | \u2713 240K | 12M"}
+{"frame": 337, "corner": "POT: 1,085,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON (D) 5,730,000\nSTRELITZ (SB) 9,775,000\nNATIVIDAD (BB) 12,080,000\nDIXON 1,435,000\nSEPIOL 4,880,000", "players": "STRELITZ | Qs Jc | FOLD | 9.7M\nNATIVIDAD | As Kc | \u2713 240K | 12M"}
+{"frame": 338, "players": "STRELITZ | Qs Jc | FOLD | 9.7M\nNATIVIDAD | As Kc | \u2713 240K | 12M", "corner": "POT: 1,085,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 339, "players": "STRELITZ | Qs Jc | FOLD | 9.7M\nNATIVIDAD | As Kc | \u2713 240K | 12M", "corner": "POT: 1,085,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 340, "corner": "POT: 1,085,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 5,730,000\nSTRELITZ 9,655,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,315,000 BB\nSEPIOL 4,880,000", "players": "STRELITZ | Qs Jc | FOLD | 9.7M\nNATIVIDAD | As Kc | \u2713 240K | 12M"}
+{"frame": 341, "corner": "OTHER: pokerGO", "players": "I can't read any player name tags, cards, actions, or stack counts in this frame. The visible content is the backs of several people's heads and a cap with a partial logo, and there are no on-screen player boxes in view.\n\nNONE"}
+{"frame": 342, "corner": "NONE", "players": "NONE"}
+{"frame": 343, "corner": "OTHER: Poker", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 5,730,000\nSTRELITZ 9,655,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,315,000 BB\nSEPIOL 4,880,000", "players": "NONE"}
+{"frame": 344, "players": "NONE", "corner": "OTHER: poker"}
+{"frame": 345, "corner": "OTHER: Poker branding (partial logo text, not legible in full)", "players": "NONE"}
+{"frame": 346, "corner": "OTHER: poker", "players": "NONE", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 5,730,000\nSTRELITZ 9,655,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,315,000 BB\nSEPIOL 4,880,000"}
+{"frame": 347, "corner": "NONE", "players": "NONE"}
+{"frame": 348, "players": "NONE", "corner": "NONE"}
+{"frame": 349, "corner": "OTHER: pokerGO", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 5,730,000\nSTRELITZ 9,655,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,315,000 BB\nSEPIOL 4,880,000", "players": "NONE"}
+{"frame": 350, "players": "NONE", "corner": "OTHER: PokerGO"}
+{"frame": 351, "players": "NONE", "corner": "OTHER: poker"}
+{"frame": 352, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 5,730,000\nSTRELITZ D 9,655,000\nNATIVIDAD SB 12,320,000\nDIXON BB 1,315,000\nSEPIOL 4,880,000", "corner": "OTHER: PokerGO", "players": "NONE"}
+{"frame": 353, "corner": "NONE", "players": "NONE"}
+{"frame": 354, "corner": "NONE", "players": "SEPIOL | ?? ?? | |"}
+{"frame": 355, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 5,730,000\nSTRELITZ 9,655,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,315,000 BB\nSEPIOL 4,880,000", "players": "SEPIOL | 3c 2d | |", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 356, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | 3c 2d | | 4.9M"}
+{"frame": 357, "players": "SEPIOL | 3c 2d | | 4.9M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 358, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | 3c 2d | | 4.9M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 5,730,000\nSTRELITZ 9,655,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,315,000 BB\nSEPIOL 4,880,000"}
+{"frame": 359, "players": "SEPIOL | 3c 2d | FOLD | 4.9M\nRAGOZZINI | 9c 4s | FOLD |\nAUSMUS | ?? ?? |  |", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 360, "players": "AUSMUS | 9s 7c | (empty) | (empty)", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 361, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 5,730,000\nSTRELITZ 9,655,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,315,000 BB\nSEPIOL 4,880,000", "players": "AUSMUS | 9s 7c | FOLD | 2.7M\nDAVIDSON | ?? ?? | (no action shown) |"}
+{"frame": 362, "players": "DAVIDSON | As 5d | |", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 363, "players": "DAVIDSON | As 5d | | 5.7M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 364, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 5,730,000\nSTRELITZ 9,655,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,315,000 BB\nSEPIOL 4,880,000", "players": "DAVIDSON | As 5d | | 5.7M"}
+{"frame": 365, "players": "DAVIDSON | As 5d | ? | 5.7M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 366, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 5d | | 5.7M"}
+{"frame": 367, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 5,730,000\nSTRELITZ 9,655,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,315,000 BB\nSEPIOL 4,880,000", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 5d | | 5.7M"}
+{"frame": 368, "players": "DAVIDSON | As 5d | RAISE TO 250K | 5.5M\nSTRELITZ | Jh 6h | |", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 369, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 5d | RAISE TO 250K | 5.5M\nSTRELITZ | Jh 6h | | 9.7M"}
+{"frame": 370, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | Ad 2s | | 21%\nDAVIDSON | As 5d | RAISE TO 250K | 5.5M", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 5,730,000\nSTRELITZ 9,655,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,315,000 BB\nSEPIOL 4,880,000"}
+{"frame": 371, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | Ad 2s | | 12M\nDAVIDSON | As 5d | RAISE TO 250K | 5.5M"}
+{"frame": 372, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | Ad 2s | | 12M\nDAVIDSON | As 5d | RAISE TO 250K | 5.5M"}
+{"frame": 373, "players": "NATIVIDAD | Ad 2s | | 12M\nDAVIDSON | As 5d | RAISE TO 250K | 5.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 5,730,000\nSTRELITZ 9,655,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,315,000 BB\nSEPIOL 4,880,000"}
+{"frame": 374, "players": "NATIVIDAD | Ad 2s | | 12M\nDAVIDSON | As 5d | RAISE TO 250K | 5.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 375, "players": "NATIVIDAD | Ad 2s | | 12M\nDAVIDSON | As 5d | RAISE TO 250K | 5.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 376, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 5,730,000\nSTRELITZ 9,655,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,315,000 BB\nSEPIOL 4,880,000", "players": "NATIVIDAD | Ad 2s | | 12M\nDAVIDSON | As 5d | RAISE TO 250K | 5.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 377, "players": "NATIVIDAD | Ad 2s | | 12M\nDAVIDSON | As 5d | RAISE TO 250K | 5.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 378, "players": "NATIVIDAD | Ad 2s | | 12M\nDAVIDSON | As 5d | RAISE TO 250K | 5.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 379, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 5,730,000\nSTRELITZ 9,655,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,315,000 BB\nSEPIOL 4,880,000", "players": "NATIVIDAD | Ad 2s | | 12M\nDAVIDSON | As 5d | RAISE TO 250K | 5.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 380, "players": "NATIVIDAD | Ad 2s | | 12M\nDAVIDSON | As 5d | RAISE TO 250K | 5.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 381, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | Ad 2s | | 12M\nDAVIDSON | As 5d | RAISE TO 250K | 5.5M"}
+{"frame": 382, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 5,730,000\nSTRELITZ D 9,655,000\nNATIVIDAD SB 12,320,000\nDIXON BB 1,315,000\nSEPIOL 4,880,000", "players": "NATIVIDAD | Ad 2s | | 12M\nDAVIDSON | As 5d | RAISE TO 250K | 5.5M"}
+{"frame": 383, "players": "NATIVIDAD | Ad 2s | | 12M\nDAVIDSON | As 5d | RAISE TO 250K | 5.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 384, "players": "NATIVIDAD | Ad 2s | FOLD | 12M\nDIXON | ?? ?? | | \nDAVIDSON | As 5d | RAISE TO 250K | 5.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 385, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 5,730,000\nSTRELITZ D 9,655,000\nNATIVIDAD SB 12,320,000\nDIXON BB 1,315,000\nSEPIOL 4,880,000", "players": "DIXON | Td 5s | | \nDAVIDSON | As 5d | RAISE TO 250K | 5.5M"}
+{"frame": 386, "players": "DIXON | 10d 5s | (none) | 1.1M\nDAVIDSON | As 5d | RAISE TO 250K | 5.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 387, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | 10d 5s | FOLD | 1.1M\nDAVIDSON | As 5d | \u2713 300K | 6M"}
+{"frame": 388, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | 10d 5s | FOLD | 1.1M\nDAVIDSON | As 5d | \u2713 300K | 6M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 5,730,000\nSTRELITZ 9,655,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,315,000 BB\nSEPIOL 4,880,000"}
+{"frame": 389, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | 10d 5s | FOLD | 1.1M\nDAVIDSON | As 5d | \u2713 300K | 6M"}
+{"frame": 390, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | 10d 5s | FOLD | 1.1M\nDAVIDSON | As 5d | \u2713 300K | 6M"}
+{"frame": 391, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 5,730,000\nSTRELITZ 9,655,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,315,000 BB\nSEPIOL 4,880,000", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | 10d 5s | FOLD | 1.1M\nDAVIDSON | As 5d | \u2713 300K | 6M"}
+{"frame": 392, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | 10d 5s | FOLD | 1.1M\nDAVIDSON | As 5d | \u2713 300K | 6M"}
+{"frame": 393, "players": "DIXON | Td 5s | FOLD | 1.1M\nDAVIDSON | As 5d | \u2713 300K | 6M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 394, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 5,730,000\nSTRELITZ 9,655,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,315,000 BB\nSEPIOL 4,880,000", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Td 5s | FOLD | 1.1M\nDAVIDSON | As 5d | \u2713 300K | 6M"}
+{"frame": 395, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | 10d 5s | FOLD | 1.1M\nDAVIDSON | As 5d | 300K | 6M"}
+{"frame": 396, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | 10d 5s | FOLD | 1.1M\nDAVIDSON | As 5d | 300K | 6M"}
+{"frame": 397, "players": "NONE", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 6,030,000\nSTRELITZ 9,655,000\nNATIVIDAD 12,260,000 D\nDIXON 1,075,000 SB\nSEPIOL 4,880,000 BB", "corner": "OTHER: poker60"}
+{"frame": 398, "corner": "OTHER: pokerGO", "players": "NONE"}
+{"frame": 399, "players": "NONE", "corner": "OTHER: pokerGO"}
+{"frame": 400, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 6,030,000\nSTRELITZ 9,655,000\nNATIVIDAD 12,260,000 D\nDIXON 1,075,000 SB\nSEPIOL 4,880,000 BB", "corner": "OTHER: pokerGO", "players": "NONE"}
+{"frame": 401, "players": "NONE", "corner": "NONE"}
+{"frame": 402, "corner": "OTHER: pokerGO", "players": "NONE"}
+{"frame": 403, "corner": "NONE", "players": "NONE", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 6,030,000\nSTRELITZ 9,655,000\nNATIVIDAD 12,260,000 D\nDIXON 1,075,000 SB\nSEPIOL 4,880,000 BB"}
+{"frame": 404, "corner": "NONE", "players": "NONE"}
+{"frame": 405, "players": "RAGOZZINI | Js 6c | |", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 406, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 6,030,000\nSTRELITZ 9,655,000\nNATIVIDAD 12,260,000 D\nDIXON 1,075,000 SB\nSEPIOL 4,880,000 BB", "players": "RAGOZZINI | Js 6c | | 1.8M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 407, "players": "RAGOZZINI | Js 6c | | 1.8M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 408, "players": "RAGOZZINI | Js 6c | | 1.8M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 409, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 6,030,000\nSTRELITZ 9,655,000\nNATIVIDAD 12,260,000 D\nDIXON 1,075,000 SB\nSEPIOL 4,880,000 BB", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "RAGOZZINI | Js 6c | FOLD | 1.8M\nAUSMUS | ?? | |"}
+{"frame": 410, "players": "AUSMUS | 8d 6h | |", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 411, "players": "AUSMUS | 8d 6h | FOLD | 2.7M\nDAVIDSON | 5h 3c | ... |", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 412, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | 5h 3c | | 6M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 6,030,000\nSTRELITZ 9,655,000\nNATIVIDAD 12,260,000 D\nDIXON 1,075,000 SB\nSEPIOL 4,880,000 BB"}
+{"frame": 413, "players": "DAVIDSON | 5h 3c | | 6M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 414, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | 5h 3c | |  6M"}
+{"frame": 415, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 6,030,000\nSTRELITZ 9,655,000\nNATIVIDAD 12,260,000 D\nDIXON 1,075,000 SB\nSEPIOL 4,880,000 BB", "players": "DAVIDSON | 5h 3c | FOLD | 6M\nSTRELITZ | Ks 5s | |"}
+{"frame": 416, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "Strelitz | Ks 5s | | 9.7M"}
+{"frame": 417, "players": "STRELITZ | Ks 5s | - | 9.7M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 418, "corner": "NONE", "players": "NONE", "table": "NONE"}
+{"frame": 419, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "Strelitz | Ks 5s | (none) | 9.7M"}
+{"frame": 420, "players": "STRELITZ | Ks 5s | | 9.7M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 421, "players": "STRELITZ | Ks 5s | RAISE TO 240K | 9.4M\nNATIVIDAD | ?? ?? | |", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 6,030,000\nSTRELITZ 9,655,000\nNATIVIDAD 12,260,000 D\nDIXON 1,075,000 SB\nSEPIOL 4,880,000 BB", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 422, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ks 5s | RAISE TO 240K | 9.4M\nNATIVIDAD | 8h 4d | |"}
+{"frame": 423, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | 9c 5d | FOLD |\nSEPIOL | ?? 10d | 34% |\nSTRELITZ | Ks 5s | RAISE TO 240K | 9.4M"}
+{"frame": 424, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000\nAUSMUS 2,720,000\nDAVIDSON 6,030,000\nSTRELITZ 9,655,000\nNATIVIDAD 12,260,000 D\nDIXON 1,075,000 SB\nSEPIOL 4,880,000 BB", "players": "SEPIOL | 10d 3h | FOLD |\nSTRELITZ | Ks 5s | 10M \u2713 300K |"}
+{"frame": 425, "players": "SEPIOL | 10d 3h | FOLD | 4.6M\nSTRELITZ | Ks 5s | \u2713 300K | 10M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 426, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | 10d 3h | FOLD | 4.6M\nSTRELITZ | Ks 5s | 300K | 10M"}
+{"frame": 427, "corner": "OTHER: PokerGO", "players": "NONE", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000 BB\nAUSMUS 2,720,000\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000 D\nSEPIOL 4,640,000 SB"}
+{"frame": 428, "players": "NONE", "corner": "OTHER: pokerGO"}
+{"frame": 429, "corner": "NONE", "players": "NONE"}
+{"frame": 430, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGZZINI 1,760,000 BB\nAUSMUS 2,720,000\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000 D\nSEPIOL 4,640,000 SB", "corner": "NONE", "players": "NONE"}
+{"frame": 431, "players": "NONE", "corner": "NONE"}
+{"frame": 432, "corner": "I can't make out any community cards or pot amount in this frame, and the only legible text is the sponsor branding on the rail (\"pokerGO\" logos). Based on what's visible:\n\nOTHER: pokerGO", "players": "NONE"}
+{"frame": 433, "players": "NONE", "corner": "NONE", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000 BB\nAUSMUS 2,720,000\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000 D\nSEPIOL 4,640,000 SB"}
+{"frame": 434, "players": "NONE", "corner": "OTHER: pokerGO"}
+{"frame": 435, "players": "NONE", "corner": "OTHER: PokerGO (partial logo visible at top; blurred and cropped)"}
+{"frame": 436, "corner": "NONE", "players": "NONE", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000 BB\nAUSMUS 2,720,000\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000 D\nSEPIOL 4,640,000 SB"}
+{"frame": 437, "players": "NONE", "corner": "OTHER: pokerGO"}
+{"frame": 438, "corner": "OTHER: PokerGO", "players": "NONE"}
+{"frame": 439, "corner": "OTHER: pokerGO", "players": "NONE", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGZZINI 1,760,000 BB\nAUSMUS 2,720,000\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000 D\nSEPIOL 4,640,000 SB"}
+{"frame": 440, "players": "AUSMUS | ?? ?? | |", "corner": "NONE"}
+{"frame": 441, "players": "NONE", "corner": "NONE"}
+{"frame": 442, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000 BB\nAUSMUS 2,720,000\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000 D\nSEPIOL 4,640,000 SB", "players": "AUSMUS | Qd Qc | | 2.7M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 443, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Qd Qc | (empty) | 2.7M"}
+{"frame": 444, "players": "AUSMUS | Qd Qc | | 2.7M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 445, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000 BB\nAUSMUS 2,720,000\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000 D\nSEPIOL 4,640,000 SB", "players": "AUSMUS | Qd Qc | | 2.7M"}
+{"frame": 446, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Qd Qc | | 2.7M"}
+{"frame": 447, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Qd Qc | | 2.7M"}
+{"frame": 448, "players": "AUSMUS | Qd Qc | | 2.7M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000 BB\nAUSMUS 2,720,000\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000 D\nSEPIOL 4,640,000 SB"}
+{"frame": 449, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Qd Qc | | 2.7M"}
+{"frame": 450, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Qd Qc | | 2.7M"}
+{"frame": 451, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000 BB\nAUSMUS 2,720,000\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000 D\nSEPIOL 4,640,000 SB", "players": "AUSMUS | Qd Qc | | 2.7M"}
+{"frame": 452, "players": "AUSMUS | Qd Qc | NONE | 2.7M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 453, "players": "AUSMUS | Qd Qc | | 2.7M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 454, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Qd Qc | | 2.7M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,760,000 BB\nAUSMUS 2,720,000\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000 D\nSEPIOL 4,640,000 SB"}
+{"frame": 455, "players": "AUSMUS | Qd Qc | RAISE TO 240K | 2.5M\nDAVIDSON | 4s 3h | FOLD |", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 456, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Qd Qc | RAISE TO 240K | 2.5M\nNATIVIDAD | 8c 4d | |"}
+{"frame": 457, "players": "AUSMUS | Qd Qc | RAISE TO 240K | 2.5M\nDIXON | 9d 2h | | 12%", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000 BB\nAUSMUS 2,720,000\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000 D\nSEPIOL 4,640,000 SB", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 458, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Qd Qc | RAISE TO 240K | 2.5M\nDIXON | 9d 2h | | 1M"}
+{"frame": 459, "players": "AUSMUS | Qd Qc | RAISE TO 240K | 2.5M\nDIXON | 9d 2h | | 1M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 460, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000 BB\nAUSMUS 2,720,000\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000 D\nSEPIOL 4,640,000 SB", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Qd Qc | RAISE TO 240K | 2.5M\nDIXON | 9d 2h | | 1M"}
+{"frame": 461, "players": "SEPIOL | ?? ?? | 18% | \nAUSMUS | Qd Qc | RAISE TO 240K | 2.5M\nDIXON | 9d 2h | FOLD | 1M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 462, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | 8d 7h | SB | \nAUSMUS | Qd Qc | RAISE TO 240K | 2.5M"}
+{"frame": 463, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGAZZINI 1,760,000 BB\nAUSMUS 2,720,000\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000 D\nSEPIOL 4,640,000 SB", "players": "SEPIOL | 8d 7h | FOLD | 4.6M\nRAGOZZINI | ?? | | \nAUSMUS | Qd Qc | RAISE TO 240K | 2.5M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 464, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "RAGOZZINI | 10h 5c | |\nAUSMUS | Qd Qc | RAISE TO 240K | 2.5M"}
+{"frame": 465, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "RAGOZZINI | 10h 5c | | 1.5M\nAUSMUS | Qd Qc | RAISE TO 240K | 2.5M"}
+{"frame": 466, "players": "RAGOZZINI | 10h 5c | FOLD | 1.5M\nAUSMUS | Qd Qc | \u2713 30 | 3M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,760,000 BB\nAUSMUS 2,720,000\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000 D\nSEPIOL 4,640,000 SB"}
+{"frame": 467, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "RAGOZZINI | 10h 5c | FOLD | 1.5M\nAUSMUS | Qd Qc | 300K | 3M"}
+{"frame": 468, "players": "RAGOZZINI | 10h 5c | FOLD | 1.5M\nAUSMUS | Qd Qc | \u2713 300K | 3M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 469, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1, (SB)\nAUSMUS 3, (BB)\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 4, (D)", "players": "RAGOZZINI | 10h 5c | FOLD | 1.5M\nAUSMUS | Qd Qc | \u2713 300K | 3M"}
+{"frame": 470, "corner": "NONE", "players": "NONE"}
+{"frame": 471, "corner": "OTHER: Partypoker (partial logo visible)", "players": "NONE"}
+{"frame": 472, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,520,000 SB\nAUSMUS 3,020,000 BB\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 4,580,000 D", "corner": "OTHER: ...", "players": "NONE"}
+{"frame": 473, "corner": "OTHER: PokerGO", "players": "NONE"}
+{"frame": 474, "players": "NONE", "corner": "OTHER: Pokerstars (partial logo, cut off)"}
+{"frame": 475, "corner": "OTHER: poker chips and table visible; no legible graphics text readable in this crop beyond partial sponsor logo text.", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,520,000 SB\nAUSMUS 3,020,000 BB\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 4,580,000 D", "players": "NONE"}
+{"frame": 476, "players": "NONE", "corner": "OTHER: Poker (partial logo, e.g. \"...oker GG\" style text on the table edge)"}
+{"frame": 477, "players": "NONE", "corner": "NONE"}
+{"frame": 478, "corner": "NONE", "players": "NONE", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,520,000 SB\nAUSMUS 3,020,000 BB\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 4,580,000 D"}
+{"frame": 479, "players": "NONE", "corner": "OTHER: pokerGO"}
+{"frame": 480, "players": "NONE", "corner": "OTHER: partial logo text (red/white \"...Go\" style graphic on the table edge)"}
+{"frame": 481, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,520,000 SB\nAUSMUS 3,020,000 BB\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 4,580,000 D", "corner": "OTHER: ...", "players": "NONE"}
+{"frame": 482, "players": "NONE", "corner": "NONE"}
+{"frame": 483, "players": "NONE", "corner": "OTHER: Partypoker logo (partial)"}
+{"frame": 484, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGAZZINI 1,520,000 SB\nAUSMUS 3,020,000 BB\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 4,580,000 D", "corner": "NONE", "players": "NONE"}
+{"frame": 485, "players": "DAVIDSON | As 9c | |", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 486, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 9c | | 6M"}
+{"frame": 487, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,520,000 SB\nAUSMUS 3,020,000 BB\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 4,580,000 D", "players": "DAVIDSON | As 9c | | 6M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 488, "players": "DAVIDSON | As 9c | | 6M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 489, "players": "DAVIDSON | As 9c | | 6M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 490, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,520,000 SB\nAUSMUS 3,020,000 BB\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 4,580,000 D", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 9c | | 6M"}
+{"frame": 491, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 9c | | 6M"}
+{"frame": 492, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 9c | | 6M"}
+{"frame": 493, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSTRELITZ | Qh Td | |", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,520,000 SB\nAUSMUS 3,020,000 BB\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 4,580,000 D"}
+{"frame": 494, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSTRELITZ | Qh Td | FOLD | 10M\nNATIVIDAD | 7s 2h | |"}
+{"frame": 495, "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nNATIVIDAD | 7s 2h | | 12M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 496, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nNATIVIDAD | 7s 2h | | 12M", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,520,000 SB\nAUSMUS 3,020,000 BB\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 4,580,000 D"}
+{"frame": 497, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nDIXON | 10h 4d | FOLD |\nSEPIOL | Qc ?? | |"}
+{"frame": 498, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | (no action shown) |"}
+{"frame": 499, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,520,000 SB\nAUSMUS 3,020,000 BB\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 4,580,000 D", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | | 4.6M"}
+{"frame": 500, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | | 4.6M"}
+{"frame": 501, "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | | 4.6M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 502, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,520,000 SB\nAUSMUS 3,020,000 BB\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 4,580,000 D", "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | | 4.6M"}
+{"frame": 503, "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | | 4.6M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 504, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | | 4.6M"}
+{"frame": 505, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,520,000 SB\nAUSMUS 3,020,000 BB\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 4,580,000 D", "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | | 4.6M"}
+{"frame": 506, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | | 4.6M"}
+{"frame": 507, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | | 4.6M"}
+{"frame": 508, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,520,000 SB\nAUSMUS 3,020,000 BB\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 4,580,000 D", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | | 4.6M"}
+{"frame": 509, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | | 4.6M"}
+{"frame": 510, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | | 4.6M"}
+{"frame": 511, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,520,000 SB\nAUSMUS 3,020,000 BB\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 4,580,000 D", "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | | 4.6M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 512, "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | | 4.6M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 513, "players": "RAGOZZINI | ?? ?? | | \nDAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | 3-BET TO 710K | 3.9M", "corner": "POT: 1,250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 514, "corner": "POT: 1,250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,520,000 SB\nAUSMUS 3,020,000 BB\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 4,580,000 D", "players": "RAGOZZINI | 8d 3s | FOLD |\nAUSMUS | ?? ?? | (none) | \nDAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | 3-BET TO 710K | 3.9M"}
+{"frame": 515, "players": "AUSMUS | 7h 2s | | \nDAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | 3-BET TO 710K | 3.9M", "corner": "POT: 1,250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 516, "corner": "POT: 1,250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | 7h 2s |  | 2.8M\nDAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | 3-BET TO 710K | 3.9M"}
+{"frame": 517, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,520,000 SB\nAUSMUS 3,020,000 BB\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 4,580,000 D", "players": "AUSMUS | 7h 2s | | 2.8M\nDAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | 3-BET TO 710K | 3.9M", "corner": "POT: 1,250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 518, "players": "AUSMUS | 7h 2s | (none) | 2.8M\nDAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | 3-BET TO 710K | 3.9M", "corner": "POT: 1,250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 519, "corner": "POT: 1,250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | 7h 2s | FOLD | 2.8M\nDAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | 3-BET TO 710K | 3.9M"}
+{"frame": 520, "corner": "POT: 1,250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | 3-BET TO 710K | 3.9M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,520,000 SB\nAUSMUS 3,020,000 BB\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 4,580,000 D"}
+{"frame": 521, "corner": "POT: 1,250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | 3-BET TO 710K | 3.9M"}
+{"frame": 522, "corner": "POT: 1,250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | 3-BET TO 710K | 3.9M"}
+{"frame": 523, "corner": "POT: 1,250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | 3-BET TO 710K | 3.9M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGZZINI 1,520,000 SB\nAUSMUS 3,020,000 BB\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 4,580,000 D"}
+{"frame": 524, "corner": "POT: 1,250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 9c | RAISE TO 240K | 5.8M\nSEPIOL | Qc Js | 3-BET TO 710K | 3.9M"}
+{"frame": 525, "players": "DAVIDSON | As 9c | FOLD | 5.8M\nSEPIOL | Qc Js | \u2713 540K | 5.1M", "corner": "POT: 1,250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 526, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,520,000 SB\nAUSMUS 3,020,000 BB\nDAVIDSON 6,030,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 4,580,000 D", "corner": "POT: 1,250,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | As 9c | FOLD | 5.8M\nSEPIOL | Qc Js | \u2713 540K | 5.1M"}
+{"frame": 527, "players": "NONE", "corner": "OTHER: WSOP.com (partial, cropped)"}
+{"frame": 528, "corner": "OTHER: partial logo (unreadable)", "players": "NONE"}
+{"frame": 529, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000 D\nAUSMUS 2,780,000 SB\nDAVIDSON 5,790,000 BB\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "NONE", "corner": "OTHER: 2024"}
+{"frame": 530, "corner": "OTHER: WSOP 2024", "players": "NONE"}
+{"frame": 531, "players": "NONE", "corner": "OTHER: Poker (partial text, likely \"...poker\" / \"Bicycle\"-style logo on table felt)"}
+{"frame": 532, "players": "NONE", "corner": "OTHER: pokerGO", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000 D\nAUSMUS 2,780,000 SB\nDAVIDSON 5,790,000 BB\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 533, "players": "NONE", "corner": "NONE"}
+{"frame": 534, "corner": "OTHER: poker", "players": "NONE"}
+{"frame": 535, "corner": "OTHER: poker", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000 D\nAUSMUS 2,780,000 SB\nDAVIDSON 5,790,000 BB\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "NONE"}
+{"frame": 536, "corner": "OTHER: pokerGO", "players": "NONE"}
+{"frame": 537, "players": "NONE", "corner": "NONE"}
+{"frame": 538, "corner": "NONE", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGAZZINI 1,460,000 D\nAUSMUS 2,780,000 SB\nDAVIDSON 5,790,000 BB\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "NONE"}
+{"frame": 539, "corner": "NONE", "players": "NONE"}
+{"frame": 540, "corner": "OTHER: pokerGO logo", "players": "NONE"}
+{"frame": 541, "corner": "NONE", "players": "NONE", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000 D\nAUSMUS 2,780,000 SB\nDAVIDSON 5,790,000 BB\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 542, "corner": "NONE", "players": "NONE"}
+{"frame": 543, "players": "NONE", "corner": "NONE"}
+{"frame": 544, "players": "NONE", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000 D\nAUSMUS 2,780,000 SB\nDAVIDSON 5,790,000 BB\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "NONE"}
+{"frame": 545, "players": "NONE", "corner": "OTHER: pokerGO"}
+{"frame": 546, "players": "NONE", "corner": "NONE"}
+{"frame": 547, "corner": "NONE", "players": "NONE", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000 D\nAUSMUS 2,780,000 SB\nDAVIDSON 5,790,000 BB\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 548, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | 10h 4c | (none) |"}
+{"frame": 549, "players": "STRELITZ | 10h 4c | | 10M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 550, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000 D\nAUSMUS 2,780,000 SB\nDAVIDSON 5,790,000 BB\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "STRELITZ | 10\u2665 4\u2663 | | 10M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 551, "players": "NATIVIDAD | Ad 6d | |", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 552, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | Ad 6d | | 12M"}
+{"frame": 553, "players": "Natividad | Ad 6d | | 12M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000 D\nAUSMUS 2,780,000 SB\nDAVIDSON 5,790,000 BB\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 554, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | Ad 6d | | 12M"}
+{"frame": 555, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | Ad 6d | | 12M"}
+{"frame": 556, "players": "NATIVIDAD | Ad 6d | | 12M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000 D\nAUSMUS 2,780,000 SB\nDAVIDSON 5,790,000 BB\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 557, "players": "NATIVIDAD | Ad 6d | | 12M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 558, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | Ad 6d | | 12M"}
+{"frame": 559, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGZZINI 1,460,000 D\nAUSMUS 2,780,000 SB\nDAVIDSON 5,790,000 BB\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "NATIVIDAD | Ad 6d | | 12M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 560, "players": "NATIVIDAD | Ad 6d | | 12M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 561, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | Ad 6d | | 12M"}
+{"frame": 562, "players": "NATIVIDAD | Ad 6d | | 12M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000 D\nAUSMUS 2,780,000 SB\nDAVIDSON 5,790,000 BB\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 563, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | Ad 6d | | 12M"}
+{"frame": 564, "players": "NATIVIDAD | Ad 6d | RAISE TO 240K | 12M\nDIXON | ?? ?? | |", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 565, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | Ad 6d | RAISE TO 240K | 12M\nDIXON | Qc Jh | |", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGZZINI 1,460,000 D\nAUSMUS 2,780,000 SB\nDAVIDSON 5,790,000 BB\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 566, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | Ad 6d | RAISE TO 240K | 12M\nDIXON | Qc Jh | | 1M"}
+{"frame": 567, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | Ad 6d | RAISE TO 240K | 12M\nDIXON | Qc Jh | | 1M"}
+{"frame": 568, "players": "NATIVIDAD | Ad 6d | RAISE TO 240K | 12M\nDIXON | Qc Jh | | 1M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGAZZINI 1,460,000 D\nAUSMUS 2,780,000 SB\nDAVIDSON 5,790,000 BB\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 569, "players": "NATIVIDAD | Ad 6d | RAISE TO 240K | 12M\nDIXON | Qc Jh | | 1M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 570, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | Ad 6d | RAISE TO 240K | 12M\nDIXON | Qc Jh | FOLD | 1M\nSEPIOL | 8s ?? | |"}
+{"frame": 571, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | Ad 6d | RAISE TO 240K | 12M\nSEPIOL | 8s 5s | FOLD |\nRAGOZZINI | ?? ?? | |", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGAZZINI 1,460,000 D\nAUSMUS 2,780,000 SB\nDAVIDSON 5,790,000 BB\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 572, "players": "NATIVIDAD | Ad 6d | RAISE TO 240K | 12M\nRAGOZZINI | 9s 4s | |", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 573, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS |  |  |\nNATIVIDAD | Ad 6d | RAISE TO 240K | 12M\nRAGOZZINI | 9s 4s | FOLD | 1.5M"}
+{"frame": 574, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | 5c 4d | FOLD |\nDAVIDSON | ?? ?? | 34% |\nNATIVIDAD | Ad 6d | RAISE TO 240K | 12M", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI D 1,460,000\nAUSMUS SB 2,780,000\nDAVIDSON BB 5,790,000\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 575, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | 7d 2d | | \nNATIVIDAD | Ad 6d | RAISE TO 240K | 12M"}
+{"frame": 576, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | 7d 2d | | 5.6M\nNATIVIDAD | Ad 6d | RAISE TO 240K | 12M"}
+{"frame": 577, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000 D\nAUSMUS 2,780,000 SB\nDAVIDSON 5,790,000 BB\nSTRELITZ 9,955,000\nNATIVIDAD 12,260,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | 7d 2d | FOLD | 5.6M\nNATIVIDAD | Ad 6d | \u2713 300K | 13M"}
+{"frame": 578, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | 7d 2d | FOLD | 5.6M\nNATIVIDAD | Ad 6d | \u2713 300K | 13M"}
+{"frame": 579, "corner": "OTHER: pokerGO", "players": "NONE"}
+{"frame": 580, "players": "NONE", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "I can't make out any legible community cards, pot amount, or other text in this frame. The visible elements are blurry: a stack of blue and white chips, a red partial object at the bottom-left, and a dark felt table with a white-outlined area. The only readable branding is the \"poker GO\" logo at the top, which is a broadcast logo rather than graphics text in the requested categories.\n\nNONE"}
+{"frame": 581, "corner": "NONE", "players": "NONE"}
+{"frame": 582, "players": "NONE", "corner": "OTHER: poker"}
+{"frame": 583, "players": "NONE", "table": "HEADER: BLINDS 60K/120K | BB 120K\nRAGOZZINI 1,460,000\nAUSMUS D 2,720,000\nDAVIDSON SB 5,550,000\nSTRELITZ BB 9,955,000\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "OTHER: pokerGO"}
+{"frame": 584, "players": "NONE", "corner": "NONE"}
+{"frame": 585, "corner": "OTHER: pokerGO", "players": "NONE"}
+{"frame": 586, "players": "NONE", "corner": "OTHER: pokerGO", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 587, "players": "NONE", "corner": "NONE"}
+{"frame": 588, "players": "NONE", "corner": "NONE"}
+{"frame": 589, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "NONE", "corner": "NONE"}
+{"frame": 590, "players": "NONE", "corner": "OTHER: pokerGO"}
+{"frame": 591, "corner": "OTHER: poker", "players": "NONE"}
+{"frame": 592, "players": "NONE", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "OTHER: pokerGO"}
+{"frame": 593, "players": "NONE", "corner": "NONE"}
+{"frame": 594, "players": "NONE", "corner": "NONE"}
+{"frame": 595, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "NONE", "corner": "NONE"}
+{"frame": 596, "corner": "NONE", "players": "NONE"}
+{"frame": 597, "corner": "OTHER: pokerGO", "players": "NONE"}
+{"frame": 598, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "NATIVIDAD |  |  |", "corner": "NONE"}
+{"frame": 599, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | 2h 2d | ' | '"}
+{"frame": 600, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | 2h 2d | | 13M"}
+{"frame": 601, "players": "NATIVIDAD | 2h 2d | (none) | 13M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 602, "players": "NATIVIDAD | 2h 2d | | 13M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 603, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | 2h 2d | | 13M"}
+{"frame": 604, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | 2h 2d | FOLD | 13M\nDIXON | 5h 3s |  |", "table": "HEADER: BLINDS 60K/120K | BB 120K\nRAGOZZINI 1,460,000\nAUSMUS D 2,720,000\nDAVIDSON SB 5,550,000\nSTRELITZ BB 9,955,000\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 605, "players": "DIXON | 5h 3s | | 1M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 606, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | 5h 3s | (none) | 1M"}
+{"frame": 607, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "DIXON | 5h 3s | | 1M"}
+{"frame": 608, "players": "DIXON | 5h 3s | FOLD | 1M\nSEPIOL | Kd 8d | |", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 609, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Kd 8d | | 5.1M"}
+{"frame": 610, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Kd 8d | F | 5.1M", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 611, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "RAGOZZINI | 8c 5d | |"}
+{"frame": 612, "players": "RAGOZZINI | 8c 5d | - | 1.5M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 613, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "RAGOZZINI | 8c 5d | NONE | 1.5M"}
+{"frame": 614, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "RAGOZZINI | 8c 5d | | 1.5M"}
+{"frame": 615, "players": "RAGOZZINI | 8c 5d | | 1.5M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 616, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGAZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "RAGOZZINI | 8c 5d | (no action shown) | 1.5M"}
+{"frame": 617, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "RAGOZZINI | 8c 5d | - | 1.5M"}
+{"frame": 618, "players": "RAGOZZINI | 8c 5d | (none) | 1.5M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 619, "players": "RAGOZZINI | 8c 5d | | 1.5M", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 620, "players": "AUSMUS | Ah Kc | |", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 621, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Ah Kc | | 2.7M"}
+{"frame": 622, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Ah Kc | | 2.7M"}
+{"frame": 623, "players": "AUSMUS | Ah Kc | | 2.7M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 624, "players": "AUSMUS | Ah Kc | | 2.7M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 625, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "AUSMUS | Ah Kc | | 2.7M"}
+{"frame": 626, "players": "AUSMUS | Ah Kc | | 2.7M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 627, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Ah Kc | | 2.7M"}
+{"frame": 628, "players": "DAVIDSON | ?? ?? | | \nAUSMUS | Ah Kc | RAISE TO 280K | 2.4M", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 580,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 629, "corner": "POT: 580,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DAVIDSON | 9d 4h | FOLD |\nSTRELITZ | ?? ?? | |\nAUSMUS | Ah Kc | RAISE TO 280K | 2.4M"}
+{"frame": 630, "corner": "POT: 580,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | 24% | \nAUSMUS | Ah Kc | RAISE TO 280K | 2.4M"}
+{"frame": 631, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 580,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | | 9.7M\nAUSMUS | Ah Kc | RAISE TO 280K | 2.4M"}
+{"frame": 632, "players": "STRELITZ | Ad 8h | | 9.7M\nAUSMUS | Ah Kc | RAISE TO 280K | 2.4M", "corner": "POT: 580,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 633, "players": "STRELITZ | Ad 8h | | 9.7M\nAUSMUS | Ah Kc | RAISE TO 280K | 2.4M", "corner": "POT: 580,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 634, "players": "STRELITZ | Ad 8h | | 9.7M\nAUSMUS | Ah Kc | RAISE TO 280K | 2.4M", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 580,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 635, "corner": "POT: 580,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | | 9.7M\nAUSMUS | Ah Kc | RAISE TO 280K | 2.4M"}
+{"frame": 636, "players": "STRELITZ | Ad 8h | | 9.7M\nAUSMUS | Ah Kc | RAISE TO 280K | 2.4M", "corner": "POT: 580,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 637, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "STRELITZ | Ad 8h | | 9.7M\nAUSMUS | Ah Kc | RAISE TO 280K | 2.4M", "corner": "POT: 580,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 638, "players": "STRELITZ | Ad 8h | | 9.7M\nAUSMUS | Ah Kc | RAISE TO 280K | 2.4M", "corner": "POT: 580,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 639, "players": "STRELITZ | Ad 8h | BB | 9.7M\nAUSMUS | Ah Kc | RAISE TO 280K | 2.4M", "corner": "POT: 580,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 640, "corner": "POT: 580,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "STRELITZ | Ad 8h | | 9.7M\nAUSMUS | Ah Kc | RAISE TO 280K | 2.4M"}
+{"frame": 641, "players": "STRELITZ | Ad 8h | | 9.7M\nAUSMUS | Ah Kc | RAISE TO 280K | 2.4M", "corner": "POT: 580,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 642, "corner": "POT: 3,180,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | RAISE TO 280K | 2.4M"}
+{"frame": 643, "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | RAISE TO 280K | 2.4M", "corner": "POT: 3,180,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGAZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 644, "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | RAISE TO 280K | 2.4M", "corner": "POT: 3,180,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 645, "corner": "POT: 3,180,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | RAISE TO 280K | 2.4M"}
+{"frame": 646, "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 647, "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 648, "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |"}
+{"frame": 649, "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |"}
+{"frame": 650, "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |"}
+{"frame": 651, "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |"}
+{"frame": 652, "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 653, "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |"}
+{"frame": 654, "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |"}
+{"frame": 655, "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 656, "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 657, "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 658, "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |"}
+{"frame": 659, "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |"}
+{"frame": 660, "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |"}
+{"frame": 661, "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 662, "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |"}
+{"frame": 663, "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |"}
+{"frame": 664, "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 665, "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 666, "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |"}
+{"frame": 667, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |"}
+{"frame": 668, "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |"}
+{"frame": 669, "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |"}
+{"frame": 670, "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nD AUSMUS 2,720,000\nSB DAVIDSON 5,550,000\nBB STRELITZ 9,955,000\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 671, "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 672, "players": "STRELITZ | Ad 8h | 3-BET TO 2.72M | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "corner": "POT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 673, "players": "NONE", "table": "NONE", "corner": "NONE"}
+{"frame": 674, "corner": "NONE", "players": "NONE"}
+{"frame": 675, "corner": "BOARD: Qc 4c 6h\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | 8s 8d 8c | 3 OUTS |  | \n\nSTRELITZ | Ad 8h | BB | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |"}
+{"frame": 676, "corner": "BOARD: Qc 4c 6h\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 677, "players": "STRELITZ | Ad 8h | | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "corner": "BOARD: Qc 4c 6h\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 678, "corner": "BOARD: Qc 4c 6h\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | 13% | 7.1M\nAUSMUS | Ah Kc | 85% ALL IN 2.72M | 2.72M"}
+{"frame": 679, "players": "STRELITZ | Ad 8h | | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "corner": "BOARD: Qc 4c 6h\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 680, "players": "STRELITZ | Ad 8h | | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "corner": "BOARD: Qc 4c 6h\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 681, "players": "STRELITZ | Ad 8h | | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "corner": "BOARD: Qc 4c 6h\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 682, "corner": "BOARD: Qc 4c 6h\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 683, "corner": "BOARD: Qc 4c 6h\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |"}
+{"frame": 684, "players": "STRELITZ | Ad 8h | | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "corner": "BOARD: Qc 4c 6h\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 685, "corner": "NONE", "players": "NONE", "table": "NONE"}
+{"frame": 686, "corner": "NONE", "players": "NONE"}
+{"frame": 687, "players": "STRELITZ | Ad 8h | | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "corner": "BOARD: Qc 4c 6h As\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 688, "corner": "BOARD: Qc 4c 6h As\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 689, "corner": "BOARD: Qc 4c 6h As\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |"}
+{"frame": 690, "corner": "BOARD: Qc 4c 6h As\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |"}
+{"frame": 691, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGAZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "BOARD: Qc 4c 6h As\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |"}
+{"frame": 692, "corner": "BOARD: Qc 4c 6h As\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |"}
+{"frame": 693, "players": "STRELITZ | Ad 8h | | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "corner": "BOARD: Qc 4c 6h As\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 694, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "STRELITZ | Ad 8h | 7% | 7.1M\nAUSMUS | Ah Kc | 93% ALL IN 2.72M | 2.72M", "corner": "BOARD: Qc 4c 6h As\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 695, "players": "STRELITZ | Ad 8h | | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "corner": "BOARD: Qc 4c 6h As\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 696, "players": "STRELITZ | Ad 8h | | 7.1M\nAUSMUS | Ah Kc | ALL IN 2.72M |", "corner": "BOARD: Qc 4c 6h As\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 697, "players": "NONE", "corner": "NONE", "table": "NONE"}
+{"frame": 698, "corner": "NONE", "players": "NONE"}
+{"frame": 699, "players": "STRELITZ | Ad 8h |  | 7.1M\nAUSMUS | Ah Kc | \u2713 2.9M | 5.6M", "corner": "BOARD: Qc 4c 6h As Jc\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 700, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 2,720,000 D\nDAVIDSON 5,550,000 SB\nSTRELITZ 9,955,000 BB\nNATIVIDAD 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "STRELITZ | Ad 8h |  | 7.1M\nAUSMUS | Ah Kc | 100% \u2713 2.9M | 5.6M", "corner": "BOARD: Qc 4c 6h As Jc\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 701, "corner": "BOARD: Qc 4c 6h As Jc\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h | | 7.1M\nAUSMUS | Ah Kc | \u2713 2.9M | 5.6M"}
+{"frame": 702, "corner": "BOARD: Qc 4c 6h As Jc\nPOT: 5,620,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | Ad 8h |  | 7.1M\nAUSMUS | Ah Kc | \u2713 2.9M | 5.6M"}
+{"frame": 703, "corner": "NONE", "players": "NONE", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 704, "corner": "NONE", "players": "NONE"}
+{"frame": 705, "players": "NONE", "corner": "I can't read any reliable text or card values from this frame. The visible graphics are too blurred and cropped: what looks like a partial card face and a few overlay panels are present, but no legible ranks, suits, pot amount, or event name.\n\nNONE"}
+{"frame": 706, "corner": "OTHER: PokerGO (partial logo visible at top-left and top-center)", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "NONE"}
+{"frame": 707, "corner": "OTHER: Poker Stars logo (partial, top-left area)", "players": "The image shows a close-up of a player in a black cap and dark zip-up jacket, with a partially visible player to the left. I can't see the lower-left corner of a broadcast frame with player boxes, names, cards, actions, or stack counts in this image. The visible overlay text is only the \"pokerGO\"-style logo along the table edge, which is not a player box.\n\nNONE"}
+{"frame": 708, "corner": "OTHER: PokerGO", "players": "NONE"}
+{"frame": 709, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "OTHER: partial logo text \"...ker GO\" (cropped)", "players": "NONE"}
+{"frame": 710, "corner": "NONE", "players": "NONE"}
+{"frame": 711, "players": "NONE", "corner": "NONE"}
+{"frame": 712, "players": "NONE", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "NONE"}
+{"frame": 713, "players": "I can't identify the person from their appearance, but I can transcribe the visible text in the frame. The lower-left corner shows no readable player name box, card graphics, action text, or stack counts. Only a partial \"poker\" logo appears on the table edge and a small fragment of text on the player's jacket.\n\nNONE", "corner": "NONE"}
+{"frame": 714, "corner": "NONE", "players": "NONE"}
+{"frame": 715, "players": "NONE", "corner": "OTHER: pokerGO", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000 D\nSTRELITZ 7,115,000 SB\nNATIVIDAD 12,560,000 BB\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 716, "players": "NONE", "corner": "OTHER: sleeve patch with text (unreadable)"}
+{"frame": 717, "corner": "NONE", "players": "NONE"}
+{"frame": 718, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "OTHER: pokerGO", "players": "NONE"}
+{"frame": 719, "players": "NONE", "corner": "NONE"}
+{"frame": 720, "players": "NONE", "corner": "OTHER: Poker"}
+{"frame": 721, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "NONE", "corner": "NONE"}
+{"frame": 722, "players": "NONE", "corner": "OTHER: Poker"}
+{"frame": 723, "corner": "NONE", "players": "NONE"}
+{"frame": 724, "players": "NONE", "corner": "OTHER: pokerGO", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 725, "corner": "OTHER: pokerGO", "players": "NONE"}
+{"frame": 726, "players": "NONE", "corner": "NONE"}
+{"frame": 727, "corner": "NONE", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "NONE"}
+{"frame": 728, "corner": "NONE", "players": "NONE"}
+{"frame": 729, "corner": "OTHER: partial logo (red/white lettering, cropped)", "players": "NONE"}
+{"frame": 730, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "NONE", "corner": "OTHER: PokerGO"}
+{"frame": 731, "players": "NONE", "corner": "OTHER: WSOP 2024"}
+{"frame": 732, "players": "NONE", "corner": "NONE"}
+{"frame": 733, "corner": "OTHER: WSOP", "players": "NONE", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 734, "corner": "OTHER: WSOP 2024", "players": "NONE"}
+{"frame": 735, "players": "NONE", "corner": "OTHER: WSOP 2024"}
+{"frame": 736, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ks 3s | |", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000 D\nSTRELITZ 7,115,000 SB\nNATIVIDAD 12,560,000 BB\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 737, "players": "DIXON | Ks 3s | (none) | 1M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 738, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ks 3s | (none) | 1M"}
+{"frame": 739, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ks 3s | (none) | 1M"}
+{"frame": 740, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ks 3s | (none) | 1M"}
+{"frame": 741, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ks 3s | | 1M"}
+{"frame": 742, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ks 3s | (none) | 1M"}
+{"frame": 743, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ks 3s | | 1M"}
+{"frame": 744, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ks 3s | FOLD | 1M\nSEPIOL | ?? ?? | |"}
+{"frame": 745, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "SEPIOL | Qs Td | |"}
+{"frame": 746, "players": "SEPIOL | Qs 10d | | 5.1M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 747, "players": "SEPIOL | Qs 10d | | 5.1M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 748, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000 D\nSTRELITZ 7,115,000 SB\nNATIVIDAD 12,560,000 BB\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "SEPIOL | Qs 10d |  | 5.1M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 749, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs 10d | | 5.1M"}
+{"frame": 750, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs 10d | | 5.1M"}
+{"frame": 751, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "SEPIOL | Qs 10d | RAISE | 4.9M", "corner": "POT: 550\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 752, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | |"}
+{"frame": 753, "players": "SEPIOL | Qs 10d | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 754, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000 D\nSTRELITZ 7,115,000 SB\nNATIVIDAD 12,560,000 BB\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M"}
+{"frame": 755, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M"}
+{"frame": 756, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 757, "players": "SEPIOL | Qs 10d | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 758, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M"}
+{"frame": 759, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 760, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000 D\nSTRELITZ 7,115,000 SB\nNATIVIDAD 12,560,000 BB\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 761, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 762, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 763, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000 D\nSTRELITZ 7,115,000 SB\nNATIVIDAD 12,560,000 BB\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 764, "players": "SEPIOL | Qs 10d | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 765, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs 10d | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M"}
+{"frame": 766, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 767, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M"}
+{"frame": 768, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 769, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 770, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 771, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M"}
+{"frame": 772, "players": "SEPIOL | Qs 10d | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 773, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M"}
+{"frame": 774, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 775, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000 D\nSTRELITZ 7,115,000 SB\nNATIVIDAD 12,560,000 BB\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "SEPIOL | Qs 10d | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M"}
+{"frame": 776, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M"}
+{"frame": 777, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M"}
+{"frame": 778, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000 D\nSTRELITZ 7,115,000 SB\nNATIVIDAD 12,560,000 BB\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M"}
+{"frame": 779, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M"}
+{"frame": 780, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs 10d | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M"}
+{"frame": 781, "players": "SEPIOL | Qs 10d | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000 D\nSTRELITZ 7,115,000 SB\nNATIVIDAD 12,560,000 BB\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 782, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 783, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 784, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M"}
+{"frame": 785, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs 10d | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M"}
+{"frame": 786, "players": "SEPIOL | Qs 10d | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 787, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 788, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M"}
+{"frame": 789, "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M"}
+{"frame": 790, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 791, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | | 1.5M", "corner": "POT: 550,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 792, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nAUSMUS | 8s 6d | |", "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 793, "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nAUSMUS | 8s 6d | FOLD | 5.6M\nDAVIDSON | ?? ?? | |"}
+{"frame": 794, "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | |"}
+{"frame": 795, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M", "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 796, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M", "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 797, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M", "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 798, "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M"}
+{"frame": 799, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M", "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 800, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M", "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 801, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M", "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 802, "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 803, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M", "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 804, "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M"}
+{"frame": 805, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M", "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 806, "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M"}
+{"frame": 807, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M", "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 808, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M", "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000 D\nSTRELITZ 7,115,000 SB\nNATIVIDAD 12,560,000 BB\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 809, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M", "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 810, "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M"}
+{"frame": 811, "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000 D\nSTRELITZ 7,115,000 SB\nNATIVIDAD 12,560,000 BB\nDIXON 1,015,000\nSEPIOL 5,120,000"}
+{"frame": 812, "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M"}
+{"frame": 813, "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M"}
+{"frame": 814, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M", "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 815, "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M"}
+{"frame": 816, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M", "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 817, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGAZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000 D\nSTRELITZ 7,115,000 SB\nNATIVIDAD 12,560,000 BB\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 818, "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M", "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 819, "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | | 5.5M"}
+{"frame": 820, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000 D\nSTRELITZ 7,115,000 SB\nNATIVIDAD 12,560,000 BB\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | 3h 2s | | \nSEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K\nDAVIDSON | Ts Tc | FOLD | 5.5M"}
+{"frame": 821, "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | 3h 2s | | 7.1M\nSEPIOL | Qs Td | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K"}
+{"frame": 822, "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | 10h 7d | FOLD |\nSEPIOL | Qs 10d | RAISE TO 250K | 4.9M\nRAGOZZINI | Kd Qd | 3-BET TO 725K | 735K"}
+{"frame": 823, "players": "SEPIOL | Qs Td | FOLD | 4.9M\nRAGOZZINI | Kd Qd | \u2713 550K | 2M", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 1,460,000\nAUSMUS 5,620,000\nDAVIDSON D 5,490,000\nSTRELITZ SB 7,115,000\nNATIVIDAD BB 12,560,000\nDIXON 1,015,000\nSEPIOL 5,120,000", "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 824, "players": "SEPIOL | Qs Td | FOLD | 4.9M\nRAGOZZINI | Kd Qd | \u2713 550K | 2M", "corner": "POT: 1,275,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 825, "corner": "NONE", "players": "NONE"}
+{"frame": 826, "players": "NONE", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000 D\nSTRELITZ 7,055,000\nNATIVIDAD 12,320,000 SB\nDIXON 1,015,000 BB\nSEPIOL 4,870,000", "corner": "NONE"}
+{"frame": 827, "corner": "NONE", "players": "NONE"}
+{"frame": 828, "corner": "NONE", "players": "NONE"}
+{"frame": 829, "corner": "NONE", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 7,055,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,015,000 BB\nSEPIOL 4,870,000", "players": "NONE"}
+{"frame": 830, "players": "NONE", "corner": "NONE"}
+{"frame": 831, "players": "NONE", "corner": "NONE"}
+{"frame": 832, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 7,055,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,015,000 BB\nSEPIOL 4,870,000", "corner": "NONE", "players": "NONE"}
+{"frame": 833, "corner": "OTHER: Ultimate", "players": "NONE"}
+{"frame": 834, "corner": "OTHER: WSOP", "players": "NONE"}
+{"frame": 835, "players": "NONE", "corner": "I can't make out any poker graphics here. The image shows the back of a person's head, with short hair and ears, against a dark background. There are no community cards, pot amount, or event text visible, so the answer is:\n\nNONE", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 7,055,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,015,000 BB\nSEPIOL 4,870,000"}
+{"frame": 836, "players": "NONE", "corner": "NONE"}
+{"frame": 837, "corner": "NONE", "players": "NONE"}
+{"frame": 838, "players": "NONE", "corner": "NONE", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 7,055,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,015,000 BB\nSEPIOL 4,870,000"}
+{"frame": 839, "players": "NONE", "corner": "NONE"}
+{"frame": 840, "corner": "OTHER: WSOP 2024", "players": "NONE"}
+{"frame": 841, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 7,055,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,015,000 BB\nSEPIOL 4,870,000", "corner": "OTHER: WSOP 2024", "players": "NONE"}
+{"frame": 842, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "SEPIOL | ?? ?? | |"}
+{"frame": 843, "players": "SEPIOL | ?? ?? | | 4.9M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 844, "players": "RAGOZZINI | Ad 9h | |", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ D 7,055,000\nNATIVIDAD SB 12,320,000\nDIXON BB 1,015,000\nSEPIOL 4,870,000"}
+{"frame": 845, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "RAGOZZINI | Ad 9h | | 2M"}
+{"frame": 846, "players": "RAGOZZINI | Ad 9h | | 2M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 847, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000 D\nSTRELITZ 7,055,000\nNATIVIDAD 12,320,000 SB\nDIXON 1,015,000 BB\nSEPIOL 4,870,000", "players": "RAGOZZINI | Ad 9h | | 2M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 848, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "RAGOZZINI | Ad 9h | | 2M"}
+{"frame": 849, "players": "RAGOZZINI | Ad 9h | | 2M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 850, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 7,055,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,015,000 BB\nSEPIOL 4,870,000", "players": "RAGOZZINI | Ad 9h | | 2M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 851, "players": "RAGOZZINI | Ad 9h | | 2M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 852, "players": "RAGOZZINI | Ad 9h | | 2M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 853, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 7,055,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,015,000 BB\nSEPIOL 4,870,000", "players": "RAGOZZINI | Ad 9h | | 2M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 854, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "RAGOZZINI | Ad 9h | | 2M"}
+{"frame": 855, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "RAGOZZINI | Ad 9h | FOLD | 2M\nAUSMUS | ?? ?? | |"}
+{"frame": 856, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 7,055,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,015,000 BB\nSEPIOL 4,870,000", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Ks 7c | |"}
+{"frame": 857, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | Ks 7c | FOLD | 5.6M\nDAVIDSON | 8h 3s | (empty) | (empty)"}
+{"frame": 858, "players": "DAVIDSON | 8h 3s | | 5.5M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 859, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 7,055,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,015,000 BB\nSEPIOL 4,870,000", "players": "STRELITZ | 9d 8c | - | -", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 860, "players": "STRELITZ | 9d 8c | (none) | 7.1M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 861, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | 9d 8c | (none) | 7.1M"}
+{"frame": 862, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 7,055,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,015,000 BB\nSEPIOL 4,870,000", "players": "STRELITZ | 9d 8c | | 7.1M"}
+{"frame": 863, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | 9d 8c | - | 7.1M"}
+{"frame": 864, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | 9d 8c | (none) | 7.1M"}
+{"frame": 865, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | 9d 8c |  | 7.1M", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 7,055,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,015,000 BB\nSEPIOL 4,870,000"}
+{"frame": 866, "players": "NATIVIDAD | ?? ?? | ? | \nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 867, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | As 7s | 59% | \nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M"}
+{"frame": 868, "players": "NATIVIDAD | As 7s | | 12M\nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 7,055,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,015,000 BB\nSEPIOL 4,870,000", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 869, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | As 7s | | 12M\nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M"}
+{"frame": 870, "players": "NATIVIDAD | As 7s | | 12M\nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 871, "players": "NATIVIDAD | As 7s | | 12M\nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 7,055,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,015,000 BB\nSEPIOL 4,870,000", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 872, "players": "NATIVIDAD | As 7s | 59% | 12M\nSTRELITZ | 9d 8c | 41% | RAISE TO 240K | 6.8M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 873, "players": "NATIVIDAD | As 7s | 59% | 12M\nSTRELITZ | 9d 8c | 41% | 6.8M | RAISE TO 240K", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 874, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 7,055,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,015,000 BB\nSEPIOL 4,870,000", "players": "NATIVIDAD | As 7s | | 12M\nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M"}
+{"frame": 875, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | As 7s | 59% | 12M\nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M"}
+{"frame": 876, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | As 7s | | 12M\nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M"}
+{"frame": 877, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 7,055,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,015,000 BB\nSEPIOL 4,870,000", "players": "NATIVIDAD | As 7s | 12M\nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 878, "players": "NATIVIDAD | As 7s | | 12M\nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 879, "players": "NATIVIDAD | As 7s | | 12M\nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 880, "players": "NATIVIDAD | As 7s | 12M\nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 7,055,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,015,000 BB\nSEPIOL 4,870,000", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 881, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | As 7s | | 12M\nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M"}
+{"frame": 882, "players": "NATIVIDAD | As 7s | | 12M\nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 883, "players": "NATIVIDAD | As 7s | | 12M\nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 7,055,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,015,000 BB\nSEPIOL 4,870,000"}
+{"frame": 884, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | As 7s | (none) | 12M\nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M"}
+{"frame": 885, "corner": "POT: 1,205,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | As 7s | 3-BET TO 725K | 12M\nDIXON | | |\nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M"}
+{"frame": 886, "corner": "POT: 1,205,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | As 7s | 3-BET TO 725K | 12M\nDIXON | 10d 6c | | \nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 7,055,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,015,000 BB\nSEPIOL 4,870,000"}
+{"frame": 887, "players": "NATIVIDAD | As 7s | 3-BET TO 725K | 12M\nDIXON | 10d 6c | | 775K\nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M", "corner": "POT: 1,205,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 888, "players": "NATIVIDAD | As 7s | 3-BET TO 725K | 12M\nDIXON | 10d 6c | | 775K\nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M", "corner": "POT: 1,205,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 889, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 7,055,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,015,000 BB\nSEPIOL 4,870,000", "players": "NATIVIDAD | As 7s | 3-BET TO 725K | 12M\nDIXON | 10d 6c | | 775K\nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M", "corner": "POT: 1,205,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 890, "corner": "POT: 1,205,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | As 7s | 3-BET TO 725K | 12M\nDIXON | 10d 6c | | 775K\nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M"}
+{"frame": 891, "players": "NATIVIDAD | As 7s | 3-BET TO 725K | 12M\nDIXON | 10d 6c | FOLD | 775K\nSTRELITZ | 9d 8c | RAISE TO 240K | 6.8M", "corner": "POT: 1,205,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 892, "players": "NATIVIDAD | As 7s | \u2713 480K | 13M\nSTRELITZ | 9d 8c | FOLD | 6.8M", "corner": "POT: 1,205,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 7,055,000 D\nNATIVIDAD 12,320,000 SB\nDIXON 1,015,000 BB\nSEPIOL 4,870,000"}
+{"frame": 893, "players": "NATIVIDAD | As 7s | \u2713 480K | 13M\nSTRELITZ | 9d 8c | FOLD | 6.8M", "corner": "POT: 1,205,000\nOTHER: POT 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 894, "corner": "POT: 1,205,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | As 7s | 480K | 13M\nSTRELITZ | 9d 8c | FOLD | 6.8M"}
+{"frame": 895, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000 D\nDIXON 775,000 SB\nSEPIOL 4,870,000 BB", "corner": "OTHER: pokerGO", "players": "NONE"}
+{"frame": 896, "corner": "NONE", "players": "NONE"}
+{"frame": 897, "players": "NONE", "corner": "NONE"}
+{"frame": 898, "corner": "OTHER: poker", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000 D\nDIXON 775,000 SB\nSEPIOL 4,870,000 BB", "players": "NONE"}
+{"frame": 899, "corner": "OTHER: poker", "players": "NONE"}
+{"frame": 900, "players": "NONE", "corner": "NONE"}
+{"frame": 901, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000 D\nDIXON 775,000 SB\nSEPIOL 4,870,000 BB", "corner": "NONE", "players": "NONE"}
+{"frame": 902, "corner": "OTHER: pokerGO", "players": "NONE"}
+{"frame": 903, "players": "NONE", "corner": "I can't make out any readable board cards, pot amount, or other text in this lower-right corner. The visible elements are the poker table felt, a stack of chips, and partial logos, with no legible graphics text.\n\nNONE"}
+{"frame": 904, "players": "NONE", "corner": "OTHER: pokerGO", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD D 12,800,000\nDIXON SB 775,000\nSEPIOL BB 4,870,000"}
+{"frame": 905, "players": "NONE", "corner": "OTHER: poker"}
+{"frame": 906, "players": "NONE", "corner": "OTHER: WSOP 2024"}
+{"frame": 907, "players": "NONE", "corner": "NONE", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000 D\nDIXON 775,000 SB\nSEPIOL 4,870,000 BB"}
+{"frame": 908, "players": "NONE", "corner": "NONE"}
+{"frame": 909, "players": "NONE", "corner": "NONE"}
+{"frame": 910, "corner": "NONE", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000 D\nDIXON 775,000 SB\nSEPIOL 4,870,000 BB", "players": "NONE"}
+{"frame": 911, "corner": "NONE", "players": "NONE"}
+{"frame": 912, "players": "RAGOZZINI | Jc 3d | |", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 913, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "RAGOZZINI | Jc 3d | | 2M", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000 D\nDIXON 775,000 SB\nSEPIOL 4,870,000 BB"}
+{"frame": 914, "players": "RAGOZZINI | Jc 3d | FOLD | 2M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 915, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | 9h 4c | \u200b |"}
+{"frame": 916, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | 9h 4c | FOLD | 5.6M\nDAVIDSON | ?? ?? | |", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000 D\nDIXON 775,000 SB\nSEPIOL 4,870,000 BB"}
+{"frame": 917, "players": "DAVIDSON | 10d 8s | |", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 918, "players": "DAVIDSON | 10d 8s | FOLD | 5.5M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 919, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000 D\nDIXON 775,000 SB\nSEPIOL 4,870,000 BB", "players": "STRELITZ | 9s 2s | |"}
+{"frame": 920, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | 9s 2s | FOLD | 6.8M\nNATIVIDAD | 6s ?? | |"}
+{"frame": 921, "players": "NATIVIDAD | 6s 2d | ?? | 13M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 922, "players": "NATIVIDAD | 6s 2d | ** | 13M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD (D) 12,800,000\nDIXON (SB) 775,000\nSEPIOL (BB) 4,870,000"}
+{"frame": 923, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | 6s 2d | ** | 13M"}
+{"frame": 924, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "NATIVIDAD | 6s 2d | FOLD | 13M"}
+{"frame": 925, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000 D\nDIXON 775,000 SB\nSEPIOL 4,870,000 BB", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ah Kc | ?? | ??"}
+{"frame": 926, "players": "DIXON | Ah Kc | | 715K", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 927, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ah Kc | | 715K"}
+{"frame": 928, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000 D\nDIXON 775,000 SB\nSEPIOL 4,870,000 BB", "players": "DIXON | Ah Kc | (none) | 715K", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 929, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ah Kc | ?? | 715K"}
+{"frame": 930, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ah Kc | SB | 715K"}
+{"frame": 931, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000 D\nDIXON 775,000 SB\nSEPIOL 4,870,000 BB", "players": "DIXON | Ah Kc | SB | 715K", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 932, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ah Kc | | 715K"}
+{"frame": 933, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ah Kc | | 715K"}
+{"frame": 934, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000 D\nDIXON 775,000 SB\nSEPIOL 4,870,000 BB", "players": "DIXON | Ah Kc | | 715K", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 935, "players": "DIXON | Ah Kc | ?? | 715K", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 936, "players": "DIXON | Ah Kc | (none) | 715K", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 937, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000 D\nDIXON 775,000 SB\nSEPIOL 4,870,000 BB", "players": "DIXON | Ah Kc | ?? | 715K"}
+{"frame": 938, "players": "DIXON | Ah Kc | | 715K", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 939, "players": "DIXON | Ah Kc | | 715K", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 940, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ah Kc | | 715K", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000 D\nDIXON 775,000 SB\nSEPIOL 4,870,000 BB"}
+{"frame": 941, "players": "DIXON | Ah Kc | | 715K", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 942, "players": "DIXON | Ah Kc | | 715K", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 943, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD (D) 12,800,000\nDIXON (SB) 775,000\nSEPIOL (BB) 4,870,000", "players": "DIXON | Ah Kc | | 715K", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 944, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ah Kc | | 715K"}
+{"frame": 945, "players": "DIXON | Ah Kc | | 715K", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 946, "players": "DIXON | Ah Kc | | 715K", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000 D\nDIXON 775,000 SB\nSEPIOL 4,870,000 BB", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 947, "corner": "POT: 840,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ah Kc | RAISE TO 600K | 175K\nSEPIOL | ?? ?? | ?? |"}
+{"frame": 948, "players": "DIXON | Ah Kc | SB | 240K\nSEPIOL | 5d 2h | FOLD |", "corner": "POT: 840,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 949, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000 D\nDIXON 775,000 SB\nSEPIOL 4,870,000 BB", "corner": "POT: 840,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ah Kc | \u2713 240K | 1M\nSEPIOL | 5d 2h | FOLD | 4.6M"}
+{"frame": 950, "players": "DIXON | Ah Kc | 240K | 1M\nSEPIOL | 5d 2h | FOLD | 4.6M", "corner": "POT: 840,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 951, "corner": "POT: 840,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "DIXON | Ah Kc | \u2713 240K | 1M\nSEPIOL | 5d 2h | FOLD | 4.6M"}
+{"frame": 952, "corner": "NONE", "players": "NONE", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 2,010,000 BB\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000\nDIXON 1,015,000 D\nSEPIOL 4,630,000 SB"}
+{"frame": 953, "corner": "OTHER:", "players": "NONE"}
+{"frame": 954, "corner": "NONE", "players": "NONE"}
+{"frame": 955, "players": "NONE", "corner": "OTHER: pokerGO", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000 BB\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000\nDIXON 1,015,000 D\nSEPIOL 4,630,000 SB"}
+{"frame": 956, "players": "NONE", "corner": "OTHER: pokerGO"}
+{"frame": 957, "players": "NONE", "corner": "OTHER: pokerGO"}
+{"frame": 958, "corner": "NONE", "players": "NONE", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGZZINI 2,010,000 BB\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000\nDIXON 1,015,000 D\nSEPIOL 4,630,000 SB"}
+{"frame": 959, "corner": "OTHER: pokerGO", "players": "NONE"}
+{"frame": 960, "corner": "NONE", "players": "NONE"}
+{"frame": 961, "players": "NONE", "corner": "OTHER: poker", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 2,010,000 BB\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000\nDIXON 1,015,000 D\nSEPIOL 4,630,000 SB"}
+{"frame": 962, "players": "NONE", "corner": "OTHER: pokerGO"}
+{"frame": 963, "players": "NONE", "corner": "OTHER: pokerGO"}
+{"frame": 964, "players": "NONE", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000 BB\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000\nDIXON 1,015,000 D\nSEPIOL 4,630,000 SB", "corner": "OTHER: PokerGO"}
+{"frame": 965, "players": "NONE", "corner": "NONE"}
+{"frame": 966, "corner": "OTHER: pokerGO", "players": "NONE"}
+{"frame": 967, "corner": "OTHER: pokerGO", "players": "NONE", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000 BB\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000\nDIXON 1,015,000 D\nSEPIOL 4,630,000 SB"}
+{"frame": 968, "corner": "OTHER: pokerGO", "players": "NONE"}
+{"frame": 969, "players": "NONE", "corner": "OTHER: pokerGO"}
+{"frame": 970, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000 BB\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000\nDIXON 1,015,000 D\nSEPIOL 4,630,000 SB", "players": "NONE", "corner": "NONE"}
+{"frame": 971, "players": "NONE", "corner": "NONE"}
+{"frame": 972, "corner": "NONE", "players": "NONE"}
+{"frame": 973, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 2,010,000 BB\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000\nDIXON 1,015,000 D\nSEPIOL 4,630,000 SB", "corner": "NONE", "players": "NONE"}
+{"frame": 974, "corner": "NONE", "players": "NONE"}
+{"frame": 975, "players": "AUSMUS | 7s 4d | |", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 976, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 2,010,000 BB\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000\nDIXON 1,015,000 D\nSEPIOL 4,630,000 SB", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | 7s 4d | (none) | 5.6M"}
+{"frame": 977, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | 7s 4d | | 5.6M"}
+{"frame": 978, "players": "AUSMUS | 7s 4d | (none) | 5.6M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 979, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000 BB\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000\nDIXON 1,015,000 D\nSEPIOL 4,630,000 SB", "players": "AUSMUS | 7s 4d | | 5.6M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 980, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "AUSMUS | 7s 4d | (none) | 5.6M"}
+{"frame": 981, "players": "AUSMUS | 7s 4d | | 5.6M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 982, "players": "AUSMUS | 7s 4d | FOLD | 5.6M\nDAVIDSON | ?? ?? | (no action shown) |", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000 BB\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000\nDIXON 1,015,000 D\nSEPIOL 4,630,000 SB"}
+{"frame": 983, "players": "STRELITZ | As 9c | |", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 984, "players": "STRELITZ | As 9c | | 6.8M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 985, "players": "STRELITZ | As 9c | | 6.8M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000 BB\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000\nDIXON 1,015,000 D\nSEPIOL 4,630,000 SB"}
+{"frame": 986, "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | As 9c | (none visible) | 6.8M"}
+{"frame": 987, "players": "STRELITZ | As 9c | | 6.8M", "corner": "POT: 300,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 988, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGZZINI 2,010,000 BB\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000\nDIXON 1,015,000 D\nSEPIOL 4,630,000 SB", "players": "STRELITZ | As 9c | RAISE TO 240K | 6.6M\nNATIVIDAD | ?? ?? | |"}
+{"frame": 989, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | As 9c | RAISE TO 240K | 6.6M\nNATIVIDAD | Ad Jc | |"}
+{"frame": 990, "players": "STRELITZ | As 9c | RAISE TO 240K | 6.6M\nNATIVIDAD | Ad Jc | | 13M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 991, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000 BB\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000\nDIXON 1,015,000 D\nSEPIOL 4,630,000 SB", "players": "STRELITZ | As 9c | RAISE TO 240K | 6.6M\nNATIVIDAD | Ad Jc | | 13M"}
+{"frame": 992, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | As 9c | RAISE TO 240K | 6.6M\nNATIVIDAD | Ad Jc | | 13M"}
+{"frame": 993, "players": "STRELITZ | As 9c | RAISE TO 240K | 6.6M\nNATIVIDAD | Ad Jc | | 13M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 994, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | As 9c | RAISE TO 240K | 6.6M\nNATIVIDAD | Ad Jc | | 13M", "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 2,010,000 BB\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000\nDIXON 1,015,000 D\nSEPIOL 4,630,000 SB"}
+{"frame": 995, "players": "STRELITZ | As 9c | RAISE TO 240K | 6.6M\nNATIVIDAD | Ad Jc | | 13M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 996, "players": "STRELITZ | As 9c | RAISE TO 240K | 6.6M\nNATIVIDAD | Ad Jc | | 13M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 997, "table": "HEADER: BLINDS 60K / 120K - 120K (BB)\nRAGOZZINI 2,010,000 BB\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000\nDIXON 1,015,000 D\nSEPIOL 4,630,000 SB", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | As 9c | RAISE TO 240K | 6.6M\nNATIVIDAD | Ad Jc | | 13M"}
+{"frame": 998, "players": "STRELITZ | As 9c | RAISE TO 240K | 6.6M\nNATIVIDAD | Ad Jc | | 13M", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT"}
+{"frame": 999, "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | As 9c | RAISE TO 240K | 6.6M\nNATIVIDAD | Ad Jc | FOLD | 13M\nDIXON | Jd 5d | |"}
+{"frame": 1000, "table": "HEADER: BLINDS 60K/120K - 120K (BB)\nRAGOZZINI 2,010,000 BB\nAUSMUS 5,620,000\nDAVIDSON 5,490,000\nSTRELITZ 6,815,000\nNATIVIDAD 12,800,000\nDIXON 1,015,000 D\nSEPIOL 4,630,000 SB", "corner": "POT: 540,000\nOTHER: 2024 WSOP - $1,500 NLH SHOOTOUT", "players": "STRELITZ | As 9c | RAISE TO 240K | 6.6M\nDIXON | Jd 5d | | 1M"}

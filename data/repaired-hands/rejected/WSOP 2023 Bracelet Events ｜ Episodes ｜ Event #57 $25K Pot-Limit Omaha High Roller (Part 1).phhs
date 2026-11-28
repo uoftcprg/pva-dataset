@@ -1,0 +1,17 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [6200000, 7100000, 11750000, 17875000, 24425000]
+actions = ['d dh p1 Jh9d5s4d', 'd dh p2 Jd9s8c4c', 'd dh p3 KdQdQcTh', 'd dh p4 ????????', 'd dh p5 AdQhJsTs', 'p3 cc', 'p4 f', 'p5 cbr 1125000', 'p1 f', 'p2 f', 'p3 cc', 'd db 3dKsQs', 'p3 cc', 'p5 cbr 1300000', 'p3 cbr 6775000', 'p5 cbr 12250000', 'p3 cc', 'p5 sm AdQhJsTs', 'p3 sm KdQdQcTh', 'd db 7h', 'd db 8s']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #57 $25K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['ANDREJEVIC', 'TESKA', 'AMOT', 'MARTINEZ', 'LAU']
+finishing_stacks = [6075000, 6600000, 0, 17875000, 36800000]
+_time = '0:17:36'
+_note = '''Lau's flop 3-BET TO 10.6M (0:20:06) is Amot's all-in total (Amot had 3.85M behind after RAISE POT TO 6.775M, 0:19:58, and CALL ALL-IN 3.85M, 0:20:08), below the 12.25M minimum re-raise, so it is written as the minimum raise to 12.25M and PokerKit returns the uncalled 1.625M. Cards, turn 7h and river 8s confirmed in the frames; Lau finishes with 36.8M (+12.4M) at 0:21:08.'''

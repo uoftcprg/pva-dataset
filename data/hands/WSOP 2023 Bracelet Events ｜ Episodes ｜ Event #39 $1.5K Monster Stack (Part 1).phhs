@@ -1,0 +1,269 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [54900000, 16600000, 94500000, 112300000, 47100000, 47400000, 43200000]
+actions = ['d dh p1 Kd3c', 'd dh p2 Ad4d', 'd dh p3 3d2s', 'd dh p4 Jd3h', 'd dh p5 AhTc', 'd dh p6 Qc6s', 'd dh p7 5h4c', 'p3 f', 'p4 f', 'p5 cbr 4000000', 'p6 f', 'p7 f', 'p1 f', 'p2 cbr 14600000', 'p5 cc', 'p2 sm Ad4d', 'p5 sm AhTc', 'd db Qh9d9c', 'd db Js', 'd db Jc']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 1
+players = ['DUNAWAY', 'CADA', 'ROCKOWITZ', 'GERRITY', 'DOBRIGNA', 'ROBINSON', 'ADCOCK']
+finishing_stacks = [53900000, 16100000, 94500000, 112300000, 48600000, 47400000, 43200000]
+_time = '0:02:30'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [16100000, 94500000, 112300000, 48600000, 47400000, 43200000, 53900000]
+actions = ['d dh p1 TdTc', 'd dh p2 Ks5h', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 ????', 'd dh p7 ????', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 cbr 16100000', 'p2 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 2
+players = ['CADA', 'ROCKOWITZ', 'GERRITY', 'DOBRIGNA', 'ROBINSON', 'ADCOCK', 'DUNAWAY']
+finishing_stacks = [20100000, 90500000, 112300000, 48600000, 47400000, 43200000, 53900000]
+_time = '0:06:06'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [117300000, 48600000, 47400000, 43200000, 49900000, 20100000, 89500000]
+actions = ['d dh p1 Ac5s', 'd dh p2 Kh4d', 'd dh p3 8s7d', 'd dh p4 3s2h', 'd dh p5 Jc5c', 'd dh p6 KdJs', 'd dh p7 6h3c', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 20100000', 'p7 f', 'p1 f', 'p2 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 3
+players = ['GERRITY', 'DOBRIGNA', 'ROBINSON', 'ADCOCK', 'DUNAWAY', 'CADA', 'ROCKOWITZ']
+finishing_stacks = [116300000, 44600000, 47400000, 43200000, 49900000, 25100000, 89500000]
+_time = '0:06:44'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [44600000, 47400000, 43200000, 49900000, 25100000, 89500000, 116300000]
+actions = ['d dh p1 KcTc', 'd dh p2 8h7d', 'd dh p3 5d4h', 'd dh p4 5h3d', 'd dh p5 Qc9h', 'd dh p6 Td6s', 'd dh p7 AsQs', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 4000000', 'p1 f', 'p2 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 4
+players = ['DOBRIGNA', 'ROBINSON', 'ADCOCK', 'DUNAWAY', 'CADA', 'ROCKOWITZ', 'GERRITY']
+finishing_stacks = [43600000, 43400000, 43200000, 49900000, 25100000, 89500000, 121300000]
+_time = '0:08:00'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [37200000, 49900000, 25100000, 89500000, 121300000, 43600000, 49400000]
+actions = ['d dh p1 5d5c', 'd dh p2 9h5s', 'd dh p3 ????', 'd dh p4 Kd2d', 'd dh p5 ????', 'd dh p6 ????', 'd dh p7 ????', 'p3 f', 'p4 cbr 4000000', 'p5 f', 'p6 f', 'p7 f', 'p1 cc', 'p2 f', 'd db Kc6s4h', 'p1 cc', 'p4 cc', 'd db Ks', 'p1 cbr 7000000', 'p4 cc', 'd db Jc', 'p1 cc', 'p4 cbr 11500000', 'p1 cc', 'p4 sm Kd2d', 'p1 sm']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 5
+players = ['ADCOCK', 'DUNAWAY', 'CADA', 'ROCKOWITZ', 'GERRITY', 'DOBRIGNA', 'ROBINSON']
+finishing_stacks = [14700000, 45900000, 25100000, 116000000, 121300000, 43600000, 49400000]
+_time = '0:10:02'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [15700000, 49900000, 25100000, 123000000, 114300000, 38600000, 49400000]
+actions = ['d dh p1 Ah4h', 'd dh p2 7s2d', 'd dh p3 QhTc', 'd dh p4 Ad8h', 'd dh p5 Kd6d', 'd dh p6 3c2c', 'd dh p7 6c5s', 'p3 f', 'p4 cbr 4000000', 'p5 f', 'p6 f', 'p7 f', 'p1 cbr 15700000', 'p2 f', 'p4 cc', 'p1 sm Ah4h', 'p4 sm Ad8h', 'd db 6h3d7c', 'd db 5d', 'd db 3h']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 6
+players = ['ADCOCK', 'DUNAWAY', 'CADA', 'ROCKOWITZ', 'GERRITY', 'DOBRIGNA', 'ROBINSON']
+finishing_stacks = [35400000, 45900000, 25100000, 107300000, 114300000, 38600000, 49400000]
+_time = '0:12:48'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [30100000, 107300000, 110300000, 38600000, 49400000, 35400000, 44900000]
+actions = ['d dh p1 AcKd', 'd dh p2 9h8s', 'd dh p3 Qs7c', 'd dh p4 5c2c', 'd dh p5 Qh3s', 'd dh p6 5h2d', 'd dh p7 AhJc', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 4000000', 'p1 cbr 30100000', 'p2 f', 'p7 cc', 'p1 sm AcKd', 'p7 sm AhJc', 'd db 7d9cQc', 'd db 6c', 'd db Jh']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 7
+players = ['CADA', 'ROCKOWITZ', 'GERRITY', 'DOBRIGNA', 'ROBINSON', 'ADCOCK', 'DUNAWAY']
+finishing_stacks = [0, 103300000, 110300000, 38600000, 49400000, 35400000, 79000000]
+_time = '0:15:50'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2500000, 0, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [102800000, 116300000, 32800000, 39400000, 35400000, 89300000]
+actions = ['d dh p1 QsJs', 'd dh p2 9c6d', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 AsKd', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 5000000', 'p1 cbr 16500000', 'p2 f', 'p6 cbr 44000000', 'p1 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 8
+players = ['ROCKOWITZ', 'GERRITY', 'DOBRIGNA', 'ROBINSON', 'ADCOCK', 'DUNAWAY']
+finishing_stacks = [86300000, 111300000, 32800000, 39400000, 35400000, 110800000]
+_time = '0:20:42'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2500000, 0, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [30400000, 123300000, 92500000, 106300000, 24100000, 39400000]
+actions = ['d dh p1 QhTh', 'd dh p2 Kd4s', 'd dh p3 6c4h', 'd dh p4 Js7h', 'd dh p5 Ts2s', 'd dh p6 8d6s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 30400000', 'p2 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 9
+players = ['ADCOCK', 'DUNAWAY', 'ROCKOWITZ', 'GERRITY', 'DOBRIGNA', 'ROBINSON']
+finishing_stacks = [35400000, 118300000, 92500000, 106300000, 24100000, 39400000]
+_time = '0:22:56'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0, 0]
+blinds_or_straddles = [1200000, 2500000, 0, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [118300000, 92500000, 106300000, 24100000, 39400000, 35400000]
+actions = ['d dh p1 AsQc', 'd dh p2 6c2c', 'd dh p3 AhTc', 'd dh p4 6d4h', 'd dh p5 8s3s', 'd dh p6 AdKc', 'p3 cbr 5000000', 'p4 f', 'p5 f', 'p6 cbr 35400000', 'p1 cc', 'p2 f', 'p3 f', 'p6 sm AdKc', 'p1 sm AsQc', 'd db 5c7h3d', 'd db Qh', 'd db 2s']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 10
+players = ['DUNAWAY', 'ROCKOWITZ', 'GERRITY', 'DOBRIGNA', 'ROBINSON', 'ADCOCK']
+finishing_stacks = [163700000, 87500000, 101300000, 24100000, 39400000, 0]
+_time = '0:24:18'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0]
+blinds_or_straddles = [1200000, 2500000, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [90300000, 24100000, 51600000, 163700000, 86300000]
+actions = ['d dh p1 Js2s', 'd dh p2 KsQc', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 KcTh', 'p3 f', 'p4 f', 'p5 cbr 6200000', 'p1 f', 'p2 cbr 21600000', 'p5 cc', 'p2 sm KsQc', 'p5 sm KcTh', 'd db 2h8d4h', 'd db 9h', 'd db Qs']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 11
+players = ['GERRITY', 'DOBRIGNA', 'ROBINSON', 'DUNAWAY', 'ROCKOWITZ']
+finishing_stacks = [89100000, 46900000, 51600000, 163700000, 64700000]
+_time = '0:28:24'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0]
+blinds_or_straddles = [1200000, 2500000, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [69600000, 34900000, 52900000, 198900000, 59700000]
+actions = ['d dh p1 ????', 'd dh p2 AhKh', 'd dh p3 AsQd', 'd dh p4 9c4c', 'd dh p5 5c4h', 'p3 cbr 6700000', 'p4 f', 'p5 f', 'p1 f', 'p2 cbr 32400000', 'p3 cc', 'p2 sm AhKh', 'p3 sm AsQd', 'd db 3cAdKs', 'd db 4s', 'd db 2d']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 12
+players = ['GERRITY', 'DOBRIGNA', 'ROBINSON', 'DUNAWAY', 'ROCKOWITZ']
+finishing_stacks = [68400000, 68500000, 20500000, 198900000, 59700000]
+_time = '0:30:52'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [57400000, 57400000, 68500000, 38500000, 194200000]
+actions = ['d dh p1 AhJd', 'd dh p2 Kc9s', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 6500000', 'p2 cc', 'd db 8s2sJs', 'p1 cbr 5500000', 'p2 cc', 'd db 6d', 'p1 cc', 'p2 cbr 11500000', 'p1 cbr 42400000', 'p2 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 13
+players = ['ROCKOWITZ', 'GERRITY', 'DOBRIGNA', 'ROBINSON', 'DUNAWAY']
+finishing_stacks = [83900000, 30900000, 68500000, 38500000, 194200000]
+_time = '0:34:14'
+
+[14]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [30900000, 68500000, 38500000, 194200000, 83900000]
+actions = ['d dh p1 Ac8s', 'd dh p2 Js2c', 'd dh p3 ????', 'd dh p4 Jd6d', 'd dh p5 Jh3c', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 30900000', 'p2 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 14
+players = ['GERRITY', 'DOBRIGNA', 'ROBINSON', 'DUNAWAY', 'ROCKOWITZ']
+finishing_stacks = [36900000, 62500000, 38500000, 194200000, 83900000]
+_time = '0:38:30'
+
+[15]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [82900000, 33900000, 44500000, 41000000, 213700000]
+actions = ['d dh p1 2s2h', 'd dh p2 Ad6c', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 30900000', 'p2 cc', 'p1 sm 2s2h', 'p2 sm Ad6c', 'd db 4h5hJd', 'd db 9d', 'd db Jh']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #39 $1.5K Monster Stack (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 15
+players = ['ROCKOWITZ', 'GERRITY', 'DOBRIGNA', 'ROBINSON', 'DUNAWAY']
+finishing_stacks = [116800000, 0, 44500000, 41000000, 213700000]
+_time = '0:40:26'

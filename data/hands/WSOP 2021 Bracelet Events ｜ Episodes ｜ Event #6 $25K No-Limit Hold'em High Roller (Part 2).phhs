@@ -1,0 +1,233 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0]
+blinds_or_straddles = [60000, 120000, 0]
+min_bet = 120000
+starting_stacks = [8485000, 3430000, 8940000]
+actions = ['d dh p1 Ac2d', 'd dh p2 AsAh', 'd dh p3 Kd6s', 'p3 cbr 250000', 'p1 f', 'p2 cc', 'd db KhKs9h', 'p2 cc', 'p3 cbr 175000', 'p2 cc', 'd db 7c', 'p2 cc', 'p3 cbr 600000', 'p2 cc', 'd db Jd', 'p2 cc', 'p3 cbr 1000000', 'p2 cc', 'p3 sm Kd6s', 'p2 sm']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #6 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 1
+players = ['LIANG', 'MATEOS', 'CORNELL']
+finishing_stacks = [8425000, 1285000, 11145000]
+_time = '0:01:14'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0]
+blinds_or_straddles = [60000, 120000, 0]
+min_bet = 120000
+starting_stacks = [10000000, 7500000, 3355000]
+actions = ['d dh p1 Kh9c', 'd dh p2 2h2c', 'd dh p3 ????', 'p3 f', 'p1 cc', 'p2 cbr 420000', 'p1 cc', 'd db 3h6sAd', 'p1 cc', 'p2 cbr 290000', 'p1 cc', 'd db 4h', 'p1 cc', 'p2 cc', 'd db 8s', 'p1 cbr 1300000', 'p2 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #6 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 2
+players = ['CORNELL', 'LIANG', 'MATEOS']
+finishing_stacks = [10830000, 6670000, 3355000]
+_time = '0:08:24'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [5875000, 8500000, 6480000]
+actions = ['d dh p1 Ah9h', 'd dh p2 Qd8c', 'd dh p3 Kh5s', 'p3 cbr 320000', 'p1 cc', 'p2 cbr 1400000', 'p3 f', 'p1 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #6 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 3
+players = ['MATEOS', 'CORNELL', 'LIANG']
+finishing_stacks = [5555000, 9140000, 6160000]
+_time = '0:12:02'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [7475000, 4475000, 8900000]
+actions = ['d dh p1 Ac4d', 'd dh p2 Qd8d', 'd dh p3 Ad9d', 'p3 cbr 400000', 'p1 f', 'p2 cc', 'd db Jd5h6s', 'p2 cc', 'p3 cbr 275000', 'p2 cbr 850000', 'p3 cc', 'd db As', 'p2 cc', 'p3 cc', 'd db 2d', 'p2 cc', 'p3 cbr 3030000', 'p2 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #6 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 4
+players = ['LIANG', 'MATEOS', 'CORNELL']
+finishing_stacks = [7375000, 3025000, 10450000]
+_time = '0:15:08'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [8675000, 1725000, 10450000]
+actions = ['d dh p1 Qd9d', 'd dh p2 Js8c', 'd dh p3 Th7c', 'p3 f', 'p1 cbr 1525000', 'p2 cc', 'p1 sm Qd9d', 'p2 sm Js8c', 'd db Jh4d7h', 'd db 4h', 'd db Td']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #6 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 5
+players = ['LIANG', 'MATEOS', 'CORNELL']
+finishing_stacks = [7150000, 3250000, 10450000]
+_time = '0:18:20'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [13050000, 4950000, 2850000]
+actions = ['d dh p1 AsJd', 'd dh p2 5h2h', 'd dh p3 ????', 'p3 f', 'p1 cbr 700000', 'p2 cc', 'd db 5c3s2d', 'p1 cbr 500000', 'p2 cc', 'd db 4s', 'p1 cc', 'p2 cc', 'd db 3h', 'p1 cc', 'p2 cc', 'p1 sm AsJd', 'p2 sm']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #6 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 6
+players = ['CORNELL', 'LIANG', 'MATEOS']
+finishing_stacks = [14450000, 3550000, 2850000]
+_time = '0:21:46'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [2150000, 1850000, 16850000]
+actions = ['d dh p1 8h2d', 'd dh p2 Ah9c', 'd dh p3 9s9d', 'p3 cbr 1650000', 'p1 f', 'p2 cc', 'p3 sm 9s9d', 'p2 sm Ah9c', 'd db 2s5d7s', 'd db 8c', 'd db 4s']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #6 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 7
+players = ['LIANG', 'MATEOS', 'CORNELL']
+finishing_stacks = [2050000, 0, 18800000]
+_time = '0:24:26'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [1250000, 19600000]
+actions = ['d dh p1 7s5s', 'd dh p2 Ah4s', 'p2 cbr 1050000', 'p1 cc', 'p2 sm Ah4s', 'p1 sm 7s5s', 'd db Js3c6c', 'd db 4d', 'd db 2d']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #6 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 8
+players = ['LIANG', 'CORNELL']
+finishing_stacks = [2300000, 18550000]
+_time = '0:26:54'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [18550000, 2300000]
+actions = ['d dh p1 5d2s', 'd dh p2 Qd8s', 'p2 cc', 'p1 cc', 'd db 4hAdJh', 'p1 cc', 'p2 cbr 200000', 'p1 cc', 'd db 3s', 'p1 cc', 'p2 cc', 'd db 9s', 'p1 cbr 1900000', 'p2 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #6 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 9
+players = ['CORNELL', 'LIANG']
+finishing_stacks = [18950000, 1900000]
+_time = '0:28:48'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [3500000, 17350000]
+actions = ['d dh p1 Ah9s', 'd dh p2 Js9c', 'p2 cbr 3250000', 'p1 cc', 'p2 sm Js9c', 'p1 sm Ah9s', 'd db Kh2h3d', 'd db 2c', 'd db 4d']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #6 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 10
+players = ['LIANG', 'CORNELL']
+finishing_stacks = [6750000, 14100000]
+_time = '0:31:48'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [14100000, 6750000]
+actions = ['d dh p1 Ks6s', 'd dh p2 QsQh', 'p2 cc', 'p1 cc', 'd db 2c4c3h', 'p1 cc', 'p2 cbr 250000', 'p1 cbr 800000', 'p2 cc', 'd db Kh', 'p1 cbr 1200000', 'p2 cc', 'd db 4h', 'p1 cc', 'p2 cc', 'p1 sm Ks6s', 'p2 sm']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #6 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 11
+players = ['CORNELL', 'LIANG']
+finishing_stacks = [16350000, 4500000]
+_time = '0:34:10'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [4500000, 16350000]
+actions = ['d dh p1 4s2h', 'd dh p2 Ad7s', 'p2 cc', 'p1 cc', 'd db 2d9s9h', 'p1 cc', 'p2 cbr 250000', 'p1 cbr 750000', 'p2 cc', 'd db Ac', 'p1 cc', 'p2 cbr 500000', 'p1 f']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #6 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 12
+players = ['LIANG', 'CORNELL']
+finishing_stacks = [3250000, 17600000]
+_time = '0:38:32'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [18350000, 2500000]
+actions = ['d dh p1 Ac2c', 'd dh p2 Ks2d', 'p2 cbr 2500000', 'p1 cc', 'p2 sm Ks2d', 'p1 sm Ac2c', 'd db Ad6h3d', 'd db Td', 'd db 2h']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #6 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 13
+players = ['CORNELL', 'LIANG']
+finishing_stacks = [20850000, 0]
+_time = '0:41:58'

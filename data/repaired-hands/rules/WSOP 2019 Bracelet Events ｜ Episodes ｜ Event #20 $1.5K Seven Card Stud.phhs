@@ -1,0 +1,39 @@
+[1]
+variant = 'F7S'
+ante_trimming_status = false
+open_pair_big_betting_status = true
+antes = [5000, 5000, 5000]
+bring_in = 5000
+small_bet = 20000
+big_bet = 40000
+starting_stacks = [284000, 1117000, 1452000]
+actions = ['d dh p1 Ts6d7c', 'd dh p2 Ks6c4h', 'd dh p3 KhKc8s', 'p2 pb', 'p3 cbr 20000', 'p1 cbr 40000', 'p2 f', 'p3 cbr 60000', 'p1 cc', 'd dh p1 7h', 'd dh p3 4c', 'p1 cbr 40000', 'p3 cc', 'd dh p1 4s', 'd dh p3 4d', 'p1 cc', 'p3 cbr 40000', 'p1 cc', 'd dh p1 2h', 'd dh p3 9d', 'p1 cc', 'p3 cbr 40000', 'p1 cc', 'd dh p1 Th', 'd dh p3 Js', 'p1 cc', 'p3 cbr 40000', 'p1 cc', 'p3 sm KhKc8s4c4d9dJs', 'p1 sm']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #20 $1.5K Seven Card Stud'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['VORNICU', 'ZINNO', 'ELEZRA']
+finishing_stacks = [59000, 1107000, 1687000]
+_time = '0:09:18'
+_note = '''Live Action Rule 230 (open pair on fourth street): Vornicu, showing 7c 7h, bets the big bet, BET 40,000 (0:09:46; his stack 219K to 179K, pot 140,000 to 220,000), and Elezra calls. Added Zinno's third-street cards Ks6c/4h, shown with BRINGS IN 5,000 at 0:09:18, which the pipeline's hand left out, so PokerKit found no bring-in player; the rest is as the pipeline had it.'''
+
+[2]
+variant = 'F7S'
+ante_trimming_status = false
+max_completion_betting_or_raising_count = inf
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [340000, 2515000]
+actions = ['d dh p1 QsTdKs', 'd dh p2 6c5c4h', 'p2 pb', 'p1 cbr 50000', 'p2 cc', 'd dh p1 Jh', 'd dh p2 3s', 'p1 cbr 50000', 'p2 cbr 100000', 'p1 cbr 150000', 'p2 cbr 200000', 'p1 cbr 250000', 'p2 cbr 300000', 'p1 cc', 'p2 sm 6c5c4h3s', 'p1 sm QsTdKsJh', 'd dh p1 2c', 'd dh p2 2d', 'd dh p1 Qd', 'd dh p2 4d', 'd dh p1 5s', 'd dh p2 Ac', 'p1 sm QsTdKsJh2cQd5s', 'p2 sm 6c5c4h3s2d4dAc']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #20 $1.5K Seven Card Stud'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['ZINNO', 'ELEZRA']
+finishing_stacks = [0, 2855000]
+_time = '0:40:14'
+_note = '''WSOP Tournament Rule 100b (no cap once only two players remain in the tournament): Vornicu's 3RD PLACE ($39,830) graphic at 0:15:50 leaves only Zinno and Elezra, who from 0:16:54 hold all the chips of the six-handed 0:01:54 table (2,853,000). On fourth street Zinno bets 50,000 (0:40:36), Elezra raises to 100K (0:40:40), Zinno to 150K (0:40:47), Elezra to 200K (0:40:49), Zinno CAPPED 250K (0:40:51) and Elezra CAPPED 280K (0:40:52), and Zinno calls all-in (0:40:55): one bet and five raises, so max_completion_betting_or_raising_count is inf. Elezra's 280K is Zinno's all-in total, so it is written as the full raise to 300K; otherwise the pipeline's hand is unchanged.'''

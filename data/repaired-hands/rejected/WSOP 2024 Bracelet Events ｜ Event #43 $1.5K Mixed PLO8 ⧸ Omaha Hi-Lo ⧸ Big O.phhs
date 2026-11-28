@@ -1,0 +1,54 @@
+[1]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0]
+small_bet = 200000
+big_bet = 400000
+starting_stacks = [410000, 4655000, 2675000, 8375000, 515000, 4705000]
+actions = ['d dh p1 Qh4d3h3d', 'd dh p2 Ks9h7c6d', 'd dh p3 AdQs8c6h', 'd dh p4 JdJc8s2s', 'd dh p5 AcTd5s5h', 'd dh p6 Qc9d7h2c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 400000', 'p2 cc', 'd db 7s5cQd', 'p1 cbr 10000', 'p2 cc', 'p1 sm Qh4d3h3d', 'p2 sm Ks9h7c6d', 'd db 2d', 'd db 9c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['SEIDENSTICKER', 'ADCOCK', 'HELLMUTH', 'JUVANCIC', 'LAMBE', 'EDENGREN']
+finishing_stacks = [410000, 4655000, 2675000, 8375000, 515000, 4705000]
+_time = '1:15:54'
+_note = '''Limit Omaha hi-lo (FO/8): the header is LIMITS 200K/400K (1:15:54) and every box shows four hole cards. Adcock calls rather than re-raises: the graphic shows Seidensticker ALL IN 410K from the small blind (1:16:58) and Adcock CALL 210K (1:17:22, POT 820,000), but a limit raise stops at 400K, so Seidensticker's last 10K is written as his all-in flop bet, which Adcock calls; the draft's invented re-raise to 600K is removed. Cards and board 7s 5c Qd 2d 9c checked in the frames; Adcock's nines and sevens take the high and Seidensticker's 7-5-4-3-2 the low (1:18:24), and the finishing stacks match the TABLE at 1:19:24.'''
+
+[2]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0]
+min_bet = 120000
+starting_stacks = [6805000, 2820000, 1895000, 9815000]
+actions = ['d dh p1 9s8s7s6s3d', 'd dh p2 AsKc9d4h3s', 'd dh p3 ??????????', 'd dh p4 QsQd4s4d3h', 'p3 f', 'p4 cbr 250000', 'p1 f', 'p2 cc', 'd db 6h5dAc', 'p2 cc', 'p4 cbr 300000', 'p2 cbr 1560000', 'p4 cbr 2820000', 'p2 cc', 'p4 sm QsQd4s4d3h', 'p2 sm AsKc9d4h3s', 'd db Kd', 'd db Ad']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['EDENGREN', 'SEIDENSTICKER', 'HELLMUTH', 'JUVANCIC']
+finishing_stacks = [6745000, 4185000, 1895000, 8510000]
+_time = '2:21:06'
+_note = '''Juvancic's flop 3-bet is shown as 3-BET TO 2.45M (2:24:12, stack 7.1M), Seidensticker's all-in total, which is below the minimum re-raise over 1.56M; written as the minimum raise to 2.82M, which Seidensticker's ALL IN 2.45M (2:24:14) calls. Checked all hole cards (2:22:04-2:22:16) and the board 6h5dAc Kd Ad (2:25:20): Seidensticker wins the high with aces full and splits the low with Juvancic (+1.365M, 4.2M vs 8.5M at 2:25:20), matching the TABLE at 2:26:36.'''
+
+[3]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
+starting_stacks = [8835000, 6290000, 6210000]
+actions = ['d dh p1 9s8s5d5c3d', 'd dh p2 AhQhTs5s2h', 'd dh p3 AdKhJd4c2c', 'p3 cbr 350000', 'p1 f', 'p2 cc', 'd db 3h5hJc', 'p2 cc', 'p3 cbr 300000', 'p2 cbr 1840000', 'p3 cbr 5780000', 'p2 cc', 'p3 sm AdKhJd4c2c', 'p2 sm AhQhTs5s2h', 'd db Tc', 'd db 7h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
+finishing_stacks = [8755000, 9375000, 3205000]
+_time = '3:53:18'
+_note = '''Checked against the frames; no changes. Big O; stacks from the TABLE at 3:53:52, Seidensticker AdKhJd4c2c and Juvancic 9s8s5d5c3d at 3:54:14, Edengren AhQhTs5s2h at 3:54:26, board 3h 5h Jc Tc 7h at 3:57:44; the flop bet of 300K, the raise to 1.84M, the 3-bet to 5.78M and Edengren's all-in call for 5.78M (pot 12.5M) are at 3:54:50-3:55:54. Edengren's flush wins the high and the two 7-5-3-2-A lows split (Edengren +3.085M at 3:57:44), matching the TABLE at 3:58:30.'''

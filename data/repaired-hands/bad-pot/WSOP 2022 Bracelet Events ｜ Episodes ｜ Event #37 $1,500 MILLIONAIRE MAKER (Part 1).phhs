@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1200000, 0, 0, 0]
+blinds_or_straddles = [600000, 1200000, 0, 0, 0]
+min_bet = 1200000
+starting_stacks = [54700000, 10400000, 17800000, 64000000, 51900000]
+actions = ['d dh p1 Js5h', 'd dh p2 Td4h', 'd dh p3 ????', 'd dh p4 9s3d', 'd dh p5 Jd2c', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 9200000', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #37 $1,500 MILLIONAIRE MAKER (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['KOLEV', 'BRAZIER', 'CHOONG', 'GASTON', 'ROSEN']
+finishing_stacks = [57100000, 8000000, 17800000, 64000000, 51900000]
+_time = '0:06:12'
+_note = '''The TABLE header at 0:06:12 marks Kolev D, Brazier SB, Choong BB, but the player boxes show Rosen D, Kolev SB, Brazier BB (0:06:58, 0:07:22), after the previous hand's dead small blind (Weng's bust). The amounts agree: Kolev 54.1M after posting (0:07:08), Brazier 8M, POT 11,600,000 after Kolev's raise to 9.2M (0:07:12), and Kolev 57,100,000, Brazier 8,000,000, Choong 17,800,000 at 0:07:26. So the players are reordered from Kolev (SB); Choong's unseen UTG fold is filled in.'''

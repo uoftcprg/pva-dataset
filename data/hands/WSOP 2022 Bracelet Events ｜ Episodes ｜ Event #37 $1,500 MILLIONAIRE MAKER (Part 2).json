@@ -1,0 +1,509 @@
+[
+ {
+  "time": "0:01:20",
+  "variant": "NT",
+  "players": [
+   "GASTON",
+   "ROSEN",
+   "KOLEV"
+  ],
+  "starting_stacks": [
+   55800000,
+   32600000,
+   110400000
+  ],
+  "antes": [
+   0,
+   1500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   1500000,
+   0
+  ],
+  "min_bet": 1500000,
+  "actions": [
+   "d dh p1 Ks7h",
+   "d dh p2 5h2c",
+   "d dh p3 Jd2h",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db As2dQh",
+   "p1 cc",
+   "p2 cbr 1700000",
+   "p1 cc",
+   "d db 6c",
+   "p1 cc",
+   "p2 cbr 3200000",
+   "p1 f"
+  ],
+  "pot": 11100000,
+  "error": null
+ },
+ {
+  "time": "0:03:42",
+  "variant": "NT",
+  "players": [
+   "ROSEN",
+   "KOLEV",
+   "GASTON"
+  ],
+  "starting_stacks": [
+   35800000,
+   110400000,
+   52600000
+  ],
+  "antes": [
+   0,
+   1500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   1500000,
+   0
+  ],
+  "min_bet": 1500000,
+  "actions": [
+   "d dh p1 AdJc",
+   "d dh p2 KhQh",
+   "d dh p3 QdJd",
+   "p3 cbr 3000000",
+   "p1 cbr 35800000",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 41800000,
+  "error": null
+ },
+ {
+  "time": "0:06:24",
+  "variant": "NT",
+  "players": [
+   "KOLEV",
+   "GASTON",
+   "ROSEN"
+  ],
+  "starting_stacks": [
+   107400000,
+   49600000,
+   41800000
+  ],
+  "antes": [
+   0,
+   1500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   1500000,
+   0
+  ],
+  "min_bet": 1500000,
+  "actions": [
+   "d dh p1 Kh4d",
+   "d dh p2 7h2h",
+   "d dh p3 AdKs",
+   "p3 cbr 3300000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 7300000,
+  "error": null
+ },
+ {
+  "time": "0:09:54",
+  "variant": "NT",
+  "players": [
+   "ROSEN",
+   "KOLEV",
+   "GASTON"
+  ],
+  "starting_stacks": [
+   47300000,
+   106400000,
+   45100000
+  ],
+  "antes": [
+   0,
+   1500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   1500000,
+   0
+  ],
+  "min_bet": 1500000,
+  "actions": [
+   "d dh p2 Ah7c",
+   "d dh p3 Td9h",
+   "p3 cbr 3000000",
+   "p1 f",
+   "p2 cc",
+   "d db 8h3c4h",
+   "p2 cc",
+   "p3 cbr 2500000",
+   "p2 cc",
+   "d db Ts",
+   "p2 cc",
+   "p3 cbr 6500000",
+   "p2 f"
+  ],
+  "pot": 20000000,
+  "error": null
+ },
+ {
+  "time": "0:12:06",
+  "variant": "NT",
+  "players": [
+   "KOLEV",
+   "GASTON",
+   "ROSEN"
+  ],
+  "starting_stacks": [
+   99400000,
+   53100000,
+   46300000
+  ],
+  "antes": [
+   0,
+   1500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   1500000,
+   0
+  ],
+  "min_bet": 1500000,
+  "actions": [
+   "d dh p1 Ah7d",
+   "d dh p2 Qs5d",
+   "d dh p3 8h6d",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 7h8d7c",
+   "p1 cbr 1500000",
+   "p2 f"
+  ],
+  "pot": 6000000,
+  "error": null
+ },
+ {
+  "time": "0:14:32",
+  "variant": "NT",
+  "players": [
+   "ROSEN",
+   "KOLEV",
+   "GASTON"
+  ],
+  "starting_stacks": [
+   41800000,
+   107900000,
+   49100000
+  ],
+  "antes": [
+   0,
+   1500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   1500000,
+   0
+  ],
+  "min_bet": 1500000,
+  "actions": [
+   "d dh p1 KsTs",
+   "d dh p2 Jd7c",
+   "p3 f",
+   "p1 cbr 4000000",
+   "p2 cc",
+   "d db 3h8hTh",
+   "p1 cbr 3300000",
+   "p2 f"
+  ],
+  "pot": 12800000,
+  "error": null
+ },
+ {
+  "time": "0:17:08",
+  "variant": "NT",
+  "players": [
+   "GASTON",
+   "ROSEN",
+   "KOLEV"
+  ],
+  "starting_stacks": [
+   46100000,
+   47300000,
+   105400000
+  ],
+  "antes": [
+   0,
+   1500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   1500000,
+   0
+  ],
+  "min_bet": 1500000,
+  "actions": [
+   "d dh p1 9h2h",
+   "d dh p2 8s4c",
+   "d dh p3 Jd4s",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 2s6cTs",
+   "p1 cc",
+   "p2 cc",
+   "d db 3s",
+   "p1 cbr 2000000",
+   "p2 cc",
+   "d db 5h",
+   "p1 cbr 6500000",
+   "p2 cc"
+  ],
+  "pot": 21500000,
+  "error": null
+ },
+ {
+  "time": "0:20:24",
+  "variant": "NT",
+  "players": [
+   "ROSEN",
+   "KOLEV",
+   "GASTON"
+  ],
+  "starting_stacks": [
+   57300000,
+   105400000,
+   36100000
+  ],
+  "antes": [
+   0,
+   1500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   1500000,
+   0
+  ],
+  "min_bet": 1500000,
+  "actions": [
+   "d dh p1 6h4d",
+   "d dh p2 Qs8s",
+   "d dh p3 As6s",
+   "p3 cbr 3000000",
+   "p1 f",
+   "p2 cc",
+   "d db KsTc7h",
+   "p2 cc",
+   "p3 cc",
+   "d db Jh",
+   "p2 cc",
+   "p3 cc",
+   "d db Ad",
+   "p2 cbr 8100000",
+   "p3 f"
+  ],
+  "pot": 16600000,
+  "error": null
+ },
+ {
+  "time": "0:22:48",
+  "variant": "NT",
+  "players": [
+   "KOLEV",
+   "GASTON",
+   "ROSEN"
+  ],
+  "starting_stacks": [
+   109400000,
+   33100000,
+   56300000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 Ks8s",
+   "d dh p2 Ah7c",
+   "d dh p3 KhJc",
+   "p3 cbr 4000000",
+   "p1 cbr 13000000",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 21000000,
+  "error": null
+ },
+ {
+  "time": "0:25:48",
+  "variant": "NT",
+  "players": [
+   "ROSEN",
+   "KOLEV",
+   "GASTON"
+  ],
+  "starting_stacks": [
+   42800000,
+   127900000,
+   28100000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 Ad5h",
+   "d dh p2 Kh3d",
+   "p3 f",
+   "p1 cbr 4000000",
+   "p2 cc",
+   "d db 3h5cQh",
+   "p1 cbr 4000000",
+   "p2 cc",
+   "d db 7s",
+   "p1 cc",
+   "p2 cc",
+   "d db Tc",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 18000000,
+  "error": null
+ },
+ {
+  "time": "0:30:18",
+  "variant": "NT",
+  "players": [
+   "KOLEV",
+   "GASTON",
+   "ROSEN"
+  ],
+  "starting_stacks": [
+   117900000,
+   28100000,
+   52800000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 9s7d",
+   "d dh p2 JdTh",
+   "d dh p3 QcTc",
+   "p3 cbr 4000000",
+   "p1 f",
+   "p2 cc",
+   "d db 5c7cJh",
+   "p2 cc",
+   "p3 cbr 4000000",
+   "p2 cbr 22100000",
+   "p3 cc",
+   "d db 9d",
+   "d db Qd"
+  ],
+  "pot": 55200000,
+  "error": null
+ },
+ {
+  "time": "0:36:00",
+  "variant": "NT",
+  "players": [
+   "ROSEN",
+   "KOLEV"
+  ],
+  "starting_stacks": [
+   81900000,
+   116900000
+  ],
+  "antes": [
+   0,
+   2000000
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 AhKd",
+   "d dh p2 8h6d",
+   "p2 cbr 4000000",
+   "p1 cbr 14000000",
+   "p2 f"
+  ],
+  "pot": 20000000,
+  "error": null
+ },
+ {
+  "time": "0:37:32",
+  "variant": "NT",
+  "players": [
+   "KOLEV",
+   "ROSEN"
+  ],
+  "starting_stacks": [
+   112900000,
+   85900000
+  ],
+  "antes": [
+   0,
+   2000000
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 AhAc",
+   "d dh p2 QdJc",
+   "p2 cbr 4000000",
+   "p1 cbr 14000000",
+   "p2 cc",
+   "d db 3cQs8s",
+   "p1 cbr 10000000",
+   "p2 cc",
+   "d db 3d",
+   "p1 cbr 61900000",
+   "p2 cc",
+   "d db 9c"
+  ],
+  "pot": 173800000,
+  "error": null
+ }
+]

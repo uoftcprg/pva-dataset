@@ -1,0 +1,3311 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [100000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 0, 0, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [4230000, 8425000, 3070000, 3955000, 2070000, 12260000]
+actions = ['d dh p1 Qd9d', 'd dh p2 Qc9h', 'd dh p3 Ac7d', 'd dh p4 Ad6c', 'd dh p5 KhTh', 'd dh p6 JdTc', 'p2 f', 'p3 f', 'p4 f', 'p5 cbr 200000', 'p6 cc', 'p1 cc', 'd db Ah3s7s', 'p1 cc', 'p5 cbr 250000', 'p6 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 1
+players = ['VELA', 'NATHAN', 'KLIPER', 'WAGNER', 'LOPES', 'CHECKWICZ']
+finishing_stacks = [3930000, 8425000, 3070000, 3955000, 2570000, 12060000]
+_time = '0:01:36'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [3930000, 8425000, 3070000, 3955000, 2570000, 12060000]
+actions = ['d dh p1 8s5c', 'd dh p2 Ah9s', 'd dh p3 AdTd', 'd dh p4 Qs3h', 'd dh p5 7d2h', 'd dh p6 8c5d', 'p3 cbr 210000', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 cc', 'd db QcKs7h', 'p2 cc', 'p3 cbr 155000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 2
+players = ['VELA', 'NATHAN', 'KLIPER', 'WAGNER', 'LOPES', 'CHECKWICZ']
+finishing_stacks = [3880000, 8115000, 3430000, 3955000, 2570000, 12060000]
+_time = '0:03:46'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [8115000, 3430000, 3955000, 2570000, 12060000, 3880000]
+actions = ['d dh p1 QsQh', 'd dh p2 4s2c', 'd dh p3 Qc3s', 'd dh p4 KdTs', 'd dh p5 Ah3d', 'd dh p6 Tc9c', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 250000', 'p1 cbr 650000', 'p2 f', 'p6 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 3
+players = ['NATHAN', 'KLIPER', 'WAGNER', 'LOPES', 'CHECKWICZ', 'VELA']
+finishing_stacks = [8565000, 3230000, 3955000, 2570000, 12060000, 3630000]
+_time = '0:05:18'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [3230000, 3955000, 2570000, 12060000, 3630000, 8565000]
+actions = ['d dh p1 5h3h', 'd dh p2 Th9h', 'd dh p3 Kc9s', 'd dh p4 Kd6d', 'd dh p5 AsQs', 'd dh p6 8h6s', 'p3 f', 'p4 cbr 225000', 'p5 cbr 1475000', 'p6 f', 'p1 f', 'p2 f', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 4
+players = ['KLIPER', 'WAGNER', 'LOPES', 'CHECKWICZ', 'VELA', 'NATHAN']
+finishing_stacks = [3180000, 3755000, 2570000, 11835000, 4105000, 8565000]
+_time = '0:07:18'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [3755000, 2570000, 11835000, 4105000, 8565000, 3180000]
+actions = ['d dh p1 4d2d', 'd dh p2 As8c', 'd dh p3 Jh5s', 'd dh p4 Jc7s', 'd dh p5 AcQh', 'd dh p6 Ad2s', 'p3 f', 'p4 f', 'p5 cbr 225000', 'p6 f', 'p1 f', 'p2 cc', 'd db 4cAh6h', 'p2 cc', 'p5 cbr 325000', 'p2 cc', 'd db 3d', 'p2 cc', 'p5 cbr 1920000', 'p2 cc', 'p5 sm AcQh', 'p2 sm As8c', 'd db Kc']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 5
+players = ['WAGNER', 'LOPES', 'CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER']
+finishing_stacks = [3705000, 0, 11835000, 4105000, 11185000, 3180000]
+_time = '0:08:36'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [100000, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 0, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [11835000, 4105000, 11185000, 3180000, 3705000]
+actions = ['d dh p1 7h2h', 'd dh p2 ????', 'd dh p3 Tc5d', 'd dh p4 9h6s', 'd dh p5 8h3h', 'p2 f', 'p3 f', 'p4 f', 'p5 cbr 225000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 6
+players = ['CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER', 'WAGNER']
+finishing_stacks = [11635000, 4105000, 11185000, 3180000, 3905000]
+_time = '0:12:48'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [11635000, 4105000, 11185000, 3180000, 3905000]
+actions = ['d dh p1 7d6c', 'd dh p2 9s8h', 'd dh p3 6h3d', 'd dh p4 4c3s', 'd dh p5 Qd6d', 'p3 f', 'p4 f', 'p5 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 7
+players = ['CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER', 'WAGNER']
+finishing_stacks = [11585000, 4155000, 11185000, 3180000, 3905000]
+_time = '0:14:30'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [4155000, 11185000, 3180000, 3905000, 11585000]
+actions = ['d dh p1 Kc8d', 'd dh p2 Th8c', 'd dh p3 Ah9h', 'd dh p4 QsJd', 'd dh p5 Td9d', 'p3 cbr 210000', 'p4 f', 'p5 cc', 'p1 f', 'p2 cc', 'd db Kd7h5h', 'p2 cc', 'p3 cbr 225000', 'p5 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 8
+players = ['VELA', 'NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ']
+finishing_stacks = [4105000, 10875000, 3750000, 3905000, 11375000]
+_time = '0:15:30'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [10875000, 3750000, 3905000, 11375000, 4105000]
+actions = ['d dh p1 9d3d', 'd dh p2 As3s', 'd dh p3 Qh6d', 'd dh p4 Ts9h', 'd dh p5 Kc7s', 'p3 f', 'p4 f', 'p5 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 9
+players = ['NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA']
+finishing_stacks = [10825000, 3800000, 3905000, 11375000, 4105000]
+_time = '0:17:42'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [3800000, 3905000, 11375000, 4105000, 10825000]
+actions = ['d dh p1 As4c', 'd dh p2 8s2d', 'd dh p3 4d3s', 'd dh p4 Jd5c', 'd dh p5 Jh6s', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db 2cJs8c', 'p1 cbr 110000', 'p2 cc', 'd db 6h', 'p1 cc', 'p2 cc', 'd db 9h', 'p1 cc', 'p2 cbr 275000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 10
+players = ['KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN']
+finishing_stacks = [3590000, 4115000, 11375000, 4105000, 10825000]
+_time = '0:18:48'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [4115000, 11375000, 4105000, 10825000, 3590000]
+actions = ['d dh p1 Ks8s', 'd dh p2 Jh8d', 'd dh p3 9s4h', 'd dh p4 9d2d', 'd dh p5 QhJd', 'p3 f', 'p4 cbr 250000', 'p5 f', 'p1 cc', 'p2 f', 'd db Td4d2h', 'p1 cc', 'p4 cbr 300000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 11
+players = ['WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER']
+finishing_stacks = [3865000, 11175000, 4105000, 11275000, 3590000]
+_time = '0:21:54'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [11175000, 4105000, 11275000, 3590000, 3865000]
+actions = ['d dh p1 Jc6c', 'd dh p2 Th8h', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 225000', 'p2 cc', 'd db 5c3dQs', 'p1 cbr 200000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 12
+players = ['CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER', 'WAGNER']
+finishing_stacks = [11500000, 3780000, 11275000, 3590000, 3865000]
+_time = '0:23:48'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [3780000, 11275000, 3590000, 3865000, 11500000]
+actions = ['d dh p1 7d3s', 'd dh p2 Ac7h', 'd dh p3 Kd5c', 'd dh p4 9c4h', 'd dh p5 KcQs', 'p3 f', 'p4 f', 'p5 cbr 250000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 13
+players = ['VELA', 'NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ']
+finishing_stacks = [3730000, 11075000, 3590000, 3865000, 11750000]
+_time = '0:26:00'
+
+[14]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [11075000, 3590000, 3865000, 11750000, 3730000]
+actions = ['d dh p1 Td7s', 'd dh p2 Ah4d', 'd dh p3 9s4s', 'd dh p4 3h2h', 'd dh p5 As5s', 'p3 f', 'p4 f', 'p5 cbr 250000', 'p1 f', 'p2 cbr 865000', 'p5 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 14
+players = ['NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA']
+finishing_stacks = [11025000, 3890000, 3865000, 11750000, 3480000]
+_time = '0:27:12'
+
+[15]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [3890000, 3865000, 11750000, 3480000, 11025000]
+actions = ['d dh p1 AdJc', 'd dh p2 Qs3h', 'd dh p3 KsJs', 'd dh p4 8s5c', 'd dh p5 7d2d', 'p3 cbr 250000', 'p4 f', 'p5 f', 'p1 cbr 865000', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 15
+players = ['KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN']
+finishing_stacks = [4340000, 3665000, 11500000, 3480000, 11025000]
+_time = '0:29:30'
+
+[16]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [3665000, 11500000, 3480000, 11025000, 4340000]
+actions = ['d dh p1 Kd7s', 'd dh p2 Jd8h', 'd dh p3 7d6h', 'd dh p4 4s3c', 'd dh p5 Kh7c', 'p3 f', 'p4 cbr 250000', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 16
+players = ['WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER']
+finishing_stacks = [3615000, 11300000, 3480000, 11275000, 4340000]
+_time = '0:31:06'
+
+[17]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [11300000, 3480000, 11275000, 4340000, 3615000]
+actions = ['d dh p1 Qd2c', 'd dh p2 8s8d', 'd dh p3 8c3s', 'd dh p4 Ad9s', 'd dh p5 6s6d', 'p3 f', 'p4 cbr 210000', 'p5 cbr 525000', 'p1 f', 'p2 cc', 'p4 f', 'd db 5h7h7s', 'p2 cc', 'p5 cbr 450000', 'p2 cc', 'd db 5c', 'p2 cc', 'p5 cbr 900000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 17
+players = ['CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER', 'WAGNER']
+finishing_stacks = [11250000, 2405000, 11275000, 4130000, 4950000]
+_time = '0:32:12'
+
+[18]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [2405000, 11275000, 4130000, 4950000, 11250000]
+actions = ['d dh p1 ????', 'd dh p2 As2d', 'd dh p3 Js4c', 'd dh p4 Jh3d', 'd dh p5 8h5h', 'p3 f', 'p4 f', 'p5 cbr 275000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 18
+players = ['VELA', 'NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ']
+finishing_stacks = [2355000, 11075000, 4130000, 4950000, 11500000]
+_time = '0:35:54'
+
+[19]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [11075000, 4130000, 4950000, 11500000, 2355000]
+actions = ['d dh p1 AdJd', 'd dh p2 Qd4h', 'd dh p3 Ts2d', 'd dh p4 Jh5d', 'd dh p5 8d2s', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 250000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 19
+players = ['NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA']
+finishing_stacks = [11275000, 3930000, 4950000, 11500000, 2355000]
+_time = '0:37:36'
+
+[20]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [3930000, 4950000, 11500000, 2355000, 11275000]
+actions = ['d dh p1 ????', 'd dh p2 Jh4d', 'd dh p3 5c4s', 'd dh p4 Kc3c', 'd dh p5 Td5s', 'p3 f', 'p4 cbr 200000', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 20
+players = ['KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN']
+finishing_stacks = [3880000, 4750000, 11500000, 2605000, 11275000]
+_time = '0:38:48'
+
+[21]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [4750000, 11500000, 2605000, 11275000, 3880000]
+actions = ['d dh p1 Jd3h', 'd dh p2 8s6s', 'd dh p3 ????', 'd dh p4 9s9h', 'd dh p5 Qs7d', 'p3 f', 'p4 cbr 250000', 'p5 f', 'p1 f', 'p2 cc', 'd db JsTc4s', 'p2 cbr 375000', 'p4 cc', 'd db Td', 'p2 cc', 'p4 cc', 'd db Kd', 'p2 cc', 'p4 cc', 'p2 sm 8s6s', 'p4 sm 9s9h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 21
+players = ['WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER']
+finishing_stacks = [4700000, 10775000, 2605000, 12050000, 3880000]
+_time = '0:39:54'
+
+[22]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [10775000, 2605000, 12050000, 3880000, 4700000]
+actions = ['d dh p1 5h5d', 'd dh p2 6h3c', 'd dh p3 ????', 'd dh p4 Ts4s', 'd dh p5 KsKh', 'p3 f', 'p4 f', 'p5 cbr 225000', 'p1 cbr 575000', 'p2 f', 'p5 cbr 1500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 22
+players = ['CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER', 'WAGNER']
+finishing_stacks = [10200000, 2405000, 12050000, 3880000, 5475000]
+_time = '0:42:54'
+
+[23]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [2405000, 12050000, 3880000, 5475000, 10200000]
+actions = ['d dh p1 ????', 'd dh p2 6s2d', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 5h4h', 'p3 f', 'p4 f', 'p5 cbr 225000', 'p1 f', 'p2 cbr 600000', 'p5 cc', 'd db 4c9sJd', 'p2 cc', 'p5 cc', 'd db 8d', 'p2 cc', 'p5 cc', 'd db Ad', 'p2 cbr 425000', 'p5 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 23
+players = ['VELA', 'NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ']
+finishing_stacks = [2355000, 12700000, 3880000, 5475000, 9600000]
+_time = '0:45:18'
+
+[24]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [12700000, 3880000, 5475000, 9600000, 2355000]
+actions = ['d dh p1 Ks6c', 'd dh p2 Qc9c', 'd dh p3 Kh4h', 'd dh p4 AdTc', 'd dh p5 Th7c', 'p3 f', 'p4 cbr 250000', 'p5 f', 'p1 f', 'p2 cc', 'd db 8h9h9d', 'p2 cc', 'p4 cc', 'd db 2h', 'p2 cbr 435000', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 24
+players = ['NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA']
+finishing_stacks = [12650000, 4180000, 5475000, 9350000, 2355000]
+_time = '0:47:54'
+
+[25]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [4180000, 5475000, 9350000, 2355000, 12650000]
+actions = ['d dh p1 6s6h', 'd dh p2 Qd4c', 'd dh p3 9h9c', 'd dh p4 TsTd', 'd dh p5 Ah5c', 'p3 cbr 300000', 'p4 cbr 1000000', 'p5 f', 'p1 f', 'p2 f', 'p3 cbr 2355000', 'p4 cc', 'p3 sm 9h9c', 'p4 sm TsTd', 'd db 7c8s4h', 'd db Jh', 'd db 2s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 25
+players = ['KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN']
+finishing_stacks = [4120000, 5235000, 6995000, 5010000, 12650000]
+_time = '0:50:00'
+
+[26]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [5235000, 6995000, 5010000, 12650000, 4120000]
+actions = ['d dh p1 Ks3d', 'd dh p2 KcQd', 'd dh p3 9s4h', 'd dh p4 Jh8s', 'd dh p5 8d7d', 'p3 f', 'p4 f', 'p5 cbr 260000', 'p1 f', 'p2 cc', 'd db Tc6c3c', 'p2 cc', 'p5 cc', 'd db Jd', 'p2 cbr 525000', 'p5 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 26
+players = ['WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER']
+finishing_stacks = [5175000, 7315000, 5010000, 12650000, 3860000]
+_time = '0:52:30'
+
+[27]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [7315000, 5010000, 12650000, 3860000, 5175000]
+actions = ['d dh p1 Ac9d', 'd dh p2 Ad3h', 'd dh p3 Jc7d', 'd dh p4 Qc8d', 'd dh p5 QhTd', 'p3 f', 'p4 f', 'p5 cbr 300000', 'p1 cbr 700000', 'p2 f', 'p5 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 27
+players = ['CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER', 'WAGNER']
+finishing_stacks = [7855000, 4770000, 12650000, 3860000, 4875000]
+_time = '0:55:12'
+
+[28]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [4770000, 12650000, 3860000, 4875000, 7855000]
+actions = ['d dh p1 Ts9d', 'd dh p2 Qd2s', 'd dh p3 7d6c', 'd dh p4 Qs9s', 'd dh p5 As2c', 'p3 f', 'p4 f', 'p5 cbr 250000', 'p1 cc', 'p2 f', 'd db 7cKdQh', 'p1 cc', 'p5 cc', 'd db 4s', 'p1 cc', 'p5 cbr 400000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 28
+players = ['VELA', 'NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ']
+finishing_stacks = [4520000, 12410000, 3860000, 4875000, 8345000]
+_time = '0:58:06'
+
+[29]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [12410000, 3860000, 4875000, 8345000, 4520000]
+actions = ['d dh p1 QsQd', 'd dh p2 9h8s', 'd dh p3 3d2c', 'd dh p4 KcJs', 'd dh p5 ????', 'p3 f', 'p4 cbr 300000', 'p5 f', 'p1 cbr 825000', 'p2 f', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 29
+players = ['NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA']
+finishing_stacks = [12950000, 3620000, 4875000, 8045000, 4520000]
+_time = '0:59:42'
+
+[30]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [3620000, 4875000, 8045000, 4520000, 12950000]
+actions = ['d dh p1 6s3c', 'd dh p2 7d7c', 'd dh p3 Ad3s', 'd dh p4 QsQd', 'd dh p5 Td5h', 'p3 f', 'p4 cbr 325000', 'p5 f', 'p1 f', 'p2 cc', 'd db 2s6h4h', 'p2 cc', 'p4 cbr 500000', 'p2 cc', 'd db Kd', 'p2 cc', 'p4 cbr 600000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 30
+players = ['KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN']
+finishing_stacks = [3560000, 3930000, 8045000, 5525000, 12950000]
+_time = '1:01:00'
+
+[31]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [3930000, 8045000, 5525000, 12950000, 3560000]
+actions = ['d dh p1 Td2s', 'd dh p2 Qc9d', 'd dh p3 Kd7d', 'd dh p4 AcTs', 'd dh p5 AsTh', 'p3 cc', 'p4 cbr 450000', 'p5 f', 'p1 f', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 31
+players = ['WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER']
+finishing_stacks = [3870000, 7805000, 5405000, 13370000, 3560000]
+_time = '1:03:48'
+
+[32]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [7805000, 5405000, 13370000, 3560000, 3870000]
+actions = ['d dh p1 QhTs', 'd dh p2 7s4d', 'd dh p3 6s4s', 'd dh p4 KdJh', 'd dh p5 7h2s', 'p3 f', 'p4 cbr 260000', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 32
+players = ['CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER', 'WAGNER']
+finishing_stacks = [7745000, 5165000, 13370000, 3860000, 3870000]
+_time = '1:05:24'
+
+[33]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [5165000, 13370000, 3860000, 3870000, 7745000]
+actions = ['d dh p1 AhKs', 'd dh p2 4c3h', 'd dh p3 9c6d', 'd dh p4 7h7d', 'd dh p5 Kd3c', 'p3 f', 'p4 cbr 250000', 'p5 f', 'p1 cbr 700000', 'p2 f', 'p4 cbr 3870000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 33
+players = ['VELA', 'NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ']
+finishing_stacks = [4465000, 13130000, 3860000, 4810000, 7745000]
+_time = '1:06:42'
+
+[34]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [13130000, 3860000, 4810000, 7745000, 4465000]
+actions = ['d dh p1 Kh5s', 'd dh p2 Ah4c', 'd dh p3 Td2h', 'd dh p4 Jc4h', 'd dh p5 7d6d', 'p3 f', 'p4 f', 'p5 cbr 350000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 34
+players = ['NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA']
+finishing_stacks = [13070000, 3620000, 4810000, 7745000, 4765000]
+_time = '1:11:42'
+
+[35]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [3620000, 4810000, 7745000, 4765000, 13070000]
+actions = ['d dh p1 QdJh', 'd dh p2 7d3c', 'd dh p3 Ah8c', 'd dh p4 ????', 'd dh p5 9h8s', 'p3 f', 'p4 f', 'p5 cbr 300000', 'p1 cbr 975000', 'p2 f', 'p5 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 35
+players = ['KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN']
+finishing_stacks = [4160000, 4570000, 7745000, 4765000, 12770000]
+_time = '1:13:12'
+
+[36]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [4570000, 7745000, 4765000, 12770000, 4160000]
+actions = ['d dh p1 Td3d', 'd dh p2 8c6h', 'd dh p3 ????', 'd dh p4 AcQd', 'd dh p5 ????', 'p3 f', 'p4 cbr 325000', 'p5 f', 'p1 f', 'p2 cc', 'd db Jc9c6s', 'p2 cc', 'p4 cbr 400000', 'p2 cc', 'd db Js', 'p2 cc', 'p4 cbr 750000', 'p2 cc', 'd db 4h', 'p2 cc', 'p4 cc', 'p2 sm 8c6h', 'p4 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 36
+players = ['WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER']
+finishing_stacks = [4510000, 9280000, 4765000, 11295000, 4160000]
+_time = '1:15:06'
+
+[37]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [9280000, 4765000, 11295000, 4160000, 4510000]
+actions = ['d dh p1 Th2d', 'd dh p2 7d6d', 'd dh p3 Kh7s', 'd dh p4 JsTd', 'd dh p5 6s5h', 'p3 f', 'p4 cbr 260000', 'p5 f', 'p1 f', 'p2 cc', 'd db Qs2s3c', 'p2 cc', 'p4 cbr 175000', 'p2 cc', 'd db Jd', 'p2 cc', 'p4 cbr 510000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 37
+players = ['CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER', 'WAGNER']
+finishing_stacks = [9220000, 4210000, 11295000, 4775000, 4510000]
+_time = '1:18:36'
+
+[38]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [4210000, 11295000, 4775000, 4510000, 9220000]
+actions = ['d dh p1 Jd2d', 'd dh p2 QcTd', 'd dh p3 Qd6d', 'd dh p4 Jc6s', 'd dh p5 Js7c', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db Kc9d4h', 'p1 cbr 200000', 'p2 cc', 'd db 7h', 'p1 cc', 'p2 cc', 'd db Qh', 'p1 cc', 'p2 cc', 'p1 sm Jd2d', 'p2 sm QcTd']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 38
+players = ['VELA', 'NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ']
+finishing_stacks = [3890000, 11615000, 4775000, 4510000, 9220000]
+_time = '1:21:06'
+
+[39]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [11615000, 4775000, 4510000, 9220000, 3890000]
+actions = ['d dh p1 8s4s', 'd dh p2 ????', 'd dh p3 9d3s', 'd dh p4 Qh4d', 'd dh p5 9c4h', 'p3 f', 'p4 f', 'p5 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 39
+players = ['NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA']
+finishing_stacks = [11555000, 4835000, 4510000, 9220000, 3890000]
+_time = '1:23:06'
+
+[40]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [4270000, 9770000, 3890000, 11305000, 4775000]
+actions = ['d dh p1 6d3d', 'd dh p2 Th5c', 'd dh p3 3h2h', 'd dh p4 Jd4c', 'd dh p5 8h8c', 'p3 f', 'p4 f', 'p5 cbr 260000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 40
+players = ['WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER']
+finishing_stacks = [4210000, 9530000, 3890000, 11305000, 5075000]
+_time = '1:25:48'
+
+[41]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [9530000, 3890000, 11305000, 5075000, 4210000]
+actions = ['d dh p1 Td8c', 'd dh p2 6h2c', 'd dh p3 Qs5c', 'd dh p4 JsJc', 'd dh p5 5s2d', 'p3 f', 'p4 cbr 260000', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 41
+players = ['CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER', 'WAGNER']
+finishing_stacks = [9470000, 3650000, 11305000, 5375000, 4210000]
+_time = '1:26:30'
+
+[42]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [3650000, 11305000, 5375000, 4210000, 9470000]
+actions = ['d dh p1 ????', 'd dh p2 Tc7h', 'd dh p3 9h2c', 'd dh p4 8c6d', 'd dh p5 KcTs', 'p3 f', 'p4 f', 'p5 cbr 300000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 42
+players = ['VELA', 'NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ']
+finishing_stacks = [3590000, 11065000, 5375000, 4210000, 9770000]
+_time = '1:27:30'
+
+[43]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [11065000, 5375000, 4210000, 9770000, 3590000]
+actions = ['d dh p1 6h5s', 'd dh p2 Kd5c', 'd dh p3 9s5h', 'd dh p4 9h9d', 'd dh p5 AhJd', 'p3 f', 'p4 cbr 300000', 'p5 cc', 'p1 f', 'p2 f', 'd db 6c7c5d', 'p4 cbr 175000', 'p5 cc', 'd db 8h', 'p4 cc', 'p5 cc', 'd db Qd', 'p4 cbr 900000', 'p5 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 43
+players = ['NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA']
+finishing_stacks = [11005000, 5135000, 4210000, 10545000, 3115000]
+_time = '1:28:36'
+
+[44]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [5135000, 4210000, 10545000, 3115000, 11005000]
+actions = ['d dh p1 QsTd', 'd dh p2 6h5c', 'd dh p3 5d4h', 'd dh p4 ????', 'd dh p5 KdQd', 'p3 cbr 250000', 'p4 f', 'p5 cbr 650000', 'p1 f', 'p2 f', 'p3 cc', 'd db 9dKcAc', 'p3 cc', 'p5 cc', 'd db 7h', 'p3 cbr 390000', 'p5 cbr 1000000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 44
+players = ['KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN']
+finishing_stacks = [5075000, 3970000, 9505000, 3115000, 12345000]
+_time = '1:30:36'
+
+[45]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [3970000, 9505000, 3115000, 12345000, 5075000]
+actions = ['d dh p1 Ts6h', 'd dh p2 Js2h', 'd dh p3 ????', 'd dh p4 Kd8h', 'd dh p5 Tc7d', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db 9h3c2s', 'p1 cc', 'p2 cbr 160000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 45
+players = ['WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER']
+finishing_stacks = [3850000, 9625000, 3115000, 12345000, 5075000]
+_time = '1:33:06'
+
+[46]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [9625000, 3115000, 12345000, 5075000, 3850000]
+actions = ['d dh p1 Ac6d', 'd dh p2 9c8d', 'd dh p3 Ts8h', 'd dh p4 Ks9h', 'd dh p5 Jd7c', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db QhJcTd', 'p1 cc', 'p2 cc', 'd db 7d', 'p1 cc', 'p2 cbr 200000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 46
+players = ['CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER', 'WAGNER']
+finishing_stacks = [9505000, 3235000, 12345000, 5075000, 3850000]
+_time = '1:34:30'
+
+[47]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [3235000, 12345000, 5075000, 3850000, 9505000]
+actions = ['d dh p1 Kh7h', 'd dh p2 AdQs', 'd dh p3 6c2d', 'd dh p4 9h5h', 'd dh p5 Jd6h', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cbr 370000', 'p1 cc', 'd db 8cAc5s', 'p1 cc', 'p2 cbr 425000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 47
+players = ['VELA', 'NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ']
+finishing_stacks = [2865000, 12715000, 5075000, 3850000, 9505000]
+_time = '1:35:54'
+
+[48]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [12715000, 5075000, 3850000, 9505000, 2865000]
+actions = ['d dh p1 9c7d', 'd dh p2 6h2s', 'd dh p3 8d5d', 'd dh p4 Ad3d', 'd dh p5 7c2c', 'p3 f', 'p4 cbr 275000', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 48
+players = ['NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA']
+finishing_stacks = [12655000, 4835000, 3850000, 9805000, 2865000]
+_time = '1:37:42'
+
+[49]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [4835000, 3850000, 9805000, 2865000, 12655000]
+actions = ['d dh p1 6d3c', 'd dh p2 Tc4d', 'd dh p3 Js6h', 'd dh p4 7d4c', 'd dh p5 5s5c', 'p3 f', 'p4 f', 'p5 cbr 300000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 49
+players = ['KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN']
+finishing_stacks = [4775000, 3610000, 9805000, 2865000, 12955000]
+_time = '1:38:54'
+
+[50]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [3610000, 9805000, 2865000, 12955000, 4775000]
+actions = ['d dh p1 Kh3h', 'd dh p2 6d5c', 'd dh p3 Ts9h', 'd dh p4 Ks8c', 'd dh p5 2h2c', 'p3 cbr 250000', 'p4 f', 'p5 cc', 'p1 f', 'p2 cc', 'd db Qs8sQd', 'p2 cbr 325000', 'p3 f', 'p5 cc', 'd db Th', 'p2 cc', 'p5 cbr 675000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 50
+players = ['WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER']
+finishing_stacks = [3550000, 9110000, 2615000, 12955000, 5780000]
+_time = '1:39:42'
+
+[51]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [9110000, 2615000, 12955000, 5780000, 3550000]
+actions = ['d dh p1 Td7h', 'd dh p2 AcQs', 'd dh p3 ????', 'd dh p4 Kd6d', 'd dh p5 Jd8c', 'p3 f', 'p4 f', 'p5 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 51
+players = ['CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER', 'WAGNER']
+finishing_stacks = [9050000, 2675000, 12955000, 5780000, 3550000]
+_time = '1:42:30'
+
+[52]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [2675000, 12955000, 5780000, 3550000, 9050000]
+actions = ['d dh p1 Th4d', 'd dh p2 Kc7d', 'd dh p3 AdTc', 'd dh p4 Js5d', 'd dh p5 8s2c', 'p3 cbr 260000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 52
+players = ['VELA', 'NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ']
+finishing_stacks = [2615000, 12715000, 6080000, 3550000, 9050000]
+_time = '1:43:18'
+
+[53]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [12715000, 6080000, 3550000, 9050000, 2615000]
+actions = ['d dh p1 Ah7s', 'd dh p2 9h3s', 'd dh p3 9d7h', 'd dh p4 Kc2c', 'd dh p5 8s4d', 'p3 f', 'p4 cbr 255000', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 53
+players = ['NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA']
+finishing_stacks = [12655000, 5840000, 3550000, 9350000, 2615000]
+_time = '1:44:18'
+
+[54]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [5840000, 3550000, 9350000, 2615000, 12655000]
+actions = ['d dh p1 Qc8s', 'd dh p2 8d4h', 'd dh p3 KhKc', 'd dh p4 Jh2s', 'd dh p5 As9s', 'p3 cbr 300000', 'p4 f', 'p5 cc', 'p1 f', 'p2 f', 'd db 5h3s9d', 'p3 cbr 275000', 'p5 cc', 'd db Qh', 'p3 cbr 725000', 'p5 cc', 'd db 8h', 'p3 cc', 'p5 cc', 'p3 sm KhKc', 'p5 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 54
+players = ['KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN']
+finishing_stacks = [5780000, 3310000, 10950000, 2615000, 11355000]
+_time = '1:45:18'
+
+[55]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 120000, 0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [3310000, 10950000, 2615000, 11355000, 5780000]
+actions = ['d dh p1 Ac8s', 'd dh p2 JhTd', 'd dh p3 Jd5s', 'd dh p4 Ts5h', 'd dh p5 5c4s', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 255000', 'p2 cc', 'd db 6sKd8c', 'p1 cbr 300000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 55
+players = ['WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER']
+finishing_stacks = [3685000, 10575000, 2615000, 11355000, 5780000]
+_time = '1:48:48'
+
+[56]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [10575000, 2415000, 11355000, 5780000, 3885000]
+actions = ['d dh p1 KdTd', 'd dh p2 Js6c', 'd dh p3 Jh2d', 'd dh p4 Kh9d', 'd dh p5 8d8c', 'p3 f', 'p4 cbr 350000', 'p5 cc', 'p1 f', 'p2 f', 'd db 3hKsAd', 'p4 cbr 275000', 'p5 cc', 'd db 5s', 'p4 cbr 600000', 'p5 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 56
+players = ['CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER', 'WAGNER']
+finishing_stacks = [10495000, 2095000, 11355000, 6805000, 3260000]
+_time = '1:52:00'
+
+[57]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [2095000, 11355000, 6805000, 3260000, 10495000]
+actions = ['d dh p1 AhTs', 'd dh p2 Kd7h', 'd dh p3 KhQd', 'd dh p4 9s5c', 'd dh p5 7c2h', 'p3 cbr 350000', 'p4 f', 'p5 f', 'p1 cbr 2095000', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 57
+players = ['VELA', 'NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ']
+finishing_stacks = [2765000, 11035000, 6455000, 3260000, 10495000]
+_time = '1:55:24'
+
+[58]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [11035000, 6455000, 3260000, 10495000, 2765000]
+actions = ['d dh p1 Kd6s', 'd dh p2 Js7c', 'd dh p3 Qh4s', 'd dh p4 7d6d', 'd dh p5 9c5h', 'p3 f', 'p4 cbr 325000', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 58
+players = ['NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA']
+finishing_stacks = [10955000, 6135000, 3260000, 10895000, 2765000]
+_time = '1:58:36'
+
+[59]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [6135000, 3260000, 10895000, 2765000, 10955000]
+actions = ['d dh p1 5d3d', 'd dh p2 Th8c', 'd dh p3 Qc4s', 'd dh p4 AsQh', 'd dh p5 Ac5s', 'p3 f', 'p4 cbr 400000', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 59
+players = ['KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN']
+finishing_stacks = [6055000, 2940000, 10895000, 3165000, 10955000]
+_time = '1:59:54'
+
+[60]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [2940000, 10895000, 3165000, 10955000, 6055000]
+actions = ['d dh p1 JsTd', 'd dh p2 Ac9c', 'd dh p3 6d4c', 'd dh p4 6h5s', 'd dh p5 KdQd', 'p3 f', 'p4 cbr 400000', 'p5 cc', 'p1 f', 'p2 cbr 1200000', 'p4 f', 'p5 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 60
+players = ['WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER']
+finishing_stacks = [2860000, 11775000, 3165000, 10555000, 5655000]
+_time = '2:01:06'
+
+[61]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [11775000, 3165000, 10555000, 5655000, 2860000]
+actions = ['d dh p1 AhKd', 'd dh p2 6s4d', 'd dh p3 7s7d', 'd dh p4 8d2s', 'd dh p5 KsTh', 'p3 cc', 'p4 f', 'p5 cbr 455000', 'p1 cbr 1100000', 'p2 f', 'p3 f', 'p5 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 61
+players = ['CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER', 'WAGNER']
+finishing_stacks = [12710000, 2845000, 10395000, 5655000, 2405000]
+_time = '2:04:00'
+
+[62]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [2845000, 10395000, 5655000, 2405000, 12710000]
+actions = ['d dh p1 Tc9s', 'd dh p2 Ts3d', 'd dh p3 JdTh', 'd dh p4 Ad2d', 'd dh p5 Qd5s', 'p3 cbr 350000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 62
+players = ['VELA', 'NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ']
+finishing_stacks = [2765000, 10075000, 6055000, 2405000, 12710000]
+_time = '2:07:30'
+
+[63]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [10075000, 6055000, 2405000, 12710000, 2765000]
+actions = ['d dh p1 Qs4s', 'd dh p2 Ts2h', 'd dh p3 QhTd', 'd dh p4 Jd5h', 'd dh p5 Kd8h', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 400000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 63
+players = ['NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA']
+finishing_stacks = [10395000, 5735000, 2405000, 12710000, 2765000]
+_time = '2:08:48'
+
+[64]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [5735000, 2405000, 12710000, 2765000, 10395000]
+actions = ['d dh p1 Td9c', 'd dh p2 Ah9s', 'd dh p3 8h4s', 'd dh p4 KdQh', 'd dh p5 7c3s', 'p3 f', 'p4 cbr 400000', 'p5 f', 'p1 f', 'p2 cbr 2245000', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 64
+players = ['KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN']
+finishing_stacks = [5655000, 2885000, 12710000, 2365000, 10395000]
+_time = '2:09:54'
+
+[65]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [2885000, 12710000, 2365000, 10395000, 5655000]
+actions = ['d dh p1 9c6h', 'd dh p2 JsTs', 'd dh p3 As4d', 'd dh p4 Kc2c', 'd dh p5 4h3d', 'p3 f', 'p4 cbr 375000', 'p5 f', 'p1 f', 'p2 cc', 'd db AhQs3s', 'p2 cc', 'p4 cbr 275000', 'p2 cc', 'd db 8d', 'p2 cc', 'p4 cbr 950000', 'p2 cc', 'd db Th', 'p2 cc', 'p4 cc', 'p2 sm JsTs', 'p4 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 65
+players = ['WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER']
+finishing_stacks = [2805000, 14390000, 2365000, 8795000, 5655000]
+_time = '2:11:36'
+
+[66]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [14390000, 2365000, 8795000, 5655000, 2805000]
+actions = ['d dh p1 Ah5s', 'd dh p2 Qc6d', 'd dh p3 ????', 'd dh p4 8h2h', 'd dh p5 6c2d', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db 4dKhTs', 'p1 cc', 'p2 cc', 'd db Ac', 'p1 cc', 'p2 cc', 'd db Js', 'p1 cc', 'p2 cbr 200000', 'p1 cc', 'p2 sm Qc6d', 'p1 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 66
+players = ['CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER', 'WAGNER']
+finishing_stacks = [14030000, 2725000, 8795000, 5655000, 2805000]
+_time = '2:16:00'
+
+[67]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [2725000, 8795000, 5655000, 2805000, 14030000]
+actions = ['d dh p1 3d2h', 'd dh p2 Kh8c', 'd dh p3 ????', 'd dh p4 AdAc', 'd dh p5 Jd6d', 'p3 f', 'p4 cbr 410000', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 67
+players = ['VELA', 'NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ']
+finishing_stacks = [2645000, 8475000, 5655000, 3205000, 14030000]
+_time = '2:18:06'
+
+[68]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [8475000, 5655000, 3205000, 14030000, 2645000]
+actions = ['d dh p1 9d7h', 'd dh p2 Th7s', 'd dh p3 Ad5h', 'd dh p4 QdJd', 'd dh p5 9c6h', 'p3 cbr 385000', 'p4 cc', 'p5 f', 'p1 f', 'p2 f', 'd db 6s4d5c', 'p3 cbr 425000', 'p4 cc', 'd db 2s', 'p3 cc', 'p4 cc', 'd db Td', 'p3 cc', 'p4 cbr 1000000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 68
+players = ['NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA']
+finishing_stacks = [8395000, 5335000, 2395000, 15240000, 2645000]
+_time = '2:19:18'
+
+[69]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [5335000, 2395000, 15240000, 2645000, 8395000]
+actions = ['d dh p1 KhJh', 'd dh p2 9d3d', 'd dh p3 7s2d', 'd dh p4 Ts5s', 'd dh p5 Js4d', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 2235000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 69
+players = ['KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN']
+finishing_stacks = [5655000, 2075000, 15240000, 2645000, 8395000]
+_time = '2:22:18'
+
+[70]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [2075000, 15240000, 2645000, 8395000, 5655000]
+actions = ['d dh p1 As6h', 'd dh p2 Ad4d', 'd dh p3 ????', 'd dh p4 Ac9h', 'd dh p5 8d7d', 'p3 f', 'p4 cbr 375000', 'p5 f', 'p1 f', 'p2 cc', 'd db Ah3c6s', 'p2 cc', 'p4 cc', 'd db 4c', 'p2 cbr 400000', 'p4 cc', 'd db 9c', 'p2 cbr 1200000', 'p4 cc', 'p2 sm Ad4d', 'p4 sm Ac9h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 70
+players = ['WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER']
+finishing_stacks = [1995000, 13105000, 2645000, 10610000, 5655000]
+_time = '2:23:36'
+
+[71]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [13105000, 2645000, 10610000, 5655000, 1995000]
+actions = ['d dh p1 QcJs', 'd dh p2 Ts4c', 'd dh p3 8h5d', 'd dh p4 Ad9d', 'd dh p5 AhQs', 'p3 f', 'p4 cbr 350000', 'p5 cbr 1995000', 'p1 f', 'p2 f', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 71
+players = ['CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER', 'WAGNER']
+finishing_stacks = [13025000, 2325000, 10610000, 5305000, 2745000]
+_time = '2:26:54'
+
+[72]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [2325000, 10610000, 5305000, 2745000, 13025000]
+actions = ['d dh p1 ????', 'd dh p2 Kc9d', 'd dh p3 KdJh', 'd dh p4 Ac4s', 'd dh p5 Qc7d', 'p3 cbr 350000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 72
+players = ['VELA', 'NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ']
+finishing_stacks = [2245000, 10290000, 5705000, 2745000, 13025000]
+_time = '2:28:36'
+
+[73]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [10290000, 5705000, 2745000, 13025000, 2245000]
+actions = ['d dh p1 9s6d', 'd dh p2 7s7d', 'd dh p3 Ah4c', 'd dh p4 Tc5h', 'd dh p5 Kh4s', 'p3 cbr 360000', 'p4 f', 'p5 f', 'p1 f', 'p2 cbr 2745000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 73
+players = ['NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA']
+finishing_stacks = [10210000, 6145000, 2385000, 13025000, 2245000]
+_time = '2:29:48'
+
+[74]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [6145000, 2385000, 13025000, 2245000, 10210000]
+actions = ['d dh p1 8s5d', 'd dh p2 Tc4d', 'd dh p3 Js4c', 'd dh p4 9s7s', 'd dh p5 As5s', 'p3 f', 'p4 cc', 'p5 cc', 'p1 f', 'p2 cc', 'd db 8h9h4s', 'p2 cc', 'p4 cbr 2085000', 'p5 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 74
+players = ['KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN']
+finishing_stacks = [6065000, 2065000, 13025000, 2805000, 10050000]
+_time = '2:31:24'
+
+[75]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [2065000, 13025000, 2805000, 10050000, 6065000]
+actions = ['d dh p1 Ks3h', 'd dh p2 6s5c', 'd dh p3 ????', 'd dh p4 8h2s', 'd dh p5 As2d', 'p3 f', 'p4 f', 'p5 cbr 350000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 75
+players = ['WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER']
+finishing_stacks = [1985000, 12705000, 2805000, 10050000, 6465000]
+_time = '2:32:48'
+
+[76]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [12705000, 2805000, 10050000, 6465000, 1985000]
+actions = ['d dh p1 Ad6h', 'd dh p2 5h2c', 'd dh p3 Th7h', 'd dh p4 8s3c', 'd dh p5 ????', 'p3 cbr 385000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 76
+players = ['CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER', 'WAGNER']
+finishing_stacks = [12625000, 2485000, 10450000, 6465000, 1985000]
+_time = '2:33:54'
+
+[77]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [2485000, 10450000, 6465000, 1985000, 12625000]
+actions = ['d dh p1 Js2h', 'd dh p2 4d3h', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 AdJd', 'p3 f', 'p4 f', 'p5 cbr 375000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 77
+players = ['VELA', 'NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ']
+finishing_stacks = [2405000, 10130000, 6465000, 1985000, 13025000]
+_time = '2:34:48'
+
+[78]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [10130000, 6465000, 1985000, 13025000, 2405000]
+actions = ['d dh p1 Ad5d', 'd dh p2 9s8c', 'd dh p3 Ts6c', 'd dh p4 5c3d', 'd dh p5 Jd7d', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 375000', 'p2 cc', 'd db 5s6hQh', 'p1 cbr 275000', 'p2 cbr 665000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 78
+players = ['NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA']
+finishing_stacks = [9480000, 7115000, 1985000, 13025000, 2405000]
+_time = '2:35:36'
+
+[79]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [7115000, 1985000, 13025000, 2405000, 9480000]
+actions = ['d dh p1 Ts4h', 'd dh p2 9h2s', 'd dh p3 QsJs', 'd dh p4 Kd9s', 'd dh p5 AhJd', 'p3 cbr 390000', 'p4 f', 'p5 cbr 950000', 'p1 f', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 79
+players = ['KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN']
+finishing_stacks = [7035000, 1665000, 12635000, 2405000, 10270000]
+_time = '2:38:06'
+
+[80]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [1665000, 12635000, 2405000, 10270000, 7035000]
+actions = ['d dh p1 Qs4d', 'd dh p2 AdJs', 'd dh p3 6s6d', 'd dh p4 As7c', 'd dh p5 5c2h', 'p3 cbr 425000', 'p4 f', 'p5 f', 'p1 f', 'p2 cbr 2405000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 80
+players = ['WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER']
+finishing_stacks = [1585000, 13140000, 1980000, 10270000, 7035000]
+_time = '2:39:24'
+
+[81]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [13140000, 1980000, 10270000, 7035000, 1585000]
+actions = ['d dh p1 AdTc', 'd dh p2 Qd7c', 'd dh p3 Ac4h', 'd dh p4 3h3c', 'd dh p5 Js3d', 'p3 cbr 400000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 81
+players = ['CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER', 'WAGNER']
+finishing_stacks = [13060000, 1660000, 10670000, 7035000, 1585000]
+_time = '2:41:30'
+
+[82]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [1660000, 10670000, 7035000, 1585000, 13060000]
+actions = ['d dh p1 7h3s', 'd dh p2 Qd4h', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 Kh6c', 'p3 f', 'p4 f', 'p5 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 82
+players = ['VELA', 'NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ']
+finishing_stacks = [1580000, 10750000, 7035000, 1585000, 13060000]
+_time = '2:42:54'
+
+[83]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [10750000, 7035000, 1585000, 13060000, 1580000]
+actions = ['d dh p1 Th8d', 'd dh p2 8s7c', 'd dh p3 Td2s', 'd dh p4 Jc2h', 'd dh p5 KsKd', 'p3 f', 'p4 f', 'p5 cbr 1580000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 83
+players = ['NATHAN', 'KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA']
+finishing_stacks = [10670000, 6715000, 1585000, 13060000, 1980000]
+_time = '2:43:42'
+
+[84]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [6715000, 1585000, 13060000, 1980000, 10670000]
+actions = ['d dh p1 Js9d', 'd dh p2 AdQc', 'd dh p3 AcKs', 'd dh p4 6h4s', 'd dh p5 AsQs', 'p3 cbr 375000', 'p4 f', 'p5 cc', 'p1 f', 'p2 cbr 1425000', 'p3 cbr 2500000', 'p5 f', 'p3 sm AcKs', 'p2 sm AdQc', 'd db 7d2h5c', 'd db Jd', 'd db 8s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 84
+players = ['KLIPER', 'WAGNER', 'CHECKWICZ', 'VELA', 'NATHAN']
+finishing_stacks = [6635000, 0, 15100000, 1980000, 10295000]
+_time = '2:44:36'
+
+[85]
+variant = 'NT'
+ante_trimming_status = false
+antes = [160000, 0, 0, 0]
+blinds_or_straddles = [160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [15100000, 1980000, 10295000, 6635000]
+actions = ['d dh p1 Ad4c', 'd dh p2 ????', 'd dh p3 ????', 'd dh p4 AcKd', 'p2 f', 'p3 f', 'p4 cbr 350000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 85
+players = ['CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER']
+finishing_stacks = [14780000, 1980000, 10295000, 6955000]
+_time = '2:50:42'
+
+[86]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0]
+min_bet = 160000
+starting_stacks = [14780000, 1980000, 10295000, 6955000]
+actions = ['d dh p1 5h4h', 'd dh p2 8h5c', 'd dh p3 Jd3d', 'd dh p4 JhTs', 'p3 f', 'p4 cbr 350000', 'p1 cc', 'p2 f', 'd db 7dTdQs', 'p1 cc', 'p4 cc', 'd db Tc', 'p1 cc', 'p4 cbr 400000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 86
+players = ['CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER']
+finishing_stacks = [14430000, 1660000, 10295000, 7625000]
+_time = '2:51:06'
+
+[87]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [1660000, 10295000, 7625000, 14430000]
+actions = ['d dh p1 Th9s', 'd dh p2 Tc6c', 'd dh p3 KhJh', 'd dh p4 Qs5c', 'p3 cbr 425000', 'p4 f', 'p1 f', 'p2 cc', 'd db KdQhAh', 'p2 cc', 'p3 cbr 325000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 87
+players = ['VELA', 'NATHAN', 'KLIPER', 'CHECKWICZ']
+finishing_stacks = [1560000, 9670000, 8350000, 14430000]
+_time = '2:53:12'
+
+[88]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [9670000, 8350000, 14430000, 1560000]
+actions = ['d dh p1 7s6h', 'd dh p2 Jh6s', 'd dh p3 Jc5h', 'd dh p4 JsJd', 'p3 f', 'p4 cbr 1560000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 88
+players = ['NATHAN', 'KLIPER', 'CHECKWICZ', 'VELA']
+finishing_stacks = [9570000, 7950000, 14430000, 2060000]
+_time = '2:54:12'
+
+[89]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [7950000, 14430000, 2060000, 9570000]
+actions = ['d dh p1 9s3c', 'd dh p2 Ac2d', 'd dh p3 Qh8d', 'd dh p4 Ts5s', 'p3 f', 'p4 cbr 425000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 89
+players = ['KLIPER', 'CHECKWICZ', 'VELA', 'NATHAN']
+finishing_stacks = [7850000, 14030000, 2060000, 10070000]
+_time = '2:55:06'
+
+[90]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [14030000, 2060000, 10070000, 7850000]
+actions = ['d dh p1 Th9c', 'd dh p2 ????', 'd dh p3 6s6d', 'd dh p4 7s2s', 'p3 cbr 500000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 90
+players = ['CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER']
+finishing_stacks = [13930000, 1660000, 10570000, 7850000]
+_time = '2:56:06'
+
+[91]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [1660000, 10570000, 7850000, 13930000]
+actions = ['d dh p1 JsTh', 'd dh p2 Ks2s', 'd dh p3 Jd6d', 'd dh p4 9s4h', 'p3 f', 'p4 f', 'p1 cbr 1660000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 91
+players = ['VELA', 'NATHAN', 'KLIPER', 'CHECKWICZ']
+finishing_stacks = [2060000, 10170000, 7850000, 13930000]
+_time = '2:57:12'
+
+[92]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [10170000, 7850000, 13930000, 2060000]
+actions = ['d dh p1 7s7c', 'd dh p2 9h4s', 'd dh p3 Qd8d', 'd dh p4 JsTd', 'p3 f', 'p4 cbr 2060000', 'p1 cc', 'p2 f', 'p4 sm JsTd', 'p1 sm 7s7c', 'd db 2dAh3h', 'd db 2s', 'd db Jh']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 92
+players = ['NATHAN', 'KLIPER', 'CHECKWICZ', 'VELA']
+finishing_stacks = [8110000, 7450000, 13930000, 4520000]
+_time = '2:58:36'
+
+[93]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [7450000, 13930000, 4520000, 8110000]
+actions = ['d dh p1 JsJc', 'd dh p2 Ah8d', 'd dh p3 Qd9h', 'd dh p4 8c6c', 'p3 f', 'p4 f', 'p1 cbr 710000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 93
+players = ['KLIPER', 'CHECKWICZ', 'VELA', 'NATHAN']
+finishing_stacks = [7850000, 13530000, 4520000, 8110000]
+_time = '3:02:24'
+
+[94]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [13530000, 4520000, 8110000, 7850000]
+actions = ['d dh p1 8h2c', 'd dh p2 Ac5c', 'd dh p3 7d4c', 'd dh p4 7c5h', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 94
+players = ['CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER']
+finishing_stacks = [13430000, 4620000, 8110000, 7850000]
+_time = '3:04:06'
+
+[95]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [4620000, 8110000, 7850000, 13430000]
+actions = ['d dh p1 Kd3h', 'd dh p2 6d5h', 'd dh p3 Qc8h', 'd dh p4 6s2d', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 95
+players = ['VELA', 'NATHAN', 'KLIPER', 'CHECKWICZ']
+finishing_stacks = [4520000, 8210000, 7850000, 13430000]
+_time = '3:04:54'
+
+[96]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [8210000, 7850000, 13430000, 4520000]
+actions = ['d dh p1 KsQc', 'd dh p2 4s2d', 'd dh p3 AcKh', 'd dh p4 ????', 'p3 cbr 400000', 'p4 f', 'p1 cbr 1100000', 'p2 f', 'p3 cbr 4000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 96
+players = ['NATHAN', 'KLIPER', 'CHECKWICZ', 'VELA']
+finishing_stacks = [7110000, 7450000, 14930000, 4520000]
+_time = '3:05:42'
+
+[97]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [7450000, 14930000, 4520000, 7110000]
+actions = ['d dh p1 Jh7d', 'd dh p2 Qc8s', 'd dh p3 8h5d', 'd dh p4 AsTd', 'p3 f', 'p4 cbr 450000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 97
+players = ['KLIPER', 'CHECKWICZ', 'VELA', 'NATHAN']
+finishing_stacks = [7350000, 14530000, 4520000, 7610000]
+_time = '3:10:12'
+
+[98]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [14530000, 4520000, 7610000, 7350000]
+actions = ['d dh p1 Ad8s', 'd dh p2 8c7s', 'd dh p3 5c2d', 'd dh p4 KhJh', 'p3 f', 'p4 cbr 425000', 'p1 f', 'p2 cc', 'd db 2s3c4d', 'p2 cc', 'p4 cbr 310000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 98
+players = ['CHECKWICZ', 'VELA', 'NATHAN', 'KLIPER']
+finishing_stacks = [14430000, 3895000, 7610000, 8075000]
+_time = '3:11:12'
+
+[99]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [3895000, 7610000, 8075000, 14430000]
+actions = ['d dh p1 8c2h', 'd dh p2 KdKc', 'd dh p3 QsQc', 'd dh p4 9s2s', 'p3 cbr 425000', 'p4 f', 'p1 f', 'p2 cbr 1200000', 'p3 cbr 3200000', 'p2 cbr 7410000', 'p3 cc', 'p2 sm KdKc', 'p3 sm QsQc', 'd db 6h3dQh', 'd db 2c', 'd db 6d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 99
+players = ['VELA', 'NATHAN', 'KLIPER', 'CHECKWICZ']
+finishing_stacks = [3795000, 0, 15785000, 14430000]
+_time = '3:12:42'
+
+[100]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [15785000, 14430000, 3795000]
+actions = ['d dh p1 As6d', 'd dh p2 7s4s', 'd dh p3 ????', 'p3 f', 'p1 cbr 710000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 100
+players = ['KLIPER', 'CHECKWICZ', 'VELA']
+finishing_stacks = [16185000, 14030000, 3795000]
+_time = '3:18:54'
+
+[101]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [14030000, 3795000, 16185000]
+actions = ['d dh p1 AsKd', 'd dh p2 8h7s', 'd dh p3 5c4c', 'p3 cbr 410000', 'p1 cbr 1100000', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 101
+players = ['CHECKWICZ', 'VELA', 'KLIPER']
+finishing_stacks = [14840000, 3395000, 15775000]
+_time = '3:19:48'
+
+[102]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [18625000, 15375000]
+actions = ['d dh p1 AsQs', 'd dh p2 Ah4c', 'p2 cc', 'p1 cbr 450000', 'p2 cc', 'd db JdTs8d', 'p1 cbr 500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 102
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [19075000, 14925000]
+_time = '3:26:24'
+
+[103]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [14925000, 19075000]
+actions = ['d dh p1 9d7c', 'd dh p2 AhTs', 'p2 cbr 400000', 'p1 cc', 'd db 8h5dQc', 'p1 cc', 'p2 cbr 250000', 'p1 cbr 675000', 'p2 cc', 'd db 4s', 'p1 cbr 875000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 103
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [16000000, 18000000]
+_time = '3:28:00'
+
+[104]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [18000000, 16000000]
+actions = ['d dh p1 4h4d', 'd dh p2 JhTs', 'p2 cc', 'p1 cc', 'd db 3sTh2h', 'p1 cbr 600000', 'p2 cc', 'd db Qc', 'p1 cc', 'p2 cc', 'd db Kd', 'p1 cbr 600000', 'p2 cbr 1675000', 'p1 cc', 'p2 sm JhTs', 'p1 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 104
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [15325000, 18675000]
+_time = '3:30:42'
+
+[105]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [18925000, 15075000]
+actions = ['d dh p1 KdJc', 'd dh p2 Qd5d', 'p2 cbr 400000', 'p1 cbr 1175000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 105
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [19325000, 14675000]
+_time = '3:34:18'
+
+[106]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [14675000, 19325000]
+actions = ['d dh p1 Tc8s', 'd dh p2 Ts6h', 'p2 cc', 'p1 cc', 'd db JsJc9c', 'p1 cbr 300000', 'p2 cc', 'd db 6s', 'p1 cc', 'p2 cbr 425000', 'p1 cc', 'd db 7h', 'p1 cc', 'p2 cc', 'p1 sm Tc8s', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 106
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [15600000, 18400000]
+_time = '3:35:00'
+
+[107]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [18400000, 15600000]
+actions = ['d dh p1 5d3c', 'd dh p2 As6c', 'p2 cc', 'p1 cc', 'd db 4d5h6h', 'p1 cbr 225000', 'p2 cbr 500000', 'p1 cc', 'd db Kd', 'p1 cc', 'p2 cbr 500000', 'p1 cc', 'd db Ks', 'p1 cc', 'p2 cbr 1550000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 107
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [17000000, 17000000]
+_time = '3:37:12'
+
+[108]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [17000000, 17000000]
+actions = ['d dh p1 QhQd', 'd dh p2 9s7s', 'p2 cc', 'p1 cbr 600000', 'p2 cc', 'd db 5cQc3d', 'p1 cbr 650000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 108
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [17600000, 16400000]
+_time = '3:40:06'
+
+[109]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [17500000, 16500000]
+actions = ['d dh p1 8h5c', 'd dh p2 Tc2h', 'p2 cbr 525000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 109
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [17100000, 16900000]
+_time = '3:41:54'
+
+[110]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [16900000, 17100000]
+actions = ['d dh p1 Ac7d', 'd dh p2 9c5d', 'p2 cbr 400000', 'p1 cc', 'd db 8s6sTd', 'p1 cc', 'p2 cbr 350000', 'p1 cc', 'd db Qh', 'p1 cc', 'p2 cbr 600000', 'p1 cc', 'd db 9d', 'p1 cc', 'p2 cc', 'p1 sm Ac7d', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 110
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [18250000, 15750000]
+_time = '3:42:36'
+
+[111]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [15750000, 18250000]
+actions = ['d dh p1 KsJs', 'd dh p2 Qc7c', 'p2 cc', 'p1 cbr 600000', 'p2 cc', 'd db 7d6hKd', 'p1 cbr 700000', 'p2 cc', 'd db 8c', 'p1 cc', 'p2 cc', 'd db 5h', 'p1 cc', 'p2 cc', 'p1 sm KsJs', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 111
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [17050000, 16950000]
+_time = '3:44:24'
+
+[112]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [16800000, 17200000]
+actions = ['d dh p1 7s4d', 'd dh p2 8h2s', 'p2 cbr 525000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 112
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [16400000, 17600000]
+_time = '3:47:24'
+
+[113]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [17600000, 16400000]
+actions = ['d dh p1 Ad4s', 'd dh p2 Tc6d', 'p2 cbr 400000', 'p1 cbr 1150000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 113
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [18000000, 16000000]
+_time = '3:48:00'
+
+[114]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [16000000, 18000000]
+actions = ['d dh p1 Ks2h', 'd dh p2 5h2s', 'p2 cc', 'p1 cc', 'd db JcThKh', 'p1 cc', 'p2 cbr 200000', 'p1 cc', 'd db Js', 'p1 cbr 300000', 'p2 cbr 825000', 'p1 cc', 'd db 6h', 'p1 cc', 'p2 cc', 'p1 sm Ks2h', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 114
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [17225000, 16775000]
+_time = '3:48:42'
+
+[115]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [16775000, 17225000]
+actions = ['d dh p1 Td6s', 'd dh p2 Qh9d', 'p2 cc', 'p1 cc', 'd db 8hQd7c', 'p1 cbr 225000', 'p2 cc', 'd db Ts', 'p1 cbr 500000', 'p2 cbr 1200000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 115
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [15650000, 18350000]
+_time = '3:50:48'
+
+[116]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [18350000, 15650000]
+actions = ['d dh p1 Ks9d', 'd dh p2 Jh8s', 'p2 cc', 'p1 cc', 'd db Kh7h5h', 'p1 cbr 400000', 'p2 cc', 'd db 9c', 'p1 cbr 700000', 'p2 cc', 'd db 8d', 'p1 cbr 1500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 116
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [19650000, 14350000]
+_time = '3:52:18'
+
+[117]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [14350000, 19650000]
+actions = ['d dh p1 8s7h', 'd dh p2 Qs5s', 'p2 cc', 'p1 cc', 'd db KhQc8c', 'p1 cbr 200000', 'p2 cc', 'd db 2s', 'p1 cbr 500000', 'p2 cc', 'd db Qd', 'p1 cbr 850000', 'p2 cbr 2850000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 117
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [12400000, 21600000]
+_time = '3:54:18'
+
+[118]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [21600000, 12400000]
+actions = ['d dh p1 Ks6d', 'd dh p2 6h3d', 'p2 cc', 'p1 cc', 'd db 2s4c9h', 'p1 cc', 'p2 cbr 250000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 118
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [21100000, 12900000]
+_time = '3:56:54'
+
+[119]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [12900000, 21100000]
+actions = ['d dh p1 8d7c', 'd dh p2 Qc3c', 'p2 cc', 'p1 cc', 'd db 2dAd3h', 'p1 cc', 'p2 cbr 275000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 119
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [12400000, 21600000]
+_time = '3:57:42'
+
+[120]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [21600000, 12400000]
+actions = ['d dh p1 Jc8d', 'd dh p2 9s4s', 'p2 cc', 'p1 cc', 'd db QcAd7h', 'p1 cc', 'p2 cbr 300000', 'p1 cc', 'd db 6s', 'p1 cc', 'p2 cc', 'd db Kh', 'p1 cbr 550000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 120
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [22150000, 11850000]
+_time = '3:58:30'
+
+[121]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [11850000, 22150000]
+actions = ['d dh p1 Js8c', 'd dh p2 QhTd', 'p2 cbr 500000', 'p1 cc', 'd db 6c4h3h', 'p1 cc', 'p2 cc', 'd db 9h', 'p1 cbr 750000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 121
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [12350000, 21650000]
+_time = '4:00:00'
+
+[122]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [21650000, 12350000]
+actions = ['d dh p1 9s7d', 'd dh p2 7h5d', 'p2 cc', 'p1 cbr 550000', 'p2 cc', 'd db Ac2cQc', 'p1 cc', 'p2 cc', 'd db Ah', 'p1 cbr 450000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 122
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [22200000, 11800000]
+_time = '4:01:12'
+
+[123]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [11800000, 22200000]
+actions = ['d dh p1 Ah8s', 'd dh p2 5h2d', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 123
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [11925000, 22075000]
+_time = '4:02:24'
+
+[124]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [22075000, 11925000]
+actions = ['d dh p1 8s7c', 'd dh p2 Td5h', 'p2 cbr 550000', 'p1 cc', 'd db 9sQs4c', 'p1 cc', 'p2 cbr 625000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 124
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [21275000, 12725000]
+_time = '4:03:30'
+
+[125]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [12725000, 21275000]
+actions = ['d dh p1 5d3h', 'd dh p2 9h9c', 'p2 cbr 625000', 'p1 cc', 'd db Qh6cTc', 'p1 cc', 'p2 cc', 'd db Ad', 'p1 cc', 'p2 cc', 'd db 5c', 'p1 cc', 'p2 cc', 'p1 sm 5d3h', 'p2 sm 9h9c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 125
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [11850000, 22150000]
+_time = '4:05:12'
+
+[126]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [22150000, 11850000]
+actions = ['d dh p1 7d3c', 'd dh p2 Jd4h', 'p2 cc', 'p1 cc', 'd db Th8d4d', 'p1 cc', 'p2 cbr 500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 126
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [21650000, 12350000]
+_time = '4:06:36'
+
+[127]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [12350000, 21650000]
+actions = ['d dh p1 ????', 'd dh p2 Tc5d', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 127
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [12475000, 21525000]
+_time = '4:07:30'
+
+[128]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [21525000, 12475000]
+actions = ['d dh p1 QhTh', 'd dh p2 Ad2s', 'p2 cc', 'p1 cbr 750000', 'p2 cc', 'd db 2h9dQd', 'p1 cc', 'p2 cc', 'd db 3s', 'p1 cc', 'p2 cbr 825000', 'p1 cbr 2000000', 'p2 cc', 'd db 7c', 'p1 cbr 2300000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 128
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [24275000, 9725000]
+_time = '4:08:00'
+
+[129]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [9725000, 24275000]
+actions = ['d dh p1 3c2s', 'd dh p2 7h6s', 'p2 cc', 'p1 cc', 'd db 5c6dTc', 'p1 cc', 'p2 cbr 325000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 129
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [9225000, 24775000]
+_time = '4:12:00'
+
+[130]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [24775000, 9225000]
+actions = ['d dh p1 Td8h', 'd dh p2 Ac5h', 'p2 cc', 'p1 cc', 'd db 6sKs7s', 'p1 cc', 'p2 cbr 275000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 130
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [24275000, 9725000]
+_time = '4:13:30'
+
+[131]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [9725000, 24275000]
+actions = ['d dh p1 QsQc', 'd dh p2 6d4c', 'p2 cc', 'p1 cbr 750000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 131
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [9975000, 24025000]
+_time = '4:14:06'
+
+[132]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [24025000, 9975000]
+actions = ['d dh p1 Ac6c', 'd dh p2 Jc2s', 'p2 cc', 'p1 cbr 650000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 132
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [24275000, 9725000]
+_time = '4:14:54'
+
+[133]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [9725000, 24275000]
+actions = ['d dh p1 8c3d', 'd dh p2 6h5d', 'p2 cc', 'p1 cc', 'd db 5cKh9c', 'p1 cbr 275000', 'p2 cc', 'd db Js', 'p1 cc', 'p2 cc', 'd db 3c', 'p1 cc', 'p2 cc', 'p1 sm 8c3d', 'p2 sm 6h5d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 133
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [8950000, 25050000]
+_time = '4:15:42'
+
+[134]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [25050000, 8950000]
+actions = ['d dh p1 8c7c', 'd dh p2 Qh7h', 'p2 cc', 'p1 cc', 'd db QdQs4c', 'p1 cc', 'p2 cbr 275000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 134
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [24550000, 9450000]
+_time = '4:17:30'
+
+[135]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [9450000, 24550000]
+actions = ['d dh p1 KdQs', 'd dh p2 6d4s', 'p2 cc', 'p1 cbr 750000', 'p2 cc', 'd db 8dTd3d', 'p1 cbr 550000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 135
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [10200000, 23800000]
+_time = '4:18:30'
+
+[136]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [23800000, 10200000]
+actions = ['d dh p1 Qc5c', 'd dh p2 Th6s', 'p2 cc', 'p1 cc', 'd db 8d6c3c', 'p1 cbr 450000', 'p2 cc', 'd db 8c', 'p1 cbr 900000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 136
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [24500000, 9500000]
+_time = '4:20:18'
+
+[137]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [9500000, 24500000]
+actions = ['d dh p1 As9d', 'd dh p2 Th3d', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 137
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [9625000, 24375000]
+_time = '4:21:30'
+
+[138]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [24375000, 9625000]
+actions = ['d dh p1 9h8d', 'd dh p2 Jd4s', 'p2 cbr 550000', 'p1 cc', 'd db 2s7c9c', 'p1 cc', 'p2 cbr 800000', 'p1 cc', 'd db Ks', 'p1 cc', 'p2 cbr 1225000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 138
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [22775000, 11225000]
+_time = '4:22:06'
+
+[139]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [11225000, 22775000]
+actions = ['d dh p1 Ts3d', 'd dh p2 Qh5h', 'p2 cbr 525000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 139
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [10725000, 23275000]
+_time = '4:25:06'
+
+[140]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [23275000, 10725000]
+actions = ['d dh p1 QhTc', 'd dh p2 Qc3s', 'p2 cc', 'p1 cc', 'd db QdKs5h', 'p1 cbr 350000', 'p2 cc', 'd db 9s', 'p1 cbr 600000', 'p2 cc', 'd db 4s', 'p1 cc', 'p2 cc', 'p1 sm QhTc', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 140
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [24475000, 9525000]
+_time = '4:25:54'
+
+[141]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [9525000, 24475000]
+actions = ['d dh p1 As6h', 'd dh p2 Qc8h', 'p2 cc', 'p1 cc', 'd db 7hJsKc', 'p1 cc', 'p2 cc', 'd db 3c', 'p1 cbr 300000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 141
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [9775000, 24225000]
+_time = '4:27:42'
+
+[142]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [24225000, 9775000]
+actions = ['d dh p1 Kc3s', 'd dh p2 Ts8s', 'p2 cc', 'p1 cc', 'd db 5cJd3c', 'p1 cbr 300000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 142
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [24475000, 9525000]
+_time = '4:28:42'
+
+[143]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [9525000, 24475000]
+actions = ['d dh p1 Th3s', 'd dh p2 9s4h', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 143
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [9650000, 24350000]
+_time = '4:29:42'
+
+[144]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [24350000, 9650000]
+actions = ['d dh p1 Qh4s', 'd dh p2 As7h', 'p2 cbr 550000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 144
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [23850000, 10150000]
+_time = '4:30:24'
+
+[145]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [10150000, 23850000]
+actions = ['d dh p1 Ad9d', 'd dh p2 KcJd', 'p2 cbr 525000', 'p1 cc', 'd db Ah5hQc', 'p1 cc', 'p2 cbr 450000', 'p1 cc', 'd db Th', 'p1 cc', 'p2 cbr 975000', 'p1 cc', 'd db Qh', 'p1 cc', 'p2 cc', 'p1 sm Ad9d', 'p2 sm KcJd']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 145
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [7950000, 26050000]
+_time = '4:31:06'
+
+[146]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [26050000, 7950000]
+actions = ['d dh p1 KdQh', 'd dh p2 Qd4d', 'p2 cc', 'p1 cbr 625000', 'p2 cc', 'd db 7d7hJs', 'p1 cc', 'p2 cc', 'd db 3h', 'p1 cbr 450000', 'p2 cbr 1175000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 146
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [24725000, 9275000]
+_time = '4:33:18'
+
+[147]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [9275000, 24725000]
+actions = ['d dh p1 ????', 'd dh p2 8s3h', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 147
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [9400000, 24600000]
+_time = '4:35:48'
+
+[148]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [24600000, 9400000]
+actions = ['d dh p1 Ad6d', 'd dh p2 Qc9c', 'p2 cc', 'p1 cc', 'd db Ac9hQh', 'p1 cbr 600000', 'p2 cbr 2200000', 'p1 cc', 'd db Qs', 'p1 cc', 'p2 cc', 'd db 2h', 'p1 cc', 'p2 cbr 4500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 148
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [21900000, 12100000]
+_time = '4:36:24'
+
+[149]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [12100000, 21900000]
+actions = ['d dh p1 ????', 'd dh p2 Js5d', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 149
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [12225000, 21775000]
+_time = '4:40:30'
+
+[150]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [21775000, 12225000]
+actions = ['d dh p1 Ts9c', 'd dh p2 Tc7s', 'p2 cc', 'p1 cbr 550000', 'p2 cc', 'd db QdQc5s', 'p1 cc', 'p2 cc', 'd db 3c', 'p1 cc', 'p2 cbr 625000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 150
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [20975000, 13025000]
+_time = '4:41:18'
+
+[151]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [13025000, 20975000]
+actions = ['d dh p1 7s4d', 'd dh p2 8d6c', 'p2 cbr 525000', 'p1 cc', 'd db Jh8c9d', 'p1 cc', 'p2 cc', 'd db Qs', 'p1 cbr 375000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 151
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [13550000, 20450000]
+_time = '4:42:30'
+
+[152]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [20450000, 13550000]
+actions = ['d dh p1 9c6d', 'd dh p2 4s4d', 'p2 cc', 'p1 cc', 'd db Qh5c3h', 'p1 cc', 'p2 cbr 300000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 152
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [19950000, 14050000]
+_time = '4:43:42'
+
+[153]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [14050000, 19950000]
+actions = ['d dh p1 3h2s', 'd dh p2 Qc8s', 'p2 cbr 650000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 153
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [13550000, 20450000]
+_time = '4:44:48'
+
+[154]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [20450000, 13550000]
+actions = ['d dh p1 Ah4s', 'd dh p2 Ks5s', 'p2 cc', 'p1 cbr 650000', 'p2 cc', 'd db TcAd3h', 'p1 cbr 425000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 154
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [21100000, 12900000]
+_time = '4:45:48'
+
+[155]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [12900000, 21100000]
+actions = ['d dh p1 8c5c', 'd dh p2 7d4c', 'p2 cc', 'p1 cc', 'd db 8d5h8h', 'p1 cc', 'p2 cc', 'd db 8s', 'p1 cbr 250000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 155
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [13150000, 20850000]
+_time = '4:47:06'
+
+[156]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [20850000, 13150000]
+actions = ['d dh p1 Qs3s', 'd dh p2 Qc5s', 'p2 cbr 575000', 'p1 cc', 'd db 7dTs3d', 'p1 cc', 'p2 cbr 500000', 'p1 cc', 'd db 6c', 'p1 cc', 'p2 cc', 'd db Qh', 'p1 cbr 1700000', 'p2 cc', 'p1 sm Qs3s', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 156
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [23625000, 10375000]
+_time = '4:48:12'
+
+[157]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [10375000, 23625000]
+actions = ['d dh p1 Jh3d', 'd dh p2 Ts3s', 'p2 cc', 'p1 cc', 'd db 3h5c6s', 'p1 cbr 275000', 'p2 cc', 'd db 7d', 'p1 cc', 'p2 cc', 'd db Ad', 'p1 cc', 'p2 cbr 300000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 157
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [9600000, 24400000]
+_time = '4:50:36'
+
+[158]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [24400000, 9600000]
+actions = ['d dh p1 5h3s', 'd dh p2 JcTs', 'p2 cc', 'p1 cc', 'd db 8sKdKh', 'p1 cc', 'p2 cbr 375000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 158
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [23900000, 10100000]
+_time = '4:52:06'
+
+[159]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [10100000, 23900000]
+actions = ['d dh p1 Jh3d', 'd dh p2 Ac5c', 'p2 cbr 625000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 159
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [9600000, 24400000]
+_time = '4:54:06'
+
+[160]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [24400000, 9600000]
+actions = ['d dh p1 KsJd', 'd dh p2 8s6s', 'p2 cc', 'p1 cbr 775000', 'p2 cc', 'd db AdTc5d', 'p1 cbr 500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 160
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [25175000, 8825000]
+_time = '4:54:42'
+
+[161]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [8925000, 25075000]
+actions = ['d dh p1 Ts2h', 'd dh p2 Jh6h', 'p2 cc', 'p1 cc', 'd db 5hQc4h', 'p1 cbr 300000', 'p2 cc', 'd db Qd', 'p1 cbr 525000', 'p2 cc', 'd db 9h', 'p1 cbr 1150000', 'p2 cc', 'p1 sm Ts2h', 'p2 sm Jh6h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 161
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [6350000, 27650000]
+_time = '4:58:00'
+
+[162]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [27650000, 6350000]
+actions = ['d dh p1 AsAd', 'd dh p2 Qc2c', 'p2 cc', 'p1 cbr 1150000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 162
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [27950000, 6050000]
+_time = '5:00:00'
+
+[163]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [6050000, 27950000]
+actions = ['d dh p1 Ts6c', 'd dh p2 Tc5d', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 163
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [6200000, 27800000]
+_time = '5:01:06'
+
+[164]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [27800000, 6200000]
+actions = ['d dh p1 Ac4s', 'd dh p2 Qs7d', 'p2 cc', 'p1 cc', 'd db TsJs2h', 'p1 cbr 300000', 'p2 cc', 'd db Ah', 'p1 cc', 'p2 cbr 700000', 'p1 cc', 'd db Qc', 'p1 cbr 400000', 'p2 cc', 'p1 sm Ac4s', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 164
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [29500000, 4500000]
+_time = '5:01:42'
+
+[165]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [29350000, 4650000]
+actions = ['d dh p1 Ts6c', 'd dh p2 Kh5c', 'p2 cc', 'p1 cc', 'd db 8h4d7d', 'p1 cc', 'p2 cc', 'd db 4s', 'p1 cc', 'p2 cbr 450000', 'p1 cc', 'd db As', 'p1 cc', 'p2 cc', 'p1 sm Ts6c', 'p2 sm Kh5c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 165
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [28300000, 5700000]
+_time = '5:06:30'
+
+[166]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [5700000, 28300000]
+actions = ['d dh p1 Ks5s', 'd dh p2 6h2s', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 166
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [5850000, 28150000]
+_time = '5:07:54'
+
+[167]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [28150000, 5850000]
+actions = ['d dh p1 Tc8h', 'd dh p2 7c6s', 'p2 cc', 'p1 cc', 'd db 8c9h9c', 'p1 cc', 'p2 cbr 400000', 'p1 cc', 'd db 6c', 'p1 cc', 'p2 cc', 'd db Jc', 'p1 cbr 750000', 'p2 cc', 'p1 sm Tc8h', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 167
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [29600000, 4400000]
+_time = '5:08:24'
+
+[168]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [4400000, 29600000]
+actions = ['d dh p1 5c2c', 'd dh p2 Kc3s', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 168
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [4550000, 29450000]
+_time = '5:10:48'
+
+[169]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [29450000, 4550000]
+actions = ['d dh p1 Qs5d', 'd dh p2 Ks5c', 'p2 cc', 'p1 cc', 'd db 7d4h3s', 'p1 cc', 'p2 cc', 'd db 8h', 'p1 cc', 'p2 cc', 'd db 2s', 'p1 cc', 'p2 cc', 'p1 sm Qs5d', 'p2 sm Ks5c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 169
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [28850000, 5150000]
+_time = '5:11:24'
+
+[170]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [5150000, 28850000]
+actions = ['d dh p1 Qs2d', 'd dh p2 9s6d', 'p2 cc', 'p1 cc', 'd db Jc6h7c', 'p1 cc', 'p2 cc', 'd db Ad', 'p1 cc', 'p2 cc', 'd db 2h', 'p1 cbr 350000', 'p2 cc', 'p1 sm Qs2d', 'p2 sm 9s6d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 170
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [4200000, 29800000]
+_time = '5:12:30'
+
+[171]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [29800000, 4200000]
+actions = ['d dh p1 Qh5d', 'd dh p2 Ts7s', 'p2 cc', 'p1 cbr 4200000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 171
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [30100000, 3900000]
+_time = '5:13:48'
+
+[172]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [3900000, 30100000]
+actions = ['d dh p1 Kd8s', 'd dh p2 Ah2c', 'p2 cc', 'p1 cc', 'd db 9hQc3h', 'p1 cbr 350000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 172
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [4200000, 29800000]
+_time = '5:14:30'
+
+[173]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [29800000, 4200000]
+actions = ['d dh p1 AhAc', 'd dh p2 Jc3s', 'p2 cc', 'p1 cbr 850000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 173
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [30100000, 3900000]
+_time = '5:16:00'
+
+[174]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [3900000, 30100000]
+actions = ['d dh p1 Qs5h', 'd dh p2 Js4s', 'p2 cc', 'p1 cc', 'd db Td6h9s', 'p1 cc', 'p2 cc', 'd db 7c', 'p1 cc', 'p2 cc', 'd db Th', 'p1 cc', 'p2 cc', 'p1 sm Qs5h', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 174
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [4200000, 29800000]
+_time = '5:17:00'
+
+[175]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [29800000, 4200000]
+actions = ['d dh p1 QsQd', 'd dh p2 8d7s', 'p2 cc', 'p1 cbr 800000', 'p2 cc', 'd db 4s8sAc', 'p1 cc', 'p2 cc', 'd db 7h', 'p1 cc', 'p2 cbr 800000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 175
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [28700000, 5300000]
+_time = '5:18:00'
+
+[176]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [5300000, 28700000]
+actions = ['d dh p1 KdJs', 'd dh p2 5s4s', 'p2 cbr 600000', 'p1 cc', 'd db 7dAhQs', 'p1 cc', 'p2 cc', 'd db Ts', 'p1 cc', 'p2 cbr 650000', 'p1 cbr 1775000', 'p2 cc', 'd db Jd', 'p1 cbr 2625000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 176
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [7675000, 26325000]
+_time = '5:19:36'
+
+[177]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [26325000, 7675000]
+actions = ['d dh p1 8h5c', 'd dh p2 Jh8c', 'p2 cc', 'p1 cc', 'd db AsKd9c', 'p1 cc', 'p2 cbr 350000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 177
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [25725000, 8275000]
+_time = '5:22:30'
+
+[178]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [8275000, 25725000]
+actions = ['d dh p1 Js2s', 'd dh p2 7d5s', 'p2 cbr 650000', 'p1 cc', 'd db 9dKc3s', 'p1 cc', 'p2 cc', 'd db Jh', 'p1 cc', 'p2 cbr 500000', 'p1 cc', 'd db 8h', 'p1 cc', 'p2 cbr 550000', 'p1 cc', 'p2 sm 7d5s', 'p1 sm Js2s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 178
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [9975000, 24025000]
+_time = '5:23:24'
+
+[179]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [24025000, 9975000]
+actions = ['d dh p1 Ts5d', 'd dh p2 4s2s', 'p2 cc', 'p1 cc', 'd db QsKc9c', 'p1 cbr 350000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 179
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [24325000, 9675000]
+_time = '5:25:12'
+
+[180]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [9675000, 24325000]
+actions = ['d dh p1 Ks9c', 'd dh p2 8h8d', 'p2 cc', 'p1 cbr 875000', 'p2 cbr 9375000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 180
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [8500000, 25500000]
+_time = '5:26:36'
+
+[181]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [25500000, 8500000]
+actions = ['d dh p1 AhTs', 'd dh p2 7h6s', 'p2 cc', 'p1 cbr 750000', 'p2 cc', 'd db 7d2cKd', 'p1 cbr 525000', 'p2 cc', 'd db 9h', 'p1 cc', 'p2 cc', 'd db 8d', 'p1 cc', 'p2 cc', 'p1 sm AhTs', 'p2 sm 7h6s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 181
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [23925000, 10075000]
+_time = '5:27:36'
+
+[182]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [10075000, 23925000]
+actions = ['d dh p1 6h4s', 'd dh p2 Ad2s', 'p2 cbr 650000', 'p1 cc', 'd db TdJc7s', 'p1 cc', 'p2 cbr 425000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 182
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [9125000, 24875000]
+_time = '5:30:00'
+
+[183]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [24875000, 9125000]
+actions = ['d dh p1 Qs6h', 'd dh p2 9s3d', 'p2 cbr 625000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 183
+players = ['CHECKWICZ', 'KLIPER']
+finishing_stacks = [24275000, 9725000]
+_time = '5:31:24'
+
+[184]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [9725000, 24275000]
+actions = ['d dh p1 6c5c', 'd dh p2 Th8h', 'p2 cbr 750000', 'p1 cc', 'd db 6h9c7c', 'p1 cc', 'p2 cbr 650000', 'p1 cbr 1725000', 'p2 cbr 4000000', 'p1 cc', 'd db 2s', 'p1 cbr 4675000', 'p2 cc', 'p1 sm 6c5c', 'p2 sm Th8h', 'd db 8s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 184
+players = ['KLIPER', 'CHECKWICZ']
+finishing_stacks = [0, 34000000]
+_time = '5:32:36'

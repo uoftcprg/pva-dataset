@@ -1,0 +1,323 @@
+[1]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 60000, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0]
+min_bet = 40000
+starting_stacks = [1560000, 845000, 3725000, 1130000]
+actions = ['d dh p1 Jd8h6c5s3c', 'd dh p2 ThTc9s7h4s', 'd dh p3 ??????????', 'd dh p4 ??????????', 'p3 f', 'p4 f', 'p1 cbr 80000', 'p2 cc', 'p1 sd', 'p2 sd Tc', 'd dh p2 2s', 'p1 cc', 'p2 cc', 'p1 sm Jd8h6c5s3c', 'p2 sm Th9s7h4s2s']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #38 $10K No-Limit 2-7 Single Draw Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 1
+players = ['KATZ', 'SEIVER', 'BROMFMAN', 'LIVINGSTON']
+finishing_stacks = [1480000, 925000, 3725000, 1130000]
+_time = '0:01:56'
+
+[2]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 60000, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0]
+min_bet = 40000
+starting_stacks = [970000, 1480000, 1025000, 3785000]
+actions = ['d dh p1 JdTh9d8h2c', 'd dh p2 Td4s3d2h2d', 'd dh p3 ??????????', 'd dh p4 6h6d6c5c3h', 'p3 f', 'p4 cbr 110000', 'p1 f', 'p2 cc', 'p2 sd 2d', 'p4 sd 6h6c', 'd dh p2 8d', 'd dh p4 Jh9h', 'p2 cbr 50000', 'p4 cc', 'p2 sm Td4s3d2h8d', 'p4 sm']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #38 $10K No-Limit 2-7 Single Draw Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 2
+players = ['LIVINGSTON', 'KATZ', 'SEIVER', 'BROMFMAN']
+finishing_stacks = [950000, 1660000, 1025000, 3625000]
+_time = '0:03:52'
+
+[3]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 60000, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0]
+min_bet = 40000
+starting_stacks = [1660000, 1025000, 3625000, 950000]
+actions = ['d dh p1 Tc8s7h6d4c', 'd dh p2 Js7c3h3d2c', 'd dh p3 AsTsTh4d2s', 'd dh p4 Jh9d8c5h5c', 'p3 f', 'p4 cbr 100000', 'p1 cc', 'p2 cc', 'p1 sd', 'p2 sd Js3h', 'p4 sd Jh5c', 'd dh p2 7d2h', 'd dh p4 QcKs', 'p1 cbr 135000', 'p2 f', 'p4 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #38 $10K No-Limit 2-7 Single Draw Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 3
+players = ['KATZ', 'SEIVER', 'BROMFMAN', 'LIVINGSTON']
+finishing_stacks = [1920000, 865000, 3625000, 850000]
+_time = '0:06:08'
+
+[4]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 60000, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0]
+min_bet = 40000
+starting_stacks = [1645000, 1040000, 4085000, 490000]
+actions = ['d dh p1 Tc6h4s4c3s', 'd dh p2 JdTh9d5s2c', 'd dh p3 KsTs8s8c5c', 'd dh p4 AsAhQdTd7s', 'p3 f', 'p4 f', 'p1 cbr 105000', 'p2 cbr 980000', 'p1 cc', 'p1 sd', 'p2 sd JdTh', 'd dh p2 Qc3h', 'p1 sm Tc6h4s4c3s', 'p2 sm 9d5s2cQc3h']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #38 $10K No-Limit 2-7 Single Draw Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 4
+players = ['KATZ', 'SEIVER', 'BROMFMAN', 'LIVINGSTON']
+finishing_stacks = [665000, 2020000, 4085000, 490000]
+_time = '0:10:04'
+
+[5]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 60000, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0]
+min_bet = 40000
+starting_stacks = [2020000, 4085000, 490000, 665000]
+actions = ['d dh p1 AhKd9s9c7s', 'd dh p2 AsJs8d3h2d', 'd dh p3 AdKh6s5c4h', 'd dh p4 AcKcJdTc8s', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #38 $10K No-Limit 2-7 Single Draw Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 5
+players = ['SEIVER', 'BROMFMAN', 'LIVINGSTON', 'KATZ']
+finishing_stacks = [2000000, 4105000, 490000, 665000]
+_time = '0:16:30'
+
+[6]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 60000, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0]
+min_bet = 40000
+starting_stacks = [4105000, 490000, 665000, 2000000]
+actions = ['d dh p1 AsQc9h6d5h', 'd dh p2 Tc8d4s4c3h', 'd dh p3 QsJsTh7s6h', 'd dh p4 KhKd5s4d2c', 'p3 f', 'p4 cbr 80000', 'p1 f', 'p2 cc', 'p2 sd 4s', 'p4 sd KhKd', 'd dh p2 9d', 'd dh p4 Qh8h', 'p2 cbr 150000', 'p4 cc', 'p2 sm Tc8d4c3h9d', 'p4 sm']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #38 $10K No-Limit 2-7 Single Draw Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 6
+players = ['BROMFMAN', 'LIVINGSTON', 'KATZ', 'SEIVER']
+finishing_stacks = [4085000, 740000, 665000, 1770000]
+_time = '0:17:48'
+
+[7]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 60000, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0]
+min_bet = 40000
+starting_stacks = [740000, 665000, 1770000, 4085000]
+actions = ['d dh p1 AdKsJh9s6s', 'd dh p2 QcJs8c7c5d', 'd dh p3 9d8h6h4d2h', 'd dh p4 Qd6d6c4s3c', 'p3 cbr 90000', 'p4 cbr 300000', 'p1 f', 'p2 f', 'p3 cbr 1770000', 'p4 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #38 $10K No-Limit 2-7 Single Draw Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 7
+players = ['LIVINGSTON', 'KATZ', 'SEIVER', 'BROMFMAN']
+finishing_stacks = [720000, 565000, 2190000, 3785000]
+_time = '0:19:52'
+
+[8]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 60000, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0]
+min_bet = 40000
+starting_stacks = [520000, 545000, 2530000, 3665000]
+actions = ['d dh p1 AsJcTs3h2s', 'd dh p2 Js8h5s5d3s', 'd dh p3 KsJd6c4h4c', 'd dh p4 Qd6s6h2d2c', 'p3 f', 'p4 cbr 125000', 'p1 f', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #38 $10K No-Limit 2-7 Single Draw Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 8
+players = ['LIVINGSTON', 'KATZ', 'SEIVER', 'BROMFMAN']
+finishing_stacks = [500000, 445000, 2530000, 3785000]
+_time = '0:22:44'
+
+[9]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 60000, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0]
+min_bet = 40000
+starting_stacks = [445000, 2530000, 3785000, 500000]
+actions = ['d dh p1 JcTs9d9c8c', 'd dh p2 4s4d4c3c2c', 'd dh p3 AcKh5c3s2h', 'd dh p4 AdQhTc7h5h', 'p3 cbr 90000', 'p4 f', 'p1 f', 'p2 cc', 'p2 sd 4s4c', 'p3 sd AcKh', 'd dh p2 3d2d', 'd dh p3 Ah8h', 'p2 cc', 'p3 cc', 'p2 sm 4d3c2c3d2d', 'p3 sm 5c3s2hAh8h']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #38 $10K No-Limit 2-7 Single Draw Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 9
+players = ['KATZ', 'SEIVER', 'BROMFMAN', 'LIVINGSTON']
+finishing_stacks = [425000, 2380000, 3955000, 500000]
+_time = '0:23:54'
+
+[10]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 60000, 0]
+blinds_or_straddles = [20000, 40000, 0]
+min_bet = 40000
+starting_stacks = [3855000, 425000, 2980000]
+actions = ['d dh p1 KcTs9d6h2s', 'd dh p2 AcJh4d3s2c', 'd dh p3 Jc8s7d4c2h', 'p3 cbr 80000', 'p1 cc', 'p2 cc', 'p1 sd Kc', 'p2 sd AcJh', 'p3 sd Jc', 'd dh p1 5h', 'd dh p2 3d2d', 'd dh p3 Qc', 'p1 cc', 'p2 cc', 'p3 cc', 'p1 sm Ts9d6h2s5h', 'p2 sm', 'p3 sm']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #38 $10K No-Limit 2-7 Single Draw Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 10
+players = ['BROMFMAN', 'KATZ', 'SEIVER']
+finishing_stacks = [4075000, 285000, 2900000]
+_time = '0:26:42'
+
+[11]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 60000, 0]
+blinds_or_straddles = [20000, 40000, 0]
+min_bet = 40000
+starting_stacks = [285000, 2900000, 4075000]
+actions = ['d dh p1 JhTh8s5c3c', 'd dh p2 Js9c4s3d2s', 'd dh p3 Ts7d6s5s2c', 'p3 cbr 200000', 'p1 cbr 285000', 'p2 cc', 'p3 cc', 'p1 sd', 'p2 sd Js', 'p3 sd', 'd dh p2 8h', 'p2 cc', 'p3 cc', 'p1 sm JhTh8s5c3c', 'p2 sm 9c4s3d2s8h', 'p3 sm Ts7d6s5s2c']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #38 $10K No-Limit 2-7 Single Draw Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 11
+players = ['KATZ', 'SEIVER', 'BROMFMAN']
+finishing_stacks = [0, 3470000, 3790000]
+_time = '0:28:46'
+
+[12]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 60000]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [3790000, 3470000]
+actions = ['d dh p1 JsJdTd8s3s', 'd dh p2 Qs9s6c4d2d', 'p2 cbr 100000', 'p1 cc', 'p1 sd Jd', 'p2 sd Qs', 'd dh p1 2c', 'd dh p2 4c', 'p1 cc', 'p2 cbr 210000', 'p1 cc', 'p2 sm 9s6c4d2d4c', 'p1 sm JsTd8s3s2c']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #38 $10K No-Limit 2-7 Single Draw Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 12
+players = ['BROMFMAN', 'SEIVER']
+finishing_stacks = [4100000, 3160000]
+_time = '0:32:54'
+
+[13]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 60000]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [3160000, 4100000]
+actions = ['d dh p1 TdTc6d4s2c', 'd dh p2 8c7s6s5d3h', 'p2 cbr 220000', 'p1 cc', 'p1 sd Td', 'p2 sd', 'd dh p1 8h', 'p1 cc', 'p2 cbr 500000', 'p1 cc', 'p2 sm 8c7s6s5d3h', 'p1 sm']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #38 $10K No-Limit 2-7 Single Draw Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 13
+players = ['SEIVER', 'BROMFMAN']
+finishing_stacks = [2380000, 4880000]
+_time = '0:34:20'
+
+[14]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 60000]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [4880000, 2380000]
+actions = ['d dh p1 9c5h4d3s2d', 'd dh p2 QdTc9h7h4s', 'p2 cbr 100000', 'p1 cbr 500000', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #38 $10K No-Limit 2-7 Single Draw Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 14
+players = ['BROMFMAN', 'SEIVER']
+finishing_stacks = [4980000, 2280000]
+_time = '0:35:48'
+
+[15]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 60000]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [2460000, 4800000]
+actions = ['d dh p1 JhTsTd3d2d', 'd dh p2 AsJd9s3h2h', 'p2 cbr 120000', 'p1 cc', 'p1 sd Td', 'p2 sd As', 'd dh p1 7h', 'd dh p2 5s', 'p1 cc', 'p2 cbr 75000', 'p1 cc', 'p2 sm Jd9s3h2h5s', 'p1 sm']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #38 $10K No-Limit 2-7 Single Draw Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 15
+players = ['SEIVER', 'BROMFMAN']
+finishing_stacks = [2205000, 5055000]
+_time = '0:36:38'
+
+[16]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 60000]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [5055000, 2205000]
+actions = ['d dh p1 6s4h4d3h3c', 'd dh p2 Ah9d8d8c2c', 'p2 cbr 100000', 'p1 cc', 'p1 sd 4h3h', 'p2 sd Ah8d', 'd dh p1 9s9h', 'd dh p2 2s2h', 'p1 cbr 200000', 'p2 cbr 1000000', 'p1 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #38 $10K No-Limit 2-7 Single Draw Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 16
+players = ['BROMFMAN', 'SEIVER']
+finishing_stacks = [4695000, 2565000]
+_time = '0:37:52'
+
+[17]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 60000]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [2565000, 4695000]
+actions = ['d dh p1 KhTc9c5h5c', 'd dh p2 9s8h6h5s2d', 'p2 cbr 120000', 'p1 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #38 $10K No-Limit 2-7 Single Draw Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 17
+players = ['SEIVER', 'BROMFMAN']
+finishing_stacks = [2465000, 4795000]
+_time = '0:40:08'
+
+[18]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 60000]
+blinds_or_straddles = [20000, 40000]
+min_bet = 40000
+starting_stacks = [4795000, 2465000]
+actions = ['d dh p1 9h8s5s3h2s', 'd dh p2 Jh9d7h6c5h', 'p2 cbr 100000', 'p1 cbr 400000', 'p2 cbr 2465000', 'p1 cc', 'p1 sd', 'p2 sd Jh', 'd dh p2 Qd', 'p1 sm 9h8s5s3h2s', 'p2 sm 9d7h6c5hQd']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #38 $10K No-Limit 2-7 Single Draw Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 18
+players = ['BROMFMAN', 'SEIVER']
+finishing_stacks = [7260000, 0]
+_time = '0:40:50'

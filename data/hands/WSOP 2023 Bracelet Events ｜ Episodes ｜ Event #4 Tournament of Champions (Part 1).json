@@ -1,0 +1,1032 @@
+[
+ {
+  "time": "0:01:56",
+  "variant": "NT",
+  "players": [
+   "GREGORY",
+   "MCCLELLAND",
+   "GAHSHAN",
+   "SCHULTZ",
+   "DAY",
+   "HOTTE-MCKINNON",
+   "WHITE"
+  ],
+  "starting_stacks": [
+   3400000,
+   2700000,
+   5130000,
+   2005000,
+   2300000,
+   2700000,
+   3885000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Kh6s",
+   "d dh p2 Qh3c",
+   "d dh p3 6c5d",
+   "d dh p4 4c2h",
+   "d dh p5 Kc2d",
+   "d dh p6 Ac8d",
+   "d dh p7 ThTc",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 200000",
+   "p7 cbr 500000",
+   "p1 f",
+   "p2 f",
+   "p6 f"
+  ],
+  "pot": 950000,
+  "error": null
+ },
+ {
+  "time": "0:02:42",
+  "variant": "NT",
+  "players": [
+   "MCCLELLAND",
+   "GAHSHAN",
+   "SCHULTZ",
+   "DAY",
+   "HOTTE-MCKINNON",
+   "WHITE",
+   "GREGORY"
+  ],
+  "starting_stacks": [
+   2500000,
+   5130000,
+   2005000,
+   2300000,
+   2500000,
+   4335000,
+   3350000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 7h5s",
+   "d dh p2 7c4h",
+   "d dh p3 AcJd",
+   "d dh p4 QdJs",
+   "d dh p5 AhTs",
+   "d dh p6 AdTc",
+   "d dh p7 4s3d",
+   "p3 cbr 250000",
+   "p4 f",
+   "p5 f",
+   "p6 cc",
+   "p7 f",
+   "p1 f",
+   "p2 f",
+   "d db Jh9cKd",
+   "p3 cbr 200000",
+   "p6 cc",
+   "d db 7s",
+   "p3 cbr 325000",
+   "p6 cc",
+   "d db 5d",
+   "p3 cc",
+   "p6 cbr 800000",
+   "p3 f"
+  ],
+  "pot": 2600000,
+  "error": null
+ },
+ {
+  "time": "0:06:16",
+  "variant": "NT",
+  "players": [
+   "DAY",
+   "HOTTE-MCKINNON",
+   "WHITE",
+   "GREGORY",
+   "MCCLELLAND",
+   "GAHSHAN",
+   "SCHULTZ"
+  ],
+  "starting_stacks": [
+   2100000,
+   2750000,
+   5360000,
+   3150000,
+   2450000,
+   5330000,
+   980000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Kc4s",
+   "d dh p2 8s6d",
+   "d dh p3 Ks7s",
+   "d dh p4 Qd8h",
+   "d dh p5 9c5c",
+   "d dh p6 Ac3h",
+   "d dh p7 8c2h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 275000",
+   "p2 f"
+  ],
+  "pot": 475000,
+  "error": null
+ },
+ {
+  "time": "0:07:36",
+  "variant": "NT",
+  "players": [
+   "HOTTE-MCKINNON",
+   "WHITE",
+   "GREGORY",
+   "MCCLELLAND",
+   "GAHSHAN",
+   "SCHULTZ",
+   "DAY"
+  ],
+  "starting_stacks": [
+   2650000,
+   5360000,
+   3150000,
+   2450000,
+   5330000,
+   880000,
+   2300000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 7c4d",
+   "d dh p2 Qc3s",
+   "d dh p3 Kc3h",
+   "d dh p4 6s6d",
+   "d dh p5 Qd9d",
+   "d dh p6 Js5s",
+   "d dh p7 8d7s",
+   "p3 f",
+   "p4 cbr 225000",
+   "p5 cc",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f",
+   "d db 8c5h4s",
+   "p4 cc",
+   "p5 cbr 325000",
+   "p4 cc",
+   "d db 2s",
+   "p4 cc",
+   "p5 cbr 500000",
+   "p4 cc",
+   "d db 4h",
+   "p4 cc",
+   "p5 cbr 850000",
+   "p4 cc"
+  ],
+  "pot": 4050000,
+  "error": null
+ },
+ {
+  "time": "0:10:06",
+  "variant": "NT",
+  "players": [
+   "WHITE",
+   "GREGORY",
+   "MCCLELLAND",
+   "GAHSHAN",
+   "SCHULTZ",
+   "DAY",
+   "HOTTE-MCKINNON"
+  ],
+  "starting_stacks": [
+   5160000,
+   3150000,
+   4600000,
+   3430000,
+   880000,
+   2300000,
+   2600000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 4d3d",
+   "d dh p2 Td9s",
+   "d dh p3 7d7c",
+   "d dh p4 Kd2d",
+   "d dh p5 Ac8d",
+   "d dh p6 Ad5s",
+   "d dh p7 As9c",
+   "p3 cbr 225000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 cc",
+   "d db JcTcKs",
+   "p2 cc",
+   "p3 cbr 150000",
+   "p2 cc",
+   "d db Jd",
+   "p2 cc",
+   "p3 cc",
+   "d db 2h",
+   "p2 cc",
+   "p3 cc"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "0:13:12",
+  "variant": "NT",
+  "players": [
+   "HOTTE-MCKINNON",
+   "WHITE",
+   "GREGORY",
+   "MCCLELLAND",
+   "GAHSHAN",
+   "SCHULTZ",
+   "DAY"
+  ],
+  "starting_stacks": [
+   2750000,
+   5360000,
+   4025000,
+   3550000,
+   3180000,
+   630000,
+   2625000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 8h3s",
+   "d dh p2 Jc4c",
+   "d dh p3 AhQc",
+   "d dh p4 Tc5d",
+   "d dh p5 KsTs",
+   "d dh p6 Kc2s",
+   "d dh p7 Ac7c",
+   "p3 cbr 200000",
+   "p4 f",
+   "p5 cc",
+   "p6 f",
+   "p7 cc",
+   "p1 f",
+   "p2 cc",
+   "d db 6sQsJd",
+   "p2 cc",
+   "p3 cbr 350000",
+   "p5 cc",
+   "p7 f",
+   "p2 f",
+   "d db 8d",
+   "p3 cbr 450000",
+   "p5 cc",
+   "d db 6h",
+   "p3 cbr 800000",
+   "p5 f"
+  ],
+  "pot": 3350000,
+  "error": null
+ },
+ {
+  "time": "0:16:30",
+  "variant": "NT",
+  "players": [
+   "MCCLELLAND",
+   "GAHSHAN",
+   "SCHULTZ",
+   "DAY",
+   "HOTTE-MCKINNON",
+   "WHITE",
+   "GREGORY"
+  ],
+  "starting_stacks": [
+   3350000,
+   2180000,
+   630000,
+   2675000,
+   2700000,
+   4960000,
+   5625000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 7c2d",
+   "d dh p2 7h6d",
+   "d dh p3 6c3s",
+   "d dh p4 Kh4d",
+   "d dh p5 Qs7d",
+   "d dh p6 Td2s",
+   "d dh p7 5s3h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f"
+  ],
+  "pot": 250000,
+  "error": null
+ },
+ {
+  "time": "0:17:24",
+  "variant": "NT",
+  "players": [
+   "GAHSHAN",
+   "SCHULTZ",
+   "DAY",
+   "HOTTE-MCKINNON",
+   "WHITE",
+   "GREGORY",
+   "MCCLELLAND"
+  ],
+  "starting_stacks": [
+   2230000,
+   630000,
+   2675000,
+   2700000,
+   4960000,
+   5625000,
+   3300000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 7d6c",
+   "d dh p2 7h3s",
+   "d dh p3 Jh5h",
+   "d dh p4 Ac8d",
+   "d dh p5 5d3h",
+   "d dh p6 Qd9d",
+   "d dh p7 8c2h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 200000",
+   "p7 f",
+   "p1 f",
+   "p2 cc",
+   "d db 7sTs5s",
+   "p2 cbr 330000",
+   "p6 f"
+  ],
+  "pot": 880000,
+  "error": null
+ },
+ {
+  "time": "0:18:42",
+  "variant": "NT",
+  "players": [
+   "SCHULTZ",
+   "DAY",
+   "HOTTE-MCKINNON",
+   "WHITE",
+   "GREGORY",
+   "MCCLELLAND",
+   "GAHSHAN"
+  ],
+  "starting_stacks": [
+   880000,
+   2675000,
+   2700000,
+   4960000,
+   5425000,
+   3300000,
+   2180000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Ah4c",
+   "d dh p2 9s5s",
+   "d dh p3 Kc3h",
+   "d dh p4 Th6h",
+   "d dh p5 Jc2h",
+   "d dh p6 KdJh",
+   "d dh p7 6c4d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 225000",
+   "p7 f",
+   "p1 f",
+   "p2 cc",
+   "d db Kh8cQd",
+   "p2 cc",
+   "p6 cc",
+   "d db 8s",
+   "p2 cbr 175000",
+   "p6 cc",
+   "d db Ts",
+   "p2 cc",
+   "p6 cbr 225000",
+   "p2 f"
+  ],
+  "pot": 1175000,
+  "error": null
+ },
+ {
+  "time": "0:21:18",
+  "variant": "NT",
+  "players": [
+   "DAY",
+   "HOTTE-MCKINNON",
+   "WHITE",
+   "GREGORY",
+   "MCCLELLAND",
+   "GAHSHAN",
+   "SCHULTZ"
+  ],
+  "starting_stacks": [
+   2175000,
+   2700000,
+   4960000,
+   5425000,
+   3850000,
+   2180000,
+   830000
+  ],
+  "antes": [
+   0,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 100000,
+  "actions": [
+   "d dh p1 Jh7d",
+   "d dh p2 JdTh",
+   "d dh p3 KcTc",
+   "d dh p4 3s2c",
+   "d dh p5 8h3d",
+   "d dh p6 Qc8c",
+   "d dh p7 JsJc",
+   "p3 cbr 200000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 830000",
+   "p1 f",
+   "p2 f",
+   "p3 cc",
+   "d db 8s4c7h",
+   "d db Ks",
+   "d db 2d"
+  ],
+  "pot": 1910000,
+  "error": null
+ },
+ {
+  "time": "0:25:40",
+  "variant": "NT",
+  "players": [
+   "GAHSHAN",
+   "DAY",
+   "HOTTE-MCKINNON",
+   "WHITE",
+   "GREGORY",
+   "MCCLELLAND"
+  ],
+  "starting_stacks": [
+   1705000,
+   1300000,
+   2450000,
+   7915000,
+   5350000,
+   3400000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 4s2c",
+   "d dh p2 Tc3c",
+   "d dh p5 Qd6d",
+   "d dh p6 AdKh",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 250000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 550000,
+  "error": null
+ },
+ {
+  "time": "0:26:30",
+  "variant": "NT",
+  "players": [
+   "DAY",
+   "HOTTE-MCKINNON",
+   "WHITE",
+   "GREGORY",
+   "MCCLELLAND",
+   "GAHSHAN"
+  ],
+  "starting_stacks": [
+   1060000,
+   2450000,
+   7915000,
+   5350000,
+   3700000,
+   1645000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Kd9s",
+   "d dh p2 8c4h",
+   "d dh p3 9d3h",
+   "d dh p4 2h2d",
+   "d dh p5 Td3s",
+   "d dh p6 As9h",
+   "p3 f",
+   "p4 cbr 240000",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 540000,
+  "error": null
+ },
+ {
+  "time": "0:28:10",
+  "variant": "NT",
+  "players": [
+   "HOTTE-MCKINNON",
+   "WHITE",
+   "GREGORY",
+   "MCCLELLAND",
+   "GAHSHAN",
+   "DAY"
+  ],
+  "starting_stacks": [
+   2210000,
+   7915000,
+   5650000,
+   3700000,
+   1645000,
+   1000000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 AsKs",
+   "d dh p2 Ah9s",
+   "d dh p5 JsJd",
+   "d dh p6 Qd3s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 350000",
+   "p6 f",
+   "p1 cbr 2210000",
+   "p2 f",
+   "p5 cc",
+   "d db 9hJhKc",
+   "d db Qh",
+   "d db 2h"
+  ],
+  "pot": 3530000,
+  "error": null
+ },
+ {
+  "time": "0:30:58",
+  "variant": "NT",
+  "players": [
+   "DAY",
+   "HOTTE-MCKINNON",
+   "WHITE",
+   "GREGORY",
+   "MCCLELLAND",
+   "GAHSHAN"
+  ],
+  "starting_stacks": [
+   1180000,
+   565000,
+   8095000,
+   5140000,
+   3910000,
+   3230000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Tc7h",
+   "d dh p2 Qd5c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 445000",
+   "p2 cc",
+   "d db Qs7d2s",
+   "d db 8s",
+   "d db Td"
+  ],
+  "pot": 1010000,
+  "error": null
+ },
+ {
+  "time": "0:33:10",
+  "variant": "NT",
+  "players": [
+   "DAY",
+   "WHITE",
+   "GREGORY",
+   "MCCLELLAND",
+   "GAHSHAN"
+  ],
+  "starting_stacks": [
+   1745000,
+   8095000,
+   5140000,
+   3910000,
+   3230000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   0,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Ks6c",
+   "d dh p2 6s4s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 275000",
+   "p2 cc",
+   "d db 9sQh9h",
+   "p2 cc",
+   "p1 cbr 125000",
+   "p2 f"
+  ],
+  "pot": 795000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:35:54",
+  "variant": "NT",
+  "players": [
+   "DAY",
+   "WHITE",
+   "GREGORY",
+   "MCCLELLAND",
+   "GAHSHAN"
+  ],
+  "starting_stacks": [
+   2250000,
+   8120000,
+   5715000,
+   2905000,
+   3130000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 9h9c",
+   "d dh p2 Kd8s",
+   "d dh p3 Qh3c",
+   "d dh p4 As4h",
+   "d dh p5 Th7c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 360000",
+   "p2 cc",
+   "d db 6c7h3s",
+   "p1 cbr 225000",
+   "p2 cc",
+   "d db 4d",
+   "p1 cc",
+   "p2 cbr 400000",
+   "p1 cc",
+   "d db 9d",
+   "p1 cc",
+   "p2 cbr 1265000",
+   "p1 cc"
+  ],
+  "pot": 4620000,
+  "error": null
+ },
+ {
+  "time": "0:40:30",
+  "variant": "NT",
+  "players": [
+   "DAY",
+   "WHITE",
+   "GREGORY",
+   "MCCLELLAND",
+   "GAHSHAN"
+  ],
+  "starting_stacks": [
+   4380000,
+   5225000,
+   5505000,
+   2915000,
+   4095000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 KcJh",
+   "d dh p2 Kd8s",
+   "d dh p3 Qc5h",
+   "d dh p4 9h3s",
+   "d dh p5 Ah8c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 250000",
+   "p1 cc",
+   "p2 cc",
+   "d db 2h8hKh",
+   "p1 cc",
+   "p2 cc",
+   "p5 cbr 325000",
+   "p1 cc",
+   "p2 cc",
+   "d db Jc",
+   "p1 cc",
+   "p2 cbr 500000",
+   "p5 cc",
+   "p1 cc",
+   "d db 9d",
+   "p1 cc",
+   "p2 cc",
+   "p5 cc"
+  ],
+  "pot": 3345000,
+  "error": null
+ }
+]

@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [46800000, 33900000, 26800000, 178200000, 15500000, 31000000, 103000000]
+actions = ['d dh p1 QhQd', 'd dh p2 AcJc', 'd dh p3 QsQc', 'd dh p4 8h2d', 'd dh p5 8c6d', 'd dh p6 7s5s', 'd dh p7 Ad7h', 'p3 cbr 26800000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 cbr 46800000', 'p2 f', 'p1 sm QhQd', 'p3 sm QsQc', 'd db TsJh8d', 'd db 2s', 'd db Ah']
+event = 'WSOP 2024 Bracelet Events ｜ Event #38 $1.5K MONSTER STACK'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['ROFF', 'REILLY', 'MAHER', 'NEVES', 'LI', 'BRITO', 'JOHNSON']
+finishing_stacks = [48800000, 29900000, 28800000, 178200000, 15500000, 31000000, 103000000]
+_time = '0:29:48'
+_note = '''Roff did not just call Maher's 26.8M all-in: the graphic shows 3-BET TO 31.9M (0:31:42), which is only Reilly's all-in total (33.9M minus the 2M BB ante); a full re-raise would be 51.6M, more than Roff's 46.8M, so the 3-bet is written as Roff's all-in and the uncalled 20M returns after Reilly folds (0:31:44). The pot is set to the 57,600,000 shown after the fold (0:31:46-0:32:46); QQ vs QQ chops on Ts Jh 8d 2s Ah, leaving Roff 49M and Maher 29M (0:32:40).'''

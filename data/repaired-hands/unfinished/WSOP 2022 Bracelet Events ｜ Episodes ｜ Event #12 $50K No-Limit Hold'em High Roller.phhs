@@ -1,0 +1,53 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [3525000, 9650000, 7150000, 2675000, 6800000, 525000]
+actions = ['d dh p1 7d4d', 'd dh p2 AdQd', 'd dh p3 Kh9c', 'd dh p4 Ks8d', 'd dh p5 Jd9s', 'd dh p6 As5s', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 525000', 'p1 f', 'p2 cc', 'p6 sm As5s', 'p2 sm AdQd', 'd db Js4h6h', 'd db Kc', 'd db 8s']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #12 $50K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['SCHINDLER', 'SCHUTTEN', 'PUNSRI', 'PETERS', 'SHORR', 'LICHTENBERGER']
+finishing_stacks = [3400000, 10300000, 7150000, 2675000, 6800000, 0]
+_time = '0:08:32'
+_note = '''Added the river 8s, missing from the log: it is dealt on the full-screen GG Poker table view (0:10:02-0:10:03) and on the board graphic J 4 6 K 8 at 0:10:04, followed by Lichtenberger's elimination in 6th (0:10:08). The frames confirm the stacks, the button on Lichtenberger, and the preflop action (0:08:32-0:09:10).'''
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [2175000, 6300000, 4525000, 10175000, 7150000]
+actions = ['d dh p1 KhJh', 'd dh p2 AcJc', 'd dh p3 9d7c', 'd dh p4 Ah8c', 'd dh p5 Td4s', 'p3 f', 'p4 cbr 500000', 'p5 f', 'p1 cbr 1700000', 'p2 cc', 'p4 f', 'd db 3s8sJs', 'p1 cbr 475000', 'p2 cc', 'p1 sm KhJh', 'p2 sm AcJc', 'd db 8h', 'd db Ad']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #12 $50K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['PETERS', 'SHORR', 'SCHINDLER', 'SCHUTTEN', 'PUNSRI']
+finishing_stacks = [0, 8975000, 4525000, 9675000, 7150000]
+_time = '0:11:18'
+_note = '''Added the river Ad, missing from the log: it is dealt on the full-screen GG Poker table view (0:14:04-0:14:06) and shown on the board graphic 3s 8s Js 8h Ad at 0:14:08, where Shorr is shown 9M +2.68M, followed by Peters's elimination in 5th (0:14:12). The frames confirm the stacks and positions (0:11:18), the preflop and flop action (0:11:34-0:13:26) and Shorr's Ac Jc (0:14:03).'''
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0]
+min_bet = 300000
+starting_stacks = [5450000, 7600000, 6275000, 11000000]
+actions = ['d dh p1 6d2h', 'd dh p2 Jd8h', 'd dh p3 8s8d', 'd dh p4 ThTd', 'p3 cbr 625000', 'p4 cbr 7300000', 'p1 f', 'p2 f', 'p3 cc', 'p4 sm ThTd', 'p3 sm 8s8d', 'd db 5h7h2s', 'd db Kh', 'd db 3s']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #12 $50K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['SCHUTTEN', 'PUNSRI', 'SHORR', 'SCHINDLER']
+finishing_stacks = [5300000, 7000000, 0, 18025000]
+_time = '0:26:20'
+_note = '''Added the river 3s, missing from the log: it is dealt on the full-screen GG Poker table view (0:28:28-0:28:29) and shown on the board graphic 5h 7h 2s Kh 3s at 0:28:30, followed by Shorr's elimination in 4th (0:28:34). The frames confirm the stacks and positions (0:26:24) and the preflop action, Schindler's 3-BET TO 7.3M (0:27:22) later shown as the effective 6.28M against Shorr's CALL ALL-IN 5.65M (0:27:28-0:27:32).'''

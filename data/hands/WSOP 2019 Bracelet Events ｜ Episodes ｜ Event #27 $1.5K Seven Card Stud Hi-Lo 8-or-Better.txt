@@ -1,0 +1,637 @@
+[0:00:00] -
+[0:02:00] TABLE: HEADER: LIMITS 30,000 / 60,000 | ANTE 7,000 ; STEIN 264,000 ; HOURANI 425,000 ; MIZRACHI 1,355,000 ; PAZ-GUTIERREZ 350,000 ; SOPKO 1,184,000 ; GRAY 1,028,000 ||  poker
+[0:02:14]  || POT: 52,000
+[0:02:16] SOPKO | 2c ?? ?? ?? / 9s 3h ?? | BRINGS IN 10,000 || POT: 82,000
+[0:02:18] GRAY | 8s 2s | COMPLETES 30,000 ; SOPKO | 9s 3h | BRINGS IN 10,000 || POT: 82,000
+[0:02:24] Top box: Ah ?? ?? ?? | no name shown | no action | no stack ; GRAY | 8s 2s ?? ?? | COMPLETES 30,000 ; SOPKO | 9s 3h ?? ; GRAY | 8s 2s ?? | COMPLETES 30,000 ; SOPKO | 9s 3h ?? || POT: 82,000
+[0:02:26] GRAY | 8s 2s | ✓ ; SOPKO | 9s 3h || POT: 82,000
+[0:02:28] GRAY | Ah ?? ?? ?? / 8s 2s ?? | ✓ | +45,000 ; SOPKO | ?? ?? ?? / 2c ?? ?? / 9s 3h ?? || POT: 82,000
+[0:02:30] GRAY | Ah ?? ?? ?? / 8s 2s ?? ?? ; SOPKO | 2c ?? ?? ?? / 9s 3h ?? ?? || POT: 82,000
+[0:02:32]  || POT: 82,000
+[0:02:34] -
+[0:02:36] TABLE: HEADER: LIMITS 30,000 / 60,000 | ANTE 7,000 ; STEIN 257,000 ; HOURANI 418,000 ; MIZRACHI 1,348,000 ; PAZ-GUTIERREZ 343,000 ; SOPKO 1,167,000 ; GRAY 1,073,000 || 
+[0:03:18] TABLE: HEADER: LIMITS 30,000 / 60,000 | ANTE 7,000 ; STEIN 493,000 ; HOURANI 390,000 ; MIZRACHI 1,372,000 ; PAZ-GUTIERREZ 125,000 ; SOPKO 1,191,000 ; GRAY 1,035,000 || 
+[0:03:36] MIZ | 4h 9d / 6h ?? ?? ?? / ?? | BRINGS IN 10,00 ; MIZ | TOP ROW: 4h ?? ?? ?? / BOTTOM ROW: 9d 6h ?? | BRINGS IN 10,00 || POT: 52,000
+[0:03:38] MIZRACHI | 4h ?? ?? ?? / 9h 6h ?? ?? | BRINGS IN 10,000 || POT: 52,000
+[0:03:40] MIZRACHI | 4h ?? ?? ?? / 9h 6h ?? | BRINGS IN 10,000 || POT: 52,000
+[0:03:46] GRAY | Ac 6c / ?? ?? ?? | COMPLETES 30,000 ; MIZRACHI | 9h 6h / ?? ?? ?? | BRINGS IN 10,000 || POT: 82,000
+[0:03:48] GRAY | 5c ?? ?? ?? / Ac 6c ?? ?? | COMPLETES 30,000 ; MIZRACHI | 4h ?? ?? ?? / 9h 6h ?? ?? | BRINGS IN 10,000 || POT: 82,000
+[0:03:50] GRAY | Ac 6c ?? ?? | COMPLETES 30,000 ; MIZRACHI | 4h ?? ?? ?? | BRINGS IN 10,000 ; GRAY | Ac 6c ?? ?? ?? | COMPLETES 30,000 ; MIZRACHI | 9h 6h ?? ?? ?? | BRINGS IN 10,000 || POT: 82,000
+[0:03:52] GRAY | Ac 6c | COMPLETES 30,000 ; MIZRACHI | 9h 6h | 20,000 TO CALL || POT: 82,000
+[0:03:54] GRAY | Ac 6c ?? ?? ?? | COMPLETES 30,000 ; MIZRACHI | 9h 6h ?? ?? ?? | CALL 20,000 || POT: 102,000
+[0:03:56] GRAY | 5c ?? ?? ?? / Ac 6c ?? ?? | | 998K ; MIZRACHI | 4h 3h ?? ?? / 9h 6h ?? ?? | | 1.3M || POT: 102,000
+[0:03:58] GRAY | 5c 5s ?? ?? / Ac 6c ?? ?? | | 998K ; MIZRACHI | 4h 3h ?? ?? / 9h 6h ?? ?? | | 1.3M || POT: 102,000
+[0:04:00] GRAY | 5c 5s / Ac 6c || 998K ; MIZRACHI | 4h 3h / 9h 6h || 1.3M || POT: 102,000
+[0:04:02] GRAY | 5c 5s / Ac 6c | C | 998K ; MIZRACHI | 4h 3h / 9h 6h | | 1.3M || POT: 102,000
+[0:04:04] GRAY | 5c 5s / Ac 6c | 49 | 998K ; MIZRACHI | 4h 3h / 9h 6h | 51 | 1.3M || POT: 132,000
+[0:04:06] -
+[0:04:14] GRAY | Ac 6c / ?? ?? | BET 60,000 | 908K ; MIZRACHI | 9h 6h | 60,000 TO CALL | 1.3M || POT: 222,000
+[0:04:16] GRAY | Ac 6c / ?? ?? | BET 60,000 | 908K ; MIZRACHI | 9h 6h / ?? ?? | CALL 60,000 | 1.2M || POT: 282,000
+[0:04:18] -
+[0:04:24] GRAY | 5c 5s Kh 3c / Ac 6c ?? ?? || 908K ; MIZRACHI | 4h 3h 3d Qs / 9h 6h ?? ?? || 1.2M || POT: 282,000
+[0:04:26] GRAY | 5c 5s Kh 3c / Ac 6c ?? ?? | BET | 848K ; MIZRACHI | 4h 3h 3d Qs / 9h 6h ?? ?? | 60 | 1.2M || POT: 342,000
+[0:04:28] GRAY | Ac 6c ?? ?? | BET 60,000 | 848K ; MIZRACHI | 9h 6h ?? ?? | 60,000 TO CALL | 1.2M || POT: 342,000
+[0:04:30] GRAY | 5c 5s Kh 3c / Ac 6c ?? ?? | BET 60,000 | 848K ; MIZRACHI | 4h 3h 3d Qs / 9h 6h ?? ?? | 60,000 TO CALL | 1.2M || POT: 342,000
+[0:04:38] GRAY | Ac 6c ?? 75% | BET 60,000 | 848K ; MIZRACHI | 9h 6h ?? 25% | CALL | 1.2M || POT: 402,000
+[0:04:40] GRAY | 5c 5s Kh 3c / Ac 6c Ah | 1 | 848K ; MIZRACHI | 4h 3h 3d Qs / 9h 6h Jc | 0 | 1.2M || POT: 402,000
+[0:04:42] GRAY | 5c 5s Kh 3c / Ac 6c Ah || 848K ; MIZRACHI | 4h 3h 3d Qs / 9h 6h Jc || 1.2M || POT: 402,000
+[0:04:54] GRAY | 5c 5s Kh 3c / Ac 6c Ah || 788K ; MIZRACHI | 4h 3h 3d Qs / 9h 6h Jc || 1.2M || POT: 462,000
+[0:04:56] GRAY | Ac 6c Ah ... | BET 60,000 | 788K ; GRAY | Ac 6c Ah | BET 60,000 | 788K ; MIZRACHI | 9h 6h Jc | 60,000 TO CALL | 1.2M || POT: 462,000
+[0:04:58] GRAY | 5c 5s Kh 3c / Ac 6c Ah | BET 60,000 | 788K ; MIZRACHI | 4h 3h 3d Qs / 9h 6h Jc | 60,000 TO CALL | 1.2M || POT: 462,000
+[0:05:00] GRAY | 6c Ac 6s As? | BET 60,000 | 788K ; GRAY | Ac 6c Ah | BET 60,000 | 788K ; MIZRACHI | 4h 3h 3d Qs / 9h 6h Jc | 60,000 TO CALL | 1.2M ; MIZRACHI | TOP ROW: 4h 3h 3d Qs / BOTTOM ROW: 9h 6h Jc | 60,000 TO CALL | 1.2M || POT: 462,000
+[0:05:02] GRAY | Ac 6c Ah Ad / 5c 5s Kh 3c | BET 60,000 | 788K ; MIZRACHI | 4h 3h 3d Qs / 9h 6h Jc | 60,000 TO CALL | 1.2M || POT: 462,000
+[0:05:04] GRAY | 5c 5s Kh 3c / Ac 6c Ah | BET 60,000 | 788K ; MIZRACHI | 4h 3h 3d Qs / 9h 6h Jc | 60,000 TO CALL | 1.2M || POT: 462,000
+[0:05:06] GRAY | TOP ROW: 5c 5s Kh 3c / BOTTOM ROW: Ac 6c Ah | | 1.3M ; MIZRACHI | TOP ROW: 4h 3h 3d Qs / BOTTOM ROW: 9h 6h Jc | | 1.2M || POT: 462,000
+[0:05:08] GRAY | 5c 5s Kh 3c / Ac 6c Ah | ✓ | 1.3M ; MIZRACHI | 4h 3h 3d Qs / 9h 6h Jc | | 1.2M || POT: 462,000
+[0:05:10] GRAY | 5c 5s Kh 3c / Ac 6c Ah | | 1.3M ; MIZRACHI | 4h 3h 3d Qs / 9h 6h Jc | | 1.2M || POT: 462,000
+[0:05:12] TABLE: HEADER: LIMITS 30,000 / 60,000 | ANTE 7,000 ; STEIN 493 ; HOURANI 390 ; MIZRACHI 1,372 ; PAZ-GUTIERREZ 125 ; SOPKO 1,191 ; GRAY 1,035 ||  ker
+[0:05:12] -
+[0:05:18] TABLE: HEADER: LIMITS 30,000 / 60,000 | ANTE 7,000 ; STEIN 486,000 ; HOURANI 383,000 ; MIZRACHI 1,185,000 ; PAZ-GUTIERREZ 118,000 ; SOPKO 1,184,000 ; GRAY 1,250,000 || 
+[0:06:06] TABLE: HEADER: LIMITS 30,000 / 60,000 | ANTE 7,000 ; STEIN 390,000 ; HOURANI 485,000 ; MIZRACHI 1,363,000 ; PAZ-GUTIERREZ 78,000 ; SOPKO 1,028,000 ; GRAY 1,262,000 || 
+[0:06:36] STEIN | 3h ?? ?? ?? / Kh 7d ?? ?? | BRINGS IN 10,000 || POT: 52,000
+[0:06:38] STEIN | 3h ?? ?? ?? / Kh 7d ?? | BRINGS IN 10,000 || POT: 52,000
+[0:06:42] STEIN | 3h ?? ?? ?? / Kh 7d ?? ?? | BRINGS IN 10,000 || POT: 52,000
+[0:06:44] Stein | 3h Kh 7d / ?? ?? ?? | BRINGS IN 10,000 ; Stein | TOP ROW: 3h ?? ?? ?? / BOTTOM ROW: Kh 7d ?? ?? | BRINGS IN 10,000 || POT: $1,500
+[0:06:46] PAZ-GUTIERREZ | 8s ?? ?? ?? / Ad 4h ?? ?? | COMPLETES 30,000 ; STEIN | 3h ?? ?? ?? / Kh 7h ?? ?? | BRINGS IN 10,000 || POT: 82,000
+[0:06:48] SOPKO | 3s ?? ?? / Ac 7c ?? | RAISE TO 60,000 ; PAZ-GUTIERREZ | 8s ?? ?? / Ad 4h ?? | COMPLETES 30,000 ; STEIN | 3h ?? ?? / Kh 7d ?? | BRINGS IN 10,000 || POT: 142,000
+[0:06:50] SOPKO | 3s ?? ?? ?? / Ac 7c ?? | RAISE TO 60,000 ; PAZ-GUTIERREZ | 8s ?? ?? ?? / Ad 4h ?? | COMPLETES 30,000 ; STEIN | 3h ?? ?? ?? / Kh 7h ?? | BR || POT: 142,000
+[0:06:52] SOPKO | 3s ?? ?? / Ac 7c ?? ?? | RAISE TO 60,000 ; PAZ-GUTIERREZ | 8s ?? ?? / Ad 4h ?? ?? | COMPLETES 30,000 ; STEIN | 3h ?? ?? / Kh 7d ?? ?? | 50,000 TO CALL || POT: 142,000
+[0:06:54] SOPKO | 3s ?? ?? ?? / Ac 7c ?? | RAISE TO 60,000 ; PAZ-GUTIERREZ | 8s ?? ?? ?? / Ad 4h ?? | COMPLETES 30,000 ; STEIN | 3h ?? ?? ?? / Kh 7d ?? | 50,000 TO CALL || POT: 142,000
+[0:07:06] SOPKO | 3s ?? ?? ?? / Ac 7c ?? | RAISE TO 60,000 ; PAZ-GUTIERREZ | 8s ?? ?? ?? / Ad 4h ?? | 30,000 TO CALL ; STEIN | 3h ?? ?? ?? / Kh 7d ?? | 50,000 TO CALL || POT: 142,000
+[0:07:08] SOPKO | Ac 7c | RAISE TO 60,000 ; PAZ-GUTIERREZ | Ad 4h | 30,000 TO CALL || POT: 142,000
+[0:07:12] SOPKO | 3s ?? ?? / Ac 7c ?? | 11,000 TO CALL ; PAZ-GUTIERREZ | 8s ?? ?? / Ad 4h ?? | RAISE ALL-IN 71,000 || POT: 183,000
+[0:07:16] SOPKO | 3s ?? ?? ?? / Ac 7c ?? | 11,000 TO CALL ; PAZ-GUTIERREZ | 8s ?? ?? ?? / Ad 4h ?? | RAISE ALL-IN 71,000 || POT: 183,000
+[0:07:18] SOPKO | 3s ?? ?? ?? / Ac 7c ?? ?? | CALL 11,000 ; PAZ-GUTIERREZ | 8s ?? ?? ?? / Ad 4h ?? ?? | RAISE ALL-IN 71,000 || POT: 194,000
+[0:07:20] SOPKO | 3s ?? ?? / Ac 7c ?? ; PAZ-GUTIERREZ | 8s ?? ?? / Ad 4h ?? | ALL-IN || POT: 194,000
+[0:07:28] SOPKO | 3s ?? ?? ?? / Ac 7c ?? ; PAZ-GUTIERREZ | 8s ?? ?? ?? / Ad 4h ?? | ALL-IN || POT: 194,000
+[0:07:30] -
+[0:07:36] SOPKO | 3s Qh / Ac 7c / ?? ?? ; PAZ-GUTIERREZ | 8s 4c / Ad 4h | ALL-IN || POT: 194,000
+[0:07:38] SOPKO | 3s Qh / Ac 7c ; PAZ-GUTIERREZ | 8s 4c / Ad 4h | ALL-IN || POT: 194,000
+[0:07:40] SOPKO | 3s Qh / ?? ?? | ?? ?? | | ALL-IN ... ; SOPKO | 3s Qh / Ac 7c | ALL-IN ; PAZ-GUTIERREZ | 8s 4c / Ad 4h | ALL-IN || POT: 194,000
+[0:07:42] SOPKO | 3s Qh / ?? ?? | ?? ; SOPKO | Ac 7c | ?? ; PAZ-GUTIERREZ | 8s 4c / ?? ?? | ?? ; PAZ-GUTIERREZ | Ad 4h | ALL-IN || POT: 194,000
+[0:07:44] -
+[0:07:50] SOPKO | 3s Qh / Ac 7c ; PAZ-GUTIERREZ | 8s 4c Qd / Ad 4h | ALL-IN || POT: 194,000
+[0:07:54] SOPKO | 3s Qh Ah ?? / Ac 7c ?? ; PAZ-GUTIERREZ | 8s 4c Qd ?? / Ad 4h ?? | ALL-IN || POT: 194,000
+[0:07:56] SOPKO | 3s Qh Ad / Ac 7c ; PAZ-GUTIERREZ | 8s 4c Qd / Ad 4h | ALL-IN || POT: 194,000
+[0:07:58] SOPKO | 3s Qh Ah / Ac 7c ; PAZ-GUTIERREZ | 8s 4c Qd / Ad 4h | ALL-IN || POT: 194,000
+[0:08:00] SOPKO | TOP ROW: 3s Qh Ah ?? ?? | BOTTOM ROW: ?? ?? ?? ?? ?? | ... ; SOPKO | TOP ROW: As 7c ?? ?? ?? | BOTTOM ROW: ?? ?? ?? ?? ?? | ... ; SOPKO | 3s Qh Ah ?? ?? / As 7c ?? ?? ?? ; PAZ-GUTIERREZ | 8s 4c Qd ?? ?? / Ad 4h ?? ?? ?? | ALL-IN || POT: 194,000
+[0:08:02] SOPKO | 3s Qh Ad / Ac 7c ; PAZ-GUTIERREZ | 8s 4c Qd / Ad 4h | ALL-IN || POT: 194,000
+[0:08:04] SOPKO | 3s Qh Ad / Ac 7c ; PAZ-GUTIERREZ | 8s 4c Qd / Ad 4h | ALL-IN ; SOPKO | TOP ROW: 3s Qh Ad / BOTTOM ROW: Ac 7c ; PAZ-GUTIERREZ | TOP ROW: 8s 4c Qd / BOTTOM ROW: Ad 4h | ALL-IN || POT: 194,000
+[0:08:06] SOPKO | 3s Qh Ad / Ac 7c ?? ; PAZ-GUTIERREZ | 8s 4c Qd 6h / Ad 4h ?? | ALL-IN || POT: 194,000
+[0:08:08] SOPKO | 3s Qh Ah 3c / Ac 7c ?? ; PAZ-GUTIERREZ | 8s 4c Qd 6h / Ad 4h ?? | ALL-IN || POT: 194,000
+[0:08:10] SOPKO | As Qc... ; SOPKO | Ac 7c | ?? ?? ; SOPKO | Ac 7c ; PAZ-GUTIERREZ | Ad 4h | ALL-IN || POT: 194,000
+[0:08:12] SOPKO | 3s Qh Ah 3c / Ac 7c ?? ?? ; PAZ-GUTIERREZ | 8s 4c Qd 6h / Ad 4h ?? ?? | ALL-IN || POT: 194,000
+[0:08:16] SOPKO | 3s Qh Ah 3c / Ac 7c ?? ?? ; PAZ-GUTIERREZ | 8s 4c Qd 6h / Ad 4h ?? ?? | 23% ALL-IN || POT: 194,000
+[0:08:18] SOPKO | 3s Qh Ad 3c / Ac 7c ?? ?? ; PAZ-GUTIERREZ | 8s 4c Qd 6h / Ad 4h ?? ?? | ALL-IN || POT: 194,000
+[0:08:20] SOPKO | 3s Qh Ah 3c / Ac 7c ?? ?? ; PAZ-GUTIERREZ | 8s 4c Qd 6h / Ad 4h ?? ?? | ALL-IN || POT: 194,000
+[0:08:22] Sopko | 3s Qh Ah 3c / Ac 7c ?? ?? ; SOPKO | 3s Qh Ah 3c / Ac 7c ; PAZ-GUTIERREZ | 8s 4c Qd 6h / Ad 4h | ALL-IN || POT: 194,000
+[0:08:24] SOPKO | 3s Qh Ah 3c / Ac 7c ?? ?? | ?? ; PAZ-GUTIERREZ | 8s 4c Qd 6h / Ad 4h ?? ?? | ALL-IN || POT: 194,000
+[0:08:26] SOPKO | Ac 7c ; PAZ-GUTIERREZ | Ad 4h | ALL-IN || POT: 194,000
+[0:08:30] SOPKO | 3s Qh Ah 3c / Ac 7c ; PAZ-GUTIERREZ | 8s 4c Qd 6h / Ad 4h | ALL-IN || POT: 194,000
+[0:08:32] SOPKO | 3s Qh Ah 3c / Ac 7c ; PAZ-GUTIERREZ | 8s 4c Qd 6h / Ad 4h ?? | ALL-IN || POT: 194,000
+[0:08:34] SOPKO | 3s Qh Ad 3c / Ac 7c Td ; PAZ-GUTIERREZ | 8s 4c Qd 6h / Ad 4h Qs | ALL-IN || POT: 194,000
+[0:08:36] SOPKO | 3c Ac 3s Ad 7c Td Qh ?? | +116K ; PAZ-GUTIERREZ | 8s 4c Qd 6h Ad 4h Qs ?? | ALL-IN || POT: 194,000
+[0:08:38] SOPKO | TOP ROW: 3s Qh Ah 3c / BOTTOM ROW: Ac 7c Td ?? ; PAZ-GUTIERREZ | TOP ROW: 8s 4c Qd 6h / BOTTOM ROW: Ad 4h Qs || POT: 194,000
+[0:08:40] -
+[0:09:48] TABLE: HEADER: LIMITS 40,000 / 80,000 | ANTE 10,000 ; STEIN 365,000 ; HOURANI 470,000 ; MIZRACHI 1,405,000 ; SOPKO 1,130,000 ; GRAY 1,235,000 || 
+[0:09:48]  || POT: ...
+[0:09:50] MIZRACHI | 3h ?? ?? ?? / Kc 2c ?? | BRINGS IN 10,000 || POT: 60,000
+[0:09:52] MIZRACHI | 3h ?? ?? ?? / Kc 2c ?? ?? | BRINGS IN 10,000 || POT: 60,000
+[0:09:54] MIZRACHI | 3h ?? ?? ?? / Kc 2c ?? ?? | BRINGS IN 10,000 ; MIZRACHI | TOP ROW: 3h ?? ?? ?? / BOTTOM ROW: Kc 2c ?? ?? | BRINGS IN 10,000 || POT: 60,000
+[0:09:56] MIZRACHI | 3h ?? ?? ?? / Kc 2c ?? ?? | BRINGS IN 10,000 || POT: $1,500 STUD 8 OR BETTER
+[0:09:58] GRAY | 8d 4c | COMPLETES 40,000 ; MIZRACHI | 3h 2c | BRINGS IN 10,000 || POT: $1,500
+[0:10:00] STEIN | 6d ?? ?? ?? / Kd 2d ?? ?? | CALL 40,000 ; GRAY | 4h ?? ?? ?? / 8d 4c ?? ?? | COMPLETES 40,000 ; MIZRACHI | 3h ?? ?? ?? / Kc 2c ?? ?? | 30,000 TO CALL || POT: 140,000
+[0:10:02] STEIN | 6d ?? ?? ?? / Kd 2d ?? ?? | CAL | 315K ; GRAY | 4h ?? ?? ?? / 8d 4c ?? ?? | COMPL | 1.2M || POT: 140,000
+[0:10:04] STEIN | 6d Kd 2d ?? ?? ?? ?? ?? | D | 315K ; GRAY | 4h ?? ?? ?? 8d 4c ?? ?? | | 1.2M || POT: 140,000
+[0:10:06] STEIN | 6d ?? ?? ?? / Kd 2d ?? ?? | D | 315K ; GRAY | 4h ?? ?? ?? / 8d 4c ?? ?? | | 1.2M || POT: 140,000
+[0:10:08] -
+[0:10:14] STEIN | 6d Jd / Kd 2d | D | 315K ; GRAY | 4h 8s / 8d 4c | | 1.2M || POT: 140,000
+[0:10:20] STEIN | 6d Jd / Kd 2d | 40,000 TO CALL | 315K ; GRAY | 4h 8s / 8d 4c | BET 40,000 | 1.1M || POT: 180,000
+[0:10:28] -
+[0:10:36] GRAY | 4h 8s Tc / 8d 4c || 1.1M ; STEIN | 6d Jd 5s / Kd 2d || 275K || POT: 220,000
+[0:10:38] STEIN | 6d Jd 5s / Kd 2d ?? ?? | D | 275K ; GRAY | 4h 8s Tc / 8d 4c ?? ?? | | 1.1M || POT: 220,000
+[0:10:40] STEIN | 6d Jd 5s / Kd 2d ?? | D | 275K ; GRAY | 4h 8s Tc / 8d 4c ?? | | 1.1M || POT: 220,000
+[0:10:42] STEIN | 6d Jd 5s / Kd 2d | CHECK | 275K ; GRAY | 4h 8s Tc / 8d 4c | | 1.1M || POT: 220,000
+[0:10:44] Stein | 6d Jd 5s / Kd 2d | CHECK | 275K ; Gray | 4h 8s Tc / 8d 4c | | 1.1M || 
+[0:10:46] -
+[0:10:52] STEIN | 6d Jd 5s Td / Kd 2d ?? ?? | D | 195K ; GRAY | 4h 8s Tc 3d / 8d 4c ?? ?? | | 1.1M || POT: 380,000
+[0:11:00] STEIN | 6d Jd 5s Td / Kd 2d ?? ?? | D | 115K ; GRAY | 4h 8s Tc 3d / 8d 4c ?? ?? | | 1.1M || POT: $1,500
+[0:11:02] STEIN | 6d Jd 5s Td / Kd 2d ?? ?? | BET 80,000 | 115K ; GRAY | 4h 8s Tc 3d / 8d 4c ?? ?? | 80,000 TO CALL | 985K || POT: 460,000
+[0:11:04] STEIN | Kd 2d ?? ?? | BET 80,000 | 115K ; GRAY | 8d 4c ?? ?? | CALL 80,000 | 985K || POT: 540,000
+[0:11:06] STEIN | 6d Jd 5s Td / Kd 2d 6s | D | 115K ; GRAY | 4h 8s Tc 3d / 8d 4c ?? | | 985K || POT: 540,000
+[0:11:08] STEIN | 6d Jd 5s Td / Kd 2d 6s || 115K ; GRAY | 4h 8s Tc 3d / 8d 4c 8c || 985K || POT: 540,000
+[0:11:10] STEIN | 6d Jd 5s Td / Kd 2d 6s | D | 115K ; GRAY | 4h 8s Tc 3d / 8d 4c 8c || 985K || POT: 540,000
+[0:11:16] STEIN | 6d Jd 5s Td / Kd 2d 6s || 115K ; GRAY | 4h 8s Tc 3d / 8d 4c 8c || 985K || POT: 540,000
+[0:11:18] STEIN | 6d Jd 5s Td / Kd 2d 6s ?? | BET 80,000 | 35K ; GRAY | 4h 8s Tc 3d / 8d 4c 8c ?? | 80,000 TO CALL | 985K || POT: 620,000
+[0:11:20] STEIN | TOP ROW: 6d Jd 5s Td / BOTTOM ROW: Kd 2d 6s | BET 80,000 | 35K ; GRAY | TOP ROW: 4h 8s Tc 3d / BOTTOM ROW: 8d 4c 8c | 80,000 TO CALL | 985K || POT: 620,000
+[0:11:22] STEIN | 6d Jd 5s Td / Kd 2d 6s | 35,000 TO CALL | 35K ; GRAY | 4h 8s Tc 3d / 8d 4c 8c | RAISE TO 115K | 870K || POT: 735,000
+[0:11:24] STEIN | 6d Jd 5s Td / Kd 2d 6s ?? | 35,000 TO CALL | 35K ; GRAY | 4h 8s Tc 3d / 8d 4c 8c ?? | RAISE TO 115K | 870K || POT: 735,000
+[0:11:26] STEIN | 6d Jd 5s Td / Kd 2d 6s / 0% | D ... ; STEIN | Kd 2d 6s | 35,000 TO CALL | 35K ; GRAY | 4h 8s Tc 3d / 8d 4c 8c | RAISE TO 115K | 870K || POT: 735,000
+[0:11:28] STEIN | 6d Jd 5s Td / Kd 2d 6s ?? | CALL ALL-IN 35,000 ; GRAY | 4h 8s Tc 3d / 8d 4c 8c ?? | RAISE TO 115K | 870K || POT: 770,000
+[0:11:30] STEIN | 6d Jd 5s Td / Kd 7d 6s ?? | D ; GRAY | 4h 8s Tc 3d / 8d 4c 8c ✓ | +405K | 1.6M || POT: 770,000
+[0:11:32] STEIN | TOP ROW: 6d Id 5s Td / BOTTOM ROW: Kd 7d 6s ?? | D ; GRAY | TOP ROW: 4h 8s Tc 3d / BOTTOM ROW: 8d 4c 8c | ✓ | 1.6M || POT: 770,000
+[0:11:34] STEIN | 6d Jd 5s Td / Kd 7d 6s ?? ; GRAY | 4h 8s Tc 3d / 8d 4c 8c | ✓ | 1.6M || POT: 770,000
+[0:11:36] STEIN | 6d Jd 5s Td / Kd 7d 6s ?? | D ; GRAY | 4h 8s Tc 3d / 8d 4c 8c | ✓ | 1.6M +405K || POT: 770,000
+[0:11:38] STEIN | 6d Jd 5s Td / Kd 2d 6s ?? | D ; GRAY | 4h 8s Tc 3d / 8d 4c 8c | ✓ | 1.6M +405K || POT: 770,000
+[0:11:40] STEIN | 6d Jd 5s Td / Kd 7d 6s ?? | D ; GRAY | 4h 8s Tc 3d / 8d 4c 8c ?? | | 1.6M || POT: 770,000
+[0:11:42] TABLE: HEADER: LIMITS 40,000 / 80,000 | ANTE 10,000 ; HO 46 ; MI 1, ; S 1 ; G 1 || 
+[0:11:42] -
+[0:12:26] SOPKO | TOP ROW: 7d ?? ?? ?? / BOTTOM ROW: Qs 2s ?? | BRINGS IN 10,000 || POT: 50,000
+[0:12:28] SOPKO | 7d ?? ?? ?? / Qs 2s ?? ?? | BRINGS IN 10,000 || POT: 50,000
+[0:12:30] TABLE: HEADER: LIMITS 40,000 / 80,000 | ANTE 10,000 ; HOURANI 170,000 ; MIZRACHI 1,355,000 ; SOPKO 1,100,000 ; GRAY 1,980,000 ||  $1,500 STUD 8 OR BETTER
+[0:12:30] SOPKO | 7d ?? ?? ?? / Qs 2s ?? || POT: 90,000
+[0:12:32] MIZRACHI | Jh ?? ?? ?? / Jd 3h ?? | COMPLETES 40,000 ; SOPKO | 7d ?? ?? ?? / Qs 2s ?? | 30,000 TO CALL || POT: 90,000
+[0:12:34] MIZRACHI | Jh Jd 3h ?? ?? ?? | COMPLETES 40,000 ; SOPKO | 7d ?? ?? ?? ?? | 30,000 TO CALL ; SOPKO | TOP ROW: 7d ?? ?? ?? / BOTTOM ROW: Qs 2s ?? | 30,000 TO CALL || POT: 90,000
+[0:12:36] MIZRACHI | Jh ?? ?? ?? / Jd 3h ?? ?? | COMPLETES 40,000 ; SOPKO | 7d ?? ?? ?? / Qs 2s ?? | 30,000 TO CALL || POT: 90,000
+[0:12:38] MIZRACHI | Jd Jh 3h ?? ?? | COMPLETES 40,000 ; SOPKO | 7d ?? ?? ?? ?? | 30,000 TO CALL || POT: 90,000
+[0:12:40] MIZRACHI | Jh ?? ?? ?? / Jd 3h ?? | COMPLETES 40,000 ; SOPKO | 7d ?? ?? ?? / Qs 2s ?? | 30,000 TO CALL || POT: 90,000
+[0:12:42] MIZRACHI | Jd 3h ?? ?? | COMPLETES 40,000 ; SOPKO | Qs 2s ?? | 30,000 TO CALL || POT: 90,000
+[0:12:44] MIZRACHI | Jd 3h ?? ?? | COMPLETES 40,000 ; SOPKO | 7d Qs 2s ?? | 30,000 TO CALL || POT: 90,000
+[0:12:46] MIZRACHI | Jh ?? ?? ?? / Jd 3h ?? | COMPLETES 40,000 ; SOPKO | 7d ?? ?? ?? / Qs 2s ?? | 30,000 TO CALL || POT: 90,000
+[0:12:48] MIZRACHI | Jh Jd 3h ?? | COMPLETES 40,000 ; SOPKO | 7d ?? ?? ?? / Qs 2s ?? | | 3 || POT: 120,000
+[0:12:50] -
+[0:12:54] MIZRACHI | Jh 2d ?? ?? / Jd 3h ?? ?? || 1.3M ; SOPKO | 7d 3s ?? ?? / Qs 2s ?? ?? || 1.1M || POT: 120,000
+[0:13:00] MIZRACHI | TOP ROW: Jh 2d ?? ?? / BOTTOM ROW: Jd 3h ?? ?? || 1.3M ; SOPKO | TOP ROW: 7d 3s ?? ?? / BOTTOM ROW: Qs 2s ?? ?? || 1.1M || POT: 120,000
+[0:13:02] MIZRACHI | Jh 2d ?? ?? / Jd 3h ?? ?? | CHECK | 1.3M ; SOPKO | 7d 3s ?? ?? / Qs 2s ?? ?? | | 1.1M || POT: 120,000
+[0:13:04] MIZRACHI | Jh 2d / Jd 3h | CHECK | 1.3M ; SOPKO | 7d 3s / Qs 2s | | 1.1M || POT: 120,000
+[0:13:06] MIZRACHI | Jh 2h / Jd 3h ?? ?? | CHECK | 1.3M ; SOPKO | 7d 3s / Qs 2s ?? ?? | | 1.1M || POT: 120,000
+[0:13:08] -
+[0:13:14] MIZRACHI | Jd 3h / Jh 2d Td | | 1.3M ; SOPKO | Qs 2s / 7d 3s Qh | | 1.1M || POT: 120,000
+[0:13:16] MIZRACHI | TOP ROW: Jh 2d Td ?? ?? / BOTTOM ROW: Jd 3h ?? | | 1.3M ; SOPKO | TOP ROW: 7d 3s Qh ?? / BOTTOM ROW: Qs 2s ?? | | 1.1M || POT: 120,000
+[0:13:18] MIZRACHI | Jh 2d Td ?? / Jd 3h ?? | | 1.3M ; SOPKO | 7d 3s Qh ?? / Qs 2s ?? | | 1.1M || POT: 120,000
+[0:13:20] MIZRACHI | Jh 2d Td / Jd 3h ?? | | 1.3M ; SOPKO | 7d 3s Qh / Qs 2s ?? | | 1.1M || POT: 120,000
+[0:13:22] MIZRACHI | Jh 2d Td / Jd 3h ?? | | 1.3M ; SOPKO | 7d 3s Qh ?? / Qs 2s ?? | | 1.1M || POT: 120,000
+[0:13:24] MIZRACHI | TOP ROW: Jh 2d Td ?? ?? / BOTTOM ROW: Jd 3h ?? | | 1.3M ; SOPKO | TOP ROW: 7d 3s Qh ?? / BOTTOM ROW: Qs 2s ?? | | 1.1M || POT: 120,000
+[0:13:26] MIZRACHI | Jd 3h ?? ?? | | 1.3M ; SOPKO | 7d 3s Qh ?? | | 1.1M ; MIZRACHI | TOP ROW: Jh 2d Td ?? / BOTTOM ROW: Jd 3h ?? | | 1.3M ; SOPKO | TOP ROW: 7d 3s Qh ?? / BOTTOM ROW: Qs 2s ?? | | 1.1M || POT: 120,000
+[0:13:28] MIZRACHI | Jh 2d Td / Jd 3h | | 1.3M ; SOPKO | 7d 3s Qh / Qs 2s | | 970K || 
+[0:13:30] Mizrachi | Jh 3h | 80,000 TO CALL | 1.3M ; Sopko | Qs 2s | BET 80,000 | 970K || POT: 200,000
+[0:13:32] MIZRACHI | Jh 2d Td ?? / Jd 3h ?? | RAISE TO 160K | 1.1M ; SOPKO | 7d 3s Qh ?? / Qs 2s ?? | 80,000 TO CALL | 970K || POT: 360,000
+[0:13:34] MIZRACHI | Jh 2d Th / Jd 3h ?? | RAISE TO 160K | 1.1M ; SOPKO | 7d 3s Qh ?? / Qs 2s ?? | 80,000 TO CALL | 970K || POT: 360,000
+[0:13:36] MIZRACHI | Jd 3h / ?? ?? | RAISE TO 160K | 1.1M ; SOPKO | 7d 3s Qh / Qs 2s ?? ?? | 80,000 TO CALL | 970K || POT: 360,000
+[0:13:38] -
+[0:13:44] MIZRACHI | Jd 3h ?? ?? | 29 | 1.1M ; SOPKO | Qs 2s ?? ?? | 71 | 890K || POT: 440,000
+[0:13:46] MIZRACHI | Jh 2d Td Ks / Jd 3h ?? || 1.1M ; SOPKO | 7d 3s Qh 4d / Qs 2s ?? || 890K || POT: 440,000
+[0:13:48] Mizrachi | Jh 2d Td Kс... ; Mizrachi | Jh 3h / Jd 3h ... ; Mizrachi | Jh Jd 2d 3h Td Kс... ; Mizrachi | Jh 3h || 1.1M ; SQPKO | Qs 2s || 890K || POT: $1,500
+[0:13:50] MIZRACHI | Jh Jd | BET 80,000 | 1.1M ; SOPKO | Qs Qh | 80,000 TO CALL | 890K ; MIZRACHI | Jh 3h | BET 80,000 | 1.1M ; SOPKO | Qd As | 80,000 TO CALL | 890K || POT: 520,000
+[0:13:52] MIZRACHI | Jh 2d Td Kс / Jd 3h ?? ?? | BET 80,000 | 1.1M ; SOPKO | 7d 3s Qh 4d / Qs 2s ?? ?? | 80,000 TO CALL | 890K || POT: 520,000
+[0:13:54] MIZRACHI | Jd 3h ?? ?? | BET 80,000 | 1.1M ; SOPKO | Qs 2s ?? ?? | CALL 80,000 | 810K || POT: 600,000
+[0:13:56] MIZRACHI | Jh 2d Td Ks / Jd 3h ?? ?? | ... | 1.1M ; SOPKO | 7d 3s Qh 4d / Qs 2s ?? ?? | ... | 810K || POT: 600,000
+[0:13:58] MIZRACHI | Jh 2d Td Ks / Jd 3h 9d | | 1.1M ; SOPKO | 7d 3s Qh 4d / Qs 2s ?? ?? | | 810K || POT: 600,000
+[0:14:00] MIZRACHI | Jh 2d Td Ks / Jd 3h 9d ?? || 1.1M ; SOPKO | 7d 3s Qh 4d / Qs 2s Kh ?? || 810K || POT: 600,000
+[0:14:06] MIZRACHI | Jh 2d Td Ks / Jd 3h 9d || 1.1M ; SOPKO | 7d 3s Qh 4d / Qs 2s Kh || 810K || POT: 600,000
+[0:14:08] MIZRACHI | Jh 2d Tc Ks / Jd 3h 9d 0% | CHECK | 1.1M ; SOPKO | 7d 3s Qh 4d / Qs 2s Kh 100% | | 810K || POT: 600,000
+[0:14:10] MIZRACHI | 1d ... wait, let me transcribe carefully from the boxes. ; MIZRACHI | Jh 2d Td Ks / Ad 3h 9d ?? | CHECK | 1.1M ; SOPKO | 7d 3s Qh 4d / Qs 2s Kh ✓ | CHECK | 1.4M || POT: 600,000
+[0:14:12] MIZRACHI | Jh 2d Tc Ks / 4h 3h 9d ?? | | 1.1M ; SOPKO | 7d 3s Qh 4d / Qs 7s Kh ✓ | +310K | 1.4M || POT: 600,000
+[0:14:14] MIZRACHI | Ih 2d Th Ks / Id 3h 9d ?? | | 1.1M ; SOPKO | 7d 3s Qh 4d / Qs 7s Kh ✓ | +310K | 1.4M || POT: 600,000
+[0:14:16] MIZRACHI | 1h 2d Td Ks / 1d 3h 9d ?? | | 1.1M ; SOPKO | 7d 3s Qh 4d / Qs 7s Kh ✓ | +310K | 1.4M || POT: 600,000
+[0:14:18] MIZRACHI | Board-like row shown above: not a player box, but the box for MIZRACHI has two rows: TOP ROW: Jh 2d Th Kc? | BOTTOM ROW: ... ; MIZRACHI | TOP ROW: Jh 2d Td Ks / BOTTOM ROW: Ad 3h 9d | | 1.1M ; SOPKO | TOP ROW: 7d 3s Qh 4d / BOTTOM ROW: Qs 7s Kh | | 1.4M || POT: 600,000
+[0:14:20] -
+[0:14:24] TABLE: HEADER: LIMITS 40,000 / 80,000 | ANTE 10,000 ; HOURANI 160,000 ; MIZRACHI 1,065,000 ; SOPKO 1,410,000 ; GRAY 1,970,000 ||  888poker
+[0:15:40] HOURANI | 6s ?? ?? ?? / 5c 3h ?? ?? | CALL 50,000 ; GRAY | 5d ?? ?? ?? / As 4c ?? | COMPLETES 50,000 ; SOPKO | 2d ?? ?? ?? / Ks 4d ?? | BRINGS IN 20,000 || POT: 160,000
+[0:15:42] TABLE: HEADER: LIMITS 50K / 100K | ANTE 10K ; HOURANI 325,000 ; MIZRACHI 955,000 ; SOPKO 1,380,000 ; GRAY 1,945,000 ||  $1,500 STUD 8 OR BETTER
+[0:15:42] HOURANI | 6s ?? ?? / 5c 3h ?? ?? | CALL 50,000 ; GRAY | 5d ?? ?? / As 4c ?? | COMPLETES 50,000 ; SOPKO | 2d ?? ?? / Ks 4d ?? | 30,000 TO CALL || POT: 160,000
+[0:15:44] HOURANI | 6s ?? ?? ?? / 5c 3h ?? ?? | CALL 50,000 ; GRAY | 5d ?? ?? ?? / As 4c ?? ?? | COMPLETES 50,000 ; SOPKO | 2d ?? ?? ?? / Ks 4d ?? | 30,000 TO CALL || POT: 160,000
+[0:15:46] HOURANI | 6s ?? ?? ?? / 5c 3h ?? ?? | D | 265K ; GRAY | 5d ?? ?? ?? / As 4c ?? ?? | | 1.9M || POT: 160,000
+[0:15:48] -
+[0:15:52] HOURANI | 6s 4h / 5c 3h | D | 265K ; GRAY | 5d ?? ?? ?? / As 4c ?? | | 1.9M || POT: 160,000
+[0:15:54] HOURANI | 6s 4h / 5c 3h | D | 265K ; GRAY | 5d ?? ?? / As 4c ?? | | 1.9M || POT: 160,000
+[0:15:56] HOURANI | 6s 4h ?? ?? / 5c 3h ?? | D | 265K ; GRAY | 5d ?? ?? ?? / As 4c ?? | | 1.9M || POT: 160,000
+[0:15:58] HOURANI | 6s 4h / 5c 3h | D | 265K ; GRAY | 5d ?? ?? ?? / As 4c ?? ?? | | 1.9M || POT: 160,000
+[0:16:00] -
+[0:16:04] HOURANI | 5c 3h ?? ?? | BET 50,000 | 215K ; GRAY | 5d 7c ?? ?? | 50,000 TO CALL | 1.8M || POT: 260,000
+[0:16:06] HOURANI | 6s 4h Qd / 5c 3h ?? | D | 215K ; GRAY | 5d 7c ?? ?? / As 4c ?? | | 1.8M || POT: 260,000
+[0:16:08] HOURANI | 6s 4h Qd ?? / 5c 3h ?? ?? | D | 215K ; GRAY | 5d 7c Kc ?? / As 4c ?? ?? | | 1.8M || POT: 260,000
+[0:16:10] HOURANI | 5c 3h ?? ?? | D | 215K ; GRAY | As 4c ?? ?? | | 1.8M || POT: 260,000
+[0:16:12] HOURANI | 6s 4h Qd / 5c 3h ?? | 100K TO CALL | 215K ; GRAY | 5d 7c Kc / Ac 4c ?? | BET 100K | 1.7M || POT: 360,000
+[0:16:18] HOURANI | 6s 4h Qd ?? / 5c 3h ?? ?? | RAISE TO 200K | 15K ; GRAY | 5d 7c Kc ?? / Ac 4c ?? ?? | 100K TO CALL | 1.7M || POT: 560,000
+[0:16:20] HOURANI | 6s 4h Qs / 5c 3h ?? ?? | RAISE TO 200K | 15K ; GRAY | 5d 7c Kc ?? / As 4c ?? ?? | 100K TO CALL | 1.7M || POT: 560,000
+[0:16:22] HOURANI | 6s 4h Qd / 5c 3h ?? | RAISE TO 200K | 15K ; HOURANI | 6s 4h Qd ?? / 5c 3h ?? | RAISE TO 200K | 15K ; GRAY | 5d 7c Kc ?? / As 4c ?? | 100K TO CALL | 1.7M || POT: 560,000
+[0:16:24] HOURANI | 5c 3h ?? ?? | RAISE TO 200K | 15K ; GRAY | As 4c ?? ?? | 100K TO CALL | 1.7M || POT: 560,000
+[0:16:26] HOURANI | TOP ROW: 5c 3h ?? ?? / BOTTOM ROW: 6s 4h Qd ?? | RAISE TO 200K | 15K ; GRAY | TOP ROW: 5d 7c Kc ?? / BOTTOM ROW: As 4c ?? ?? | 100K TO CALL | 1.7M || POT: 560,000
+[0:16:28] HOURANI | 5c 3h / ?? ?? | RAISE TO 200K | 15K ; GRAY | Ad 4c / ?? ?? | 100K TO CALL | 1.7M ; HOURANI | 5c 3h / ?? ?? | RAISE TO 200K | 15K ; GRAY | Ad 4c / ?? ?? | 100K TO CALL | 1.7M || POT: 560,000
+[0:16:30] HOURANI | TOP ROW: 6s 4h Qd ?? / BOTTOM ROW: 5c 3h ?? ?? | RAISE TO 200K | 15K ; GRAY | TOP ROW: 5d 7c Kc ?? / BOTTOM ROW: As 4c ?? ?? | 100K TO CALL | 1.7M || POT: 560,000
+[0:16:32] HOURANI | 6s 4h Qd ?? / 5c 3h ?? | RAISE TO 200K | 15K ; GRAY | 5d 7c Kc ?? / As 4c ?? | 100K TO CALL | 1.7M || POT: 560,000
+[0:16:34] HOURANI | 6s 4h Qd / 5c 3h | RAISE TO 200K | 15K ; GRAY | 5d 7c Kc / As 4c | 100K TO CALL | 1.7M || POT: 560,000
+[0:16:36] HOURANI | 6s 4h Qd ?? / 5c 3h ?? ?? | RAISE TO 200K | 15K ; GRAY | 5d 7c Kc ?? / As 4c ?? ?? | 100K TO CALL | 1.7M || POT: 560,000
+[0:16:42] HOURANI | 6s 4h Qd ?? / 5c 3h ?? | D | 15K ; GRAY | 5d 7c Kc ?? / As 4c ?? | RE | 1.6M || POT: 675,000
+[0:16:44] HOURANI | 6s 4h Qd / 5c 3h ?? | 15,000 TO CALL ; GRAY | 5d 7c Kc / As 4c ?? | RE-RAISE TO 215K | 1.6M || POT: 690,000
+[0:16:46] HOURANI | 6s 4h Qd / 5c 3h ?? | ALL-IN ; GRAY | 5d 7c Kc / As 4s ?? | | 1.6M || POT: 690,000
+[0:16:48] HOURANI | 6s 4h Qd / 5c 3h ?? | ALL-IN ; GRAY | 5d 7c Kc / As 4c ?? | |1.6M || POT: 690,000
+[0:16:50] HOURANI | 6s 4h Qh / 5c 3h ?? | ALL-IN ; GRAY | 5d 7c Kc / As 4c ?? | 1.6M || POT: 690,000
+[0:16:52] HOURANI | 5c 3h / ?? ?? | ALL-IN ; GRAY | As 4c / 5d 7c Kc / ?? ?? | | 1.6M || POT: 690,000
+[0:16:54] HOURANI | 6s 4h Qd / 5c 3h | ALL-IN ; GRAY | 5d 7c Kc / As 4c | ALL-IN | 1.6M || POT: 690,000
+[0:16:56] HOURANI | 6s 4h Qd / 5c 3h ?? ?? | ALL-IN ; GRAY | 5d 7c Kc / As 4c ?? ?? | | 1.6M || POT: 690,000
+[0:16:58] HOURANI | 6s 4h Qd / 5c 3h ?? ?? | ALL-IN ; GRAY | 5d 7c Kc / Ah 4c ?? ?? | | 1.6M || POT: 690,000
+[0:17:00] HOURANI | 6s 4h Qd / 5c 3h | ALL-IN ; GRAY | 5d 7c Kc / As 4c | | 1.6M || POT: 690,000
+[0:17:02] HOURANI | 6s 4h Qd / 5c 3h ?? | ALL-IN ; GRAY | 5d 7c Kc / As 4c ?? | | 1.6M || POT: 690,000
+[0:17:06] HOURANI | 6s 4h Qd / 5c 3h | ALL-IN ; GRAY | 5d 7c Kc / As 4c | | 1.6M || POT: 690,000
+[0:17:08] -
+[0:17:14] HOURANI | 5c 3h ?? ?? | ALL-IN ; GRAY | 5d 7c Kc ?? ?? | ALL-IN | 1.6M || POT: 690,000
+[0:17:16] HOURANI | 6s 4h Qd 4s / 5c 3h ?? | ALL-IN ; GRAY | 5d 7c Kc ?? / As 4s ?? | | 1.6M || POT: 690,000
+[0:17:18] HOURANI | 6s 4h Qd 4s / 5c 3h ?? ?? | ALL-IN ; GRAY | 5d 7c Kc 8d / Ah 4c ?? ?? | | 1.6M || POT: 690,000
+[0:17:20] HOURANI | 6s 4h Qd 4s / 5c 3h ?? ?? | ALL-IN ; GRAY | 5d 7c Kc 8d / As 4c ?? ?? | | 1.6M || POT: 690,000
+[0:17:26] HOURANI | 6s 4h Qd 4s / 5c 3h ?? | ALL-IN ; GRAY | 5d 7c Kc 8d / As 4c ?? | | 1.6M || POT: 690,000
+[0:17:28] HOURANI | TOP ROW: 6s 4h Qd 4s / BOTTOM ROW: 5c 3h Ts | ALL-IN ; GRAY | TOP ROW: 5d 7c Kc 8d / BOTTOM ROW: As 4c 8h | | 1.6M || POT: 690,000
+[0:17:30] HOURANI | 6s 4h Qd 4s / 5s 3h Ts | ALL-IN ; GRAY | 5d 7c Kc 8d / As 4c 8h | ✓ | 2.3M || POT: 690,000
+[0:17:32] HOURANI | 6s 4h Qd 4s / 5c 3h Tс | ALL-IN ; GRAY | 5d 7c Kc 8d / Ad 4c 8h | ✓ | 2.3M || POT: 690,000
+[0:17:34] HOURANI | 6s 4h Qd 4s / 5d 3h Tc | ALL-IN ; GRAY | 5d 7c Kc 8d / As 4c 8h | SCOOPS +365K | 2.3M || POT: 690,000
+[0:17:36] HOURANI | 6s 4h Od 4s / 5c 3h Ts | D ; GRAY | 5d 7c Kc 8d / As 4c 8h | | 2.3M || POT: 690,000
+[0:17:38] -
+[0:17:42] TABLE: HEADER: LIMITS 50K / 100K | ANTE 10K ; MIZRACHI 945,000 ; SOPKO 1,350,000 ; GRAY 2,310,000 ||  888poker
+[0:18:12] TABLE: HEADER: LIMITS 50K / 100K | ANTE 10K ; MIZRACHI 1,025,000 ; SOPKO 1,600,000 ; GRAY 1,980,000 ||  $1,500 STUD 8 OR BETTER
+[0:18:18] TABLE: HEADER: LIMITS 50K / 100K | ANTE 10K ; MIZRACHI 1,095,000 ; SOPKO 1,540,000 ; GRAY 1,970,000 ||  888poker
+[0:18:46] SOPKO | 3d ?? ?? ?? / 6s 2h ?? | BRINGS IN 20,000 || POT: 50,000
+[0:18:50] SOPKO | 3d ?? ?? ?? / 6s 2h ?? ?? | BRINGS IN 20,000 || POT: 50,000
+[0:18:52] GRAY | 4d 3c ?? ?? | COMPLETES 50,000 ; SOPKO | 3d ?? ?? ?? | BRINGS IN 20,000 ; GRAY | 4d 3c ?? | COMPLETES 50,000 ; SOPKO | 3d ?? ?? ?? / 6s 2h ?? | BRINGS IN 20,000 || POT: 100,000
+[0:18:54] GRAY | 8s ?? ?? ?? / 4d 3c ?? ?? | COMPLETES 50,000 ; SOPKO | 3d ?? ?? ?? / 6s 2h ?? ?? | BRINGS IN 20,000 || POT: 100,000
+[0:19:00] GRAY | 4d 3c | COMPLETES 50,000 ; SOPKO | 6s 2h | BRINGS IN 20,000 || POT: 100,000
+[0:19:02] GRAY | 4d 3c ?? ?? ?? | COMPLETES 50,000 ; SOPKO | 6s 2h ?? ?? ?? | BRINGS IN 20,000 || POT: 100,000
+[0:19:04] GRAY | 8s ?? ?? ?? / 4d 3c ?? ?? | COMPLETES 50,000 ; SOPKO | 3d ?? ?? ?? / 6s 2h ?? ?? | B || POT: 130,000
+[0:19:06] MIZRACHI | 5h ?? ?? ?? / 9s 5d ?? ?? | CALL 50,000 ; GRAY | 8s ?? ?? ?? / 4d 3c ?? ?? | COMPLETES 50,000 ; SOPKO | 3d ?? ?? ?? / 6s 2h ?? ?? | 30,000 TO CALL || POT: 150,000
+[0:19:08] MIZRACHI | 5h ??  9s 5d ?? ?? ?? | CALL 50,000 ; GRAY | 8s ?? ?? ?? 4d 3c ?? | COMPLETES 50,000 ; SOPKO | 3d ?? ?? ?? 6s 2h ?? | 30,000 TO CALL || POT: 150,000
+[0:19:10] MIZRACHI | 5h ??, 9s 5d ?? ?? | CALL 50,000 ; GRAY | ?? ?? ?? , 8s ?? ?? , 4d 3c ?? | COMPLETES 50,000 ; SOPKO | 3d ?? ?? ??, 6s 2h ?? ?? | CALL 30,000 || POT: 180,000
+[0:19:12] MIZRACHI | 5h ??  9s 5d ?? | D | 1M ; GRAY | ?? ?? ?? ?? | | 1.9M ; SOPKO | 3d ?? ?? ?? | | 1.5M || POT: 180,000
+[0:19:14] -
+[0:19:22] MIZRACHI | 5h 4c ?? ?? / 9s 5d ?? ?? | D | 1M ; GRAY | 8s Tc ?? ?? / 4d 3c ?? ?? | | 1.9M ; SOPKO | 3d 9c ?? ?? / 6s 2h ?? ?? | | 1.5M || POT: 180,000
+[0:19:24] Mizrachi | 5h 4c / 9s 5d | D | 1M ; Gray | 8s Tc / 4d 3c | | 1.9M ; Sopko | 3d 9c / 6s 2h | | 1.5M || POT: 180,000
+[0:19:28] MIZRACHI | 5h 4c / 9s 5d | D | 1M ; GRAY | 8s Tc / 4d 3c | | 1.9M ; SOPKO | 3d 9c / 6s 2h | | 1.5M || POT: 180,000
+[0:19:30] MIZRACHI | 5h 4c / 9s 5d | D | 1M ; GRAY | 8s Tc / 4d 3c | CHECK | 1.9M ; SOPKO | 3d 9c / 6s 2h | | 1.5M || POT: 180,000
+[0:19:32] MIZRACHI | 5h 4c ?? ?? / 9s 5d ?? ?? | BET 50,000 | 985K ; GRAY | 8s Tc ?? ?? / 4d 3c ?? ?? | CHECK | 1.9M ; SOPKO | 3d 9c ?? ?? / 6s 2h ?? ?? | 50,000 TO CALL | 1.5M || POT: 230,000
+[0:19:34] MIZRACHI | 5h 4c / 9s 5d | BET 50,000 | 985K ; GRAY | 8s Tc / 4d 3c | 50,000 TO CALL | 1.9M ; SOPKO | 3d 9c / 6s 2h | CALL 50,000 | 1.4M || POT: 280,000
+[0:19:36] -
+[0:19:48] MIZRACHI | 5h 4c Th / 9s 5d ?? ?? | D | 985K ; SOPKO | 3d 9c 5c ?? / 6s 2h ?? ?? | | 1.4M || POT: 280,000
+[0:19:50] MIZRACHI | 5h 4c Th / 9s 5d ?? ?? | D | 985K ; SOPKO | 3d 9c 5c / 6s 2h ?? ?? | | 1.4M || POT: 280,000
+[0:19:52] MIZRACHI | 5h 4c Th / 9s 5d ?? ?? | BET 100K | 885K ; SOPKO | 3d 9c 5c ?? / 6s 2h ?? ?? | 100K TO CALL | 1.4M || POT: 380,000
+[0:19:56] MIZRACHI | 5h 4c Th ?? / 9s 5d ?? | BET 100K | 885K ; SOPKO | 3d 9c 5c ?? / 6s 2h ?? | 100K TO CALL | 1.4M || POT: 380,000
+[0:20:06] MIZRACHI | 9s 5d ?? | BET 100K | 885K ; SOPKO | 6s 2h ?? | 100K TO CALL | 1.4M || POT: 380,000
+[0:20:08] MIZRACHI | 5h 4c Th / 9s 5d ?? ?? | BET 100K | 885K ; SOPKO | 3d 9c 5c ?? / 6s 2h ?? ?? | 100K TO CA | 1.3M || 
+[0:20:10] -
+[0:20:14] MIZRACHI | 5h 4c Th 5s / 9s 5d ?? ?? | D | 885K ; SOPKO | 3d 9c 5c Qd / 6s 2h ?? ?? | | 1.3M || POT: 480,000
+[0:20:16] MIZRACHI | 5h 4c Th 5s / 9s 5d ?? | D | 885K ; SOPKO | 3d 9c 5c Qd / 6s 2h ?? | | 1.3M || POT: 480,000
+[0:20:18] MIZRACHI | 5h 4c Th 5s / 9s 5d ?? ?? | BET 100K | 785K ; SOPKO | 3d 9c 5c Qd / 6s 2h ?? ?? | 100K TO CALL | 1.3M || POT: 580,000
+[0:20:20] MIZRACHI | 5h 4c Th 5s / 9s 5d ?? | BET 100K | 785K ; SOPKO | 3d 9c 5c Qd / 6s 2h ?? | CALL 100K | 1.2M || POT: 680,000
+[0:20:22] MIZRACHI | 5h 4c Th 5s / 9s 5d ?? ?? | D | 785K ; SOPKO | 3d 9c 5c Qd / 6s 2h ?? ?? | | 1.2M || POT: 680,000
+[0:20:24] MIZRACHI | 5h 4c Th 5s / 9s 5d Js | D | 785K ; SOPKO | 3d 9c 5c Qd / 6s 2h ?? | | 1.2M || POT: 680,000
+[0:20:26] MIZRACHI | 5h 4c Th 5s / 9s 5d Js | D | 685K ; SOPKO | 3d 9c 5c Qd / 6s 2h ?? | | 1.2M || POT: 680,000
+[0:20:28] MIZRACHI | 5h 4c Ts 5s / 9s 5d Js | BET 100K | 685K ; SOPKO | 3d 9c 5c Qd / 6s 2h ?? ?? | 100K TO CALL | 1.2M || POT: 780,000
+[0:20:30] MIZRACHI | 5h 4c Th 5s / 9s 5d Js ?? | BET 100K | 685K ; SOPKO | 3d 9c 5c Qd / 6s 2h ?? ?? | 100K TO CALL | 1.2M || POT: 780,000
+[0:20:32] MIZRACHI | 5h 4c Th 5s / 9s 5d Js | BET 100K | 685K ; SOPKO | 3d 9c 5c Qd / 6s 2h Kd | 100K TO CALL | 1.2M || POT: 780,000
+[0:20:34] MIZRACHI | 5h 4c Th 5s / 9s 5d Js ?? | BET 100K | 685K ; SOPKO | 3d 9c 5c Qd / 6s 2h Kd ?? | 100K TO CALL | 1.2M || POT: 780,000
+[0:20:42] MIZRACHI | 5h 4c Th 5s / 9s 5d Js ?? | BET 100K | 685K ; SOPKO | 3d 9c 5c Qd / 6s 2h Kd | 100K TO CALL | 1.2M || POT: 780,000
+[0:20:44] MIZRACHI | 5h 4c Th 5s / 9s 5d Js ✓ | D | 1.5M ; SOPKO | 3d 9c 5c Qd / 6s 2h Kd | FOLD | 1.2M || POT: 780,000
+[0:20:46] MIZRACHI | 5h 4c Th 5s / 9s 5d Js | D | 1.5M ; SOPKO | 3d 9c 5c Qd / 6s 2h Kd | | 1.2M || POT: 780,000
+[0:20:48] MIZRACHI | 9s 5d Js ; SOPKO | 6s 2h Kd || POT: 780,000
+[0:20:50] -
+[0:20:54] TABLE: HEADER: LIMITS 50K / 100K | ANTE 10K ; MIZRACHI 1,465,000 ; SOPKO 1,230,000 ; GRAY 1,910,000 ||  888poker
+[0:21:00] TABLE: HEADER: ANTE 10K ; GRAY ...000 ||  888poker
+[0:21:24] TABLE: HEADER: LIMITS 50K / 100K | ANTE 10K ; MIZRACHI 1,525,000 ; SOPKO 1,190,000 ; GRAY 1,890,000 ||  888poker
+[0:21:46] MIZRACHI | 2h 2c / ?? ?? / ?? ?? | BRINGS IN 20,000 || POT: 50,000
+[0:21:48] MIZRACHI | 2h ??, ??, ?? / Qc 2c ?? | BRINGS IN 20,000 || POT: 50,000
+[0:21:50] SOPKO | Ac 4d 3c ?? ?? ?? ?? ?? | COMPLETES 50,000 ; MIZRACHI | 2h Qc 2c ?? ?? ?? ?? ?? | BRINGS IN 20,000 || POT: 100,000
+[0:21:52] SOPKO | Ac ?? ?? ?? / 4d 3c ?? ?? | COMPLETES 50,000 ; MIZRACHI | 2h ?? ?? ?? / Qc 2c ?? ?? | BRINGS IN 20,000 || POT: 100,000
+[0:21:58] SOPKO | 4d 3c | COMPLETES 50,000 ; MIZRACHI | Qc 2c | BRINGS IN 20,000 || POT: 100,000
+[0:22:00] Sopko | 4d 3c ?? ?? ?? | COMPLETES 50,000 ; Mizrachi | 2h ?? ?? ?? / Qc 2c ?? | 30,000 TO CALL ; Sopko | Ac ?? ?? ?? / 4d 3c ?? | COMPLETES 50,000 ; Mizrachi | 2h ?? ?? ?? / Qc 2c ?? | 30,000 TO CALL || POT: 100,000
+[0:22:02] -
+[0:22:06] SOPKO | TOP ROW: Ac 9s ?? ?? / BOTTOM ROW: 4d 3c ?? ?? | | 1.1M ; MIZRACHI | TOP ROW: 2h ?? ?? ?? / BOTTOM ROW: Qc 2c ?? ?? | D | 1.5M || POT: 130,000
+[0:22:08] SOPKO | Ac 9s ?? ?? / 4d 3c ?? ?? || 1.1M ; MIZRACHI | 2h ?? ?? ?? / Qc 2c ?? ?? || 1.5M || POT: 130,000
+[0:22:10] -
+[0:22:18] SOPKO | Ac 9s 3s / 4d 3c || 1.1M ; MIZRACHI | 2h 4c 6d / Qc 2c || 1.4M || POT: 230,000
+[0:22:20] SOPKO | 4d 3c || 1.1M ; MIZRACHI | 2h 4c 6d ?? / Qc 2c || 1.4M ; SOPKO | 4d 3c | | 1.1M ; MIZRACHI | Qc 2c | | 1.4M || POT: 230,000
+[0:22:22] SOPKO | 4d 3c | CHECK | 1.1M ; MIZRACHI | Qc 2c | D | 1.4M || POT: 230,000
+[0:22:24] SOPKO | Ac 9s 3s ?? ?? ?? / 4d 3c ?? ?? ?? | 100K TO CALL | 1.1M ; MIZRACHI | 2h 4c 6d ?? ?? ?? / Qc 2c ?? ?? ?? | BET 100K | 1.3M || POT: 330,000
+[0:22:26] -
+[0:22:34] SOPKO | 4d 3c | | 980K ; MIZRACHI | Qc 2c | D | 1.3M || POT: 430,000
+[0:22:36] SOPKO | Ac 9s 3s ?? / 4d 3c ?? | | 980K ; MIZRACHI | 2h 4c 6d Ah / Qs 2c ?? | D | 1.3M || POT: 430,000
+[0:22:38] SOPKO | Ac 9s 3s Kh / 4d 3c ?? | CHECK | 980K ; MIZRACHI | 2h 4c 6d Ah / Qc 2c ?? | | 1.3M || POT: 430,000
+[0:22:40] SOPKO | TOP ROW: Ac 9s 3s Kh / BOTTOM ROW: 4d 3c ?? | 100K TO CALL | 980K ; MIZRACHI | TOP ROW: 2h 4c 6d Ah / BOTTOM ROW: Qc 2c ?? | BET 100K | 1.2M || POT: 530,000
+[0:22:42] SOPKO | 4d 3c ?? ?? | FOLD | 980K ; MIZRACHI | Qs 2c ?? ?? | D | 1.7M || POT: 530,000
+[0:22:44] SOPKO | TOP ROW: Ac 9s 3s Kh / BOTTOM ROW: 4d 3c ?? ?? | | 980K ; MIZRACHI | TOP ROW: 2h 4c 6d Ah / BOTTOM ROW: Qc 2c ?? ?? | D | 1.7M +220K || POT: 530,000
+[0:22:46] SOPKO | 4d 3c ?? | | 980K ; MIZRACHI | Qs 2c ?? | D | 1.7M || POT: 530,000
+[0:22:48] TABLE: HEADER: LIMITS 50K / 100K | ANTE 10K ; MIZRACHI 1,745,0 ; SOPKO 980,0 ; GRAY 1,880, ||  888poker
+[0:22:48] -
+[0:22:54] TABLE: HEADER: LIMITS 50K / 100K | ANTE 10K ; MIZRACHI 1,745,000 ; SOPKO 980,000 ; GRAY 1,880,000 ||  888poker
+[0:23:12] TABLE: HEADER: LIMITS 50K / 100K | ANTE 10K ; MIZRACHI 1,725,000 ; SOPKO 940,000 ; GRAY 1,940,000 || 
+[0:23:26] SOPKO | TOP ROW: 2s ?? ?? ?? / BOTTOM ROW: 5s 4h ?? | BRINGS IN 20,000 || POT: 50,000
+[0:23:28] SOPKO | 2s ?? ?? ?? / 5s 4h ?? | | 30,000 TO || POT: 100,000
+[0:23:30] MIZRACHI | As 9d 8c ?? ?? ?? ?? | COMPLETES 50,000 ; SOPKO | 2s 5s 4h ?? ?? ?? ?? | 30,000 TO CALL || POT: 100,000
+[0:23:32] MIZRACHI | As ?? ?? ?? ; 9d 8c ?? | COMPLETES 50,000 ; SOPKO | 2s ?? ?? ?? ; 5s 4h ?? | 30,000 TO CALL || POT: 100,000
+[0:23:34] MIZRACHI | As 9d 8c | COMPLETES 50,000 ; SOPKO | 2s 5s 4h | 30,000 TO CALL || POT: 100,000
+[0:23:36] MIZRACHI | As 9d 8c ?? ?? ?? ?? | COMPLETES 50,000 ; SOPKO | 2s 5s 4h ?? ?? ?? ?? | 30,000 TO CALL || POT: 100,000
+[0:23:38] MIZRACHI | As 9d 8c | COMPLETES 50,000 ; SOPKO | 2s 5s 4h | CALL 30,000 || POT: 130,000
+[0:23:40] MIZRACHI | As 9d 8c | D | 1.7M ; SOPKO | 2s 5s 4h || 880K || POT: 130,000
+[0:23:42] -
+[0:23:46] MIZRACHI | As 9d / Kh 8c | BET | 1.6M ; SOPKO | 2s 5s / Jc 4h | 50,0 | 880K || POT: 180,000
+[0:23:48] MIZRACHI | As ; Kh / 9d 8c | BET 50,000 | 1.6M ; SOPKO | 2s Jc / 5s 4h | 50,000 TO CALL | 880K || POT: 180,000
+[0:23:50] -
+[0:23:54] MIZRACHI | As 9d / Kh 8c / 8h ?? | D | 1.6M ; SOPKO | 2s 5h / Jc 4h / 5s ?? | | 830K || POT: 230,000
+[0:23:56] MIZRACHI | Ah Kh 8h / 9d 8c | D | 1.6M ; SOPKO | 2s Jc 5h / 5s 4h | | 830K || POT: 230,000
+[0:23:58] MIZRACHI | 9d 8c | D | 1.6M ; SOPKO | 5s 4h | | 830K || POT: 230,000
+[0:24:00] MIZRACHI | As Kh 8h / 9d 8c | BET 100K | 1.5M ; SOPKO | 2s Jc 5h / 5s 4h | 100K TO CALL | 830K || POT: 330,000
+[0:24:02] MIZRACHI | TOP ROW: As Kh 8h ?? / BOTTOM ROW: 9d 8c ?? | BET 100K | 1.5M ; SOPKO | 2s Jc 5h ?? / 5s 4h ?? | 100K TO CALL | 830K || POT: 330,000
+[0:24:04] MIZRACHI | 9d 8c | BET 100K | 1.5M ; SOPKO | 5s 4h | 100K TO CALL | 830K || POT: 330,000
+[0:24:06] MIZRACHI | As Kh 8h / 9d 8c ?? ?? | BET 100K | 1.5M ; SOPKO | 2s Jc 5h / 5s 4h ?? ?? | 100K TO CALL | 830K || POT: 330,000
+[0:24:08] MIZRACHI | As Kh 8h / 9d 8c | BET 100K | 1.5M ; SOPKO | 2s Jc 5h / 5s 4h | 100K TO CALL | 830K || POT: 330,000
+[0:24:12] -
+[0:24:16] MIZRACHI | As Kh 8h / 9d 8c | D | 1.5M ; SOPKO | 2s Jc 5h / 5s 4h | | 730K || POT: 430,000
+[0:24:18] MIZRACHI | As 9d / Ks 8c... ; MIZRACHI | As Kh 8h / 9d 8c | D | 1.5M ; SOPKO | 2s Jc 5h / 5s 4h | | 730K || POT: 430,000
+[0:24:20] MIZRACHI | As 9d / Kh 8c / 8h ?? | D | 1.5M ; SOPKO | 2s Jc 5h / 5s 4h ?? | | 730K || POT: 430,000
+[0:24:22] MIZRACHI | TOP ROW: As Kh 8h 6c / BOTTOM ROW: 9d 8c | D | 1.5M ; SOPKO | TOP ROW: 2s Jc 5h / BOTTOM ROW: 5s 4h | | 730K || POT: 430,000
+[0:24:24] MIZRACHI | As Kh 8h 6c / 9d 8c ?? ?? | D | 1.5M ; SOPKO | 2s Jc 5h 4c / 5s 4h ?? ?? | | 730K || POT: 430,000
+[0:24:26] MIZRACHI | Ah Kh 8h 6c / 9d 8c ?? ?? | D | 1.5M ; SOPKO | 2s Jc 5h 4c / 5s 4h ?? ?? | | 730K || POT: 430,000
+[0:24:28] MIZRACHI | 9d 8c ?? ?? / ?? ?? | D | 1.5M ; SOPKO | 2s Jc 5h 4c / 5s 4h ?? ?? | | 730K || POT: 430,000
+[0:24:30] MIZRACHI | 9d 8c ?? ?? | D | 1.5M ; SOPKO | 5s 4h ?? ?? | | 730K || POT: 430,000
+[0:24:32] MIZRACHI | As 9d / Kh 8s ... wait, need to structure per the format. ; MIZRACHI | TOP ROW: Ah Kh 8h 6c / BOTTOM ROW: 9d 8c ?? | BET 100K | 1.4M ; SOPKO | TOP ROW: 2s Jc 5h 4c / BOTTOM ROW: 5s 4h ?? | 100K TO CALL | 730K || POT: 530,000
+[0:24:34] MIZRACHI | 9d 8c ?? ?? / Ah Kh 8h 6c | BET 100K | 1.4M ; SOPKO | 5s 4h ?? ?? / 2s Jc 5h 4c | CALL 100K | 630K || POT: 630,000
+[0:24:36] MIZRACHI | Ac Kh 8h 6c / 9d 8c 9s | D | 1.4M ; SOPKO | 2s Jc 5h 4c / 5s 4h ?? | | 630K || POT: 630,000
+[0:24:38] MIZRACHI | As Kh 8h 6c / 9d 8c 9s | D | 1.4M ; SOPKO | 2s Jc 5h 4c / 5s 4h ?? | | 630K || POT: 630,000
+[0:24:40] MIZRACHI | Ah Kh 8h 6c / 9d 8c 9s | D | 1.4M ; SOPKO | 2s Jc 5h 4c / 5s 4h ?? | | 630K || POT: 630,000
+[0:24:42] MIZRACHI | 9d 8c 9s / Ah Kh 8h 6c | D | 1.4M ; SOPKO | 5s 4h ?? / 2s Jc 5h 4c | | 630K || POT: 630,000
+[0:24:44] MIZRACHI | 9d 8c 9s / As Kh 8h 6c | D | 1.4M ; SOPKO | 5s 4h ?? ?? / 2s Js 5h 4c | | 630K ; MIZRACHI | TOP ROW: As Kh 8h 6c / BOTTOM ROW: 9d 8c 9s | D | 1.4M ; SOPKO | TOP ROW: 2s Js 5h 4c / BOTTOM ROW: 5s 4h ?? ?? | | 630K || POT: 630,000
+[0:24:46] MIZRACHI | As Kh 8h 6c / 9d 8c 9s | D | 1.4M ; SOPKO | 2s Jc 5h 4c / 5s 4h ?? | | 630K || POT: 630,000
+[0:24:50] MIZRACHI | As Kh 8h 6c / 9d 8c 9s | D | 1.4M ; SOPKO | 2s Jc 5h 4c / 5s 4h ?? ?? | | 630K || POT: 630,000
+[0:24:52] MIZRACHI | TOP ROW: As Kh 8h 6c / BOTTOM ROW: 9d 8c 9s | D | 1.4M ; SOPKO | TOP ROW: 2s Jc 5h 4c / BOTTOM ROW: 5s 4h Kd | | 630K || POT: 630,000
+[0:24:54] MIZRACHI | As Kh 8h 6c / 9d 8c 9s 100% | D | 1.4M ; SOPKO | 2s Jc 5h 4c / 5s 4h Kd 0% | | 630K || POT: 630,000
+[0:24:56] MIZRACHI | 9d 8c 9s | BET 100K | 1.3M ; SOPKO | 5s 4h Kd | 100K TO CALL | 630K || POT: 730,000
+[0:24:58] MIZRACHI | TOP ROW: As Kh 8h 6c / BOTTOM ROW: 9d 8c 9s | BET 100K | 1.3M ; SOPKO | TOP ROW: 2s Jc 5h 4c / BOTTOM ROW: 5s 4h Kd | 100K TO CALL | 630K || POT: 730,000
+[0:25:02] Mizrachi | TOP ROW: As Kh 8h 6c / BOTTOM ROW: 9d 8c 9s | BET 100K | 1.3M ; Sopko | TOP ROW: 2s Jc 5h 4c / BOTTOM ROW: 5s 4h Kd || 530K || POT: $1,500 STUD 8 OR BETTER
+[0:25:04] MIZRACHI | Ah Kh 8h 6c / 9d 8c 9s | BET | 1.3M ; SOPKO | 2s Jc 5h 4c / 5s 4h Kd | CAL | 530K || POT: 830,000
+[0:25:06] MIZRACHI | As Kh 8h 6c / 9d 8c 9s | D +420K | 2.1M ; SOPKO | 5s 4h Kd / 2s Jc 5h 4c | | 530K || POT: 830,000
+[0:25:08] MIZRACHI | TOP ROW: As Kh 8h 6c / BOTTOM ROW: 9d 8c 9s | D | 2.1M ; SOPKO | TOP ROW: 2s Jc 5h 4c / BOTTOM ROW: 5s 4h Kh | | 530K || POT: 830,000
+[0:25:10] -
+[0:25:12] TABLE: HEADER: LIMITS 50K / 100K | ANTE 10K ; MIZRACHI 2,145,000 ; SOPKO 530,000 ; GRAY 1,930,000 ||  888poker
+[0:26:00] TABLE: HEADER: LIMITS 80K / 160K | ANTE 20K ; MIZRACHI 2,280,000 ; SOPKO 400,000 ; GRAY 1,925,000 || 
+[0:26:16] Full line: | TOP ROW: 7c ?? ?? ?? / BOTTOM ROW: Tc 5s ?? || POT: 80,000
+[0:26:18] GRAY | TOP ROW: 7c ?? ?? ?? / BOTTOM ROW: Tc 5s ?? | | 20,000 ; GRAY | TOP ROW: 7c ?? ?? ?? / BOTTOM ROW: Tc 5s ?? | BRINGS IN 20,000 | 20,000 || POT: 160,000
+[0:26:20] MIZRACHI | Td 2s 2d ?? ?? ?? ?? ?? ?? | COMPLETES 80,000 ; GRAY | 7c Tc 5s ?? ?? ?? ?? ?? ?? | 60,000 TO CALL || POT: 160,000
+[0:26:22] MIZRACHI | 2s 2d | COMPLETES 80,000 ; GRAY | 7c Tc 5s | 60,000 TO CALL || POT: 160,000
+[0:26:24] MIZRACHI | Td 2s 2d ?? ?? | D | +60,000 ; GRAY | 7c ?? ?? ?? ?? | FOLD || POT: 160,000
+[0:26:26] MIZRACHI | 2s 2d ; GRAY | Ts 5s || POT: 160,000
+[0:26:28] -
+[0:26:30] TABLE: HEADER: LIMITS 80K / 160K | ANTE 20K ; MIZRACHI 2,340,000 ; SOPKO 380,000 ; GRAY 1,885,000 ||  888poker
+[0:26:56] SOPKO | 2h ?? ?? ?? / 8d 5s ?? ?? | BRINGS IN 20,000 || POT: 80,000
+[0:26:58] SOPKO | 2h ?? ?? ?? / 8d 5s ?? | BRINGS IN 20,000 || POT: 80,000
+[0:27:00] SOPKO | 2h ?? ?? ?? / 8d 5s ?? ?? | | 60,0 || POT: 160,000
+[0:27:02] MIZRACHI | Td ?? ?? ?? / Qd Qc ?? ?? | COMPLETES 80,000 ; SOPKO | 2h ?? ?? ?? / 8d 5s ?? ?? | 60,000 TO CALL || POT: 160,000
+[0:27:04] MIZRACHI | Td?? ... ; MIZRACHI | Td ?? ?? ?? / Qd Qc ?? ?? | COMPLETES 80,000 ; SOPKO | 2h ?? ?? ?? / 8d 5s ?? ?? | 60,000 TO CALL || POT: 160,000
+[0:27:06] MIZRACHI | Qd Qc ; MIZRACHI | Td ?? ?? ?? / Qd Qc ?? | COMPLETES 80,000 ; SOPKO | 2h ?? ?? ?? / 8d 5s ?? | 60,000 TO CALL || POT: 160,000
+[0:27:08] MIZRACHI | Td ?? ?? / Qd Qc ?? | COMPLETES 80,000 ; SOPKO | 2h ?? ?? / 8d 5s ?? | 60,000 TO CALL || POT: 160,000
+[0:27:10] MIZRACHI | Td ?? ?? ?? / Qd Qc ?? ?? | COMPLETES 80,000 ; SOPKO | 2h ?? ?? ?? / 8d 5s ?? ?? | CALL 60,000 || POT: 220,000
+[0:27:12] -
+[0:27:16] MIZRACHI | Qd Td / Qc 2d | D | 2.2M ; SOPKO | 2h Ad / 8d 5s | | 280K || POT: 220,000
+[0:27:18] MIZRACHI | TOP ROW: Td 2d ?? ?? / BOTTOM ROW: Qd Qc ?? ?? | D | 2.2M ; SOPKO | TOP ROW: 2h Ad ?? ?? / BOTTOM ROW: 8d 5s ?? ?? | | 280K || POT: 220,000
+[0:27:20] MIZRACHI | Td 2d / Qd Qc | D | 2.2M ; SOPKO | 2h Ad / 8d 5s | | 280K || POT: 220,000
+[0:27:22] MIZRACHI | Td 2d / Qd Qc | 80,000 TO CALL | 2.1M ; SOPKO | 2h Ad / 8d 5s | BET 80,000 | 200K || POT: 460,000
+[0:27:24] MIZRACHI | Td 2d / Qd Qc | 80,000 TO CALL | 2M ; SOPKO | 2h Ad ?? ?? / 8d 5s | RE-RAISE TO 240K | 40K || POT: 740,000
+[0:27:26] MIZRACHI | Qd Qc | 80,000 TO CALL | 2M ; SOPKO | 8d 5s | CALL ALL-IN 40,000 || POT: 780,000
+[0:27:28] MIZRACHI | Td 2d / Qd Qc | D | 2M ; SOPKO | 2h Ad / 8d 5s | ALL-IN || POT: 780,000
+[0:27:36] MIZRACHI | Qd Qc hmm, let me correct: the cards are shown as two rows. ; MIZRACHI | TOP ROW: Td 2d ?? ?? / BOTTOM ROW: Qd Qc ?? ?? | D | 2M ; SOPKO | TOP ROW: 2h Ad ?? ?? / BOTTOM ROW: 8d 5s ?? ?? | ALL-IN || POT: 780,000
+[0:27:38] MIZRACHI | Qd Qc | D | 2M ; SOPKO | 2h Ad 8d 5s | ALL-IN | - ; MIZRACHI | Td 2d / Qd Qc | D | 2M ; SOPKO | 2h Ad / 8d 5s | ALL-IN | - || POT: 780,000
+[0:27:40] MIZRACHI | Td 2d / Qd Qc | D | 2M ; SOPKO | 2h Ad / 8d 5s | ALL-IN | - || POT: 780,000
+[0:27:42] MIZRACHI | Qd Td / Qc 2d | D | 2M ; SOPKO | Ad 2h / 8d 5s | ALL-IN | - || POT: 780,000
+[0:27:44] MIZRACHI | TOP ROW: Td 2d ?? ??, BOTTOM ROW: Qd Qc ?? ?? | D | 2M ; SOPKO | TOP ROW: 2h Ad ?? ??, BOTTOM ROW: 8d 5s ?? ?? | ALL-IN || POT: 780,000
+[0:27:46] MIZRACHI | Td 2d / Qd Qc | D | 2M ; SOPKO | 2h Ad / 8d 5s | ALL-IN | - || POT: 780,000
+[0:27:48] -
+[0:27:56] MIZRACHI | Qd Qc — see note below ; MIZRACHI | Qd Qc | D | 2M ; SOPKO | 8d 5s | ALL-IN | - ; MIZRACHI | Qd Qc | D | 2M ; SOPKO | 2h Ad Jh / 8d 5s | ALL-IN | - || POT: 780,000
+[0:27:58] MIZRACHI | Qd Qc ?? | D | 2M ; MIZRACHI | Td 2d 2s / Qd Qc ?? | D | 2M ; SOPKO | 2h Ad Jh 8d 5s ?? | ALL-IN || POT: 780,000
+[0:28:00] MIZRACHI | Qd Qc | D | 2M ; SOPKO | 2h Ad Jh / 8d 5s | ALL-IN | - || POT: 780,000
+[0:28:02] MIZRACHI | Qd Qc ?? ?? | D | 2M ; SOPKO | 2h Ad Jh ?? / 8d 5s ?? | ALL-IN || POT: 780,000
+[0:28:04] MIZRACHI | Qd Qc | D | 2M ; SOPKO | 8d 5s | ALL-IN || POT: 780,000
+[0:28:06] MIZRACHI | TOP ROW: Td 2d 2s ?? / BOTTOM ROW: Qd Qc ?? | D | 2M ; SOPKO | TOP ROW: 2h Ad Jh ?? / BOTTOM ROW: 8d 5s ?? | ALL-IN || POT: 780,000
+[0:28:08] MIZRACHI | Qd Qc ?? ?? + Td 2d 2s ?? | D | 2M ; SOPKO | 2h Ad Jh ?? ?? + 8d 5s ?? ?? | ALL-IN | - || POT: 780,000
+[0:28:10] MIZRACHI | Qd Qc | D | 2M ; SOPKO | 2h Ad Jh 8d 5s | ALL-IN | - || POT: 780,000
+[0:28:12] -
+[0:28:18] MIZRACHI | TOP ROW: Td 2d 2s Ks / BOTTOM ROW: Qd Qc ?? ?? | D | 2M ; SOPKO | TOP ROW: 2h Ad Jh Js / BOTTOM ROW: 8d 5s ?? ?? | ALL-IN || POT: 780,000
+[0:28:20] MIZRACHI | Qd Qc ?? | D 2M... ; MIZRACHI | Qd Qc ?? | D | 2M ; SOPKO | 8d 5s ?? | ALL-IN || POT: 780,000
+[0:28:22] MIZRACHI | Qd Qc ?? ?? | D | 2M ; SOPKO | 2h Ad Jh Js | ALL-IN || POT: 780,000
+[0:28:24] MIZRACHI | Qd Qc ?? ?? | D | 2M ; SOPKO | 2h Ad Jh Js ?? ?? | ALL-IN || POT: 780,000
+[0:28:26] MIZRACHI | Qd Qc ?? ?? | D | 2M ; SOPKO | 2h Ad Jh Js ?? ?? | ALL-IN ; MIZRACHI | Td 2d 2s Ks / Qd Qc ?? | D | 2M ; SOPKO | 2h Ad Jh Js / 8d 5s ?? | ALL-IN || POT: 780,000
+[0:28:28] MIZRACHI | Qd Qc | D | 2M ; MIZRACHI | Qd Qc | D | 2M ; SOPKO | 8d 5s | ALL-IN || POT: 780,000
+[0:28:30] MIZRACHI | Qd Qc | D | 2M ; SOPKO | 2h Ad Jh Js 8d 5s | ALL-IN | - || POT: 780,000
+[0:28:32] MIZRACHI | Qd Qc 2c / Td 2d 2s Ks | D | 2M ; SOPKO | 2h Ad Jh Js / 8d 5s | ALL-IN | - || POT: 780,000
+[0:28:34] MIZRACHI | Td 2d 2s Kh / Qd Qc 2c | D | 2M ; SOPKO | 2h Ad Jh Js / 8d 5s 9h | ALL-IN | - || POT: 780,000
+[0:28:36] MIZRACHI | Qd Qc 2c / Td 2d 2s Kd ... ; MIZRACHI | TOP ROW: Td 2d 2s Ks / BOTTOM ROW: Qd Qc 2c | D | 2.7M ; SOPKO | TOP ROW: 2h Ad Jh Js / BOTTOM ROW: 8d 5s 9h | ALL-IN | - || POT: 780,000
+[0:28:38] MIZRACHI | Qd Qc 2c | ✓ | 2.7M ; SOPKO | 2h Ad Jh Js / 8d 5s 9h ?? | ALL-IN | - || POT: 780,000
+[0:28:40] MIZRACHI | Qd Qc 2c / Td 2d 2s Ks | ✓ | 2.7M ; SOPKO | 2h Ad Jh Js / 8d 5s 9h ?? | AL || POT: 780,000
+[0:28:42]  || POT: 780,000
+[0:28:44] -
+[0:30:48] TABLE: HEADER: LIMITS 100K / 200K | ANTE 20K ; MIZRACHI 2,770,000 ; GRAY 1,835,000 ||  ...tch
+[0:31:04] Gray | Ah 5s | BRINGS IN 30,000 || POT: 70,000
+[0:31:06] MIZRA | 9h ?? / Kd 9s?? ... ; Box 1: MIZRA | 9h ?? ?? ?? / Ks 9s ?? ?? | COMPLETES 100K ; Box 2: GRAY | Ac 5s ?? | 70,000 TO CALL ; MIZRA | 9h ?? / Ks 9s ?? | COMPLETES 100K ; GRAY | Ah 5s ?? | 70,000 TO CALL || POT: 170,000
+[0:31:08] Mizrachi | Kh 9s | COMPLETES 100K ; Gray | Ad 5s | 70,000 TO CALL || POT: 170,000
+[0:31:10] - MIZRACHI | Ks 9s ?? ?? | COMPLETES 100K ; - GRAY | Ah 5s ?? ?? | 70,000 TO CALL ; ?? | 9h ?? ?? ?? ; MIZRACHI | Ks 9s ?? ?? | COMPLETES 100K ; ?? | 4c ?? ?? ?? ; GRAY | Ah 5s ?? ?? | 70,000 TO CALL || POT: 170,000
+[0:31:12] Unnamed | 9h ?? ?? ?? ; MIZRACHI | Kс 9s ?? ?? | COMPLETES 100K ; GRAY | 4c ?? ?? ?? / Ad 5s ?? ?? | 70,000 TO CALL || POT: 170,000
+[0:31:14] MIZRACHI | Ks 9s | COMPLETES 100K ; GRAY | Ad 5s | 70,000 TO CALL || POT: 170,000
+[0:31:16] ?? | 9h ?? ?? ?? ; MIZRACHI | Kс 9s ?? | COMPLETES 100K ; ?? | 4c ?? ?? ?? ; GRAY | Ad 5s ?? | 70,000 TO CALL ; MIZRACHI | Ks 9s ?? | COMPLETES 100K ; GRAY | Ad 5s ?? | 70,000 TO CALL || POT: 170,000
+[0:31:18] MIZRACHI | Kd 9s / 9h ?? ?? | COMPLETES 100K ; GRAY | 4c ?? ?? / Ad 5s | CALL 70,000 || POT: 240,000
+[0:31:20] -
+[0:31:24] MIZRACHI | Ks 9s / ?? ?? | D | 2.7M ; GRAY | Ad 5s / 4c 8c || 1.7M || POT: 240,000
+[0:31:26] MIZRACHI | 9h 7h / Ks 9s | D | 2.7M ; GRAY | 4c 8c / Ah 5s | | 1.7M || POT: 240,000
+[0:31:28] Mizrachi | Ks 9s ?? ?? | BET 100K | 2.6M ; Gray | Ah 5s ?? ?? | 100K TO CALL | 1.7M || POT: 340,000
+[0:31:30] MIZRACHI | Kс 9s / ?? ?? | BET 100K | 2.6M ; GRAY | 4c 8c / Ad 5s | 100K TO CALL | 1.7M || POT: 340,000
+[0:31:32] Mizrachi | 9h 7h / Kс 9s | 100K TO CALL | 2.6M ; Gray | 4c 8c / Ah 5s | RAISE TO 200K | 1.5M ; Mizrachi | 9h 7h ?? ?? / Ks 9s ?? ?? | 100K TO CALL | 2.6M ; Gray | 4c 8c ?? ?? / Ah 5s ?? ?? | RAISE TO 200K | 1.5M || POT: 540,000
+[0:31:34] MIZRACHI | 9h 7h / Kc 9s | 100K TO CALL | 2.6M ; GRAY | 4c 8c / Ah 5s | RAISE TO 200K | 1.5M || POT: 540,000
+[0:31:36] Mizrachi | 9h 7h / ?? ?? | 100K TO CALL | 2.6M ; Gray | 4c 8c / ?? ??, Ah 5c / ?? ?? | RAISE TO 200K | 1.5M || POT: 540,000
+[0:31:38] MIZRACHI | 9h 7h / ?? ?? | CALL 100K | 2.5M ; GRAY | 4c 8c / ?? ?? | RAISE TO 200K | 1.5M || POT: 640,000
+[0:31:40] -
+[0:31:44] MIZRACHI | Ks 9s | D | 2.5M ; GRAY | Ah 5s | | 1.5M || POT: 640,000
+[0:31:46] MIZRACHI | 9h 7h 2c ?? / Kс 9s ?? ?? | D | 2.5M ; GRAY | 4c 8c Qd ?? / Ad 5s ?? ?? | | 1.5M || POT: 640,000
+[0:31:48] MIZRACHI | 9h 7h 2c ?? / Kc 9s ?? | D | 2.5M ; GRAY | 4c 8c Qd ?? / Ad 5s ?? | | 1.5M || POT: 640,000
+[0:31:50] MIZRACHI | 9h 7h 2c / Ks 9s ?? ?? | D | 2.5M ; GRAY | 4c 8c Qd / Ah 5s ?? ?? | CHECK | 1.5M || POT: 640,000
+[0:31:54] Mizrachi | Kh 9s... ; Mizrachi | KS 9S / 9H 7H 2C ?? | BET 200K | 2.3M ; Gray | AH 5S | 200K TO CALL | 1.5M ; Mizrachi | Ks 9s | BET 200K | 2.3M ; Gray | Ah 5s | 200K TO CALL | 1.5M || POT: 840,000
+[0:31:56] -
+[0:32:04] MIZRACHI | Ks 9s / 9h 7h 2c ?? | D | 2.3M ; GRAY | 4c 8c Qd 8s / Ah 5s ?? || 1.3M || POT: 1,040,000
+[0:32:06] MIZRACHI | 9h 7h / Ks 9s | D | 2.3M ; GRAY | 4c 8c / Ac 5s | | 1.3M ; MIZRACHI | 9h 7h 2c 2d / Ks 9s | D | 2.3M ; GRAY | 4c 8c Qd 8s / Ah 5s | | 1.3M || POT: 1,040,000
+[0:32:08] MIZRACHI | Ks 9s ?? ?? | 200K TO CALL | 2.3M ; GRAY | Ad 5s ?? ?? | BET 200K | 1.1M || POT: 1,240,000
+[0:32:10] MIZRACHI | 9h 7h 2c 2d / Ks 9s ?? ?? | 200K TO CALL | 2.3M ; GRAY | 4c 8c Qd 8s / Ah 5s ?? ?? | BET 200K | 1.1M || POT: 1,240,000
+[0:32:18] MIZRACHI | 9h 7h 2c 2d / Ks 9s ?? ?? | ?? | 2.3M ; MIZRACHI | Ks 9s | 200K TO CALL | 2.3M ; MIZRACHI | TOP ROW: 9h 7h 2c 2d / BOTTOM ROW: Ks 9s ?? ?? | 200K TO CALL | 2.3M ; GRAY | TOP ROW: 4c 8c Qd 8s / BOTTOM ROW: Ah 5s ?? ?? | BET 200K | 1.1M || POT: 1,240,000
+[0:32:20] MIZRACHI | Kс 9s / ... | 200K TO CALL | 2.3M ; GRAY | Ac 5s / ... | BET 200K | 1.1M ; MIZRACHI | Ks 9s | 200K TO CALL | 2.3M ; GRAY | Ah 5s | BET 200K | 1.1M || POT: 1,240,000
+[0:32:22] MIZRACHI | 9h 7h 2c 2d / Ks 9s ?? | 200K TO CALL | 2.3M ; GRAY | 4c 8c Qd 8s / Ah 5s ?? | BET 200K | 1.1M ; MIZRACHI | 9h 7h 2c 2d / Ks 9s | 200K TO CALL | 2.3M ; GRAY | 4c 8c Qd 8s / Ah 5s | BET 200K | 1.1M || POT: 1,240,000
+[0:32:24] MIZRACHI | Ks 9s | 200K TO CALL | 2.3M ; GRAY | Ac 5s | BET 200K | 1.1M || POT: 1,240,000
+[0:32:26] MIZRACHI | Ks 9s | 200K TO CALL | 2.3M ; GRAY | Ah 5s | BET 200K | 1.1M || POT: 1,240,000
+[0:32:30] MIZRACHI | Kс 9s | 200K TO CALL | 2.3M ; GRAY | Ah 5s | BET 200K | 1.1M || POT: 1,240,000
+[0:32:32] MIZRACHI | Ks 9s | 200K TO CALL | 2.3M ; GRAY | Ac 5s | BET 200K | 1.1M || POT: 1,240,000
+[0:32:34] MIZRACHI | 9h 7h 2c 2d / Ks 9s ?? ?? | 200K TO CALL | 2.3M ; GRAY | 4c 8c Qd 8s / Ad 5s ?? ?? | BET 200K | 1.1M || POT: 1,240,000
+[0:32:36] MIZRACHI | 9h 7h / 2c 2d ... ; MIZRACHI | Kс 9s / ?? ?? | 200K TO CALL | 2.3M ; GRAY | Ah 5s / ?? ?? | BET 200K | 1.1M ; MIZRACHI | Ks 9s | 200K TO CALL | 2.3M ; GRAY | Ah 5s | BET 200K | 1.1M || POT: 1,240,000
+[0:32:38] MIZRACHI | 9h 7h / 2c 2d... ; MIZRACHI | Kс 9s — correction below. ; MIZRACHI | Ks 9s | 200K TO CALL | 2.3M ; GRAY | Ah 5s | BET 200K | 1.1M || POT: 1,240,000
+[0:32:40] MIZRACHI | 9h 7h / 2c 2d | 200K TO CALL | 2.3M ; GRAY | Ac 5s / ?? | BET 200K | 1.1M ; MIZRACHI | 9h 7h / 2c 2d | 200K TO CALL | 2.3M ; GRAY | 4c 8c Qd 8s / Ah 5s | BET 200K | 1.1M || POT: 1,240,000
+[0:32:42] MIZRACHI | 9h 7h 2c 2d / Ks 9s ?? ?? | 200K TO CALL | 2.3M ; GRAY | 4c 8c Qd 8s / Ah 5s ?? ?? | BET 200K | 1.1M || POT: 1,240,000
+[0:32:44] MIZRACHI | 9h 7h 2c 2d / Kd 9s ?? ?? | 200K TO CALL | 2.3M ; GRAY | 4c 8c Qd 8s / Ah 5s ?? ?? | BET 200K | 1.1M || POT: 1,240,000
+[0:32:46] MIZRACHI | Ks 9s | CALL 200K | 2.1M ; GRAY | As 5s | BET 200K | 1.1M || POT: 1,440,000
+[0:32:48] MIZRACHI | 9h 7h 2c 2d / Kc 9s ?? ?? | D | 2.1M ; GRAY | 4c 8c Qd 8s / Ah 5s ?? ?? | | 1.1M || POT: 1,440,000
+[0:32:50] MIZRACHI | 9h 7h 2c 2d / Ks 9s 7c | D | 2.1M ; GRAY | 4c 8c Qd 8s / Ah 5s ?? | | 1.1M || POT: 1,440,000
+[0:32:54] MIZRACHI | 9h 7h 2c 2d / Ks 9s 7c | D | 2.1M ; GRAY | 4c 8c Qd 8s / Ah 5s Qc || 1.1M || POT: 1,440,000
+[0:32:56] MIZRACHI | 9h 7h 2c 2d / Ks 9s 7c || 2.1M ; GRAY | 4c 8c Qd 8s / Ah 5s Qc || 1.1M || POT: 1,440,000
+[0:33:02] MIZRACHI | 9h 7h 2c 2d / Kc 9s 7c | D | 2.1M ; GRAY | 4c 8c Qd 8s / Ad 5s Qc || 1.1M || POT: 1,440,000
+[0:33:04] MIZRACHI | 9h 7h 2c 2d / Ks 9s 7c | D | 2.1M ; GRAY | 4c 8c Qd 8s / Ah 5s Qc | | 1.1M || POT: 1,440,000
+[0:33:06] MIZRACHI | 9h 7h 2c 2d / Ks 9s 7c ; D | 2.1M ; GRAY | 4c 8c Qd 8s / Ah 5s Qc || 915K || POT: 1,640,000
+[0:33:08] MIZRACHI | 9h 7h 2c 2d / Ks 9s 7c | 200K TO CALL | 2.1M ; GRAY | 4c 8c Qd 8s / Ah 5s Qc | BET 200K | 915K || POT: 1,640,000
+[0:33:16] MIZRACHI | 9h 7h 2c 2d / Ks 9s 7c 0% | 200K TO CALL | 2.1M ; GRAY | 4c 8c Qd 8s / Ah 5s Qc 100% | BET 200K | 915K || POT: 1,640,000
+[0:33:18] MIZRACHI | TOP ROW: 9h 7h 2c 2d / BOTTOM ROW: Ks 9s 7c | 200K TO CALL | 2.1M ; GRAY | TOP ROW: 4c 8c Qd 8s / BOTTOM ROW: Ah 5s Qc | BET 200K | 915K || POT: 1,640,000
+[0:33:20] MIZRACHI | 9h 7h | 2c 2d | ... ; MIZRACHI | Ks 9s 7c | 200K TO CALL | 2.1M ; GRAY | Ah 5s Qc | BET 200K | 915K || POT: 1,640,000
+[0:33:22] MIZRACHI | Kс 9s 7c | CALL 200K | 1.9M ; GRAY | Ad 5s Qc | BET 200K | 915K || POT: 1,840,000
+[0:33:24] MIZRACHI | 9h 7h 2c 2d / Ks 9s 7c | D | 1.9M ; GRAY | 4c 8c Qd 8s / Ah 5s Qc || 915K || POT: 1,840,000
+[0:33:26] MIZRACHI | Kс 9s 7c | D | 1.9M ; GRAY | 4c 8c Qd 8s / Ah 5s Qc | ✓ | 2.8M || POT: 1,840,000
+[0:33:28] MIZRACHI | 9h 7h 2c 2d / Ks 9s 7c | D | 1.9M ; GRAY | 4c 8c Qd 8s / Ah 5s Qc ✓ | +920K | 2.8M || POT: 1,840,000
+[0:33:30] MIZRACHI | Ks 9s | D | 1.9M ; GRAY | Ad 5s / 4c 8c | ✓ | 2.8M ; MIZRACHI | Ks 9s 7c | D | 1.9M ; GRAY | Ad 5s | ✓ | 2.8M || POT: 1,840,000
+[0:33:32] MIZRACHI | Kс 9s 7c | D | 1.9M ; GRAY | 4c 8c Qd 8s / Ah 5s Qc | +920K | 2.8M || POT: 1,840,000
+[0:33:34] MIZRACHI | Kс 9s 7c | D | 1.9M ; GRAY | 4c 8c Qd 8s / Ah 5s Qc | | 2.8M || POT: 1,840,000
+[0:33:36] TABLE: HEADER: LIMITS 100K / 200K | ANTE 20K ; MIZRACHI 1,850,000 ; GRAY 2,755,000 ||  888poker
+[0:33:36] -
+[0:34:24] TABLE: HEADER: LIMITS 100K / 200K | ANTE 20K ; MIZRACHI 2,110,000 ; GRAY 2,495,000 ||  888poker
+[0:34:38]  || POT: 70,000
+[0:34:40] MIZRACHI | 6h ?? ?? ?? / Kh 6c ?? | BRINGS IN 30,000 || POT: 70,000
+[0:34:44] MIZRACHI | TOP ROW: 6h ?? ?? ?? / BOTTOM ROW: Kh 6c ?? ?? || POT: 170,000
+[0:34:46] GRAY | Js Jc 9d ?? | COMPLETES 100K ; MIZRACHI | 6h ?? ?? ?? / Kh 6c ?? | 70,000 TO CALL || POT: 170,000
+[0:34:48] GRAY | Js Jc 9d ?? ?? ?? | COMPLETES 100K ; MIZRACHI | Js 6h Kh 6c ?? ?? | 70,000 TO CALL ; GRAY | Js Jc 9d ?? ?? ?? | COMPLETES 100K ; MIZRACHI | 6h Kh 6c ?? ?? | 70,000 TO CALL || POT: 170,000
+[0:34:50] GRAY | Js Jc 9d ?? ?? | COMPLETES 100K ; MIZRACHI | 6h Kh 6c ?? ?? | 70,000 TO CALL || POT: 170,000
+[0:34:52] GRAY | TOP ROW: Js ?? ?? ?? / BOTTOM ROW: Jc 9d ?? | COMPLETE ; MIZRACHI | TOP ROW: 6h ?? ?? ?? / BOTTOM ROW: Kh 6c ?? | D | 70,000 T || POT:
+[0:34:54] -
+[0:34:58] GRAY | Js Td / Js 9d ?? ?? || 2.3M ; MIZRACHI | 6h 4s / Kh 6c || 1.9M || POT: 440,000
+[0:35:00] GRAY | Js Td / Jc 9d || 2.3M ; MIZRACHI | 6h 4s / Kh 6c || 1.9M || POT: 440,000
+[0:35:02] GRAY | Js Td / Jc 9d | CHECK | 2.3M ; MIZRACHI | 6h 4s / Kh 6c | BET 100K | 1.8M || POT: 540,000
+[0:35:06] GRAY | Js Td / Jc 9d | CH | 2.2M ; MIZRACHI | 6h 4s / Kh 6c | BET 100K | 1.8M || POT: $1,500
+[0:35:08] -
+[0:35:10] GRAY | TOP ROW: Js Td ?? ?? / BOTTOM ROW: Jc 9d ?? | | 2.2M ; MIZRACHI | TOP ROW: 6h 4s 4c ?? / BOTTOM ROW: Kh 6c ?? | D | 1.8M || POT: 640,000
+[0:35:12] GRAY | Js Th 7d / Jc 9d || 2.2M ; MIZRACHI | 6h 4s 4c / Kh 6c || 1.6M || POT:
+[0:35:14] GRAY | Js Td 7d / Jc 9d ?? ?? | 200K TO CALL | 2.2M ; MIZRACHI | 6h 4s 4c ?? / Kh 6c ?? ?? | BET 200K | 1.6M || POT: 840,000
+[0:35:16] GRAY | Js Ts 7d / Jc 9d ?? ?? | 200K TO CALL | 2.2M ; MIZRACHI | 6h 4s 4c ?? / Kh 6c ?? ?? | BET 200K | 1.6M || POT: 840,000
+[0:35:18] GRAY | Js Jc / 9d Td 7d ?? | 200K TO CALL | 2.2M ; MIZRACHI | 6h 4s 4c ?? / Kh 6c ?? | BET 200K | 1.6M || POT: 840,000
+[0:35:20] GRAY | Js Td 7d / Jc 9d ?? | 200K TO CALL | 2.2M ; MIZRACHI | 6h 4s 4c / Kh 6c ?? | BET 200K | 1.6M || POT: 840,000
+[0:35:22] GRAY | Js Td 7d ?? / Jc 9d ?? ?? | 200K TO CALL | 2.2M ; MIZRACHI | 6h 4s 4c ?? / Kh 6c ?? ?? | BET 200K | 1.6M || POT: 840,000
+[0:35:24] -
+[0:35:26] GRAY | Js Td 7d / Jc 9d ?? || 2M ; MIZRACHI | 6h 4s 4c / Kh 6c ?? || 1.6M || POT: 1,040,000
+[0:35:28] GRAY | Js Td 7h / Jc 9d ?? | | 2M ; MIZRACHI | 6h 4s 4c / Kh 6c ?? | D | 1.6M || POT: 1,040,000
+[0:35:30] GRAY | Js Td 7d ?? / Jc 9d ?? || 2M ; MIZRACHI | 6h 4s 4c ?? / Kh 6c ?? || 1.6M || POT: 1,040,000
+[0:35:32] GRAY | Js Td 7d ?? / Jc 9d ?? | | 2M ; MIZRACHI | 6h 4s 4c 5c / Kh 6c ?? | D | 1.6M || POT: 1,040,000
+[0:35:34] GRAY | Js Th 7d Ks / Jc 9d ?? | | 2M ; MIZRACHI | 6h 4s 4c 5c / Kh 6c ?? | D | 1.4M || POT: 1,040,000
+[0:35:36] GRAY | Js Td 7d Ks / Jc 9d ?? ?? | 200K TO CALL | 2M ; MIZRACHI | 6h 4s 4c 5c / Kh 6c ?? ?? | BET 200K | 1.4M || POT: 1,240,000
+[0:35:42] GRAY | Js Td 7d Ks / Jc 9d ?? ?? | 200K TO | 1.8M ; MIZRACHI | 6h 4s 4c 5c / Kh 6c ?? ?? | BET 200K | 1.4M || POT: $1,500
+[0:35:44] GRAY | Js 9d / Jc ?? ... ; GRAY | JS TD 7D KS / JC 9D ?? | CALL 20 | 1.8M ; MIZRACHI | 6H 4S 4C 5C / KH 6C ?? | BET 200 | 1.4M || POT: 1,440,000
+[0:35:46] Js Td 7d Ks / Jd 9d Tc | GRAY || 1.8M ; 6h 4s 4c 5c / Kh 6c 6s | MIZRACHI | D | 1.4M ; GRAY | TOP ROW: Js Td 7d Ks / BOTTOM ROW: Jc 9d Tc || 1.8M ; MIZRACHI | TOP ROW: 6h 4s 4c 5c / BOTTOM ROW: Kh 6c 6s || 1.4M || POT: 1,440,000
+[0:35:48] GRAY | TOP ROW: Js Td 7d Ks / BOTTOM ROW: Jc 9d Tc || 1.8M ; MIZRACHI | TOP ROW: 6h 4s 4c 5c / BOTTOM ROW: Kh 6c 6s | 100% D | 1.4M || POT: 1,440,000
+[0:35:50] GRAY | Js Ts 7d Ks / Jc 9d Tc || 1.8M ; MIZRACHI | 6h 4s 4c 5c / Kh 6c 6s || 1.4M || POT: 1,440,000
+[0:35:52] GRAY | TOP ROW: Js Td 7d Ks / BOTTOM ROW: Jc 9d Tc || 1.8M ; MIZRACHI | TOP ROW: 6h 4s 4c 5c / BOTTOM ROW: Kh 6c 6s || 1.4M || POT: 1,440,000
+[0:36:02] GRAY | Js Td 7d Ks / Jc 9d Tc ?? || 1.8M ; MIZRACHI | 6h 4s 4c 5c / Kh 6c 6s ?? | 100% D | 1.4M ; GRAY | TOP ROW: Js Td 7d Ks / BOTTOM ROW: Jc 9d Tc || 1.8M ; MIZRACHI | TOP ROW: 6h 4s 4c 5c / BOTTOM ROW: Kh 6c 6s | 100% D | 1.4M || POT: 1,440,000
+[0:36:04] GRAY | TOP ROW: Js Td 7d Ks / BOTTOM ROW: Jc 9d Tc || 1.8M ; MIZRACHI | TOP ROW: 6h 4s 4c 5c / BOTTOM ROW: Kh 6c 6s | 100% D | 1.4M || POT: 1,440,000
+[0:36:06] GRAY | JS 10D 7D KS / JC 9D 10C || 1.8M ; MIZRACHI | 6H 4S 4C 5C / KH 6C 6S | 100% D | 1.4M || POT: 1,440,000
+[0:36:08] GRAY | TOP ROW: Js Td 7d Ks / BOTTOM ROW: Jc 9d Tc || 1.8M ; MIZRACHI | TOP ROW: 6h 4s 4c 5c / BOTTOM ROW: Kh 6c 6s || 1.4M || POT: 1,440,000
+[0:36:10] GRAY | JsTd7dKs / JcTc... wait, carefully: ; GRAY | Js Td 7d Ks / Jc 9d Tc || 1.8M ; MIZRACHI | 6h 4s 4c 5c / Kh 6c 6s || 1.4M || POT: 1,440,000
+[0:36:12] GRAY | Js Jc / Td 9d Tc 7d Ks || 1.8M ; MIZRACHI | 6h Kh / 4s 6c 4c 6s 5c || 1.2M ; GRAY | Js Td 7d Ks / Jc 9d Tc || 1.8M ; MIZRACHI | 6h 4s 4c 5c / Kh 6c 6s || 1.2M || POT: 1,440,000
+[0:36:14] Gray | Js Jc Ts 9d Tc 7d Ks Kh | 200K TO CALL | 1.8M ; Mizrachi | 6h 4s 4c 5c Kh 6c 6s | BET 200K | 1.2M || POT: 1,640,000
+[0:36:16] GRAY | Js Td 7d Ks / Jc 9d Tc 0% | 200K TO CALL | 1.8M ; MIZRACHI | 6h 4s 4c 5c / Kh 6c 6s 100% | BET 200K | 1.2M || POT: 1,640,000
+[0:36:18] GRAY | Js Jc / Td 9d / 7d Tc / Ks | 200K TO CALL | 1.8M ; MIZRACHI | 6h Kh / 4s 6c / 4c 6a / 5c | BET 200K | 1.2M || POT: 1,640,000
+[0:36:20] GRAY | Jc 9d Tc | 200K TO CALL | 1.8M ; MIZRACHI | Kh 6c 6s | BET 200K | 1.2M || POT: 1,640,000
+[0:36:22] GRAY | Js Td 7d Ks / Jc 9d Tc ?? | CALL 200K | 1.6M ; MIZRACHI | 6h 4s 4c 5c / Kh 6c 6s ?? | BET 200K | 3M || POT: 1,840,000
+[0:36:24] GRAY | Js Td 7d Ks / Jc 9d Tc | | 1.6M ; MIZRACHI | 6h 4s 4c 5c / Kh 6c 6s | ✓ | 3M +920K || POT: 1,840,000
+[0:36:26] GRAY | Ad Td 7d Ks / Jc 9d Tc ?? | | 1.6M ; MIZRACHI | Kh 6c 6s ?? | D | 3M +920K || POT: 1,840,000
+[0:36:28] GRAY | Ts Ks Jd 7c? no ; GRAY | Ad 9d Tc | | 1.6M ; MIZRACHI | Kh 6c 6s | D | 3M +920K || POT: 1,840,000
+[0:36:30] GRAY | Js 9d Tc ?? ?? | | 1.6M ; GRAY | Jc 9d Tc | | 1.6M ; MIZRACHI | Kh 6c 6s | D | 3M || POT: 1,840,000
+[0:36:32] GRAY | Js Td 7d Ks / Jc 9d Tc | | 1.6M ; MIZRACHI | 6h 4s 4c 5c / Kh 6c 6s | ✓ | 3M +920K || POT: 1,840,000
+[0:36:34] Jc 9d Tc | GRAY | | 1.6M ; Kh 6c 6s | MIZRACHI | D | 3M +920K ; GRAY | Jc 9d Tc | | 1.6M ; MIZRACHI | Kh 6c 6s | D | 3M +920K || POT: 1,840,000
+[0:36:36] GRAY | 2 cards: 1c 9d Tc | ... ; GRAY | TOP ROW: Ah Td 7d Ks / BOTTOM ROW: Jc 9d Tc | | 1.6M ; MIZRACHI | 6h 4s 4c 5c / Kh 6c 6s | ✓ D | 3M +920K || POT: 1,840,000
+[0:36:38] GRAY | ?? ?? ; MIZRACHI | Kh 6h / Ac 6c / Ad 6d | D || POT: 1,840,000
+[0:36:40] -
+[0:36:42] TABLE: HEADER: LIMITS 100K / 200K | ANTE 20K ; MIZRACHI 3,030,000 ; GRAY 1,575,000 ||  WSOP
+[0:37:28] GRAY | 9d ?? ?? ?? / Qd 6d ?? | BRINGS IN 30,000 || POT: 90,000
+[0:37:30] TABLE: HEADER: LIMITS 120K / 240K | ANTE 30K ; MIZRACHI 3,100,000 ; GRAY 1,505,000 ||  $1,500 STUD 8 OR BETTER
+[0:37:30] MIZRACHI | Ad As | COMPLETES 120K ; GRAY | Qd 6d | 90,000 TO CALL || POT: 210,000
+[0:37:32] MIZRACHI | Ah 9s / ?? ?? | COMPLETES 120K ; GRAY | Qd 6d / | 90,000 TO CALL || POT: 210,000
+[0:37:34] MIZRACHI | Ac As 9s ?? | COMPLETES 120K ; GRAY | 9d ?? ?? ?? | 90,000 TO CALL ; MIZRACHI | TOP ROW: Qh ?? ?? ?? / BOTTOM ROW: As 9s ?? | COMPLETES 120K ; GRAY | TOP ROW: 9d ?? ?? ?? / BOTTOM ROW: Qd 6d ?? | 90,000 TO CALL || POT: 210,000
+[0:37:36] MIZRACHI | Ac As 9s 9d ?? ?? | COMPLETES 120K ; Mizrachi | As 9s | COMPLETES 120K ; Gray | Qd 6d | 90,000 TO CALL || POT: 210,000
+[0:37:38] MIZRACHI | Ah 9s / ?? ?? ?? | COMPLETES 120K ; GRAY | Qd 6d / ?? ?? ?? | 90,000 TO CALL || POT: 210,000
+[0:37:40] MIZRACHI | As 9s | COMPLETES 120K ; GRAY | Qd 6d | 90,000 TO CALL || POT: 210,000
+[0:37:42] -
+[0:37:48] MIZRACHI | TOP ROW: Qh 6s / BOTTOM ROW: As 9s | D | 3M ; GRAY | TOP ROW: 9d Ac / BOTTOM ROW: Qd 6d | | 1.4M || POT: 300,000
+[0:37:50] MIZRACHI | Qh 6s / As 9s | D | 3M ; GRAY | 9d Ac / Qd 6d | | 1.4M || POT: 300,000
+[0:37:52] MIZRACHI | Qh 6s / Ah 9s || 3M ; GRAY | 9d Ac / Qd 6d || 1.4M || POT: 300,000
+[0:37:54] MIZRACHI | Qh 6s / Ah 9s | D | 3M ; GRAY | 9d Ac / Qd 6d | CHECK | 1.4M || POT: 300,000
+[0:37:56] MIZRACHI | Qh 6s / Ah 9s / ?? ?? ?? ?? | D | 3M ; GRAY | 9d Ac / Qd 6d / ?? ?? ?? ?? | CHECK | 1.4M || POT: 300,000
+[0:37:58] MIZRACHI | Qh 6s / ?? ?? ... | BET 12 | 2.8M ; MIZRACHI | TOP ROW: Qh 6s / BOTTOM ROW: ?? ?? | BET 12 | 2.8M ; GRAY | TOP ROW: 9d Ac / BOTTOM ROW: Qd 6d | 120K TO C | 1.4M || POT: 420,000
+[0:38:00] MIZRACHI | Qh 6s / ?? ?? | BET 120K | 2.8M ; GRAY | 9d Ac / Qd 6d | 120K TO CALL | 1.4M ; MIZRACHI | Qh 6s / As 9s | BET 120K | 2.8M ; GRAY | 9d Ac / Qd 6d | 120K TO CALL | 1.4M || POT: 420,000
+[0:38:02] MIZRACHI | Qh 6s / ?? ?? | BET 120K | 2.8M ; MIZRACHI | As 9s / ?? ?? | BET 120K | 2.8M ; GRAY | 9d Ac / ?? ?? | 120K TO CALL | 1.4M ; GRAY | Qd 6d / ?? ?? | 120K TO CALL | 1.4M || POT: 420,000
+[0:38:04] -
+[0:38:12] MIZRACHI | Qh 6s Ks / ?? ?? ?? | D | 2.8M ; GRAY | 9d Ac Td / Qd 6d ?? | | 1.2M || POT: 540,000
+[0:38:14] MIZRACHI | TOP ROW: Qh 6s Ks / BOTTOM ROW: As 9s ?? | D | 2.8M ; GRAY | TOP ROW: 9d As Td / BOTTOM ROW: Qd 6d ?? | | 1.2M || POT: 540,000
+[0:38:16] MIZRACHI | Qh 6s Ks / As 9s ?? ?? | D | 2.8M ; GRAY | 9d Ac Td / Qd 6d ?? ?? | | 1.2M ; MIZRACHI | TOP ROW: Qh 6s Ks / BOTTOM ROW: As 9s ?? ?? | D | 2.8M ; GRAY | TOP ROW: 9d Ac Td / BOTTOM ROW: Qd 6d ?? ?? | | 1.2M || POT: 540,000
+[0:38:18] MIZRACHI | Qh 6s Ks / As 9s ?? ?? ?? | D | 2.8M ; GRAY | 9d Ac Td / Qd 6d ?? ?? ?? | | 1.2M || POT: 540,000
+[0:38:20] MIZRACHI | Qh 6s Ks / As 9s ?? | D | 2.8M ; GRAY | 9d Ac Td / Qd 6d ?? | | 1.2M || POT: 540,000
+[0:38:26] MIZRACHI | As 9s | 240K TO CALL | 2.8M ; GRAY | Qd 6d | BET 240K | 995K ; MIZRACHI | As 9s | 240K TO CALL | 2.8M ; GRAY | Qd 6d | BET 240K | 995K || POT: 780,000
+[0:38:28] MIZRACHI | Ah 9s / Qh 6s Ks ?? | 240K TO CALL | 2.8M ; GRAY | 9d Ac Td / Qd 6d ?? | BET 240K | 995K || POT: 780,000
+[0:38:30] MIZRACHI | Qh 6s Ks / As 9s ?? ?? | 240K TO CALL | 2.8M ; GRAY | 9d Ac Td / Qd 6d ?? ?? | BET 240K | 995K || POT: 780,000
+[0:38:34] MIZRACHI | Ac? ... ; Mizrachi | Qh 6s Ks / As 9s | 240K TO CALL | 2.8M ; Gray | 9d Ac Td / Qd 6d | BET 240K | 995K || POT: 780,000
+[0:38:36] MIZRACHI | Ah 9s / ?? ?? | 240K TO CALL | 2.8M ; GRAY | 9d Ac Td / Qd 6d | BET 240K | 995K || POT: 780,000
+[0:38:38] -
+[0:38:46] MIZRACHI | Qh 6s Ks 5c / As 9s ?? ?? | D | 2.6M ; GRAY | 9d As Td 3c / Qd 6d ?? ?? | | 995K || POT: 1,020,000
+[0:38:48] MIZRACHI | Qh 6s Ks 5c / As 9s ?? ?? | D | 2.6M ; GRAY | 9d Ac Td 3c / Qd 6d ?? ?? | | 995K || POT: 1,020,000
+[0:38:50] MIZRACHI | TOP ROW: Qh 6s Ks 5c / BOTTOM ROW: As 9s ?? ?? | D | 2.6M ; GRAY | TOP ROW: 9d Ac Td 3c / BOTTOM ROW: Qd 6d ?? ?? | | 995K || POT: 1,020,000
+[0:38:52] MIZRACHI | Qh 6s Ks 5c / As 9s ?? ?? | 240K TO CALL | 2.6M ; GRAY | 9d Ac Td 3c / Qd 6d ?? ?? | BET 240K | 755K || POT: 1,260,000
+[0:38:58] MIZRACHI | Qh 6s Ks 5c / As 9s ?? ?? | 240K TO CALL | 2.6M ; GRAY | 9d Ac Td 3c / Qc 6d ?? ?? | BET 240K | 755K || POT: 1,260,000
+[0:39:00] MIZRACHI | Ah... wait, reading the cards in the top box: Qh 6s Ks 5c / As 9s ?? | 240K TO CALL | 2.6M ; GRAY | 9d Ac Td 3c / Qd 6d ?? | BET 240K | 755K || POT: 1,260,000
+[0:39:02] Mizrachi | Qh 6s Ks 5c / As 9s ?? ?? | 240K TO CALL | 2.6M ; Gray | 9d Ac Td 3c / Qd 6d ?? ?? | BET 240K | 755K || POT: 1,260,000
+[0:39:04] MIZRACHI | Qh 6s Ks 5c / As 9s ?? ?? | D | 2.4M ; GRAY | 9d Ac Td 3c / Qd 6d ?? ?? | BET 240K | 755K || POT: 1,500,000
+[0:39:06] MIZRACHI | Ac 9s / ?? ?? | D | 2.4M ; GRAY | 9d Ac Td 3c / Qd 6d ?? ?? | | 755K ; MIZRACHI | Qh 6s Ks 5c / As 9s ?? ?? | D | 2.4M ; GRAY | 9d Ac Td 3c / Qd 6d ?? ?? | | 755K || POT: 1,500,000
+[0:39:08] MIZRACHI | Qh 6s Ks 5c / As 9s 9c | D | 2.4M ; GRAY | 9d Ac Td 3c / Qd 6d Jh | | 755K || POT: 1,500,000
+[0:39:10] MIZRACHI | Qh 6s Ks 5c / As 9s 9c | D | 2.4M ; GRAY | 9d Ac Td 3c / Qs 6d Jh || 755K || POT: 1,500,000
+[0:39:12] MIZRACHI | Qh 6s Ks 5c / As 9s 9c | D | 2.4M ; GRAY | 9d Ac Td 3c / Qd 6d Jh || 755K || POT: 1,500,000
+[0:39:14] MIZRACHI | Qh 6s Ks 5c / As 9s 9c || 2.4M ; GRAY | 9d Ac Td 3c / Qd 6d Jh || 755K || POT: 1,500,000
+[0:39:16] MIZRACHI | TOP ROW: Qh 6s Ks 5c / BOTTOM ROW: As 9s 9c | D | 2.4M ; GRAY | TOP ROW: 9d Ac Td 3c / BOTTOM ROW: Qd 6d Jh || 755K || POT: 1,500,000
+[0:39:18] MIZRACHI | Qh 6s Ks 5c / As 9s 9c | D | 2.4M ; GRAY | 9d Ac Td 3c / Qd 6d Jh | | 755K || POT: 1,500,000
+[0:39:20] MIZRACHI | Qh 6s Ks 5c / As 9s 9c | D | 2.4M ; GRAY | 9d Ac Td 3c / Qd 6d Jh || 755K || POT: 1,500,000
+[0:39:22] MIZRACHI | Qh 6s Ks 5c / As 9s 9c | D | 2.4M ; GRAY | 9d Ac Td 3c / Qs 6d Jh || 755K || POT: 1,500,000
+[0:39:24] MIZRACHI | Qh 6s Ks 5c / As 9s 9c | D | 2.4M ; GRAY | 9d Ac Td 3c / Qd 6d Jh | | 755K || POT: 1,500,000
+[0:39:26] MIZRACHI | Qh 6s Ks 5c / As 9s 9c | D | 2.4M ; GRAY | 9d Ac Td 3c / Qd 6d Jh || 755K || POT: 1,500,000
+[0:39:34] MIZRACHI | TOP ROW: Qh 6s Ks 5c / BOTTOM ROW: As 9s 9c | D | 2.4M ; GRAY | TOP ROW: 9d As Td 3c / BOTTOM ROW: Qd 6d Jh || 755K || POT: 1,500,000
+[0:39:36] MIZRACHI | Qh 6s Ks 5c / As 9s 9c | D | 2.4M ; GRAY | 9d Ac Td 3c / Qd 6d Jh | | 755K || POT: 1,500,000
+[0:39:46] MIZRACHI | Qh 6s Ks 5c / As 9s 9c | D 100% | 2.4M ; GRAY | 9d Ac Td 3c / Qd 6d Jh || 755K || POT: 1,500,000
+[0:39:48] MIZRACHI | Qh 6s Ks 5c / As 9s 9c | ✓ D | 3.9M ; GRAY | 9d Ac Td 3c / 9s 6d Jh | | 755K ; GRAY | 9d Ac Td 3c / Qs 6d Jh | | 755K || POT: 1,500,000
+[0:39:50] MIZRACHI | Qh 6s Kh 5c / As 9s 9c | D | 3.9M ; GRAY | 9d Ac Td 3c / Qd 6d Ih | | 755K || POT: 1,500,000
+[0:39:52]  || POT:
+[0:39:54] TABLE: HEADER: LIMITS 120K / 240K | ANTE 30K ; MIZRACHI 3,850,000 ; GRAY 755,000 || 
+[0:39:54] -
+[0:40:36] TABLE: HEADER: LIMITS 120K / 240K | ANTE 30K ; MIZRACHI 4,115,000 ; GRAY 490,000 ||  $1,500 STUD 8 OR BETTER
+[0:40:36]  || POT: 90,000
+[0:40:38] GRAY | 6h ?? ?? ?? / Ad Kh ?? ?? | BRINGS IN 30,000 || POT: 90,000
+[0:40:40] GRAY | 6h ?? ?? ?? / Ad Kc ?? ?? | BRINGS IN 30,000 || POT: 90,000
+[0:40:42] MIZRACHI | 8d ?? ?? ?? / 9d 3d ?? | COMPLETES 120K ; GRAY | 6h ?? ?? ?? / Ad Ks ?? | 90,000 TO CALL || POT: 210,000
+[0:40:44] Mizrachi | 9d 3d ?? ?? → wait, transcribing per box. ; Box 2: MIZRACHI | 9d 3d ?? ?? | COMPLETES 120K ; Box 4: GRAY | Ad Ks ?? ?? | 90,000 TO CALL ; ? | 8d ?? ?? ?? ; Mizrachi | 9d 3d ?? ?? | COMPLETES 120K ; ? | 6h ?? ?? ?? ; GRAY | Ad Ks ?? ?? | 90,000 TO CALL ; ?? | 8d ?? ?? ?? ; MIZRACHI | 9d 3d ?? ?? | COMPLETES 120K ; ?? | 6h ?? ?? ?? ; GRAY | Ad Ks ?? ?? | 90,000 TO CALL || POT: 210,000
+[0:40:46] Mizrachi | 9d 3d ?? ?? | COMPLETES 120K ; Gray | Ad Ks ?? ?? | 90,000 TO CALL || POT: 210,000
+[0:40:48] MIZRACHI | 9d 3d | COMPLETES 120K ; GRAY | Ac Ks ; MIZRACHI | 9d 3d | COMPLETES 120K ; GRAY | Ad Ks || POT: 300,000
+[0:40:50] MIZRACHI | 8d 9d 3d | D | 4M ; GRAY | 6h Ad Ks | | 340K || POT: 300,000
+[0:40:52] -
+[0:40:56] MIZRACHI | 8d 9h / 9d 3d | D | 4M ; GRAY | 6h Kh / As Ks | | 340K || POT: 300,000
+[0:40:58] MIZRACHI | 8d 9h / 9d 3d | D | 4M ; GRAY | 6h Kh / Ah Ks | | 340K || POT: 300,000
+[0:41:00] MIZRACHI | 8d 9h / 9d 3d | D | 3.7M ; GRAY | 6h Kh / Ac Ks | | 220K || POT: 660,000
+[0:41:02] MIZRACHI | 9d 3d | D | 3.6M ; GRAY | Ad Ks | 120K TO CALL ; MIZRACHI | 8d 9h / 9d 3d | D | 3.6M ; MIZRACHI | 8d 9h / 9d 3d | D | 3.6M ; GRAY | 6h Kh / Ad Ks | 120K TO CALL || POT: 980,000
+[0:41:04] MIZRACHI | 8d 9h / 9d 3d | D | 3.6M ; GRAY | 6h Kh / Ad Ks | | 12 || POT: 980,000
+[0:41:06] MIZRACHI | 8d 9h / 9d 3d | D | 3.6M ; GRAY | 6h Kh / Ad Ks | ALL-IN | - || POT: 980,000
+[0:41:08] MIZRACHI | 8d 9h / 9d 3d | D | 3.6M ; GRAY | 6h Kh / Ad Ks | ALL-IN || POT: 980,000
+[0:41:18] MIZRACHI | 9d 3d | D | 3.6M ; GRAY | 6h Kh Ah Ks | ALL-IN || POT: 980,000
+[0:41:20] MIZRACHI | 9d 3d ; MIZRACHI | 8d 9h / 9d 3d | D | 3.6M ; GRAY | 6h Kh / Ad Ks | ALL-IN | - || POT: 980,000
+[0:41:22] MIZRACHI | 8d 9h / 9d 3d | D | 3.6M ; GRAY | 6h Kh / Ad Ks | ALL-IN || POT: 980,000
+[0:41:30] MIZRACHI | 8d 9h / 9d 3d / ?? ?? | | 3.6M ; GRAY | 6h Kh / Ad Ks / ?? ?? | ALL-IN || POT: 980,000
+[0:41:32] MIZRACHI | 8d 9h ?? ?? / 9d 3d ?? ?? | D | 3.6M ; GRAY | 6h Kh ?? ?? / Ad Ks ?? ?? | ALL-IN || POT: 980,000
+[0:41:34] MIZRACHI | 8d 9h / 9d 3d | D | 3.6M ; GRAY | 6h Kh / Ad Ks | ALL-IN || POT: 980,000
+[0:41:38] -
+[0:41:42] MIZRACHI | 8d 9h 2h / 9d 3d | D | 3.6M ; GRAY | 6h Kh / A d Ks | ALL-IN | - ; MIZRACHI | 8d 9h 2h ?? / 9d 3d ?? | D | 3.6M ; GRAY | 6h Kh ?? ?? / Ad Ks ?? | ALL-IN || POT: 980,000
+[0:41:44] MIZRACHI | 8d 9h 2h / 9d 3d | D | 3.6M ; GRAY | 6h Kh Td / Ad Ks | ALL-IN | - || POT: 980,000
+[0:41:46] MIZRACHI | 8d 9h 2h / 9d 3d ?? | D | 3.6M ; GRAY | 6h Kh Td / Ad Ks ?? | ALL-IN || POT: 980,000
+[0:41:50] MIZRACHI | 8d 9h 2h / 9d 3d | D | 3.6M ; GRAY | 6h Kh Td / Ad Ks | ALL-IN | - || POT: 980,000
+[0:41:52] MIZRACHI | 8d 9h 2h / 9d 3d ?? ?? | D | 3.6M ; GRAY | 6h Kh Td / Ad Ks ?? ?? | ALL-IN || POT: 980,000
+[0:41:54] Mizrachi | 8d 9h 2h / 9d 3d | D | 3.6M ; Gray | 6h Kh Td / Ad Ks | ALL-IN | - || POT: 980,000
+[0:41:56] -
+[0:42:02] MIZRACHI | 8d 9h 2h 3s / 9d 3d ?? | D | 3.6M ; GRAY | 6h Kh Td 4h / Ad Ks ?? | ALL-IN || POT: 980,000
+[0:42:04] MIZRACHI | 8d 9h 2h 3s / 9d 3d ?? ?? | D | 3.6M ; GRAY | 6h Kh Td 4h / Ad Ks ?? ?? | ALL-IN || POT: 980,000
+[0:42:16] MIZRACHI | 8d 9h 2h 3s / 9d 3d ?? ?? | D | 3.6M ; GRAY | 6h Kh Td 4h / Ad Ks ?? ?? | ALL-IN | - || POT: 980,000
+[0:42:18] MIZRACHI | 8d 9h 2h 3s / 9d 3d ?? | D | 3.6M ; GRAY | 6h Kh Td 4h / Ad Ks ?? | ALL-IN | - || POT: 980,000
+[0:42:20] MIZRACHI | 8d 9h 2h 3s / 9d 3d ?? | D | 3.6M ; GRAY | 6h Kh Td 4h / Ad Ks ?? | ALL-IN || POT: 980,000
+[0:42:22] MIZRACHI | 8d 9h 2h 3s / 9d 3d ?? ?? | D | 3.6M ; GRAY | 6h Kh Td 4h / Ad Ks Jc | ALL-IN || POT: 980,000
+[0:42:28] MIZRACHI | 9d 3d ?? ?? | D | 3.6M ; GRAY | Ad Ks Jc ?? | ALL-IN | - || POT: 980,000
+[0:42:30] MIZRACHI | 8d 9h 2h 3s / 9d 3d ?? ?? | D | 3.6M ; GRAY | 6h Kh Td 4h / Ad Ks Jc ?? | ALL-IN | - || POT: 980,000
+[0:42:32] MIZRACHI | 8d 9h 2h 3s / 9d 3d ?? ?? | D | 3.6M ; GRAY | 6h Kh Td 4h / Ad Ks Jc | ALL-IN || POT: 980,000
+[0:42:34] Mizrachi | 9d 3d | D | 4.6M ; Gray | Ad Ks ?? | ALL-IN || POT: 980,000
+[0:42:36] MIZRACHI | 9d 3d | ✓ | 4.6M ; GRAY | Ad Kc | ALL-IN || POT: 980,000
+[0:42:38] MIZRACHI | 9d 3d Ts | D | 4.6M +490K ; GRAY | Ad Kс | ALL-IN || POT: 980,000
+[0:42:40] Mizrachi | 9d 3d Ts | D | 4.6M ; Gray | Ad Ks ?? | ALL-IN || POT: 980,000
+[0:42:42] Mizrachi | 9d 3d Ts | D | 4.6M ; Gray | Ad Ks ?? | ALL-IN ; Mizrachi | 9d 3d Ts | D | 4.6M ; Gray | Ad Ks ?? | ALL-IN || POT: 980,000
+[0:42:44] MIZRACHI | 9d 3d Ts | D | 4.6M ; GRAY | Ad Ks 1? | ALL-IN | - ; GRAY | Ad Ks ?? | ALL-IN || POT: 980,000
+[0:42:46] -

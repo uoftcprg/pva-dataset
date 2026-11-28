@@ -1,0 +1,37 @@
+[1]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [2345000, 1220000, 2860000]
+actions = ['d dh p1 Td5s7s', 'd dh p2 5h3dAc', 'd dh p3 Qs2c8d', 'p1 pb', 'p2 cbr 40000', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2325000, 1250000, 2850000]
+_time = '2:09:28'
+_note = '''Added Obst's missing third street, Td 5s down and 7s up (2:09:28-2:09:38), which makes him the bring-in over Daly's Ac and Volpe's 8d up cards (2:09:32). Volpe's fold is inferred from his box disappearing after 2:09:32; the next TABLE (2:09:42) shows Obst 2,325,000, Daly 1,250,000 and Volpe 2,850,000.'''
+
+[2]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3035000, 490000, 2900000]
+actions = ['d dh p1 9d5s9s', 'd dh p2 Jd8dAd', 'd dh p3 8h2hJc', 'p1 pb', 'p2 cbr 50000', 'p3 f', 'p1 cc', 'd dh p1 4h', 'd dh p2 2s', 'p2 cbr 50000', 'p1 cc', 'd dh p1 5c', 'd dh p2 5d', 'p2 cbr 100000', 'p1 cbr 200000', 'p2 cbr 300000', 'p1 cbr 400000', 'p2 cc', 'p1 sm 9d5s9s4h5c', 'p2 sm Jd8dAd2s5d', 'd dh p1 Js', 'd dh p2 Tc', 'd dh p1 Ac', 'd dh p2 8c', 'p2 sm Jd8dAd2s5dTc8c', 'p1 sm 9d5s9s4h5cJsAc']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3535000, 0, 2890000]
+_time = '4:01:50'
+_note = '''Obst's fifth-street 4-BET TO 380K (4:02:46) is only Daly's all-in total, as Daly goes ALL IN 380K (4:02:48), so it is written as the full raise to 400K and PokerKit returns the uncalled 20K; also dealt Volpe's third street, Jc up and 8h 2h down, before his fold (4:01:50-4:01:52). Obst's 9s9d5s5c wins over Daly's 8d8c (4:03:34, Obst +500K, 3.5M; Daly ELIMINATED).'''

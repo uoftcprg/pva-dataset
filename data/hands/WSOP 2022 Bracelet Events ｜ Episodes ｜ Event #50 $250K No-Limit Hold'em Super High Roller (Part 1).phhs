@@ -1,0 +1,233 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [4375000, 17800000, 7300000, 7850000, 6950000, 24150000, 12375000, 3200000]
+actions = ['d dh p1 9h6d', 'd dh p2 Kd7h', 'd dh p3 5s2h', 'd dh p4 6s4h', 'd dh p5 9d4s', 'd dh p6 Qh2c', 'd dh p7 JcTs', 'd dh p8 AdJs', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 600000', 'p8 cbr 3000000', 'p1 f', 'p2 f', 'p7 f']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #50 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 1
+players = ['ZACK', 'KABRHEL', 'IVEY', 'STEVEN', 'MATEOS', 'FOXEN', 'HUNICHEN', 'SOVEREL']
+finishing_stacks = [4225000, 17200000, 7300000, 7850000, 6950000, 24150000, 11775000, 4550000]
+_time = '0:02:42'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [17200000, 7300000, 7850000, 6950000, 24150000, 11775000, 4550000, 4225000]
+actions = ['d dh p1 Qd7s', 'd dh p2 Jc2h', 'd dh p3 Qc9h', 'd dh p4 Qh8d', 'd dh p5 Th3s', 'd dh p6 9s9d', 'd dh p7 6h4h', 'd dh p8 6c4s', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 650000', 'p7 f', 'p8 f', 'p1 f', 'p2 f']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #50 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 2
+players = ['KABRHEL', 'IVEY', 'STEVEN', 'MATEOS', 'FOXEN', 'HUNICHEN', 'SOVEREL', 'ZACK']
+finishing_stacks = [17050000, 6700000, 7850000, 6950000, 24150000, 12525000, 4550000, 4225000]
+_time = '0:05:06'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [6700000, 7850000, 6950000, 24150000, 12525000, 4550000, 4225000, 17050000]
+actions = ['d dh p1 KdQc', 'd dh p2 Ts4d', 'd dh p3 8h7s', 'd dh p4 3c2h', 'd dh p5 6h4h', 'd dh p6 9h3s', 'd dh p7 Jc7c', 'd dh p8 Qs9s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 600000', 'p1 cbr 6700000', 'p2 f', 'p8 f']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #50 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 3
+players = ['IVEY', 'STEVEN', 'MATEOS', 'FOXEN', 'HUNICHEN', 'SOVEREL', 'ZACK', 'KABRHEL']
+finishing_stacks = [7900000, 7250000, 6950000, 24150000, 12525000, 4550000, 4225000, 16450000]
+_time = '0:06:18'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [25700000, 12525000, 4550000, 4225000, 16100000, 7900000, 7100000, 5900000]
+actions = ['d dh p1 9s5c', 'd dh p2 Th9h', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 QcJc', 'd dh p6 3s2h', 'd dh p7 7h7c', 'd dh p8 Qh8d', 'p3 f', 'p4 f', 'p5 cbr 600000', 'p6 f', 'p7 cc', 'p8 f', 'p1 f', 'p2 cc', 'd db 4h9c7d', 'p2 cc', 'p5 cbr 600000', 'p7 cc', 'p2 cc', 'd db 8c', 'p2 cc', 'p5 cc', 'p7 cbr 1700000', 'p2 cc', 'p5 cbr 11000000', 'p7 cc', 'p2 f', 'p5 sm QcJc', 'p7 sm 7h7c', 'd db Qd']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #50 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 4
+players = ['FOXEN', 'HUNICHEN', 'SOVEREL', 'ZACK', 'KABRHEL', 'IVEY', 'STEVEN', 'MATEOS']
+finishing_stacks = [25550000, 9325000, 4550000, 4225000, 9000000, 7900000, 17550000, 5900000]
+_time = '0:09:50'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [8400000, 7900000, 17550000, 5900000, 27000000, 5925000, 7100000, 4225000]
+actions = ['d dh p1 Js2d', 'd dh p2 Qd8d', 'd dh p3 ????', 'd dh p4 Ad5c', 'd dh p5 9d2h', 'd dh p6 Ks3d', 'd dh p7 Td9s', 'd dh p8 7s2c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 600000', 'p8 f', 'p1 f', 'p2 cc', 'd db QhTc9c', 'p2 cc', 'p7 cbr 700000', 'p2 cc', 'd db 7c', 'p2 cc', 'p7 cbr 1150000', 'p2 cc', 'd db 3c', 'p2 cc', 'p7 cc', 'p2 sm Qd8d', 'p7 sm Td9s']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #50 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 5
+players = ['KABRHEL', 'IVEY', 'STEVEN', 'MATEOS', 'FOXEN', 'HUNICHEN', 'SOVEREL', 'ZACK']
+finishing_stacks = [8250000, 5150000, 17550000, 5900000, 27000000, 5925000, 10000000, 4225000]
+_time = '0:14:28'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [5325000, 10750000, 4225000, 7500000, 5000000, 19650000, 4550000, 27000000]
+actions = ['d dh p1 7h2d', 'd dh p2 AsQh', 'd dh p3 Ts8h', 'd dh p4 9s6d', 'd dh p5 Kd6s', 'd dh p6 Tc2c', 'd dh p7 AcKs', 'd dh p8 Jc3h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 600000', 'p8 f', 'p1 f', 'p2 cbr 4550000', 'p7 cc', 'p2 sm AsQh', 'p7 sm AcKs', 'd db 4hKh5s', 'd db Qs', 'd db Ah']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #50 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 6
+players = ['HUNICHEN', 'SOVEREL', 'ZACK', 'KABRHEL', 'IVEY', 'STEVEN', 'MATEOS', 'FOXEN']
+finishing_stacks = [5175000, 5900000, 4225000, 7500000, 5000000, 19650000, 9550000, 27000000]
+_time = '0:18:00'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [4975000, 7500000, 5000000, 19650000, 9550000, 26400000, 5175000, 5750000]
+actions = ['d dh p1 KsJs', 'd dh p2 As3s', 'd dh p3 ????', 'd dh p4 Qc8d', 'd dh p5 9h4s', 'd dh p6 Qd2c', 'd dh p7 9d7s', 'd dh p8 Ah9c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 675000', 'p1 cbr 4975000', 'p2 f', 'p8 f']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #50 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 7
+players = ['ZACK', 'KABRHEL', 'IVEY', 'STEVEN', 'MATEOS', 'FOXEN', 'HUNICHEN', 'SOVEREL']
+finishing_stacks = [6250000, 6900000, 5000000, 19650000, 9550000, 26400000, 5175000, 5075000]
+_time = '0:21:24'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [6900000, 5000000, 19650000, 9550000, 26400000, 5175000, 5075000, 6250000]
+actions = ['d dh p1 Jc8h', 'd dh p2 Js5c', 'd dh p3 8c5s', 'd dh p4 3s2h', 'd dh p5 TsTc', 'd dh p6 4d3c', 'd dh p7 8d7c', 'd dh p8 AhQd', 'p3 f', 'p4 f', 'p5 cbr 600000', 'p6 f', 'p7 f', 'p8 cbr 6250000', 'p1 f', 'p2 f', 'p5 cc', 'p8 sm AhQd', 'p5 sm TsTc', 'd db KcQh4s', 'd db Jh', 'd db 9c']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #50 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 8
+players = ['KABRHEL', 'IVEY', 'STEVEN', 'MATEOS', 'FOXEN', 'HUNICHEN', 'SOVEREL', 'ZACK']
+finishing_stacks = [6750000, 4400000, 19650000, 9550000, 33400000, 5175000, 5075000, 0]
+_time = '0:22:48'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [34150000, 5175000, 4475000, 6150000, 5600000, 19650000, 8800000]
+actions = ['d dh p1 Ks9s', 'd dh p2 AsQh', 'd dh p3 Ah4d', 'd dh p4 9d6d', 'd dh p5 Jd4h', 'd dh p6 Js6c', 'd dh p7 KdKc', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 800000', 'p1 cc', 'p2 cbr 4775000', 'p7 cbr 8800000', 'p1 f', 'p7 sm KdKc', 'p2 sm AsQh', 'd db AcTh7d', 'd db 8s', 'd db 4s']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #50 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 9
+players = ['FOXEN', 'HUNICHEN', 'SOVEREL', 'KABRHEL', 'IVEY', 'STEVEN', 'MATEOS']
+finishing_stacks = [33350000, 10750000, 4475000, 6150000, 5600000, 19650000, 4025000]
+_time = '0:26:48'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [34750000, 10550000, 4475000, 6950000, 4600000, 18650000, 4025000]
+actions = ['d dh p1 7c5h', 'd dh p2 6s3d', 'd dh p3 8c2h', 'd dh p4 Js8s', 'd dh p5 QsJd', 'd dh p6 AcQc', 'd dh p7 8h6h', 'p3 f', 'p4 f', 'p5 cbr 4600000', 'p6 cc', 'p7 f', 'p1 f', 'p2 f', 'p5 sm QsJd', 'p6 sm AcQc', 'd db 2dQdTh', 'd db 7s', 'd db As']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #50 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 10
+players = ['FOXEN', 'HUNICHEN', 'SOVEREL', 'KABRHEL', 'IVEY', 'STEVEN', 'MATEOS']
+finishing_stacks = [34550000, 9750000, 4475000, 6950000, 0, 24250000, 4025000]
+_time = '0:30:30'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [6125000, 44250000, 8550000, 2475000, 3150000, 19450000]
+actions = ['d dh p1 4h4c', 'd dh p2 7s2h', 'd dh p3 Kd8d', 'd dh p4 8h8c', 'd dh p5 AdQd', 'd dh p6 9s5c', 'p3 f', 'p4 cbr 2000000', 'p5 cbr 3150000', 'p6 f', 'p1 f', 'p2 f', 'p4 cc', 'p5 sm AdQd', 'p4 sm 8h8c', 'd db Kh6c2d', 'd db Jh', 'd db 2s']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #50 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 11
+players = ['MATEOS', 'FOXEN', 'HUNICHEN', 'SOVEREL', 'KABRHEL', 'STEVEN']
+finishing_stacks = [5925000, 43450000, 8550000, 5950000, 675000, 19450000]
+_time = '0:33:12'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [43450000, 8550000, 5950000, 675000, 19450000, 5925000]
+actions = ['d dh p1 AsTd', 'd dh p2 Js9s', 'd dh p3 Kc8h', 'd dh p4 KsJc', 'd dh p5 Th3c', 'd dh p6 9d4s', 'p3 f', 'p4 cbr 675000', 'p5 f', 'p6 f', 'p1 cbr 8150000', 'p2 f', 'p1 sm AsTd', 'p4 sm KsJc', 'd db Kh3sQs', 'd db 5h', 'd db 8c']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #50 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 12
+players = ['FOXEN', 'HUNICHEN', 'SOVEREL', 'KABRHEL', 'STEVEN', 'MATEOS']
+finishing_stacks = [42775000, 7750000, 5950000, 2150000, 19450000, 5925000]
+_time = '0:35:22'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [7750000, 5950000, 2150000, 19450000, 5925000, 42775000]
+actions = ['d dh p1 Kh2c', 'd dh p2 TsTd', 'd dh p3 Kd2d', 'd dh p4 JsJd', 'd dh p5 8d4s', 'd dh p6 Th2s', 'p3 cbr 2000000', 'p4 cbr 4000000', 'p5 f', 'p6 f', 'p1 f', 'p2 f', 'p3 cc', 'p4 sm JsJd', 'p3 sm Kd2d', 'd db 8s8c9d', 'd db 5d', 'd db Qh']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #50 $250K No-Limit Hold'em Super High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 13
+players = ['HUNICHEN', 'SOVEREL', 'KABRHEL', 'STEVEN', 'MATEOS', 'FOXEN']
+finishing_stacks = [7550000, 5150000, 0, 22600000, 5925000, 42775000]
+_time = '0:39:08'

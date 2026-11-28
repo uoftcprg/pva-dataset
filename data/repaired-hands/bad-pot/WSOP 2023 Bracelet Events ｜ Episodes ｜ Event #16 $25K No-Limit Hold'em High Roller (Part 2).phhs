@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [10250000, 8200000, 26700000]
+actions = ['d dh p1 KsJs', 'd dh p2 AcJd', 'd dh p3 6d5d', 'p3 cbr 1000000', 'p1 cbr 10250000', 'p2 cc', 'p3 f', 'p1 sm KsJs', 'p2 sm AcJd', 'd db Tc7dQc', 'd db Qh', 'd db Ah']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #16 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['''O'DONNELL''', 'ELIAS', 'HAXTON']
+finishing_stacks = [19450000, 0, 25700000]
+_time = '0:26:06'
+_note = '''Only the pot changed: the largest pot shown is 19,450,000 (0:27:24, after Elias's all-in call and before Haxton folded and O'Donnell's uncalled 2.55M came back); 16,900,000 is the pot after that. The actions, cards and board Tc 7d Qc Qh Ah (0:28:18) check out, and O'Donnell finishes on 19.5M (+9.2M) at 0:28:20.'''

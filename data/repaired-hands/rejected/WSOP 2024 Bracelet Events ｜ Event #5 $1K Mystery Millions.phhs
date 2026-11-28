@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [8000000, 0, 0]
+blinds_or_straddles = [8000000, 0, 0]
+min_bet = 8000000
+starting_stacks = [594400000, 88200000, 42800000]
+actions = ['d dh p1 8c5h', 'd dh p2 As6d', 'd dh p3 AdAc', 'p2 cbr 40000000', 'p3 cc', 'p1 f', 'd db Tc2h4s', 'p2 cbr 8000000', 'p3 cc', 'p2 sm As6d', 'p3 sm AdAc', 'd db 8h', 'd db Qs']
+event = 'WSOP 2024 Bracelet Events ｜ Event #5 $1K Mystery Millions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['TRAYNER', 'TITO', 'RICHARDS']
+finishing_stacks = [578400000, 45400000, 101600000]
+_time = '1:23:42'
+_note = '''Tito's flop bet is shown as BET 2.8M (1:25:10), the amount Richards had left, and Richards calls ALL IN 2.8M; it is written as the minimum legal bet of 8M (one big blind), and PokerKit returns the uncalled part. No small blind is posted (POT 16,000,000 at 1:23:52 is the BB plus the BB ante), so the hand starts at the big blind Trayner as drafted.'''

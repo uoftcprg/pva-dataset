@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [25525000, 31250000, 17725000, 3225000, 28625000, 6050000]
+actions = ['d dh p1 7h2d', 'd dh p2 8h6s', 'd dh p3 ????', 'd dh p4 JcTs', 'd dh p5 AcQh', 'd dh p6 As6h', 'p3 f', 'p4 cbr 3225000', 'p5 cc', 'p6 f', 'p1 f', 'p2 f', 'p4 sm JcTs', 'p5 sm AcQh', 'd db 5h9c2h', 'd db 7s', 'd db 4d']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #37 $800 No-Limit Hold'em Deepstack (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['BOGNANNI', 'HALLAY', 'EVARD', 'MOKHAMMAD', 'MITCHELL', 'UNDERWOOD']
+finishing_stacks = [25325000, 30450000, 17725000, 0, 32850000, 6050000]
+_time = '0:15:12'
+_note = 'The river 4d is on the board graphic only from 0:17:35.0 to 0:17:35.7 (between sampled frames); Mokhammad finished 6th (0:17:42).'

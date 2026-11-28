@@ -1,0 +1,1366 @@
+[0:00:00] -
+[0:01:26]  || POT: 30,748
+[0:01:42] -
+[0:02:06] TABLE: HEADER: BLINDS 80K / 160K - 160K ; ADKINS 27,580,000 BB ; NAKACHE 9,505,000 ; NGUYEN 4,760,000 ; BOWERS 5,930,000 D ; LAHMANI 1,325,000 SB ||  pokerstars
+[0:02:24] NAKACHE | Ks Kd 3h || POT: 400,000
+[0:02:26] NAKACHE | Ks Kd 3h | | 9.5M || POT: 400,000
+[0:02:34] NAKACHE | Ks Kd 3h 2s | CALL 160K | 9.3M ; NGUYEN | 9d 7s 6s || POT: 560,000
+[0:02:36] NAKACHE | Ks Kd 3h 2s | CALL 160K | 9.3M ; NGUYEN | 9d 7s 6s 3s | FOLD | 4.8M ; BOWERS | ?? ?? ?? || POT: 560,000
+[0:02:38] LAHMANI | ?? ?? ; NAKACHE | Ks Kd 3h 2s | CALL 160K | 9.3M ; BOWERS | Qs Ts 7h 4s | FOLD || POT: 560,000
+[0:02:40] LAHMANI | Qc Jc 6c | ? | ? ; NAKACHE | Ks Kd 3h 2s | CALL 160K | 9.3M || POT: 560,000
+[0:02:42] LAHMANI | Qc Jc 6c | | 1.2M ; NAKACHE | Ks Kd 3h 2s | CALL 160K | 9.3M || POT: 560,000
+[0:02:46] ADKINS | As Ac 4h ; NAKACHE | Ks Kd 3h 2s | CALL 160K | 9.3M || POT: 560,000
+[0:02:48] ADKINS | As Ac 4h | | 27M ; NAKACHE | Ks Kd 3h 2s | CALL 160K | 9.3M || POT: 560,000
+[0:03:08] ADKINS | As Ac 4h 2h | RAISE TO 560K | 27M ; NAKACHE | Ks Kd 3h | CALL 160K | 9.3M || POT: 960,000
+[0:03:18] ADKINS | As Ac 4h 2h | RAISE TO 560K | 27M ; NAKACHE | Ks Kd 3h 2s | CALL 400K | 8.9M || POT: 1,360,000
+[0:03:28] -
+[0:03:32] ADKINS | Ac? no... let me restate precisely: ; ADKINS | As Ac 4h | | 27M ; NAKACHE | Ks Kd 3h 2s | | 8.9M || BOARD: Qd 8h 2d ; POT: 1,360,000
+[0:03:34] ADKINS | As Ac 4h | | 27M ; NAKACHE | Ks Kd 3h 2s | | 8.9M || BOARD: Qd 8h 2d ; POT: 1,360,000
+[0:03:46] ADKINS | As Ac 4h 2h | CHECK | 27M ; NAKACHE | Ks Kd 3h | | 8.9M || BOARD: Qd 8h 2d ; POT: 1,360,000
+[0:03:58] ADKINS | As Ah 4h 2h | CHECK | 27M ; NAKACHE | Ks Kd 3h | | 8.9M || BOARD: Qd 8h 2d ; POT: 1,360,000
+[0:04:00] ADKINS | As Ac 4h 2h | CHECK | 27M ; NAKACHE | Ks Kd 3h 2s | CHECK | 8.9M || BOARD: Qd 8h 2d ; POT: 1,360,000
+[0:04:02] -
+[0:04:04] ADKINS | As Ac 4h | | 27M ; NAKACHE | Ks Kd 3h 2s | | 8.9M || BOARD: Qd 8h 2d 5d ; POT: 1,360,000
+[0:04:22] ADKINS | As Ac 4h 2h | CHECK | 27M ; NAKACHE | Ks Kd 3h | | 8.9M || BOARD: Qd 8h 2d 5d ; POT: 1,360,000
+[0:04:30] ADKINS | As Ac 4h 2h | CHECK | 27M ; NAKACHE | Ks Kd 3h 2s | CHECK | 8.9M || BOARD: Qd 8h 2d 5d ; POT: 1,360,000
+[0:04:32] -
+[0:04:36] ADKINS | As Ac 4h | | 27M ; NAKACHE | Ks Kd 3h 2s | | 8.9M || BOARD: Qd 8h 2d 5d 8s ; POT: 1,360,000
+[0:04:58] ADKINS | As Ac 4h 2h | BET 175K | 27M ; NAKACHE | Ks Kd 3h ?? | | 8.9M || BOARD: Qd 8h 2d 5d 8s ; POT: 1,535,000
+[0:05:00] ADKINS | As Ac 4h 2h | ✓ 815K | 28M ; NAKACHE | Ks Kd 3h 2s | CALL 175K | 8.8M || BOARD: Qd 8h 2d 5d 8s ; POT: 1,710,000
+[0:05:14] ADKINS | As Ac 4h 2h | ✓ 815K | 28M ; NAKACHE | Ks Kd 3h 2s | CALL 175K | 8.8M || POT: 1,710,000
+[0:05:16] -
+[0:05:42] TABLE: HEADER: BLINDS 80K/160K - 160K ; ADKINS 28,395,000 SB ; NAKACHE 8,770,000 BB ; NGUYEN 4,760,000 ; BOWERS 5,930,000 ; LAHMANI 1,245,000 D ||  WSOP
+[0:06:02] NGUYEN | Ac 9h 3h || POT: 400,000
+[0:06:04] NGUYEN | Ac 9h 3h | | 4.8M || POT: 400,000
+[0:06:08] NGUYEN | Ac 9h 3h 3d | FOLD | 4.8M ; BOWERS | ?? ?? || POT: 400,000
+[0:06:10] BOWERS | Ah Tc 5d 3c | FOLD || POT: 400,000
+[0:06:12] LAHMANI | Ass Qc Jd || POT: 400,000
+[0:06:14] LAHMANI | As Qc Jd | ?? | 1.2M || POT: 400,000
+[0:06:16] LAHMANI | As ◆ ... ; LAHMANI | As Qc Jd | | 1.2M || POT: 400,000
+[0:06:18] LAHMANI | As ... Qc Jd | ?? | 1.2M || POT: 400,000
+[0:06:20] LAHMANI | As ... Qc Jd | | 1.2M || POT: 400,000
+[0:06:22] LAHMANI | As ◆ Qc Jd | ?? | 1.2M ; LAHMANI | As Qc Jd | | 1.2M || POT: 400,000
+[0:06:24] LAHMANI | As Qc Jd | ?? | 1.2M || POT: 400,000
+[0:06:26] LAHMANI | As ?? Qc Jd | ?? | 1.2M || POT: 400,000
+[0:06:28] LAHMANI | As Qc Jd | | 1.2M || POT: 400,000
+[0:06:30] LAHMANI | As s Qc Jd | ?? | 1.2M || POT: 400,000
+[0:06:32] LAHMANI | As ◆... ; LAHMANI | As Qc Jd | | 1.2M || POT: 400,000
+[0:06:38] LAHMANI | As s Qc Jd | | 1.2M || POT: 400,000
+[0:06:40] LAHMANI | As ?? Qc Jd | | 1.2M || POT: 400,000
+[0:06:42] LAHMANI | As Qc Jd | ? | 1.2M || POT: 400,000
+[0:06:44] LAHMANI | As ~ Qc Jd | ~ | 1.2M || POT: 400,000
+[0:06:46] LAHMANI | As s Qc Jd | | 1.2M || POT: 400,000
+[0:06:48] LAHMANI | As ?? Qc Jd | ?? | 1.2M || POT: 400,000
+[0:06:50] LAHMANI | As Qc Jd | | 1.2M || POT: 400,000
+[0:06:52] LAHMANI | As s Qc Jd | | 1.2M || POT: 400,000
+[0:06:54] LAHMANI | As ◆... ; LAHMANI | As Qc Jd | | 1.2M || POT: 400,000
+[0:06:56] LAHMANI | Ass Qc Jd | | 1.2M || POT: 400,000
+[0:06:58] LAHMANI | As Qc Jd | ?? | 1.2M || POT: 400,000
+[0:07:00] LAHMANI | As s Qc Jd | | 1.2M || POT: 400,000
+[0:07:02] ADKINS | Qd 7h 5c ; LAHMANI | As Qc Jd 2d | FOLD | 1.2M || POT: 400,000
+[0:07:04] ADKINS | Qd 7h 5c | | 28M || POT: 400,000
+[0:07:20] ADKINS | Qd 7h 5c 4h | CALL 80K | 28M ; NAKACHE | Qs ?? || POT: 480,000
+[0:07:22] ADKINS | Qd 7h 5c 4h | CALL 80K | 28M ; NAKACHE | Qs Td 8h || POT: 480,000
+[0:07:24] ADKINS | Qd 7h 5c 4h | CALL 80K | 28M ; NAKACHE | Qs Td 8h | | 8.5M || POT: 480,000
+[0:07:32] ADKINS | Qd 7h 5c 4h | CALL 80K | 28M ; NAKACHE | Qs Td 8h 4s | CHECK | 8.5M || POT: 480,000
+[0:07:42] -
+[0:07:46] ADKINS | Qd 7h 5c | | 28M ; NAKACHE | Qs Td 8h 4s | | 8.5M || BOARD: Jsc... no, reading the cards as shown: Js Jc 6d ; POT: 480,000
+[0:07:48] ADKINS | Qd 7h 5c | | 28M ; NAKACHE | Qs Td 8h 4s | | 8.5M || BOARD: Js Jc 6d ; POT: 480,000
+[0:07:52] ADKINS | Qd 7h 5c 4h | | 28M ; NAKACHE | Qs Td 8h 4s | | 8.5M || BOARD: Js Jc 6d ; POT: 480,000
+[0:07:54] ADKINS | Qd 7h 5c 4h | CHECK | 28M ; NAKACHE | Qs Td 8h | | 8.5M || BOARD: Js Jc 6d ; POT: 480,000
+[0:08:02] ADKINS | Qd 7h 5c 4h | CHECK | 28M ; NAKACHE | Qs Td 8h 4s | CHE | 8.5M || BOARD: Js Jc 6d ; POT: 480,000
+[0:08:04] -
+[0:08:08] ADKINS | Qd 7h 5c | | 28M ; NAKACHE | Qs Td 8h 4s | | 8.5M || BOARD: Js Jc 6d Kd ; POT: 480,000
+[0:08:12] TABLE: HEADER: BLINDS 80K/160K | BB 160K ; ADKINS 28,395,000 SB ; NAKACHE 8,770,000 BB ; NGUYEN 4,760,000 ; BOWERS 5,930,000 ; LAHMANI 1,245,000 D ||  2024 WSOP - $10K POT-LIMIT OMAHA
+[0:08:14] ADKINS | Qd 7h 5c 4h | CHECK | 28M ; NAKACHE | Qs Td 8h | | 8.5M || BOARD: Js Jc 6d Kd ; POT: 480,000
+[0:08:18] TABLE: HEADER: BLINDS 80K/160K - 160K ; ADKINS 28,395,000 SB ; NAKACHE 8,770,000 BB ; NGUYEN 4,760,000 ; BOWERS 5,930,000 ; LAHMANI 1,245,000 D ||  2024 WSOP - $10K POT-LIMIT OMAHA
+[0:08:46] ADKINS | Qd 7h 5c | CHECK | 28M ; NAKACHE | Qs Td 8h 4s | BET 160K | 8.3M || BOARD: Js Jc 6d Kd ; POT: 640,000
+[0:08:48] ADKINS | Qd 7h 5c 4h | FOLD | 28M ; NAKACHE | Qs Td 8h 4s | ✓ 160K | 8.9M || BOARD: Js Jc 6d Kd ; POT: 640,000
+[0:08:50] ADKINS | Qd 7h 5c 4h | FOLD | 28M ; NAKACHE | Qs Td 8h 4s | ✓ 160K | 8.9M || POT: 640,000
+[0:08:52] -
+[0:08:54] TABLE: HEADER: BLINDS 80K / 160K - 160K ; ADKINS 28,235,000 D ; NAKACHE 8,930,000 SB ; NGUYEN 4,760,000 BB ; BOWERS 5,930,000 ; LAHMANI 1,245,000 ||  Monkey's Fist Poker
+[0:09:28] BOWERS | ?? ?? || 
+[0:09:30] Bowers | 7c 6c 4c || POT: 400,000
+[0:09:32] BOWERS | 7c 6c 4c | | 5.9M || POT: 400,000
+[0:09:34] LAHMANI | Qc Jc Ts || POT: 400,000
+[0:09:36] Lahmani | Qc Jc Ts | | 1.2M || POT: 400,000
+[0:09:38] LAHMANI | Qc Jc Ts | | 1.2M || POT: 400,000
+[0:09:44] Lahmani | Qc Jc Ts | | 1.2M || POT: 400,000
+[0:09:48] LAHMANI | Qc Jc Ts | | 1.2M || POT: 400,000
+[0:09:58] LAHMANI | Qc Jc Ts 7h | RAISE TO 560K | 685K ; ADKINS | ?? ?? || POT: 960,000
+[0:10:00] LAHMANI | Qc Jc Ts 7h | RAISE TO 560K | 685K ; ADKINS | Ks Qd Jd 7d | FO || POT: 960,000
+[0:10:02] NAKACHE | Qs Td 4d ; LAHMANI | Qc Jc Ts 7h | RAISE TO 560K | 685K || POT: 960,000
+[0:10:04] NAKACHE | Qs Td 4d | | 8.9M ; LAHMANI | Qc Jc Ts 7h | RAISE TO 560K | 685K || POT: 960,000
+[0:10:06] NAKACHE | Qs Td 4d 2h | FOLD | 8.9M ; NGUYEN | ?? ?? ?? ; LAHMANI | Qc Jc Ts 7h | RAISE TO 560K | 685K || POT: 960,000
+[0:10:08] NGUYEN | 9s 6s 2s ; LAHMANI | Qc Jc Ts 7h | RAISE TO 560K | 685K || POT: 960,000
+[0:10:10] NGUYEN | 9s 6s 2s 2c | FOLD | 4.4M ; LAHMANI | Qc Jc Ts 7h | ✓ 400K | 1.6M || POT: 960,000
+[0:10:16] -
+[0:10:18] TABLE: HEADER: BLINDS 80K / 160K - 160K ; ADKINS 28,235,000 ; NAKACHE 8,850,000 D ; NGUYEN 4,440,000 SB ; BOWERS 5,930,000 BB ; LAHMANI 1,645,000 ||  WSOP 2024
+[0:11:00] LAHMANI | Ks Th 8h || POT: 400,000
+[0:11:02] LAHMANI | Ks Th 8h | | 1.6M || POT: 400,000
+[0:11:08] ADKINS | Qh Jd 9s || POT: 400,000
+[0:11:10] ADKINS | Qh Jd 9s | | 28M || POT: 400,000
+[0:11:18] ADKINS | Qh Jd 9s 2h | RAISE TO 480K | 28M ; NAKACHE | Qd 7c 6s || POT: 880,000
+[0:11:20] ADKINS | Qh Jd 9s 2h | RAISE TO 480K | 28M ; NAKACHE | Qd 7c 6s | | 8.9M || POT: 880,000
+[0:11:22] NGUYEN | ?? ?? ; ADKINS | Qh Jd 9s 2h | RAISE TO 480K | 28M ; NAKACHE | Qd 7c 6s 2s | FOLD | 8.9M || POT: 880,000
+[0:11:24] NGUYEN | 5s 4c 3s ; ADKINS | Qh Jd 9s 2h | RAISE TO 480K | 28M || POT: 880,000
+[0:11:26] NGUYEN | 5s 4c 3s 2d | FOLD | 4.4M ; BOWERS | As ?? | ?? ; ADKINS | Qh Jd 9s 2h | RAISE TO 480K | 28M || POT: 880,000
+[0:11:28] BOWERS | As Ad Ah | | 5.6M ; ADKINS | Qh Jd 9s 2h | RAISE TO 480K | 28M || POT: 880,000
+[0:11:36] BOWERS | As Ad Ah |  | 5.6M ; ADKINS | Qh Jd 9s 2h | RAISE TO 480K | 28M || POT: 880,000
+[0:11:40] BOWERS | As Ad Ah | | 5.6M ; ADKINS | Qh Jd 9s 2h | RAISE TO 480K | 28M || POT: 880,000
+[0:11:48] BOWERS | As Ah Ad | | 5.6M ; ADKINS | Qh Jd 9s 2h | RAISE TO 480K | 28M || POT: 880,000
+[0:11:50] BOWERS | Ah As Ad | | 5.6M ; ADKINS | Qh Jd 9s 2h | RAISE TO 480K | 28M || POT: 880,000
+[0:11:52] BOWERS | As Ad Ah | | 5.6M ; ADKINS | Qh Jd 9s 2h | RAISE TO 480K | 28M || POT: 880,000
+[0:11:54] BOWERS | As Ad Ah |  | 5.6M ; ADKINS | Qh Jd 9s 2h | RAISE TO 480K | 28M || POT: 880,000
+[0:11:56] BOWERS | As Ah Ad | | 5.6M ; ADKINS | Qh Jd 9s 2h | RAISE TO 480K | 28M || POT: 880,000
+[0:12:00] BOWERS | As Ks... ; BOWERS | As Ah Ad Tc | CALL 320K | 5.3M ; ADKINS | Qh Jd 9s 2h | RAISE TO 480K | 28M || POT: 1,200,000
+[0:12:04] BOWERS | As Ad Ah Ks... ; BOWERS | As Ah Ad Th | CALL 320K | 5.3M ; ADKINS | Qh Jd 9s 2h | RAISE TO 480K | 28M || POT: 1,200,000
+[0:12:06] BOWERS | As Ah? No — reading cards carefully: As Ah Ad Tc | CALL 320K | 5.3M ; ADKINS | Qh Jd 9s 2h | RAISE TO 480K | 28M || POT: 1,200,000
+[0:12:08] -
+[0:12:12] CARDS: 6h | NAME, ACTION, and STACK are not visible in this frame || 
+[0:12:14] BOWERS | Ac As Ad | | 5.3M ; ADKINS | Qh Jd 9s 2h | | 28M || BOARD: 6h Ac 3d ; POT: 1,200,000
+[0:12:16] BOWERS | As Ah Ad | | 5.3M ; ADKINS | Qh Jd 9s 2h | | 28M || BOARD: 6h Ac 3d ; POT: 1,200,000
+[0:12:22] BOWERS | As Ad Ah Tc | CHECK | 5.3M ; ADKINS | Qh Jd 9s | | 28M || BOARD: 6h Ac 3d ; POT: 1,200,000
+[0:12:28] BOWERS | As Ah Ad | CHECK | 5.3M ; ADKINS | Qh Jd 9s 2h | BET 400K | 27M || BOARD: 6h Ac 3d ; POT: 1,600,000
+[0:12:46] BOWERS | As Ad Ac Tc | CALL 400K | 4.9M ; ADKINS | Qh Jd 9s 2h | BET 400K | 27M || BOARD: 6h Ac 3d ; POT: 2,000,000
+[0:12:48] BOWERS | As Ks Ad Tc | CALL 400K | 4.9M ; ADKINS | Qh Jd 9s 2h | BET 400K | 27M || BOARD: 6h Ac 3d ; POT: 2,000,000
+[0:12:50] -
+[0:12:54] BOWERS | As Ah Ad | | 4.9M ; ADKINS | Qh Jd 9s 2h | | 27M || BOARD: 6h Ac 3d 5h ; POT: 2,000,000
+[0:12:58] BOWERS | As Ah Ad Tc | CHECK | 4.9M ; ADKINS | Qh Jd 9s ?? | | 27M || BOARD: 6h Ac 3d 5h ; POT: 2,000,000
+[0:13:00] BOWERS | As As Ad Tc | CHECK | 4.9M ; ADKINS | Qh Jd 9s ?? | | 27M || BOARD: 6h Ac 3d 5h ; POT: 2,000,000
+[0:13:02] BOWERS | As As Ad Tc | CHECK | 4.9M ; ADKINS | Qh Jd 9s | | 27M || BOARD: 6h Ac 3d 5h ; POT: 2,000,000
+[0:13:04] BOWERS | As Ah Ad Tc | CHECK | 4.9M ; ADKINS | Qh Jd 9s | | 27M || BOARD: 6h Ac 3d 5h ; POT: 2,000,000
+[0:13:06] BOWERS | As As Ad Tc | CHECK | 4.9M ; ADKINS | Qh Jd 9s ?? | | 27M || BOARD: 6h Ac 3d 5h ; POT: 2,000,000
+[0:13:08] BOWERS | As Ks Ad Tc | CHECK | 4.9M ; ADKINS | Qh Jd 9s ?? | ?? | 27M || BOARD: 6h Ac 3d 5h ; POT: 2,000,000
+[0:13:10] BOWERS | As Ad Ah Tc | CHECK | 4.9M ; ADKINS | Qh Jd 9s | | 27M || BOARD: 6h Ac 3d 5h ; POT: 2,000,000
+[0:13:12] BOWERS | As Ks... ; BOWERS | As Ah Ad Tc | CHECK | 4.9M ; ADKINS | Qh Jd 9s | | 27M || BOARD: 6h Ac 3d 5h ; POT: 2,000,000
+[0:13:14] BOWERS | As Ah Ad Tc | CHECK | 4.9M ; ADKINS | Qh Jd 9s | | 27M || BOARD: 6h Ac 3d 5h ; POT: 2,000,000
+[0:13:24] BOWERS | As Ad Ah Tc | CHECK | 4.9M ; ADKINS | Qh Jd 9s | | 27M || BOARD: 6h Ac 3d 5h ; POT: 2,000,000
+[0:13:26] BOWERS | As Ks Ad Tc | CHECK | 4.9M ; ADKINS | Qh Jd 9s ?? | | 27M || BOARD: 6h Ac 3d 5h ; POT: 2,000,000
+[0:13:28] BOWERS | As Ks Ad Tc | CHECK | 4.9M ; ADKINS | Qh Jd 9s | | 27M || BOARD: 6h Ac 3d 5h ; POT: 2,000,000
+[0:13:30] BOWERS | As Ah Ad | CHECK | 4.9M ; ADKINS | Qh Jd 9s 2h | BET 1.6M | 26M || BOARD: 6h Ac 3d 5h ; POT: 3,600,000
+[0:13:32] BOWERS | As Ad Ah | CHECK | 4.9M ; ADKINS | Qh Jd 9s 2h | BET 1.6M | 26M || BOARD: 6h Ac 3d 5h ; POT: 3,600,000
+[0:13:34] BOWERS | As Ks... wait, reading the cards: As Ah Ad | CHECK | 4.9M ; ADKINS | Qh Jd 9s 2h | BET 1.6M | 26M || BOARD: 6h Ac 3d 5h ; POT: 3,600,000
+[0:13:36] BOWERS | As Ah Ad | CHECK | 4.9M ; ADKINS | Qh Jd 9s 2h | BET 1.6M | 26M || BOARD: 6h Ac 3d 5h ; POT: 3,600,000
+[0:13:42] BOWERS | As Ad Ah | CHECK | 4.9M ; ADKINS | Qh Jd 9s 2h | BET 1.6M | 26M || BOARD: 6h Ac 3d 5h ; POT: 3,600,000
+[0:13:46] BOWERS | As Ah Ad | CHECK | 4.9M ; ADKINS | Qh Jd 9s 2h | BET 1.6M | 26M || BOARD: 6h Ac 3d 5h ; POT: 3,600,000
+[0:13:50] BOWERS | As As Ad | CHECK | 4.9M ; ADKINS | Qh Jd 9s 2h | BET 1.6M | 26M || BOARD: 6h Ac 3d 5h ; POT: 3,600,000
+[0:13:52] BOWERS | As Ad Ah Tc | CALL 1.6M | 3.3M ; ADKINS | Qh Jd 9s 2h | BET 1.6M | 26M || BOARD: 6h Ac 3d 5h ; POT: 5,200,000
+[0:13:54] BOWERS | As Ah Ad Tc | CALL 1.6M | 3.3M ; ADKINS | Qh Jd 9s 2h | BET 1.6M | 26M || BOARD: 6h Ac 3d 5h ; POT: 5,200,000
+[0:13:56] -
+[0:14:00] BOWERS | As Ah Ad | | 3.3M ; ADKINS | Qh Jd 9s 2h | | 26M || BOARD: 6h Ac 3d 5h Qc ; POT: 5,200,000
+[0:14:04] BOWERS | As Ad Ah Tc | CHECK | 3.3M ; ADKINS | Qh Jd 9s | | 26M || BOARD: 6h Ac 3d 5h Qc ; POT: 5,200,000
+[0:14:06] BOWERS | As Ah Ad Tc | CHECK | 3.3M ; ADKINS | Qh Jd 9s | | 26M || BOARD: 6h Ac 3d 5h Qc ; POT: 5,200,000
+[0:14:20] BOWERS | As Ad Ah Tc | CHECK | 3.3M ; ADKINS | Qh Jd 9s | | 26M || BOARD: 6h Ac 3d 5h Qc ; POT: 5,200,000
+[0:14:22] BOWERS | As Ad Ah Tc | CHECK | 3.3M ; ADKINS | Qh Jd 9s ?? | | 26M || BOARD: 6h Ac 3d 5h Qc ; POT: 5,200,000
+[0:14:24] BOWERS | As Ad Ah | CHECK | 3.3M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M || BOARD: 6h Ac 3d 5h Qc ; POT: 8,490,000
+[0:14:26] BOWERS | As Ah Ad | CHECK | 3.3M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M || BOARD: 6h Ac 3d 5h Qc ; POT: 8,490,000
+[0:14:32] BOWERS | As As Ad | CHECK | 3.3M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M || BOARD: 6h Ac 3d 5h Qc ; POT: 8,490,000
+[0:14:34] BOWERS | As Ad Ah | CHECK | 3.3M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M || BOARD: 6h Ac 3d 5h Qc ; POT: 8,490,000
+[0:14:42] BOWERS | As Ah Ad | CHECK | 3.3M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M || BOARD: 6h Ac 3d 5h Qc ; POT: 8,490,000
+[0:14:46] BOWERS | As Ad Ah | CHECK | 3.3M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M || BOARD: 6h Ac 3d 5h Qc ; POT: 8,490,000
+[0:14:50] BOWERS | As Ah Ad | CHECK | 3.3M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M || BOARD: 6h Ac 3d 5h Qc ; POT: 8,490,000
+[0:14:58] BOWERS | As Ac Ad | CHECK | 3.3M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M || BOARD: 6h Ac 3d 5h Qc ; POT: 8,490,000
+[0:15:00] BOWERS | Ac Ah Ad | CHECK | 3.3M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M || BOARD: 6h Ac 3d 5h Qc ; POT: 8,490,000
+[0:15:02] BOWERS | As Ah Ad | CHECK | 3.3M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M || BOARD: 6h Ac 3d 5h Qc ; POT: 8,490,000
+[0:15:06] BOWERS | As Ad Ah | CHECK | 3.3M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M || BOARD: 6h Ac 3d 5h Qc ; POT: 8,490,000
+[0:15:22] BOWERS | As Ah Ad | CHECK | 3.3M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M || BOARD: 6h Ac 3d 5h Qc ; POT: 8,490,000
+[0:15:32] BOWERS | As Ad Ah | CHECK | 3.3M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M || BOARD: 6h Ac 3d 5h Qc ; POT: 8,490,000
+[0:15:36] BOWERS | As Ah Ad | CHECK | 3.3M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M || BOARD: 6h Ac 3d 5h Qc ; POT: 8,490,000
+[0:16:22] BOWERS | As Ah Ad Tc | ✓ 5.85M | 12M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M || BOARD: 6h Ac 3d 5h Qc ; POT: 11,780,000
+[0:16:24] BOWERS | As Ad Ah Tc | ✓ 5.85M | 12M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M || BOARD: 6h Ac 3d 5h Qc ; POT: 11,780,000
+[0:16:26] BOWERS | As Ad Ah? ; BOWERS | As Ah Ad | ✓ | 12M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M ; BOWERS | As Ah Ad Tc | ✓ 5.85M | 12M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M || BOARD: 6h Ac 3d 5h Qc ; POT: 11,780,000
+[0:16:28] BOWERS | As Ah Ad Tc | ✓ 5.85M | 12M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M || BOARD: 6h Ac 3d 5h Qc ; POT: 11,780,000
+[0:16:30] BOWERS | As Ks... ; BOWERS | As Ah Ad Tc | ✓ 5.85M | 12M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M || BOARD: 6h Ac 3d 5h Qc ; POT: 11,780,000
+[0:16:32] BOWERS | As Ad Ad Td | ✓ 5.85M | 12M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M || BOARD: 6h Ac 3d 5h Qc ; POT: 11,780,000
+[0:16:34] BOWERS | As Ad Ah Th | ✓ 5.85M | 12M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M || BOARD: 6h Ac 3d 5h Qc ; POT: 11,780,000
+[0:16:36] BOWERS | As Ad Ah Tc | ✓ 5.85M | 12M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M || BOARD: 6h Ac 3d 5h Qc ; POT: 11,780,000
+[0:16:38] BOWERS | As Ks Ad Th | ✓ 5.85M | 12M ; ADKINS | Qh Jd 9s 2h | BET 3.29M | 22M || 
+[0:16:40] -
+[0:20:30] TABLE: HEADER: BLINDS 100K / 200K - 200K ; ADKINS 22,450,000 ; NAKACHE 8,850,000 ; NGUYEN 4,375,000 D ; BOWERS 11,775,000 SB ; LAHMANI 1,650,000 BB || 
+[0:20:44] ADKINS | ?? ?? || 
+[0:20:46] ADKINS | Jd 8d 7c || POT: 500,000
+[0:20:48] ADKINS | Jd 8d 7c | | 22M || POT: 500,000
+[0:20:56] ADKINS | Jd 8d 7c 4c | RAISE T | 22M || POT: 1,100,0
+[0:20:58] ADKINS | Jd 8d 7c 4c | RAISE TO 600K | 22M ; NAKACHE | Ad Th 9c || POT: 1,100,000
+[0:21:00] ADKINS | Jd 8d 7c 4c | RAISE TO 600K | 22M ; NAKACHE | Ad Th 9c | | 8.9M || POT: 1,100,000
+[0:21:06] ADKINS | Jd 8d 7c 4c | RAISE TO 600K | 22M ; NAKACHE | Ad Th 9c 2h | FOLD | 8.9M ; NGUYEN | ?? ?? || POT: 1,100,000
+[0:21:08] BOWERS | ?? ?? ; ADKINS | Jd 8d 7c 4c | RAISE TO 600K | 22M ; NGUYEN | As 8c 5d 2d | FOLD | 4.4M || POT: 1,100,000
+[0:21:10] BOWERS | Tc 7h 7d ; ADKINS | Jd 8d 7c 4c | RAISE TO 600K | 22M || POT: 1,100,000
+[0:21:12] BOWERS | Tc 7h 7d | | 12M ; ADKINS | Jd 8d 7c 4c | RAISE TO 600K | 22M || POT: 1,100,000
+[0:21:16] BOWERS | Tc 7h 7d 4d | FOLD | 12M ; LAHMANI | 9s 9d 7s | ? ; ADKINS | Jd 8d 7c 4c | RAISE TO 600K | 22M || POT: 1,100,000
+[0:21:18] LAHMANI | 9s 9d 7s | | 1.3M ; ADKINS | Jd 8d 7c 4c | RAISE TO 600K | 22M || POT: 1,100,000
+[0:21:30] LAHMANI | 9s 9d 7s 6h | FOLD | 1.3M ; ADKINS | Jd 8d 7c 4c | ✓ 500K | 23M || POT: 1,100,000
+[0:21:36] TABLE: HEADER: BLINDS 100K/200K - 200K ; ADKINS 22,950,000 BB ; NAKACHE 8,850,000 ; NGUYEN 4,375,000 ; BOWERS 11,675,000 D ; LAHMANI 1,250,000 SB ||  Monkey Fitt
+[0:21:36] -
+[0:22:14] NAKACHE | Js ?? | ? || POT: 500,000
+[0:22:16] NAKACHE | Js 8c 7h | | 8.9M || POT: 500,000
+[0:22:20] NAKACHE | Js 8c 7h 3d | FOLD | 8.9M ; NGUYEN | ?? ?? || POT: 500,000
+[0:22:22] NGUYEN | As Qh 7c || POT: 500,000
+[0:22:24] NGUYEN | As ????? Qh 7c | | 4.4M || POT: 500,000
+[0:22:26] NGUYEN | As qs Qh 7c | | 4.4M || POT: 500,000
+[0:22:28] NGUYEN | As Qh 7c | | 4.4M || POT: 500,000
+[0:22:34] NGUYEN | As Qh 7c 6s | RAISE TO 400K | 4M ; BOWERS | Kd Kc 5d | ? || POT: 900,000
+[0:22:36] NGUYEN | As qs Qh 7c 6s | RAISE TO 400K | 4M ; BOWERS | Kd Kc 5d ?? | | 12M || POT: 900,000
+[0:22:38] NGUYEN | As Qh 7c 6s | RAISE TO 400K | 4M ; BOWERS | Kd Kc 5d | | 12M || POT: 900,000
+[0:22:52] NGUYEN | As, Qh, 7c, 6s | RAISE TO 400K | 4M ; BOWERS | Kd, Kc, 5d | | 12M || POT: 900,000
+[0:22:54] LAHMANI | ?? ?? ; NGUYEN | As Qh 7c 6s | RAISE TO 400K | 4M ; BOWERS | Kd Kc 5d 4h | FOLD | 12M || POT: 900,000
+[0:22:56] LAHMANI | Ad Ts Tc ; NGUYEN | As Qh 7c 6s | RAISE TO 400K | 4M || POT: 900,000
+[0:22:58] ADKINS | Qc Jh 8h ; NGUYEN | As Qh 7c 6s | RAISE TO 400K | 4M || POT: 900,000
+[0:23:00] ADKINS | Qc Jh 8h | | 23M ; NGUYEN | As Qh 7c 6s | RAISE TO 400K | 4M || POT: 900,000
+[0:23:12] ADKINS | Qc Jh 8h 7s | CALL 200K | 22M ; NGUYEN | As Qh 7c 6s | RAISE TO 400K | 4M || POT: 1,100,000
+[0:23:18] -
+[0:23:22] ADKINS | Qc Jh 8h | | 22M ; NGUYEN | As Qh 7c 6s | | 4M || BOARD: Qs 4s 8s ; POT: 1,100,000
+[0:23:28] ADKINS | Qc Jh 8h 7s | CHECK | 22M ; NGUYEN | As Qh 7c | | 4M || BOARD: Qs 4s 8s ; POT: 1,100,000
+[0:23:36] ADKINS | Qc Jh 8h | CHECK | 22M ; NGUYEN | As Qh 7c 6s | BET 600K | 3.4M || BOARD: Qs 4s 8s ; POT: 1,700,000
+[0:23:54] ADKINS | Qc Jh 8h 7s | CALL 600K | 22M ; NGUYEN | As Qh 7c 6s | BET 600K | 3.4M || BOARD: Qs 4s 8s ; POT: 2,300,000
+[0:23:56] -
+[0:24:00] ADKINS | Qc Jh 8h | | 22M ; NGUYEN | As Qh 7c 6s | | 3.4M || BOARD: Qs 4s 8s 9d ; POT: 2,300,000
+[0:24:10] ADKINS | Qc Jh 8h 7s | CHECK | 22M ; NGUYEN | As Qh 7c | | 3.4M || BOARD: Qs 4s 8s 9d ; POT: 2,300,000
+[0:24:32] ADKINS | Qc Jh 8h | CHECK | 22M ; NGUYEN | As Qh 7c 6s | BET 2.3M | 1.1M || BOARD: Qs 4s 8s 9d ; POT: 4,600,000
+[0:24:34] ADKINS | Qc Jh 8h 7s | FOLD | 22M ; NGUYEN | As Qh 7c 6s | ✓ 1.3M | 5.7M || BOARD: Qs 4s 8s 9d ; POT: 4,600,000
+[0:24:38] -
+[0:24:42] TABLE: HEADER: BLINDS 100K / 200K - 200K ; ADKINS 21,750,000 SB ; NAKACHE 8,850,000 BB ; NGUYEN 5,675,000 ; BOWERS 11,675,000 ; LAHMANI 1,150,000 D ||  OCTOPI POKER
+[0:25:12] NGUYEN | Th Td 9d || POT: 500,000
+[0:25:14] NGUYEN | Th Td 9d | | 5.7M || POT: 500,000
+[0:25:22] NGUYEN | Th Td 9d 6s | FOLD | 5.7M ; BOWERS | Ad ?? | ?? || POT: 500,000
+[0:25:24] BOWERS | Ah Kc 5h | | 12M || POT: 500,000
+[0:25:30] BOWERS | Ah Kc 5h | ?? | 12M || POT: 500,000
+[0:25:32] BOWERS | Ah Kc 5h 3d | RAISE TO 400K | 11M ; LAHMANI | ?? ?? ?? || POT: 900,000
+[0:25:34] BOWERS | Ah Kc 5h 3d | RAISE TO 400K | 11M ; LAHMANI | Ad Kh 9c || POT: 900,000
+[0:25:36] ADKINS | 8h 6h 3c ; BOWERS | Ah Kc 5h 3d | RAISE TO 400K | 11M || POT: 900,000
+[0:25:38] ADKINS | 8h 6h 3c | | 22M ; BOWERS | Ah Kc 5h 3d | RAISE TO 400K | 11M || POT: 900,000
+[0:25:40] ADKINS | 8h 6h 3c 2s | FOLD | 22M ; NAKACHE | ?? ?? ?? ; BOWERS | Ah Kc 5h 3d | RAISE TO 400K | 11M || POT: 900,000
+[0:25:42] NAKACHE | Jc Td 9s ; BOWERS | Ah Kc 5h 3d | RAISE TO 400K | 11M || POT: 900,000
+[0:25:44] NAKACHE | Jc Tc 9s | | 8.5M ; BOWERS | Ah Kc 5h 3d | RAISE TO 400K | 11M || POT: 900,000
+[0:26:00] NAKACHE | Jc Td 9s | | 8.5M ; BOWERS | Ah Kc 5h 3d | RAISE TO 400K | 11M || POT: 900,000
+[0:26:02] NAKACHE | Jc Th 9s 2c | CALL 200K | 8.3M ; BOWERS | Ah Kc 5h 3d | RAISE TO 400K | 11M || POT: 1,100,000
+[0:26:04] Nakache | Jc Tc 9s 2c | CALL 200K | 8.3M ; Bowers | Ah Kc 5h 3d | RAISE TO 400K | 11M || POT: 1,100,000
+[0:26:06] NAKACHE | Jc Td 9s 2c | CALL 200K | 8.3M ; BOWERS | Ah Kc 5h 3d | RAISE TO 400K | 11M || POT: 1,100,000
+[0:26:08] NAKACHE | Jc Th 9s 2c | CALL 200K | 8.3M ; BOWERS | Ah Kc 5h 3d | RAISE TO 400K | 11M || POT: 1,100,000
+[0:26:10] -
+[0:26:14] NAKACHE | Jc Ts 9s | | 8.3M ; BOWERS | Ah Kc 5h 3d | | 11M || BOARD: Ac 5d 6d ; POT: 1,100,000
+[0:26:16] NAKACHE | Jc Td 9s | | 8.3M ; BOWERS | Ah Kc 5h 3d | | 11M || BOARD: Ac 5d 6d ; POT: 1,100,000
+[0:26:18] NAKACHE | Jc Tc 9s | | 8.3M ; BOWERS | Ah Kc 5h 3d | | 11M || BOARD: Ac 5d 6d ; POT: 1,100,000
+[0:26:20] NAKACHE | Jc Td 9s 2c | CHECK | 8.3M ; BOWERS | Ah Kc 5h | | 11M || BOARD: Ac 5d 6d ; POT: 1,100,000
+[0:26:22] NAKACHE | Jc Tc 9s 2c | CHECK | 8.3M ; BOWERS | Ah Kc 5h | | 11M || BOARD: Ac 5d 6d ; POT: 1,100,000
+[0:26:34] NAKACHE | Jc Td 9s | CHECK | 8.3M ; BOWERS | Ah Kc 5h 3d | BET 900K | 10M || BOARD: Ac 5d 6d ; POT: 2,000,000
+[0:26:38] NAKACHE | Jc Tc 9s | CHECK | 8.3M ; BOWERS | Ah Kc 5h 3d | BET 900K | 10M || BOARD: Ac 5d 6d ; POT: 2,000,000
+[0:26:40] NAKACHE | Jc Tc 9s 2c | FOLD | 8.3M ; BOWERS | Ah Kc 5h 3d | ✓ 700K | 12M || BOARD: Ac 5d 6d ; POT: 2,000,000
+[0:26:44] NAKACHE | Jc Td 9s 2c | FOLD | 8.3M ; BOWERS | Ah Kc 5h 3d | ✓ 700K | 12M || BOARD: Ac 5d 6d ; POT: 2,000,000
+[0:26:46] -
+[0:26:48] TABLE: HEADER: BLINDS 100K / 200K - 200K ; ADKINS 21,650,000 D ; NAKACHE 8,250,000 SB ; NGUYEN 5,675,000 BB ; BOWERS 12,375,000 ; LAHMANI 1,150,000 ||  MonkeyTilt
+[0:27:24] BOWERS | ?? ?? || POT: 500,000
+[0:27:26] BOWERS | ?? ?? | | 12M || POT: 500,000
+[0:27:28] LAHMANI | Jh 8h 2h | ?? | ?? || POT: 500,000
+[0:27:30] LAHMANI | Jh 8h 2h 2d | FOLD | 1.2M ; ADKINS | 9c 5h 4h || POT: 500,000
+[0:27:32] ADKINS | 9c 5h 4h | | 22M || POT: 500,000
+[0:27:40] NAKACHE | Ad Ts Tc ; ADKINS | 9c 5h 4h 3c | RAISE TO 600K | 21M || POT: 1,100,000
+[0:27:42] NAKACHE | Ad Ts Tc | | 8.2M ; ADKINS | 9c 5h 4h 3c | RAISE TO 600K | 21M || POT: 1,100,000
+[0:27:44] NAKACHE | Ad Th Tc | | 8.2M ; ADKINS | 9c 5h 4h 3c | RAISE TO 600K | 21M || POT: 1,100,000
+[0:27:50] NAKACHE | Ad Ts Tc 7h | FOLD | 8.2M ; NGUYEN | ?? ?? ?? ; ADKINS | 9c 5h 4h 3c | RAISE TO 600K | 21M || POT: 1,100,000
+[0:27:52] NGUYEN | 9s 6s 5d ; ADKINS | 9c 5h 4h 3c | RAISE TO 600K | 21M || POT: 1,100,000
+[0:27:54] NGUYEN | 9s 6s 5d | | 5.3M ; ADKINS | 9c 5h 4h 3c | RAISE TO 600K | 21M || POT: 1,100,000
+[0:28:12] NGUYEN | 9s 6s 5d 2? | C | 4.9 ; ADKINS | 9c 5h 4h 3c | RAISE TO 600K | 21M || POT: 1,?
+[0:28:14] NGUYEN | 9s 6s 5d 2c | CALL 400K | 4.9M ; ADKINS | 9c 5h 4h 3c | RAISE TO 600K | 21M || POT: 1,500,000
+[0:28:18] -
+[0:28:24] NGUYEN | 9s 6s 5d | | 4.9M ; ADKINS | 9c 5h 4h 3c | | 21M || BOARD: Jc 3d Kh ; POT: 1,500,000
+[0:28:26] NGUYEN | 9s 6s 5d 2c | CHECK | 4.9M ; ADKINS | 9c 5h 4h | | 21M || BOARD: Jc 3d Kh ; POT: 1,500,000
+[0:28:36] NGUYEN | 9s 6s 5d 2c | CHECK | 4.9M ; ADKINS | 9c 5h 4h 3c | CHECK | 21M || BOARD: Jc 3d Kh ; POT: 1,500,000
+[0:28:38] -
+[0:28:42] NGUYEN | 9s 6s 5d | | 4.9M ; ADKINS | 9c 5h 4h 3c | | 21M || BOARD: Jc 3d Kh 6h ; POT: 1,500,000
+[0:28:50] NGUYEN | 9s 6s 5d 2c | CHECK | 4.9M ; ADKINS | 9c 5h 4h | | 21M || BOARD: Jc 3d Kh 6h ; POT: 1,500,000
+[0:29:08] NGUYEN | 9s 6s 5d 2c | CHECK | 4.9M ; ADKINS | 9c 5h 4h 3? | BE | 20? || BOARD: Jc 3d Kh 6h ; POT: 2,
+[0:29:10] NGUYEN | 9s 6s 5d | CHECK | 4.9M ; ADKINS | 9c 5h 4h 3c | BET 750K | 20M || BOARD: Jc 3d Kh 6h ; POT: 2,250,000
+[0:29:20] NGUYEN | 9s 6s 5d 2c | FOLD | 4.9M ; ADKINS | 9c 5h 4h 3c | ✓ 900K | 23M || BOARD: Jc 3d Kh 6h ; POT: 2,250,000
+[0:29:26] -
+[0:30:06] TABLE: HEADER: BLINDS 100K/200K - 200K ; ADKINS 22,550,000 ; NAKACHE 8,150,000 D ; NGUYEN 4,875,000 SB ; BOWERS 12,375,000 BB ; LAHMANI 1,150,000 ||  2024 WSOP - $10K POT-LIMIT OMAHA
+[0:30:06] LAHMANI | Ah 7s 7c | | 1.2M || POT: 500,000
+[0:30:10] LAHMANI | Ah 7s 7c 4c | FOLD | 1.2M ; ADKINS | Ad Ac Qd || POT: 500,000
+[0:30:12] ADKINS | Ad Ac Qd | | 23M || POT: 500,000
+[0:30:20] ADKINS | Ad Ac Qd Jd | RAISE TO 600K | 22M ; NAKACHE | ?? ?? || POT: 1,100,000
+[0:30:22] ADKINS | Ad Ac Qd Jd | RAISE TO 600K | 22M ; NAKACHE | Qh Js Td || POT: 1,100,000
+[0:30:24] ADKINS | Ad Ac Qd Jd | RAISE TO 600K | 22M ; NAKACHE | Qh Js Td | | 8.2M || POT: 1,100,000
+[0:30:38] ADKINS | Ad Ac Qd Jd | RAISE TO 600K | 22M ; NAKACHE | Qh Js Td 5s | FOL | 8.2M || POT: 1,100,000
+[0:30:40] NGUYEN | Kc Tc 8d | ? | ? ; ADKINS | Ad Ac Qd Jd | RAISE TO 600K | 22M || POT: 1,100,000
+[0:30:42] NGUYEN | Kc Tc 8d | | 4.8M ; ADKINS | Ad Ac Qd Jd | RAISE TO 600K | 22M || POT: 1,100,000
+[0:30:44] NGUYEN | Kc Tc 8d 8c | FOLD | 4.8M ; BOWERS | ?? ?? ?? ; ADKINS | Ad Ac Qd Jd | RAISE TO 600K | 22M || POT: 1,100,000
+[0:30:46] BOWERS | Ks Qs Jc 5? | F ; ADKINS | Ad Ac Qd Jd | 2 || POT: 1,100,000
+[0:30:48] BOWERS | Ks Qs Jc 5d | FOLD | 12M ; ADKINS | Ad Ac Qd Jd | ✓ 500K | 23M || POT: 1,100,000
+[0:30:54] TABLE: HEADER: BLINDS 100K / 200K - 200K ; ADKINS 23,050,000 ; NAKACHE 8,150,000 ; NGUYEN 4,775,000 D ; BOWERS 11,975,000 SB ; LAHMANI 1,150,000 BB ||  Mothers Milk
+[0:30:54] -
+[0:31:28] ADKINS | Ac Ah || POT: 500,000
+[0:31:30] ADKINS | Ac Jc 6s | | 23M || POT: 500,000
+[0:31:44] ADKINS | Ac Jc 6s 6h | RAISE TO 700K | 22M ; NAKACHE | ?? ?? ?? || POT: 1,200,000
+[0:31:46] ADKINS | Ac Jc 6s 6h | RAISE TO 700K | 22M ; NAKACHE | Ks Qd 4c || POT: 1,200,000
+[0:31:48] ADKINS | Ac Jc 6s 6h | RAISE TO 700K | 22M ; NAKACHE | Ks Qd 4c 3s | FOLD | 8.2M || POT: 1,200,000
+[0:31:50] ADKINS | Ac Jc 6s 6h | RAISE TO 700K | 22M ; NGUYEN | Td 8h 4s || POT: 1,200,000
+[0:31:52] ADKINS | Ac Jc 6s 6h | RAISE TO 700K | 22M ; NGUYEN | Td 8h 4s 3d | FOLD | 4.8M || POT: 1,200,000
+[0:31:54] BOWERS | Kh 8d 7h ; ADKINS | Ac Jc 6s 6h | RAISE TO 700K | 22M || POT: 1,200,000
+[0:31:56] LAHMANI | Qs 7s 5s ; ADKINS | Ac Jc 6s 6h | RAISE TO 700K | 22M || POT: 1,200,000
+[0:31:58] LAHMANI | Qs 7s 5s | | 750K ; ADKINS | Ac Jc 6s 6h | RAISE TO 700K | 22M || POT: 1,200,000
+[0:32:00] LAHMANI | Qs 7s 5s 5d | FOLD | 750K ; ADKINS | Ac Jc 6s 6h | ✓ 500K | 24M || POT: 1,200,000
+[0:32:08] LAHMANI | Qs 7s 5s 5d | FOLD | 750K ; ADKINS | Ac Jc 6s 6h | ✓ 500K | 24M || 
+[0:32:10] -
+[0:32:42] TABLE: HEADER: BLINDS 100K/200K - 200K ; ADKINS 23,550,000 BB ; NAKACHE 8,150,000 ; NGUYEN 4,775,000 ; BOWERS 11,875,000 D ; LAHMANI 750,000 SB || 
+[0:32:50] NAKACHE | Ac Jd 2d || POT: 500,000
+[0:32:52] NAKACHE | Ac Jd 2d | | 8.2M || POT: 500,000
+[0:33:04] NAKACHE | Ac Jd 2d 2c | CALL | 8M || POT: 700,0
+[0:33:06] NAKACHE | Ac Jd 2d 2c | CALL 200K | 8M ; NGUYEN | Kh Td 5d ?? || POT: 700,000
+[0:33:08] NAKACHE | Ac Jd 2d 2c | CALL 200K | 8M ; NGUYEN | Kh Td 5d ?? | | 4.8M || POT: 700,000
+[0:33:10] NAKACHE | Ac Jd 2d 2c | CALL 200K | 8M ; NGUYEN | Kh Td 5d 4s | FOLD | 4.8M ; BOWERS | ?? ?? ?? || POT: 700,000
+[0:33:12] NAKACHE | Ac Jd 2d 2c | CALL 200K | 8M ; BOWERS | As Qs Js | ? | ? || POT: 700,000
+[0:33:14] NAKACHE | Ac Jd 2d 2c | CALL 200K | 8M ; BOWERS | As Qs Js | | 12M || POT: 700,000
+[0:33:24] LAHMANI | ?? ?? ; NAKACHE | Ac 2d Jd 2c | CALL 200K | 8M ; BOWERS | As Jh Qs 5h Js | CALL 200K | 12M || POT: 900,000
+[0:33:26] LAHMANI | Kd 8c 6s 3c | FOLD ; NAKACHE | Ac Jd 2d 2c | CALL 200K | 8M ; BOWERS | As Qs Js 5h | CALL 200K | 12M || POT: 900,000
+[0:33:28] ADKINS | Kc Qh 9c | - ; NAKACHE | Ac Jd 2d 2c | CALL 200K | 8M ; BOWERS | As Qs Js 5h | CALL 200K | 12M || POT: 900,000
+[0:33:30] ADKINS | Kc Qh 9c | | 23M ; NAKACHE | Ac Jd 2d 2c | CALL 200K | 8M ; BOWERS | As Qs Js 5h | CALL 200K | 12M || POT: 900,000
+[0:33:38] ADKINS | Kc Qh 9c 8d | CHECK | 23M ; NAKACHE | Ac Jd 2d 2c | CALL 200K | 8M ; BOWERS | As Qs Js 5h | CALL 200K | 12M || POT: 900,000
+[0:33:46] -
+[0:33:50] ADKINS | Kc Qh 9c | | 23M ; NAKACHE | Ac Jd 2d 2c | | 8M ; BOWERS | As Qs Js 5h | | 12M || BOARD: 4h Ah 4c ; POT: 900,000
+[0:33:58] ADKINS | Kc Qh 9c 8d | CHECK | 23M ; NAKACHE | Ac Jd 2d | | 8M ; BOWERS | As Qs Js 5h | | 12M || BOARD: 4h Ah 4c ; POT: 900,000
+[0:34:10] ADKINS | Kc Qh 9c 8d | CHECK | 23M ; NAKACHE | Ac Jd 2d 2c | CHECK | 8M ; BOWERS | As Qs Js | | 12M || BOARD: 4h Ah 4c ; POT: 900,000
+[0:34:20] ADKINS | Kc Qh 9c | CHECK | 23M ; NAKACHE | Ac Jd 2d 2c | CHECK | 8M ; BOWERS | As Qs Js 5h | BET 200K | 11M || BOARD: 4h Ah 4c ; POT: 1,100,000
+[0:34:22] ADKINS | Kc Qh 9c 8d | FOLD | 23M ; NAKACHE | Ac Jd 2d | CHECK | 8M ; BOWERS | As Qs Js 5h | BET 200K | 11M || BOARD: 4h Ah 4c ; POT: 1,100,000
+[0:34:24] NAKACHE | Ac Jd 2d | CHECK | 8M ; BOWERS | As Qs Js 5h | BET 200K | 11M || BOARD: 4h Ah 4c ; POT: 1,100,000
+[0:34:34] NAKACHE | Ac Jd 2d 2c | CALL 200K | 7.8M ; BOWERS | As Qs Js 5h | BET 200K | 11M || BOARD: 4h Ah 4c ; POT: 1,300,000
+[0:34:38] -
+[0:34:42] NAKACHE | Ac Jd 2d | | 7.8M ; BOWERS | As Qs Js 5h | | 11M || BOARD: 4h Ah 4c Ks ; POT: 1,300,000
+[0:34:48] NAKACHE | Ac Jd 2d 2c | CHECK | 7.8M ; BOWERS | As Qs Js | | 11M || BOARD: 4h Ah 4c Ks ; POT: 1,300,000
+[0:34:52] NAKACHE | Ac Jd 2d 2c | CHECK | 7.8M ; BOWERS | As Qs Js | ?? | 11M || BOARD: 4h Ah 4c Ks ; POT: 1,300,000
+[0:34:54] -
+[0:34:58] NAKACHE | Ac Jd 2d | | 7.8M ; BOWERS | As Qs Js 5h | | 11M || BOARD: 4h Ah 4c Ks Jc ; POT: 1,300,000
+[0:35:08] NAKACHE | Ac Jd 2d 2c | 250K | 8.4M ; BOWERS | As Qs Js 5h | 250K | 12M || BOARD: 4h Ah 4c Ks Jc ; POT: 1,300,000
+[0:35:10] NAKACHE | Ac Jd 2d 2c | ✓ 250K | 8.4M ; BOWERS | As Qs Js 5h | ✓ 250K | 12M || BOARD: 4h Ah 4c Ks Jc ; POT: 1,300,000
+[0:35:22] -
+[0:35:24] TABLE: HEADER: BLINDS 100K / 200K - 200K ; ADKINS 23,150,000 SB ; NAKACHE 8,400,000 BB ; NGUYEN 4,775,000 ; BOWERS 12,125,000 ; LAHMANI 650,000 D ||  GG POKER
+[0:35:58] JONATHAN BO | ?? | ?? || 
+[0:36:00] Jonathan Bo... | ?? ?? || 
+[0:36:02] -
+[0:36:14] NGUYEN | ?? ?? || 
+[0:36:16] NGUYEN | Ad Tc 5s || POT: 500,000
+[0:36:18] NGUYEN | Ad Tc 5s | | 4.8M || POT: 500,000
+[0:36:20] NGUYEN | Ad Tc 5s 5c | FOLD | 4.8M ; BOWERS | ?? ?? || POT: 500,000
+[0:36:22] Bowers | Jd 7h 6h || POT: 500,000
+[0:36:24] BOWERS | Jd 7h 6h | | 12M || POT: 500,000
+[0:36:26] BOWERS | Jd 7h 6h 2h | FOLD | 12M ; LAHMANI | ?? ?? ?? || POT: 500,000
+[0:36:28] LAHMANI | Kh Jc 9s || POT: 500,000
+[0:36:30] LAHMANI | Kh Jc 9s | ?? | 650K || POT: 500,000
+[0:36:32] LAHMANI | Kh Jc 9s | | 650K || POT: 500,000
+[0:36:40] ADKINS | Qs 5h 5d || POT: 500,000
+[0:36:42] ADKINS | Qs 5h 5d | | 23M || POT: 500,000
+[0:36:52] ADKINS | Qs 5h 5d 2c | FOLD | 23M ; NAKACHE | ?? ?? ?? ?? | ✓ 100K || POT: 500,000
+[0:36:54] ADKINS | Qs 5h 5d 2c | FOLD | 23M ; NAKACHE | Js Jh 9c 3h | 100K || POT: 500,000
+[0:36:56] ADKINS | Qs 5h 5d 2c | FOLD | 23M ; NAKACHE | Js Jh 9c 3h | ✓ 100K | 8.5M || POT: 500,000
+[0:36:58] -
+[0:37:00] TABLE: HEADER: BLINDS 100K / 200K - 200K ; ADKINS 23,050,000 D ; NAKACHE 8,500,000 SB ; NGUYEN 4,775,000 BB ; BOWERS 12,125,000 ; LAHMANI 650,000 || 
+[0:37:42] BOWERS | ?? ?? || 
+[0:37:44] BOWERS | Kd Td 9d | ?? | ?? ; BOWERS | Kd Td 9d || POT: 500,000
+[0:37:46] Bowers | Kd Td 9d | | 12M || POT: 500,000
+[0:37:48] LAHMANI | 8h 4s 3h || POT: 500,000
+[0:37:50] LAHMANI | 8h 4s 3h | | 650K || POT: 500,000
+[0:37:52] LAHMANI | 8h 4s 3h 2s | FOLD | 650K ; ADKINS | ?? ?? || POT: 500,000
+[0:37:54] ADKINS | ?? ?? || POT: 500,000
+[0:37:56] ADKINS | | | 23M || POT: 500,000
+[0:37:58] ADKINS | ?? ?? | | 23M || POT: 500,000
+[0:38:02] NAKACHE | 8c ?? ; ADKINS | ?? ?? | RAISE TO 600K | 22M || POT: 1,100,000
+[0:38:04] NAKACHE | 8c 7s 6h | | 8.4M ; ADKINS | ?? ?? | RAISE TO 600K | 22M || POT: 1,100,000
+[0:38:10] NAKACHE | 8c 7s 6h 6d | FOLD | 8.4M ; NGUYEN | Ad ?? | ?? ; ADKINS | ?? ?? ?? ?? | RAISE TO 600K | 22M || POT: 1,100,000
+[0:38:12] NGUYEN | Ad 6c 5s | | 4.4M ; ADKINS | ?? ?? ?? ?? | RAISE TO 600K | 22M || POT: 1,100,000
+[0:38:24] NGUYEN | Ad 6c 5s | | 4.4M ; ADKINS | Jh ?? | RAISE TO 600K | 22M || POT: 1,100,000
+[0:38:26] NGUYEN | Ad 6c 5s | | 4.4M ; ADKINS | Jh Tc 9c 7c | RAISE TO 600K | 22M || POT: 1,100,000
+[0:38:28] NGUYEN | Ad 6c 5s 3d | CALL 400K | 4M ; ADKINS | Jh Tc 9c 7c | RAISE TO 600K | 22M || POT: 1,500,000
+[0:38:34] -
+[0:38:38] NGUYEN | Ad 6c 5s | | 4M ; ADKINS | Jh Tc 9c 7c | | 22M || BOARD: 3c 7d Qd ; POT: 1,500,000
+[0:38:40] NGUYEN | Ad 6c 5s |  | 4M ; ADKINS | Jh Tc 9c 7c |  | 22M || BOARD: 3c 7d Qd ; POT: 1,500,000
+[0:38:42] NGUYEN | Ad 6c 5s 3d | CHECK | 4M ; ADKINS | Jh Tc 9c | | 22M || BOARD: 3c 7d Qd ; POT: 1,500,000
+[0:38:52] NGUYEN | Ad 6c 5s | CHECK | 4M ; ADKINS | Jh Tc 9c 7c | BET 500K | 22M || BOARD: 3c 7d Qd ; POT: 2,000,000
+[0:39:12] NGUYEN | Ad 6c 5s 3d | CALL 500K | 3.5M ; ADKINS | Jh Tc 9c 7c | BET 500K | 22M || BOARD: 3c 7d Qd ; POT: 2,500,000
+[0:39:14] -
+[0:39:18] NGUYEN | Ad 6c 5s | | 3.5M ; ADKINS | Jh Tc 9c 7c | | 22M || BOARD: 3c 7d Qd 2c ; POT: 2,500,000
+[0:39:22] NGUYEN | Ad 6c 5s 3d | CHECK | 3.5M ; ADKINS | Jh Tc 9c | | 22M || BOARD: 3c 7d Qd 2c ; POT: 2,500,000
+[0:39:44] NGUYEN | Ad 6c 5s 3d | CHECK | 3.5M ; ADKINS | Jh Tc 9c 7c | CHECK | 22M || BOARD: 3c 7d Qd 2c ; POT: 2,500,000
+[0:39:46] -
+[0:39:50] NGUYEN | Ad 6c 5s | | 3.5M ; ADKINS | Jh Tc 9c 7c | | 22M || BOARD: 3c 7d Qd 2c 7h ; POT: 2,500,000
+[0:40:00] NGUYEN | Ad 6c 5s 3d | CHECK | 3.5M ; ADKINS | Jh Tc 9c | | 22M || BOARD: 3c 7d Qd 2c 7h ; POT: 2,500,000
+[0:40:24] NGUYEN | Ad 6c 5s | CHECK | 3.5M ; ADKINS | Jh Tc 9c 7c | BET 1.3M | 21M || BOARD: 3c 7d Qd 2c 7h ; POT: 3,800,000
+[0:40:44] NGUYEN | Ad 6c 5s 3d | FOLD | 3.5M ; ADKINS | Jh Tc 9c 7c | ✓ 1.4M | 24M || BOARD: 3c 7d Qd 2c 7h ; POT: 3,800,000
+[0:40:48] -
+[0:41:30] TABLE: HEADER: BLINDS 100K / 200K - 200K ; ADKINS 24,450,000 ; NAKACHE 8,400,000 D ; NGUYEN 3,475,000 SB ; BOWERS 12,125,000 BB ; LAHMANI 650,000 ||  2024 WSOP - $10K POT-LIMIT OMAHA
+[0:41:30] LAHMANI | Ks Qd Th || POT: 500,000
+[0:41:32] LAHMANI | Ks Qd Th | | 650K || POT: 500,000
+[0:41:38] LAHMANI | Ks Qd Th 3d | ALL IN 650K ; ADKINS | Jc 9d 6s || POT: 1,150,000
+[0:41:40] LAHMANI | Ks Qd Th 3d | ALL IN 650K ; ADKINS | Jc 9d 6s | | 24M || POT: 1,150,000
+[0:41:42] LAHMANI | Ks Qd Th 3d | ALL IN 650K ; ADKINS | Jc 9d 6s 4c | FOLD | 24M ; NAKACHE | ?? ?? || POT: 1,150,000
+[0:41:44] LAHMANI | Ks Qd | ALL IN 650K ; NAKACHE | Ts 9c 7c || POT: 1,150,000
+[0:41:46] LAHMANI | Ks Qd | ALL IN 650K ; NAKACHE | Ts 9c 7c | | 8.4M || POT: 1,150,000
+[0:41:48] LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c || POT: 1,150,000
+[0:41:50] LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c ?? | | 8.4M || POT: 1,150,000
+[0:42:00] LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c | | 8.4M || POT: 1,150,000
+[0:42:02] LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c | |8.4M || POT: 1,150,000
+[0:42:04] LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c ?? | | 8.4M || POT: 1,150,000
+[0:42:08] LAHMANI | Ks Qd | ALL IN 650K ; NAKACHE | Ts 9c 7c | | 8.4M || POT: 1,150,000
+[0:42:10] LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c ?? | |8.4M || POT: 1,150,000
+[0:42:12] LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c ?? | | 8.4M || POT: 1,150,000
+[0:42:14] LAHMANI | Ks Qd | ALL IN 650K ; NAKACHE | Ts 9c 7c | | 8.4M ; LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c | | 8.4M || POT: 1,150,000
+[0:42:16] LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c ?? || POT: 1,150,000
+[0:42:18] LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c 6h | CALL 650K | 7.8M || POT: 1,800,000
+[0:42:20] NGUYEN | Qh Js 8h ; LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c 6h | CALL 650K | 7.8M || POT: 1,800,000
+[0:42:22] NGUYEN | Qh Js 8h | | 3.4M ; LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c 6h | CALL 650K | 7.8M || POT: 1,800,000
+[0:42:34] NGUYEN | Qh Js 8h 6d | CALL 550K | 2.8M ; BOWERS | 9s 8c 7h ; LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c 6h | CALL 650K | 7.8M || POT: 2,350,000
+[0:42:36] NGUYEN | Qh Js 8h 6d | CALL 550K | 2.8M ; BOWERS | 9s 8c 7h 3c | CALL 450K | 11M ; LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c 6h | CALL 650K | 7.8M || POT: 2,800,000
+[0:42:58] -
+[0:43:02] NGUYEN | Qh Js 8h | | 2.8M ; BOWERS | 9s 8c 7h 3c | | 11M ; LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c 6h | | 7.8M || BOARD: Ah 5c 6c ; POT: 2,800,000
+[0:43:08] NGUYEN | Qh Js 8h 6d | CHECK | 2.8M ; BOWERS | 9s 8c 7h | | 11M ; LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c 6h | | 7.8M || BOARD: Ah 5c 6c ; POT: 2,800,000
+[0:43:10] NGUYEN | Qh Js 8h 6d | CHECK | 2.8M ; BOWERS | 9s 8c 7h 3c | CHECK | 11M ; LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c | | 7.8M || BOARD: Ah 5c 6c ; POT: 2,800,000
+[0:43:28] NGUYEN | Qh Js 8h | CHECK | 2.8M ; BOWERS | 9s 8c 7h 3c | CHECK | 11M ; LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c 6h | BET 600K | 7.2M || BOARD: Ah 5c 6c ; POT: 3,400,000
+[0:43:30] TABLE: HEADER: BLINDS 100K/200K - 200K ; ADKINS 24,450,000 D ; NAKACHE 8,400,000 ; NGUYEN 3,475,000 SB ; BOWERS 12,125,000 BB ; LAHMANI 650,000 ; HEADER: BLINDS 100K/200K - 200K ; ADKINS 24,450,000 ; NAKACHE 8,400,000 D ; NGUYEN 3,475,000 SB ; BOWERS 12,125,000 BB ; LAHMANI 650,000 ||  2024 WSOP - $10K POT-LIMIT OMAHA
+[0:43:30] NGUYEN | Qh Js 8h 6h | FC | 2.8M ; BOWERS | 9s 8c 7h 3c | CHECK | 11M ; LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c 6h | BET 600K | 7.2M || BOARD: Ah 5c 6c ; POT: 3,400,000
+[0:43:32] BOWERS | 9s 8c 7h | CHECK | 11M ; LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c 6h | BET 600K | 7.2M || BOARD: Ah 5c 6c ; POT: 3,400,000
+[0:43:36] TABLE: HEADER: BLINDS 100K / 200K - 200K ; ADKINS 24,450,000 ; NAKACHE 8,400,000 D ; NGUYEN 3,475,000 SB ; BOWERS 12,125,000 BB ; LAHMANI 650,000 ||  2024 WSOP - $10K POT-LIMIT OMAHA
+[0:43:38] Bowers | 9s 8c 7h 3c | CALL 600K | 11M ; Lahmani | Ks Qd Th 3d | ALL IN 650K ; Nakache | Ts 9c 7c 6h | BET 600K | 7.2M || BOARD: As 5c 6c ; POT: 4,000,000
+[0:43:40] BOWERS | 9s 8c 7h 3c | CALL 600K | 11M ; LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c 6h | BET 600K | 7.2M || BOARD: Ah 5c 6c ; POT: 4,000,000
+[0:43:42] BOWERS | 9s 8c 7h 3c | CALL 600K | 11M ; LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c 6h | BET 600K | 7.2M || BOARD: As 5c 6c ; POT: 4,000,000
+[0:43:44] -
+[0:43:48] BOWERS | 9s 8c 7h | | 11M ; LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c 6h | | 7.2M || BOARD: Ah 5c 6c Jh ; POT: 4,000,000
+[0:44:04] BOWERS | 9s 8c 7h 3c | CHECK | 11M ; LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c 6h | CHECK | 7.2M || BOARD: Ah 5c 6c Jh ; POT: 4,000,000
+[0:44:06] -
+[0:44:10] BOWERS | 9s 8c 7h | | 11M ; LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c 6h | | 7.2M || BOARD: Ah 5c 6c Jh 4s ; POT: 4,000,000
+[0:44:30] BOWERS | 9s 8c 7h 3c | BET 800K | 9.9M ; LAHMANI | Ks Qd Th 3d | ALL IN 650K ; NAKACHE | Ts 9c 7c | | 7.2M || BOARD: Ah 5c 6c Jh 4s ; POT: 4,800,000
+[0:44:34] BOWERS | 9s 8c 7h 3c | 2.55M | 15M ; LAHMANI | Ks Qd Th 3d | ELIMINATED ; NAKACHE | Ts 9c 7c 6h | FOLD | 7.2M || BOARD: Ah 5c 6c Jh 4s ; POT: 2,800,00
+[0:44:36] BOWERS | 9s 8c 7h 3c | ✓ 2.55M | 15M ; LAHMANI | Ks Qd Th 3d | ELIMINATED || BOARD: Ah 5c 6c Jh 4s ; POT: 2,800,000
+[0:44:44] BOWERS | 9s 8c 7h 3c | ✓ 2.55M | 15M ; LAHMANI | Ks Qd Th 3d | ELIMINATED || POT: 2,800,000
+[0:44:46] -
+[0:44:48] TABLE: HEADER: BLINDS 100K / 200K - 200K ; ADKINS 24,450,000 BB ; NAKACHE 7,150,000 ; NGUYEN 2,825,000 D ; BOWERS 14,675,000 SB ||  OCTO
+[0:45:26]  || POT: 30,748
+[0:45:32]  || POT: 30,748 ; POT: 100,917 ; POT: 30,748 ; POT: 100,917
+[0:45:34]  || POT: 30,748 ; POT: 00,917
+[0:45:36]  || POT: 30,748
+[0:45:42] -
+[0:45:50] NAKACHE | Kh Qs Jh | | 7.2M || POT: 500,000
+[0:45:54] TABLE: HEADER: BLINDS 100K/200K - 200K ; ADKINS 24,450,000 BB ; NAKACHE 7,175,000 ; NGUYEN 2,850,000 D ; BOWERS 14,600,000 SB ||  2024 WSOP - $10K POT-LIMIT OMAHA
+[0:46:04] NAKACHE | Kh Qs Jh Jc | CALL 200K | 7M ; NGUYEN | 9s 7h 5c ?? || POT: 700,000
+[0:46:06] NAKACHE | Kh Qs Jh Jc | CALL 200K | 7M ; NGUYEN | 9s 7h 5c ?? | | 2.9M || POT: 700,000
+[0:46:10] NAKACHE | Kh Qs Jh Jc | CALL 200K | 7M ; NGUYEN | 9s 7h 5c 2d | FOLD | 2.9M || POT: 700,000
+[0:46:12] BOWERS | Js Ts 8d ; NAKACHE | Kh Qs Jh Jc | CALL 200K | 7M || POT: 700,000
+[0:46:14] BOWERS | Js Ts 8d | | 15M ; NAKACHE | Kh Qs Jh Jc | CALL 200K | 7M || POT: 700,000
+[0:46:20] BOWERS | Js Ts 8d 6s | CALL 100K | 14M ; ADKINS | As Ad Th ; NAKACHE | Kh Qs Jh Jc | CALL 200K | 7M || POT: 800,000
+[0:46:22] BOWERS | Js Ts 8d 6s | CALL 100K | 14M ; ADKINS | As Ad Th | | 24M ; NAKACHE | Kh Qs Jh Jc | CALL 200K | 7M || POT: 800,000
+[0:46:34] BOWERS | Js Ts 8d 6s | CALL 100K | 14M ; ADKINS | As Ad Th 3d | RAISE TO 800K | 23M ; NAKACHE | Kh Qs Jh ?? | CALL 200K | 7M || POT: 1,400,000
+[0:46:36] BOWERS | Js Ts 8d 6s | CALL 100K | 14M ; ADKINS | As Ad Th 3d | RAISE TO 800K | 23M ; NAKACHE | Kh Qs Jh | CALL 200K | 7M || POT: 1,400,000
+[0:46:48] BOWERS | Js Ts 8d 6s | CALL 100K | 14M ; ADKINS | As Ad Th 3d | RAISE TO 800K | 23M ; NAKACHE | Kh Qs Jh ?? | CALL 200K | 7M || POT: 1,400,000
+[0:46:52] BOWERS | Js Ts 8d | CALL 100K | 14M ; ADKINS | As Ad Th 3d | RAISE TO 800K | 23M ; NAKACHE | Kh Qs Jh Jc | CALL 600K | 6.4M || POT: 2,000,000
+[0:46:56] BOWERS | Js Ts 8d 6s | FOLD | 14M ; ADKINS | As Ad Th 3d | RAISE TO 800K | 23M ; NAKACHE | Kh Qs Jh Jc | CALL 600K | 6.4M || POT: 2,000,000
+[0:46:58] ADKINS | As Ad Th 3d | RAISE TO 800K | 23M ; NAKACHE | Kh Qs Jh Jc | CALL 600K | 6.4M || POT: 2,000,000
+[0:47:06] -
+[0:47:10] ADKINS | As Ad Th | | 23M ; NAKACHE | Kh Qs Jh Jc | | 6.4M || BOARD: 9c 2s 5d ; POT: 2,000,000
+[0:47:28] ADKINS | As Ad Th 3d | BET 700K | 23M ; NAKACHE | Kh Qs Jh | | 6.4M || BOARD: 9c 2s 5d ; POT: 2,700,000
+[0:47:32] ADKINS | As Ad Ts 3d | BET 700K | 23M ; NAKACHE | Kh Qs Jh | | 6.4M || BOARD: 9c 2s 5d ; POT: 2,700,000
+[0:47:34] ADKINS | As Ad Th 3d | BET 700K | 23M ; NAKACHE | Kh Qs Jh ?? | | 6.4M || BOARD: 9c 2s 5d ; POT: 2,700,000
+[0:47:38] ADKINS | As Ad Th 3d | BET 700K | 23M ; NAKACHE | Kh Qs Jh | | 6.4M || BOARD: 9c 2s 5d ; POT: 2,700,000
+[0:47:44] ADKINS | As Ad Th 3d | BET 700K | 23M ; NAKACHE | Kh Qs Jh Jc | CALL 700K | 5.7M || BOARD: 9c 2s 5d ; POT: 3,400,000
+[0:47:50] ADKINS | As As Th 3d | BET 700K | 23M ; NAKACHE | Kh Qs Jh Jc | CALL 700K | 5.7M || BOARD: 9c 2s 5d ; POT: 3,400,000
+[0:47:52] ADKINS | As Ad Th | | 23M ; NAKACHE | Kh Qs Jh Jc | | 5.7M || BOARD: 9c 2s 5d 4s ; POT: 3,400,000
+[0:48:26] ADKINS | As Ad Th 3d | BET 1.9M | 21M ; NAKACHE | Kh Qs Jh ?? | | 5.7M || BOARD: 9c 2s 5d 4s ; POT: 5,300,000
+[0:48:36] ADKINS | As Ad Th 3d | BET 1.9M | 21M ; NAKACHE | Kh Qs Jh | | 5.7M || BOARD: 9c 2s 5d 4s ; POT: 5,300,000
+[0:48:40] ADKINS | As Ad Th 3d | ✓ 1.7M | 26M ; NAKACHE | Kh Qs Jh Jc | FOLD | 5.7M || BOARD: 9c 2s 5d 4s ; POT: 5,300,000
+[0:48:42] ADKINS | As Ad Th 3d | 1.7M | 26M ; NAKACHE | Kh Qs Jh Jc | FOLD | 5.7M || BOARD: 9c 2s 5d 4s ; POT: 5,300,000
+[0:48:44] ADKINS | As Ad Th 3d | ✓ 1.7M | 26M ; NAKACHE | Kh Qs Jh Jc | FOLD | 5.7M || 
+[0:48:46] -
+[0:48:48] TABLE: HEADER: BLINDS 100K / 200K - 200K ; ADKINS 26,150,000 SB ; NAKACHE 5,675,000 BB ; NGUYEN 2,850,000 ; BOWERS 14,400,000 D ||  GGPOKER
+[0:49:26] NGUYEN | As 9d 8d || POT: 500,000
+[0:49:28] NGUYEN | Ad 9d 8d | | 2.9M || POT: 500,000
+[0:49:32] BOWERS | Kh Jd 8c | ? | ? || POT: 500,000
+[0:49:34] BOWERS | Kh Jd 8c | — | 14M || POT: 500,000
+[0:49:36] BOWERS | Kh Jd 8c | - | 14M || POT: 500,000
+[0:49:38] ADKINS | ?? ?? ; BOWERS | Kh Jd 8c 3h | FOLD | 14M || POT: 500,000
+[0:49:40] ADKINS | Qh Ts Th || POT: 500,000
+[0:49:42] ADKINS | Qh Ts Th | | 26M || POT: 500,000
+[0:49:52] ADKINS | Qh Ts Th 6s | RAISE TO 600K | 26M ; NAKACHE | Qs Qd Jc || POT: 1,000,000
+[0:49:54] ADKINS | Qh Ts Th 6s | RAISE TO 600K | 26M ; NAKACHE | Qs Qd Jc | | 5.3M || POT: 1,000,000
+[0:50:04] ADKINS | Qh Th Tc... ; ADKINS | Qh Th Th 6s | RAISE TO 600K | 26M ; NAKACHE | Qs Qd Jc | | 5.3M || POT: 1,000,000
+[0:50:06] ADKINS | Qh Ts Th 6s | RAISE TO 600K | 26M ; NAKACHE | Qs Qd Jc 6c | CALL 400K | 4.9M || POT: 1,400,000
+[0:50:14] -
+[0:50:16] ADKINS | Qh Ts Th | | 26M ; NAKACHE | Qs Qd Jc 6c | | 4.9M || BOARD: 7d 7c Js ; POT: 1,400,000
+[0:50:28] ADKINS | Qh Ts Th 6s | CHECK | 26M ; NAKACHE | Qs Qd Jc | | 4.9M || BOARD: 7d 7c Js ; POT: 1,400,000
+[0:50:46] -
+[0:50:50] ADKINS | Qh Ts Th | | 26M ; NAKACHE | Qs Qd Jc 6c | | 4.9M || BOARD: 7d 7c Js 8s ; POT: 1,400,000
+[0:51:18] ADKINS | Qh Ts Th 6s | BET 900K | 25M ; NAKACHE | Qs Qd Jc ?? | | 4.9M || BOARD: 7d 7c Js 8s ; POT: 2,300,000
+[0:51:20] ADKINS | Qh Ts Th 6s | BET 900K | 25M ; NAKACHE | Qs Qd Jc | | 4.9M || BOARD: 7d 7c Js 8s ; POT: 2,300,000
+[0:51:36] ADKINS | Qh Td Th 6s | BET 900K | 25M ; NAKACHE | Qs Qd Jc 6c | CALL 900K | 4M || BOARD: 7d 7c Js 8s ; POT: 3,200,000
+[0:51:38] ADKINS | Qh Ts Th 6s | BET 900K | 25M ; NAKACHE | Qs Qd Jc 6c | CALL 900K | 4M || BOARD: 7d 7c Js 8s ; POT: 3,200,000
+[0:51:40] -
+[0:51:44] ADKINS | Qh Ts Th | | 25M ; NAKACHE | Qs Qd Jc 6c | | 4M || BOARD: 7d 7c Js 8s 4s ; POT: 3,200,000
+[0:51:54] ADKINS | Qh Ts Th 6s ?? | CHECK | 25M ; NAKACHE | Qs Qd Jc | | 4M || BOARD: 7d 7c Js 8s 4s ; POT: 3,200,000
+[0:51:56] ADKINS | Qh Ts Th 6s | CHECK | 25M ; NAKACHE | Qs Qd Jc | | 4M || BOARD: 7d 7c Js 8s 4s ; POT: 3,200,000
+[0:52:00] ADKINS | Qh Ts Th 6s | ✓ 1.7M | 28M ; NAKACHE | Qs Qd Jc 6c | CHECK | 4M || BOARD: 7d 7c Js 8s 4s ; POT: 3,200,000
+[0:52:10] -
+[0:52:12] TABLE: HEADER: BLINDS 100K / 200K - 200K ; ADKINS 27,850,000 D ; NAKACHE 3,975,000 SB ; NGUYEN 2,850,000 BB ; BOWERS 14,400,000 || 
+[0:53:12] BOWERS | ?? ?? || 
+[0:53:14] BOWERS | Jd 5d 4s | ? | ? || POT: 500,000
+[0:53:16] BOWERS | Jd 5d 4s | | 14M || POT: 500,000
+[0:53:18] BOWERS | Jd 5d 4s 3s | FOLD | 14M ; ADKINS | ?? ?? || POT: 500,000
+[0:53:20] ADKINS | Qh 6c 5h || POT: 500,000
+[0:53:22] ADKINS | Qh 6c 5h | | 28M || POT: 500,000
+[0:53:32] NAKACHE | Qd 9c 7h ; ADKINS | Qh 6c 5h 4h | RAISE TO 600K | 27M || POT: 1,100,000
+[0:53:34] NAKACHE | Qd 9c 7h | | 3.9M ; ADKINS | Qh 6c 5h 4h | RAISE TO 600K | 27M || POT: 1,100,000
+[0:53:58] NAKACHE | Qd 9c 7h 6h | FOLD | 3.9M ; NGUYEN | ?? ?? ?? ?? ; ADKINS | Qh 6c 5h 4h | RAISE TO 600K | 27M || POT: 1,100,000
+[0:54:00] NGUYEN | Th Tc 8s ; ADKINS | Qh 6c 5h 4h | RAISE TO 600K | 27M || POT: 1,100,000
+[0:54:02] NGUYEN | Th Tc 8s |  | 2.5M ; ADKINS | Qh 6c 5h 4h | RAISE TO 600K | 27M || POT: 1,100,000
+[0:54:04] NGUYEN | Th Tc 8s | | 2.5M ; ADKINS | Qh 6c 5h 4h | RAISE TO 600K | 27M || POT: 1,100,000
+[0:54:10] NGUYEN | Th Tc 8s 2h | FOLD | 2.5M ; ADKINS | Qh 6c 5h 4h | ✓ 500K | 28M || POT: 1,100,000
+[0:54:12] TABLE: HEADER: BLINDS 100K / 200K - 200K ; ADKINS 28,350,000 ; NAKACHE 3,875,000 D ; NGUYEN 2,450,000 SB ; BOWERS 14,400,000 BB ||  GG POKER
+[0:54:12] NGUYEN | 0h 6c | FOLD | 2.5M ; ADKINS | 5h 4h | ✓ 500K | 2M || 
+[0:54:14] -
+[0:54:30] TABLE: HEADER: BLINDS 100K/200K | BB ANTE 200K ; ADKINS 28,350,000 ; NAKACHE 3,875,000 D ; NGUYEN 2,450,000 SB ; BOWERS 14,400,000 BB || 
+[0:54:36] TABLE: HEADER: BLINDS 100K/200K - 200K ; ADKINS 28,350,000 ; NAKACHE 3,875,000 D ; NGUYEN 2,450,000 SB ; BOWERS 14,400,000 BB ||  WSOP
+[0:55:38] ADKINS | Ks Jc 4h || POT: 500,000
+[0:55:40] ADKINS | Ks Jc 4h | | 28M || POT: 500,000
+[0:55:50] ADKINS | Ks Jc 4h 3s | RAISE TO 700K | 28M ; NAKACHE | ?? ?? || POT: 1,200,000
+[0:55:52] ADKINS | Ks Jc 4h 3s | RAISE TO 700K | 28M ; NAKACHE | Ac Kh Kd || POT: 1,200,000
+[0:55:54] ADKINS | Ks Jc 4h 3s | RAISE TO 700K | 28M ; NAKACHE | Ac Kh Kd | | 3.9M || POT: 1,200,000
+[0:56:06] TABLE: HEADER: BLINDS 100K/200K | BB ANTE 200K ; ADKINS 28,350,000 ; NAKACHE 3,875,000 D ; NGUYEN 2,450,000 SB ; BOWERS 14,400,000 BB ||  2024 WSOP - $10K POT-LIMIT OMAHA
+[0:56:12] TABLE: HEADER: BLINDS 100K / 200K - 200K ; ADKINS 28,350,000 ; NAKACHE 3,875,000 D ; NGUYEN 2,450,000 SB ; BOWERS 14,400,000 BB ||  2024 WSOP - $10K POT-LIMIT OMAHA
+[0:56:16] NGUYEN | 9h 8s 6d ; ADKINS | Ks Jc 4h 3s | RAISE TO 700K | 28M ; NAKACHE | Ac Kh Kd 5h | 3-BET TO 2.4M | 1.5M || POT: 3,600,000
+[0:56:18] BOWERS | Tc 9s 9c | ?? | ?? ; ADKINS | Ks Jc 4h 3s | RAISE TO 700K | 28M ; NAKACHE | Ac Kh Kd 5h | 3-BET TO 2.4M | 1.5M || POT: 3,600,000
+[0:56:20] BOWERS | Ts 9s 9c 4c | FOLD | 14M ; ADKINS | Ks Jc 4h | RAISE TO 700K | 28M ; NAKACHE | Ac Kh Kd 5h | 3-BET TO 2.4M | 1.5M || POT: 3,600,000
+[0:56:22] ADKINS | Ks Jc 4h 3s | FOLD | 28M ; NAKACHE | Ac Kh Kd 5h | ✓ 1.2M | 5.1M || POT: 3,600,000
+[0:56:26] -
+[0:57:04] NAKACHE | As 9s Qd 9s ; NAKACHE | As Qd 9s || POT: 500,000
+[0:57:06] TABLE: HEADER: BLINDS 100K / 200K - 200K ; ADKINS 27,650,000 BB ; NAKACHE 5,075,000 ; NGUYEN 2,350,000 D ; BOWERS 14,000,000 SB ||  2024 WSOP - $10K POT-LIMIT OMAHA
+[0:57:06] Nakache | As Qd 9s | | 5.1M || POT: 500,000
+[0:57:08] NAKACHE | As 9s Qd 9s | | 5.1M ; NAKACHE | As Qd 9s | | 5.1M || POT: 500,000
+[0:57:10] NAKACHE | As Qd 9s | - | 5.1M || POT: 500,000
+[0:57:12] NAKACHE | As 9s Qd... ; NAKACHE | As Qd 9s | | 5.1M || POT: 500,000
+[0:57:14] Nakache | As Qd 9s | | 5.1M || POT: 500,000
+[0:57:16] NAKACHE | As 9s Qd 9s? ; Correction, reading the cards precisely: NAKACHE | As Qd 9s | | 5.1M || POT: 500,000
+[0:57:18] NAKACHE | As Qd 9s 9d | CALL 200K | 4.9M ; NGUYEN | 7d 7c || POT: 700,000
+[0:57:20] NAKACHE | As Qd 9s 9d | CALL 200K | 4.9M ; NGUYEN | 7d 7c 4c | | 2.4M || POT: 700,000
+[0:57:32] BOWERS | Ah Kc Ts | - | - ; NAKACHE | As Qd 9s 9d | CALL 200K | 4.9M ; NGUYEN | 7d 7c 4c 3d | CALL 200K | 2.2M || POT: 900,000
+[0:57:34] BOWERS | Ah Kc Ts Tc | CALL 100K | 14M ; ADKINS | Ks 8c 7h ; NAKACHE | As Qd 9s 9d | CALL 200K | 4.9M ; NGUYEN | 7d 7c 4c 3d | CALL 200K | 2.2M || POT: 1,000,000
+[0:57:36] BOWERS | Ah Kc Ts Tc | CALL 100K | 14M ; ADKINS | Ks 8c 7h | | 27M ; NAKACHE | As Qd 9s 9d | CALL 200K | 4.9M ; NGUYEN | 7d 7c 4c 3d | CALL 200K | 2.2M || POT: 1,000,000
+[0:57:38] BOWERS | Ah Kc Ts Tc | CALL 100K | 14M ; ADKINS | Ks 8c 7h | ?? | 27M ; NAKACHE | As Qd 9s 9d | CALL 200K | 4.9M ; NGUYEN | 7d 7c 4c 3d | CALL 200K | 2.2M || POT: 1,000,000
+[0:57:40] BOWERS | Ah Kc Ts Tc | CALL 100K | 14M ; ADKINS | Ks 8c 7h 4s | CHECK | 27M ; NAKACHE | As Qd 9s 9d | CALL 200K | 4.9M ; NGUYEN | 7d 7c 4c 3d | CALL 200K | 2.2M || POT: 1,000,000
+[0:57:46] Bowers | Ah Kc Ts Tc | CALL 100K | 14M ; Adkins | Ks 8c 7h 4s | CHECK | 27M ; Nakache | As Qd 9s 9d | CALL 200K | 4.9M ; Nguyen | 7d 7c 4c 3d | CALL 200K | 2.2M || POT: 1,000,000
+[0:57:48] -
+[0:57:54] BOWERS | Ah Kc Ts | | 14M ; ADKINS | Ks 8c 7h 4s | | 27M ; NAKACHE | As Qd 9s 9d | | 4.9M ; NGUYEN | 7d 7c 4c 3d | | 2.2M || BOARD: Qs 6s 5s ; POT: 1,000,000
+[0:58:06] BOWERS | Ah Kc Ts Tc | CHECK | 14M ; ADKINS | Ks 8c 7h | | 27M ; NAKACHE | As Qd 9s 9d | | 4.9M ; NGUYEN | 7d 7c 4c 3d | | 2.2M || BOARD: Qs 6s 5s ; POT: 1,000,000
+[0:58:12] BOWERS | Ah Kc Ts Tc | CHECK | 14M ; ADKINS | Ks 8c 7h 4s | CHECK | 27M ; NAKACHE | As Qd 9s | | 4.9M ; NGUYEN | 7d 7c 4c 3d | | 2.2M || BOARD: Qs 6s 5s ; POT: 1,000,000
+[0:58:22] BOWERS | Ah Kc Ts Tc | CHECK | 14M ; ADKINS | Ks 8c 7h 4s | CHECK | 27M ; NAKACHE | As Qd 9s 9d | BET 200K | 4.7M ; NGUYEN | 7d 7c 4c | | 2.2M || BOARD: Qs 6s 5s ; POT: 1,200,000
+[0:58:30] BOWERS | Ah Kc Ts | CHECK | 14M ; ADKINS | Ks 8c 7h 4s | CHECK | 27M ; NAKACHE | As Qd 9s 9d | BET 200K | 4.7M ; NGUYEN | 7d 7c 4c 3d | CALL 200K | 2M || BOARD: Qs 6s 5s ; POT: 1,400,000
+[0:58:32] BOWERS | Ah Kc Ts Tc | FOLD | 14M ; ADKINS | Ks 8c 7h | CHECK | 27M ; NAKACHE | As Qd 9s 9d | BET 200K | 4.7M ; NGUYEN | 7d 7c 4c 3d | CALL 200K | 2M || BOARD: Qs 6s 5s ; POT: 1,400,000
+[0:58:34] ADKINS | Ks 8c 7h | CHECK | 27M ; NAKACHE | As Qd 9s 9d | BET 200K | 4.7M ; NGUYEN | 7d 7c 4c 3d | CALL 200K | 2M || BOARD: Qs 6s 5s ; POT: 1,400,000
+[0:58:42] ADKINS | Ks 8c 7h 4s | CALL 200K | 27M ; NAKACHE | As Qd 9s 9d | BET 200K | 4.7M ; NGUYEN | 7d 7c 4c 3d | CALL 200K | 2M || BOARD: Qs 6s 5s ; POT: 1,600,000
+[0:58:46] -
+[0:58:52] ADKINS | Ks 8c 7h | | 27M ; NAKACHE | As Qd 9s 9d | | 4.7M ; NGUYEN | 7d 7c 4c 3d | | 2M || BOARD: Qs 6s 5s Ac ; POT: 1,600,000
+[0:58:58] ADKINS | Ks 8c 7h 4s | CHECK | 27M ; NAKACHE | As Qd 9s | | 4.7M ; NGUYEN | 7d 7c 4c 3d | | 2M || BOARD: Qs 6s 5s As ; POT: 1,600,000
+[0:59:00] ADKINS | Ks 8c 7h 4s | CHECK | 27M ; NAKACHE | As Qd 9s | | 4.7M ; NGUYEN | 7d 7c 4c 3d | | 2M || BOARD: Qs 6s 5s Ac ; POT: 1,600,000
+[0:59:20] ADKINS | Ks 8c 7h 4s | CHECK | 27M ; NAKACHE | As Qd 9s | | 4.7M ; NGUYEN | 7d 7c 4c 3d | | 2M || BOARD: Qs 6s 5s As ; POT: 1,600,000
+[0:59:22] ADKINS | Ks 8c 7h 4s | CHECK | 27M ; NAKACHE | As Qd 9s 9d | BET 50 | 4.2M ; NGUYEN | 7d 7c 4c 3? | | 2M || BOARD: Qs 6s 5s Ac ; POT: 2,100
+[0:59:24] ADKINS | Ks 8c 7h 4s | CHECK | 27M ; NAKACHE | As Qd 9s 9d | BET 500K | 4.2M ; NGUYEN | 7d 7c 4c | | 2M || BOARD: Qs 6s 5s Ac ; POT: 2,100,000
+[0:59:26] ADKINS | Ks 8c 7h | CHECK | 27M ; NAKACHE | As Qd 9s 9d | BET 500K | 4.2M || BOARD: Qs 6s 5s As ; POT: 2,100,000
+[0:59:36] ADKINS | Ks 8c 7h | CHECK | 27M ; NAKACHE | As Qd 9s 9d | BET 500K | 4.2M || BOARD: Qs 6s 5s Ac ; POT: 2,100,000
+[0:59:54] ADKINS | Ks 8c 7h 4s | CALL 500K | 27M ; NAKACHE | As Qd 9s 9d | BET 500K | 4.2M || BOARD: Qs 6s 5s As ; POT: 2,600,000
+[0:59:56] ADKINS | Ks 8c 7h 4s | CALL 500K | 27M ; NAKACHE | As Qd 9s 9d | BET 500K | 4.2M || BOARD: Qs 6s 5s Ac ; POT: 2,600,000
+[0:59:58] -
+[1:00:00] ADKINS | Ks 8c 7h | | 27M ; NAKACHE | As Qd 9s 9d | | 4.2M || BOARD: Qs 6s 5s Ac Ad ; POT: 2,600,000
+[1:00:08] ADKINS | Ks 8c 7h 4s | CHECK | 27M ; NAKACHE | As Qd 9s | | 4.2M || BOARD: Qs 6s 5s Ac Ad ; POT: 2,600,000
+[1:00:22] ADKINS | Ks 8c 7h 4s | CHECK | 27M ; NAKACHE | As Qd 9s ?? | | 4.2M || BOARD: Qs 6s 5s Ac Ad ; POT: 2,600,000
+[1:00:24] ADKINS | Ks 8c 7h 4s | CHECK | 27M ; NAKACHE | As Qd 9s | ?? | 4.2M || BOARD: Qs 6s 5s Ac Ad ; POT: 2,600,000
+[1:00:26] ADKINS | Ks 8c 7h 4s | CHECK | 27M ; NAKACHE | As Qd 9s | | 4.2M || BOARD: Qs 6s 5s Ac Ad ; POT: 2,600,000
+[1:00:48] ADKINS | Ks 8c 7h | CHECK | 27M ; NAKACHE | As Qd 9s 9d | BET 1M | 3.2M || BOARD: Qs 6s 5s Ac Ad ; POT: 3,600,000
+[1:00:50] ADKINS | Ks 8c 7h 4s | FOLD | 27M ; NAKACHE | As Qd 9s 9d | ✓ 1.7M | 6.8M || BOARD: Qs 6s 5s Ac Ad ; POT: 3,600,000
+[1:00:56] -
+[1:01:00] TABLE: HEADER: BLINDS 100K/200K - 200K ; ADKINS 26,550,000 SB ; NAKACHE 6,775,000 BB ; NGUYEN 1,950,000 ; BOWERS 13,800,000 D ||  PROUD SPONSOR OF THE NFL
+[1:01:48] NGUYEN | ?? ?? || POT: 500,000
+[1:01:50] NGUYEN | As Js 9s || POT: 500,000
+[1:01:52] NGUYEN | As Js 9s | | 2M || POT: 500,000
+[1:02:02] BOWERS | Qh Td 7c | ? | ? || POT: 500,000
+[1:02:04] BOWERS | Qh Td 7c | | 14M || POT: 500,000
+[1:02:06] Bowers | Qh Td 7c | | 14M || POT: 500,000
+[1:02:10] ADKINS | ?? ?? ; BOWERS | Qh Td 7c 4h | FOLD | 14M || POT: 500,000
+[1:02:12] ADKINS | Ks 7h 6d || POT: 500,000
+[1:02:14] ADKINS | Ks 7h 6d | | 26M || POT: 500,000
+[1:02:22] ADKINS | Ks 7h 6d 3s | RAISE TO 600K | 26M ; NAKACHE | ?? ?? || POT: 1,000,000
+[1:02:24] ADKINS | Ks 7h 6d 3s | RAISE TO 600K | 26M ; NAKACHE | Qd 9h 8d ?? || POT: 1,000,000
+[1:02:26] ADKINS | Ks 7h 6d 3s | RAISE TO 600K | 26M ; NAKACHE | Qd 9h 8d | | 6.4M || POT: 1,000,000
+[1:02:42] ADKINS | Ks 7h 6d 3s | RAISE TO 600K | 26M ; NAKACHE | Qd 9h 8d 7d | CALL 400K | 6M || POT: 1,400,000
+[1:02:50] -
+[1:02:54] ADKINS | Ks 7h 6d | | 26M ; NAKACHE | Qd 9h 8d 7d | | 6M || BOARD: 3c Ad 5h ; POT: 1,400,000
+[1:03:10] ADKINS | Ks 7h 6d 3s | BET 1M | 25M ; NAKACHE | Qd 9h 8d | | 6M || BOARD: 3c Ad 5h ; POT: 2,400,000
+[1:03:12] ADKINS | Ks 7h 6d 3s | ✓ 800K | 27M ; NAKACHE | Qd 9h 8d 7d | FOLD | 6M || BOARD: 3c Ad 5h ; POT: 2,400,000
+[1:03:18] TABLE: HEADER: BLINDS 100K / 200K - 200K ; ADKINS 27,350,000 D ; NAKACHE 5,975,000 SB ; NGUYEN 1,950,000 BB ; BOWERS 13,800,000 ||  Monkey's Fist
+[1:03:18] -
+[1:04:00] BOWERS | Tc 8d 8c || POT: 500,000
+[1:04:02] BOWERS | Tc 8d 8c | | 14M || POT: 500,000
+[1:04:10] Bowers | Tc 8d 8c | | 14M || POT: 500,000
+[1:04:12] BOWERS | Tc 8d 8c 7d | CALL 200K | 14M ; ADKINS | Kd Th 5c || POT: 700,000
+[1:04:14] BOWERS | Tc 8d 8c 7d | CALL 200K | 14M ; ADKINS | Kd Th 5c | | 27M || POT: 700,000
+[1:04:18] NAKACHE | ?? ?? ; BOWERS | Tc 8d 8c 7d | CALL 200K | 14M ; ADKINS | Kd Th 5c 3s | FOLD | 27M || POT: 700,000
+[1:04:20] NAKACHE | As Ks 9h | ? | ? ; BOWERS | Tc 8d 8c 7d | CALL 200K | 14M || POT: 700,000
+[1:04:22] NAKACHE | As Ks 9h | | 5.9M ; BOWERS | Tc 8d 8c 7d | CALL 200K | 14M || POT: 700,000
+[1:04:36] NAKACHE | As Ks 9h 5h | CALL 100K | 5.8M ; NGUYEN | 9c 5s 3c ; BOWERS | Tc 8d 8c 7d | CALL 200K | 14M || POT: 800,000
+[1:04:38] NAKACHE | As Ks 9h 5h | CALL 100K | 5.8M ; NGUYEN | 9c 5s 3c 2h | CHECK | 1.6M ; BOWERS | Tc 8d 8c 7d | CALL 200K | 14M || POT: 800,000
+[1:04:44] -
+[1:04:50] NAKACHE | As Ks 9h | | 5.8M ; NGUYEN | 9c 5s 3c 2h | | 1.6M ; BOWERS | Tc 8d 8c 7d | | 14M || BOARD: Js 6c 3d ; POT: 800,000
+[1:04:58] NAKACHE | As Ks 9h 5h | CHECK | 5.8M ; NGUYEN | 9c 5s 3c | | 1.6M ; BOWERS | Tc 8d 8c 7d | | 14M || BOARD: Js 6c 3d ; POT: 800,000
+[1:05:04] NAKACHE | As Ks 9h 5h | CHECK | 5.8M ; NGUYEN | 9c 5s 3c 2h | CHECK | 1.6M ; BOWERS | Tc 8d 8c 7d | CHECK | 14M || BOARD: Js 6c 3d ; POT: 800,000
+[1:05:06] -
+[1:05:10] NAKACHE | As Ks 9h | | 5.8M ; NGUYEN | 9c 5s 3c 2h | | 1.6M ; BOWERS | Tc 8d 8c 7d | | 14M || BOARD: Js 6c 3d 2d ; POT: 800,000
+[1:05:18] NAKACHE | As Ks 9h 5h | CHECK | 5.8M ; NGUYEN | 9c 5s 3c | | 1.6M ; BOWERS | Tc 8d 8c 7d | | 14M || BOARD: Js 6c 3d 2d ; POT: 800,000
+[1:05:24] NAKACHE | As Ks 9h 5h | CHECK | 5.8M ; NGUYEN | 9c 5s 3c 2? | BE | 950 ; BOWERS | Tc 8d 8c 7? | | 14M || BOARD: Js 6c 3d 2d ; POT: 1,4
+[1:05:26] NAKACHE | As Ks 9h 5h | CHECK | 5.8M ; NGUYEN | 9c 5s 3c 2h | BET 600K | 950K ; BOWERS | Tc 8d 8c | | 14M || BOARD: Js 6c 3d 2d ; POT: 1,400,000
+[1:05:36] NAKACHE | As Ks 9h | CHECK | 5.8M ; NGUYEN | 9c 5s 3c 2h | BET 600K | 950K ; BOWERS | Tc 8d 8c 7d | FOLD | 14M || BOARD: Js 6c 3d 2d ; POT: 1,400,000
+[1:05:38] NAKACHE | As Ks 9h 5h | FOLD | 5.8M ; NGUYEN | 9c 5s 3c 2h | ✓ 400K | 2.4M || BOARD: Js 6c 3d 2d ; POT: 1,400,000
+[1:05:46] -
+[1:05:48] TABLE: HEADER: BLINDS 100K / 200K - 200K ; ADKINS 27,350,000 ; NAKACHE 5,775,000 D ; NGUYEN 2,350,000 SB ; BOWERS 13,600,000 BB || 
+[1:06:26]  || POT: 500,000
+[1:06:28] ADKINS | Ac Qs 3d || POT: 500,000
+[1:06:30] TABLE: HEADER: BLINDS 100K/200K | BB ANTE 200K ; ADKINS 27,350,000 ; NAKACHE 5,775,000 D ; NGUYEN 2,350,000 SB ; BOWERS 13,600,000 BB ||  2024 WSOP - $10K POT-LIMIT OMAHA
+[1:06:30] ADKINS | Ac Qs 3d | | 27M || POT: 500,000
+[1:06:36] TABLE: HEADER: BLINDS 100K / 200K - 200K ; ADKINS 27,350,000 ; NAKACHE 5,775,000 D ; NGUYEN 2,350,000 SB ; BOWERS 13,600,000 BB ||  2024 WSOP - $10K POT-LIMIT OMAHA
+[1:06:40] ADKINS | Ac Qs 3d 2c | RAISE TO 600K | 27M || POT: 1,100,000
+[1:06:42] ADKINS | Ac Qs 3d 2c | RAISE TO 600K | 27M ; NAKACHE | Jc 9s 8s || POT: 1,100,000
+[1:06:44] ADKINS | Ac Qs 3d 2c | RAISE TO 600K | 27M ; NAKACHE | Jc 9s 8s | | 5.8M || POT: 1,100,000
+[1:06:46] NGUYEN | Kh Kc 4c ; ADKINS | Ac Qs 3d 2c | RAISE TO 600K | 27M ; NAKACHE | Jc 9s 8s 2d | FOLD | 5.8M || POT: 1,100,000
+[1:06:48] NGUYEN | Kh Kc 4c | | 2.3M ; ADKINS | Ac Qs 3d 2c | RAISE TO 600K | 27M || POT: 1,100,000
+[1:07:08] NGUYEN | Kh Kc 4c 3c | 3-BET TO 2M | 350K ; ADKINS | Ac Qs 3d 2c | RAISE TO 600K | 27M || POT: 3,000,000
+[1:07:10] NGUYEN | Kh Kc 4c 3c | 3-BET TO 2M | 350K ; BOWERS | Qh 5s 5d ; ADKINS | Ac Qs 3d 2c | RAISE TO 600K | 27M || POT: 3,000,000
+[1:07:12] NGUYEN | Kh Kc 4c 3c | 3-BET TO 2M | 350K ; ADKINS | Ac Qs 3d | RAISE TO 600K | 27M || POT: 3,000,000
+[1:08:02] NGUYEN | Kh Kc 4c 3c | ✓ 1M | 3.4M ; ADKINS | Ac Qs 3d 2c | FOLD | 27M || POT: 3,000,000
+[1:08:10] -
+[1:08:54] TABLE: HEADER: BLINDS 100K / 200K - 200K ; ADKINS 26,750,000 BB ; NAKACHE 5,775,000 ; NGUYEN 3,350,000 D ; BOWERS 13,200,000 SB ||  2024 WSOP - $10K POT-LIMIT OMAHA
+[1:08:54] NAKACHE | Ac Qs 8c || POT: 500,000
+[1:08:56] NAKACHE | Ac Qs 8c | | 5.8M || POT: 500,000
+[1:09:04] NAKACHE | Ac Qs 8c | — | 5.8M || POT: 500,000
+[1:09:06] NAKACHE | Ac Qs 8c | ?? | 5.8M || POT: 500,000
+[1:09:08] Nakache | Ac Qs 8c | | 5.8M || POT: 500,000
+[1:09:10] NAKACHE | Ac Qs 8c 5s | CALL | 5.6M || POT: 700,0
+[1:09:12] NAKACHE | Ac Qs 8c 5s | CALL 200K | 5.6M ; NGUYEN | Ad 9c 7c || POT: 700,000
+[1:09:14] NAKACHE | Ac Qs 8c 5s | CALL 200K | 5.6M ; NGUYEN | Ad 9c 7c | | 3.4M || POT: 700,000
+[1:09:18] BOWERS | As Ks ; NAKACHE | Ac Qs 8c 5s | CALL 200K | 5.6M ; NGUYEN | Ad 9c 7c 6c | FOLD | 3.4M || POT: 700,000
+[1:09:20] BOWERS | As Ks Jh 2s | CALL 100K | 13M ; ADKINS | Jd 8s 8h ; NAKACHE | Ac Qs 8c 5s | CALL 200K | 5.6M || POT: 800,000
+[1:09:22] BOWERS | As Ks Jh 2s | CALL 100K | 13M ; ADKINS | Jd 8s 8h | | 26M ; NAKACHE | Ac Qs 8c 5s | CALL 200K | 5.6M || POT: 800,000
+[1:09:28] BOWERS | As Ks Jh 2s | CALL 100K | 13M ; ADKINS | Jd 8s 8h 6h | CHECK | 26M ; NAKACHE | Ac Qs 8c 5s | CALL 200K | 5.6M || POT: 800,000
+[1:09:36] -
+[1:09:42] BOWERS | As Ks Jh | | 13M ; ADKINS | Jd 8s 8h 6h | | 26M ; NAKACHE | Ac Qs 8c 5s | | 5.6M || BOARD: Js 3d 7s ; POT: 800,000
+[1:09:54] BOWERS | As Ks Jh 2s | CHECK | 13M ; ADKINS | Jd 8s 8h | | 26M ; NAKACHE | Ac Qs 8c 5s | | 5.6M || BOARD: Js 3d 7s ; POT: 800,000
+[1:10:04] BOWERS | As Ks Jh 2s | CHECK | 13M ; ADKINS | Jd 8s 8h 6h | BET 500K | 26M ; NAKACHE | Ac Qs 8c | | 5.6M || BOARD: Js 3d 7s ; POT: 1,300,000
+[1:10:24] BOWERS | As Ks Jh | CHECK | 13M ; ADKINS | Jd 8s 8h 6h | BET 500K | 26M ; NAKACHE | Ac Qs 8c 5s | CALL 500K | 5.1M || BOARD: Js 3d 7s ; POT: 1,800,000
+[1:10:36] Bowers | As Ks Jh 2s | CALL 500K | 13M ; Adkins | Jd 8s 8h 6h | BET 500K | 26M ; Nakache | Ac Qs 8c 5s | CALL 500K | 5.1M || BOARD: Js 3d 7s ; POT: 2,300,000
+[1:10:38] BOWERS | As Ks Jh 2s | CALL 500K | 13M ; ADKINS | Jd 8s 8h 6h | BET 500K | 26M ; NAKACHE | Ac Qs 8c 5s | CALL 500K | 5.1M || BOARD: Js 3d 7s ; POT: 2,300,000
+[1:10:44] -
+[1:10:46] BOWERS | As Ks Jh | | 13M ; ADKINS | Jd 8s 8h 6h | | 26M ; NAKACHE | Ac Qs 8c 5s | | 5.1M || BOARD: Js 3d 7s Tc ; POT: 2,300,000
+[1:10:50] BOWERS | As Ks Jh 2s | CHECK | 13M ; ADKINS | Jd 8s 8h | | 26M ; NAKACHE | Ac Qs 8c 5s | | 5.1M || BOARD: Js 3d 7s Tc ; POT: 2,300,000
+[1:11:20] BOWERS | As Ks Jh 2s | CHECK | 13M ; ADKINS | Jd 8s 8h 6h | BET 1.8M | 24M ; NAKACHE | Ac Qs 8c | | 5.1M || BOARD: Js 3d 7s Tc ; POT: 4,100,000
+[1:11:50] BOWERS | As Ks Jh 2? | CHECK | 13M ; ADKINS | Jd 8s 8h 6h | BET 1.8M | 24M ; NAKACHE | Ac Qs 8c 5s | CALL | 3.3M || BOARD: Js 3d 7s Tc ; POT: 5,900
+[1:11:52] BOWERS | As Ks Jh | CHECK | 13M ; ADKINS | Jd 8s 8h 6h | BET 1.8M | 24M ; NAKACHE | Ac Qs 8c 5s | CALL 1.8M | 3.3M || BOARD: Js 3d 7s Tc ; POT: 5,900,000
+[1:12:32] BOWERS | As Ks Jh | | 13M ; ADKINS | Jd 8s 8h 6h | BET 1.8M | 24M ; NAKACHE | Ac Qs 8c 5s | CALL 1.8M | 3.3M || BOARD: Js 3d 7s Tc ; POT: 5,900,000
+[1:12:34] ADKINS | Jd 8s 8h 6h | BET 1.8M | 24M ; NAKACHE | Ac Qs 8c 5s | CALL 1.8M | 3.3M || BOARD: Js 3d 7s Tc ; POT: 5,900,000
+[1:12:40] -
+[1:12:44] ADKINS | Jd 8s 8h | | 24M ; NAKACHE | Ac Qs 8c 5s | | 3.3M || BOARD: Js 3d 7s Tc Kd ; POT: 5,900,000
+[1:13:18] ADKINS | Jd 8s 8h 6h | BET 1.7M | 22M ; NAKACHE | Ac Qs 8c | | 3.3M || BOARD: Js 3d 7s Tc Kd ; POT: 7,600,000
+[1:14:14] ADKINS | Jd 8s 8h | BET 1.7M | 22M ; NAKACHE | Ac Qs 8c 5s | ALL IN 3.275M || BOARD: Js 3d 7s Tc Kd ; POT: 10,875,000
+[1:14:16] ADKINS | Jd 8s 8h 6h | FO | 22M ; NAKACHE | Ac Qs 8c 5s | ✓ | 11M || BOARD: Js 3d 7s Tc Kd ; POT: 10,875,000
+[1:14:18] ADKINS | Jd 8s 8h 6h | FOLD | 22M ; NAKACHE | Ac Qs 8c 5s | ✓ 5.1M | 11M || BOARD: Js 3d 7s Tc Kd ; POT: 10,875,000
+[1:14:24] TABLE: HEADER: BLINDS 100K / 200K - 200K ; ADKINS 22,350,000 SB ; NAKACHE 10,875,000 BB ; NGUYEN 3,350,000 ; BOWERS 12,500,000 D ||  OCTOPUS POKER
+[1:14:24] -
+[1:15:04] Nguyen | Jd Jc Ts || POT: 500,000
+[1:15:06] NGUYEN | Jd Jc Ts | | 3.4M || POT: 500,000
+[1:15:14] NGUYEN | Jd Jc Ts 6d | CALL 200K | 3.2M ; BOWERS | Ad Kc Js || POT: 700,000
+[1:15:16] NGUYEN | Jd Jc Ts 6d | CALL 200K | 3.2M ; BOWERS | Ad Kc Js | | 13M || POT: 700,000
+[1:15:34] ADKINS | Kd 8c 7d | ?? | ?? ; NGUYEN | Jd Jc Ts 6d | CALL 200K | 3.2M ; BOWERS | Ad Kc Js 9s | CALL 200K | 12M || POT: 900,000
+[1:15:36] ADKINS | Kd 8c 7d | | 22M ; NGUYEN | Jd Jc Ts 6d | CALL 200K | 3.2M ; BOWERS | Ad Kc Js 9s | CALL 200K | 12M || POT: 900,000
+[1:15:40] ADKINS | Kd 8c 7d 2d | CALL 100K | 22M ; NAKACHE | Jh Td 8d ; NGUYEN | Jd Jc Ts 6d | CALL 200K | 3.2M ; BOWERS | Ad Kc Js 9s | CALL 200K | 12M || POT: 1,000,000
+[1:15:42] ADKINS | Kd 8c 7d 2d | CALL 100K | 22M ; NAKACHE | Jh Td 8d | | 10M ; NGUYEN | Jd Jc Ts 6d | CALL 200K | 3.2M ; BOWERS | Ad Kc Js 9s | CALL 200K | 12M || POT: 1,000,000
+[1:15:54] ADKINS | Kd 8c 7d 2d | CALL 100K | 22M ; NAKACHE | Jh Td 8d 3h | CHECK | 10M ; NGUYEN | Jd Jc Ts 6d | CALL 200K | 3.2M ; BOWERS | Ad Kc Js 9s | CALL 200K | 12M || POT: 1,000,000
+[1:16:02] -
+[1:16:06] ADKINS | Kd 8c 7d | | 22M ; NAKACHE | Jh Td 8d 3h | | 10M ; NGUYEN | Jd Jc Ts 6d | | 3.2M ; BOWERS | Ad Kc Js 9s | | 12M || BOARD: 3d 4c Qc ; POT: 1,000,000
+[1:16:14] ADKINS | Kd 8c 7d 2d | CHECK | 22M ; NAKACHE | Jh Td 8d | | 10M ; NGUYEN | Jd Jc Ts 6d | | 3.2M ; BOWERS | Ad Kc Js 9s | | 12M || BOARD: 3d 4c Qc ; POT: 1,000,000
+[1:16:18] ADKINS | Kd 8c 7d 2d | CHECK | 22M ; NAKACHE | Jh Td 8d 3h | CHECK | 10M ; NGUYEN | Jd Jc Ts | | 3.2M ; BOWERS | Ad Kc Js 9s | | 12M || BOARD: 3d 4c Qc ; POT: 1,000,000
+[1:16:22] ADKINS | Kd 8c 7d 2d | CHECK | 22M ; NAKACHE | Jh Td 8d 3h | CHECK | 10M ; NGUYEN | Jd Jc Ts 6d | CHECK | 3.2M ; BOWERS | Ad Kc Js | | 12M || BOARD: 3d 4c Qc ; POT: 1,000,000
+[1:16:24] ADKINS | Kd 8c 7d 2d | CHECK | 22M ; NAKACHE | Jh Td 8d 3h | CHECK | 10M ; NGUYEN | Jd Jc Ts 6d | CHECK | 3.2M ; BOWERS | Ad Kc Js 9s | CHECK | 12M || BOARD: 3d 4c Qc ; POT: 1,000,000
+[1:16:26] -
+[1:16:32] ADKINS | Kd 8c 7d | | 22M ; NAKACHE | Jh Td 8d 3h | | 10M ; NGUYEN | Jd Jc Ts 6d | | 3.2M ; BOWERS | Ad Kc Js 9s | | 12M || BOARD: 3d 4c Qc 9c ; POT: 1,000,000
+[1:16:36] ADKINS | Kd 8c 7d 2d | CHECK | 22M ; NAKACHE | Jh Td 8d | | 10M ; NGUYEN | Jd Jc Ts 6d | | 3.2M ; BOWERS | Ad Kc Js 9s | | 12M || BOARD: 3d 4c Qc 9c ; POT: 1,000,000
+[1:16:46] ADKINS | Kd 8c 7d 2d | CHECK | 22M ; NAKACHE | Jh Td 8d ?? | | 10M ; NGUYEN | Jd Jc Ts 6d | | 3.2M ; BOWERS | Ad Kc Js 9s | | 12M || BOARD: 3d 4c Qc 9c ; POT: 1,000,000
+[1:16:48] ADKINS | Kd 8c 7d 2d | CHECK | 22M ; NAKACHE | Jh Td 8d 3h | CHECK | 10M ; NGUYEN | Jd Jc Ts | | 3.2M ; BOWERS | Ad Kc Js 9s | | 12M || BOARD: 3d 4c Qc 9c ; POT: 1,000,000
+[1:16:50] ADKINS | Kd 8c 7d 2d | CHECK | 22M ; NAKACHE | Jh Td 8d 3h | CHECK | 10M ; NGUYEN | Jd Jc Ts 6d | CHECK | 3.2M ; BOWERS | Ad Kc Js | | 12M || BOARD: 3d 4c Qc 9c ; POT: 1,000,000
+[1:17:00] ADKINS | Kd 8c 7d | CHECK | 22M ; NAKACHE | Jh Td 8d 3h | CHECK | 10M ; NGUYEN | Jd Jc Ts 6d | CHECK | 3.2M ; BOWERS | Ad Kc Js 9s | BET 600K | 12M || BOARD: 3d 4c Qc 9c ; POT: 1,600,000
+[1:17:02] ADKINS | Kd 8c 7d 2d | FOLD | 22M ; NAKACHE | Jh Td 8d | CHECK | 10M ; NGUYEN | Jd Jc Ts 6d | CHECK | 3.2M ; BOWERS | Ad Kc Js 9s | BET 600K | 12M || BOARD: 3d 4c Qc 9c ; POT: 1,600,000
+[1:17:04] NAKACHE | Jh Th 8d 3h | FOLD | 10M ; NGUYEN | Jd Jc Ts | CHECK | 3.2M ; BOWERS | Ad Kc Js 9s | BET 600K | 12M || BOARD: 3d 4c Qc 9c ; POT: 1,600,000
+[1:17:06] NGUYEN | Jd Jc Ts 6d | FOLD | 3.2M ; BOWERS | Ad Kc Js 9s | ✓ 800K | 13M || BOARD: 3d 4c Qc 9c ; POT: 1,600,000
+[1:17:10] -
+[1:17:12] TABLE: HEADER: BLINDS 100K / 200K - 200K ; ADKINS 22,150,000 D ; NAKACHE 10,475,000 SB ; NGUYEN 3,150,000 BB ; BOWERS 13,300,000 ||  OCTOPUS POKER
+[1:17:46] Bowers | Kc Qd 8c || POT: 500,000
+[1:17:48] BOWERS | Kc Qd 8c | | 13M || POT: 500,000
+[1:17:50] BOWERS | Kc Qd 8c | ? | 13M || POT: 500,000
+[1:17:52] BOWERS | Kc Qd 8c 2s | FOLD | 13M ; ADKINS | ?? ?? ?? || POT: 500,000
+[1:17:54] ADKINS | Ac Qc Js || POT: 500,000
+[1:17:56] ADKINS | Ac Qc Js | | 22M || POT: 500,000
+[1:18:04] NAKACHE | ?? ?? ; ADKINS | Ac Qc Js Jc | RAISE TO 700K | 21M || POT: 1,200,000
+[1:18:08] NAKACHE | ?? ?? ?? ?? | FOLD | 10M ; NGUYEN | As ?? ; ADKINS | Ac Qc Js Jc | RAISE TO 700K | 21M || POT: 1,200,000
+[1:18:10] NGUYEN | As 9c 6s | | 2.8M ; ADKINS | Ac Qc Js Jc | RAISE TO 700K | 21M || POT: 1,200,000
+[1:18:46] NGUYEN | As 9c 6s 5c | CALL 500K | 2.3M ; ADKINS | Ac Qc Js Jc | RAISE TO 700K | 21M || POT: 1,700,000
+[1:19:02] -
+[1:19:06] NGUYEN | As 9c 6s | | 2.3M ; ADKINS | Ac Qc Js Jc | | 21M || BOARD: 7h Td 5s ; POT: 1,700,000
+[1:19:18] NGUYEN | As 9c 6s 5c | CHECK | 2.3M ; ADKINS | Ac Qc Js | | 21M || BOARD: 7h Td 5s ; POT: 1,700,000
+[1:19:22] NGUYEN | As 9c 6s | CHECK | 2.3M ; ADKINS | Ac Qc Js Jc | BET 900K | 21M || BOARD: 7h Td 5s ; POT: 2,600,000
+[1:20:24] NGUYEN | As 9c 6s | | 2.3M ; ADKINS | Ac Qc Js Jc | | 21M || BOARD: 7h Td 5s ; POT: 1,700,000
+[1:20:26] NGUYEN | As 9c 6s 5c | CHECK | 2.3M ; ADKINS | Ac Qc Js | | 21M || BOARD: 7h Td 5s ; POT: 1,700,000
+[1:20:30] NGUYEN | As 9c 6s | CHECK | 2.3M ; ADKINS | Ac Qc Js Jc | BET 900K | 21M || BOARD: 7h Td 5s ; POT: 2,600,000
+[1:20:32] NGUYEN | As 9c 6s 5c | FOLD | 2.3M ; ADKINS | Ac Qc Js Jc | ✓ 1M | 23M || BOARD: 7h Td 5s ; POT: 2,600,000
+[1:20:38] -
+[1:20:42] TABLE: HEADER: BLINDS 100K/200K - 200K ; ADKINS 23,150,000 ; NAKACHE 10,375,000 D ; NGUYEN 2,250,000 SB ; BOWERS 13,300,000 BB ||  OCTOPI POKER
+[1:21:06] TABLE: HEADER: BLINDS 100K/200K | BB 200K ; ADKINS 23,150,000 ; NAKACHE 10,375,000 D ; NGUYEN 2,250,000 SB ; BOWERS 13,300,000 BB ||  GG POKER
+[1:21:12] TABLE: HEADER: BLINDS 100K / 200K - 200K ; ADKINS 23,150,000 ; NAKACHE 10,375,000 D ; NGUYEN 2,250,000 SB ; BOWERS 13,300,000 BB ||  WS
+[1:21:42] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 23,150,000 ; NAKACHE 10,375,000 D ; NGUYEN 2,250,000 SB ; BOWERS 13,300,000 BB ||  Monkey's Fist
+[1:21:44] ADKINS | ?? ?? || POT: 625,000
+[1:21:46] ADKINS | Qs 6h 5h || POT: 625,000
+[1:21:48] ADKINS | Qs 6h 5h 5d | FOLD | 23M ; NAKACHE | ?? ?? || POT: 625,000
+[1:21:50] NAKACHE | Tc 8d 4c || POT: 625,000
+[1:21:52] NAKACHE | Tc 8d 4c | | 10M || POT: 625,000
+[1:22:06] NGUYEN | Jh Td 7d || POT: 625,000
+[1:22:08] NGUYEN | Jh Td 7d | | 2.1M || POT: 625,000
+[1:22:14] NGUYEN | Jh Td 7d 4d | FOLD | 2.1M ; BOWERS | ?? ?? ?? ?? | ✓ 125K || POT: 625,000
+[1:22:16] NGUYEN | Jh Td 7d 4d | FOLD | 2.1M ; BOWERS | Ts 9s 4h 2h | ✓ | 125K || POT: 625,000
+[1:22:18] NGUYEN | Jh Th 7d 4d | FOLD | 2.1M ; BOWERS | Ts 9s 4h 2h | ✓ 125K | 13M || POT: 625,000
+[1:22:20] NGUYEN | Jh Td 7d 4d | FOLD | 2.1M ; BOWERS | Ts 9s 4h 2h | ✓ 125K | 13M || POT: 625,000
+[1:22:22] -
+[1:22:24] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 23,150,000 BB ; NAKACHE 10,375,000 ; NGUYEN 2,125,000 D ; BOWERS 13,425,000 SB || 
+[1:23:14] NAKACHE | Jh 9s 9c || POT: 625,000
+[1:23:16] NAKACHE | Jh 9s 9c | | 10M || POT: 625,000
+[1:23:20] NAKACHE | Jh 9s 9c 3s | FOLD | 10M ; NGUYEN | ?? ?? || POT: 625,000
+[1:23:22] NGUYEN | Kc 5s 5c || POT: 625,000
+[1:23:24] NGUYEN | Kc 5s 5c | | 2.1M || POT: 625,000
+[1:23:32] BOWERS | Ad Kh 8c | ? | ? || POT: 625,000
+[1:23:34] BOWERS | Ad Kh 8c | | 13M || POT: 625,000
+[1:23:40] BOWERS | Ad Kh 8c 5d | CALL 125K | 13M ; ADKINS | Kd Qd Jc || POT: 750,000
+[1:23:42] BOWERS | Ad Kh 8c 5d | CALL 125K | 13M ; ADKINS | Kd Qd Jc | | 23M || POT: 750,000
+[1:23:58] BOWERS | Ad Kh 8c | CALL 125K | 13M ; ADKINS | Kd Qd Jc 4s | RAISE TO 750K | 22M || POT: 1,250,000
+[1:24:00] BOWERS | Ad Kh 8c 5d | CALL 500K | 13M ; ADKINS | Kd Qd Jc 4s | RAISE TO 750K | 22M || POT: 1,750,000
+[1:24:02] -
+[1:24:08] BOWERS | Ad Kh 8c | | 13M ; ADKINS | Kd Qd Jc 4s | | 22M || BOARD: Jd 4d 6c ; POT: 1,750,000
+[1:24:14] BOWERS | Ad Kh 8c 5d | CHECK | 13M ; ADKINS | Kd Qd Jc | | 22M || BOARD: Js 4s 6c ; POT: 1,750,000
+[1:24:16] BOWERS | Ad Kh 8c 5d | CHECK | 13M ; ADKINS | Kd Qd Jc | | 22M || BOARD: Jd 4d 6c ; POT: 1,750,000
+[1:24:18] BOWERS | Ad Kh 8c 5d | CHECK | 13M ; ADKINS | Kd Qd Jc ?? | | 22M || BOARD: Jd 4d 6c ; POT: 1,750,000
+[1:24:22] BOWERS | Ad Kh 8c 5d | CHECK | 13M ; ADKINS | Kd Qd Jc | | 22M || BOARD: Jd 4d 6c ; POT: 1,750,000
+[1:24:28] BOWERS | Ad Kh 8c | CHECK | 13M ; ADKINS | Kd Qd Jc 4s | BET 1M | 21M || BOARD: Jd 4d 6c ; POT: 2,750,000
+[1:24:40] BOWERS | Ad Kh 8c 5d | CA | 12M ; ADKINS | Kd Qd Jc 4s | BET 1M | 21M || BOARD: Jd 4d 6c ; POT: 3,7
+[1:24:42] BOWERS | Ah Kh 8c 5d | CALL 1M | 12M ; ADKINS | Kd Qd Jc 4s | BET 1M | 21M || BOARD: Jd 4d 6c ; POT: 3,750,000
+[1:24:44] BOWERS | Ad Kh 8c 5d | CALL 1M | 12M ; ADKINS | Kd Qd Jc 4s | BET 1M | 21M || BOARD: Jd 4d 6c ; POT: 3,750,000
+[1:24:48] -
+[1:24:52] BOWERS | Ad Kh 8c | | 12M ; ADKINS | Kd Qd Jc 4s | | 21M || BOARD: Jd 4d 6c 6h ; POT: 3,750,000
+[1:24:54] BOWERS | Ad Kh 8c 5d | CHECK | 12M ; ADKINS | Kd Qd Jc | ?? | 21M || BOARD: Jd 4d 6c 6h ; POT: 3,750,000
+[1:24:56] BOWERS | Ad Kh 8c 5d | CHECK | 12M ; ADKINS | Kd Qd Jc ?? | | 21M || BOARD: Jd 4d 6c 6h ; POT: 3,750,000
+[1:24:58] BOWERS | Ad Kh 8c 5d | CHECK | 12M ; ADKINS | Kd Qd Jc | | 21M || BOARD: Jd 4d 6c 6h ; POT: 3,750,000
+[1:25:00] BOWERS | Ad Kh 8c 5d | CHECK | 12M ; ADKINS | Kd Qd Jc ?? | | 21M || BOARD: Js 4s 6c 6h ; POT: 3,750,000
+[1:25:02] BOWERS | Ad Kh 8c 5d | CHECK | 12M ; ADKINS | Kd Qd Jc ?? | | 21M || BOARD: Jd 4d 6c 6h ; POT: 3,750,000
+[1:25:04] BOWERS | Ad Kh 8c 5d | CHECK | 12M ; ADKINS | Kd Qd Jc | ?? | 21M || BOARD: Jd 4d 6c 6h ; POT: 3,750,000
+[1:25:06] BOWERS | Ad Kh 8c 5d | CHECK | 12M ; ADKINS | Kd Qd Jc | | 21M || BOARD: Jd 4d 6c 6h ; POT: 3,750,000
+[1:25:20] BOWERS | Ah Kh 8c | CHECK | 12M ; ADKINS | Kd Qd Jc 4s | BET 1.3M | 20M || BOARD: Jd 4d 6c 6h ; POT: 5,050,000
+[1:25:22] BOWERS | Ad Kh 8c | CHECK | 12M ; ADKINS | Kd Qd Jc 4s | BET 1.3M | 20M || BOARD: Jd 4d 6c 6h ; POT: 5,050,000
+[1:26:24] BOWERS | Ad Kh 8c 5d | RAISE TO 3.5M | 8.2M ; ADKINS | Kd Qd Jc | BET 1.3M | 20M || BOARD: Jd 4d 6c 6h ; POT: 8,550,000
+[1:26:30] BOWERS | Ad Kh 8c 5d | RAISE TO 3.5M | 8.2M ; ADKINS | Kd Qd Jc ?? | BET 1.3M | 20M || BOARD: Jd 4d 6c 6h ; POT: 8,550,000
+[1:26:34] BOWERS | Ad Kh 8c 5d | RAISE TO 3.5M | 8.2M ; ADKINS | Kd Qd Jc | BET 1.3M | 20M || BOARD: Jd 4d 6c 6h ; POT: 8,550,000
+[1:26:44] BOWERS | Ad Kh 8c 5d | RAISE TO 3.5M | 8.2M ; ADKINS | Kd Qd Jc 4s | CALL 2.2M | 18M || BOARD: Jd 4d 6c 6h ; POT: 10,750,000
+[1:26:54] -
+[1:26:56] BOWERS | Ad Kh 8c | | 8.2M ; ADKINS | Kd Qd Jc 4s | | 18M || BOARD: Js 4d 6c 6h 8h ; POT: 10,750,000
+[1:26:58] BOWERS | Ad Kh 8c | | 8.2M ; ADKINS | Kd Qd Jc 4s | | 18M || BOARD: Jd 4d 6c 6h 8h ; POT: 10,750,000
+[1:27:02] BOWERS | Ad Kh 8c 5d | CHECK | 8.2M ; ADKINS | Kd Qd Jc | | 18M || BOARD: Jd 4d 6c 6h 8h ; POT: 10,750,000
+[1:27:36] BOWERS | Ad Kh 8c | CHECK | 8.2M ; ADKINS | Kd Qd Jc 4s | BET 5M | 13M || BOARD: Jd 4d 6c 6h 8h ; POT: 15,750,000
+[1:27:38] BOWERS | Ad Kh 8c 5d | FOLD | 8.2M ; ADKINS | Kd Qd Jc 4s | ✓ 5.25M | 28M || BOARD: Jd 4d 6c 6h 8h ; POT: 15,750,000
+[1:27:40] BOWERS | Ad Kh 8c 5d | FOLD | 8.2M ; ADKINS | Kd Qd Jc 4s | ✓ 5.25M | 28M || 
+[1:27:42] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 28,400,000 SB ; NAKACHE 10,375,000 BB ; NGUYEN 2,125,000 ; BOWERS 8,175,000 D ||  Mori Bluff / Monkey Family
+[1:27:42] -
+[1:28:04]  || POT: 30,748
+[1:28:10]  || POT: 30,748 ; POT: 00,917
+[1:28:14] Since these are numbered rows with partial names only, and no cards, actions, or stack values are visible, I can't fill in the requested NAME | CARDS | ACTION | STACK fields. Only the leading letters are readable. || POT: 30,748
+[1:28:16]  || POT: 30,748
+[1:28:22] Because this is a ranking list rather than player boxes, I can't produce the requested NAME | CARDS | ACTION | STACK lines for it. || POT: 30,748
+[1:28:24] -
+[1:28:58] NGUYEN | Kd || POT: 625,000
+[1:29:00] NGUYEN | Kd 7h 5d | | 2.1M || POT: 625,000
+[1:29:10] NGUYEN | Kd 7h 5d 4d | FOLD | 2.1M ; BOWERS | Qs ?? ?? || POT: 625,000
+[1:29:12] BOWERS | Qs Qd Tc | | 8.2M || POT: 625,000
+[1:29:20] ADKINS | Th 8d ; BOWERS | Qs Qd Tc 5c | FOLD | 8.2M || POT: 625,000
+[1:29:22] ADKINS | Th 8d 8c | | 28M || POT: 625,000
+[1:29:28] ADKINS | Th 8d 8c 2s | CALL 125K | 28M ; NAKACHE | Ks Qc 8h || POT: 750,000
+[1:29:30] ADKINS | Th 8d 8c 2s | CALL 125K | 28M ; NAKACHE | Ks Qc 8h | | 9.9M || POT: 750,000
+[1:29:36] ADKINS | Th 8d 8c 2s | CALL 125K | 28M ; NAKACHE | Ks Qc 8h 6c | CHECK | 9.9M || POT: 750,000
+[1:29:44] -
+[1:29:46] ADKINS | Th 8d 8c | | 28M ; NAKACHE | Ks Qc 8h 6c | | 9.9M || BOARD: 7s Ad Js ; POT: 750,000
+[1:29:52] ADKINS | Th 8d 8c 2s | CHECK | 28M ; NAKACHE | Ks Qc 8h | | 9.9M || BOARD: 7s Ad Js ; POT: 750,000
+[1:30:02] ADKINS | Th 8d 8c 2s | CHECK | 28M ; NAKACHE | Ks Qc 8h 6c | CHECK | 9.9M || BOARD: 7s Ad Js ; POT: 750,000
+[1:30:06] -
+[1:30:08] ADKINS | Th 8d 8c | | 28M ; NAKACHE | Ks Qc 8h 6c | | 9.9M || BOARD: 7s Ad Js 6h ; POT: 750,000
+[1:30:18] ADKINS | Th 8d 8c 2s | CHECK | 28M ; NAKACHE | Ks Qc 8h | | 9.9M || BOARD: 7s Ad Js 6h ; POT: 750,000
+[1:30:24] ADKINS | Th 8d 8c 2s | CHECK | 28M ; NAKACHE | Ks Qc 8h | | 9.9M || BOARD: 7s As 9d Js 6h ; POT: 750,000
+[1:30:26] ADKINS | Th 8d 8c 2s | CHECK | 28M ; NAKACHE | Ks Qc 8h | | 9.9M || BOARD: 7s As Jd 6h ; POT: 750,000
+[1:30:32] ADKINS | Th 8d 8c 2s | CHECK | 28M ; NAKACHE | Ks Qc 8h ?? | | 9.9M || BOARD: 7s Ad Js 6h ; POT: 750,000
+[1:30:34] ADKINS | Th 8d 8c 2s | CHECK | 28M ; NAKACHE | Ks Qc 8h | | 9.9M || BOARD: 7s Ad Js 6h ; POT: 750,000
+[1:30:36] ADKINS | Th 8d 8c | CHECK | 28M ; NAKACHE | Ks Qc 8h 6c | BET 500K | 9.4M || BOARD: 7s Ad Js 6h ; POT: 1,250,000
+[1:30:38] ADKINS | Th 8d 8c 2s | FOLD | 28M ; NAKACHE | Ks Qc 8h 6c | ✓ 250K | 11M || BOARD: 7s Ad Js 6h ; POT: 1,250,000
+[1:30:40] ADKINS | Th 8d 8c 2s | FOLD | 28M ; NAKACHE | Ks Qc 8h 6c | ✓ 250K | 11M || POT: 1,250,000
+[1:30:42] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 28,150,000 D ; NAKACHE 10,625,000 SB ; NGUYEN 2,125,000 BB ; BOWERS 8,175,000 ||  OCTOPI POKER
+[1:30:42] -
+[1:31:14] BOWERS | ?? ?? || 
+[1:31:16] BOWERS | Ks Tc 8s | ? | ? || POT: 625,000
+[1:31:18] BOWERS | Ks Tc 8s | | 8.2M || POT: 625,000
+[1:31:28] Bowers | Ks Tc 8s | | 8.2M || POT: 625,000
+[1:31:30] ADKINS | Kd Qs 7d | ?? | ?? || POT: 625,000
+[1:31:32] ADKINS | Kd Qs 7d | | 28M || POT: 625,000
+[1:31:38] ADKINS | Kd Qs 7d 2h | FOLD | 28M || POT: 625,000
+[1:31:40] NAKACHE | Ad Qc 6s || POT: 625,000
+[1:31:42] NAKACHE | Ad Qc 6s | | 11M || POT: 625,000
+[1:31:52] NAKACHE | Ad Qc 6s || POT: 1
+[1:31:54] NAKACHE | Ad Qc 6s 2c | RAISE TO 750K | 9.9M ; NGUYEN | Td 9s 8h ?? || POT: 1,250,000
+[1:31:56] NAKACHE | Ad Qc 6s 2c | RAISE TO 750K | 9.9M ; NGUYEN | Td 9s 8h | | 1.6M || POT: 1,250,000
+[1:32:04] NAKACHE | Ad Qc 6s 2c | ✓ 500K | 11M ; NGUYEN | Td 9s 8h 4h | FOLD | 1.6M || POT: 1,250,000
+[1:32:08] -
+[1:32:12] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 28,150,000 ; NAKACHE 11,125,000 D ; NGUYEN 1,625,000 SB ; BOWERS 8,175,000 BB ||  Mother's Hill
+[1:32:22]  || POT: 3.4M
+[1:32:24] TABLE: HEADER: POT-LIMIT OMAHA ||  2.9M
+[1:32:44] -
+[1:32:50] ADKINS | Qd Tc 9d | | 28M || POT: 625,000
+[1:32:54] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 28,150,000 ; NAKACHE 11,125,000 D ; NGUYEN 1,625,000 SB ; BOWERS 8,175,000 BB ||  2024 WSOP - $10K POT-LIMIT OMAHA
+[1:33:06] ADKINS | Qd Tc 9d 8h | RAISE TO 875 | 27M ; NAKACHE | ?? ?? || POT: 1,500,000
+[1:33:08] ADKINS | Qd Tc 9d 8h | RAISE TO 875K | 27M ; NAKACHE | Kh 9c 7s || POT: 1,500,000
+[1:33:10] NGUYEN | Ah Js 7h ; ADKINS | Qd Tc 9d 8h | RAISE TO 875K | 27M || POT: 1,500,000
+[1:33:12] NGUYEN | Ah 7h Js | | 1.5M ; ADKINS | Qd Tc 9d 8h | RAISE TO 875K | 27M || POT: 1,500,000
+[1:33:14] NGUYEN | Ah Js 7h | | 1.5M ; ADKINS | Qd Tc 9d 8h | RAISE TO 875K | 27M || POT: 1,500,000
+[1:33:16] NGUYEN | Ah Js 7h 3d | FOLD | 1.5M ; BOWERS | ?? ?? ?? ; ADKINS | Qd Tc 9d 8h | RAISE TO 875K | 27M || POT: 1,500,000
+[1:33:18] BOWERS | Qh Jc 5d 2c | FOLD ; ADKINS | Qd Tc 9d 8h | ✓ 625K | 29M || POT: 1,500,000
+[1:33:20] BOWERS | Qh Jc 5d 2c | FOLD | 7.7M ; ADKINS | Qd Tc 9d 8h | ✓ 625K | 29M || POT: 1,500,000
+[1:33:24] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 28,775,000 BB ; NAKACHE 11,125,000 ; NGUYEN 1,500,000 D ; BOWERS 7,675,000 SB ||  Mothers Cafe
+[1:33:24] -
+[1:33:58] Nakache | Th 6c 4s || POT: 625,000
+[1:34:00] NAKACHE | Th 6c 4s | ? | 11M || POT: 625,000
+[1:34:02] NAKACHE | Th 6c 4s 4h | FOLD | 11M ; NGUYEN | ?? ?? ?? || POT: 625,000
+[1:34:04] NGUYEN | Ad Ks Qd || POT: 625,000
+[1:34:06] NGUYEN | Ad Ks Qd | | 1.5M || POT: 625,000
+[1:34:12] NGUYEN | Ad Kс Qd | | 1.5M || POT: 625,000
+[1:34:18] NGUYEN | Ad Kd Qd | | 1.5M || POT: 625,000
+[1:34:20] NGUYEN | Ad Ks Qd | | 1.5M || POT: 625,000
+[1:34:24] NGUYEN | Ad Ks Qd 6d | RAI | 625K || POT: 1,50
+[1:34:26] BOWERS | Ac Jd Tc | ?? | ?? ; NGUYEN | Ad Ks Qd 6d | RAISE TO 875K | 625K || POT: 1,500,000
+[1:34:28] BOWERS | Ac Jd Tc | | 7.6M ; NGUYEN | Ad Ks Qd 6d | RAISE TO 875K | 625K || POT: 1,500,000
+[1:34:36] BOWERS | Ac Jd Tc |  | 7.6M ; NGUYEN | Ad Ks Qd 6d | RAISE TO 875K | 625K || POT: 1,500,000
+[1:34:38] BOWERS | Ac Jd Tc 6s | CALL 750K | 6.8M ; ADKINS | As Js ; NGUYEN | Ad Ks Qd 6d | RAISE TO 875K | 625K || POT: 2,250,000
+[1:34:40] BOWERS | Ac Jd Tc 6s | CALL 750K | 6.8M ; ADKINS | As Js 4c | | 28M ; NGUYEN | Ad Ks Qd 6d | RAISE TO 875K | 625K || POT: 2,250,000
+[1:34:46] BOWERS | As Jc Td 6s | CALL 750K | 6.8M ; ADKINS | As Js 4c 2s | CALL 625K | 28M ; NGUYEN | Ad Ks Qd 6d | RAISE TO 875K | 625K || POT: 2,875,000
+[1:34:48] BOWERS | Ac Jd Tc 6s | CALL 750K | 6.8M ; ADKINS | As Js 4c 2s | CALL 625K | 28M ; NGUYEN | Ad Ks Qd 6d | RAISE TO 875K | 625K || POT: 2,875,000
+[1:35:00] -
+[1:35:04] BOWERS | Ac Jd Tc | | 6.8M ; ADKINS | As Js 4c 2s | | 28M ; NGUYEN | Ad Ks Qd 6d | | 625K || BOARD: 2c 3s Ah ; POT: 2,875,000
+[1:35:06] BOWERS | Ac Jd Tc 6s | CHECK | 6.8M ; ADKINS | As Js 4c | | 28M ; NGUYEN | Ad Ks Qd 6d | | 625K || BOARD: 2c 3s Ah ; POT: 2,875,000
+[1:35:08] BOWERS | Ac Jd Tc 6s | CHECK | 6.8M ; ADKINS | As Js 4c 2s | CHECK | 28M ; NGUYEN | Ad Ks Qd ?? | | 625K || BOARD: 2c 3s Ah ; POT: 2,875,000
+[1:35:10] BOWERS | Ac Jd Tc | CHECK | 6.8M ; ADKINS | As Js 4c 2s | CHECK | 28M ; NGUYEN | Ad Ks Qd 6d | ALL IN 625K || BOARD: 2c 3s Ah ; POT: 3,500,000
+[1:35:16] BOWERS | Ac Jd Tc 6s | CALL 625K | 6.2M ; ADKINS | As Js 4c | CHECK | 28M ; NGUYEN | Ad Ks Qd 6d | ALL IN 625K || BOARD: 2c 3s Ah ; POT: 4,125,000
+[1:35:30] BOWERS | Ac Jd Tc 6s | CALL 625K | 6.2M ; ADKINS | As Js 4c 2s | CALL 625K | 27M ; NGUYEN | Ad Ks Qd 6d | ALL IN 625K || BOARD: 2c 3s Ah ; POT: 4,750,000
+[1:35:44] -
+[1:35:52] BOWERS | Ac Jd Tc | | 6.2M ; ADKINS | As Js 4c 2s | | 27M ; NGUYEN | Ad Ks Qd 6d | ALL IN 625K || BOARD: 2c 3s Ah 9s ; POT: 4,750,000
+[1:35:54] BOWERS | Ac Jd Tc 6s | CHECK | 6.2M ; ADKINS | As Js 4c | | 27M ; NGUYEN | Ad Ks Qd 6d | ALL IN 625K || BOARD: 2c 3s Ah 9s ; POT: 4,750,000
+[1:35:58] BOWERS | Ac Jd Tc 6s | CHECK | 6.2M ; ADKINS | As Js 4c 2s | CHECK | 27M ; NGUYEN | Ad Ks Qd 6d | ALL IN 625K || BOARD: 2c 3s Ah 9s ; POT: 4,750,000
+[1:36:02] -
+[1:36:06] BOWERS | Ac Jd Tc | | 6.2M ; ADKINS | As Js 4c 2s | | 27M ; NGUYEN | Ad Ks Qd 6d | ALL IN 625K || BOARD: 2c 3s Ah 9s 4d ; POT: 4,750,000
+[1:36:08] BOWERS | Ac Jd Tc 6s | CHEC | 6.2M ; ADKINS | As Js 4c 2 | | 27M ; NGUYEN | Ad Ks Qd 6d | ALL IN 625K || BOARD: 2c 3s Ah 9s 4d ; POT: 4,750,000
+[1:36:10] BOWERS | Ac Jd Tc 6s | CHECK | 6.2M ; ADKINS | As Js 4c | | 27M ; NGUYEN | Ad Ks Qd 6d | ALL IN 625K || BOARD: 2c 3s Ah 9s 4d ; POT: 4,750,000
+[1:36:12] BOWERS | Ac Jd Tc 6s | CHECK | 6.2M ; ADKINS | As Js 4c 2s | 3M | 32M ; NGUYEN | Ad Kс Qd 6d | ELIMINATED || BOARD: 2c 3s Ah 9s 4d ; POT: 4,750,000
+[1:36:14] BOWERS | Ac Jd Tc 6s | CHECK | 6.2M ; ADKINS | As Js 4c 2s | ✓ 3M | 32M ; NGUYEN | Ad Kс Qd 6d | ELIMINATED || BOARD: 2c 3s Ah 9s 4d ; POT: 4,750,000
+[1:36:20] BOWERS | Ac Jd Tc 6s | CHECK | 6.2M ; ADKINS | As Js 4c 2s | ✓ 3M | 32M ; NGUYEN | Ad Ks Qd 6d | ELIMINATED || BOARD: 2c 3s Ah 9s 4d ; POT: 4,750,000
+[1:36:24] BOWERS | Ac Jd Tc 6s | CHECK | 6.2M ; ADKINS | As Js 4c 2s | 3M | 32M ; NGUYEN | Ad Kс Qd 6d | ELIMINATED || BOARD: 2c 3s Ah 9s 4d ; POT: 4,750,000
+[1:36:28] BOWERS | Ac Jd Tc 6s | CHECK | 6.2M ; ADKINS | As Js 4c 2s | ✓ 3M | 32M ; NGUYEN | Ad Ks Qd 6d | ELIMINATED || BOARD: 2c 3s Ah 9s 4d ; POT: 4,750,000
+[1:36:36] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 31,775,000 SB ; NAKACHE 11,125,000 BB ; BOWERS 6,175,000 D || 
+[1:36:36] -
+[1:37:30] TABLE: HEADER: BLINDS 100K / 250K | 250K ; ALEX 31,?? ; BRANDON ... ACHE 11,?00,000 ; D BOWERS 6,175,000 ||  2024 WSOP - $10K POT-LIMIT OMAHA
+[1:37:30] BOWERS | ?? ?? | | 6.2M || POT: 625,000
+[1:37:32] Bowers | ?? ?? | | 6.2M || POT: 625,000
+[1:37:34] ADKINS | Qc 5d 4d | ? | ? ; BOWERS | ?? ?? | CALL 250K | 5.9M || POT: 875,000
+[1:37:36] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 31,775,000 SB ; NAKACHE 11,125,000 BB ; BOWERS 6,175,000 D ||  2024 WSOP - $10K POT-LIMIT OMAHA
+[1:37:36] ADKINS | Qc 5d 4d | | 32M ; BOWERS | ?? ?? | CALL 250K | 5.9M || POT: 875,000
+[1:37:38] ADKINS | Qc 5d 4d | | 32M ; BOWERS | ?? ?? ?? ?? | CALL 250K | 5.9M || POT: 875,000
+[1:37:40] ADKINS | Qc 5d 4d 3c | CALL 125K | 32M ; NAKACHE | Ks 6d 5s ; BOWERS | ?? ?? ?? ?? | CALL 250K | 5.9M || POT: 1,000,000
+[1:37:42] ADKINS | Qc 5d 4d 3c | CALL 125K | 32M ; NAKACHE | Ks 6d 5s | | 11M ; BOWERS | ?? ?? ?? ?? | CALL 250K | 5.9M || POT: 1,000,000
+[1:37:44] ADKINS | Qc 5d 4d 3c | CALL 125K | 32M ; NAKACHE | Ks 6d 5s 2c | CHECK | 11M ; BOWERS | ?? ?? ?? ?? | CALL 250K | 5.9M || POT: 1,000,000
+[1:37:50] ADKINS | Qc 5d 4d 3c | CALL 125K | 32M ; NAKACHE | Ks 6d 5s 2c | CHECK | 11M ; BOWERS | Kd Td 9d 8c | CALL 250K | 5.9M || POT: 1,000,000
+[1:37:56] -
+[1:38:00] ADKINS | Qc 5d 4d | | 32M ; NAKACHE | Ks 6d 5s 2c | | 11M ; BOWERS | Kd Td 9d 8c | | 5.9M || BOARD: 2h 9s 3s ; POT: 1,000,000
+[1:38:16] ADKINS | Qc 5d 4d 3c | BET 350K | 31M ; NAKACHE | Ks 6d 5s | | 11M ; BOWERS | Kd Td 9d 8c | | 5.9M || BOARD: 2h 9s 3s ; POT: 1,350,000
+[1:38:32] ADKINS | Qc 5d 4d 3c | BET 350K | 31M ; NAKACHE | Ks 6d 5s 2c | CALL 350K | 10M ; BOWERS | Kd Td 9d | | 5.9M || BOARD: 2h 9s 3s ; POT: 1,700,000
+[1:38:38] ADKINS | Qc 5d 4d 3c | BET 350K | 31M ; NAKACHE | Ks 6d 5s 2c | CALL 350K | 10M || BOARD: 2h 9s 3s ; POT: 1,700,000
+[1:38:46] ADKINS | Qc 5d 4d | | 31M ; NAKACHE | Ks 6d 5s 2c | | 10M || BOARD: 2h 9s 3s 8s ; POT: 1,700,000
+[1:39:00] ADKINS | Qc 5d 4d 3c | CHECK | 31M ; NAKACHE | Ks 6d 5s | | 10M || BOARD: 2h 9s 3s 8s ; POT: 1,700,000
+[1:39:28] ADKINS | Qc 5d 4d | CHECK | 31M ; NAKACHE | Ks 6d 5s 2c | BET 600K | 9.7M || BOARD: 2h 9s 3s 8s ; POT: 2,300,000
+[1:39:30] ADKINS | Qc 5d 4d 3c | FOLD | 31M ; NAKACHE | Ks 6d 5s 2c | ✓ 850K | 12M || BOARD: 2h 9s 3s 8s ; POT: 2,300,000
+[1:39:38] -
+[1:39:42] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 31,175,000 D ; NAKACHE 11,975,000 SB ; BOWERS 5,925,000 BB ||  Monte's Fun Madness
+[1:40:20] ADKINS | Kd Qc 8d || POT: 625,000
+[1:40:22] ADKINS | Kd Qc 8d | | 31M || POT: 625,000
+[1:40:30] NAKACHE | As Qs Jc ; ADKINS | Kd Qc 8d 5c | RAISE TO 750K | 30M || POT: 1,375,000
+[1:40:32] NAKACHE | As Qs Jc | | 12M ; ADKINS | Kd Qc 8d 5c | RAISE TO 750K | 30M || POT: 1,375,000
+[1:40:48] NAKACHE | As Qs Jc 6c | CALL 625K | 11M ; BOWERS | Ts Tc 9s ; ADKINS | Kd Qc 8d 5c | RAISE TO 750K | 30M || POT: 2,000,000
+[1:40:50] NAKACHE | As Qs Jc 6c | CALL 625K | 11M ; BOWERS | Ts Tc 9s | | 5.4M ; ADKINS | Kd Qc 8d 5c | RAISE TO 750K | 30M || POT: 2,000,000
+[1:40:58] NAKACHE | As Qs Jc 6c | CALL 625K | 11M ; BOWERS | Ts Tc 9s 2c | CALL 500K | 4.9M ; ADKINS | Kd Qc 8d 5c | RAISE TO 750K | 30M || POT: 2,500,000
+[1:41:08] -
+[1:41:14] NAKACHE | As Qs Jc | | 11M ; BOWERS | Ts Tc 9s 2c | | 4.9M ; ADKINS | Kd Qc 8d 5c | | 30M || BOARD: 5h Qh 3h ; POT: 2,500,000
+[1:41:24] NAKACHE | As Qs Jc 6c | CHECK | 11M ; BOWERS | Ts Tc 9s | | 4.9M ; ADKINS | Kd Qc 8d 5c | | 30M || BOARD: 5h Qh 3h ; POT: 2,500,000
+[1:41:28] NAKACHE | As Qs Jc 6c | CHECK | 11M ; BOWERS | Ts Tc 9s 2c | CHECK | 4.9M ; ADKINS | Kd Qc 8d | | 30M || BOARD: 5h Qh 3h ; POT: 2,500,000
+[1:41:32] NAKACHE | As Qs Jc 6c | CHECK | 11M ; BOWERS | Ts Tc 9s 2c | CHECK | 4.9M ; ADKINS | Kd Qc 8d ?? | | 30M || BOARD: 5h Qh 3h ; POT: 2,500,000
+[1:41:38] NAKACHE | As Qs Jc 6c | CHECK | 11M ; BOWERS | Ts Tc 9s 2c | CHECK | 4.9M ; ADKINS | Kd Qc 8d | | 30M || BOARD: 5h Qh 3h ; POT: 2,500,000
+[1:41:42] NAKACHE | As Qs Jc | CHECK | 11M ; BOWERS | Ts Tc 9s 2c | CHECK | 4.9M ; ADKINS | Kd Qc 8d 5c | BET 600K | 30M || BOARD: 5h Qh 3h ; POT: 3,100,000
+[1:41:44] NAKACHE | As Qs Jc 6c | FOLD | 11M ; BOWERS | Ts Tc 9s | CHECK | 4.9M ; ADKINS | Kd Qc 8d 5c | BET 600K | 30M || BOARD: 5h Qh 3h ; POT: 3,100,000
+[1:41:46] BOWERS | Ts Tc 9s 2c | FOLD | 4.9M ; ADKINS | Kd Qc 8d 5c | ✓ 1.75M | 33M || BOARD: 5h Qh 3h ; POT: 3,100,000
+[1:41:48] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 32.x BB ; NAKACHE 11.2 D ; BOWERS 4.9 SB ||  2024 WSOP - $10K POT-LIMIT OMAHA
+[1:41:48] BOWERS | Ts Tc 9s 2c | FOLD | 4.9M ; ADKINS | Kd Qc 8d 5c | ✓ 1.75M | 33M || POT: 3,100,000
+[1:41:50] -
+[1:43:06] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 32,925,000 BB ; NAKACHE 11,225,000 D ; BOWERS 4,925,000 SB ||  2024 WSOP - $10K POT-LIMIT OMAHA
+[1:43:06] BOWERS | As 9h 8h 3d | CHECK | 4.7M ; ADKINS | 6h 6c 3s | | 32M ; NAKACHE | Ts Tc 9d 2s | | 11M || BOARD: Ah 2h Qd ; POT: 1,000,000
+[1:43:14] BOWERS | As 9h 8h 3d | CHECK | 4.7M ; ADKINS | 6h 6c 3s 3h | CHECK | 32M ; NAKACHE | Ts Tc 9d | | 11M || BOARD: Ah 2h Qd ; POT: 1,000,000
+[1:43:18] Bowers | As 9h 8h 3d | CHECK | 4.7M ; Adkins | 6h 6c 3s 3h | CHECK | 32M ; Nakache | Ts Tc 9d 2s | CHECK | 11M || BOARD: Ah 2h Qd ; POT: 1,000,000
+[1:43:20] -
+[1:43:24] BOWERS | As 9h 8h | | 4.7M ; ADKINS | 6h 6c 3s 3h | | 32M ; NAKACHE | Ts Tc 9d 2s | | 11M || BOARD: Ah 2h Qd Js ; POT: 1,000,000
+[1:43:28] BOWERS | As 9h 8h 3d | CHECK | 4.7M ; ADKINS | 6h 6c 3s | | 32M ; NAKACHE | Ts Tc 9d 2s | | 11M || BOARD: Ah 2h Qd Js ; POT: 1,000,000
+[1:43:32] BOWERS | As 9h 8h 3d | CHECK | 4.7M ; ADKINS | 6h 6c 3s 3h | CHECK | 32M ; NAKACHE | Ts Tc 9d | | 11M || BOARD: Ac 2h Qd Js ; POT: 1,000,000
+[1:43:34] BOWERS | As 9h 8h 3d | CHECK | 4.7M ; ADKINS | 6h 6c 3s 3h | CHECK | 32M ; NAKACHE | Ts Tc 9d | | 11M || BOARD: As 2h Qd Js ; POT: 1,000,000
+[1:43:36] BOWERS | As 9h 8h 3d | CHECK | 4.7M ; ADKINS | 6h 6c 3s 3h | CHECK | 32M ; NAKACHE | Ts Tc 9d | | 11M || BOARD: Ah 2h Qd Js ; POT: 1,000,000
+[1:43:48] BOWERS | As 9h 8h | CHECK | 4.7M ; ADKINS | 6h 6c 3s 3h | CHECK | 32M ; NAKACHE | Ts Tc 9d 2s | BET 750K | 10M || BOARD: As 2h Qd Jс ; BOARD: As 2h Qd Js ; POT: 1,750,000
+[1:43:50] BOWERS | As 9h 8h | CHECK | 4.7M ; ADKINS | 6h 6c 3s 3h | CHECK | 32M ; NAKACHE | Ts Tc 9d 2s | BET 750K | 10M || BOARD: Ah 2h Qd Js ; POT: 1,750,000
+[1:43:56] BOWERS | As 9h 8h | CHECK | 4.7M ; ADKINS | 6h 6c 3s 3h | CHECK | 32M ; NAKACHE | Ts Tc 9d 2s | BET 750K | 10M || BOARD: As 2h Qd Js ; POT: 1,750,000
+[1:44:04] BOWERS | As 9h 8h | CHECK | 4.7M ; ADKINS | 6h 6c 3s 3h | CHECK | 32M ; NAKACHE | Ts Tc 9d 2s | BET 750K | 10M || BOARD: Ah 2h Qd Js ; POT: 1,750,000
+[1:44:06] BOWERS | As 9h 8h 3d | CALL 750K | 3.9M ; ADKINS | 6h 6c 3s | CHECK | 32M ; NAKACHE | Ts Tc 9d 2s | BET 750K | 10M || BOARD: As 2h Qd Js ; POT: 2,500,000
+[1:44:08] Bowers | As 9h 8h 3d | CALL 750K | 3.9M ; Adkins | 6h 6c 3s 3h | FOLD | 32M ; Nakache | Ts Tc 9d 2s | BET 750K | 10M || BOARD: Ah 2h Qd Js ; POT: 2,500,000
+[1:44:10] BOWERS | As 9h 8h 3d | CALL 750K | 3.9M ; NAKACHE | Ts Tc 9d 2s | BET 750K | 10M || BOARD: As 2h Qd Js ; POT: 2,500,000
+[1:44:12] BOWERS | As 9h 8h 3d | CALL 750K | 3.9M ; NAKACHE | Ts Tc 9d 2s | BET 750K | 10M || BOARD: Ah 2h Qd Js ; POT: 2,500,000
+[1:44:14] BOWERS | Ah 9h 8h 3d | CALL 750K | 3.9M ; NAKACHE | Ts Tc 9d 2s | BET 750K | 10M || BOARD: Ah 2h Qd Js ; POT: 2,500,000
+[1:44:16] BOWERS | As 9h 8h | | 3.9M ; NAKACHE | Ts Tc 9d 2s | | 10M || BOARD: Ah 2h Qd Js 6s ; POT: 2,500,000
+[1:44:18] BOWERS | As 9h 8h | | 3.9M ; NAKACHE | Ts Tc 9d 2s | | 10M || BOARD: As 2h Qd Js 6s ; POT: 2,500,000
+[1:44:22] BOWERS | As 9h 8h 3d | CHECK | 3.9M ; NAKACHE | Ts Tc 9d | | 10M || BOARD: As 2h Qd Js 6s ; POT: 2,500,000
+[1:44:38] BOWERS | As 9h 8h 3d | CHECK | 3.9M ; NAKACHE | Ts Tc 9d | | 10M || BOARD: Ah 2h Qd Js 6s ; POT: 2,500,000
+[1:44:44] BOWERS | As 9h 8h 3d | CHECK | 3.9M ; NAKACHE | Ts Tc 9d | | 10M || BOARD: As 2h Qd Js 6s ; POT: 2,500,000
+[1:44:52] BOWERS | As 9h 8h 3d | CHECK | 3.9M ; NAKACHE | Ts Tc 9d | | 10M || BOARD: Ah 2h Qd Js 6s ; POT: 2,500,000
+[1:44:56] BOWERS | As 9h 8h 3d | CHECK | 3.9M ; NAKACHE | Ts Tc 9d | | 10M || BOARD: As 2h Qd Js 6s ; POT: 2,500,000
+[1:45:02] BOWERS | As 9h 8h 3d | CHECK | 3.9M ; NAKACHE | Ts Tc 9d | | 10M || BOARD: Ah 2h Qd Js 6s ; POT: 2,500,000
+[1:45:46] BOWERS | As 9h 8h | CHECK | 3.9M ; NAKACHE | Ts Tc 9d 2s | BET 2.5M | 7.7M || BOARD: As 2h Qd Js 6s ; POT: 5,000,000
+[1:45:48] BOWERS | As 9h 8h | CHECK | 3.9M ; NAKACHE | Ts Tc 9d 2s | BET 2.5M | 7.7M || BOARD: Ah 2h Qd Js 6s ; POT: 5,000,000
+[1:46:32] BOWERS | As 9h 8h | CHECK | 3.9M ; NAKACHE | Ts Tc 9d 2s | BET 2.5M | 7.7M || BOARD: As 2h Qd Js 6s ; POT: 5,000,000
+[1:46:34] BOWERS | Ah 9h 8h | CHECK | 3.9M ; NAKACHE | Ts Tc 9d 2s | BET 2.5M | 7.7M || BOARD: Ah 2h Qd Js 6s ; POT: 5,000,000
+[1:46:36] BOWERS | As 9h 8h | CHECK | 3.9M ; NAKACHE | Ts Tc 9d 2s | BET 2.5M | 7.7M || BOARD: As 2h Qd Jс 6s ; BOARD: Ah 2h Qd Js 6s ; POT: 5,000,000
+[1:46:38] BOWERS | As 9h 8h | CHECK | 3.9M ; NAKACHE | Ts Tc 9d 2s | BET 2.5M | 7.7M || BOARD: As 2h Qd Jh 6s ; POT: 5,000,000
+[1:46:40] BOWERS | As 9h 8h | CHECK | 3.9M ; NAKACHE | Ts Tc 9d 2s | BET 2.5M | 7.7M || BOARD: Ah 2h Qd Js 6s ; POT: 5,000,000
+[1:47:02] BOWERS | As 9h 8h | CHECK | 3.9M ; NAKACHE | Ts Tc 9d 2s | BET 2.5M | 7.7M || BOARD: Ah 2h Qd Jd 6s ; POT: 5,000,000
+[1:47:04] BOWERS | As 9h 8h | CHECK | 3.9M ; NAKACHE | Ts Tc 9d 2s | BET 2.5M | 7.7M || BOARD: As 2h Qd Js 6s ; POT: 5,000,000
+[1:47:06] BOWERS | As 9h 8h | CHECK | 3.9M ; NAKACHE | Ts Tc 9d 2s | BET 2.5M | 7.7M || BOARD: Ah 2h Qd Js 6s ; POT: 5,000,000
+[1:47:28] BOWERS | As 9h 8h | CHECK | 3.9M ; NAKACHE | Ts Tc 9d 2s | BET 2.5M | 7.7M || BOARD: As 2h Qd Js 6s ; POT: 5,000,000
+[1:47:30] BOWERS | As 9h 8h 3d | FOLD | 3.9M ; NAKACHE | Ts Tc 9d 2s | ✓ 1.5M | 13M || BOARD: Ah 2h Qd Js 6s ; POT: 5,000,000
+[1:47:38] -
+[1:47:42] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 32,425,000 SB ; NAKACHE 12,725,000 BB ; BOWERS 3,925,000 D ||  Monkey's Fist
+[1:48:12] BOWERS | ?? ?? || POT: 625,000
+[1:48:14] BOWERS | Jc 6c 5d | ? | ? || POT: 625,000
+[1:48:16] BOWERS | Jc 6c 5d | | 3.9M || POT: 625,000
+[1:48:22] BOWERS | Jc 6c 5d 3s | FOLD | 3.9M || POT: 625,000
+[1:48:24] ADKINS | Ad 7c 6h || POT: 625,000
+[1:48:26] ADKINS | Ad 7c 6h | | 32M || POT: 625,000
+[1:48:30] ADKINS | Ad 7c 6h 3d | RAISE TO 875K | 32M ; NAKACHE | ?? ?? || POT: 1,375,000
+[1:48:32] ADKINS | Ad 7c 6h 3d | RAISE TO 875K | 32M ; NAKACHE | Kh 8h 4c || POT: 1,375,000
+[1:48:34] ADKINS | Ad 7c 6h 3d | RAISE TO 875K | 32M ; NAKACHE | Kh 8h 4c ?? | | 12M || POT: 1,375,000
+[1:48:36] ADKINS | Ad 7c 6h 3d | RAISE TO 875K | 32M ; NAKACHE | Kh 8h 4c | | 12M || POT: 1,375,000
+[1:48:40] ADKINS | Ad 7c 6h | | 32M || POT: 625,000
+[1:48:42] ADKINS | Ad 7c 6h 3? | R | 32M || POT: 1,
+[1:48:44] ADKINS | Ad 7c 6h 3d | RAISE TO 750K | 32M ; NAKACHE | Kh 8h 4c || POT: 1,250,000
+[1:48:46] ADKINS | Ad 7c 6h 3d | RAISE TO 750K | 32M ; NAKACHE | Kh 8h 4c 2d | CALL 500K | 12M || POT: 1,750,000
+[1:48:50] -
+[1:48:54] ADKINS | Ad 7c 6h | | 32M ; NAKACHE | Kh 8h 4c 2d | | 12M || BOARD: Td 3c 7h ; POT: 1,750,000
+[1:49:04] ADKINS | Ad 7c 6h 3d | BET 1.5M | 30M ; NAKACHE | Kh 8h 4c | | 12M || BOARD: Td 3c 7h ; POT: 3,250,000
+[1:49:12] ADKINS | Ad 7c 6h 3d | ✓ 1M | 33M ; NAKACHE | Kh 8h 4c 2d | FOLD | 12M || BOARD: Td 3c 7h ; POT: 3,250,000
+[1:49:18] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 33,425,000 D ; NAKACHE 11,725,000 SB ; BOWERS 3,925,000 BB ||  Monte's Gill
+[1:49:18] -
+[1:50:14] ADKINS | Ah Jh 6d || POT: 625,000
+[1:50:16] ADKINS | Ah Jh 6d | | 33M || POT: 625,000
+[1:50:38] NAKACHE | ?? ?? ; ADKINS | Ah Jh 6d 4c | RAISE TO 875K | 33M || POT: 1,500,000
+[1:50:40] NAKACHE | Js Ts 8c ; ADKINS | Ah Jh 6d 4c | RAISE TO 875K | 33M || POT: 1,500,000
+[1:50:42] NAKACHE | Js Ts 8c 5h | FOLD | 12M ; BOWERS | ?? ?? ?? ?? ; ADKINS | Ah Jh 6d 4c | RAISE TO 875K | 33M || POT: 1,500,000
+[1:50:44] BOWERS | Qd 7d 5c 3d | FOLD ; ADKINS | Ah Jh 6d 4c | ✓ 625K | 34M || POT: 1,500,000
+[1:50:46] BOWERS | Qd 7d 5c 3d | FOLD | 3.4M ; ADKINS | Ah Jh 6d 4c | ✓ 625K | 34M || POT: 1,500,000
+[1:50:48] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 34,050,000 BB ; NAKACHE 11,600,000 D ; BOWERS 3,425,000 SB || 
+[1:50:48] BOWERS | Qd 7d 5c 3d | FOLD | 3.4M ; ADKINS | Ah Jh 6d 4c | ✓ 625K | 34M || 
+[1:50:50] -
+[1:51:30] NAKACHE | 6d 4c 2s || POT: 625,000
+[1:51:32] NAKACHE | 6d 4c 2s | | 12M || POT: 625,000
+[1:51:34] BOWERS | Kh Td 8h || POT: 625,000
+[1:51:36] BOWERS | Kh Td 8h | | 3.3M || POT: 625,000
+[1:51:44] BOWERS | Kh Td 8h 2d | CALL 125K | 3.2M ; ADKINS | ?? || POT: 750,000
+[1:51:46] Bowers | Kh Td 8h 2d | CALL 125K | 3.2M ; Adkins | Ad Th 8s || POT: 750,000
+[1:51:48] BOWERS | Kh Th 8h 2d | CALL 125K | 3.2M ; ADKINS | Ad Th 8s | | 34M || POT: 750,000
+[1:51:50] BOWERS | Kh Td 8h 2d | CALL 125K | 3.2M ; ADKINS | Ad Th 8s | | 34M || POT: 750,000
+[1:51:56] Bowers | Kh Td 8h | CALL 125K | 3.2M ; Adkins | Ad Th 8s 7d | RAISE TO 750K | 33M || POT: 1,250,000
+[1:51:58] BOWERS | Kh Th 8h | CALL 125K | 3.2M ; ADKINS | Ad Th 8s 7d | RAISE TO 750K | 33M || POT: 1,250,000
+[1:52:00] BOWERS | Kh Td 8h | CALL 125K | 3.2M ; ADKINS | Ad Th 8s 7d | RAISE TO 750K | 33M || POT: 1,250,000
+[1:52:04] BOWERS | Kh Td 8h 2d | CALL 500K | 2.7M ; ADKINS | Ad Th 8s 7d | RAISE TO 750K | 33M || POT: 1,750,000
+[1:52:12] -
+[1:52:18] BOWERS | Kh Td 8h | | 2.7M ; ADKINS | Ad Th 8s 7d | | 33M || BOARD: 3d 8d 9d ; POT: 1,750,000
+[1:52:22] BOWERS | Kh Td 8h 2d | CHECK | 2.7M ; ADKINS | Ad Th 8s | | 33M || BOARD: 3d 8d 9d ; POT: 1,750,000
+[1:52:28] BOWERS | Kh Td 8h 2d | CHECK | 2.7M ; ADKINS | Ad Th 8s 7 | BE | 33M || BOARD: 3d 8d 9d ; POT: 2,
+[1:52:30] BOWERS | Kh Td 8h | CHECK | 2.7M ; ADKINS | Ad Th 8s 7d | BET 300K | 33M || BOARD: 3d 8d 9d ; POT: 2,050,000
+[1:52:46] BOWERS | Kh Td 8h 2d | CALL 300K | 2.4M ; ADKINS | Ad Th 8s 7d | BET 300K | 33M || BOARD: 3d 8d 9d ; POT: 2,350,000
+[1:52:52] -
+[1:52:56] BOWERS | Kh Td 8h 2d | CHECK | 2.4M ; ADKINS | Ad Th 8s | | 33M || BOARD: 3d 8d 9d Qc ; POT: 2,350,000
+[1:53:28] BOWERS | Kh Td 8h | CHECK | 2.4M ; ADKINS | Ad Th 8s 7d | BET 2.35M | 30M || BOARD: 3d 8d 9d Qc ; POT: 4,700,000
+[1:53:38] BOWERS | Kh Th 8h 2d | ALL IN 2.375M ; ADKINS | Ad Th 8s | BET 2.35M | 30M || BOARD: 3d 8d 9d Qc ; POT: 7,075,000
+[1:53:40] BOWERS | Kh Td 8h 2d | ALL IN 2.375M ; ADKINS | Ad Th 8s 7d | CALL 25K | 30M || BOARD: 3d 8d 9d Qc ; POT: 7,100,000
+[1:53:42] BOWERS | Kh Th 8h 2d | ALL IN 2.375M ; ADKINS | Ad Th 8s 7d | CALL 25K | 30M || BOARD: 3d 8d 9d Qc ; POT: 7,100,000
+[1:53:46] BOWERS | Kh Td 8h 2d | ALL IN 2.375M ; ADKINS | Ad Th 8s 7d | CALL 25K | 30M || BOARD: 3d 8d 9d Qc ; POT: 7,100,000
+[1:53:52] BOWERS | Kh Td 8h 2d | ELIM ; ADKINS | Ad Th 8s 7d | ✓ 3... | 37M || BOARD: 3d 8d 9d Tc ; POT: 7,100,000
+[1:53:54] BOWERS | Kh Td 8h 2d | ELIMINATED ; ADKINS | Ad Th 8s 7d | ✓ 3.425M | 37M || BOARD: 3d 8d 9d 0c 8c ; POT: 7,100,000
+[1:53:56] BOWERS | Kh Td 8h 2d | ELIMINATED ; ADKINS | Ad Th 8s 7d | ✓ | 3.425M || BOARD: 3d 8d 9d 0c 8c ; POT: 7,100,000
+[1:53:58] BOWERS | Kh Th 8h 2d | ELIMINATED ; ADKINS | Ad Th 8s 7d | ✓ 3.425M | 37M || BOARD: 3d 8d 9d 0c 8c ; POT: 7,100,000
+[1:54:00] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 34,050,000 ; NAKAMURA 11,600,000 D ; BOWERS 3,425,000 SB ||  2024 WSOP - $10K Pot Limit Omaha
+[1:54:00] BOWERS | ?? ?? | ELIMINATED ; ADKINS | ?? ?? | | 3.425M || BOARD: 3d 8h 9d ; POT: 7,100,000
+[1:54:02] -
+[1:54:46]  || POT: 30,748
+[1:55:00] -
+[1:55:18] Dan Cates | ?? ?? ; Ausmus | Kh 7c | | 955K ; PETRANGELO | Ks 4c | | 1.69M || 
+[1:55:20] AUSMUS | Kd 7c | ?? | 955K ; PETRANGELO | Ks 4d | ?? | 1.65M || 
+[1:55:22] AUSMUS | Kc 7s | CHECK | 955K ; PETRANGELO | Kc 4s | ?? | 1.65M || 
+[1:55:24] -
+[1:56:54] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 36,975,000 D ; NAKACHE 11,625,000 BB ||  CAESARS SPORTSBOOK & CASINO
+[1:56:56] ADKINS | Jc Ts 4c || POT: 625,000
+[1:56:58] ADKINS | Jc Ts 4c | | 37M || POT: 625,000
+[1:57:06] NAKACHE | ?? ?? | ? | ? ; ADKINS | Jc Ts 4c 2h | CALL 125K | 37M || POT: 750,000
+[1:57:08] NAKACHE | Ad Jh 5h ; ADKINS | Jc Ts 4c 2h | CALL 125K | 37M || POT: 750,000
+[1:57:10] NAKACHE | Ad Jh 5h | | 11M ; ADKINS | Jc Ts 4c 2h | CALL 125K | 37M || POT: 750,000
+[1:57:16] NAKACHE | Ad Jh 5h 2s | RAISE TO 750K | 11M ; ADKINS | Jc Ts 4c | CALL 125K | 37M || POT: 1,250,000
+[1:57:20] NAKACHE | Ad Jh 5h 2s | RAISE TO 750K | 11M ; ADKINS | Jc Ts 4c || POT: 1
+[1:57:22] NAKACHE | Ad Jh 5h 2s | RAISE TO 750K | 11M ; ADKINS | Jc Ts 4c 2h | CALL 500K | 36M || POT: 1,750,000
+[1:57:28] -
+[1:57:34] NAKACHE | Ad Jh 5h | | 11M ; ADKINS | Jc Ts 4c 2h | | 36M || BOARD: Kd 6h As ; POT: 1,750,000
+[1:57:44] NAKACHE | Ad Jh 5h 2s | BET 600K | 10M ; ADKINS | Jc Ts 4c ?? | | 36M || BOARD: Kd 6h As ; POT: 2,350,000
+[1:57:46] NAKACHE | Ad Jh 5h 2s | BET 600K | 10M ; ADKINS | Jc Ts 4c | | 36M || BOARD: Kd 6h As ; POT: 2,350,000
+[1:57:52] NAKACHE | Ad Jh 5h 2s | BET 600K | 10M ; ADKINS | Jc Ts 4c 2h | CALL 600K | 36M || BOARD: Kd 6h As ; POT: 2,950,000
+[1:57:56] -
+[1:58:00] NAKACHE | Ad Jh 5h | | 10M ; ADKINS | Jc Ts 4c 2h | | 36M || BOARD: Kd 6h As 7h ; POT: 2,950,000
+[1:58:12] NAKACHE | Ad Jh 5h 2s | CHECK | 10M ; ADKINS | Jc Ts 4c | | 36M || BOARD: Kd 6h As 7h ; POT: 2,950,000
+[1:58:16] NAKACHE | Ad Jh 5h 2s | CHECK | 10M ; ADKINS | Jc Ts 4c ?? | | 36M || BOARD: Kd 6h As 7h ; POT: 2,950,000
+[1:58:20] NAKACHE | Ah Jh 5h 2s | CHECK | 10M ; ADKINS | Jc Ts 4c | | 36M || BOARD: Kd 6h As 7h ; POT: 2,950,000
+[1:58:22] NAKACHE | Ad Jh 5h 2s | CHECK | 10M ; ADKINS | Jc Ts 4c | | 36M || BOARD: Kd 6h As 7h ; POT: 2,950,000
+[1:58:32] NAKACHE | Ad Jh 5h 2s | CHECK | 10M ; ADKINS | Jc Ts 4c ?? | | 36M || BOARD: Kd 6h As 7h ; POT: 2,950,000
+[1:58:34] NAKACHE | Ad Jh 5h | CHECK | 10M ; ADKINS | Jc Ts 4c 2h | BET 2M | 34M || BOARD: Kd 6h As 7h ; POT: 4,950,000
+[1:58:54] NAKACHE | Ad Jh 5h 2s | CALL 2M | 8M ; ADKINS | Jc Ts 4c 2h | BET 2M | 34M || BOARD: Kd 6h Ah 7h ; POT: 6,950,000
+[1:58:56] NAKACHE | Ad Jh 5h 2s | CALL 2M | 8M ; ADKINS | Jc Ts 4c 2h | BET 2M | 34M || BOARD: Kd 6h As 7h ; POT: 6,950,000
+[1:58:58] -
+[1:59:02] NAKACHE | Ad Jh 5h | | 8M ; ADKINS | Jc Ts 4c 2h | | 34M || BOARD: Kd 6h As 7h 9h ; POT: 6,950,000
+[1:59:04] NAKACHE | Ad Jh 5h 2s | CHECK | 8M ; ADKINS | Jc Ts 4c | ?? | 34M || BOARD: Kd 6h As 7h 9h ; POT: 6,950,000
+[1:59:06] NAKACHE | Ad Jh 5h 2s | CHECK | 8M ; ADKINS | Jc Ts 4c ?? | | 34M || BOARD: Kd 6h As 7h 9h ; POT: 6,950,000
+[1:59:20] NAKACHE | Ad Jh 5h 2s | CHECK | 8M ; ADKINS | Jc Ts 4c | | 34M || BOARD: Kd 6h As 7h 9h ; POT: 6,950,000
+[1:59:24] NAKACHE | Ad Jh 5h | CHECK | 8M ; ADKINS | Jc Ts 4c 2h | BET 2.5M | 31M || BOARD: Kd 6h As 7h 9h ; POT: 9,450,000
+[1:59:28] NAKACHE | Ad Jh 5h 2s | 5.85M | 17M ; ADKINS | Jc Ts 4c 2h | BET 2.5M | 31M || BOARD: Kd 6h Ah 7h 9h ; POT: 11,950,000
+[1:59:30] NAKACHE | Ad Jh 5h 2s | 5.85M | 17M ; ADKINS | Jc Ts 4c 2h | BET 2.5M | 31M || BOARD: Kd 6h As 7h 9h ; POT: 11,950,000
+[1:59:32] NAKACHE | Ad Jh 5h 2s | ✓ 5.85M | 17M ; ADKINS | Jc Ts 4c 2h | BET 2.5M | 31M || BOARD: Kd 6h As 7h 9h ; POT: 11,950,000
+[1:59:34] NAKACHE | Ad Jh 5h 2s ... | ✓ 5.85M | 17M ; ADKINS | Jc Ts 4c 2h | BET 2.5M | 31M || BOARD: Kd 6h As 7h 9h ; POT: 11,950,000
+[1:59:36] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 31,125,000 BB ; NAKACHE 17,475,000 D ||  GG POKER
+[1:59:36] -
+[2:00:22] NAKACHE | Kh 9s 7s 7h | RAISE TO 750 | 17M ; ADKINS | ?? ?? || POT: 1,250,000
+[2:00:24] ADKINS | Qh 9d 7d ; NAKACHE | Kh 9s 7s 7h | RAISE TO 750K | 17M || POT: 1,250,000
+[2:00:26] ADKINS | Qh 9d 7d | | 31M ; NAKACHE | Kh 9s 7s 7h | RAISE TO 750K | 17M || POT: 1,250,000
+[2:00:30] ADKINS | Qh 9d 7d 4h | CALL 500K | 30M ; NAKACHE | Kh 9s 7s 7h | RAISE TO 750K | 17M || POT: 1,750,000
+[2:00:36] -
+[2:00:42] ADKINS | Qh 9d 7d | | 30M ; NAKACHE | Kh 9s 7s 7h | | 17M || BOARD: Ac 2c Ah ; POT: 1,750,000
+[2:00:48] ADKINS | Qh 9d 7d 4h | CHECK | 30M ; NAKACHE | Kh 9s 7s | | 17M || BOARD: Ac 2c Ah ; POT: 1,750,000
+[2:00:56] ADKINS | Qh 9d 7d | CHECK | 30M ; NAKACHE | Kh 9s 7s 7h | BET 500K | 16M || BOARD: Ac 2c Ah ; POT: 2,250,000
+[2:01:00] ADKINS | Qh 9d 7d 4h | FOLD | 30M ; NAKACHE | Kh 9s 7s 7h | ✓ 1M | 18M || BOARD: Ac 2c Ah ; POT: 2,250,000
+[2:01:04] ADKINS | Qh 9d 7d 4h | FOLD | 30M ; NAKACHE | Kh 9s 7s 7h | ✓ 1M | 18M || POT: 2,250,000
+[2:01:06] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 30,125,000 D ; NAKACHE 18,475,000 BB ||  OCTOPI POKER
+[2:01:06] -
+[2:01:40] ADKINS | 8s 6c 5s | - | - || POT: 625,000
+[2:01:42] ADKINS | 8s 6c 5s | ? | 30M || POT: 625,000
+[2:01:44] ADKINS | 8s 6c 5s | | 30M || POT: 625,000
+[2:01:52] ADKINS | 8s 6c 5s || POT: 1
+[2:01:54] NAKACHE | Ac Kc 4d ; ADKINS | 8s 6c 5s 4h | RAISE TO 750K | 29M || POT: 1,250,000
+[2:01:56] NAKACHE | Ac Kc 4d | | 18M ; ADKINS | 8s 6c 5s 4h | RAISE TO 750K | 29M || POT: 1,250,000
+[2:02:00] NAKACHE | Ac Kc 4d 2c | CALL | 17M ; ADKINS | 8s 6c 5s 4h | RAISE TO 750K | 29M || POT: 1,750
+[2:02:02] NAKACHE | Ac Kc 4d 2c | CALL 500K | 17M ; ADKINS | 8s 6c 5s 4h | RAISE TO 750K | 29M || POT: 1,750,000
+[2:02:08] -
+[2:02:12] NAKACHE | Ac Kc 4d | | 17M ; ADKINS | 8s 6c 5s 4h | | 29M || BOARD: Td 7d 5d ; POT: 1,750,000
+[2:02:20] NAKACHE | Ac Kc 4d 2c | CHECK | 17M ; ADKINS | 8s 6c 5s | | 29M || BOARD: Td 7d 5d ; POT: 1,750,000
+[2:02:28] NAKACHE | Ac Kc 4d | CHECK | 17M ; ADKINS | 8s 6c 5s 4h | BET 400K | 29M || BOARD: Td 7d 5d ; POT: 2,150,000
+[2:02:30] NAKACHE | Ac Kc 4d 2c | FOLD | 17M ; ADKINS | 8s 6c 5s 4h | ✓ 1M | 31M || BOARD: Td 7d 5d ; POT: 2,150,000
+[2:02:32] -
+[2:02:36] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 31,125,000 BB ; NAKACHE 17,475,000 D ||  Monkey Fitt
+[2:03:02] NAKACHE | Ks Th 5d || POT: 625,000
+[2:03:04] NAKACHE | Ks Th 5d | | 17M || POT: 625,000
+[2:03:12] ADKINS | Ah ?? ; NAKACHE | Ks Th 5d 4c | CALL 125K | 17M || POT: 750,000
+[2:03:14] ADKINS | Ah Kd Jd | | 31M ; NAKACHE | Ks Th 5d 4c | CALL 125K | 17M || POT: 750,000
+[2:03:22] ADKINS | Ah Kd Jd 6c | RAISE TO 750K | 30M ; NAKACHE | Ks Th 5d | CALL 125K | 17M || POT: 1,250,000
+[2:03:24] ADKINS | Ah Kd Jd 6c | RAISE TO 750K | 30M ; NAKACHE | Ks Th 5d 4? | C... | 17M || POT: 1,7
+[2:03:26] ADKINS | Ah Kd Jd 6c | RAISE TO 750K | 30M ; NAKACHE | Ks Th 5d 4c | CALL 500K | 17M || POT: 1,750,000
+[2:03:32] -
+[2:03:36] ADKINS | Ah Kd Jd | | 30M ; NAKACHE | Ks Th 5d 4c | | 17M || BOARD: 4h 7s 4s ; POT: 1,750,000
+[2:03:44] ADKINS | Ah Kd Jd 6c | CHECK | 30M ; NAKACHE | Ks Th 5d | | 17M || BOARD: 4h 7s 4s ; POT: 1,750,000
+[2:03:52] ADKINS | Ah Kd Jd 6c | CHECK | 30M ; NAKACHE | Ks Th 5d 4c | CHECK | 17M || BOARD: 4h 7s 4s ; POT: 1,750,000
+[2:03:54] -
+[2:03:58] ADKINS | Ah Kd Jd | | 30M ; NAKACHE | Ks Th 5d 4c | | 17M || BOARD: 4h 7s 4s 2d ; POT: 1,750,000
+[2:04:08] ADKINS | Ah Kd Jd 6c | CHECK | 30M ; NAKACHE | Ks Th 5d | | 17M || BOARD: 4h 7s 4s 2d ; POT: 1,750,000
+[2:04:24] ADKINS | Ah Kd Jd | CHECK | 30M ; NAKACHE | Ks Th 5d 4c | BET 600K | 16M || BOARD: 4h 7s 4s 2d ; POT: 2,350,000
+[2:04:34] ADKINS | Ah Kd Jd ?? | CHECK | 30M ; NAKACHE | Ks Th 5d 4c | BET 600K | 16M || BOARD: 4h 7s 4s 2d ; POT: 2,350,000
+[2:04:38] ADKINS | Ah Kd Jd | CHECK | 30M ; NAKACHE | Ks Th 5d 4c | BET 600K | 16M || BOARD: 4h 7s 4s 2d ; POT: 2,350,000
+[2:04:40] ADKINS | Ah Kd Jd 6c | FOLD | 30M ; NAKACHE | Ks Th 5d 4c | ✓ 1M | 18M || BOARD: 4h 7s 4s 2d ; POT: 2,350,000
+[2:04:46] -
+[2:04:48] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 30,125,000 D ; NAKACHE 18,475,000 BB ||  OCTOPI POKER
+[2:05:30] ADKINS | Qs Td 4s | | 30M || POT: 625,000
+[2:05:32] NAKACHE | As Jd 9h ; ADKINS | Qs Td 4s 3h | CALL 125K | 30M || POT: 750,000
+[2:05:34] NAKACHE | As Jd 9h | | 18M ; ADKINS | Qs Th 4s 3h | CALL 125K | 30M || POT: 750,000
+[2:05:36] NAKACHE | As Jd 9h 4c | CHECK | 18M ; ADKINS | Qs Td 4s 3h | CALL 125K | 30M || POT: 750,000
+[2:05:42] -
+[2:05:48] NAKACHE | As Jd 9h | | 18M ; ADKINS | Qs Td 4s 3h | | 30M || BOARD: 8h Qd 6c ; POT: 750,000
+[2:05:50] NAKACHE | As Jd 9h 4c | CHECK | 18M ; ADKINS | Qs Td 4s | | 30M || BOARD: 8h Qd 6c ; POT: 750,000
+[2:05:54] NAKACHE | As Jd 9h 4c | CHECK | 18M ; ADKINS | Qs Td 4s 3h | CHECK | 30M || BOARD: 8h Qd 6c ; POT: 750,000
+[2:05:56] -
+[2:05:58] NAKACHE | As Jd 9h | | 18M ; ADKINS | Qs Td 4s 3h | | 30M || BOARD: 8h Qd 6c 2h ; POT: 750,000
+[2:06:18] NAKACHE | As Jd 9h 4c | BET 750K | 17M ; ADKINS | Qs Td 4s | | 30M || BOARD: 8h Qd 6c 2h ; POT: 1,500,000
+[2:06:22] NAKACHE | As Jd 9h 4c | BET 750K | 17M ; ADKINS | Qs Td 4s | ?? | 30M || BOARD: 8h Qd 6c 2h ; POT: 1,500,000
+[2:06:26] NAKACHE | As Jd 9h 4c | BET 750K | 17M ; ADKINS | Qs Td 4s | | 30M || BOARD: 8h Qd 6c 2h ; POT: 1,500,000
+[2:06:32] NAKACHE | As Jd 9h 4c | ✓ 250K | 19M ; ADKINS | Qs Td 4s 3h | FOLD | 30M || BOARD: 8h Qd 6c 2h ; POT: 1,500,000
+[2:06:38] -
+[2:06:42] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 29,875,000 BB ; NAKACHE 18,725,000 D ||  OCTOPI POKER
+[2:07:10] Nakache | Kc Qc 8d | | 19M || POT: 625,000
+[2:07:12] NAKACHE | Kc Qc 8d | | 19M || POT: 625,000
+[2:07:14] NAKACHE | Kc Qc 8d | ?? | 19M || POT: 625,000
+[2:07:16] NAKACHE | Kc Qc 8d 4h | RAISE TO 750K | 18M || POT: 1,250,000
+[2:07:18] ADKINS | Ah Ac Ts ; NAKACHE | Kc Qc 8d 4h | RAISE TO 750K | 18M || POT: 1,250,000
+[2:07:20] ADKINS | Ah Ac Ts | | 29M ; NAKACHE | Kc Qc 8d 4h | RAISE TO 750K | 18M || POT: 1,250,000
+[2:07:30] ADKINS | Ah Ac Ts 5h | 3-BET TO 2.25M | 27M ; NAKACHE | Kc Qc 8d ?? | RAISE TO 750K | 18M || POT: 3,250,000
+[2:07:32] ADKINS | Ah Ac Ts 5h | 3-BET TO 2.25M | 27M ; NAKACHE | Kc Qc 8d | RAISE TO 750K | 18M || POT: 3,250,000
+[2:07:48] ADKINS | Ah Ac Ts 5h | 3-BET TO 2.25M | 27M ; NAKACHE | Kc Qc 8d 4h | CALL 1.5M | 16M || POT: 4,750,000
+[2:07:56] -
+[2:08:08] ADKINS | Ah Ac Ts | | 27M ; NAKACHE | Kc Qc 8d 4h | | 16M || BOARD: 8s Jd Qd ; POT: 4,750,000
+[2:08:10] ADKINS | Ah Ac Ts 5h | CHECK | 27M ; NAKACHE | Kc Qc 8d | | 16M || BOARD: 8s Jd Qd ; POT: 4,750,000
+[2:08:56] ADKINS | Ah Ac Td | CHECK | 27M ; NAKACHE | Kc Qc 8d 4h | BET 1.6M | 15M || BOARD: 8s Jd Qd ; POT: 6,350,000
+[2:09:00] ADKINS | Ah Ac Ts | CHECK | 27M ; NAKACHE | Kc Qc 8d 4h | BET 1.6M | 15M || BOARD: 8s Jd Qd ; POT: 6,350,000
+[2:09:08] ADKINS | Ah Ac Ts 5? | C | 26 ; NAKACHE | Kc Qc 8d 4h | BET 1.6M | 15M || BOARD: 8s Jd Qd ; POT: 7,
+[2:09:10] ADKINS | Ah Ac Ts 5h | CALL 1.6M | 26M ; NAKACHE | Kc Qc 8d 4h | BET 1.6M | 15M || BOARD: 8s Jd Qd ; POT: 7,950,000
+[2:09:14] ADKINS | Ah Ad Ts 5h | CALL 1.6M | 26M ; NAKACHE | Kc Qc 8d 4h | BET 1.6M | 15M || BOARD: 8s Jd Qd ; POT: 7,950,000
+[2:09:16] -
+[2:09:20] ADKINS | Ah Ac Ts | | 26M ; NAKACHE | Kc Qc 8d 4h | | 15M || BOARD: 8s Jd Qd Jc ; POT: 7,950,000
+[2:09:28] ADKINS | Ah Ac Ts 5h | CHECK | 26M ; NAKACHE | Kc Qc 8d | | 15M || BOARD: 8s Jd Qd Jc ; POT: 7,950,000
+[2:09:30] -
+[2:09:40] ADKINS | Ah Ac Ts 5h | CHECK | 26M ; NAKACHE | Kc Qc 8d ?? | — | 15M || BOARD: 8s Jd Qd Jc ; POT: 7,950,000
+[2:09:42] ADKINS | Ah Ac Ts 5h | CHECK | 26M ; NAKACHE | Kc Qc 8d ?? | | 15M || BOARD: 8s Jd Qd Jc ; POT: 7,950,000
+[2:09:48] -
+[2:09:52] ADKINS | Ah Ac Ts | | 26M ; NAKACHE | Kc Qc 8d 4h | | 15M || BOARD: 8s Jd Qd Jc 8c ; POT: 7,950,000
+[2:10:12] ADKINS | Ah Ac Ts 5h | CHECK | 26M ; NAKACHE | Kc Qc 8d | | 15M || BOARD: 8s Jd Qd Jc 8c ; POT: 7,950,000
+[2:10:52] ADKINS | Ah Ac Ts 5h | CHECK | 26M ; NAKACHE | Kc Qc 8d 4h | BE | 9.4M || BOARD: 8s Jd Qd Jc 8c ; POT: 13,
+[2:10:54] ADKINS | Ah Ac Ts | CHECK | 26M ; NAKACHE | Kc Qc 8d 4h | BET 5.5M | 9.4M || BOARD: 8s Jd Qd Jc 8c ; POT: 13,450,000
+[2:11:06] ADKINS | Ah Ac ; NAKACHE | Kc Qc 8d 4h || BOARD: 8s Jd Qd Jc 8c ; POT: 1
+[2:11:08] ADKINS | Ah Ac Ts 5h | CALL 5.5M | 20M ; NAKACHE | Kc Qc 8d 4h | ✓ 9.6M | 28M || BOARD: 8s Jd Qd Jc 8c ; POT: 18,950,000
+[2:11:18] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 20,275,000 D ; NAKACHE 28,325,000 BB || 
+[2:11:18] -
+[2:11:46]  || POT: 30,748 ; POT: 100,917
+[2:11:48]  || POT: 30,748 ; POT: 00,917
+[2:11:50]  || POT: 30,748
+[2:11:54]  || POT: 30,748 ; POT: 00,917
+[2:11:58]  || POT: 30,748 ; POT: 100,917
+[2:12:00]  || POT: 30,748
+[2:12:06]  || POT: 30,748 ; POT: 100,917
+[2:12:08] -
+[2:12:40] ADKINS | Qs Jc 6s | | 20M || POT: 625,000
+[2:12:50] NAKACHE | Qc Td 4s ; ADKINS | Qs Jc 6s 2d | CALL 125K | 20M || POT: 750,000
+[2:12:52] NAKACHE | Qc Td 4s | | 28M ; ADKINS | Qs Jc 6s 2d | CALL 125K | 20M || POT: 750,000
+[2:12:54] NAKACHE | Qc Td 4s 2h | CHECK | 28M ; ADKINS | Qs Jc 6s 2d | CALL 125K | 20M || POT: 750,000
+[2:12:58] -
+[2:13:04] NAKACHE | Qc Td 4s | | 28M ; ADKINS | Qs Jc 6s 2d | | 20M || BOARD: 5h Qh Ah ; POT: 750,000
+[2:13:10] NAKACHE | Qc Tc 4s | | 28M ; ADKINS | Qs Jc 6s 2d | | 20M || BOARD: 5h Qh Ah ; POT: 750,000
+[2:13:12] NAKACHE | Qc Td 4s 2h | CHECK | 28M ; ADKINS | Qs Jc 6s ?? | | 20M || BOARD: 5h Qh Ah ; POT: 750,000
+[2:13:14] NAKACHE | Qc Td 4s 2h | CHECK | 28M ; ADKINS | Qs Jc 6s ?? | ?? | 20M || BOARD: 5h Qh Ah ; POT: 750,000
+[2:13:16] NAKACHE | Qc Td 4s 2h | CHECK | 28M ; ADKINS | Qs Jc 6s | | 20M || BOARD: 5h Qh Ah ; POT: 750,000
+[2:13:20] NAKACHE | Qc Td 4s | CHECK | 28M ; ADKINS | Qs Jc 6s 2d | BET 250K | 20M || BOARD: 5h Qh Ah ; POT: 1,000,000
+[2:13:30] NAKACHE | Qc Td 4s 2h | CALL 250K | 28M ; ADKINS | Qs Jc 6s 2d | BET 250K | 20M || BOARD: 5h Qh Ah ; POT: 1,250,000
+[2:13:36] -
+[2:13:38] NAKACHE | Qc Td 4s | | 28M ; ADKINS | Qs Jc 6s 2d | | 20M || BOARD: 5h Qh Ah 3d ; POT: 1,250,000
+[2:13:42] NAKACHE | Qc Td 4s 2h | CHECK | 28M ; ADKINS | Qs Jc 6s | | 20M || BOARD: 5h Qh Ah 3d ; POT: 1,250,000
+[2:13:50] NAKACHE | Qc Td 4s 2h | CHECK | 28M ; ADKINS | Qs Jc 6s ?? | | 20M || BOARD: 5h Qh Ah 3d ; POT: 1,250,000
+[2:13:52] -
+[2:13:56] NAKACHE | Qc Td 4s | | 28M ; ADKINS | Qs Jc 6s 2d | | 20M || BOARD: 5h Qh Ah 3d 7s ; POT: 1,250,000
+[2:14:22] NAKACHE | Qc Td 4s 2h | BET 400K | 27M ; ADKINS | Qs Jc 6s | | 20M || BOARD: 5h Qh Ah 3d 7s ; POT: 1,650,000
+[2:14:24] NAKACHE | Qc Td 4s 2h | BET 400K | 27M ; ADKINS | Qs Jc 6s ?? | | 20M || BOARD: 5h Qh Ah 3d 7s ; POT: 1,650,000
+[2:14:28] NAKACHE | Qc Td 4s 2h | BET 400K | 27M ; ADKINS | Qs Jc 6s | | 20M || BOARD: 5h Qh Ah 3d 7s ; POT: 1,650,000
+[2:14:32] NAKACHE | Qc Td 4s 2h | ✓ 500K | 29M ; ADKINS | Qs Jc 6s 2d | FOLD | 20M || BOARD: 5h Qh Ah 3d 7s ; POT: 1,650,000
+[2:14:38] -
+[2:14:42] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 19,775,000 BB ; NAKACHE 28,825,000 D || 
+[2:15:06] NAKACHE | 9d 7h 6s || POT: 625,000
+[2:15:08] NAKACHE | 9d 7h 6s | | 29M || POT: 625,000
+[2:15:16] ADKINS | ?? ?? ; NAKACHE | 9d 7h 6s 4c | CALL 125K | 29M || POT: 750,000
+[2:15:18] ADKINS | Ad Qs 5s ; NAKACHE | 9d 7h 6s 4c | CALL 125K | 29M || POT: 750,000
+[2:15:20] ADKINS | Ad Qs 5s | | 19M ; NAKACHE | 9d 7h 6s 4c | CALL 125K | 29M || POT: 750,000
+[2:15:24] ADKINS | Ad Qs 5s 2s | RAISE TO 750K | 19M ; NAKACHE | 9d 7h 6s | CALL 125K | 29M || POT: 1,250,000
+[2:15:28] ADKINS | Ad Qs 5s 2s | RAISE TO 750K | 19M ; NAKACHE | 9d 7h 6s 4c | CALL 500K | 28M || POT: 1,750,000
+[2:15:38] -
+[2:15:42] ADKINS | Ad Qs 5s | | 19M ; NAKACHE | 9d 7h 6s 4c | | 28M || BOARD: Jd 8h Kd ; POT: 1,750,000
+[2:15:58] ADKINS | Ad Qs 5s 2s | BET 900K | 18M ; NAKACHE | 9d 7h 6s | | 28M || BOARD: Jd 8h Kd ; POT: 2,650,000
+[2:16:04] ADKINS | Ad Qs 5s 2s | ✓ 750K | 21M ; NAKACHE | 9d 7h 6s 4c | FOLD | 28M || BOARD: Jd 8h Kd ; POT: 2,650,000
+[2:16:08] -
+[2:16:12] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 20,525,000 D ; NAKACHE 28,075,000 BB ||  Mothership Poker Series
+[2:16:42] ADKINS | ?? ?? || 
+[2:16:44] ADKINS | As Qc 4d || POT: 625,000
+[2:16:46] ADKINS | As Qc 4d | | 20M || POT: 625,000
+[2:16:48] ADKINS | As 4d... wait, reading the cards: Ace of spades, Queen of clubs, 4 of diamonds | | 20M ; ADKINS | As Qc 4d | | 20M || POT: 625,000
+[2:16:50] Adkins | As Qc 4d | | 20M || POT: 625,000
+[2:16:52] NAKACHE | ?? ?? ; ADKINS | As Qc 4d 3h | CALL 125K | 20M || POT: 750,000
+[2:16:54] NAKACHE | Ks 6d 5h ; ADKINS | As Qc 4d 3h | CALL 125K | 20M || POT: 750,000
+[2:16:56] NAKACHE | Ks 6d 5h |  | 28M ; ADKINS | As Qc 4d 3h | CALL 125K | 20M || POT: 750,000
+[2:17:00] NAKACHE | Ks 6d 5h 4s | RAISE TO 750K | 27M ; ADKINS | As Qc 4d | CALL 125K | 20M || POT: 1,250,000
+[2:17:08] NAKACHE | Ks 6d 5h 4s | RAISE TO 750K | 27M ; ADKINS | As Qc 4d 3h | CALL 500K | 20M || POT: 1,750,000
+[2:17:14] -
+[2:17:18] NAKACHE | Ks 6d 5h | | 27M ; ADKINS | As Qc 4d 3h | | 20M || BOARD: 6s Ac 2c ; POT: 1,750,000
+[2:17:38] NAKACHE | Ks 6d 5h 4s | BET 600K | 26M ; ADKINS | As Qc 4d | | 20M || BOARD: 6s As 2c ; POT: 2,350,000
+[2:17:42] NAKACHE | Ks 6d 5h 4s | BET 600K | 26M ; ADKINS | As Qc 4d | | 20M || BOARD: 6s Ac 2c ; POT: 2,350,000
+[2:17:46] NAKACHE | Ks 6d 5h 4s | BET 600K | 26M ; ADKINS | As Qc 4d 3h | CALL 600K | 19M || BOARD: 6s Ac 2c ; POT: 2,950,000
+[2:17:52] -
+[2:17:56] NAKACHE | Ks 6d 5h | | 26M ; ADKINS | As Qc 4d 3h | | 19M || BOARD: 6s Ac 2c 2h ; POT: 2,950,000
+[2:18:32] NAKACHE | Ks 6d 5h 4s | BET 2.95M | 24M ; ADKINS | As Qc 4d | | 19M || BOARD: 6s Ac 2c 2h ; POT: 5,900,000
+[2:20:08] NAKACHE | Ks 6d 5h 4s | ✓ 1.35M | 29M ; ADKINS | As Qc 4d 3h | FOLD | 19M || BOARD: 6s Ac 2c 2h ; POT: 5,900,000
+[2:20:16] -
+[2:20:18] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 19,175,000 BB ; NAKACHE 29,425,000 D || 
+[2:20:50] NAKACHE | Jc 8d 7d | | 29M || POT: 625,000
+[2:21:00] ADKINS | ?? ?? | ? | ? ; NAKACHE | Jc 8d 7d 5c | RAISE TO 750K | 29M || POT: 1,250,000
+[2:21:02] ADKINS | Kh Kc 5d ; NAKACHE | Jc 8d 7d 5c | RAISE TO 750K | 29M || POT: 1,250,000
+[2:21:04] ADKINS | Kh Kc 5d | | 19M ; NAKACHE | Jc 8d 7d 5c | RAISE TO 750K | 29M || POT: 1,250,000
+[2:21:14] ADKINS | Kh Kc 5d 4h | 3-BET TO 2.25M | 17M ; NAKACHE | Jc 8d 7d | RAISE TO 750K | 29M || POT: 3,250,000
+[2:21:40] ADKINS | Kh Kc 5d 4h | 3-BET TO 2.25M | 17M ; NAKACHE | Jc 8d 7d 5c | CALL 1.5M | 27M || POT: 4,750,000
+[2:21:52] -
+[2:21:56] ADKINS | Kh Kc 5d | | 17M ; NAKACHE | Jc 8d 7d 5c | | 27M || BOARD: 4c Qc 3h ; POT: 4,750,000
+[2:22:14] ADKINS | Kh Kc 5d 4h | BET 1.6M | 15M ; NAKACHE | Jc 8d 7d | | 27M || BOARD: 4c Qc 3h ; POT: 6,350,000
+[2:22:44] ADKINS | Kh Kc 5d 4h | BET 1.6M | 15M ; NAKACHE | Jc 8d 7d 5c | CALL 1.6M | 26M || BOARD: 4c Qc 3h ; POT: 7,950,000
+[2:22:52] -
+[2:22:56] ADKINS | Kh Kc 5d | | 15M ; NAKACHE | Jc 8d 7d 5c | | 26M || BOARD: 4c Qc 3h Js ; POT: 7,950,000
+[2:23:10] ADKINS | Kh Kc 5d 4h | CHECK | 15M ; NAKACHE | Jc 8d 7d | | 26M || BOARD: 4c Qc 3h Js ; POT: 7,950,000
+[2:24:12] ADKINS | Kh Kc 5d | CHECK | 15M ; NAKACHE | Jc 8d 7d 5c | BET 7.95M | 18M || BOARD: 4c Qc 3h Js ; POT: 15,900,000
+[2:26:46] ADKINS | Kh Kc 5d 4h | FOLD | 15M ; NAKACHE | Jc 8d 7d 5c | ✓ 4 | 34M || BOARD: 4c Qc 3h Js ; POT: 15,900,000
+[2:26:48] ADKINS | Kh Kc 5d 4h | FOLD | 15M ; NAKACHE | Jc 8d 7d 5c | ✓ 4.1M | 34M || BOARD: 4c Qc 3h Js ; POT: 15,900,000
+[2:26:52] -
+[2:26:54] TABLE: HEADER: BLINDS 125K / 250K - 250K ; ADKINS 15,075,000 D ; NAKACHE 33,525,000 BB ||  OCTOPI POKER
+[2:27:12]  || POT: 30,748 ; POT: 00,917 ; POT: 30,748
+[2:27:14]  || POT: 30,748 ; POT: 00,917
+[2:27:16]  || POT: 30,748
+[2:27:18]  || POT: 30,748 ; POT: 00,917 ; POT: 30,748
+[2:27:22]  || POT: 30,748 ; POT: 100,917
+[2:27:24]  || POT: 30,748 ; POT: 00,917
+[2:27:30]  || POT: 130,748 ; POT: 100,917 ; POT: 30,748 ; POT: 00,917
+[2:27:32] -
+[2:27:52] ADKINS | Ts 3h 2h || POT: 750,000
+[2:27:54] TABLE: HEADER: BLINDS 150K / 300K - 300K ; ADKINS 15,075,000 D ; NAKACHE 33,525,000 BB ||  2024 WSOP - $10K POT-LIMIT OMAHA
+[2:27:54] ADKINS | Ts 3h 2h | ?? | 15M || POT: 750,000
+[2:27:56] NAKACHE | Kh 6d 6c 3s | ✓ 150K ; ADKINS | Ts 3h 2h 2c | FOLD | 15M || POT: 750,000
+[2:27:58] NAKACHE | Kh 6d 6c 3s | ✓ 150K | 34M ; ADKINS | Ts 3h 2h 2c | FOLD | 15M || POT: 750,000
+[2:28:00] TABLE: HEADER: BLINDS 150K / 300K - 300K ; ADKINS 14,925,000 BB ; NAKACHE 33,675,000 D ||  WSO
+[2:28:00] -
+[2:28:30] NAKACHE | Ac Td Tc || POT: 750,000
+[2:28:32] NAKACHE | Ac Tc Td | | 34M || POT: 750,000
+[2:28:40] NAKACHE | Ac Td Tc | | 34M || POT: 750,000
+[2:28:42] ADKINS | Kd 6c 5d ; NAKACHE | Ac Td Tc 4d | RAISE TO 900K | 33M || POT: 1,500,000
+[2:28:44] ADKINS | Kd 6c 5d | | 14M ; NAKACHE | Ac Td Tc 4d | RAISE TO 900K | 33M || POT: 1,500,000
+[2:28:48] ADKINS | Kd 6c 5d 4s | CALL 600K | 14M ; NAKACHE | Ac Td Tc 4d | RAISE TO 900K | 33M || POT: 2,100,000
+[2:28:52] -
+[2:28:56] ADKINS | Kd 6c 5d | | 14M ; NAKACHE | Ac Td Tc 4d | | 33M || BOARD: Qh 8s 5h ; POT: 2,100,000
+[2:29:02] ADKINS | Kd 6c 5d 4s | CHECK | 14M ; NAKACHE | Ac Td Tc | | 33M || BOARD: Qh 8s 5h ; POT: 2,100,000
+[2:29:10] ADKINS | Kd 6c 5d | | 14M ; NAKACHE | Ac Td Tc 4d | | 33M || BOARD: Qh 8s 5h ; POT: 2,100,000
+[2:29:12] ADKINS | Kd 6c 5d | | 14M ; NAKACHE | Ac Td Tc 4d | | 33M || BOARD: Qh 8s 5h Jd ; POT: 2,100,000
+[2:29:22] ADKINS | Kd 6c 5d 4? | CH | 14M ; NAKACHE | Ac Td Tc 4? | | 33M || BOARD: Qh 8s 5h Jd ; POT: 2,100,000
+[2:29:24] ADKINS | Kd 6c 5d 4s | CHECK | 14M ; NAKACHE | Ac Td Tc | | 33M || BOARD: Qh 8s 5h Jd ; POT: 2,100,000
+[2:29:36] ADKINS | Kd 6c 5d | CHECK | 14M ; NAKACHE | Ac Td Tc 4d | BET 2.1M | 31M || BOARD: Qh 8s 5h Jd ; POT: 4,200,000
+[2:29:38] ADKINS | Kd 6c 5d 4s | FOLD | 14M ; NAKACHE | Ac Td Tc 4d | ✓ 1.2M | 35M || BOARD: Qh 8s 5h Jd ; POT: 4,200,000
+[2:29:44] -
+[2:29:48] TABLE: HEADER: BLINDS 150K / 300K - 300K ; ADKINS 13,725,000 D ; NAKACHE 34,875,000 BB || 
+[2:30:16] ADKINS | ?? ?? || 
+[2:30:18] ADKINS | Kc Qh Qc || POT: 750,000
+[2:30:20] ADKINS | Kc Qh Qc | | 14M || POT: 750,000
+[2:30:24] ADKINS | Kc Qh Qc | ?? | 14M || POT: 750,000
+[2:30:28] ADKINS | Kc Qh Qc 5d | RAISE TO 900K | 13M ; NAKACHE | ?? ?? || POT: 1,500,000
+[2:30:30] NAKACHE | Jc 3h 2s ; ADKINS | Kc Qh Qc 5d | RAISE TO 900K | 13M || POT: 1,500,000
+[2:30:32] NAKACHE | Jc 3h 2s 2d | FOLD | 34M ; ADKINS | Kc Qh Qc 5d | ✓ 600K | 14M || POT: 1,500,000
+[2:30:38] -
+[2:30:42] TABLE: HEADER: BLINDS 150K / 300K - 300K ; ADKINS 14,325,000 BB ; NAKACHE 34,275,000 D ||  Monkey's Fist — repeated sponsor banner text
+[2:31:04] NAKACHE | ?? ?? || 
+[2:31:06] NAKACHE | 9c 7c 6d || POT: 750,000
+[2:31:08] NAKACHE | 9c 7c 6d | | 34M || POT: 750,000
+[2:31:16] ADKINS | Ts Th 7h ; NAKACHE | 9c 7c 6d 2c | RAISE TO 900K | 33M || POT: 1,500,000
+[2:31:18] ADKINS | Ts Th 7h |  | 14M ; NAKACHE | 9c 7c 6d 2c | RAISE TO 900K | 33M || POT: 1,500,000
+[2:31:20] ADKINS | Ts Th 7h | | 14M ; NAKACHE | 9c 7c 6d 2c | RAISE TO 900K | 33M || POT: 1,500,000
+[2:31:26] ADKINS | Ts Th 7h 7d | 3-BET TO 2.7M | 11M ; NAKACHE | 9c 7c 6d | RAISE TO 900K | 33M || POT: 3,900,000
+[2:31:46] ADKINS | Ts Th 7h 7d | 3-BET TO 2.7M | 11M ; NAKACHE | 9c 7c 6d 2c | CALL 1.8M | 32M || POT: 5,700,000
+[2:31:56] -
+[2:32:00] ADKINS | Ts Th 7h | | 11M ; NAKACHE | 9c 7c 6d 2c | | 32M || BOARD: 8c 8d Ac ; POT: 5,700,000
+[2:32:08] ADKINS | Th Ts 7h | | 11M ; NAKACHE | 9c 7c 6d 2c | | 32M || BOARD: 8c 8d Ac ; POT: 5,700,000
+[2:32:10] ADKINS | Tc Th 7h | | 11M ; NAKACHE | 9c 7c 6d 2c | | 32M || BOARD: 8c 8d Ac ; POT: 5,700,000
+[2:32:12] ADKINS | Ts Th 7h | | 11M ; NAKACHE | 9c 7c 6d 2c | | 32M || BOARD: 8c 8d Ac ; POT: 5,700,000
+[2:32:16] ADKINS | Ts Th 7h 7d | BET 600K | 11M ; NAKACHE | 9c 7c 6d | | 32M || BOARD: 8c 8d Ac ; POT: 6,300,000
+[2:33:06] ADKINS | Ts Th 7h | BET 600K | 11M ; NAKACHE | 9c 7c 6d 2c | RAISE TO 2M | 30M || BOARD: 8c 8d Ac ; POT: 8,300,000
+[2:33:54] ADKINS | Ts Th 7h 7d | 3-BET TO 3.5 | 7.8M ; NAKACHE | 9c 7c 6d | RAISE TO 2M | 30M || BOARD: 8c 8d Ac ; POT: 11,200,000
+[2:33:56] ADKINS | Ts Th 7h 7d | 3-BET TO 3.5M | 7.8M ; NAKACHE | 9c 7c 6d | RAISE TO 2M | 30M || BOARD: 8c 8d Ac ; POT: 11,200,000
+[2:34:12] ADKINS | Ts Th 7h 7d | 4.7M | 19M ; NAKACHE | 9c 7c 6d 2c | FOLD | 30M || BOARD: 8c 8d Ac ; POT: 11,200,000
+[2:34:14] ADKINS | Ts Th 7h 7d | ✓ 4.7M | 19M ; NAKACHE | 9c 7c 6d 2c | FOLD | 30M || BOARD: 8c 8d Ac ; POT: 11,200,000
+[2:34:18] TABLE: HEADER: BLINDS 150K / 300K - 300K ; ADKINS 19,025,000 D ; NAKACHE 29,575,000 BB || 
+[2:34:18] -
+[2:35:14] ADKINS | Ad 9d 3d || POT: 750,000
+[2:35:16] ADKINS | Ad 9d 3d | | 19M || POT: 750,000
+[2:35:22] ADKINS | Ah 9d 3d | | 19M || POT: 750,000
+[2:35:26] ADKINS | Ad 9d 3d | | 19M || POT: 750,000
+[2:35:30] NAKACHE | 9s 8s 7d ; ADKINS | Ad 9d 3d 2s | RAISE TO 900K | 18M || POT: 1,500,000
+[2:35:32] NAKACHE | 9s 8s 7d 7c | CAL | 28M ; ADKINS | Ad 9d 3d 2s | RAISE TO 900K | 18M || POT: 2,10
+[2:35:34] NAKACHE | 9s 8s 7d 7c | CALL 600K | 28M ; ADKINS | Ad 9d 3d 2s | RAISE TO 900K | 18M || POT: 2,100,000
+[2:35:44] -
+[2:35:50] NAKACHE | 9s 8s 7d | | 28M ; ADKINS | Ad 9d 3d 2s | | 18M || BOARD: Qs 7s Jh ; POT: 2,100,000
+[2:36:04] NAKACHE | 9s 8s 7d 7c | CHECK | 28M ; ADKINS | Ad 9d 3d | | 18M || BOARD: Qs 7s Jh ; POT: 2,100,000
+[2:36:10] NAKACHE | 9s 8s 7d 7c | CHECK | 28M ; ADKINS | Ad 9d 3d ?? | | 18M || BOARD: Qs 7s Jh ; POT: 2,100,000
+[2:36:14] NAKACHE | 9s 8s 7d | CHECK | 28M ; ADKINS | Ad 9d 3d 2s | BET 1.05M | 17M || BOARD: Qs 7s Jh ; POT: 3,150,000
+[2:36:52] NAKACHE | 9s 8s 7d 7c | RAISE TO 3.5M | 25M ; ADKINS | Ad 9d 3d | BET 1.05M | 17M || BOARD: Qs 7s Jh ; POT: 6,650,000
+[2:36:54] NAKACHE | 9s 8s 7d 7c | ✓ 1.95M | 32M ; ADKINS | Ad 9d 3d 2s | FOLD | 17M || BOARD: Qs 7s Jh ; POT: 6,650,000
+[2:36:56] -
+[2:37:00] TABLE: HEADER: BLINDS 150K / 300K - 300K ; ADKINS 17,075,000 BB ; NAKACHE 31,525,000 D ||  Monkey Tilt
+[2:38:10] ADKINS | Kc Jc Ts 7h | CHECK | 16M ; NAKACHE | 8c 6c 5c | | 31M || BOARD: Qh 4d 8s ; POT: 2,100,000
+[2:38:28] ADKINS | Kc Jc Ts | CHECK | 16M ; NAKACHE | 8c 6c 5c 4h | BET 1.5M | 29M || BOARD: Qh 4d 8s ; POT: 3,600,000
+[2:38:42] ADKINS | Kc Jc Ts 7h | FOLD | 16M ; NAKACHE | 8c 6c 5c 4h | ✓ 1.2M | 33M || BOARD: Qh 4d 8s ; POT: 3,600,000
+[2:38:48] TABLE: HEADER: BLINDS 150K / 300K - 300K ; ADKINS 15,875,000 D ; NAKACHE 32,725,000 BB ||  ...KER
+[2:38:48] -
+[2:39:24] ADKINS | ?? ?? || 
+[2:39:26] ADKINS | As Ac Ks || POT: 750,000
+[2:39:28] ADKINS | As Ac Ks | | 16M || POT: 750,000
+[2:39:32] NAKACHE | ?? ?? ; ADKINS | As Ac Kс Qc | RAISE TO 900K | 15M || POT: 1,500,000
+[2:39:34] NAKACHE | 8c 5d 4s ; ADKINS | As Ac Ks Qc | RAISE TO 900K | 15M || POT: 1,500,000
+[2:39:36] NAKACHE | 8c 5d 4s | | 32M ; ADKINS | As Ac Ks Qc | RAISE TO 900K | 15M || POT: 1,500,000
+[2:39:42] NAKACHE | 8c 5d 4s 3h | CALL 600K | 32M ; ADKINS | As Ac Ks Qc | RAISE TO 900K | 15M || POT: 2,100,000
+[2:39:52] -
+[2:39:58] NAKACHE | 8c 5d 4s | | 32M ; ADKINS | As Ac Ks Qc | | 15M || BOARD: 4h 2s 6c ; POT: 2,100,000
+[2:40:02] NAKACHE | 8c 5d 4s 3h | CHECK | 32M ; ADKINS | As Ac Ks ?? | | 15M || BOARD: 4h 2s 6c ; POT: 2,100,000
+[2:40:06] NAKACHE | 8c 5d 4s 3h | CHECK | 32M ; ADKINS | As Ac Ks | | 15M || BOARD: 4h 2s 6c ; POT: 2,100,000
+[2:40:08] NAKACHE | 8c 5d 4s 3h | CHECK | 32M ; ADKINS | As Ac Ks | ?? | 15M || BOARD: 4h 2s 6c ; POT: 2,100,000
+[2:40:10] NAKACHE | 8c 5d 4s | CHECK | 32M ; ADKINS | As Ac Ks Qc | BET 600K | 14M || BOARD: 4h 2s 6c ; POT: 2,700,000
+[2:40:42] NAKACHE | 8c 5d 4s 3h | RAISE TO 2M | 30M ; ADKINS | As Ac Ks | BET 600K | 14M || BOARD: 4h 2s 6c ; POT: 4,700,000
+[2:40:52] NAKACHE | 8c 5d 4s 3h | RAISE TO 2M | 30M ; ADKINS | As Ac Ks Qc | CALL 1.4M | 13M || BOARD: 4h 2s 6c ; POT: 6,100,000
+[2:41:00] -
+[2:41:04] NAKACHE | 8c 5d 4s | | 30M ; ADKINS | As Ac Ks Qc | | 13M || BOARD: 4h 2s 6c Kd ; POT: 6,100,000
+[2:41:58] NAKACHE | 8c 5d 4s 3h 10 | BET 2.5M | 27M ; ADKINS | As Ac Ks | | 13M || BOARD: 4h 2s 6c Kd ; POT: 8,600,000
+[2:42:00] NAKACHE | 8c 5d 4s 3h | BET 2.5M | 27M ; ADKINS | As Ac Ks | | 13M || BOARD: 4h 2s 6c Kd ; POT: 8,600,000
+[2:42:04] NAKACHE | 8c 5d 4s | | 30M ; ADKINS | As Ac Ks Qc | | 13M || BOARD: 4h 2s 6c Kd ; POT: 6,100,000
+[2:42:10] NAKACHE | 8c 5d 4s 3h | BET 3.5M | 26M ; ADKINS | As Ac Ks | | 13M || BOARD: 4h 2s 6c Kd ; POT: 9,600,000
+[2:42:32] NAKACHE | 8c 5d 4s 3h | BET 3.5M | 26M ; ADKINS | As Ac Ks || BOARD: 4h 2s 6c Kd ; POT: 1
+[2:42:34] NAKACHE | 8c 5d 4s 3h | BET 3.5M | 26M ; ADKINS | As Ac Ks Qc | CALL 3.5M | 9.5M || BOARD: 4h 2s 6c Kd ; POT: 13,100,000
+[2:42:44] -
+[2:42:46] NAKACHE | 8c 5d 4s | | 26M ; ADKINS | As Ac Ks Qc | | 9.5M || BOARD: 4h 2s 6c Kd Ts ; POT: 13,100,000
+[2:43:16] NAKACHE | 8c 5d 4s 3h | BET 9.475M | 17M ; ADKINS | As Ac Ks | | 9.5M || BOARD: 4h 2s 6c Kd Ts ; POT: 22,575,000
+[2:43:38] -
+[2:43:42] NAKACHE | 8c 5d 4s 3h | BET 9.475M | 17M ; ADKINS | As Ac Ks | | 9.5M || BOARD: 4h 2s 6c Kd Ts ; POT: 22,575,000
+[2:43:44] NAKACHE | 8c 5d 4s 3h | ✓ 15.875M | 49M ; ADKINS | As Ac Ks Qc | ELIMINATED || BOARD: 4h 2s 6c Kd Ts ; POT: 32,050,000
+[2:43:46] NAKACHE | 8c 5d 4s 3h | ✓ | 15.875M ; ADKINS | As Ac Ks Qc | ELIMINATED || BOARD: 4h 2s 6c Kd Ts ; POT: 32,050,000
+[2:43:52] NAKACHE | 8c 5d 4s 3h | 49M ✓ 15.875M ; ADKINS | As Ac Ks Qc | ELIMINATED || BOARD: 4h 2s 6c Kd Ts ; POT: 32,050,000
+[2:43:54] TABLE: HEADER: BLINDS 150K / 300K - 300K ; ADKINS 2ND ; D NAKACHE 48,600,000 ; HEADER: BLINDS 150K / 300K - 300K ; ADKINS 2ND ; SB NAKACHE 48,600,000 || 
+[2:43:54] NAKACHE | 5d 4s 3h | | 15.875M ; ADKINS | As Ac Ks Qc | ELIMINATED || 
+[2:43:56] -
+[2:44:40] Format: NAME | CARDS | ACTION | STACK || POT: $130,748
+[2:44:42]  || POT: $130,748
+[2:44:44] -
+[2:44:46]  || POT: $130,748 ; POT: $100,917
+[2:44:48] Since these are standings rows rather than player boxes with cards and actions, the requested NAME | CARDS | ACTION | STACK format doesn't apply to this crop. A wider frame showing the full names and any in-hand player boxes would be needed for that transcription. || POT: $130,748
+[2:44:50] -
+[2:45:00]  || POT: $130,748 ; POT: $100,917 ; POT: $130,748
+[2:45:02]  || POT: $130,748
+[2:45:04]  || POT: $130,748 ; POT: $100,917
+[2:45:06] -

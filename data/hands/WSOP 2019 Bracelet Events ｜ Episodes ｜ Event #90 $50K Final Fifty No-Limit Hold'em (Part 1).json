@@ -1,0 +1,607 @@
+[
+ {
+  "time": "0:01:48",
+  "variant": "NT",
+  "players": [
+   "ADAMS",
+   "ADDAMO",
+   "TANG",
+   "TILSTON",
+   "IMSIROVIC",
+   "SOVEREL",
+   "MATEOS"
+  ],
+  "starting_stacks": [
+   11970000,
+   5765000,
+   4550000,
+   1500000,
+   2190000,
+   3600000,
+   7375000
+  ],
+  "antes": [
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 6c4s",
+   "d dh p2 KsQc",
+   "d dh p3 9s7h",
+   "d dh p4 Th3c",
+   "d dh p5 Qh9d",
+   "d dh p6 8h7c",
+   "d dh p7 Jc5h",
+   "p2 cbr 320000",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f"
+  ],
+  "pot": 640000,
+  "error": null
+ },
+ {
+  "time": "0:03:16",
+  "variant": "NT",
+  "players": [
+   "TANG",
+   "TILSTON",
+   "IMSIROVIC",
+   "SOVEREL",
+   "MATEOS",
+   "ADAMS",
+   "ADDAMO"
+  ],
+  "starting_stacks": [
+   4950000,
+   1500000,
+   2190000,
+   3600000,
+   7055000,
+   11490000,
+   6165000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 6s5c",
+   "d dh p2 Jc3c",
+   "d dh p4 Jd9d",
+   "d dh p5 7d4s",
+   "d dh p6 Jh6h",
+   "d dh p7 AsQc",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 320000",
+   "p1 f",
+   "p2 cc",
+   "d db 2s3h8d",
+   "p2 cc",
+   "p7 cbr 160000",
+   "p2 cbr 360000",
+   "p7 cbr 1020000",
+   "p2 cc",
+   "d db Kh",
+   "d db 5s"
+  ],
+  "pot": 2920000,
+  "error": null
+ },
+ {
+  "time": "0:07:54",
+  "variant": "NT",
+  "players": [
+   "ADDAMO",
+   "TANG",
+   "TILSTON",
+   "IMSIROVIC",
+   "SOVEREL",
+   "MATEOS",
+   "ADAMS"
+  ],
+  "starting_stacks": [
+   5865000,
+   4870000,
+   3560000,
+   2030000,
+   3200000,
+   6335000,
+   11090000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 9h6d",
+   "d dh p2 8h7h",
+   "d dh p3 6s2c",
+   "d dh p4 Qc3s",
+   "d dh p5 5s4d",
+   "d dh p6 4h3d",
+   "d dh p7 Kd3h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 400000",
+   "p1 f",
+   "p2 cc",
+   "d db 7s7d5c",
+   "p2 cc",
+   "p7 cbr 550000",
+   "p2 cbr 1100000",
+   "p7 cc",
+   "d db 2d",
+   "p2 cc",
+   "p7 cbr 900000",
+   "p2 cc",
+   "d db 4s",
+   "p2 cc",
+   "p7 cc"
+  ],
+  "pot": 5040000,
+  "error": null
+ },
+ {
+  "time": "0:13:54",
+  "variant": "NT",
+  "players": [
+   "TANG",
+   "TILSTON",
+   "IMSIROVIC",
+   "SOVEREL",
+   "MATEOS",
+   "ADAMS",
+   "ADDAMO"
+  ],
+  "starting_stacks": [
+   8750000,
+   5660000,
+   1330000,
+   2700000,
+   5135000,
+   8690000,
+   4685000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 6s6h",
+   "d dh p2 TsTd",
+   "d dh p3 9s8c",
+   "d dh p5 Qh3s",
+   "d dh p6 9h9c",
+   "d dh p7 AsAc",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 400000",
+   "p7 cc",
+   "p1 cc",
+   "p2 cbr 1800000",
+   "p6 f",
+   "p7 cbr 4685000",
+   "p1 f",
+   "p2 cc",
+   "d db 3cKdJs",
+   "d db 7d",
+   "d db 6c"
+  ],
+  "pot": 10370000,
+  "error": null
+ },
+ {
+  "time": "0:21:02",
+  "variant": "NT",
+  "players": [
+   "IMSIROVIC",
+   "SOVEREL",
+   "MATEOS",
+   "ADAMS",
+   "ADDAMO",
+   "TANG",
+   "TILSTON"
+  ],
+  "starting_stacks": [
+   930000,
+   2700000,
+   5135000,
+   8290000,
+   10370000,
+   8350000,
+   1175000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Qc2d",
+   "d dh p2 9d6h",
+   "d dh p3 8d6c",
+   "d dh p4 QdTs",
+   "d dh p5 As2h",
+   "d dh p6 8h8c",
+   "d dh p7 Kh5s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 400000",
+   "p6 cc",
+   "p7 f",
+   "p1 f",
+   "p2 f",
+   "d db 4dAd8s",
+   "p5 cc",
+   "p6 cc",
+   "d db 6d",
+   "p5 cc",
+   "p6 cbr 650000",
+   "p5 cc",
+   "d db Td",
+   "p5 cc",
+   "p6 cc"
+  ],
+  "pot": 2600000,
+  "error": null
+ },
+ {
+  "time": "0:25:54",
+  "variant": "NT",
+  "players": [
+   "MATEOS",
+   "ADAMS",
+   "ADDAMO",
+   "TANG",
+   "TILSTON",
+   "IMSIROVIC",
+   "SOVEREL"
+  ],
+  "starting_stacks": [
+   4635000,
+   8915000,
+   9320000,
+   9900000,
+   1175000,
+   830000,
+   2175000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 4s2h",
+   "d dh p2 Qh5s",
+   "d dh p3 Kc2s",
+   "d dh p4 7d5c",
+   "d dh p5 9s4d",
+   "d dh p6 As8d",
+   "d dh p7 Kh3h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 830000",
+   "p7 f",
+   "p1 f",
+   "p2 cc",
+   "d db 9h5hAh",
+   "d db Td",
+   "d db Qd"
+  ],
+  "pot": 2035000,
+  "error": null
+ },
+ {
+  "time": "0:28:58",
+  "variant": "NT",
+  "players": [
+   "ADDAMO",
+   "TANG",
+   "TILSTON",
+   "SOVEREL",
+   "MATEOS",
+   "ADAMS"
+  ],
+  "starting_stacks": [
+   8820000,
+   10900000,
+   1175000,
+   2175000,
+   4510000,
+   9370000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Jc3d",
+   "d dh p2 Qh2c",
+   "d dh p3 Th8h",
+   "d dh p4 6d3s",
+   "d dh p5 KsKh",
+   "d dh p6 Qc7d",
+   "p3 cbr 1175000",
+   "p4 f",
+   "p5 cbr 4510000",
+   "p6 f",
+   "p1 f",
+   "p2 f",
+   "d db 6s2s7h",
+   "d db Kc",
+   "d db Td"
+  ],
+  "pot": 6310000,
+  "error": null
+ },
+ {
+  "time": "0:32:00",
+  "variant": "NT",
+  "players": [
+   "TANG",
+   "SOVEREL",
+   "MATEOS",
+   "ADAMS",
+   "ADDAMO"
+  ],
+  "starting_stacks": [
+   10400000,
+   2175000,
+   6310000,
+   9370000,
+   8695000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Th8h",
+   "d dh p2 QhJd",
+   "d dh p3 QcJs",
+   "d dh p4 Ts4d",
+   "d dh p5 7s4c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 1925000",
+   "p2 cc",
+   "d db 9cKdQs",
+   "d db 6h",
+   "d db 8c"
+  ],
+  "pot": 4100000,
+  "error": null
+ },
+ {
+  "time": "0:34:56",
+  "variant": "NT",
+  "players": [
+   "ADDAMO",
+   "TANG",
+   "SOVEREL",
+   "MATEOS",
+   "ADAMS"
+  ],
+  "starting_stacks": [
+   7945000,
+   8250000,
+   4475000,
+   4310000,
+   11970000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 6h2d",
+   "d dh p2 Ac3s",
+   "d dh p4 JdTd",
+   "d dh p5 Qc2h",
+   "p3 f",
+   "p4 cc",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db AhJs4c",
+   "p2 cc",
+   "p4 cbr 250000",
+   "p2 cc",
+   "d db As",
+   "p2 cc",
+   "p4 cbr 350000",
+   "p2 cc",
+   "d db 3c",
+   "p2 cbr 600000",
+   "p4 f"
+  ],
+  "pot": 2675000,
+  "error": null
+ },
+ {
+  "time": "0:40:06",
+  "variant": "NT",
+  "players": [
+   "MATEOS",
+   "ADAMS",
+   "ADDAMO",
+   "TANG",
+   "SOVEREL"
+  ],
+  "starting_stacks": [
+   2850000,
+   11975000,
+   7500000,
+   11000000,
+   3575000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Jc8c",
+   "d dh p2 QdJs",
+   "d dh p3 7c2d",
+   "d dh p4 9c5d",
+   "d dh p5 Qc3d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 2850000",
+   "p2 cc",
+   "d db Kc2sQs",
+   "d db 8d",
+   "d db 5h"
+  ],
+  "pot": 6000000,
+  "error": null
+ }
+]

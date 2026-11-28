@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1600000, 0, 0]
+blinds_or_straddles = [800000, 1600000, 0, 0]
+min_bet = 1600000
+starting_stacks = [27200000, 294200000, 20500000, 57400000]
+actions = ['d dh p1 AhJs', 'd dh p2 QsQh', 'd dh p3 Jd9d', 'd dh p4 6d4c', 'p3 cbr 20500000', 'p4 f', 'p1 cbr 27200000', 'p2 cc', 'p1 sm AhJs', 'p2 sm QsQh', 'p3 sm Jd9d', 'd db 9hTd8s', 'd db 3d', 'd db 7d']
+event = 'WSOP 2021 Main Event ｜ Episode 14'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['REMITIO', 'ALDEMIR', 'OLIVER', 'HOLMES']
+finishing_stacks = [13400000, 265400000, 63100000, 57400000]
+_time = '0:36:32'
+_note = '''Only the pot changed: 63.1M was the main pot alone; the broadcast shows POT 63.1M / 13.4M (0:37:04), main and side pots totalling 76.5M. The frames confirm the stacks and positions (0:36:36), Oliver's all-in, Holmes's fold, Remitio's all-in 27.2M, Aldemir's CALL 25.6M (0:36:42-0:37:04), the board 9h Td 8s 3d 7d, and Oliver winning 63.1M and Remitio 13.4M (0:38:32).'''

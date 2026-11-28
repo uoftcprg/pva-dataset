@@ -1,0 +1,708 @@
+[
+ {
+  "time": "0:02:22",
+  "variant": "NT",
+  "players": [
+   "KABRHEL",
+   "KORNUTH",
+   "MARTIROSYAN",
+   "SMITH",
+   "KULEV",
+   "PETERS",
+   "BREWER"
+  ],
+  "starting_stacks": [
+   22200000,
+   26000000,
+   10250000,
+   7450000,
+   18875000,
+   5575000,
+   12900000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p2 Ac6d",
+   "d dh p3 Kd6c",
+   "d dh p4 Tc2c",
+   "d dh p5 Qd7c",
+   "d dh p6 8d3c",
+   "d dh p7 Td7s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 9d6h5c",
+   "p1 cc",
+   "p2 cbr 400000",
+   "p1 f"
+  ],
+  "pot": 1600000,
+  "error": null
+ },
+ {
+  "time": "0:04:58",
+  "variant": "NT",
+  "players": [
+   "SMITH",
+   "KULEV",
+   "PETERS",
+   "BREWER",
+   "KABRHEL",
+   "KORNUTH",
+   "MARTIROSYAN"
+  ],
+  "starting_stacks": [
+   6650000,
+   18875000,
+   5575000,
+   13900000,
+   24600000,
+   24400000,
+   9250000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p5 Jd4s",
+   "d dh p6 Th7h",
+   "d dh p7 5h2c",
+   "d dh p1 Qh2s",
+   "d dh p2 As8s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 800000",
+   "p7 f",
+   "p1 f",
+   "p2 cc",
+   "d db 8c9s4d",
+   "p2 cc",
+   "p6 cbr 1400000",
+   "p2 cc",
+   "d db 8d",
+   "p2 cbr 1000000",
+   "p6 cc",
+   "d db Ts",
+   "p2 cbr 700000",
+   "p6 cc"
+  ],
+  "pot": 8400000,
+  "error": null
+ },
+ {
+  "time": "0:10:10",
+  "variant": "NT",
+  "players": [
+   "SMITH",
+   "KULEV",
+   "PETERS",
+   "BREWER",
+   "KABRHEL",
+   "KORNUTH",
+   "MARTIROSYAN"
+  ],
+  "starting_stacks": [
+   5650000,
+   24775000,
+   3775000,
+   12900000,
+   24600000,
+   21500000,
+   10050000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p5 Qd3h",
+   "d dh p6 Jd9d",
+   "d dh p7 4s4d",
+   "d dh p1 Jc7h",
+   "d dh p2 9s3s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 800000",
+   "p7 f",
+   "p1 f",
+   "p2 cc",
+   "d db Tc6s4h",
+   "p2 cc",
+   "p6 cbr 650000",
+   "p2 cbr 1700000",
+   "p6 f"
+  ],
+  "pot": 4550000,
+  "error": null
+ },
+ {
+  "time": "0:12:14",
+  "variant": "NT",
+  "players": [
+   "KORNUTH",
+   "MARTIROSYAN",
+   "SMITH",
+   "KULEV",
+   "PETERS",
+   "BREWER",
+   "KABRHEL"
+  ],
+  "starting_stacks": [
+   21650000,
+   10050000,
+   7450000,
+   27025000,
+   2775000,
+   11300000,
+   23000000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Ah8h",
+   "d dh p2 Qh5h",
+   "d dh p5 As9c",
+   "d dh p6 Ac9s",
+   "d dh p7 8c4d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 2775000",
+   "p6 f",
+   "p7 f",
+   "p1 cc",
+   "p2 f",
+   "d db 3s2h4h",
+   "d db Jd",
+   "d db 3h"
+  ],
+  "pot": 6350000,
+  "error": null
+ },
+ {
+  "time": "0:15:24",
+  "variant": "NT",
+  "players": [
+   "KORNUTH",
+   "MARTIROSYAN",
+   "SMITH",
+   "KULEV",
+   "BREWER",
+   "KABRHEL"
+  ],
+  "starting_stacks": [
+   27725000,
+   11150000,
+   7450000,
+   30650000,
+   7550000,
+   18725000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 7s7d",
+   "d dh p2 Jc4d",
+   "d dh p3 AdKc",
+   "d dh p4 Js9h",
+   "d dh p5 Td9c",
+   "d dh p6 Qd4c",
+   "p3 cbr 1150000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 7450000",
+   "p2 f",
+   "p3 cc",
+   "d db ThKs6d",
+   "d db Jh",
+   "d db 6s"
+  ],
+  "pot": 15900000,
+  "error": null
+ },
+ {
+  "time": "0:18:04",
+  "variant": "NT",
+  "players": [
+   "KORNUTH",
+   "MARTIROSYAN",
+   "SMITH",
+   "KULEV",
+   "BREWER",
+   "KABRHEL"
+  ],
+  "starting_stacks": [
+   21200000,
+   12100000,
+   14700000,
+   30300000,
+   8100000,
+   16900000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 8c5d",
+   "d dh p2 Kd3d",
+   "d dh p3 Js9c",
+   "d dh p4 QhQd",
+   "d dh p5 Jc9s",
+   "d dh p6 8h4c",
+   "p3 f",
+   "p4 cbr 1200000",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 cc",
+   "d db 3hTh5h",
+   "p2 cc",
+   "p4 cbr 600000",
+   "p2 cbr 2100000",
+   "p4 cc",
+   "d db Jd",
+   "p2 cc",
+   "p4 cbr 1500000",
+   "p2 f"
+  ],
+  "pot": 9000000,
+  "error": null
+ },
+ {
+  "time": "0:22:42",
+  "variant": "NT",
+  "players": [
+   "KORNUTH",
+   "MARTIROSYAN",
+   "SMITH",
+   "KULEV",
+   "BREWER",
+   "KABRHEL"
+  ],
+  "starting_stacks": [
+   11600000,
+   11300000,
+   18900000,
+   33300000,
+   9300000,
+   18900000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 8c3d",
+   "d dh p2 QsQh",
+   "d dh p3 KdKc",
+   "d dh p4 6d5d",
+   "d dh p5 JsJc",
+   "d dh p6 Kh4h",
+   "p3 cbr 1300000",
+   "p4 f",
+   "p5 cbr 3600000",
+   "p6 f",
+   "p1 f",
+   "p2 cbr 10700000",
+   "p3 cc",
+   "p5 f",
+   "d db Ah5c8h",
+   "d db Qc",
+   "d db Jh"
+  ],
+  "pot": 25900000,
+  "error": null
+ },
+ {
+  "time": "0:28:26",
+  "variant": "NT",
+  "players": [
+   "MARTIROSYAN",
+   "SMITH",
+   "KULEV",
+   "BREWER",
+   "KABRHEL",
+   "KORNUTH"
+  ],
+  "starting_stacks": [
+   25900000,
+   8200000,
+   33300000,
+   5700000,
+   18900000,
+   11300000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 8s4d",
+   "d dh p2 Jc3s",
+   "d dh p3 KhJd",
+   "d dh p5 AhTh",
+   "d dh p6 7h2c",
+   "p3 cbr 1200000",
+   "p4 f",
+   "p5 cc",
+   "p6 f",
+   "p1 f",
+   "p2 f",
+   "d db Td3d8d",
+   "p3 cc",
+   "p5 cc",
+   "d db Qs",
+   "p3 cbr 2300000",
+   "p5 cc",
+   "d db Ts",
+   "p3 cbr 1700000",
+   "p5 cbr 7000000",
+   "p3 f"
+  ],
+  "pot": 17200000,
+  "error": null
+ },
+ {
+  "time": "0:32:22",
+  "variant": "NT",
+  "players": [
+   "KABRHEL",
+   "KORNUTH",
+   "MARTIROSYAN",
+   "SMITH",
+   "KULEV",
+   "BREWER"
+  ],
+  "starting_stacks": [
+   25900000,
+   13400000,
+   25600000,
+   6700000,
+   27500000,
+   4200000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 6s4d",
+   "d dh p2 Ts8c",
+   "d dh p3 JdTd",
+   "d dh p4 Qh7h",
+   "d dh p5 9c5h",
+   "d dh p6 AdJc",
+   "p3 cbr 1200000",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 4000000",
+   "p1 f",
+   "p2 f",
+   "p3 cc",
+   "d db 7dQsJs",
+   "p3 cc",
+   "p6 cbr 200000",
+   "p3 cc",
+   "d db 4h",
+   "d db 2s"
+  ],
+  "pot": 9900000,
+  "error": null
+ },
+ {
+  "time": "0:35:26",
+  "variant": "NT",
+  "players": [
+   "MARTIROSYAN",
+   "SMITH",
+   "KULEV",
+   "BREWER",
+   "KABRHEL",
+   "KORNUTH"
+  ],
+  "starting_stacks": [
+   16600000,
+   6700000,
+   27500000,
+   9900000,
+   30700000,
+   11900000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 8s7h",
+   "d dh p2 AdQd",
+   "d dh p3 Ah2c",
+   "d dh p4 3c2d",
+   "d dh p5 Td6d",
+   "d dh p6 7s4d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 1700000",
+   "p6 f",
+   "p1 f",
+   "p2 cbr 5900000",
+   "p5 cc",
+   "d db 8c4c6h",
+   "d db 8h",
+   "d db Ks"
+  ],
+  "pot": 13000000,
+  "error": null
+ },
+ {
+  "time": "0:38:52",
+  "variant": "NT",
+  "players": [
+   "KULEV",
+   "BREWER",
+   "KABRHEL",
+   "KORNUTH",
+   "MARTIROSYAN"
+  ],
+  "starting_stacks": [
+   27500000,
+   9900000,
+   37800000,
+   11900000,
+   16200000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Js9s",
+   "d dh p2 Td2s",
+   "d dh p3 AhAd",
+   "d dh p4 Ac6c",
+   "d dh p5 Ts2h",
+   "p3 cbr 1600000",
+   "p4 cbr 4400000",
+   "p5 f",
+   "p1 f",
+   "p2 f",
+   "p3 cbr 11900000",
+   "p4 f"
+  ],
+  "pot": 18300000,
+  "error": null
+ },
+ {
+  "time": "0:40:44",
+  "variant": "NT",
+  "players": [
+   "KULEV",
+   "BREWER",
+   "KABRHEL",
+   "KORNUTH",
+   "MARTIROSYAN"
+  ],
+  "starting_stacks": [
+   28700000,
+   7900000,
+   42200000,
+   5500000,
+   19000000
+  ],
+  "antes": [
+   0,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 9h9d",
+   "d dh p2 Kh9c",
+   "d dh p3 Jh6c",
+   "d dh p4 Qc8s",
+   "d dh p5 Ac5c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 19000000",
+   "p1 cc",
+   "p2 f",
+   "d db 2hAdKs",
+   "d db 5s",
+   "d db 7h"
+  ],
+  "pot": 39600000,
+  "error": null
+ }
+]

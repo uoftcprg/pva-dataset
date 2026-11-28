@@ -1,0 +1,1673 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [3175000, 3850000, 11050000, 5975000, 11625000, 3600000, 3525000, 4900000]
+actions = ['d dh p1 AcTh', 'd dh p2 Ts5d', 'd dh p3 8h7h', 'd dh p4 Kh2c', 'd dh p5 JsTc', 'd dh p6 4c3d', 'd dh p7 Jh2s', 'd dh p8 3h2d', 'p3 cbr 400000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 cbr 1400000', 'p2 f', 'p3 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 1
+players = ['LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM']
+finishing_stacks = [3975000, 3450000, 10650000, 5975000, 11625000, 3600000, 3525000, 4900000]
+_time = '0:02:06'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [3450000, 10650000, 5975000, 11625000, 3600000, 3525000, 4900000, 3975000]
+actions = ['d dh p1 5h4h', 'd dh p2 8c2d', 'd dh p3 Qd4s', 'd dh p4 Js9d', 'd dh p5 9h4d', 'd dh p6 Tc6s', 'd dh p7 Th3d', 'd dh p8 5s4c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 cc', 'p2 cc', 'd db 8s2s6h', 'p1 cbr 300000', 'p2 cbr 750000', 'p1 cbr 3250000', 'p2 cc', 'p1 sm 5h4h', 'p2 sm 8c2d', 'd db 7d', 'd db 3c']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 2
+players = ['LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL']
+finishing_stacks = [7100000, 7000000, 5975000, 11625000, 3600000, 3525000, 4900000, 3975000]
+_time = '0:03:24'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [7000000, 5975000, 11625000, 3600000, 3525000, 4900000, 3975000, 7100000]
+actions = ['d dh p1 AsQh', 'd dh p2 Kd4d', 'd dh p3 Jc9d', 'd dh p4 9s6s', 'd dh p5 8c2s', 'd dh p6 Kh7d', 'd dh p7 7c3d', 'd dh p8 Jh6c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 cbr 700000', 'p2 cc', 'd db KcTsJd', 'p1 cbr 525000', 'p2 cc', 'd db Ac', 'p1 cbr 825000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 3
+players = ['DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI']
+finishing_stacks = [8425000, 4550000, 11625000, 3600000, 3525000, 4900000, 3975000, 7100000]
+_time = '0:06:54'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [4550000, 11625000, 3600000, 3525000, 4900000, 3975000, 7100000, 8425000]
+actions = ['d dh p1 Qh3c', 'd dh p2 Jc3s', 'd dh p3 Jh5d', 'd dh p4 Kc6c', 'd dh p5 Kh9h', 'd dh p6 As8s', 'd dh p7 6s5h', 'd dh p8 Td8c', 'p3 f', 'p4 f', 'p5 cbr 400000', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 4
+players = ['RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB']
+finishing_stacks = [4450000, 11225000, 3600000, 3525000, 5400000, 3975000, 7100000, 8425000]
+_time = '0:11:30'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [11225000, 3600000, 3525000, 5400000, 3975000, 7100000, 8425000, 4450000]
+actions = ['d dh p1 6h5s', 'd dh p2 Ah3s', 'd dh p3 KsKh', 'd dh p4 JsTc', 'd dh p5 Ac3h', 'd dh p6 Ad4d', 'd dh p7 8s8h', 'd dh p8 Jh7c', 'p3 cbr 425000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 cc', 'd db 9d8d2s', 'p2 cc', 'p3 cbr 475000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 5
+players = ['SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ']
+finishing_stacks = [11125000, 2975000, 4250000, 5400000, 3975000, 7100000, 8425000, 4450000]
+_time = '0:13:06'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [2975000, 4250000, 5400000, 3975000, 7100000, 8425000, 4450000, 11125000]
+actions = ['d dh p1 9c2s', 'd dh p2 KhJc', 'd dh p3 Kd8d', 'd dh p4 9h7c', 'd dh p5 Kc7d', 'd dh p6 ????', 'd dh p7 Qd2h', 'd dh p8 Td5d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 425000', 'p1 f', 'p2 cc', 'd db 9d6h5c', 'p2 cc', 'p8 cc', 'd db Ad', 'p2 cc', 'p8 cbr 650000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 6
+players = ['PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN']
+finishing_stacks = [2875000, 3625000, 5400000, 3975000, 7100000, 8425000, 4450000, 11850000]
+_time = '0:16:12'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [3625000, 5400000, 3975000, 7100000, 8425000, 4450000, 11850000, 2875000]
+actions = ['d dh p1 As9d', 'd dh p2 9s5s', 'd dh p3 8s8c', 'd dh p4 QdJs', 'd dh p5 6s2c', 'd dh p6 4d3h', 'd dh p7 Ks8d', 'd dh p8 5d3d', 'p3 cbr 400000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 cc', 'd db Kh7hJd', 'p2 cc', 'p3 cc', 'd db Ah', 'p2 cc', 'p3 cc', 'd db 4s', 'p2 cbr 350000', 'p3 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 7
+players = ['HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ']
+finishing_stacks = [3525000, 5900000, 3575000, 7100000, 8425000, 4450000, 11850000, 2875000]
+_time = '0:20:18'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [5900000, 3575000, 7100000, 8425000, 4450000, 11850000, 2875000, 3525000]
+actions = ['d dh p1 Jc7s', 'd dh p2 Ac9d', 'd dh p3 Qc9c', 'd dh p4 8c7h', 'd dh p5 Th6h', 'd dh p6 Ks2h', 'd dh p7 6d2s', 'd dh p8 8s5c', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 425000', 'p7 f', 'p8 f', 'p1 f', 'p2 cbr 3375000', 'p6 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 8
+players = ['STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH']
+finishing_stacks = [5800000, 4100000, 7100000, 8425000, 4450000, 11425000, 2875000, 3525000]
+_time = '0:24:42'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [4100000, 7100000, 8425000, 4450000, 11425000, 2875000, 3525000, 5800000]
+actions = ['d dh p1 8d2d', 'd dh p2 KcJs', 'd dh p3 As5s', 'd dh p4 AcQs', 'd dh p5 9h8c', 'd dh p6 Tc3d', 'd dh p7 Td7d', 'd dh p8 Kh6c', 'p3 cbr 400000', 'p4 cbr 1000000', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 f', 'p3 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 9
+players = ['LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM']
+finishing_stacks = [4000000, 6700000, 8025000, 5350000, 11425000, 2875000, 3525000, 5800000]
+_time = '0:27:06'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [6700000, 8025000, 5350000, 11425000, 2875000, 3525000, 5800000, 4000000]
+actions = ['d dh p1 Kh8h', 'd dh p2 5c3h', 'd dh p3 8d4h', 'd dh p4 6h5s', 'd dh p5 Ac7d', 'd dh p6 Qd3c', 'd dh p7 Td8c', 'd dh p8 Ah9c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 1700000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 10
+players = ['LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL']
+finishing_stacks = [6600000, 7625000, 5350000, 11425000, 2875000, 3525000, 5800000, 4500000]
+_time = '0:30:54'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [7625000, 5350000, 11425000, 2875000, 3525000, 5800000, 4500000, 6600000]
+actions = ['d dh p1 Qs4c', 'd dh p2 Kc7c', 'd dh p3 Jh3c', 'd dh p4 Kh5s', 'd dh p5 8s4h', 'd dh p6 Js2s', 'd dh p7 ????', 'd dh p8 Ts8h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 cbr 700000', 'p2 cc', 'd db Ks6c8d', 'p1 cc', 'p2 cc', 'd db 3h', 'p1 cbr 725000', 'p2 cc', 'd db Kd', 'p1 cbr 3725000', 'p2 cc', 'p1 sm Qs4c', 'p2 sm Kc7c']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 11
+players = ['DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI']
+finishing_stacks = [2475000, 10500000, 11425000, 2875000, 3525000, 5800000, 4500000, 6600000]
+_time = '0:33:24'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [10500000, 11425000, 2875000, 3525000, 5800000, 4500000, 6600000, 2475000]
+actions = ['d dh p1 Ts4c', 'd dh p2 8c2c', 'd dh p3 Js5s', 'd dh p4 Ac5h', 'd dh p5 6c5d', 'd dh p6 Qc8d', 'd dh p7 Kh8h', 'd dh p8 Th7c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 425000', 'p8 f', 'p1 f', 'p2 cc', 'd db 3sJd9s', 'p2 cc', 'p7 cbr 275000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 12
+players = ['RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB']
+finishing_stacks = [10400000, 10800000, 2875000, 3525000, 5800000, 4500000, 7325000, 2475000]
+_time = '0:39:18'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [10800000, 2875000, 3525000, 5800000, 4500000, 7325000, 2475000, 10400000]
+actions = ['d dh p1 8d7h', 'd dh p2 Jd3h', 'd dh p3 7c5h', 'd dh p4 ????', 'd dh p5 Ad8c', 'd dh p6 6c3s', 'd dh p7 Tc5d', 'd dh p8 Jh9c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 425000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 13
+players = ['SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ']
+finishing_stacks = [10700000, 2475000, 3525000, 5800000, 4500000, 7325000, 2475000, 10900000]
+_time = '0:41:42'
+
+[14]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [2475000, 3525000, 5800000, 4500000, 7325000, 2475000, 10900000, 10700000]
+actions = ['d dh p1 9c7d', 'd dh p2 Qh2c', 'd dh p3 8s3c', 'd dh p4 As9d', 'd dh p5 7s6s', 'd dh p6 5d4h', 'd dh p7 Kh2s', 'd dh p8 6c3h', 'p3 f', 'p4 f', 'p5 cbr 400000', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 14
+players = ['PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN']
+finishing_stacks = [2375000, 3125000, 5800000, 4500000, 7825000, 2475000, 10900000, 10700000]
+_time = '0:43:12'
+
+[15]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [3125000, 5800000, 4500000, 7825000, 2475000, 10900000, 10700000, 2375000]
+actions = ['d dh p1 Jd5c', 'd dh p2 Kh4h', 'd dh p3 Qs2h', 'd dh p4 TsTc', 'd dh p5 As8d', 'd dh p6 Jc5d', 'd dh p7 8s3c', 'd dh p8 Js4c', 'p3 f', 'p4 cbr 450000', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 cc', 'd db 7h7c8c', 'p2 cbr 300000', 'p4 cbr 900000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 15
+players = ['HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ']
+finishing_stacks = [3025000, 4850000, 4500000, 8875000, 2475000, 10900000, 10700000, 2375000]
+_time = '0:44:24'
+
+[16]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [4850000, 4500000, 8875000, 2475000, 10900000, 10700000, 2375000, 3025000]
+actions = ['d dh p1 9h2s', 'd dh p2 Tc5c', 'd dh p3 9c4h', 'd dh p4 8h5h', 'd dh p5 AdTs', 'd dh p6 Qc9d', 'd dh p7 5d3h', 'd dh p8 ????', 'p3 f', 'p4 f', 'p5 cbr 400000', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 16
+players = ['STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH']
+finishing_stacks = [4750000, 4100000, 8875000, 2475000, 11400000, 10700000, 2375000, 3025000]
+_time = '0:47:24'
+
+[17]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [4100000, 8875000, 2475000, 11400000, 10700000, 2375000, 3025000, 4750000]
+actions = ['d dh p1 6c5s', 'd dh p2 Qc7d', 'd dh p3 Ac3h', 'd dh p4 8s4c', 'd dh p5 3c2s', 'd dh p6 9d4d', 'd dh p7 6h4s', 'd dh p8 Jc6s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 17
+players = ['LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM']
+finishing_stacks = [4000000, 8975000, 2475000, 11400000, 10700000, 2375000, 3025000, 4750000]
+_time = '0:49:06'
+
+[18]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [8975000, 2475000, 11400000, 10700000, 2375000, 3025000, 4750000, 4000000]
+actions = ['d dh p1 Ks7h', 'd dh p2 Tc7c', 'd dh p3 Kc8s', 'd dh p4 9c5c', 'd dh p5 6h5d', 'd dh p6 As5h', 'd dh p7 TsTd', 'd dh p8 Qh3d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 400000', 'p8 f', 'p1 f', 'p2 cc', 'd db JdQd4h', 'p2 cc', 'p7 cbr 350000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 18
+players = ['LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL']
+finishing_stacks = [8875000, 1875000, 11400000, 10700000, 2375000, 3025000, 5450000, 4000000]
+_time = '0:50:30'
+
+[19]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [1875000, 11400000, 10700000, 2375000, 3025000, 5450000, 4000000, 8875000]
+actions = ['d dh p1 AhTd', 'd dh p2 Qs9d', 'd dh p3 Jd2c', 'd dh p4 5d3h', 'd dh p5 9h3d', 'd dh p6 Ts2d', 'd dh p7 ????', 'd dh p8 KsJc', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 400000', 'p1 cbr 1875000', 'p2 f', 'p8 cc', 'p1 sm AhTd', 'p8 sm KsJc', 'd db 3s2s2h', 'd db 4s', 'd db Ac']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 19
+players = ['DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI']
+finishing_stacks = [4150000, 11000000, 10700000, 2375000, 3025000, 5450000, 4000000, 7000000]
+_time = '0:52:30'
+
+[20]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [11000000, 10700000, 2375000, 3025000, 5450000, 4000000, 7000000, 4150000]
+actions = ['d dh p1 AcKs', 'd dh p2 QsQh', 'd dh p3 Jd6c', 'd dh p4 9h7c', 'd dh p5 6s5h', 'd dh p6 7h3c', 'd dh p7 Td2d', 'd dh p8 3s2s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 cbr 700000', 'p2 cbr 2500000', 'p1 cbr 10500000', 'p2 cc', 'p1 sm AcKs', 'p2 sm QsQh', 'd db Th8d5s', 'd db Js', 'd db 8h']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 20
+players = ['RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB']
+finishing_stacks = [500000, 21200000, 2375000, 3025000, 5450000, 4000000, 7000000, 4150000]
+_time = '0:55:24'
+
+[21]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [21200000, 2375000, 3025000, 5450000, 4000000, 7000000, 4150000, 500000]
+actions = ['d dh p1 Kh7h', 'd dh p2 Jd6s', 'd dh p3 8s6d', 'd dh p4 Js7s', 'd dh p5 Qc2s', 'd dh p6 QhTc', 'd dh p7 9h6c', 'd dh p8 Jc8c', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 400000', 'p7 f', 'p8 f', 'p1 cc', 'p2 f', 'd db 5s9cQd', 'p1 cc', 'p6 cc', 'd db 5c', 'p1 cc', 'p6 cbr 500000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 21
+players = ['SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ']
+finishing_stacks = [20800000, 1975000, 3025000, 5450000, 4000000, 7800000, 4150000, 500000]
+_time = '1:00:36'
+
+[22]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [1975000, 3025000, 5450000, 4000000, 7800000, 4150000, 500000, 20800000]
+actions = ['d dh p1 Ac4h', 'd dh p2 Qc2s', 'd dh p3 3d2h', 'd dh p4 7s3s', 'd dh p5 7h3h', 'd dh p6 5h2d', 'd dh p7 Jc9d', 'd dh p8 Ah9h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 500000', 'p8 cbr 2775000', 'p1 f', 'p2 f', 'p8 sm Ah9h', 'p7 sm Jc9d', 'd db 6d6sTd', 'd db 6h', 'd db Jh']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 22
+players = ['PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN']
+finishing_stacks = [1850000, 2525000, 5450000, 4000000, 7800000, 4150000, 1625000, 20300000]
+_time = '1:04:30'
+
+[23]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [2525000, 5450000, 4000000, 7800000, 4150000, 1625000, 20300000, 1850000]
+actions = ['d dh p1 9d3s', 'd dh p2 6s6c', 'd dh p3 9h8d', 'd dh p4 6h4d', 'd dh p5 Ac5h', 'd dh p6 Qh5c', 'd dh p7 Td9c', 'd dh p8 ????', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 5200000', 'p8 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 23
+players = ['HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ']
+finishing_stacks = [2400000, 4950000, 4000000, 7800000, 4150000, 1625000, 20925000, 1850000]
+_time = '1:07:06'
+
+[24]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [4950000, 4000000, 7800000, 4150000, 1625000, 20925000, 1850000, 2400000]
+actions = ['d dh p1 Jd9c', 'd dh p2 5d3h', 'd dh p3 Ts7s', 'd dh p4 Qs4h', 'd dh p5 Th2d', 'd dh p6 Tc3d', 'd dh p7 Ks9d', 'd dh p8 Qd2s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 1850000', 'p8 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 24
+players = ['STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH']
+finishing_stacks = [4825000, 3500000, 7800000, 4150000, 1625000, 20925000, 2475000, 2400000]
+_time = '1:08:54'
+
+[25]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [3500000, 7800000, 4150000, 1625000, 20925000, 2475000, 2400000, 4825000]
+actions = ['d dh p1 Tc2h', 'd dh p2 4s3d', 'd dh p3 6c5d', 'd dh p4 Qd9s', 'd dh p5 9c6d', 'd dh p6 Kh8s', 'd dh p7 Jd8d', 'd dh p8 AhJs', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 500000', 'p1 f', 'p2 cbr 1550000', 'p8 cbr 4825000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 25
+players = ['LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM']
+finishing_stacks = [3375000, 6000000, 4150000, 1625000, 20925000, 2475000, 2400000, 6750000]
+_time = '1:10:30'
+
+[26]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [6000000, 4150000, 1625000, 20925000, 2475000, 2400000, 6750000, 3375000]
+actions = ['d dh p1 4d2s', 'd dh p2 Kh6c', 'd dh p3 9s5s', 'd dh p4 As7c', 'd dh p5 ????', 'd dh p6 5c3s', 'd dh p7 Th2d', 'd dh p8 QhJd', 'p3 f', 'p4 cbr 500000', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 26
+players = ['LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL']
+finishing_stacks = [5875000, 3650000, 1625000, 21550000, 2475000, 2400000, 6750000, 3375000]
+_time = '1:14:30'
+
+[27]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [3650000, 1625000, 21550000, 2475000, 2400000, 6750000, 3375000, 5875000]
+actions = ['d dh p1 Jd7d', 'd dh p2 8c5h', 'd dh p3 ????', 'd dh p4 Js6s', 'd dh p5 Jc7c', 'd dh p6 Ad8h', 'd dh p7 Kh6c', 'd dh p8 Td3s', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 500000', 'p7 f', 'p8 f', 'p1 f', 'p2 cc', 'd db 5c9c7h', 'p2 cbr 875000', 'p6 cc', 'p2 sm 8c5h', 'p6 sm Ad8h', 'd db Tc', 'd db 2c']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 27
+players = ['DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI']
+finishing_stacks = [3525000, 3125000, 21550000, 2475000, 2400000, 5375000, 3375000, 5875000]
+_time = '1:15:24'
+
+[28]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [3125000, 21550000, 2475000, 2400000, 5375000, 3375000, 5875000, 3525000]
+actions = ['d dh p1 7c3d', 'd dh p2 Kd2d', 'd dh p3 Ks4c', 'd dh p4 ????', 'd dh p5 6c5d', 'd dh p6 7s7h', 'd dh p7 9h8c', 'd dh p8 Th8s', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 1500000', 'p7 f', 'p8 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 28
+players = ['RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB']
+finishing_stacks = [3000000, 21050000, 2475000, 2400000, 5375000, 4000000, 5875000, 3525000]
+_time = '1:18:42'
+
+[29]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [21050000, 2475000, 2400000, 5375000, 4000000, 5875000, 3525000, 3000000]
+actions = ['d dh p1 7c5d', 'd dh p2 Jh5s', 'd dh p3 8h4s', 'd dh p4 Td3d', 'd dh p5 Qh9h', 'd dh p6 6h2d', 'd dh p7 Kd5h', 'd dh p8 6s6c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 3000000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 29
+players = ['SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ']
+finishing_stacks = [20925000, 1975000, 2400000, 5375000, 4000000, 5875000, 3525000, 3625000]
+_time = '1:20:30'
+
+[30]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [1975000, 2400000, 5375000, 4000000, 5875000, 3525000, 3625000, 20925000]
+actions = ['d dh p1 Jh2d', 'd dh p2 Kc8h', 'd dh p3 Ah5s', 'd dh p4 Jc6c', 'd dh p5 Tc7s', 'd dh p6 9h7c', 'd dh p7 Th3h', 'd dh p8 4h4c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 2150000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 30
+players = ['PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN']
+finishing_stacks = [1850000, 1900000, 5375000, 4000000, 5875000, 3525000, 3625000, 21550000]
+_time = '1:22:18'
+
+[31]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [4875000, 4000000, 5875000, 3525000, 7875000, 17925000, 1850000, 1775000]
+actions = ['d dh p1 Ad2h', 'd dh p2 AhTc', 'd dh p3 AcKh', 'd dh p4 6s2s', 'd dh p5 Qc3c', 'd dh p6 Ks5s', 'd dh p7 ????', 'd dh p8 8d4d', 'p3 cbr 5875000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 31
+players = ['STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH']
+finishing_stacks = [4750000, 3500000, 6500000, 3525000, 7875000, 17925000, 1850000, 1775000]
+_time = '1:25:54'
+
+[32]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [3500000, 6500000, 3525000, 7875000, 17925000, 1850000, 1775000, 4750000]
+actions = ['d dh p1 8c5c', 'd dh p2 KsQh', 'd dh p3 6d4h', 'd dh p4 Js9h', 'd dh p5 Td8h', 'd dh p6 Jd5d', 'd dh p7 8d5h', 'd dh p8 3s3c', 'p3 f', 'p4 f', 'p5 cbr 6250000', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 32
+players = ['LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM']
+finishing_stacks = [3375000, 6000000, 3525000, 7875000, 18550000, 1850000, 1775000, 4750000]
+_time = '1:27:48'
+
+[33]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [6000000, 3525000, 7875000, 18550000, 1850000, 1775000, 4750000, 3375000]
+actions = ['d dh p1 Jd7h', 'd dh p2 Td2d', 'd dh p3 7d6c', 'd dh p4 9s9d', 'd dh p5 Kd3s', 'd dh p6 Tc3h', 'd dh p7 KsJh', 'd dh p8 Ah3d', 'p3 f', 'p4 cbr 525000', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 33
+players = ['LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL']
+finishing_stacks = [5875000, 3025000, 7875000, 19175000, 1850000, 1775000, 4750000, 3375000]
+_time = '1:29:36'
+
+[34]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [3025000, 7875000, 19175000, 1850000, 1775000, 4750000, 3375000, 5875000]
+actions = ['d dh p1 9h2d', 'd dh p2 Ad6d', 'd dh p3 As3s', 'd dh p4 8h8d', 'd dh p5 JsTh', 'd dh p6 Jd3c', 'd dh p7 Qs6c', 'd dh p8 Ts7s', 'p3 cbr 525000', 'p4 cbr 1850000', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 f', 'p3 cc', 'p4 sm 8h8d', 'p3 sm As3s', 'd db 2h6hJc', 'd db Tc', 'd db 9s']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 34
+players = ['DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI']
+finishing_stacks = [2900000, 7375000, 17325000, 4325000, 1775000, 4750000, 3375000, 5875000]
+_time = '1:31:48'
+
+[35]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [7375000, 17325000, 4325000, 1775000, 4750000, 3375000, 5875000, 2900000]
+actions = ['d dh p1 Kc7h', 'd dh p2 8s6s', 'd dh p3 5c2h', 'd dh p4 Th9d', 'd dh p5 Ts4c', 'd dh p6 Qd6d', 'd dh p7 Ad3d', 'd dh p8 Jd2d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 500000', 'p8 f', 'p1 f', 'p2 cc', 'd db 3c8d3s', 'p2 cbr 350000', 'p7 cc', 'd db As', 'p2 cc', 'p7 cc', 'd db 8c', 'p2 cbr 2600000', 'p7 cc', 'p2 sm 8s6s', 'p7 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 35
+players = ['RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB']
+finishing_stacks = [7250000, 20900000, 4325000, 1775000, 4750000, 3375000, 2425000, 2900000]
+_time = '1:34:24'
+
+[36]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [20900000, 4325000, 1775000, 4750000, 3375000, 2425000, 2900000, 7250000]
+actions = ['d dh p1 5s4d', 'd dh p2 7c5d', 'd dh p3 3c2c', 'd dh p4 Jh4h', 'd dh p5 AdTh', 'd dh p6 8c2d', 'd dh p7 Tc9c', 'd dh p8 Ac8h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 2900000', 'p8 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 36
+players = ['SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ']
+finishing_stacks = [20775000, 3825000, 1775000, 4750000, 3375000, 2425000, 3525000, 7250000]
+_time = '1:39:48'
+
+[37]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [3425000, 4750000, 3375000, 2425000, 3525000, 7250000, 19250000, 3700000]
+actions = ['d dh p1 Ts5h', 'd dh p2 Tc4d', 'd dh p3 Jc7s', 'd dh p4 9s6s', 'd dh p5 8d2c', 'd dh p6 3s3c', 'd dh p7 Qc9h', 'd dh p8 5s2h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 4500000', 'p8 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 37
+players = ['HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ']
+finishing_stacks = [3300000, 4250000, 3375000, 2425000, 3525000, 7250000, 19875000, 3700000]
+_time = '1:44:18'
+
+[38]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [4250000, 3375000, 2425000, 3525000, 7250000, 19875000, 3700000, 3300000]
+actions = ['d dh p1 6s6h', 'd dh p2 Qd8c', 'd dh p3 7d2d', 'd dh p4 8h3h', 'd dh p5 5s4h', 'd dh p6 9s5h', 'd dh p7 8d6c', 'd dh p8 KhQh', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 3300000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 38
+players = ['STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH']
+finishing_stacks = [4125000, 2875000, 2425000, 3525000, 7250000, 19875000, 3700000, 3925000]
+_time = '1:46:18'
+
+[39]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [2875000, 2425000, 3525000, 7250000, 19875000, 3700000, 3925000, 4125000]
+actions = ['d dh p1 As3s', 'd dh p2 4d2c', 'd dh p3 KhJd', 'd dh p4 9s7d', 'd dh p5 JhTh', 'd dh p6 Ac9d', 'd dh p7 Js3c', 'd dh p8 6c2d', 'p3 f', 'p4 f', 'p5 cbr 4125000', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 39
+players = ['LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM']
+finishing_stacks = [2750000, 1925000, 3525000, 7250000, 20500000, 3700000, 3925000, 4125000]
+_time = '1:49:00'
+
+[40]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [1925000, 3525000, 7250000, 20500000, 3700000, 3925000, 4125000, 2750000]
+actions = ['d dh p1 Th7s', 'd dh p2 Ah9d', 'd dh p3 Td5h', 'd dh p4 7h2s', 'd dh p5 Jh2d', 'd dh p6 Jc9s', 'd dh p7 ????', 'd dh p8 Ac8d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 1300000', 'p1 f', 'p2 cbr 2750000', 'p8 cc', 'p2 sm Ah9d', 'p8 sm Ac8d', 'd db KdAsKs', 'd db 6s', 'd db Qs']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 40
+players = ['LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL']
+finishing_stacks = [1800000, 3462500, 7250000, 20500000, 3700000, 3925000, 4125000, 2937500]
+_time = '1:50:18'
+
+[41]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [3475000, 7250000, 20500000, 3700000, 3925000, 4125000, 2925000, 1800000]
+actions = ['d dh p1 9h6s', 'd dh p2 7h3c', 'd dh p3 Th7s', 'd dh p4 KsQd', 'd dh p5 8s5d', 'd dh p6 Jd5s', 'd dh p7 4h3d', 'd dh p8 9d7d', 'p3 f', 'p4 cbr 500000', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 41
+players = ['DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI']
+finishing_stacks = [3350000, 6750000, 20500000, 4325000, 3925000, 4125000, 2925000, 1800000]
+_time = '1:54:24'
+
+[42]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [6750000, 20500000, 4325000, 3925000, 4125000, 2925000, 1800000, 3350000]
+actions = ['d dh p1 Ts9c', 'd dh p2 Qc2h', 'd dh p3 Js4c', 'd dh p4 As6d', 'd dh p5 8c5s', 'd dh p6 ????', 'd dh p7 8d3h', 'd dh p8 Qd4d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 cc', 'p2 cc', 'd db JdTc7d', 'p1 cc', 'p2 cc', 'd db 3s', 'p1 cc', 'p2 cc', 'd db Ac', 'p1 cbr 325000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 42
+players = ['RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB']
+finishing_stacks = [7250000, 20000000, 4325000, 3925000, 4125000, 2925000, 1800000, 3350000]
+_time = '1:56:36'
+
+[43]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [20000000, 4325000, 3925000, 4125000, 2925000, 1800000, 3350000, 7250000]
+actions = ['d dh p1 Qd9d', 'd dh p2 Kh2d', 'd dh p3 Qh2c', 'd dh p4 ????', 'd dh p5 6h4h', 'd dh p6 5c3d', 'd dh p7 5h5d', 'd dh p8 Tc6s', 'p3 f', 'p4 cbr 500000', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 43
+players = ['SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ']
+finishing_stacks = [19875000, 3825000, 3925000, 4750000, 2925000, 1800000, 3350000, 7250000]
+_time = '2:00:48'
+
+[44]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [3825000, 3925000, 4750000, 2925000, 1800000, 3350000, 7250000, 19875000]
+actions = ['d dh p1 Qh4d', 'd dh p2 8s2c', 'd dh p3 9h2d', 'd dh p4 8c4h', 'd dh p5 KcTd', 'd dh p6 Qc8h', 'd dh p7 6s6d', 'd dh p8 4c3s', 'p3 f', 'p4 f', 'p5 cbr 1800000', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 44
+players = ['PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN']
+finishing_stacks = [3675000, 3325000, 4750000, 2925000, 2550000, 3350000, 7250000, 19875000]
+_time = '2:04:12'
+
+[45]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [3325000, 4750000, 2925000, 2550000, 3350000, 7250000, 19875000, 3675000]
+actions = ['d dh p1 As2s', 'd dh p2 Th7c', 'd dh p3 Tc7h', 'd dh p4 8h5c', 'd dh p5 Qc6c', 'd dh p6 Kd8c', 'd dh p7 6h5h', 'd dh p8 9h6d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 4450000', 'p8 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 45
+players = ['HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ']
+finishing_stacks = [3175000, 4150000, 2925000, 2550000, 3350000, 7250000, 20625000, 3675000]
+_time = '2:05:12'
+
+[46]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [4150000, 2925000, 2550000, 3350000, 7250000, 20625000, 3675000, 3175000]
+actions = ['d dh p1 9s7s', 'd dh p2 Jh2s', 'd dh p3 8s8d', 'd dh p4 6s5s', 'd dh p5 Jc4d', 'd dh p6 7c2h', 'd dh p7 Ts7d', 'd dh p8 Kd3c', 'p3 cbr 2550000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 46
+players = ['STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH']
+finishing_stacks = [4000000, 2325000, 3300000, 3350000, 7250000, 20625000, 3675000, 3175000]
+_time = '2:06:36'
+
+[47]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [2325000, 3300000, 3350000, 7250000, 20625000, 3675000, 3175000, 4000000]
+actions = ['d dh p1 9s6d', 'd dh p2 5c2d', 'd dh p3 Ks3h', 'd dh p4 Kd8d', 'd dh p5 8h5s', 'd dh p6 4d3c', 'd dh p7 AcQh', 'd dh p8 8c7c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 3175000', 'p8 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 47
+players = ['LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM']
+finishing_stacks = [2175000, 2700000, 3350000, 7250000, 20625000, 3675000, 3925000, 4000000]
+_time = '2:08:00'
+
+[48]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [2700000, 3350000, 7250000, 20625000, 3675000, 3925000, 4000000, 2175000]
+actions = ['d dh p1 8d3s', 'd dh p2 7s4s', 'd dh p3 9d5c', 'd dh p4 Kc6h', 'd dh p5 5d3c', 'd dh p6 Qh9s', 'd dh p7 AhJh', 'd dh p8 7d7c', 'p3 f', 'p4 cbr 600000', 'p5 f', 'p6 f', 'p7 cbr 4000000', 'p8 f', 'p1 f', 'p2 f', 'p4 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 48
+players = ['LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL']
+finishing_stacks = [2550000, 2750000, 7250000, 20025000, 3675000, 3925000, 5350000, 2175000]
+_time = '2:10:18'
+
+[49]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [2750000, 7250000, 20025000, 3675000, 3925000, 5350000, 2175000, 2550000]
+actions = ['d dh p1 Ad9s', 'd dh p2 Js3h', 'd dh p3 Td5h', 'd dh p4 Jc4h', 'd dh p5 KhQs', 'd dh p6 8s7h', 'd dh p7 3d2h', 'd dh p8 Ts5c', 'p3 f', 'p4 f', 'p5 cbr 3925000', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 49
+players = ['DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI']
+finishing_stacks = [2600000, 6650000, 20025000, 3675000, 4675000, 5350000, 2175000, 2550000]
+_time = '2:11:30'
+
+[50]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [6650000, 20025000, 3675000, 4675000, 5350000, 2175000, 2550000, 2600000]
+actions = ['d dh p1 2s2c', 'd dh p2 KdTh', 'd dh p3 Ks7h', 'd dh p4 Jd2d', 'd dh p5 Qd3d', 'd dh p6 Ac9d', 'd dh p7 7d5d', 'd dh p8 3s3c', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 1675000', 'p7 f', 'p8 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 50
+players = ['RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB']
+finishing_stacks = [6500000, 19425000, 3675000, 4675000, 5350000, 2925000, 2550000, 2600000]
+_time = '2:12:54'
+
+[51]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [19425000, 3675000, 4675000, 5350000, 2925000, 2550000, 2600000, 6500000]
+actions = ['d dh p1 Ad5s', 'd dh p2 As7d', 'd dh p3 ????', 'd dh p4 JdTd', 'd dh p5 Tc8d', 'd dh p6 KdKc', 'd dh p7 8c4h', 'd dh p8 6c4d', 'p3 f', 'p4 cbr 600000', 'p5 f', 'p6 cbr 2550000', 'p7 f', 'p8 f', 'p1 f', 'p2 f', 'p4 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 51
+players = ['SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ']
+finishing_stacks = [19275000, 3075000, 4675000, 4750000, 2925000, 3900000, 2600000, 6500000]
+_time = '2:16:00'
+
+[52]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [3075000, 4675000, 4750000, 2925000, 3900000, 2600000, 6500000, 19275000]
+actions = ['d dh p1 8s7h', 'd dh p2 Qs6c', 'd dh p3 ????', 'd dh p4 Jd8h', 'd dh p5 9h5d', 'd dh p6 9d2h', 'd dh p7 5c4h', 'd dh p8 Tc6d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 600000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 52
+players = ['PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN']
+finishing_stacks = [2925000, 4075000, 4750000, 2925000, 3900000, 2600000, 6500000, 20025000]
+_time = '2:18:30'
+
+[53]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [4075000, 4750000, 2925000, 3900000, 2600000, 6500000, 20025000, 2925000]
+actions = ['d dh p1 Ad5d', 'd dh p2 JsJh', 'd dh p3 QdTc', 'd dh p4 8s5h', 'd dh p5 Ah3s', 'd dh p6 Jc2c', 'd dh p7 Kh9d', 'd dh p8 As7c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 4450000', 'p8 f', 'p1 f', 'p2 cc', 'p7 sm Kh9d', 'p2 sm JsJh', 'd db Qs6h9h', 'd db 7d', 'd db 2s']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 53
+players = ['HEATH', 'STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ']
+finishing_stacks = [3925000, 9350000, 2925000, 3900000, 2600000, 6500000, 15575000, 2925000]
+_time = '2:20:30'
+
+[54]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [9350000, 2925000, 3900000, 2600000, 6500000, 15575000, 2925000, 3925000]
+actions = ['d dh p1 8d4s', 'd dh p2 6s6c', 'd dh p3 Kd7c', 'd dh p4 AdKs', 'd dh p5 9d7s', 'd dh p6 As8h', 'd dh p7 8c5d', 'd dh p8 9s2c', 'p3 f', 'p4 cbr 2600000', 'p5 f', 'p6 f', 'p7 f', 'p8 f', 'p1 f', 'p2 cc', 'p4 sm AdKs', 'p2 sm 6s6c', 'd db 5s3cJd', 'd db 5h', 'd db Ts']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 54
+players = ['STAMM', 'LYALL', 'LI', 'DEEB', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH']
+finishing_stacks = [9200000, 5675000, 3900000, 0, 6500000, 15575000, 2925000, 3925000]
+_time = '2:22:54'
+
+[55]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [5675000, 3900000, 6500000, 15575000, 2925000, 3925000, 9200000]
+actions = ['d dh p1 Qc4d', 'd dh p2 6s6c', 'd dh p3 7d2h', 'd dh p4 9d4h', 'd dh p5 KcQh', 'd dh p6 Qs8h', 'd dh p7 Jd9h', 'p3 f', 'p4 f', 'p5 cbr 2925000', 'p6 f', 'p7 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 55
+players = ['LYALL', 'LI', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM']
+finishing_stacks = [5525000, 3300000, 6500000, 15575000, 3675000, 3925000, 9200000]
+_time = '2:27:42'
+
+[56]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [3300000, 6500000, 15575000, 3675000, 3925000, 9200000, 5525000]
+actions = ['d dh p1 6d2h', 'd dh p2 Ks4c', 'd dh p3 Js2c', 'd dh p4 QhJd', 'd dh p5 8d5s', 'd dh p6 As9d', 'd dh p7 8s7d', 'p3 f', 'p4 cbr 600000', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 56
+players = ['LI', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL']
+finishing_stacks = [3150000, 5900000, 15575000, 4425000, 3925000, 9200000, 5525000]
+_time = '2:29:18'
+
+[57]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [5900000, 15575000, 4425000, 3925000, 9200000, 5525000, 3150000]
+actions = ['d dh p1 Kd6d', 'd dh p2 AdTs', 'd dh p3 8h7h', 'd dh p4 5h2h', 'd dh p5 7s4h', 'd dh p6 Qh4d', 'd dh p7 9c7d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 cc', 'p2 cbr 5900000', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 57
+players = ['RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI']
+finishing_stacks = [5600000, 15875000, 4425000, 3925000, 9200000, 5525000, 3150000]
+_time = '2:30:42'
+
+[58]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [15875000, 4425000, 3925000, 9200000, 5525000, 3150000, 5600000]
+actions = ['d dh p1 Jh7h', 'd dh p2 Qc8h', 'd dh p3 ????', 'd dh p4 9h6h', 'd dh p5 Qs4c', 'd dh p6 Js2c', 'd dh p7 Kd5s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 cbr 4125000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 58
+players = ['SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI', 'RODRIGUEZ']
+finishing_stacks = [16475000, 3825000, 3925000, 9200000, 5525000, 3150000, 5600000]
+_time = '2:33:12'
+
+[59]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [3825000, 3925000, 9200000, 5525000, 3150000, 5600000, 16475000]
+actions = ['d dh p1 4h3d', 'd dh p2 5c3s', 'd dh p3 Kc2c', 'd dh p4 Jc2d', 'd dh p5 5s4d', 'd dh p6 3h2s', 'd dh p7 7c6d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 600000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 59
+players = ['PEREZ', 'HEATH', 'STAMM', 'LYALL', 'LI', 'RODRIGUEZ', 'SCHULMAN']
+finishing_stacks = [3675000, 3325000, 9200000, 5525000, 3150000, 5600000, 17225000]
+_time = '2:34:06'
+
+[60]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [3325000, 9200000, 5525000, 3150000, 5600000, 17225000, 3675000]
+actions = ['d dh p1 7d2h', 'd dh p2 AcTs', 'd dh p3 Qd5h', 'd dh p4 Qc2c', 'd dh p5 6d5c', 'd dh p6 Js2d', 'd dh p7 Ad4h', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 600000', 'p7 f', 'p1 f', 'p2 cc', 'd db 7s8h9d', 'p2 cc', 'p6 cbr 900000', 'p2 cc', 'd db Tc', 'p2 cc', 'p6 cbr 1200000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 60
+players = ['HEATH', 'STAMM', 'LYALL', 'LI', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ']
+finishing_stacks = [3175000, 7400000, 5525000, 3150000, 5600000, 19175000, 3675000]
+_time = '2:35:24'
+
+[61]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [7400000, 5525000, 3150000, 5600000, 19175000, 3675000, 3175000]
+actions = ['d dh p1 6d3c', 'd dh p2 Tc2d', 'd dh p3 Th3h', 'd dh p4 Jh9c', 'd dh p5 AcQd', 'd dh p6 7c4s', 'd dh p7 8c3d', 'p3 f', 'p4 f', 'p5 cbr 600000', 'p6 f', 'p7 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 61
+players = ['STAMM', 'LYALL', 'LI', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH']
+finishing_stacks = [7250000, 4925000, 3150000, 5600000, 19925000, 3675000, 3175000]
+_time = '2:41:42'
+
+[62]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [4925000, 3150000, 5600000, 19925000, 3675000, 3175000, 7250000]
+actions = ['d dh p1 9d2c', 'd dh p2 As2h', 'd dh p3 Tc3h', 'd dh p4 9s8h', 'd dh p5 Qc3c', 'd dh p6 Ah8d', 'd dh p7 7d5s', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 3175000', 'p7 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 62
+players = ['LYALL', 'LI', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM']
+finishing_stacks = [4775000, 2550000, 5600000, 19925000, 3675000, 3925000, 7250000]
+_time = '2:43:12'
+
+[63]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [2550000, 5600000, 19925000, 3675000, 3925000, 7250000, 4775000]
+actions = ['d dh p1 KcJc', 'd dh p2 Qs9c', 'd dh p3 KsQd', 'd dh p4 7h5d', 'd dh p5 5s3h', 'd dh p6 7s5c', 'd dh p7 As2c', 'p3 cbr 600000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 cbr 2550000', 'p2 f', 'p3 cc', 'p1 sm KcJc', 'p3 sm KsQd', 'd db TsKd9h', 'd db 6s', 'd db 3d']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 63
+players = ['LI', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL']
+finishing_stacks = [0, 5000000, 23075000, 3675000, 3925000, 7250000, 4775000]
+_time = '2:45:00'
+
+[64]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [5000000, 23075000, 3675000, 3925000, 7250000, 4775000]
+actions = ['d dh p1 Qs6h', 'd dh p2 6d4h', 'd dh p3 Kd3c', 'd dh p4 AsAd', 'd dh p5 6s5h', 'd dh p6 6c4c', 'p3 f', 'p4 cbr 675000', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 64
+players = ['RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL']
+finishing_stacks = [4850000, 22475000, 3675000, 4675000, 7250000, 4775000]
+_time = '2:50:00'
+
+[65]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [22475000, 3675000, 4675000, 7250000, 4775000, 4850000]
+actions = ['d dh p1 Kh3s', 'd dh p2 8c2d', 'd dh p3 Td2c', 'd dh p4 4h3d', 'd dh p5 ????', 'd dh p6 4s2h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 3375000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 65
+players = ['SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'RODRIGUEZ']
+finishing_stacks = [23075000, 3075000, 4675000, 7250000, 4775000, 4850000]
+_time = '2:51:24'
+
+[66]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [3075000, 4675000, 7250000, 4775000, 4850000, 23075000]
+actions = ['d dh p1 8d3d', 'd dh p2 4s3c', 'd dh p3 Th6d', 'd dh p4 Ad3h', 'd dh p5 AsJc', 'd dh p6 Qc9c', 'p3 f', 'p4 f', 'p5 cbr 600000', 'p6 cc', 'p1 f', 'p2 f', 'd db 2c2dKd', 'p5 cc', 'p6 cbr 300000', 'p5 cc', 'd db 2h', 'p5 cc', 'p6 cc', 'd db Js', 'p5 cc', 'p6 cc', 'p5 sm AsJc', 'p6 sm']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 66
+players = ['PEREZ', 'HEATH', 'STAMM', 'LYALL', 'RODRIGUEZ', 'SCHULMAN']
+finishing_stacks = [2925000, 4075000, 7250000, 4775000, 6500000, 22175000]
+_time = '2:52:36'
+
+[67]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [4075000, 7250000, 4775000, 6500000, 22175000, 2925000]
+actions = ['d dh p1 9d5d', 'd dh p2 7d4c', 'd dh p3 Kh6h', 'd dh p4 Kd4d', 'd dh p5 Ah8h', 'd dh p6 Qd8d', 'p3 f', 'p4 f', 'p5 cbr 600000', 'p6 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 67
+players = ['HEATH', 'STAMM', 'LYALL', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ']
+finishing_stacks = [3925000, 6650000, 4775000, 6500000, 22925000, 2925000]
+_time = '2:57:54'
+
+[68]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [6650000, 4775000, 6500000, 22925000, 2925000, 3925000]
+actions = ['d dh p1 Qd8c', 'd dh p2 7s4s', 'd dh p3 JhTd', 'd dh p4 Th5c', 'd dh p5 8h5d', 'd dh p6 Kc4d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 4475000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 68
+players = ['STAMM', 'LYALL', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH']
+finishing_stacks = [7250000, 4175000, 6500000, 22925000, 2925000, 3925000]
+_time = '2:59:30'
+
+[69]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [4175000, 6500000, 22925000, 2925000, 3925000, 7250000]
+actions = ['d dh p1 Ah3c', 'd dh p2 5d4h', 'd dh p3 8c2s', 'd dh p4 Ts5h', 'd dh p5 3d2d', 'd dh p6 9d6h', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 4175000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 69
+players = ['LYALL', 'RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM']
+finishing_stacks = [4775000, 5900000, 22925000, 2925000, 3925000, 7250000]
+_time = '3:02:30'
+
+[70]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [5900000, 22925000, 2925000, 3925000, 7250000, 4775000]
+actions = ['d dh p1 8d4d', 'd dh p2 4h3c', 'd dh p3 8c5h', 'd dh p4 9h9c', 'd dh p5 JdTh', 'd dh p6 Ad6d', 'p3 f', 'p4 cbr 3925000', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 70
+players = ['RODRIGUEZ', 'SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL']
+finishing_stacks = [5700000, 22125000, 2925000, 4925000, 7250000, 4775000]
+_time = '3:04:54'
+
+[71]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [22125000, 2925000, 4925000, 7250000, 4775000, 5700000]
+actions = ['d dh p1 Ac9h', 'd dh p2 Qs9s', 'd dh p3 6h6d', 'd dh p4 9d2h', 'd dh p5 JdTs', 'd dh p6 Jh2c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 2525000', 'p2 cc', 'p1 sm Ac9h', 'p2 sm Qs9s', 'd db 9c2d5s', 'd db 3h', 'd db 4h']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 71
+players = ['SCHULMAN', 'PEREZ', 'HEATH', 'STAMM', 'LYALL', 'RODRIGUEZ']
+finishing_stacks = [25050000, 0, 4925000, 7250000, 4775000, 5700000]
+_time = '3:06:06'
+
+[72]
+variant = 'NT'
+ante_trimming_status = false
+antes = [400000, 0, 0, 0, 0]
+blinds_or_straddles = [400000, 0, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [4925000, 7250000, 4775000, 5700000, 25050000]
+actions = ['d dh p1 QdTc', 'd dh p2 9h6s', 'd dh p3 7c2d', 'd dh p4 AhTd', 'd dh p5 8d6h', 'p2 f', 'p3 f', 'p4 cbr 2500000', 'p5 f', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 72
+players = ['HEATH', 'STAMM', 'LYALL', 'RODRIGUEZ', 'SCHULMAN']
+finishing_stacks = [4125000, 7250000, 4775000, 6500000, 25050000]
+_time = '3:09:56'
+
+[73]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [4125000, 7250000, 4775000, 6500000, 25050000]
+actions = ['d dh p1 Ac2d', 'd dh p2 Qd8d', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 7d6s', 'p3 f', 'p4 f', 'p5 cbr 800000', 'p1 f', 'p2 cc', 'd db 5h4h4c', 'p2 cc', 'p5 cbr 550000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 73
+players = ['HEATH', 'STAMM', 'LYALL', 'RODRIGUEZ', 'SCHULMAN']
+finishing_stacks = [3925000, 6050000, 4775000, 6500000, 26450000]
+_time = '3:12:18'
+
+[74]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [3975000, 6500000, 27450000, 3925000, 5850000]
+actions = ['d dh p1 Qs6s', 'd dh p2 Jc3h', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 3975000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 74
+players = ['LYALL', 'RODRIGUEZ', 'SCHULMAN', 'HEATH', 'STAMM']
+finishing_stacks = [4775000, 5700000, 27450000, 3925000, 5850000]
+_time = '3:18:10'
+
+[75]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [5700000, 27450000, 3925000, 5850000, 4775000]
+actions = ['d dh p1 5d3c', 'd dh p2 2h2d', 'd dh p3 8s2s', 'd dh p4 9c4c', 'd dh p5 Kd2c', 'p3 f', 'p4 f', 'p5 f', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 75
+players = ['RODRIGUEZ', 'SCHULMAN', 'HEATH', 'STAMM', 'LYALL']
+finishing_stacks = [5500000, 27650000, 3925000, 5850000, 4775000]
+_time = '3:18:24'
+
+[76]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [27650000, 3925000, 5850000, 4775000, 5500000]
+actions = ['d dh p1 Jc7h', 'd dh p2 KsTs', 'd dh p3 Ac2s', 'd dh p4 Jd7c', 'd dh p5 7s7d', 'p3 f', 'p4 f', 'p5 cbr 3525000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 76
+players = ['SCHULMAN', 'HEATH', 'STAMM', 'LYALL', 'RODRIGUEZ']
+finishing_stacks = [27450000, 3125000, 5850000, 4775000, 6500000]
+_time = '3:19:30'
+
+[77]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [5050000, 4775000, 6500000, 31375000]
+actions = ['d dh p1 Td4s', 'd dh p2 9c6d', 'd dh p3 ????', 'd dh p4 AhKc', 'p3 f', 'p4 cbr 1000000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 77
+players = ['STAMM', 'LYALL', 'RODRIGUEZ', 'SCHULMAN']
+finishing_stacks = [4850000, 3975000, 6500000, 32375000]
+_time = '3:28:00'
+
+[78]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [3975000, 6500000, 32375000, 4850000]
+actions = ['d dh p1 Jd6s', 'd dh p2 JhTc', 'd dh p3 Td8d', 'd dh p4 3s3h', 'p3 cbr 6100000', 'p4 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 78
+players = ['LYALL', 'RODRIGUEZ', 'SCHULMAN', 'STAMM']
+finishing_stacks = [3775000, 5700000, 33375000, 4850000]
+_time = '3:28:30'
+
+[79]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [5700000, 33375000, 4850000, 3775000]
+actions = ['d dh p1 Ks9d', 'd dh p2 Th8s', 'd dh p3 Qs9s', 'd dh p4 9c6h', 'p3 cbr 800000', 'p4 f', 'p1 f', 'p2 cc', 'd db 7c9h6c', 'p2 cbr 400000', 'p3 cc', 'd db Ts', 'p2 cbr 900000', 'p3 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 79
+players = ['RODRIGUEZ', 'SCHULMAN', 'STAMM', 'LYALL']
+finishing_stacks = [5500000, 34775000, 3650000, 3775000]
+_time = '3:29:30'
+
+[80]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [34775000, 3650000, 3775000, 5500000]
+actions = ['d dh p1 9c4h', 'd dh p2 9s8c', 'd dh p3 QsTc', 'd dh p4 6h4d', 'p3 cbr 2000000', 'p4 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 80
+players = ['SCHULMAN', 'STAMM', 'LYALL', 'RODRIGUEZ']
+finishing_stacks = [34575000, 2850000, 4775000, 5500000]
+_time = '3:32:54'
+
+[81]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [2850000, 4775000, 5500000, 34575000]
+actions = ['d dh p1 7d4h', 'd dh p2 Jd3s', 'd dh p3 As6c', 'd dh p4 Kc7c', 'p3 f', 'p4 cbr 4375000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 81
+players = ['STAMM', 'LYALL', 'RODRIGUEZ', 'SCHULMAN']
+finishing_stacks = [2650000, 3975000, 5500000, 35575000]
+_time = '3:34:06'
+
+[82]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [3975000, 5500000, 35575000, 2650000]
+actions = ['d dh p1 5h4s', 'd dh p2 AsQs', 'd dh p3 8h4d', 'd dh p4 Jd9s', 'p3 f', 'p4 f', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 82
+players = ['LYALL', 'RODRIGUEZ', 'SCHULMAN', 'STAMM']
+finishing_stacks = [3775000, 5700000, 35575000, 2650000]
+_time = '3:35:24'
+
+[83]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [5700000, 35575000, 2650000, 3775000]
+actions = ['d dh p1 8s6d', 'd dh p2 8h5d', 'd dh p3 9s6s', 'd dh p4 4h4d', 'p3 f', 'p4 cbr 2000000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 83
+players = ['RODRIGUEZ', 'SCHULMAN', 'STAMM', 'LYALL']
+finishing_stacks = [5500000, 34775000, 2650000, 4775000]
+_time = '3:36:30'
+
+[84]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [34775000, 2650000, 4775000, 5500000]
+actions = ['d dh p1 Th7d', 'd dh p2 Qd4d', 'd dh p3 Jd2h', 'd dh p4 Jc9s', 'p3 f', 'p4 f', 'p1 cbr 2250000', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 84
+players = ['SCHULMAN', 'STAMM', 'LYALL', 'RODRIGUEZ']
+finishing_stacks = [35575000, 1850000, 4775000, 5500000]
+_time = '3:37:36'
+
+[85]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [1850000, 4775000, 5500000, 35575000]
+actions = ['d dh p1 Kh3d', 'd dh p2 Qd3s', 'd dh p3 Jd4h', 'd dh p4 9d6c', 'p3 f', 'p4 cbr 4375000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 85
+players = ['STAMM', 'LYALL', 'RODRIGUEZ', 'SCHULMAN']
+finishing_stacks = [1650000, 3975000, 5500000, 36575000]
+_time = '3:38:36'
+
+[86]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [3975000, 5500000, 36575000, 1650000]
+actions = ['d dh p1 Ad6h', 'd dh p2 9c3s', 'd dh p3 Td3d', 'd dh p4 4d2c', 'p3 cbr 5100000', 'p4 f', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 86
+players = ['LYALL', 'RODRIGUEZ', 'SCHULMAN', 'STAMM']
+finishing_stacks = [3775000, 4700000, 37575000, 1650000]
+_time = '3:39:36'
+
+[87]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [4700000, 37575000, 1650000, 3775000]
+actions = ['d dh p1 Ad8c', 'd dh p2 Ac4s', 'd dh p3 Tc2c', 'd dh p4 Jh9c', 'p3 f', 'p4 f', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 87
+players = ['RODRIGUEZ', 'SCHULMAN', 'STAMM', 'LYALL']
+finishing_stacks = [4500000, 37775000, 1650000, 3775000]
+_time = '3:40:42'
+
+[88]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [37775000, 1650000, 3775000, 4500000]
+actions = ['d dh p1 Qd5c', 'd dh p2 Jd5d', 'd dh p3 ????', 'd dh p4 Qc4d', 'p3 f', 'p4 f', 'p1 cbr 1250000', 'p2 cc', 'p1 sm Qd5c', 'p2 sm Jd5d', 'd db 3hQh6h', 'd db 7h', 'd db Ks']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 88
+players = ['SCHULMAN', 'STAMM', 'LYALL', 'RODRIGUEZ']
+finishing_stacks = [39425000, 0, 3775000, 4500000]
+_time = '3:42:18'
+
+[89]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [3775000, 4500000, 39425000]
+actions = ['d dh p1 Ks5d', 'd dh p2 5s2s', 'd dh p3 3h3c', 'p3 cbr 4100000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 89
+players = ['LYALL', 'RODRIGUEZ', 'SCHULMAN']
+finishing_stacks = [3575000, 3700000, 40425000]
+_time = '3:46:36'
+
+[90]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [3700000, 40425000, 3575000]
+actions = ['d dh p1 Kh4c', 'd dh p2 Ts7c', 'd dh p3 ????', 'p3 f', 'p1 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 90
+players = ['RODRIGUEZ', 'SCHULMAN', 'LYALL']
+finishing_stacks = [3500000, 40625000, 3575000]
+_time = '3:47:24'
+
+[91]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [40625000, 3575000, 3500000]
+actions = ['d dh p1 8s5s', 'd dh p2 As4h', 'd dh p3 3d3c', 'p3 cbr 3175000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 91
+players = ['SCHULMAN', 'LYALL', 'RODRIGUEZ']
+finishing_stacks = [40425000, 2775000, 4500000]
+_time = '3:48:42'
+
+[92]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [2775000, 4500000, 40425000]
+actions = ['d dh p1 As8d', 'd dh p2 Kh5d', 'd dh p3 9d4s', 'p3 cbr 800000', 'p1 f', 'p2 f']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 92
+players = ['LYALL', 'RODRIGUEZ', 'SCHULMAN']
+finishing_stacks = [2575000, 3700000, 41425000]
+_time = '3:51:06'
+
+[93]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [7075000, 40625000]
+actions = ['d dh p1 Jc2c', 'd dh p2 Td4c', 'p2 cc', 'p1 cc', 'd db 2s8cTc', 'p1 cc', 'p2 cbr 400000', 'p1 cbr 1300000', 'p2 cbr 6275000', 'p1 cc', 'p2 sm Td4c', 'p1 sm Jc2c', 'd db 6s', 'd db 6h']
+event = '''WSOP 2024 Bracelet Events ｜ Event #26 $25K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 93
+players = ['RODRIGUEZ', 'SCHULMAN']
+finishing_stacks = [0, 47700000]
+_time = '3:56:52'

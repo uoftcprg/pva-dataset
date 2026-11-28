@@ -1,0 +1,35 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [37100000, 7300000]
+actions = ['d dh p1 Kh8c', 'd dh p2 AcTs', 'p2 cc', 'p1 cbr 7300000', 'p2 cc', 'p1 sm Kh8c', 'p2 sm AcTs', 'd db Tc5h7c', 'd db 4d', 'd db Th']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['GALIANA', 'GUILBERT']
+finishing_stacks = [29300000, 15100000]
+_time = '3:44:12'
+_note = '''Added the turn 4d and the river Th, which appear only on the full-screen GG Poker board graphic (turn at 3:46:04, river at 3:46:05.7-3:46:07). Guilbert's trip tens win; the final-table chip counts at 3:46:40 show Galiana 29,300,000 and Guilbert 15,100,000.'''
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [15100000, 29300000]
+actions = ['d dh p1 JsJc', 'd dh p2 Ah9h', 'p2 cbr 1250000', 'p1 cc', 'd db 3hTd5s', 'p1 cc', 'p2 cbr 1000000', 'p1 cbr 2750000', 'p2 cc', 'd db 6h', 'p1 cbr 10600000', 'p2 cc', 'p1 sm JsJc', 'p2 sm Ah9h', 'd db 4c']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['GUILBERT', 'GALIANA']
+finishing_stacks = [29700000, 14700000]
+_time = '3:47:54'
+_note = '''The stack graphics in this hand are stale: the header (3:47:54) repeats the stacks from before the previous hand (Guilbert 7.3M, Galiana 37.1M) and at first still marks Guilbert as D, fixed to Galiana D/RAISE TO 1.25 at 3:48:36; the stacks are set to the FINAL TABLE counts after that hand (3:46:40: Galiana 29,300,000, Guilbert 15,100,000), so Guilbert's turn ALL IN (3:50:50, shown as 2.8M) is 10.6M, and the pot is the 29,700,000 the header gives Guilbert after the hand (3:55:28; Galiana's 14,200,000 there is 500K short and corrected at 4:07:12). Added the river 4c (3:53:36).'''

@@ -1,0 +1,4430 @@
+[
+ {
+  "time": "0:01:06",
+  "variant": "NT",
+  "players": [
+   "REILLY",
+   "MAHER",
+   "NEVES",
+   "LI",
+   "BRITO",
+   "JOHNSON",
+   "ROFF"
+  ],
+  "starting_stacks": [
+   28900000,
+   29800000,
+   172200000,
+   25500000,
+   27000000,
+   101000000,
+   50800000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 Qh6c",
+   "d dh p2 KhJd",
+   "d dh p3 AsKs",
+   "d dh p5 Qs6s",
+   "d dh p6 3h3c",
+   "d dh p7 7c6h",
+   "p3 cbr 4000000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 cc",
+   "d db 3d2dTd",
+   "p2 cc",
+   "p3 cbr 2500000",
+   "p2 f"
+  ],
+  "pot": 13500000,
+  "error": null
+ },
+ {
+  "time": "0:03:00",
+  "variant": "NT",
+  "players": [
+   "MAHER",
+   "NEVES",
+   "LI",
+   "BRITO",
+   "JOHNSON",
+   "ROFF",
+   "REILLY"
+  ],
+  "starting_stacks": [
+   23800000,
+   179200000,
+   25500000,
+   27000000,
+   101000000,
+   50800000,
+   27900000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 2s2h",
+   "d dh p2 5c2c",
+   "d dh p3 Ks3s",
+   "d dh p4 Jc2d",
+   "d dh p5 Qd8c",
+   "d dh p6 Ac4s",
+   "d dh p7 QsTd",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cc",
+   "p1 cc",
+   "p2 cc",
+   "d db 3c4c7c",
+   "p1 cc",
+   "p2 cbr 2500000",
+   "p7 f",
+   "p1 f"
+  ],
+  "pot": 10500000,
+  "error": null
+ },
+ {
+  "time": "0:05:54",
+  "variant": "NT",
+  "players": [
+   "NEVES",
+   "LI",
+   "BRITO",
+   "JOHNSON",
+   "ROFF",
+   "REILLY",
+   "MAHER"
+  ],
+  "starting_stacks": [
+   183200000,
+   25500000,
+   27000000,
+   101000000,
+   50800000,
+   25900000,
+   21800000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 Tc4s",
+   "d dh p2 8d7d",
+   "d dh p3 8s7s",
+   "d dh p4 Ts4h",
+   "d dh p5 8h4d",
+   "d dh p6 KsJh",
+   "d dh p7 Kd9h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 25900000",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 30900000,
+  "error": null
+ },
+ {
+  "time": "0:08:12",
+  "variant": "NT",
+  "players": [
+   "LI",
+   "BRITO",
+   "JOHNSON",
+   "ROFF",
+   "REILLY",
+   "MAHER",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   21500000,
+   27000000,
+   101000000,
+   50800000,
+   30900000,
+   21800000,
+   182200000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p2 6h4s",
+   "d dh p3 Ks9d",
+   "d dh p4 Kc7s",
+   "d dh p5 Qh8h",
+   "d dh p6 8s2c",
+   "d dh p7 Kh7c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 4000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 9000000,
+  "error": null
+ },
+ {
+  "time": "0:09:54",
+  "variant": "NT",
+  "players": [
+   "BRITO",
+   "JOHNSON",
+   "ROFF",
+   "REILLY",
+   "MAHER",
+   "NEVES",
+   "LI"
+  ],
+  "starting_stacks": [
+   23000000,
+   101000000,
+   50800000,
+   30900000,
+   21800000,
+   187200000,
+   20500000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 7h4s",
+   "d dh p2 Qh2c",
+   "d dh p3 4h4d",
+   "d dh p4 KcJc",
+   "d dh p5 Tc7d",
+   "d dh p6 8d4c",
+   "d dh p7 5c3d",
+   "p3 cbr 4000000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 9000000,
+  "error": null
+ },
+ {
+  "time": "0:11:42",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "ROFF",
+   "REILLY",
+   "MAHER",
+   "NEVES",
+   "LI",
+   "BRITO"
+  ],
+  "starting_stacks": [
+   97000000,
+   55800000,
+   30900000,
+   21800000,
+   187200000,
+   20500000,
+   22000000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 KsQh",
+   "d dh p2 9d2h",
+   "d dh p3 7d6h",
+   "d dh p4 8c5s",
+   "d dh p5 8d6d",
+   "d dh p6 Qd4h",
+   "d dh p7 JsJd",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 22000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 27000000,
+  "error": null
+ },
+ {
+  "time": "0:14:06",
+  "variant": "NT",
+  "players": [
+   "ROFF",
+   "REILLY",
+   "MAHER",
+   "NEVES",
+   "LI",
+   "BRITO",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   51800000,
+   30900000,
+   21800000,
+   187200000,
+   20500000,
+   27000000,
+   96000000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 QcJs",
+   "d dh p2 Ah3d",
+   "d dh p3 Ad4c",
+   "d dh p4 8d2d",
+   "d dh p5 Ks2c",
+   "d dh p6 Tc6d",
+   "d dh p7 Jh8h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 4000000",
+   "p1 f",
+   "p2 cbr 28900000",
+   "p7 f"
+  ],
+  "pot": 35900000,
+  "error": null
+ },
+ {
+  "time": "0:16:24",
+  "variant": "NT",
+  "players": [
+   "REILLY",
+   "MAHER",
+   "NEVES",
+   "LI",
+   "BRITO",
+   "JOHNSON",
+   "ROFF"
+  ],
+  "starting_stacks": [
+   35900000,
+   21800000,
+   187200000,
+   20500000,
+   27000000,
+   92000000,
+   50800000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 Th5s",
+   "d dh p2 AcJc",
+   "d dh p3 Tc7d",
+   "d dh p4 9s2s",
+   "d dh p5 Jh3c",
+   "d dh p6 9d7s",
+   "d dh p7 Qc4d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cc",
+   "p2 cbr 19800000",
+   "p1 f"
+  ],
+  "pot": 23800000,
+  "error": null
+ },
+ {
+  "time": "0:18:12",
+  "variant": "NT",
+  "players": [
+   "MAHER",
+   "NEVES",
+   "LI",
+   "BRITO",
+   "JOHNSON",
+   "ROFF",
+   "REILLY"
+  ],
+  "starting_stacks": [
+   23800000,
+   187200000,
+   20500000,
+   27000000,
+   92000000,
+   50800000,
+   33900000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 KhJh",
+   "d dh p2 AcQd",
+   "d dh p3 Qh6h",
+   "d dh p4 Ks9h",
+   "d dh p5 Kd3h",
+   "d dh p6 5c3d",
+   "d dh p7 Tc7s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cc",
+   "p2 cbr 5500000",
+   "p1 f"
+  ],
+  "pot": 9500000,
+  "error": null
+ },
+ {
+  "time": "0:21:00",
+  "variant": "NT",
+  "players": [
+   "NEVES",
+   "LI",
+   "BRITO",
+   "JOHNSON",
+   "ROFF",
+   "REILLY",
+   "MAHER"
+  ],
+  "starting_stacks": [
+   189200000,
+   20500000,
+   27000000,
+   92000000,
+   50800000,
+   33900000,
+   21800000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 8c7s",
+   "d dh p2 Jc4s",
+   "d dh p3 Qc9d",
+   "d dh p4 Jd8d",
+   "d dh p5 Tc4d",
+   "d dh p6 7d3h",
+   "d dh p7 AsTs",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 21800000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 26800000,
+  "error": null
+ },
+ {
+  "time": "0:22:42",
+  "variant": "NT",
+  "players": [
+   "LI",
+   "BRITO",
+   "JOHNSON",
+   "ROFF",
+   "REILLY",
+   "MAHER",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   16500000,
+   27000000,
+   92000000,
+   50800000,
+   33900000,
+   26800000,
+   188200000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 Ah2d",
+   "d dh p2 8s6s",
+   "d dh p3 KcQc",
+   "d dh p4 Ts8d",
+   "d dh p5 7c2s",
+   "d dh p6 JdTh",
+   "d dh p7 QdTc",
+   "p3 cbr 4000000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 11000000",
+   "p1 f",
+   "p2 f",
+   "p3 cbr 26500000",
+   "p7 f"
+  ],
+  "pot": 42500000,
+  "error": null
+ },
+ {
+  "time": "0:26:12",
+  "variant": "NT",
+  "players": [
+   "BRITO",
+   "JOHNSON",
+   "ROFF",
+   "REILLY",
+   "MAHER",
+   "NEVES",
+   "LI"
+  ],
+  "starting_stacks": [
+   23000000,
+   108000000,
+   50800000,
+   33900000,
+   26800000,
+   177200000,
+   15500000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 AcTd",
+   "d dh p2 Qd2s",
+   "d dh p3 5d4h",
+   "d dh p4 8c4d",
+   "d dh p5 6s3h",
+   "d dh p6 Ks9d",
+   "d dh p7 Kc3c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 4000000",
+   "p7 f",
+   "p1 cbr 23000000",
+   "p2 f",
+   "p6 f"
+  ],
+  "pot": 31000000,
+  "error": null
+ },
+ {
+  "time": "0:28:18",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "ROFF",
+   "REILLY",
+   "MAHER",
+   "NEVES",
+   "LI",
+   "BRITO"
+  ],
+  "starting_stacks": [
+   104000000,
+   50800000,
+   33900000,
+   26800000,
+   173200000,
+   15500000,
+   31000000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p2 6c2d",
+   "d dh p3 8h7c",
+   "d dh p4 9d2c",
+   "d dh p5 Jd9h",
+   "d dh p6 Ts8s",
+   "d dh p7 Jc7d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 4000000",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 9000000,
+  "error": null
+ },
+ {
+  "time": "0:29:48",
+  "variant": "NT",
+  "players": [
+   "ROFF",
+   "REILLY",
+   "MAHER",
+   "NEVES",
+   "LI",
+   "BRITO",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   46800000,
+   33900000,
+   26800000,
+   178200000,
+   15500000,
+   31000000,
+   103000000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 QhQd",
+   "d dh p2 AcJc",
+   "d dh p3 QsQc",
+   "d dh p4 8h2d",
+   "d dh p5 8c6d",
+   "d dh p6 7s5s",
+   "d dh p7 Ad7h",
+   "p3 cbr 26800000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cc",
+   "p2 f",
+   "d db TsJh8d",
+   "d db 2s",
+   "d db Ah"
+  ],
+  "pot": 62700000,
+  "error": "ValueError('the pot is 57600000, but 62700000 is shown')"
+ },
+ {
+  "time": "0:32:48",
+  "variant": "NT",
+  "players": [
+   "REILLY",
+   "MAHER",
+   "NEVES",
+   "LI",
+   "BRITO",
+   "JOHNSON",
+   "ROFF"
+  ],
+  "starting_stacks": [
+   29900000,
+   28800000,
+   178200000,
+   15500000,
+   31000000,
+   103000000,
+   48800000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 6s6d",
+   "d dh p2 Jd9h",
+   "d dh p3 5d4s",
+   "d dh p4 Ah9c",
+   "d dh p5 8s6h",
+   "d dh p6 7c5c",
+   "d dh p7 Qc9d",
+   "p3 f",
+   "p4 cbr 15500000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 20500000,
+  "error": null
+ },
+ {
+  "time": "0:34:42",
+  "variant": "NT",
+  "players": [
+   "MAHER",
+   "NEVES",
+   "LI",
+   "BRITO",
+   "JOHNSON",
+   "ROFF",
+   "REILLY"
+  ],
+  "starting_stacks": [
+   24800000,
+   178200000,
+   20500000,
+   31000000,
+   103000000,
+   48800000,
+   28900000
+  ],
+  "antes": [
+   0,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   2000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2000000,
+  "actions": [
+   "d dh p1 AsTc",
+   "d dh p2 Th8d",
+   "d dh p3 7s3h",
+   "d dh p4 7h5h",
+   "d dh p5 Kh5s",
+   "d dh p6 Ah8s",
+   "d dh p7 6h3c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 4000000",
+   "p7 f",
+   "p1 f",
+   "p2 cc",
+   "d db 7d2cTs",
+   "p2 cc",
+   "p6 cc",
+   "d db 3s",
+   "p2 cbr 6000000",
+   "p6 f"
+  ],
+  "pot": 17000000,
+  "error": null
+ },
+ {
+  "time": "0:39:00",
+  "variant": "NT",
+  "players": [
+   "NEVES",
+   "LI",
+   "BRITO",
+   "JOHNSON",
+   "ROFF",
+   "REILLY",
+   "MAHER"
+  ],
+  "starting_stacks": [
+   183200000,
+   20500000,
+   31000000,
+   103000000,
+   44800000,
+   28900000,
+   23800000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 7h4c",
+   "d dh p2 Ks4h",
+   "d dh p3 7d6d",
+   "d dh p4 Ah7s",
+   "d dh p5 5h3d",
+   "d dh p6 8s4d",
+   "d dh p7 Qh9d",
+   "p3 f",
+   "p4 cbr 5000000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 11300000,
+  "error": null
+ },
+ {
+  "time": "0:40:06",
+  "variant": "NT",
+  "players": [
+   "LI",
+   "BRITO",
+   "JOHNSON",
+   "ROFF",
+   "REILLY",
+   "MAHER",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   15500000,
+   31000000,
+   109300000,
+   44800000,
+   28900000,
+   23800000,
+   181900000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 Qh9d",
+   "d dh p2 Ks3c",
+   "d dh p3 Kd4d",
+   "d dh p4 Th3h",
+   "d dh p5 Js6h",
+   "d dh p6 3s2d",
+   "d dh p7 Tc5h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 15500000",
+   "p2 f"
+  ],
+  "pot": 20500000,
+  "error": null
+ },
+ {
+  "time": "0:41:36",
+  "variant": "NT",
+  "players": [
+   "BRITO",
+   "JOHNSON",
+   "ROFF",
+   "REILLY",
+   "MAHER",
+   "NEVES",
+   "LI"
+  ],
+  "starting_stacks": [
+   26000000,
+   109300000,
+   44800000,
+   28900000,
+   23800000,
+   181900000,
+   20500000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 7d7c",
+   "d dh p2 Js3s",
+   "d dh p3 Kc9h",
+   "d dh p4 AcKd",
+   "d dh p5 9s8c",
+   "d dh p6 Jd8d",
+   "d dh p7 AdQs",
+   "p3 f",
+   "p4 cbr 24000000",
+   "p5 f",
+   "p6 f",
+   "p7 cc",
+   "p1 f",
+   "p2 f",
+   "d db 6d5hQd",
+   "d db 4s",
+   "d db 3h"
+  ],
+  "pot": 50800000,
+  "error": null
+ },
+ {
+  "time": "0:45:06",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "ROFF",
+   "REILLY",
+   "MAHER",
+   "NEVES",
+   "LI",
+   "BRITO"
+  ],
+  "starting_stacks": [
+   104300000,
+   44800000,
+   8400000,
+   23800000,
+   181900000,
+   47300000,
+   24700000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 7s7h",
+   "d dh p2 4s4d",
+   "d dh p3 AcJh",
+   "d dh p4 6s2c",
+   "d dh p5 Tc3d",
+   "d dh p6 AsKc",
+   "d dh p7 7c2s",
+   "p3 cbr 8400000",
+   "p4 f",
+   "p5 f",
+   "p6 cc",
+   "p7 f",
+   "p1 cc",
+   "p2 cc",
+   "d db AdJcKh",
+   "p1 cc",
+   "p2 cc",
+   "p6 cc",
+   "d db 6c",
+   "p1 cc",
+   "p2 cc",
+   "p6 cc",
+   "d db Qh",
+   "p1 cc",
+   "p2 cc",
+   "p6 cc"
+  ],
+  "pot": 36100000,
+  "error": null
+ },
+ {
+  "time": "0:49:06",
+  "variant": "NT",
+  "players": [
+   "ROFF",
+   "MAHER",
+   "NEVES",
+   "LI",
+   "BRITO",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   33900000,
+   23800000,
+   181900000,
+   75000000,
+   24700000,
+   95900000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 Ts3c",
+   "d dh p2 Ks4c",
+   "d dh p3 As7c",
+   "d dh p4 Qc5d",
+   "d dh p5 Kh3h",
+   "d dh p6 KdJd",
+   "p3 cbr 5000000",
+   "p4 f",
+   "p5 f",
+   "p6 cc",
+   "p1 f",
+   "p2 f",
+   "d db Qh8d3d",
+   "p3 cc",
+   "p6 cc",
+   "d db 7d",
+   "p3 cc",
+   "p6 cbr 5500000",
+   "p3 f"
+  ],
+  "pot": 21800000,
+  "error": null
+ },
+ {
+  "time": "0:53:06",
+  "variant": "NT",
+  "players": [
+   "MAHER",
+   "NEVES",
+   "LI",
+   "BRITO",
+   "JOHNSON",
+   "ROFF"
+  ],
+  "starting_stacks": [
+   18800000,
+   176900000,
+   75000000,
+   24700000,
+   107200000,
+   32600000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 KsQd",
+   "d dh p2 Ac3d",
+   "d dh p3 JcTh",
+   "d dh p5 Js8c",
+   "d dh p6 Qh9h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 5000000",
+   "p1 cbr 18800000",
+   "p2 f",
+   "p6 f"
+  ],
+  "pot": 28800000,
+  "error": null
+ },
+ {
+  "time": "0:56:24",
+  "variant": "NT",
+  "players": [
+   "NEVES",
+   "LI",
+   "BRITO",
+   "JOHNSON",
+   "ROFF",
+   "MAHER"
+  ],
+  "starting_stacks": [
+   171900000,
+   75000000,
+   24700000,
+   107200000,
+   27600000,
+   28800000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 7c4h",
+   "d dh p2 5s3h",
+   "d dh p3 6s2c",
+   "d dh p5 KdQc",
+   "d dh p6 7s5c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 27600000",
+   "p6 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 33900000,
+  "error": null
+ },
+ {
+  "time": "0:57:18",
+  "variant": "NT",
+  "players": [
+   "LI",
+   "BRITO",
+   "JOHNSON",
+   "ROFF",
+   "MAHER",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   70000000,
+   24700000,
+   107200000,
+   33900000,
+   28800000,
+   170600000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 As3s",
+   "d dh p2 Tc4h",
+   "d dh p3 9c3d",
+   "d dh p4 Js8c",
+   "d dh p5 Td8d",
+   "d dh p6 KhTs",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 5000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 11300000,
+  "error": null
+ },
+ {
+  "time": "0:59:06",
+  "variant": "NT",
+  "players": [
+   "BRITO",
+   "JOHNSON",
+   "ROFF",
+   "MAHER",
+   "NEVES",
+   "LI"
+  ],
+  "starting_stacks": [
+   19700000,
+   107200000,
+   33900000,
+   28800000,
+   176900000,
+   68700000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 Kc6c",
+   "d dh p2 Td6h",
+   "d dh p3 KhJc",
+   "d dh p4 Ad7c",
+   "d dh p5 9h3h",
+   "d dh p6 Qc8s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 19700000",
+   "p2 f"
+  ],
+  "pot": 24700000,
+  "error": null
+ },
+ {
+  "time": "1:01:00",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "ROFF",
+   "MAHER",
+   "NEVES",
+   "LI",
+   "BRITO"
+  ],
+  "starting_stacks": [
+   102200000,
+   33900000,
+   28800000,
+   176900000,
+   68700000,
+   24700000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 Qh8h",
+   "d dh p2 Kh5c",
+   "d dh p3 8d4c",
+   "d dh p4 Ah6s",
+   "d dh p5 4h3c",
+   "d dh p6 Ad2d",
+   "p3 f",
+   "p4 cbr 5000000",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 11300000,
+  "error": null
+ },
+ {
+  "time": "1:03:06",
+  "variant": "NT",
+  "players": [
+   "ROFF",
+   "MAHER",
+   "NEVES",
+   "LI",
+   "BRITO",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   28900000,
+   28800000,
+   183200000,
+   68700000,
+   24700000,
+   100900000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 Jd6s",
+   "d dh p2 Ks7s",
+   "d dh p3 Js5s",
+   "d dh p4 AhQs",
+   "d dh p5 AsKh",
+   "d dh p6 4d2s",
+   "p3 f",
+   "p4 cbr 5000000",
+   "p5 cbr 24700000",
+   "p6 f",
+   "p1 f",
+   "p2 f",
+   "p4 cc",
+   "d db 9sThKc",
+   "d db 9h",
+   "d db 9d"
+  ],
+  "pot": 55700000,
+  "error": null
+ },
+ {
+  "time": "1:07:36",
+  "variant": "NT",
+  "players": [
+   "MAHER",
+   "NEVES",
+   "LI",
+   "BRITO",
+   "JOHNSON",
+   "ROFF"
+  ],
+  "starting_stacks": [
+   23800000,
+   183200000,
+   44000000,
+   55700000,
+   100900000,
+   27600000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 8d6c",
+   "d dh p2 AcJh",
+   "d dh p3 Kh7s",
+   "d dh p4 5d3s",
+   "d dh p5 6h4h",
+   "d dh p6 Ah9d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 27600000",
+   "p1 f",
+   "p2 cc",
+   "d db Ad8c7c",
+   "d db 4c",
+   "d db Tc"
+  ],
+  "pot": 59000000,
+  "error": null
+ },
+ {
+  "time": "1:11:48",
+  "variant": "NT",
+  "players": [
+   "NEVES",
+   "LI",
+   "BRITO",
+   "JOHNSON",
+   "MAHER"
+  ],
+  "starting_stacks": [
+   212100000,
+   44000000,
+   55700000,
+   100900000,
+   22500000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 Ac4c",
+   "d dh p2 8s4h",
+   "d dh p3 As9d",
+   "d dh p4 5s3s",
+   "d dh p5 9c4d",
+   "p3 cbr 5000000",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 55700000",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 65700000,
+  "error": null
+ },
+ {
+  "time": "1:14:00",
+  "variant": "NT",
+  "players": [
+   "LI",
+   "BRITO",
+   "JOHNSON",
+   "MAHER",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   39000000,
+   50700000,
+   100900000,
+   22500000,
+   222100000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 AsJh",
+   "d dh p2 7d3c",
+   "d dh p3 Ks9d",
+   "d dh p4 Ah3h",
+   "d dh p5 Kh2s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 5000000",
+   "p2 f"
+  ],
+  "pot": 10000000,
+  "error": null
+ },
+ {
+  "time": "1:16:24",
+  "variant": "NT",
+  "players": [
+   "BRITO",
+   "JOHNSON",
+   "MAHER",
+   "NEVES",
+   "LI"
+  ],
+  "starting_stacks": [
+   45700000,
+   100900000,
+   22500000,
+   222100000,
+   44000000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 JhTd",
+   "d dh p2 9s8h",
+   "d dh p3 4h3d",
+   "d dh p4 7d5c",
+   "d dh p5 QdTs",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 5000000",
+   "p1 f",
+   "p2 cc",
+   "d db 8sAsKc",
+   "p2 cc",
+   "p5 cbr 3500000",
+   "p2 cc",
+   "d db 9c",
+   "p2 cc",
+   "p5 cc",
+   "d db 4d",
+   "p2 cbr 16500000",
+   "p5 f"
+  ],
+  "pot": 37300000,
+  "error": null
+ },
+ {
+  "time": "1:20:48",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "MAHER",
+   "NEVES",
+   "LI",
+   "BRITO"
+  ],
+  "starting_stacks": [
+   110700000,
+   22500000,
+   222100000,
+   35500000,
+   44400000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 Td6c",
+   "d dh p2 Ac3h",
+   "d dh p3 Ah4d",
+   "d dh p4 KdJd",
+   "d dh p5 6d4h",
+   "p3 cbr 5000000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 11300000,
+  "error": null
+ },
+ {
+  "time": "1:21:36",
+  "variant": "NT",
+  "players": [
+   "MAHER",
+   "NEVES",
+   "LI",
+   "BRITO",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   17500000,
+   228400000,
+   35500000,
+   44400000,
+   109400000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 7s3h",
+   "d dh p2 Ac5d",
+   "d dh p3 Ad3d",
+   "d dh p4 KsKc",
+   "d dh p5 4s4c",
+   "p3 f",
+   "p4 cbr 5000000",
+   "p5 f",
+   "p1 f",
+   "p2 cbr 13800000",
+   "p4 cbr 44400000",
+   "p2 f"
+  ],
+  "pot": 62000000,
+  "error": null
+ },
+ {
+  "time": "1:25:42",
+  "variant": "NT",
+  "players": [
+   "NEVES",
+   "LI",
+   "BRITO",
+   "JOHNSON",
+   "MAHER"
+  ],
+  "starting_stacks": [
+   212100000,
+   35500000,
+   62000000,
+   109400000,
+   16200000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 5h3s",
+   "d dh p2 Tc8h",
+   "d dh p3 Ad9d",
+   "d dh p4 5s5d",
+   "d dh p5 Kd6d",
+   "p3 cbr 5000000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 11300000,
+  "error": null
+ },
+ {
+  "time": "1:27:54",
+  "variant": "NT",
+  "players": [
+   "LI",
+   "BRITO",
+   "JOHNSON",
+   "MAHER",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   30500000,
+   68300000,
+   109400000,
+   16200000,
+   210800000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 As5c",
+   "d dh p2 6h4s",
+   "d dh p3 9d5s",
+   "d dh p4 QdJd",
+   "d dh p5 Jh3c",
+   "p3 f",
+   "p4 cbr 16200000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 22500000,
+  "error": null
+ },
+ {
+  "time": "1:29:00",
+  "variant": "NT",
+  "players": [
+   "BRITO",
+   "JOHNSON",
+   "MAHER",
+   "NEVES",
+   "LI"
+  ],
+  "starting_stacks": [
+   63300000,
+   109400000,
+   22500000,
+   210800000,
+   29200000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 Kd2s",
+   "d dh p2 8c6s",
+   "d dh p3 Ac4s",
+   "d dh p4 8h6h",
+   "d dh p5 AdTc",
+   "p3 f",
+   "p4 cbr 5000000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 11300000,
+  "error": null
+ },
+ {
+  "time": "1:30:24",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "MAHER",
+   "NEVES",
+   "LI",
+   "BRITO"
+  ],
+  "starting_stacks": [
+   104400000,
+   22500000,
+   217100000,
+   29200000,
+   62000000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 8s5c",
+   "d dh p2 2s2h",
+   "d dh p3 3c2d",
+   "d dh p4 Qh9c",
+   "d dh p5 Th3s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 6000000",
+   "p2 f"
+  ],
+  "pot": 11000000,
+  "error": null
+ },
+ {
+  "time": "1:32:48",
+  "variant": "NT",
+  "players": [
+   "MAHER",
+   "NEVES",
+   "LI",
+   "BRITO",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   17500000,
+   217100000,
+   29200000,
+   62000000,
+   109400000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 6c4d",
+   "d dh p2 Jc2s",
+   "d dh p3 AsTd",
+   "d dh p4 7h5s",
+   "d dh p5 Qs7c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 6300000,
+  "error": null
+ },
+ {
+  "time": "1:34:12",
+  "variant": "NT",
+  "players": [
+   "NEVES",
+   "LI",
+   "BRITO",
+   "JOHNSON",
+   "MAHER"
+  ],
+  "starting_stacks": [
+   218400000,
+   29200000,
+   62000000,
+   109400000,
+   16200000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 Ac7s",
+   "d dh p2 3h2h",
+   "d dh p3 8c6d",
+   "d dh p4 7d7c",
+   "d dh p5 AhAd",
+   "p3 f",
+   "p4 cbr 5000000",
+   "p5 cbr 16200000",
+   "p1 f",
+   "p2 f",
+   "p4 cc",
+   "d db KcQc9s",
+   "d db 4s",
+   "d db 8s"
+  ],
+  "pot": 38700000,
+  "error": null
+ },
+ {
+  "time": "1:37:18",
+  "variant": "NT",
+  "players": [
+   "LI",
+   "BRITO",
+   "JOHNSON",
+   "MAHER",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   24200000,
+   62000000,
+   93200000,
+   38700000,
+   217100000
+  ],
+  "antes": [
+   0,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1300000,
+   2500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 2500000,
+  "actions": [
+   "d dh p1 TsTd",
+   "d dh p2 Ad7c",
+   "d dh p3 9s3s",
+   "d dh p4 Kc2h",
+   "d dh p5 8h4c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 24200000",
+   "p2 cc",
+   "d db Ks3cQs",
+   "d db 8c",
+   "d db As"
+  ],
+  "pot": 50900000,
+  "error": null
+ },
+ {
+  "time": "1:45:00",
+  "variant": "NT",
+  "players": [
+   "BRITO",
+   "JOHNSON",
+   "MAHER",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   86200000,
+   93200000,
+   38700000,
+   217100000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 7c3c",
+   "d dh p2 Qs8c",
+   "d dh p3 AcQc",
+   "d dh p4 8s3h",
+   "p3 cbr 38700000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 46200000,
+  "error": null
+ },
+ {
+  "time": "1:46:18",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "MAHER",
+   "NEVES",
+   "BRITO"
+  ],
+  "starting_stacks": [
+   87200000,
+   46200000,
+   217100000,
+   84700000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 6s4c",
+   "d dh p2 7d6c",
+   "d dh p3 QdTc",
+   "d dh p4 8d4s",
+   "p3 cbr 6000000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 13500000,
+  "error": null
+ },
+ {
+  "time": "1:47:24",
+  "variant": "NT",
+  "players": [
+   "MAHER",
+   "NEVES",
+   "BRITO",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   40200000,
+   224600000,
+   84700000,
+   85700000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Ks6d",
+   "d dh p2 As5h",
+   "d dh p3 Qd9d",
+   "d dh p4 7h4h",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 7500000,
+  "error": null
+ },
+ {
+  "time": "1:48:48",
+  "variant": "NT",
+  "players": [
+   "NEVES",
+   "BRITO",
+   "JOHNSON",
+   "MAHER"
+  ],
+  "starting_stacks": [
+   226100000,
+   84700000,
+   85700000,
+   38700000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Js6d",
+   "d dh p2 Qc5c",
+   "d dh p3 Jh9s",
+   "d dh p4 Ac3d",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 7500000",
+   "p2 cc",
+   "d db Td4cAs",
+   "p1 cbr 4500000",
+   "p2 f"
+  ],
+  "pot": 22500000,
+  "error": null
+ },
+ {
+  "time": "1:52:08",
+  "variant": "NT",
+  "players": [
+   "BRITO",
+   "JOHNSON",
+   "MAHER",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   74200000,
+   85700000,
+   38700000,
+   236600000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 AcQh",
+   "d dh p2 8s6c",
+   "d dh p4 9c5c",
+   "p3 f",
+   "p4 cbr 6000000",
+   "p1 cbr 74200000",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 86200000,
+  "error": null
+ },
+ {
+  "time": "1:53:42",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "MAHER",
+   "NEVES",
+   "BRITO"
+  ],
+  "starting_stacks": [
+   79700000,
+   38700000,
+   230600000,
+   86200000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 8h4h",
+   "d dh p2 9c3c",
+   "d dh p3 5s5h",
+   "d dh p4 6d3h",
+   "p3 cbr 6000000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 13500000,
+  "error": null
+ },
+ {
+  "time": "1:55:06",
+  "variant": "NT",
+  "players": [
+   "MAHER",
+   "NEVES",
+   "BRITO",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   32700000,
+   238100000,
+   86200000,
+   78200000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Ts3c",
+   "d dh p2 AhKc",
+   "d dh p3 As6h",
+   "d dh p4 9s2d",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 7500000,
+  "error": null
+ },
+ {
+  "time": "1:56:00",
+  "variant": "NT",
+  "players": [
+   "NEVES",
+   "BRITO",
+   "JOHNSON",
+   "MAHER"
+  ],
+  "starting_stacks": [
+   239600000,
+   86200000,
+   78200000,
+   31200000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Qs2c",
+   "d dh p2 Qh2s",
+   "d dh p3 Qc8s",
+   "d dh p4 Td5d",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 7500000",
+   "p2 f"
+  ],
+  "pot": 13500000,
+  "error": null
+ },
+ {
+  "time": "1:57:00",
+  "variant": "NT",
+  "players": [
+   "BRITO",
+   "JOHNSON",
+   "MAHER",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   80200000,
+   78200000,
+   31200000,
+   245600000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 AdTd",
+   "d dh p2 Kc9s",
+   "d dh p3 Ts7h",
+   "d dh p4 Jd5s",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 8s8cAh",
+   "p1 cbr 3000000",
+   "p2 cc",
+   "d db 5c",
+   "p1 cc",
+   "p2 cc",
+   "d db 2d",
+   "p1 cbr 8500000",
+   "p2 cc"
+  ],
+  "pot": 32000000,
+  "error": null
+ },
+ {
+  "time": "2:02:30",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "MAHER",
+   "NEVES",
+   "BRITO"
+  ],
+  "starting_stacks": [
+   60700000,
+   31200000,
+   245600000,
+   97700000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 9s8h",
+   "d dh p2 KsQs",
+   "d dh p3 As7c",
+   "d dh p4 Ac8s",
+   "p3 cbr 6000000",
+   "p4 f",
+   "p1 f",
+   "p2 cbr 28200000",
+   "p3 f"
+  ],
+  "pot": 38700000,
+  "error": null
+ },
+ {
+  "time": "2:05:18",
+  "variant": "NT",
+  "players": [
+   "MAHER",
+   "NEVES",
+   "BRITO",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   38700000,
+   239600000,
+   97700000,
+   59200000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 AsKs",
+   "d dh p2 8s4c",
+   "d dh p3 8d6c",
+   "d dh p4 Ah9h",
+   "p3 f",
+   "p4 cbr 6000000",
+   "p1 cbr 38700000",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 50700000,
+  "error": null
+ },
+ {
+  "time": "2:07:30",
+  "variant": "NT",
+  "players": [
+   "NEVES",
+   "BRITO",
+   "JOHNSON",
+   "MAHER"
+  ],
+  "starting_stacks": [
+   233600000,
+   97700000,
+   53200000,
+   50700000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Jh4h",
+   "d dh p2 KhTd",
+   "d dh p3 5c4s",
+   "d dh p4 6c3s",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 7500000",
+   "p2 cc",
+   "d db 7hJd5s",
+   "p1 cbr 4500000",
+   "p2 cc",
+   "d db 9c",
+   "p1 cc",
+   "p2 cc",
+   "d db 8h",
+   "p1 cc",
+   "p2 cbr 7500000",
+   "p1 f"
+  ],
+  "pot": 34500000,
+  "error": null
+ },
+ {
+  "time": "2:14:54",
+  "variant": "NT",
+  "players": [
+   "BRITO",
+   "JOHNSON",
+   "MAHER",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   109700000,
+   53200000,
+   50700000,
+   221600000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 JsTc",
+   "d dh p2 KcJc",
+   "d dh p3 Qc7s",
+   "d dh p4 Ah8c",
+   "p3 f",
+   "p4 cbr 6000000",
+   "p1 f",
+   "p2 cbr 50200000",
+   "p4 f"
+  ],
+  "pot": 60700000,
+  "error": null
+ },
+ {
+  "time": "2:17:48",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "MAHER",
+   "NEVES",
+   "BRITO"
+  ],
+  "starting_stacks": [
+   60700000,
+   50700000,
+   215600000,
+   108200000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Ts7c",
+   "d dh p2 5d2s",
+   "d dh p3 KcQs",
+   "d dh p4 Tc8h",
+   "p3 cbr 6000000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 13500000,
+  "error": null
+ },
+ {
+  "time": "2:19:12",
+  "variant": "NT",
+  "players": [
+   "MAHER",
+   "NEVES",
+   "BRITO",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   44700000,
+   223100000,
+   108200000,
+   59200000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Qc2d",
+   "d dh p2 3h2s",
+   "d dh p3 8s2h",
+   "d dh p4 As7c",
+   "p3 f",
+   "p4 cbr 6000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 13500000,
+  "error": null
+ },
+ {
+  "time": "2:20:18",
+  "variant": "NT",
+  "players": [
+   "NEVES",
+   "BRITO",
+   "JOHNSON",
+   "MAHER"
+  ],
+  "starting_stacks": [
+   217100000,
+   108200000,
+   66700000,
+   43200000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 8d6h",
+   "d dh p2 9s8s",
+   "d dh p3 9c2c",
+   "d dh p4 QsJh",
+   "p3 f",
+   "p4 cbr 6000000",
+   "p1 f",
+   "p2 cc",
+   "d db AhKh6c",
+   "p2 cc",
+   "p4 cbr 7000000",
+   "p2 f"
+  ],
+  "pot": 23500000,
+  "error": null
+ },
+ {
+  "time": "2:23:18",
+  "variant": "NT",
+  "players": [
+   "BRITO",
+   "JOHNSON",
+   "MAHER",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   99200000,
+   66700000,
+   53700000,
+   215600000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 9d6h",
+   "d dh p2 Kh4c",
+   "d dh p3 Ac6d",
+   "d dh p4 5s3h",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cbr 9500000",
+   "p1 f"
+  ],
+  "pot": 15500000,
+  "error": null
+ },
+ {
+  "time": "2:25:36",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "MAHER",
+   "NEVES",
+   "BRITO"
+  ],
+  "starting_stacks": [
+   69700000,
+   53700000,
+   215600000,
+   96200000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 KhQs",
+   "d dh p2 Td9c",
+   "d dh p3 Tc4d",
+   "d dh p4 Jd4s",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 7sAs5d",
+   "p1 cc",
+   "p2 cc",
+   "d db Qh",
+   "p1 cbr 3000000",
+   "p2 f"
+  ],
+  "pot": 12000000,
+  "error": null
+ },
+ {
+  "time": "2:28:00",
+  "variant": "NT",
+  "players": [
+   "MAHER",
+   "NEVES",
+   "BRITO",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   47700000,
+   215600000,
+   96200000,
+   75700000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Ks2d",
+   "d dh p2 Kh7c",
+   "d dh p4 KdQh",
+   "p3 f",
+   "p4 cbr 6000000",
+   "p1 f",
+   "p2 cc",
+   "d db 6sKc8c",
+   "p2 cc",
+   "p4 cbr 4500000",
+   "p2 cc",
+   "d db 5d",
+   "p2 cbr 8500000",
+   "p4 cc",
+   "d db 2s",
+   "p2 cbr 13500000",
+   "p4 cc"
+  ],
+  "pot": 69500000,
+  "error": null
+ },
+ {
+  "time": "2:33:30",
+  "variant": "NT",
+  "players": [
+   "NEVES",
+   "BRITO",
+   "JOHNSON",
+   "MAHER"
+  ],
+  "starting_stacks": [
+   180100000,
+   96200000,
+   112700000,
+   46200000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Ts6s",
+   "d dh p2 8h5d",
+   "d dh p3 Ad4d",
+   "d dh p4 Kd3h",
+   "p3 cbr 6000000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 13500000,
+  "error": null
+ },
+ {
+  "time": "2:35:00",
+  "variant": "NT",
+  "players": [
+   "BRITO",
+   "JOHNSON",
+   "MAHER",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   90200000,
+   120200000,
+   46200000,
+   178600000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Jc7d",
+   "d dh p2 Qc6c",
+   "d dh p3 KhKc",
+   "d dh p4 Qs2s",
+   "p3 cbr 7000000",
+   "p4 f",
+   "p1 f",
+   "p2 cc",
+   "d db 2dJd5s",
+   "p2 cc",
+   "p3 cbr 6000000",
+   "p2 f"
+  ],
+  "pot": 24500000,
+  "error": null
+ },
+ {
+  "time": "2:37:48",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "MAHER",
+   "NEVES",
+   "BRITO"
+  ],
+  "starting_stacks": [
+   110200000,
+   57700000,
+   178600000,
+   88700000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Ts6h",
+   "d dh p2 Ah6s",
+   "d dh p3 KdJh",
+   "d dh p4 4s3d",
+   "p3 cbr 6000000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 13500000,
+  "error": null
+ },
+ {
+  "time": "2:39:06",
+  "variant": "NT",
+  "players": [
+   "MAHER",
+   "NEVES",
+   "BRITO",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   51700000,
+   186100000,
+   88700000,
+   108700000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Tc4s",
+   "d dh p2 Kh9s",
+   "d dh p3 Kd2c",
+   "d dh p4 Ts4c",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 7500000,
+  "error": null
+ },
+ {
+  "time": "2:40:06",
+  "variant": "NT",
+  "players": [
+   "NEVES",
+   "BRITO",
+   "JOHNSON",
+   "MAHER"
+  ],
+  "starting_stacks": [
+   187600000,
+   88700000,
+   108700000,
+   50200000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 5d5c",
+   "d dh p2 4d2c",
+   "d dh p3 Js7h",
+   "d dh p4 9h4h",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 7500000",
+   "p2 f"
+  ],
+  "pot": 13500000,
+  "error": null
+ },
+ {
+  "time": "2:41:36",
+  "variant": "NT",
+  "players": [
+   "BRITO",
+   "JOHNSON",
+   "MAHER",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   82700000,
+   108700000,
+   50200000,
+   193600000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p1 Qs4c",
+   "d dh p2 As2h",
+   "d dh p3 Ts9d",
+   "d dh p4 Kd4h",
+   "p3 f",
+   "p4 cbr 6000000",
+   "p1 f",
+   "p2 cc",
+   "d db 7hAd6d",
+   "p2 cc",
+   "p4 cbr 4000000",
+   "p2 cc",
+   "d db 7s",
+   "p2 cc",
+   "p4 cbr 18000000",
+   "p2 cc",
+   "d db 5c",
+   "p2 cc",
+   "p4 cbr 45000000",
+   "p2 f"
+  ],
+  "pot": 105500000,
+  "error": null
+ },
+ {
+  "time": "2:47:42",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "MAHER",
+   "NEVES",
+   "BRITO"
+  ],
+  "starting_stacks": [
+   77700000,
+   50200000,
+   226100000,
+   81200000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 Qs6c",
+   "d dh p2 6h5h",
+   "d dh p3 Jh3s",
+   "d dh p4 AsTc",
+   "p3 f",
+   "p4 cbr 8000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 18000000,
+  "error": null
+ },
+ {
+  "time": "2:49:00",
+  "variant": "NT",
+  "players": [
+   "MAHER",
+   "NEVES",
+   "BRITO",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   42200000,
+   226100000,
+   91200000,
+   75700000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 7d4h",
+   "d dh p2 Th7h",
+   "d dh p3 8d2d",
+   "d dh p4 AcJs",
+   "p3 f",
+   "p4 cbr 8000000",
+   "p1 f",
+   "p2 cc",
+   "d db Td4dKd",
+   "p2 cc",
+   "p4 cbr 4500000",
+   "p2 cc",
+   "d db 2h",
+   "p2 cc",
+   "p4 cc",
+   "d db As",
+   "p2 cc",
+   "p4 cc"
+  ],
+  "pot": 31000000,
+  "error": null
+ },
+ {
+  "time": "2:52:48",
+  "variant": "NT",
+  "players": [
+   "NEVES",
+   "BRITO",
+   "JOHNSON",
+   "MAHER"
+  ],
+  "starting_stacks": [
+   209600000,
+   91200000,
+   94200000,
+   40200000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 9d5d",
+   "d dh p2 5h3s",
+   "d dh p3 8d7d",
+   "d dh p4 Js3c",
+   "p3 cbr 8000000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 18000000,
+  "error": null
+ },
+ {
+  "time": "2:54:06",
+  "variant": "NT",
+  "players": [
+   "BRITO",
+   "JOHNSON",
+   "MAHER",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   83200000,
+   104200000,
+   40200000,
+   207600000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 Js6d",
+   "d dh p2 Qs5s",
+   "d dh p3 KdTd",
+   "d dh p4 Ah8h",
+   "p3 cbr 40200000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 50200000,
+  "error": null
+ },
+ {
+  "time": "2:56:12",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "MAHER",
+   "NEVES",
+   "BRITO"
+  ],
+  "starting_stacks": [
+   96200000,
+   50200000,
+   207600000,
+   81200000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 Tc5d",
+   "d dh p2 KdJc",
+   "d dh p3 Td3c",
+   "d dh p4 Ts6h",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 8h3h6s",
+   "p1 cc",
+   "p2 cbr 6000000",
+   "p1 f"
+  ],
+  "pot": 18000000,
+  "error": null
+ },
+ {
+  "time": "2:58:06",
+  "variant": "NT",
+  "players": [
+   "MAHER",
+   "NEVES",
+   "BRITO",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   54200000,
+   207600000,
+   81200000,
+   92200000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 7c5h",
+   "d dh p2 8d2h",
+   "d dh p3 6h4c",
+   "d dh p4 QhJs",
+   "p3 f",
+   "p4 cbr 8000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 18000000,
+  "error": null
+ },
+ {
+  "time": "2:59:24",
+  "variant": "NT",
+  "players": [
+   "NEVES",
+   "BRITO",
+   "JOHNSON",
+   "MAHER"
+  ],
+  "starting_stacks": [
+   199600000,
+   81200000,
+   102200000,
+   52200000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 Kd3d",
+   "d dh p2 Ac5d",
+   "d dh p3 4h2h",
+   "d dh p4 6c5c",
+   "p3 f",
+   "p4 cbr 8000000",
+   "p1 f",
+   "p2 cc",
+   "d db 2sQc3h",
+   "p2 cc",
+   "p4 cbr 7000000",
+   "p2 cbr 17000000",
+   "p4 f"
+  ],
+  "pot": 46000000,
+  "error": null
+ },
+ {
+  "time": "3:05:18",
+  "variant": "NT",
+  "players": [
+   "BRITO",
+   "JOHNSON",
+   "MAHER",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   98200000,
+   102200000,
+   37200000,
+   197600000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 Qc7s",
+   "d dh p2 4d3s",
+   "d dh p3 As2h",
+   "d dh p4 Kc2s",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 6sQd5s",
+   "p1 cc",
+   "p2 cbr 4000000",
+   "p1 cc",
+   "d db 7c",
+   "p1 cc",
+   "p2 cbr 8000000",
+   "p1 cc",
+   "d db Tc",
+   "p1 cc",
+   "p2 cbr 27000000",
+   "p1 cc"
+  ],
+  "pot": 90000000,
+  "error": null
+ },
+ {
+  "time": "3:11:18",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "MAHER",
+   "NEVES",
+   "BRITO"
+  ],
+  "starting_stacks": [
+   145200000,
+   37200000,
+   197600000,
+   55200000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 8h6s",
+   "d dh p2 KdJs",
+   "d dh p3 7c2c",
+   "d dh p4 5c2h",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cbr 33200000",
+   "p1 f"
+  ],
+  "pot": 41200000,
+  "error": null
+ },
+ {
+  "time": "3:13:24",
+  "variant": "NT",
+  "players": [
+   "MAHER",
+   "NEVES",
+   "BRITO",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   41200000,
+   197600000,
+   55200000,
+   141200000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 7h2s",
+   "d dh p2 AsKs",
+   "d dh p3 Jh6d",
+   "d dh p4 JsJd",
+   "p3 f",
+   "p4 cbr 8000000",
+   "p1 f",
+   "p2 cbr 28000000",
+   "p4 cc",
+   "d db Kc9hQh",
+   "p2 cc",
+   "p4 cc",
+   "d db 3c",
+   "p2 cbr 35000000",
+   "p4 cc",
+   "d db Ac",
+   "p2 cc",
+   "p4 cc"
+  ],
+  "pot": 132000000,
+  "error": null
+ },
+ {
+  "time": "3:19:48",
+  "variant": "NT",
+  "players": [
+   "NEVES",
+   "BRITO",
+   "JOHNSON",
+   "MAHER"
+  ],
+  "starting_stacks": [
+   262600000,
+   55200000,
+   78200000,
+   39200000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 Qs7c",
+   "d dh p2 8h3h",
+   "d dh p3 AsKd",
+   "d dh p4 Th4d",
+   "p3 cbr 8000000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 18000000,
+  "error": null
+ },
+ {
+  "time": "3:21:18",
+  "variant": "NT",
+  "players": [
+   "BRITO",
+   "JOHNSON",
+   "MAHER",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   47200000,
+   88200000,
+   39200000,
+   260600000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 9h2s",
+   "d dh p2 5d3h",
+   "d dh p3 AcTs",
+   "d dh p4 Jh3s",
+   "p3 cbr 39200000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 49200000,
+  "error": null
+ },
+ {
+  "time": "3:22:30",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "MAHER",
+   "NEVES",
+   "BRITO"
+  ],
+  "starting_stacks": [
+   80200000,
+   49200000,
+   260600000,
+   45200000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 3s2s",
+   "d dh p2 Ts7d",
+   "d dh p3 9s6d",
+   "d dh p4 Qc9c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 10500000",
+   "p2 f"
+  ],
+  "pot": 18500000,
+  "error": null
+ },
+ {
+  "time": "3:24:18",
+  "variant": "NT",
+  "players": [
+   "MAHER",
+   "NEVES",
+   "BRITO",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   41200000,
+   260600000,
+   45200000,
+   88200000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 Ad5h",
+   "d dh p2 Kc5s",
+   "d dh p3 6d5d",
+   "d dh p4 4s4c",
+   "p3 f",
+   "p4 cbr 8000000",
+   "p1 f",
+   "p2 cc",
+   "d db 3cAc8c",
+   "p2 cc",
+   "p4 cc",
+   "d db 6h",
+   "p2 cbr 15500000",
+   "p4 f"
+  ],
+  "pot": 37500000,
+  "error": null
+ },
+ {
+  "time": "3:27:30",
+  "variant": "NT",
+  "players": [
+   "NEVES",
+   "BRITO",
+   "JOHNSON",
+   "MAHER"
+  ],
+  "starting_stacks": [
+   270600000,
+   45200000,
+   80200000,
+   39200000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 QsJc",
+   "d dh p2 Td5d",
+   "d dh p3 6h4h",
+   "d dh p4 9h6c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 41200000",
+   "p2 f"
+  ],
+  "pot": 49200000,
+  "error": null
+ },
+ {
+  "time": "3:28:54",
+  "variant": "NT",
+  "players": [
+   "BRITO",
+   "JOHNSON",
+   "MAHER",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   37200000,
+   80200000,
+   39200000,
+   278600000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 KsTs",
+   "d dh p2 6d4s",
+   "d dh p3 Qs7c",
+   "d dh p4 AdKc",
+   "p3 f",
+   "p4 cbr 8000000",
+   "p1 cbr 37200000",
+   "p2 f",
+   "p4 cc",
+   "d db 8h3h6c",
+   "d db 7d",
+   "d db 2h"
+  ],
+  "pot": 82400000,
+  "error": null
+ },
+ {
+  "time": "3:31:54",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "MAHER",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   72200000,
+   39200000,
+   323800000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 Qh7c",
+   "d dh p2 7s3c",
+   "d dh p3 5h5c",
+   "p3 cbr 35200000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 45200000,
+  "error": null
+ },
+ {
+  "time": "3:33:36",
+  "variant": "NT",
+  "players": [
+   "MAHER",
+   "NEVES",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   31200000,
+   333800000,
+   70200000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 Ah3d",
+   "d dh p2 9h6d",
+   "d dh p3 KcQc",
+   "p3 cbr 8000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 18000000,
+  "error": null
+ },
+ {
+  "time": "3:35:12",
+  "variant": "NT",
+  "players": [
+   "NEVES",
+   "JOHNSON",
+   "MAHER"
+  ],
+  "starting_stacks": [
+   325800000,
+   80200000,
+   29200000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 6s6c",
+   "d dh p2 6d3s",
+   "d dh p3 Kh5s",
+   "p3 f",
+   "p1 cbr 76200000",
+   "p2 f"
+  ],
+  "pot": 84200000,
+  "error": null
+ },
+ {
+  "time": "3:36:18",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "MAHER",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   72200000,
+   29200000,
+   333800000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 8s5s",
+   "d dh p2 JdTh",
+   "d dh p3 7s7c",
+   "p3 cbr 25200000",
+   "p1 f",
+   "p2 cc",
+   "d db As9c4c",
+   "d db 6c",
+   "d db 3s"
+  ],
+  "pot": 56400000,
+  "error": null
+ },
+ {
+  "time": "3:40:18",
+  "variant": "NT",
+  "players": [
+   "NEVES",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   365000000,
+   70200000
+  ],
+  "antes": [
+   0,
+   4000000
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 6s3c",
+   "d dh p2 8d3h",
+   "p2 f"
+  ],
+  "pot": 10000000,
+  "error": null
+ },
+ {
+  "time": "3:41:48",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   68200000,
+   367000000
+  ],
+  "antes": [
+   0,
+   4000000
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 6h3d",
+   "d dh p2 Ad2c",
+   "p2 cbr 64200000",
+   "p1 f"
+  ],
+  "pot": 72200000,
+  "error": null
+ },
+ {
+  "time": "3:42:36",
+  "variant": "NT",
+  "players": [
+   "NEVES",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   375000000,
+   60200000
+  ],
+  "antes": [
+   0,
+   4000000
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 9s6s",
+   "d dh p2 KsKh",
+   "p2 cc",
+   "p1 cc",
+   "d db 5c6c3s",
+   "p1 cbr 4000000",
+   "p2 cc",
+   "d db 5s",
+   "p1 cc",
+   "p2 cbr 13000000",
+   "p1 cc",
+   "d db Ts",
+   "p1 cc",
+   "p2 cbr 30000000",
+   "p1 cc"
+  ],
+  "pot": 106000000,
+  "error": null
+ },
+ {
+  "time": "3:49:48",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   19200000,
+   416000000
+  ],
+  "antes": [
+   0,
+   5000000
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 QsQc",
+   "d dh p2 5c2d",
+   "p2 f"
+  ],
+  "pot": 12500000,
+  "error": null
+ },
+ {
+  "time": "3:50:18",
+  "variant": "NT",
+  "players": [
+   "NEVES",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   413500000,
+   21700000
+  ],
+  "antes": [
+   0,
+   5000000
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 7h4c",
+   "d dh p2 Ah6d",
+   "p2 cbr 21700000",
+   "p1 f"
+  ],
+  "pot": 31700000,
+  "error": null
+ },
+ {
+  "time": "3:52:30",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   31700000,
+   403500000
+  ],
+  "antes": [
+   0,
+   5000000
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 AhQs",
+   "d dh p2 Qd5s",
+   "p2 cbr 26700000",
+   "p1 cc",
+   "d db As6d3c",
+   "d db 5c",
+   "d db 9c"
+  ],
+  "pot": 58400000,
+  "error": null
+ },
+ {
+  "time": "3:54:30",
+  "variant": "NT",
+  "players": [
+   "NEVES",
+   "JOHNSON"
+  ],
+  "starting_stacks": [
+   376800000,
+   58400000
+  ],
+  "antes": [
+   0,
+   5000000
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 Kc6c",
+   "d dh p2 6s4s",
+   "p2 cc",
+   "p1 cc",
+   "d db 2c5h4d",
+   "p1 cc",
+   "p2 cc",
+   "d db 7d",
+   "p1 cc",
+   "p2 cc",
+   "d db 5s",
+   "p1 cc",
+   "p2 cbr 10000000",
+   "p1 f"
+  ],
+  "pot": 25000000,
+  "error": null
+ },
+ {
+  "time": "3:58:00",
+  "variant": "NT",
+  "players": [
+   "JOHNSON",
+   "NEVES"
+  ],
+  "starting_stacks": [
+   68400000,
+   366800000
+  ],
+  "antes": [
+   0,
+   5000000
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 Ac2s",
+   "d dh p2 AdKd",
+   "p2 cc",
+   "p1 cbr 63400000",
+   "p2 cc",
+   "d db 3d4d7c",
+   "d db 5s",
+   "d db 6d"
+  ],
+  "pot": 131800000,
+  "error": null
+ }
+]

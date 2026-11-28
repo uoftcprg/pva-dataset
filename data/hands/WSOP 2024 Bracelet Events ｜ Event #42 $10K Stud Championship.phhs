@@ -1,0 +1,4521 @@
+[1]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [2374000, 1273000, 254000, 543000, 1982000]
+actions = ['d dh p1 Ah5cQh', 'd dh p2 Kh2cJc', 'd dh p3 7d6h6c', 'd dh p4 Th2d4h', 'd dh p5 AcTdQc', 'p4 pb', 'p5 cbr 25000', 'p1 cbr 50000', 'p2 f', 'p3 f', 'p4 f', 'p5 cc', 'd dh p1 5d', 'd dh p5 7h', 'p5 cc', 'p1 cbr 25000', 'p5 cc', 'd dh p1 4c', 'd dh p5 Qd', 'p5 cbr 50000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 1
+players = ['OBST', 'DALY', 'MIZRACHI', 'LANG', 'VOLPE']
+finishing_stacks = [2294000, 1268000, 249000, 531000, 2084000]
+_time = '0:02:24'
+
+[2]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [2294000, 1268000, 249000, 531000, 2084000]
+actions = ['d dh p1 QdJh7h', 'd dh p2 5d4d7c', 'd dh p3 Ks4c3h', 'd dh p4 Td4s3s', 'd dh p5 Th9d6h', 'p3 pb', 'p4 f', 'p5 cbr 25000', 'p1 f', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 2
+players = ['OBST', 'DALY', 'MIZRACHI', 'LANG', 'VOLPE']
+finishing_stacks = [2289000, 1263000, 237000, 526000, 2111000]
+_time = '0:03:48'
+
+[3]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [2289000, 1263000, 237000, 526000, 2111000]
+actions = ['d dh p1 Ad6h2s', 'd dh p2 Jh8dJs', 'd dh p3 ??????', 'd dh p4 3c2hTh', 'd dh p5 7h2d7s', 'p1 pb', 'p2 cbr 25000', 'p3 f', 'p4 f', 'p5 cc', 'p1 f', 'd dh p2 Ac', 'd dh p5 7d', 'p5 cbr 25000', 'p2 cc', 'd dh p2 3h', 'd dh p5 Qd', 'p5 cbr 50000', 'p2 cc', 'd dh p2 3d', 'd dh p5 As', 'p5 cbr 50000', 'p2 cc', 'd dh p2 Qc', 'd dh p5 3s', 'p5 cbr 50000', 'p2 cc', 'p5 sm 7h2d7s7dQdAs3s', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 3
+players = ['OBST', 'DALY', 'MIZRACHI', 'LANG', 'VOLPE']
+finishing_stacks = [2277000, 1058000, 232000, 521000, 2338000]
+_time = '0:04:48'
+
+[4]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [2277000, 1058000, 232000, 521000, 2338000]
+actions = ['d dh p1 KsKd4s', 'd dh p2 ??????', 'd dh p3 ??????', 'd dh p4 8c6h8h', 'd dh p5 AdTsAc', 'p1 pb', 'p2 f', 'p3 f', 'p4 f', 'p5 cbr 25000', 'p1 cbr 50000', 'p5 cc', 'd dh p1 9s', 'd dh p5 Th', 'p5 cc', 'p1 cbr 25000', 'p5 cbr 50000', 'p1 cc', 'd dh p1 As', 'd dh p5 3s', 'p5 cc', 'p1 cbr 50000', 'p5 cc', 'd dh p1 3c', 'd dh p5 2h', 'p5 cc', 'p1 cbr 50000', 'p5 cc', 'd dh p1 Kc', 'd dh p5 5d', 'p5 cc', 'p1 cbr 50000', 'p5 cbr 100000', 'p1 cc', 'p5 sm AdTsAcTh3s2h5d', 'p1 sm KsKd4s9sAs3cKc']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 4
+players = ['OBST', 'DALY', 'MIZRACHI', 'LANG', 'VOLPE']
+finishing_stacks = [2597000, 1053000, 227000, 516000, 2033000]
+_time = '0:07:30'
+
+[5]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [2597000, 1053000, 227000, 516000, 2033000]
+actions = ['d dh p1 3h3c8h', 'd dh p2 KdJs2s', 'd dh p3 6s4s5d', 'd dh p4 7s6h8d', 'd dh p5 Kh7dTd', 'p2 pb', 'p3 f', 'p4 f', 'p5 cbr 25000', 'p1 cbr 50000', 'p2 f', 'p5 cc', 'd dh p1 3d', 'd dh p5 Qd', 'p5 cbr 25000', 'p1 cc', 'd dh p1 Jh', 'd dh p5 5c', 'p5 cc', 'p1 cbr 50000', 'p5 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 5
+players = ['OBST', 'DALY', 'MIZRACHI', 'LANG', 'VOLPE']
+finishing_stacks = [2699000, 1041000, 222000, 511000, 1953000]
+_time = '0:11:54'
+
+[6]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [2699000, 1041000, 222000, 511000, 1953000]
+actions = ['d dh p1 KcJdTc', 'd dh p2 AdQcJh', 'd dh p3 ??????', 'd dh p4 8c7d3h', 'd dh p5 6h4hTh', 'p4 pb', 'p5 cbr 25000', 'p1 cc', 'p2 cbr 50000', 'p3 f', 'p4 f', 'p5 cc', 'p1 cc', 'd dh p1 Qh', 'd dh p2 9s', 'd dh p5 2c', 'p1 cc', 'p2 cbr 25000', 'p5 cc', 'p1 cbr 50000', 'p2 cc', 'p5 cc', 'd dh p1 2s', 'd dh p2 9c', 'd dh p5 8d', 'p2 cbr 50000', 'p5 f', 'p1 cc', 'd dh p1 5h', 'd dh p2 2d', 'p2 cc', 'p1 cc', 'd dh p1 As', 'd dh p2 5d', 'p2 cc', 'p1 cbr 50000', 'p2 cc', 'p1 sm KcJdTcQh2s5hAs', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 6
+players = ['OBST', 'DALY', 'MIZRACHI', 'LANG', 'VOLPE']
+finishing_stacks = [3026000, 836000, 217000, 499000, 1848000]
+_time = '0:13:24'
+
+[7]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [3026000, 836000, 217000, 499000, 1848000]
+actions = ['d dh p1 Jd6c7d', 'd dh p2 Js3cTs', 'd dh p3 AcQhJh', 'd dh p4 9d6hQs', 'd dh p5 4s4hAs', 'p1 pb', 'p2 f', 'p3 cbr 25000', 'p4 f', 'p5 cbr 50000', 'p1 f', 'p3 cc', 'd dh p3 2h', 'd dh p5 9s', 'p5 cbr 25000', 'p3 cc', 'd dh p3 3h', 'd dh p5 Ah', 'p5 cbr 50000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 7
+players = ['OBST', 'DALY', 'MIZRACHI', 'LANG', 'VOLPE']
+finishing_stacks = [3014000, 831000, 137000, 494000, 1950000]
+_time = '0:16:24'
+
+[8]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [3014000, 831000, 137000, 494000, 1950000]
+actions = ['d dh p1 Ac3cQs', 'd dh p2 Th4dAs', 'd dh p3 8s7hQd', 'd dh p4 Js6c4s', 'd dh p5 6s3dJd', 'p4 pb', 'p5 f', 'p1 cbr 25000', 'p2 f', 'p3 f', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 8
+players = ['OBST', 'DALY', 'MIZRACHI', 'LANG', 'VOLPE']
+finishing_stacks = [3041000, 826000, 132000, 482000, 1945000]
+_time = '0:18:48'
+
+[9]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [3041000, 826000, 132000, 482000, 1945000]
+actions = ['d dh p1 9h9dTd', 'd dh p2 Ah7hKc', 'd dh p3 Jh8cQs', 'd dh p4 Qd9s8h', 'd dh p5 Qh3s5d', 'p5 pb', 'p1 cbr 25000', 'p2 cbr 50000', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'd dh p1 Kh', 'd dh p2 7s', 'p1 cc', 'p2 cbr 25000', 'p1 cc', 'd dh p1 9c', 'd dh p2 6s', 'p1 cbr 50000', 'p2 cc', 'd dh p1 4c', 'd dh p2 3h', 'p1 cbr 50000', 'p2 cc', 'd dh p1 2h', 'd dh p2 2s', 'p1 cbr 50000', 'p2 cc', 'p1 sm 9h9dTdKh9c4c2h', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 9
+players = ['OBST', 'DALY', 'MIZRACHI', 'LANG', 'VOLPE']
+finishing_stacks = [3293000, 596000, 127000, 477000, 1933000]
+_time = '0:20:12'
+
+[10]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [3293000, 596000, 127000, 477000, 1933000]
+actions = ['d dh p1 Ah5s9c', 'd dh p2 5c2d6c', 'd dh p3 ??????', 'd dh p4 Ts9dTd', 'd dh p5 As7sKh', 'p2 pb', 'p3 f', 'p4 cbr 25000', 'p5 f', 'p1 f', 'p2 cc', 'd dh p2 7h', 'd dh p4 3h', 'p4 cbr 25000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 10
+players = ['OBST', 'DALY', 'MIZRACHI', 'LANG', 'VOLPE']
+finishing_stacks = [3288000, 566000, 122000, 522000, 1928000]
+_time = '0:23:24'
+
+[11]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [3288000, 566000, 122000, 522000, 1928000]
+actions = ['d dh p1 Jh3sAc', 'd dh p2 8c5h4d', 'd dh p3 ??????', 'd dh p4 ??????', 'd dh p5 Ad7h6d', 'p2 pb', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 25000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 11
+players = ['OBST', 'DALY', 'MIZRACHI', 'LANG', 'VOLPE']
+finishing_stacks = [3315000, 554000, 117000, 517000, 1923000]
+_time = '0:25:00'
+
+[12]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [3315000, 554000, 117000, 517000, 1923000]
+actions = ['d dh p1 Ah9h5s', 'd dh p2 Jd4d2d', 'd dh p3 Ts8s5h', 'd dh p4 Qc9c4s', 'd dh p5 9d2hJc', 'p2 pb', 'p3 f', 'p4 f', 'p5 cbr 25000', 'p1 f', 'p2 cc', 'd dh p2 7c', 'd dh p5 7d', 'p5 cbr 25000', 'p2 cc', 'd dh p2 2c', 'd dh p5 Kd', 'p2 cc', 'p5 cc', 'd dh p2 Kh', 'd dh p5 Ac', 'p2 cc', 'p5 cc', 'd dh p2 6c', 'd dh p5 3c', 'p2 cc', 'p5 cc', 'p2 sm Jd4d2d7c2cKh6c', 'p5 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 12
+players = ['OBST', 'DALY', 'MIZRACHI', 'LANG', 'VOLPE']
+finishing_stacks = [3310000, 624000, 112000, 512000, 1868000]
+_time = '0:25:54'
+
+[13]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [3609000, 614000, 502000, 1701000]
+actions = ['d dh p1 9d6d5d', 'd dh p2 Qs4sTh', 'd dh p3 9s4h6c', 'd dh p4 Js8c8d', 'p1 pb', 'p2 cbr 30000', 'p3 f', 'p4 cbr 60000', 'p1 cc', 'p2 cc', 'd dh p1 Jd', 'd dh p2 2c', 'd dh p4 6h', 'p1 cbr 30000', 'p2 f', 'p4 cc', 'd dh p1 3c', 'd dh p4 Ah', 'p4 cbr 60000', 'p1 cc', 'd dh p1 4c', 'd dh p4 2h', 'p4 cbr 60000', 'p1 cc', 'd dh p1 5c', 'd dh p4 8s', 'p4 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 13
+players = ['OBST', 'DALY', 'LANG', 'VOLPE']
+finishing_stacks = [3392000, 547000, 495000, 1992000]
+_time = '0:33:42'
+
+[14]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [3392000, 547000, 495000, 1992000]
+actions = ['d dh p1 Jd3h4s', 'd dh p2 ??????', 'd dh p3 Kd2hTd', 'd dh p4 Kh8cTh', 'p1 pb', 'p2 f', 'p3 f', 'p4 cbr 30000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 14
+players = ['OBST', 'DALY', 'LANG', 'VOLPE']
+finishing_stacks = [3375000, 540000, 488000, 2023000]
+_time = '0:37:24'
+
+[15]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [3375000, 540000, 488000, 2023000]
+actions = ['d dh p1 Kd3h7h', 'd dh p2 8d7cKh', 'd dh p3 Ac2cKc', 'd dh p4 Ad4c3c', 'p4 pb', 'p1 cbr 30000', 'p2 f', 'p3 cbr 60000', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 15
+players = ['OBST', 'DALY', 'LANG', 'VOLPE']
+finishing_stacks = [3338000, 533000, 549000, 2006000]
+_time = '0:38:30'
+
+[16]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [3338000, 533000, 549000, 2006000]
+actions = ['d dh p1 KcQc5d', 'd dh p2 7s6s3h', 'd dh p3 AsTsKh', 'd dh p4 5c2h6c', 'p2 pb', 'p3 cbr 30000', 'p4 f', 'p1 cbr 60000', 'p2 f', 'p3 cc', 'd dh p1 2c', 'd dh p3 9h', 'p3 cc', 'p1 cc', 'd dh p1 Ah', 'd dh p3 5h', 'p1 cc', 'p3 cbr 60000', 'p1 cc', 'd dh p1 Ac', 'd dh p3 4s', 'p1 cbr 60000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 16
+players = ['OBST', 'DALY', 'LANG', 'VOLPE']
+finishing_stacks = [3489000, 516000, 422000, 1999000]
+_time = '0:39:42'
+
+[17]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [3489000, 516000, 422000, 1999000]
+actions = ['d dh p1 Qs8s3s', 'd dh p2 As2c9h', 'd dh p3 8c3c4c', 'd dh p4 Qh4hAh', 'p1 pb', 'p2 f', 'p3 cc', 'p4 cbr 30000', 'p1 cc', 'p3 cc', 'd dh p1 Qd', 'd dh p3 5h', 'd dh p4 6c', 'p4 cbr 30000', 'p1 cbr 60000', 'p3 f', 'p4 cc', 'd dh p1 Qc', 'd dh p4 Kh', 'p1 cbr 60000', 'p4 cc', 'd dh p1 Ks', 'd dh p4 3h', 'p1 cbr 60000', 'p4 cbr 120000', 'p1 cc', 'd dh p1 ??', 'd dh p4 Ad', 'p1 cc', 'p4 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 17
+players = ['OBST', 'DALY', 'LANG', 'VOLPE']
+finishing_stacks = [3212000, 509000, 385000, 2320000]
+_time = '0:41:42'
+
+[18]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [3212000, 509000, 385000, 2320000]
+actions = ['d dh p1 9s6h3c', 'd dh p2 8c5d8d', 'd dh p3 ??????', 'd dh p4 ??????', 'p1 pb', 'p2 cbr 30000', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 18
+players = ['OBST', 'DALY', 'LANG', 'VOLPE']
+finishing_stacks = [3195000, 540000, 378000, 2313000]
+_time = '0:45:24'
+
+[19]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [3195000, 540000, 378000, 2313000]
+actions = ['d dh p1 As6c9s', 'd dh p2 5d4s2s', 'd dh p3 Jh8sAh', 'd dh p4 2d2c5h', 'p2 pb', 'p3 f', 'p4 cbr 30000', 'p1 cc', 'p2 cc', 'd dh p1 Ac', 'd dh p2 5c', 'd dh p4 9c', 'p1 cbr 30000', 'p2 cc', 'p4 cc', 'd dh p1 3s', 'd dh p2 Th', 'd dh p4 3d', 'p1 cbr 60000', 'p2 f', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 19
+players = ['OBST', 'DALY', 'LANG', 'VOLPE']
+finishing_stacks = [3336000, 473000, 371000, 2246000]
+_time = '0:46:18'
+
+[20]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [3336000, 473000, 371000, 2246000]
+actions = ['d dh p1 9d7cTh', 'd dh p2 Jc8c7s', 'd dh p3 AsKcAc', 'd dh p4 5c4dTc', 'p2 pb', 'p3 cbr 30000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 20
+players = ['OBST', 'DALY', 'LANG', 'VOLPE']
+finishing_stacks = [3329000, 456000, 402000, 2239000]
+_time = '0:48:36'
+
+[21]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [3329000, 456000, 402000, 2239000]
+actions = ['d dh p1 Ah6d3c', 'd dh p2 QhTc8c', 'd dh p3 9s7sKd', 'd dh p4 8h4c2c', 'p4 pb', 'p1 f', 'p2 cbr 30000', 'p3 f', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 21
+players = ['OBST', 'DALY', 'LANG', 'VOLPE']
+finishing_stacks = [3322000, 487000, 395000, 2222000]
+_time = '0:50:00'
+
+[22]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [3322000, 487000, 395000, 2222000]
+actions = ['d dh p1 Qd6d8d', 'd dh p2 ??????', 'd dh p3 7s4h6c', 'd dh p4 AhJh7d', 'p3 pb', 'p4 f', 'p1 cbr 30000', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 22
+players = ['OBST', 'DALY', 'LANG', 'VOLPE']
+finishing_stacks = [3353000, 480000, 378000, 2215000]
+_time = '0:51:24'
+
+[23]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [3353000, 480000, 378000, 2215000]
+actions = ['d dh p1 7s7d6d', 'd dh p2 8d3c3h', 'd dh p3 Ad4sQs', 'd dh p4 KsQd9h', 'p2 pb', 'p3 f', 'p4 cbr 30000', 'p1 cbr 60000', 'p2 f', 'p4 cc', 'd dh p1 Ac', 'd dh p4 9s', 'p4 cbr 30000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 23
+players = ['OBST', 'DALY', 'LANG', 'VOLPE']
+finishing_stacks = [3286000, 463000, 371000, 2306000]
+_time = '0:51:48'
+
+[24]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [3286000, 463000, 371000, 2306000]
+actions = ['d dh p1 Ac5dJs', 'd dh p2 Qh8cAs', 'd dh p3 2s2c6d', 'd dh p4 7s3h9d', 'p3 pb', 'p4 f', 'p1 cbr 30000', 'p2 cbr 60000', 'p3 f', 'p1 cc', 'd dh p1 5h', 'd dh p2 Tc', 'p2 cbr 30000', 'p1 cc', 'd dh p1 9s', 'd dh p2 4s', 'p2 cbr 60000', 'p1 cc', 'd dh p1 Th', 'd dh p2 Kd', 'p2 cc', 'p1 cbr 60000', 'p2 cc', 'd dh p1 Td', 'd dh p2 Jc', 'p2 cc', 'p1 cbr 60000', 'p2 cbr 120000', 'p1 cc', 'p2 sm Qh8cAsTc4sKdJc', 'p1 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 24
+players = ['OBST', 'DALY', 'LANG', 'VOLPE']
+finishing_stacks = [2949000, 824000, 354000, 2299000]
+_time = '0:53:30'
+
+[25]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2949000, 824000, 354000, 2299000]
+actions = ['d dh p1 Ks6h9h', 'd dh p2 6c3dKd', 'd dh p3 9c5dAs', 'd dh p4 Qd8c3h', 'p4 pb', 'p1 f', 'p2 f', 'p3 cbr 30000', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 25
+players = ['OBST', 'DALY', 'LANG', 'VOLPE']
+finishing_stacks = [2942000, 817000, 385000, 2282000]
+_time = '0:57:18'
+
+[26]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2942000, 817000, 385000, 2282000]
+actions = ['d dh p1 ????Ad', 'd dh p2 6d3d4c', 'd dh p3 Tc5sJh', 'd dh p4 KsQc5c', 'p2 pb', 'p3 f', 'p4 f', 'p1 cbr 30000', 'p2 cc', 'd dh p1 2d', 'd dh p2 9d', 'p1 cbr 30000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 26
+players = ['OBST', 'DALY', 'LANG', 'VOLPE']
+finishing_stacks = [2993000, 780000, 378000, 2275000]
+_time = '0:58:00'
+
+[27]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2993000, 780000, 378000, 2275000]
+actions = ['d dh p1 KhJs6d', 'd dh p2 9c8dAh', 'd dh p3 8h4s4d', 'd dh p4 Td2d3h', 'p4 pb', 'p1 f', 'p2 cbr 30000', 'p3 f', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 27
+players = ['OBST', 'DALY', 'LANG', 'VOLPE']
+finishing_stacks = [2986000, 811000, 371000, 2258000]
+_time = '0:59:12'
+
+[28]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2986000, 811000, 371000, 2258000]
+actions = ['d dh p1 Qs9d2h', 'd dh p2 8h3c9h', 'd dh p3 ??????', 'd dh p4 6c4s5s', 'p1 pb', 'p2 f', 'p3 f', 'p4 cbr 30000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 28
+players = ['OBST', 'DALY', 'LANG', 'VOLPE']
+finishing_stacks = [2969000, 804000, 364000, 2289000]
+_time = '1:00:18'
+
+[29]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2969000, 804000, 364000, 2289000]
+actions = ['d dh p1 7h3sQs', 'd dh p2 7d6cTs', 'd dh p3 Ah9sKh', 'd dh p4 Js6dKc', 'p2 pb', 'p3 f', 'p4 f', 'p1 cbr 30000', 'p2 cc', 'd dh p1 5c', 'd dh p2 4d', 'p1 cc', 'p2 cc', 'd dh p1 Jc', 'd dh p2 8h', 'p1 cc', 'p2 cc', 'd dh p1 9h', 'd dh p2 6h', 'p1 cc', 'p2 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 29
+players = ['OBST', 'DALY', 'LANG', 'VOLPE']
+finishing_stacks = [2932000, 855000, 357000, 2282000]
+_time = '1:01:18'
+
+[30]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2932000, 855000, 357000, 2282000]
+actions = ['d dh p1 QsJd2d', 'd dh p2 7h7c6h', 'd dh p3 Kc8dQh', 'd dh p4 Qd5sKd', 'p1 pb', 'p2 cbr 30000', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 30
+players = ['OBST', 'DALY', 'LANG', 'VOLPE']
+finishing_stacks = [2915000, 886000, 350000, 2275000]
+_time = '1:03:18'
+
+[31]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2915000, 886000, 350000, 2275000]
+actions = ['d dh p1 As7hTd', 'd dh p2 5h9dJs', 'd dh p3 Ks7c4d', 'd dh p4 9h6hAc', 'p3 pb', 'p4 cbr 30000', 'p1 f', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 31
+players = ['OBST', 'DALY', 'LANG', 'VOLPE']
+finishing_stacks = [2908000, 879000, 333000, 2306000]
+_time = '1:04:18'
+
+[32]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2908000, 879000, 333000, 2306000]
+actions = ['d dh p1 7h6s8d', 'd dh p2 AsJs2h', 'd dh p3 6h4d5d', 'd dh p4 Jc9sTh', 'p2 pb', 'p3 f', 'p4 cbr 30000', 'p1 cbr 60000', 'p2 f', 'p4 cc', 'd dh p1 Qh', 'd dh p4 2d', 'p1 cbr 30000', 'p4 cc', 'd dh p1 Kc', 'd dh p4 3s', 'p1 cbr 60000', 'p4 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 32
+players = ['OBST', 'DALY', 'LANG', 'VOLPE']
+finishing_stacks = [3029000, 862000, 326000, 2209000]
+_time = '1:05:18'
+
+[33]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [3029000, 862000, 326000, 2209000]
+actions = ['d dh p1 Ac5s8s', 'd dh p2 Kd6h5c', 'd dh p3 9h7h8h', 'd dh p4 7d4c3c', 'p4 pb', 'p1 cbr 30000', 'p2 f', 'p3 cbr 60000', 'p4 f', 'p1 cc', 'd dh p1 7s', 'd dh p3 Tc', 'p3 cbr 30000', 'p1 cc', 'd dh p1 Ks', 'd dh p3 9d', 'p1 cbr 60000', 'p3 cc', 'd dh p1 4d', 'd dh p3 Ad', 'p3 cc', 'p1 cc', 'd dh p1 3s', 'd dh p3 7c', 'p3 cc', 'p1 cbr 60000', 'p3 cc', 'p1 sm Ac5s8s7sKs4d3s', 'p3 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 33
+players = ['OBST', 'DALY', 'LANG', 'VOLPE']
+finishing_stacks = [3270000, 855000, 109000, 2192000]
+_time = '1:07:18'
+
+[34]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [3263000, 978000, 2185000]
+actions = ['d dh p1 5d3hJs', 'd dh p2 Jd6hAd', 'd dh p3 8s5hTc', 'p3 pb', 'p1 f', 'p2 cbr 30000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 34
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3256000, 1002000, 2168000]
+_time = '1:14:36'
+
+[35]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [3256000, 1002000, 2168000]
+actions = ['d dh p1 Jd8s7s', 'd dh p2 9s7hKd', 'd dh p3 9d3sJh', 'p1 pb', 'p2 cbr 30000', 'p3 f', 'p1 cc', 'd dh p1 6c', 'd dh p2 Qs', 'p2 cbr 30000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 35
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3219000, 1046000, 2161000]
+_time = '1:15:00'
+
+[36]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [3219000, 1046000, 2161000]
+actions = ['d dh p1 Jh9cTh', 'd dh p2 4s4h8d', 'd dh p3 9d7d5s', 'p3 pb', 'p1 cbr 30000', 'p2 cbr 60000', 'p3 f', 'p1 cc', 'd dh p1 Js', 'd dh p2 8c', 'p2 cbr 30000', 'p1 cc', 'd dh p1 2c', 'd dh p2 Qc', 'p2 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 36
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3122000, 1160000, 2144000]
+_time = '1:16:18'
+
+[37]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [3122000, 1160000, 2144000]
+actions = ['d dh p1 Th5dAs', 'd dh p2 Td6d3s', 'd dh p3 7c3h8c', 'p2 pb', 'p3 f', 'p1 cbr 30000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 37
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3146000, 1143000, 2137000]
+_time = '1:18:46'
+
+[38]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [3146000, 1143000, 2137000]
+actions = ['d dh p1 Ts7c3s', 'd dh p2 Jd8s5c', 'd dh p3 6h5d4d', 'p1 pb', 'p2 f', 'p3 cbr 30000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 38
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3129000, 1136000, 2161000]
+_time = '1:19:34'
+
+[39]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [3129000, 1136000, 2161000]
+actions = ['d dh p1 Jh7h9c', 'd dh p2 KcQsAh', 'd dh p3 Jd3cTs', 'p1 pb', 'p2 cbr 30000', 'p3 f', 'p1 cc', 'd dh p1 4d', 'd dh p2 2s', 'p2 cbr 30000', 'p1 cc', 'd dh p1 Qh', 'd dh p2 Ac', 'p2 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 39
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3062000, 1210000, 2154000]
+_time = '1:20:34'
+
+[40]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [3062000, 1210000, 2154000]
+actions = ['d dh p1 Ac2h5s', 'd dh p2 Qd3s8d', 'd dh p3 AhJh3h', 'p3 pb', 'p1 f', 'p2 cbr 30000', 'p3 cbr 60000', 'p2 cc', 'd dh p2 3c', 'd dh p3 7s', 'p2 cbr 30000', 'p3 cc', 'd dh p2 8c', 'd dh p3 Kd', 'p2 cbr 60000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 40
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3055000, 1314000, 2057000]
+_time = '1:22:18'
+
+[41]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [3055000, 1314000, 2057000]
+actions = ['d dh p1 5d4s4h', 'd dh p2 AsTc8d', 'd dh p3 4c3s7s', 'p1 pb', 'p2 cbr 30000', 'p3 f', 'p1 cc', 'd dh p1 9d', 'd dh p2 5c', 'p1 cc', 'p2 cc', 'd dh p1 8s', 'd dh p2 Jc', 'p2 cc', 'p1 cbr 60000', 'p2 cc', 'd dh p1 Th', 'd dh p2 Jd', 'p2 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 41
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2958000, 1418000, 2050000]
+_time = '1:24:02'
+
+[42]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2958000, 1418000, 2050000]
+actions = ['d dh p1 Td7h3c', 'd dh p2 Ts2h8s', 'd dh p3 As3dQd', 'p1 pb', 'p2 f', 'p3 cbr 30000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 42
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2941000, 1411000, 2074000]
+_time = '1:25:54'
+
+[43]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2941000, 1411000, 2074000]
+actions = ['d dh p1 8d3cAc', 'd dh p2 AdKcQd', 'd dh p3 8s6d7h', 'p3 pb', 'p1 cbr 30000', 'p2 cbr 60000', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 43
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2904000, 1465000, 2057000]
+_time = '1:26:52'
+
+[44]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2904000, 1465000, 2057000]
+actions = ['d dh p1 As7sTh', 'd dh p2 Ks9hQh', 'd dh p3 Ah3cQd', 'p1 pb', 'p2 cbr 30000', 'p3 f', 'p1 cc', 'd dh p1 Jd', 'd dh p2 4s', 'p2 cbr 30000', 'p1 cc', 'd dh p1 2c', 'd dh p2 5h', 'p2 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 44
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2837000, 1539000, 2050000]
+_time = '1:27:56'
+
+[45]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2837000, 1539000, 2050000]
+actions = ['d dh p1 Ac2s2d', 'd dh p2 ??????', 'd dh p3 TdTc3c', 'p1 pb', 'p2 f', 'p3 cbr 30000', 'p1 cbr 60000', 'p3 cbr 90000', 'p1 cc', 'd dh p1 8d', 'd dh p3 Ad', 'p3 cbr 30000', 'p1 cc', 'd dh p1 Jc', 'd dh p3 Qs', 'p3 cbr 60000', 'p1 cc', 'd dh p1 7h', 'd dh p3 Jd', 'p3 cbr 60000', 'p1 cc', 'd dh p1 4c', 'd dh p3 5c', 'p3 cc', 'p1 cc', 'p3 sm TdTc3cAdQsJd5c', 'p1 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 45
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2590000, 1532000, 2304000]
+_time = '1:29:24'
+
+[46]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2590000, 1532000, 2304000]
+actions = ['d dh p1 8d5h6d', 'd dh p2 Qs7hTs', 'd dh p3 7c5s2h', 'p3 pb', 'p1 cbr 30000', 'p2 cbr 60000', 'p3 f', 'p1 cc', 'd dh p1 2s', 'd dh p2 4d', 'p2 cbr 30000', 'p1 cc', 'd dh p1 3s', 'd dh p2 Ac', 'p2 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 46
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2493000, 1646000, 2287000]
+_time = '1:32:42'
+
+[47]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2493000, 1646000, 2287000]
+actions = ['d dh p1 AsThTd', 'd dh p2 7s6c5c', 'd dh p3 QcTcQs', 'p2 pb', 'p3 cbr 30000', 'p1 cc', 'p2 cc', 'd dh p1 3c', 'd dh p2 8h', 'd dh p3 Kd', 'p3 cbr 30000', 'p1 cc', 'p2 cc', 'd dh p1 Kc', 'd dh p2 2h', 'd dh p3 Qh', 'p3 cbr 60000', 'p1 f', 'p2 cc', 'd dh p2 8d', 'd dh p3 4c', 'p3 cbr 60000', 'p2 cc', 'd dh p2 Jd', 'd dh p3 5s', 'p3 cbr 60000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 47
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2426000, 1459000, 2541000]
+_time = '1:34:14'
+
+[48]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2426000, 1459000, 2541000]
+actions = ['d dh p1 As9c6d', 'd dh p2 QdQc2h', 'd dh p3 5s3hQs', 'p2 pb', 'p3 cbr 30000', 'p1 cc', 'p2 cc', 'd dh p1 8c', 'd dh p2 Qh', 'd dh p3 8h', 'p3 cc', 'p1 cc', 'p2 cbr 30000', 'p3 f', 'p1 cc', 'd dh p1 4s', 'd dh p2 6c', 'p2 cbr 60000', 'p1 cc', 'd dh p1 4c', 'd dh p2 7d', 'p1 cbr 60000', 'p2 cbr 120000', 'p1 cc', 'd dh p1 4h', 'd dh p2 Kh', 'p1 cc', 'p2 cbr 60000', 'p1 cbr 120000', 'p2 cc', 'p1 sm As9c6d8c4s4c4h', 'p2 sm QdQc2hQh6c7dKh']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 48
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2059000, 1863000, 2504000]
+_time = '1:37:16'
+
+[49]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2059000, 1863000, 2504000]
+actions = ['d dh p1 7d4s6d', 'd dh p2 4h2s3h', 'd dh p3 TsTc2c', 'p3 pb', 'p1 cbr 30000', 'p2 cc', 'p3 cbr 60000', 'p1 cc', 'p2 cc', 'd dh p1 Ad', 'd dh p2 6s', 'd dh p3 Jd', 'p1 cbr 30000', 'p2 cc', 'p3 cc', 'd dh p1 9c', 'd dh p2 Td', 'd dh p3 9h', 'p1 cbr 60000', 'p2 cc', 'p3 cc', 'd dh p1 Th', 'd dh p2 Qh', 'd dh p3 Kd', 'p1 cc', 'p2 cc', 'p3 cbr 60000', 'p1 cc', 'p2 cc', 'd dh p1 2h', 'd dh p2 7c', 'd dh p3 4c', 'p1 cc', 'p2 cc', 'p3 cc', 'p1 sm 7d4s6dAd9cTh2h', 'p2 sm', 'p3 sm TsTc2cJd9hKd4c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 49
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [1842000, 1646000, 2938000]
+_time = '1:40:18'
+
+[50]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [1842000, 1646000, 2938000]
+actions = ['d dh p1 Js9cAd', 'd dh p2 As5c3c', 'd dh p3 Jh5h5s', 'p2 pb', 'p3 cbr 30000', 'p1 cbr 60000', 'p2 f', 'p3 cc', 'd dh p1 Qs', 'd dh p3 2d', 'p1 cbr 30000', 'p3 cc', 'd dh p1 Td', 'd dh p3 Qc', 'p1 cbr 60000', 'p3 cc', 'd dh p1 7d', 'd dh p3 3d', 'p1 cbr 60000', 'p3 cc', 'd dh p1 8d', 'd dh p3 6d', 'p1 cbr 60000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 50
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2076000, 1629000, 2721000]
+_time = '1:43:26'
+
+[51]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2076000, 1629000, 2721000]
+actions = ['d dh p1 As3sKh', 'd dh p2 6h3h2d', 'd dh p3 8s4h4s', 'p2 pb', 'p3 cbr 30000', 'p1 cbr 60000', 'p2 f', 'p3 cc', 'd dh p1 Ad', 'd dh p3 5s', 'p1 cbr 30000', 'p3 cc', 'd dh p1 Qd', 'd dh p3 3d', 'p1 cbr 60000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 51
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2190000, 1612000, 2624000]
+_time = '1:46:36'
+
+[52]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2190000, 1612000, 2624000]
+actions = ['d dh p1 7d3hJd', 'd dh p2 Qd3d4h', 'd dh p3 9s6d2h', 'p3 pb', 'p1 cbr 30000', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 52
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2214000, 1605000, 2607000]
+_time = '1:48:12'
+
+[53]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2214000, 1605000, 2607000]
+actions = ['d dh p1 Qh5h2d', 'd dh p2 Jd3hAs', 'd dh p3 4s2h6d', 'p1 pb', 'p2 cbr 30000', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 53
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2197000, 1629000, 2600000]
+_time = '1:48:58'
+
+[54]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2197000, 1629000, 2600000]
+actions = ['d dh p1 8d7h7s', 'd dh p2 Qh5s7d', 'd dh p3 Ad4hTc', 'p2 pb', 'p3 cbr 30000', 'p1 cbr 60000', 'p2 f', 'p3 cc', 'd dh p1 Qs', 'd dh p3 7c', 'p1 cbr 30000', 'p3 cc', 'd dh p1 Jd', 'd dh p3 5h', 'p1 cbr 60000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 54
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2311000, 1612000, 2503000]
+_time = '1:49:40'
+
+[55]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2311000, 1612000, 2503000]
+actions = ['d dh p1 Qh9sKc', 'd dh p2 Ks9h4c', 'd dh p3 6h5dTs', 'p2 pb', 'p3 f', 'p1 cbr 30000', 'p2 cc', 'd dh p1 3h', 'd dh p2 Tc', 'p1 cc', 'p2 cbr 30000', 'p1 cc', 'd dh p1 3s', 'd dh p2 Ad', 'p1 cc', 'p2 cc', 'd dh p1 8s', 'd dh p2 Kd', 'p1 cc', 'p2 cbr 60000', 'p1 cc', 'd dh p1 3c', 'd dh p2 Jh', 'p1 cc', 'p2 cc', 'p1 sm Qh9sKc3h3s8s3c', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 55
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2445000, 1485000, 2496000]
+_time = '1:51:06'
+
+[56]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2445000, 1485000, 2496000]
+actions = ['d dh p1 Qd7h9c', 'd dh p2 As3d2h', 'd dh p3 6s6c8c', 'p2 pb', 'p3 cbr 30000', 'p1 f', 'p2 cc', 'd dh p2 Jd', 'd dh p3 4d', 'p2 cc', 'p3 cbr 30000', 'p2 cc', 'd dh p2 9d', 'd dh p3 Kh', 'p3 cbr 60000', 'p2 cc', 'd dh p2 9s', 'd dh p3 Jc', 'p2 cbr 60000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 56
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2438000, 1619000, 2369000]
+_time = '1:53:06'
+
+[57]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2438000, 1619000, 2369000]
+actions = ['d dh p1 Jd8h4s', 'd dh p2 KsJc3s', 'd dh p3 5s4dKc', 'p2 pb', 'p3 cbr 30000', 'p1 f', 'p2 cc', 'd dh p2 Js', 'd dh p3 Qs', 'p3 cbr 30000', 'p2 cc', 'd dh p2 2c', 'd dh p3 Qd', 'p3 cbr 60000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 57
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2431000, 1552000, 2443000]
+_time = '1:55:14'
+
+[58]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2431000, 1552000, 2443000]
+actions = ['d dh p1 8c5h4h', 'd dh p2 AhJc5c', 'd dh p3 KsTcQd', 'p1 pb', 'p2 cbr 30000', 'p3 cbr 60000', 'p1 f', 'p2 cc', 'd dh p2 9h', 'd dh p3 5d', 'p3 cbr 30000', 'p2 cc', 'd dh p2 Kd', 'd dh p3 3d', 'p2 cc', 'p3 cbr 60000', 'p2 cc', 'd dh p2 Th', 'd dh p3 3c', 'p3 cbr 60000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 58
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2414000, 1395000, 2617000]
+_time = '1:56:44'
+
+[59]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2414000, 1395000, 2617000]
+actions = ['d dh p1 Ad3d4c', 'd dh p2 Jc6h9c', 'd dh p3 Jd7h6s', 'p1 pb', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 59
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2428000, 1388000, 2610000]
+_time = '1:58:46'
+
+[60]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2428000, 1388000, 2610000]
+actions = ['d dh p1 Th8hAs', 'd dh p2 6d2sJc', 'd dh p3 Ah7s6c', 'p3 pb', 'p1 cbr 30000', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 60
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2452000, 1381000, 2593000]
+_time = '1:59:20'
+
+[61]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2452000, 1381000, 2593000]
+actions = ['d dh p1 Js3cKs', 'd dh p2 9c2h4h', 'd dh p3 Ad8h7c', 'p2 pb', 'p3 f', 'p1 cbr 30000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 61
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2476000, 1364000, 2586000]
+_time = '2:00:06'
+
+[62]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2476000, 1364000, 2586000]
+actions = ['d dh p1 9c6c9s', 'd dh p2 Th2s8d', 'd dh p3 Qd3h8c', 'p3 pb', 'p1 cbr 30000', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 62
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2500000, 1357000, 2569000]
+_time = '2:00:52'
+
+[63]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2500000, 1357000, 2569000]
+actions = ['d dh p1 9s4h3h', 'd dh p2 Qc6d5d', 'd dh p3 Qh7dQd', 'p1 pb', 'p2 f', 'p3 cbr 30000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 63
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2483000, 1350000, 2593000]
+_time = '2:01:34'
+
+[64]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [2483000, 1350000, 2593000]
+actions = ['d dh p1 Ad9dJd', 'd dh p2 Ts8dJc', 'd dh p3 7d5c9h', 'p3 pb', 'p1 cbr 30000', 'p2 cc', 'p3 cc', 'd dh p1 Ks', 'd dh p2 Ah', 'd dh p3 2h', 'p2 cc', 'p3 cc', 'p1 cbr 30000', 'p2 cc', 'p3 f', 'd dh p1 5h', 'd dh p2 3d', 'p2 cc', 'p1 cbr 60000', 'p2 cbr 120000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 64
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2356000, 1514000, 2556000]
+_time = '2:02:14'
+
+[65]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [2355000, 1510000, 2560000]
+actions = ['d dh p1 ??????', 'd dh p2 KsJdAs', 'd dh p3 5h4h3h', 'p3 pb', 'p1 f', 'p2 cbr 40000', 'p3 cbr 80000', 'p2 cc', 'd dh p2 2s', 'd dh p3 6h', 'p2 cc', 'p3 cbr 40000', 'p2 cc', 'd dh p2 9d', 'd dh p3 3c', 'p3 cbr 80000', 'p2 cc', 'd dh p2 3d', 'd dh p3 Tc', 'p3 cbr 80000', 'p2 cc', 'd dh p2 Kd', 'd dh p3 4s', 'p3 cc', 'p2 cc', 'p3 sm 5h4h3h6h3cTc4s', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 65
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2345000, 1220000, 2860000]
+_time = '2:06:22'
+
+[66]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [2325000, 1250000, 2850000]
+actions = ['d dh p1 Kc2d3s', 'd dh p2 As9d8c', 'd dh p3 7d6sJs', 'p1 pb', 'p2 cbr 40000', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 66
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2305000, 1280000, 2840000]
+_time = '2:10:16'
+
+[67]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [2305000, 1280000, 2840000]
+actions = ['d dh p1 Tc4h9c', 'd dh p2 8h6h3c', 'd dh p3 ??????', 'p2 pb', 'p3 f', 'p1 cbr 40000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 67
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2335000, 1260000, 2830000]
+_time = '2:11:06'
+
+[68]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [2335000, 1260000, 2830000]
+actions = ['d dh p1 Qh2d8d', 'd dh p2 Ac5cTd', 'd dh p3 9d9c3d', 'p3 pb', 'p1 f', 'p2 cbr 40000', 'p3 cc', 'd dh p2 As', 'd dh p3 Tc', 'p2 cbr 40000', 'p3 cc', 'd dh p2 Ks', 'd dh p3 2h', 'p2 cbr 80000', 'p3 cc', 'd dh p2 7c', 'd dh p3 7h', 'p2 cbr 80000', 'p3 cc', 'd dh p2 8c', 'd dh p3 7d', 'p2 cbr 80000', 'p3 cc', 'p2 sm Ac5cTdAsKs7c8c', 'p3 sm 9d9c3dTc2h7h7d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 68
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2325000, 930000, 3170000]
+_time = '2:11:52'
+
+[69]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [2325000, 930000, 3170000]
+actions = ['d dh p1 6h3c7d', 'd dh p2 Jh2d2h', 'd dh p3 8c6cTh', 'p2 pb', 'p3 cbr 40000', 'p1 f', 'p2 cc', 'd dh p2 Kd', 'd dh p3 Kc', 'p3 cbr 40000', 'p2 cc', 'd dh p2 4c', 'd dh p3 6s', 'p3 cbr 80000', 'p2 cc', 'd dh p2 4h', 'd dh p3 2s', 'p2 cbr 80000', 'p3 cc', 'd dh p2 As', 'd dh p3 3s', 'p2 cbr 80000', 'p3 cc', 'p2 sm Jh2d2hKd4c4hAs', 'p3 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 69
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2315000, 1270000, 2840000]
+_time = '2:14:58'
+
+[70]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [2315000, 1270000, 2840000]
+actions = ['d dh p1 Qh3hJd', 'd dh p2 Jh4d7d', 'd dh p3 7c5d3s', 'p3 pb', 'p1 cbr 40000', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 70
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2345000, 1260000, 2820000]
+_time = '2:18:14'
+
+[71]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [2345000, 1260000, 2820000]
+actions = ['d dh p1 9h7dAh', 'd dh p2 Kd8hJs', 'd dh p3 Th2s2h', 'p3 pb', 'p1 cbr 40000', 'p2 f', 'p3 cc', 'd dh p1 8d', 'd dh p3 4c', 'p1 cbr 40000', 'p3 cc', 'd dh p1 4d', 'd dh p3 3c', 'p1 cc', 'p3 cbr 80000', 'p1 cc', 'd dh p1 5s', 'd dh p3 7s', 'p1 cc', 'p3 cc', 'd dh p1 8c', 'd dh p3 Qs', 'p1 cbr 80000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 71
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2525000, 1250000, 2650000]
+_time = '2:18:56'
+
+[72]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [2525000, 1250000, 2650000]
+actions = ['d dh p1 6s2dTh', 'd dh p2 Qc9c8d', 'd dh p3 6h6cTs', 'p2 pb', 'p3 cbr 40000', 'p1 f', 'p2 cc', 'd dh p2 5s', 'd dh p3 Jc', 'p3 cbr 40000', 'p2 cc', 'd dh p2 Ad', 'd dh p3 Tc', 'p3 cbr 80000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 72
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2515000, 1160000, 2750000]
+_time = '2:22:48'
+
+[73]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [2495000, 1070000, 2860000]
+actions = ['d dh p1 Ad8s2s', 'd dh p2 Kh7sJh', 'd dh p3 ??????', 'p1 pb', 'p2 cbr 40000', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 73
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2475000, 1100000, 2850000]
+_time = '2:25:40'
+
+[74]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [2475000, 1100000, 2850000]
+actions = ['d dh p1 Qs8s4s', 'd dh p2 3h3d6s', 'd dh p3 ??????', 'p1 pb', 'p2 cbr 40000', 'p3 f', 'p1 cc', 'd dh p1 3c', 'd dh p2 Ks', 'p2 cbr 40000', 'p1 cc', 'd dh p1 3s', 'd dh p2 Qc', 'p1 cbr 80000', 'p2 cc', 'd dh p1 5d', 'd dh p2 Td', 'p1 cbr 80000', 'p2 cc', 'd dh p1 9d', 'd dh p2 9s', 'p1 cbr 80000', 'p2 cc', 'p1 sm Qs8s4s3c3s5d9d', 'p2 sm 3h3d6sKsQcTd9s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 74
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2145000, 1440000, 2840000]
+_time = '2:26:36'
+
+[75]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [2145000, 1440000, 2840000]
+actions = ['d dh p1 Kc9c6d', 'd dh p2 6s5s2d', 'd dh p3 5h3cQc', 'p2 pb', 'p3 cbr 40000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 75
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2135000, 1420000, 2870000]
+_time = '2:29:34'
+
+[76]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [2135000, 1420000, 2870000]
+actions = ['d dh p1 5s3c2s', 'd dh p2 7d7cQd', 'd dh p3 9c6c2c', 'p3 pb', 'p1 f', 'p2 cbr 40000', 'p3 cc', 'd dh p2 Qc', 'd dh p3 2h', 'p2 cbr 40000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 76
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2125000, 1480000, 2820000]
+_time = '2:30:30'
+
+[77]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [2125000, 1480000, 2820000]
+actions = ['d dh p1 Js8h6d', 'd dh p2 KhKc6h', 'd dh p3 AhAdQc', 'p1 pb', 'p2 cbr 40000', 'p3 cbr 80000', 'p1 f', 'p2 cc', 'd dh p2 3h', 'd dh p3 3d', 'p3 cc', 'p2 cbr 40000', 'p3 cc', 'd dh p2 Qd', 'd dh p3 Jh', 'p3 cbr 80000', 'p2 cbr 160000', 'p3 cc', 'd dh p2 3s', 'd dh p3 5c', 'p2 cbr 80000', 'p3 cc', 'd dh p2 3c', 'd dh p3 Qs', 'p2 cbr 80000', 'p3 cbr 160000', 'p2 cbr 240000', 'p3 cc', 'p2 sm KhKc6h3hQd3s3c', 'p3 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 77
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2105000, 2110000, 2210000]
+_time = '2:31:38'
+
+[78]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [2105000, 2110000, 2210000]
+actions = ['d dh p1 ??????', 'd dh p2 As3cKc', 'd dh p3 Td8cQh', 'p3 pb', 'p1 f', 'p2 cbr 40000', 'p3 cc', 'd dh p2 6s', 'd dh p3 Ac', 'p3 cbr 40000', 'p2 cc', 'd dh p2 5h', 'd dh p3 7s', 'p3 cbr 80000', 'p2 cbr 160000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 78
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2095000, 2290000, 2040000]
+_time = '2:36:16'
+
+[79]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [2095000, 2290000, 2040000]
+actions = ['d dh p1 TsTd9d', 'd dh p2 6d6c8s', 'd dh p3 7h5sKd', 'p2 pb', 'p3 cbr 40000', 'p1 cbr 80000', 'p2 cbr 120000', 'p3 f', 'p1 cc', 'd dh p1 Qh', 'd dh p2 8h', 'p2 cbr 40000', 'p1 cc', 'd dh p1 7d', 'd dh p2 2d', 'p2 cbr 80000', 'p1 cc', 'd dh p1 7s', 'd dh p2 9c', 'p2 cc', 'p1 cc', 'd dh p1 5d', 'd dh p2 2h', 'p2 cc', 'p1 cc', 'p2 sm 6d6c8s8h2d9c2h', 'p1 sm TsTd9dQh7d7s5d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 79
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2395000, 2040000, 1990000]
+_time = '2:37:48'
+
+[80]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [2395000, 2040000, 1990000]
+actions = ['d dh p1 AsAc9d', 'd dh p2 ??????', 'd dh p3 8s3c2h', 'p3 pb', 'p1 cbr 40000', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 80
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2425000, 2030000, 1970000]
+_time = '2:40:40'
+
+[81]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [2425000, 2030000, 1970000]
+actions = ['d dh p1 KhJdQc', 'd dh p2 As4h2s', 'd dh p3 9c8h4d', 'p2 pb', 'p3 f', 'p1 cbr 40000', 'p2 cc', 'd dh p1 9d', 'd dh p2 Tc', 'p1 cbr 40000', 'p2 cc', 'd dh p1 Kd', 'd dh p2 6s', 'p1 cbr 80000', 'p2 cc', 'd dh p1 Th', 'd dh p2 5c', 'p1 cbr 80000', 'p2 cc', 'd dh p1 7c', 'd dh p2 8d', 'p1 cbr 80000', 'p2 cc', 'p1 sm KhJdQc9dKdTh7c', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 81
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2765000, 1700000, 1960000]
+_time = '2:41:00'
+
+[82]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [2765000, 1700000, 1960000]
+actions = ['d dh p1 ??????', 'd dh p2 Jd8hKc', 'd dh p3 Js4s8s', 'p3 pb', 'p1 f', 'p2 cbr 40000', 'p3 cc', 'd dh p2 2d', 'd dh p3 5c', 'p2 cbr 40000', 'p3 cc', 'd dh p2 3h', 'd dh p3 7d', 'p2 cc', 'p3 cbr 80000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 82
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2755000, 1610000, 2060000]
+_time = '2:43:00'
+
+[83]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [2755000, 1610000, 2060000]
+actions = ['d dh p1 As9sJh', 'd dh p2 QsTd2c', 'd dh p3 KdJs9h', 'p2 pb', 'p3 cbr 40000', 'p1 cbr 80000', 'p2 f', 'p3 cc', 'd dh p1 Ad', 'd dh p3 9d', 'p3 cbr 40000', 'p1 cc', 'd dh p1 2h', 'd dh p3 Ah', 'p3 cbr 80000', 'p1 cc', 'd dh p1 9c', 'd dh p3 Kc', 'p3 cbr 80000', 'p1 cbr 160000', 'p3 cc', 'd dh p1 4c', 'd dh p3 5d', 'p3 cc', 'p1 cbr 80000', 'p3 cc', 'p1 sm As9sJhAd2h9c4c', 'p3 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 83
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3225000, 1590000, 1610000]
+_time = '2:44:24'
+
+[84]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [3225000, 1590000, 1610000]
+actions = ['d dh p1 Qc4h4c', 'd dh p2 QhJc8h', 'd dh p3 9s7sTc', 'p1 pb', 'p2 cbr 40000', 'p3 f', 'p1 cc', 'd dh p1 2d', 'd dh p2 6h', 'p2 cbr 40000', 'p1 cc', 'd dh p1 3s', 'd dh p2 2c', 'p2 cc', 'p1 cbr 80000', 'p2 cc', 'd dh p1 5c', 'd dh p2 5h', 'p2 cc', 'p1 cbr 80000', 'p2 cc', 'd dh p1 8c', 'd dh p2 4d', 'p2 cbr 80000', 'p1 cc', 'p2 sm QhJc8h6h2c5h4d', 'p1 sm Qc4h4c2d3s5c8c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 84
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3565000, 1260000, 1600000]
+_time = '2:47:30'
+
+[85]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [3565000, 1260000, 1600000]
+actions = ['d dh p1 AcTdAd', 'd dh p2 Qc3c3h', 'd dh p3 AsQd9h', 'p2 pb', 'p3 f', 'p1 cbr 40000', 'p2 cbr 80000', 'p1 cc', 'd dh p1 4h', 'd dh p2 2s', 'p1 cc', 'p2 cbr 40000', 'p1 cc', 'd dh p1 2h', 'd dh p2 8s', 'p1 cc', 'p2 cbr 80000', 'p1 cbr 160000', 'p2 cc', 'd dh p1 Ts', 'd dh p2 4c', 'p1 cbr 80000', 'p2 cbr 160000', 'p1 cc', 'd dh p1 Js', 'd dh p2 7s', 'p1 cc', 'p2 cc', 'p1 sm AcTdAd4h2hTsJs', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 85
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [4025000, 810000, 1590000]
+_time = '2:51:00'
+
+[86]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [4025000, 810000, 1590000]
+actions = ['d dh p1 KcQd8c', 'd dh p2 QsTdAh', 'd dh p3 Th4s3h', 'p3 pb', 'p1 cbr 40000', 'p2 cbr 80000', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 86
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3975000, 880000, 1570000]
+_time = '2:53:54'
+
+[87]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [3975000, 880000, 1570000]
+actions = ['d dh p1 8c4cTc', 'd dh p2 Jc2h3s', 'd dh p3 ????2s', 'p3 pb', 'p1 cbr 40000', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 87
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [4005000, 870000, 1550000]
+_time = '2:55:00'
+
+[88]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [4005000, 870000, 1550000]
+actions = ['d dh p1 6d3s7d', 'd dh p2 9h2cAs', 'd dh p3 4c2s7h', 'p1 pb', 'p2 cbr 40000', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 88
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3985000, 900000, 1540000]
+_time = '2:55:54'
+
+[89]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [3985000, 900000, 1540000]
+actions = ['d dh p1 KsKc2c', 'd dh p2 9d2hTs', 'd dh p3 8h3c8c', 'p1 pb', 'p2 f', 'p3 cbr 40000', 'p1 cbr 80000', 'p3 cc', 'd dh p1 8d', 'd dh p3 Ad', 'p3 cc', 'p1 cc', 'd dh p1 7s', 'd dh p3 Tc', 'p3 cbr 80000', 'p1 cc', 'd dh p1 3d', 'd dh p3 6c', 'p3 cbr 80000', 'p1 cc', 'd dh p1 4h', 'd dh p3 3h', 'p3 cbr 80000', 'p1 cc', 'p3 sm 8h3c8cAdTc6c3h', 'p1 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 89
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3655000, 890000, 1880000]
+_time = '2:56:36'
+
+[90]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [3655000, 890000, 1880000]
+actions = ['d dh p1 Ah3c5h', 'd dh p2 ??????', 'd dh p3 Jh2h4c', 'p3 pb', 'p1 cbr 40000', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 90
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3685000, 880000, 1860000]
+_time = '2:59:30'
+
+[91]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [3685000, 880000, 1860000]
+actions = ['d dh p1 As5s5c', 'd dh p2 7s6hAc', 'd dh p3 Jd9d9h', 'p1 pb', 'p2 cbr 40000', 'p3 cbr 80000', 'p1 cbr 120000', 'p2 f', 'p3 cc', 'd dh p1 8d', 'd dh p3 Qd', 'p3 cbr 40000', 'p1 cc', 'd dh p1 4c', 'd dh p3 Kh', 'p3 cbr 80000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 91
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3515000, 830000, 2080000]
+_time = '3:00:24'
+
+[92]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [3515000, 830000, 2080000]
+actions = ['d dh p1 9d3s2h', 'd dh p2 Ah6c9h', 'd dh p3 Ad7h5h', 'p1 pb', 'p2 cbr 40000', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 92
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3495000, 860000, 2070000]
+_time = '3:02:18'
+
+[93]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [3485000, 810000, 2130000]
+actions = ['d dh p1 8d5h2s', 'd dh p2 ??????', 'd dh p3 9c5s5c', 'p1 pb', 'p2 f', 'p3 cbr 40000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 93
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3465000, 800000, 2160000]
+_time = '3:04:18'
+
+[94]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [3465000, 800000, 2160000]
+actions = ['d dh p1 AhKc7h', 'd dh p2 6d5c3h', 'd dh p3 ????Qh', 'p2 pb', 'p3 cbr 40000', 'p1 cbr 80000', 'p2 f', 'p3 cc', 'd dh p1 2h', 'd dh p3 3s', 'p3 cc', 'p1 cbr 40000', 'p3 cc', 'd dh p1 As', 'd dh p3 Kd', 'p1 cbr 80000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 94
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3615000, 780000, 2030000]
+_time = '3:05:06'
+
+[95]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [3615000, 780000, 2030000]
+actions = ['d dh p1 8s3sTs', 'd dh p2 5s3dKs', 'd dh p3 9s7dJs', 'p1 pb', 'p2 f', 'p3 cbr 40000', 'p1 cbr 80000', 'p3 cc', 'd dh p1 9d', 'd dh p3 4c', 'p3 cc', 'p1 cbr 40000', 'p3 cc', 'd dh p1 Td', 'd dh p3 4s', 'p1 cbr 80000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 95
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3755000, 770000, 1900000]
+_time = '3:06:48'
+
+[96]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [3755000, 770000, 1900000]
+actions = ['d dh p1 8c2cJd', 'd dh p2 7s7cKc', 'd dh p3 9c3s3c', 'p3 pb', 'p1 f', 'p2 cbr 40000', 'p3 cc', 'd dh p2 9s', 'd dh p3 Kh', 'p2 cbr 40000', 'p3 cc', 'd dh p2 Ks', 'd dh p3 2h', 'p2 cbr 80000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 96
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3745000, 870000, 1810000]
+_time = '3:08:30'
+
+[97]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [3745000, 870000, 1810000]
+actions = ['d dh p1 AdTs3d', 'd dh p2 Qd2d4c', 'd dh p3 Qs3cKh', 'p1 pb', 'p2 f', 'p3 cbr 40000', 'p1 cc', 'd dh p1 7d', 'd dh p3 7h', 'p3 cbr 40000', 'p1 cc', 'd dh p1 6c', 'd dh p3 7c', 'p3 cbr 80000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 97
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3655000, 860000, 1910000]
+_time = '3:10:36'
+
+[98]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [3655000, 860000, 1910000]
+actions = ['d dh p1 Jc3d3c', 'd dh p2 QsTc9d', 'd dh p3 Th2c5c', 'p1 pb', 'p2 cbr 40000', 'p3 f', 'p1 cc', 'd dh p1 Ac', 'd dh p2 Qc', 'p1 cc', 'p2 cbr 40000', 'p1 cc', 'd dh p1 6d', 'd dh p2 7d', 'p1 cc', 'p2 cbr 80000', 'p1 cc', 'd dh p1 Qh', 'd dh p2 7h', 'p2 cbr 80000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 98
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3485000, 1040000, 1900000]
+_time = '3:12:00'
+
+[99]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [3515000, 1020000, 1890000]
+actions = ['d dh p1 Qs7s7h', 'd dh p2 Kc3s5s', 'd dh p3 3h3c8s', 'p2 pb', 'p3 cbr 40000', 'p1 cbr 80000', 'p2 f', 'p3 cc', 'd dh p1 9s', 'd dh p3 3d', 'p1 cbr 40000', 'p3 cc', 'd dh p1 Th', 'd dh p3 8c', 'p3 cbr 80000', 'p1 cc', 'd dh p1 Ac', 'd dh p3 2d', 'p3 cbr 80000', 'p1 cc', 'd dh p1 Js', 'd dh p3 2c', 'p3 cbr 80000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 99
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3225000, 1000000, 2200000]
+_time = '3:16:12'
+
+[100]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [3225000, 1000000, 2200000]
+actions = ['d dh p1 5h5c8s', 'd dh p2 8c7sQh', 'd dh p3 Jh6c9d', 'p1 pb', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 100
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3245000, 990000, 2190000]
+_time = '3:19:36'
+
+[101]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [3235000, 1020000, 2170000]
+actions = ['d dh p1 ??????', 'd dh p2 9s9c2c', 'd dh p3 Jc7dKs', 'p2 pb', 'p3 cbr 40000', 'p1 f', 'p2 cc', 'd dh p2 Js', 'd dh p3 2d', 'p3 cbr 40000', 'p2 cc', 'd dh p2 Tc', 'd dh p3 7c', 'p3 cbr 80000', 'p2 cbr 160000', 'p3 cc', 'd dh p2 Qs', 'd dh p3 4h', 'p3 cc', 'p2 cbr 80000', 'p3 cc', 'd dh p2 Kc', 'd dh p3 Ac', 'p3 cc', 'p2 cbr 80000', 'p3 cc', 'p2 sm 9s9c2cJsTcQsKc', 'p3 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 101
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3225000, 1440000, 1760000]
+_time = '3:21:48'
+
+[102]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [3225000, 1440000, 1760000]
+actions = ['d dh p1 9h4c7c', 'd dh p2 TsTd3s', 'd dh p3 As9s5d', 'p2 pb', 'p3 f', 'p1 cbr 40000', 'p2 cbr 80000', 'p1 cc', 'd dh p1 5c', 'd dh p2 7s', 'p1 cc', 'p2 cbr 40000', 'p1 cc', 'd dh p1 Qd', 'd dh p2 4h', 'p1 cc', 'p2 cbr 80000', 'p1 cc', 'd dh p1 Kc', 'd dh p2 2h', 'p1 cc', 'p2 cc', 'd dh p1 8c', 'd dh p2 7h', 'p1 cbr 80000', 'p2 cc', 'p1 sm 9h4c7c5cQdKc8c', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 102
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3525000, 1150000, 1750000]
+_time = '3:25:20'
+
+[103]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [3525000, 1150000, 1750000]
+actions = ['d dh p1 Qs4d4h', 'd dh p2 Tc4cQh', 'd dh p3 5s5d9d', 'p1 pb', 'p2 f', 'p3 cbr 40000', 'p1 cbr 80000', 'p3 cbr 120000', 'p1 cc', 'd dh p1 2h', 'd dh p3 Kd', 'p3 cbr 40000', 'p1 cc', 'd dh p1 5h', 'd dh p3 3d', 'p3 cbr 80000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 103
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3355000, 1140000, 1930000]
+_time = '3:28:00'
+
+[104]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [3355000, 1140000, 1930000]
+actions = ['d dh p1 Th8h3h', 'd dh p2 ??????', 'd dh p3 9h9d9c', 'p1 pb', 'p2 f', 'p3 cbr 40000', 'p1 cbr 80000', 'p3 cc', 'd dh p1 Kc', 'd dh p3 2c', 'p1 cbr 40000', 'p3 cc', 'd dh p1 6c', 'd dh p3 Qh', 'p1 cbr 80000', 'p3 cc', 'd dh p1 7c', 'd dh p3 8d', 'p1 cbr 80000', 'p3 cbr 160000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 104
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3065000, 1130000, 2230000]
+_time = '3:29:54'
+
+[105]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [3065000, 1130000, 2230000]
+actions = ['d dh p1 9c8d6c', 'd dh p2 Kd8cTs', 'd dh p3 Tc6sTh', 'p1 pb', 'p2 cbr 40000', 'p3 cbr 80000', 'p1 f', 'p2 cc', 'd dh p2 9d', 'd dh p3 4c', 'p2 cc', 'p3 cbr 40000', 'p2 cc', 'd dh p2 8s', 'd dh p3 Qs', 'p3 cc', 'p2 cbr 80000', 'p3 cc', 'd dh p2 5d', 'd dh p3 Td', 'p3 cbr 80000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 105
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3045000, 920000, 2460000]
+_time = '3:32:22'
+
+[106]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [3045000, 920000, 2460000]
+actions = ['d dh p1 5h4dJd', 'd dh p2 Js9h3s', 'd dh p3 Qs8hAc', 'p2 pb', 'p3 cbr 40000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 106
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3035000, 900000, 2490000]
+_time = '3:34:32'
+
+[107]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [3035000, 900000, 2490000]
+actions = ['d dh p1 8c5h5c', 'd dh p2 9h5d7s', 'd dh p3 Qd4h2h', 'p3 pb', 'p1 cbr 40000', 'p2 cbr 80000', 'p3 f', 'p1 cc', 'd dh p1 7d', 'd dh p2 Jd', 'p2 cbr 40000', 'p1 cc', 'd dh p1 As', 'd dh p2 4c', 'p1 cbr 80000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 107
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3185000, 770000, 2470000]
+_time = '3:35:18'
+
+[108]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3175000, 770000, 2480000]
+actions = ['d dh p1 9c4h4c', 'd dh p2 ??????', 'd dh p3 9h9dKs', 'p1 pb', 'p2 f', 'p3 cbr 50000', 'p1 cbr 100000', 'p3 cbr 150000', 'p1 cc', 'd dh p1 2d', 'd dh p3 Ah', 'p3 cbr 50000', 'p1 cc', 'd dh p1 4d', 'd dh p3 4s', 'p1 cbr 100000', 'p3 cc', 'd dh p1 8h', 'd dh p3 8s', 'p1 cbr 100000', 'p3 cc', 'd dh p1 Ad', 'd dh p3 3c', 'p1 cbr 100000', 'p3 cc', 'p1 sm 9c4h4c2d4d8hAd', 'p3 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 108
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3695000, 760000, 1970000]
+_time = '3:38:14'
+
+[109]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3695000, 760000, 1970000]
+actions = ['d dh p1 AcTcQc', 'd dh p2 Js7c6c', 'd dh p3 Qd4cQs', 'p2 pb', 'p3 cbr 50000', 'p1 cbr 100000', 'p2 f', 'p3 cc', 'd dh p1 7d', 'd dh p3 Kc', 'p3 cbr 50000', 'p1 cc', 'd dh p1 As', 'd dh p3 Jc', 'p1 cbr 100000', 'p3 cc', 'd dh p1 Jh', 'd dh p3 Kd', 'p3 cbr 100000', 'p1 cc', 'd dh p1 4s', 'd dh p3 6s', 'p3 cc', 'p1 cc', 'p3 sm Qd4cQsKcJcKd6s', 'p1 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 109
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3335000, 735000, 2355000]
+_time = '3:41:38'
+
+[110]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3335000, 735000, 2355000]
+actions = ['d dh p1 Qh4sJh', 'd dh p2 7h3hKs', 'd dh p3 Td4h3d', 'p3 pb', 'p1 f', 'p2 cbr 50000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 110
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3325000, 770000, 2330000]
+_time = '3:44:58'
+
+[111]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3325000, 770000, 2330000]
+actions = ['d dh p1 Qc7d9s', 'd dh p2 ??????', 'd dh p3 Kd8h5s', 'p3 pb', 'p1 cbr 50000', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 111
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3360000, 760000, 2305000]
+_time = '3:46:20'
+
+[112]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3360000, 760000, 2305000]
+actions = ['d dh p1 8h5s7c', 'd dh p2 ??????', 'd dh p3 Ac2sQs', 'p1 pb', 'p2 f', 'p3 cbr 50000', 'p1 cc', 'd dh p1 Qh', 'd dh p3 Js', 'p3 cbr 50000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 112
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3300000, 750000, 2375000]
+_time = '3:47:04'
+
+[113]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3300000, 750000, 2375000]
+actions = ['d dh p1 7s3dAc', 'd dh p2 8d3s4d', 'd dh p3 Kc8cAd', 'p2 pb', 'p3 cbr 50000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 113
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3290000, 725000, 2410000]
+_time = '3:48:10'
+
+[114]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3290000, 725000, 2410000]
+actions = ['d dh p1 Tc4hQh', 'd dh p2 9d5hKh', 'd dh p3 Ac6s6h', 'p3 pb', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 114
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3280000, 715000, 2430000]
+_time = '3:48:50'
+
+[115]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [2970000, 1035000, 2420000]
+actions = ['d dh p1 Jc4cAs', 'd dh p2 7s6d6h', 'd dh p3 Qs3cQc', 'p2 pb', 'p3 cbr 50000', 'p1 f', 'p2 cc', 'd dh p2 4h', 'd dh p3 Kc', 'p3 cbr 50000', 'p2 cc', 'd dh p2 8h', 'd dh p3 Ks', 'p3 cbr 100000', 'p2 cc', 'd dh p2 7h', 'd dh p3 9s', 'p3 cc', 'p2 cbr 100000', 'p3 cc', 'd dh p2 Js', 'd dh p3 2h', 'p3 cc', 'p2 cc', 'p3 sm Qs3cQcKcKs9s2h', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 115
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [2960000, 725000, 2740000]
+_time = '3:51:56'
+
+[116]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [2960000, 725000, 2740000]
+actions = ['d dh p1 JsJc4h', 'd dh p2 8c4d4c', 'd dh p3 As7d6s', 'p2 pb', 'p3 cbr 50000', 'p1 cbr 100000', 'p2 f', 'p3 cc', 'd dh p1 8h', 'd dh p3 Kh', 'p3 cc', 'p1 cbr 50000', 'p3 cc', 'd dh p1 2s', 'd dh p3 2d', 'p3 cc', 'p1 cbr 100000', 'p3 cbr 200000', 'p1 cc', 'd dh p1 9c', 'd dh p3 Ts', 'p3 cbr 100000', 'p1 cc', 'd dh p1 Qd', 'd dh p3 ??', 'p3 cbr 100000', 'p1 cc', 'p3 sm ??????????????', 'p1 sm JsJc4h8h2s9cQd']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 116
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3545000, 700000, 2180000]
+_time = '3:54:04'
+
+[117]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3545000, 700000, 2180000]
+actions = ['d dh p1 Ks9sTc', 'd dh p2 AhJdKh', 'd dh p3 8s8c7h', 'p3 pb', 'p1 cbr 50000', 'p2 cbr 100000', 'p3 cc', 'p1 cc', 'd dh p1 Kd', 'd dh p2 3c', 'd dh p3 2s', 'p1 cc', 'p2 cbr 50000', 'p3 cc', 'p1 cbr 100000', 'p2 cc', 'p3 cc', 'd dh p1 As', 'd dh p2 4h', 'd dh p3 2d', 'p3 cc', 'p1 cbr 100000', 'p2 f', 'p3 cc', 'd dh p1 Ac', 'd dh p3 8h', 'p1 cbr 100000', 'p3 cbr 200000', 'p1 cc', 'd dh p1 6d', 'd dh p3 Qc', 'p1 cc', 'p3 cbr 100000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 117
+players = ['OBST', 'DALY', 'VOLPE']
+finishing_stacks = [3035000, 490000, 2900000]
+_time = '3:57:24'
+
+[118]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3535000, 2890000]
+actions = ['d dh p1 AcJhKh', 'd dh p2 Ah2c8s', 'p2 pb', 'p1 cbr 50000', 'p2 cc', 'd dh p1 Kd', 'd dh p2 9h', 'p1 cbr 50000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 118
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3595000, 2830000]
+_time = '4:06:12'
+
+[119]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3595000, 2830000]
+actions = ['d dh p1 Ac2h3d', 'd dh p2 Jc9h8c', 'p1 pb', 'p2 cbr 50000', 'p1 cc', 'd dh p1 4s', 'd dh p2 Qs', 'p2 cbr 50000', 'p1 cc', 'd dh p1 8d', 'd dh p2 6h', 'p2 cbr 100000', 'p1 cc', 'd dh p1 6s', 'd dh p2 2c', 'p2 cbr 100000', 'p1 cc', 'd dh p1 7d', 'd dh p2 4d', 'p2 cbr 100000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 119
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3285000, 3140000]
+_time = '4:06:42'
+
+[120]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3260000, 3165000]
+actions = ['d dh p1 KsQd8c', 'd dh p2 Kh9cQc', 'p1 pb', 'p2 cbr 50000', 'p1 cbr 100000', 'p2 cbr 150000', 'p1 cc', 'd dh p1 6h', 'd dh p2 3c', 'p2 cbr 50000', 'p1 cc', 'd dh p1 7d', 'd dh p2 8h', 'p2 cc', 'p1 cbr 100000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 120
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3470000, 2955000]
+_time = '4:09:48'
+
+[121]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3470000, 2955000]
+actions = ['d dh p1 Qh5hAh', 'd dh p2 7s3c9c', 'p2 pb', 'p1 cbr 50000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 121
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3495000, 2930000]
+_time = '4:11:36'
+
+[122]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3495000, 2930000]
+actions = ['d dh p1 Kh8cTd', 'd dh p2 8s3s8h', 'p2 pb', 'p1 cbr 50000', 'p2 cbr 100000', 'p1 cc', 'd dh p1 4d', 'd dh p2 Ac', 'p2 cbr 50000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 122
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3385000, 3040000]
+_time = '4:12:36'
+
+[123]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3385000, 3040000]
+actions = ['d dh p1 Qh5s7d', 'd dh p2 KcTsAc', 'p1 pb', 'p2 cbr 50000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 123
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3360000, 3065000]
+_time = '4:13:36'
+
+[124]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3360000, 3065000]
+actions = ['d dh p1 6d2c2s', 'd dh p2 Ad5c8d', 'p1 pb', 'p2 cbr 50000', 'p1 cc', 'd dh p1 4h', 'd dh p2 8c', 'p2 cbr 50000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 124
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3300000, 3125000]
+_time = '4:14:18'
+
+[125]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3300000, 3125000]
+actions = ['d dh p1 Td9s2h', 'd dh p2 Jh3c5h', 'p1 pb', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 125
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3310000, 3115000]
+_time = '4:15:12'
+
+[126]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3310000, 3115000]
+actions = ['d dh p1 Jd3d6d', 'd dh p2 Kh8dTd', 'p1 pb', 'p2 cbr 50000', 'p1 cbr 100000', 'p2 cc', 'd dh p1 4d', 'd dh p2 5c', 'p2 cc', 'p1 cbr 50000', 'p2 cc', 'd dh p1 Ah', 'd dh p2 6s', 'p1 cbr 100000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 126
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3470000, 2955000]
+_time = '4:15:48'
+
+[127]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3470000, 2955000]
+actions = ['d dh p1 QcJd3h', 'd dh p2 7c5hTc', 'p1 pb', 'p2 cbr 50000', 'p1 cc', 'd dh p1 4h', 'd dh p2 As', 'p2 cbr 50000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 127
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3410000, 3015000]
+_time = '4:17:18'
+
+[128]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3410000, 3015000]
+actions = ['d dh p1 6s3d7c', 'd dh p2 Jh9sKc', 'p1 pb', 'p2 cbr 50000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 128
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3385000, 3040000]
+_time = '4:18:18'
+
+[129]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3385000, 3040000]
+actions = ['d dh p1 Th5h5s', 'd dh p2 Ks5d5c', 'p2 pb', 'p1 cbr 50000', 'p2 cbr 100000', 'p1 cc', 'd dh p1 Jd', 'd dh p2 6d', 'p1 cc', 'p2 cbr 50000', 'p1 cc', 'd dh p1 Jc', 'd dh p2 8c', 'p1 cbr 100000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 129
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3545000, 2880000]
+_time = '4:18:54'
+
+[130]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3545000, 2880000]
+actions = ['d dh p1 7d5sQd', 'd dh p2 9d6hKh', 'p1 pb', 'p2 cbr 50000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 130
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3520000, 2905000]
+_time = '4:20:24'
+
+[131]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3520000, 2905000]
+actions = ['d dh p1 Ac4dQc', 'd dh p2 Ah6c8s', 'p2 pb', 'p1 cbr 50000', 'p2 cc', 'd dh p1 7h', 'd dh p2 4s', 'p1 cc', 'p2 cc', 'd dh p1 Kc', 'd dh p2 8d', 'p2 cbr 100000', 'p1 cc', 'd dh p1 Ks', 'd dh p2 3s', 'p1 cbr 100000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 131
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3680000, 2745000]
+_time = '4:21:06'
+
+[132]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3680000, 2745000]
+actions = ['d dh p1 QdTc6d', 'd dh p2 AhJd4d', 'p2 pb', 'p1 cbr 50000', 'p2 cc', 'd dh p1 8d', 'd dh p2 4c', 'p2 cbr 50000', 'p1 cc', 'd dh p1 7d', 'd dh p2 3s', 'p2 cc', 'p1 cbr 100000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 132
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3790000, 2635000]
+_time = '4:22:42'
+
+[133]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3790000, 2635000]
+actions = ['d dh p1 Ac4s7c', 'd dh p2 Qh9c5c', 'p2 pb', 'p1 cc', 'd dh p1 Jc', 'd dh p2 Th', 'p1 cbr 50000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 133
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3815000, 2610000]
+_time = '4:24:06'
+
+[134]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3815000, 2610000]
+actions = ['d dh p1 6d5s3d', 'd dh p2 Ah2hJs', 'p1 pb', 'p2 cbr 50000', 'p1 cc', 'd dh p1 Th', 'd dh p2 2s', 'p2 cbr 50000', 'p1 cc', 'd dh p1 3h', 'd dh p2 Kd', 'p1 cbr 100000', 'p2 cc', 'd dh p1 6s', 'd dh p2 Td', 'p1 cbr 100000', 'p2 cbr 200000', 'p1 cc', 'd dh p1 5c', 'd dh p2 9c', 'p1 cc', 'p2 cbr 100000', 'p1 cc', 'p2 sm Ah2hJs2sKdTd9c', 'p1 sm 6d5s3dTh3h6s5c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 134
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4325000, 2100000]
+_time = '4:25:00'
+
+[135]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [4325000, 2100000]
+actions = ['d dh p1 Jd4s8c', 'd dh p2 Qh9c6c', 'p2 pb', 'p1 cc', 'd dh p1 4d', 'd dh p2 4h', 'p1 cc', 'p2 cc', 'd dh p1 2c', 'd dh p2 5d', 'p1 cc', 'p2 cc', 'd dh p1 Ah', 'd dh p2 3h', 'p1 cc', 'p2 cbr 100000', 'p1 cc', 'd dh p1 3s', 'd dh p2 Kh', 'p1 cc', 'p2 cbr 100000', 'p1 cc', 'p2 sm Qh9c6c4h5d3hKh', 'p1 sm Jd4s8c4d2cAh3s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 135
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4550000, 1875000]
+_time = '4:28:24'
+
+[136]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [4550000, 1875000]
+actions = ['d dh p1 Qs8dAh', 'd dh p2 4h4d7d', 'p2 pb', 'p1 cbr 50000', 'p2 cbr 100000', 'p1 cc', 'd dh p1 2d', 'd dh p2 Jh', 'p1 cc', 'p2 cbr 50000', 'p1 cc', 'd dh p1 4s', 'd dh p2 Th', 'p1 cc', 'p2 cbr 100000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 136
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4390000, 2035000]
+_time = '4:30:48'
+
+[137]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [4390000, 2035000]
+actions = ['d dh p1 9d2sQd', 'd dh p2 Ac9cTc', 'p2 pb', 'p1 cbr 50000', 'p2 cbr 100000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 137
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4330000, 2095000]
+_time = '4:32:18'
+
+[138]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [4330000, 2095000]
+actions = ['d dh p1 Ah8sAc', 'd dh p2 Kd7c9d', 'p2 pb', 'p1 cbr 50000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 138
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4355000, 2070000]
+_time = '4:33:00'
+
+[139]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [4355000, 2070000]
+actions = ['d dh p1 8s8hKs', 'd dh p2 KcJh4c', 'p2 pb', 'p1 cbr 50000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 139
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4380000, 2045000]
+_time = '4:33:30'
+
+[140]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [4380000, 2045000]
+actions = ['d dh p1 Ah4cTd', 'd dh p2 4s4h2c', 'p2 pb', 'p1 cbr 50000', 'p2 cc', 'd dh p1 9h', 'd dh p2 3h', 'p1 cbr 50000', 'p2 cc', 'd dh p1 8c', 'd dh p2 2d', 'p2 cbr 100000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 140
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4270000, 2155000]
+_time = '4:34:18'
+
+[141]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [4295000, 2130000]
+actions = ['d dh p1 Qc9s8d', 'd dh p2 Jh4cQd', 'p1 pb', 'p2 cc', 'd dh p1 2d', 'd dh p2 9d', 'p2 cbr 50000', 'p1 cc', 'd dh p1 7h', 'd dh p2 Kc', 'p2 cbr 100000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 141
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4220000, 2205000]
+_time = '4:36:24'
+
+[142]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [4245000, 2180000]
+actions = ['d dh p1 Tc6c2c', 'd dh p2 Kd3dKs', 'p1 pb', 'p2 cbr 50000', 'p1 cc', 'd dh p1 9s', 'd dh p2 2h', 'p2 cbr 50000', 'p1 cc', 'd dh p1 2d', 'd dh p2 Ts', 'p1 cbr 100000', 'p2 cc', 'd dh p1 5c', 'd dh p2 7s', 'p1 cc', 'p2 cbr 100000', 'p1 cc', 'd dh p1 8c', 'd dh p2 Qh', 'p1 cc', 'p2 cc', 'p1 sm Tc6c2c9s2d5c8c', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 142
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4555000, 1870000]
+_time = '4:38:58'
+
+[143]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [4555000, 1870000]
+actions = ['d dh p1 8h3c4h', 'd dh p2 6d5h9h', 'p1 pb', 'p2 cbr 50000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 143
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4530000, 1895000]
+_time = '4:40:36'
+
+[144]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [4530000, 1895000]
+actions = ['d dh p1 9s9h7d', 'd dh p2 6h6c5c', 'p2 pb', 'p1 cbr 50000', 'p2 cc', 'd dh p1 8c', 'd dh p2 9d', 'p2 cc', 'p1 cbr 50000', 'p2 cc', 'd dh p1 Kc', 'd dh p2 Qh', 'p1 cbr 100000', 'p2 cc', 'd dh p1 5h', 'd dh p2 2d', 'p1 cbr 100000', 'p2 cc', 'd dh p1 8s', 'd dh p2 Ad', 'p1 cbr 100000', 'p2 cc', 'p1 sm 9s9h7d8cKc5h8s', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 144
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4940000, 1485000]
+_time = '4:41:36'
+
+[145]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [4940000, 1485000]
+actions = ['d dh p1 5h3d9h', 'd dh p2 Th3sQc', 'p1 pb', 'p2 cbr 50000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 145
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4915000, 1510000]
+_time = '4:44:54'
+
+[146]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [4915000, 1510000]
+actions = ['d dh p1 Qs3d9c', 'd dh p2 Ah5cJh', 'p1 pb', 'p2 cbr 50000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 146
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4890000, 1535000]
+_time = '4:45:24'
+
+[147]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [4890000, 1535000]
+actions = ['d dh p1 6d3cAh', 'd dh p2 8h5d2h', 'p2 pb', 'p1 cbr 50000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 147
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4915000, 1510000]
+_time = '4:46:18'
+
+[148]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [4915000, 1510000]
+actions = ['d dh p1 ThTd4d', 'd dh p2 Ah8c9d', 'p1 pb', 'p2 cbr 50000', 'p1 cbr 100000', 'p2 cc', 'd dh p1 8d', 'd dh p2 3h', 'p2 cc', 'p1 cbr 50000', 'p2 cc', 'd dh p1 7d', 'd dh p2 Qs', 'p2 cc', 'p1 cbr 100000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 148
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5075000, 1350000]
+_time = '4:46:54'
+
+[149]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [5075000, 1350000]
+actions = ['d dh p1 QdJs3s', 'd dh p2 Qh7h6c', 'p1 pb', 'p2 cc', 'd dh p1 Kh', 'd dh p2 Qs', 'p1 cbr 50000', 'p2 cc', 'd dh p1 7d', 'd dh p2 5c', 'p1 cc', 'p2 cbr 100000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 149
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5000000, 1425000]
+_time = '4:48:24'
+
+[150]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [5000000, 1425000]
+actions = ['d dh p1 Js4d8d', 'd dh p2 Td7cKc', 'p1 pb', 'p2 cbr 50000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 150
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4975000, 1450000]
+_time = '4:50:24'
+
+[151]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [4975000, 1450000]
+actions = ['d dh p1 AhKh9d', 'd dh p2 7s6s3d', 'p2 pb', 'p1 cbr 50000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 151
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5000000, 1425000]
+_time = '4:50:42'
+
+[152]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [5000000, 1425000]
+actions = ['d dh p1 Qc2dAd', 'd dh p2 Ac9s5d', 'p2 pb', 'p1 cbr 50000', 'p2 cc', 'd dh p1 2h', 'd dh p2 7d', 'p1 cc', 'p2 cbr 50000', 'p1 cc', 'd dh p1 Th', 'd dh p2 4h', 'p1 cc', 'p2 cbr 100000', 'p1 cc', 'd dh p1 7h', 'd dh p2 5s', 'p2 cbr 100000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 152
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4790000, 1635000]
+_time = '4:51:24'
+
+[153]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [4790000, 1635000]
+actions = ['d dh p1 Ac6hJs', 'd dh p2 7d2sJh', 'p2 pb', 'p1 cbr 50000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 153
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4815000, 1610000]
+_time = '4:53:42'
+
+[154]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [4815000, 1610000]
+actions = ['d dh p1 Qs4c4s', 'd dh p2 Th6d3c', 'p2 pb', 'p1 cc', 'd dh p1 8c', 'd dh p2 3h', 'p2 cbr 50000', 'p1 cbr 100000', 'p2 cc', 'd dh p1 3s', 'd dh p2 Js', 'p2 cc', 'p1 cbr 100000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 154
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4940000, 1485000]
+_time = '4:54:30'
+
+[155]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [4940000, 1485000]
+actions = ['d dh p1 Ac8cJd', 'd dh p2 Ah6h9d', 'p2 pb', 'p1 cbr 50000', 'p2 cbr 100000', 'p1 cc', 'd dh p1 2d', 'd dh p2 3c', 'p1 cc', 'p2 cbr 50000', 'p1 cc', 'd dh p1 4h', 'd dh p2 5h', 'p1 cc', 'p2 cbr 100000', 'p1 cc', 'd dh p1 3d', 'd dh p2 Kc', 'p2 cc', 'p1 cc', 'd dh p1 Td', 'd dh p2 Kh', 'p2 cbr 100000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 155
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4680000, 1745000]
+_time = '4:56:18'
+
+[156]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [4680000, 1745000]
+actions = ['d dh p1 Jh5hAc', 'd dh p2 AdQsAs', 'p1 pb', 'p2 cc', 'd dh p1 3s', 'd dh p2 2c', 'p1 cc', 'p2 cc', 'd dh p1 Js', 'd dh p2 7c', 'p1 cbr 100000', 'p2 cc', 'd dh p1 5c', 'd dh p2 2s', 'p2 cbr 100000', 'p1 cc', 'd dh p1 6s', 'd dh p2 Kc', 'p2 cbr 100000', 'p1 cc', 'p2 sm AdQsAs2c7c2sKc', 'p1 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 156
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4355000, 2070000]
+_time = '4:58:54'
+
+[157]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [4355000, 2070000]
+actions = ['d dh p1 9h7s5c', 'd dh p2 9d4h9s', 'p1 pb', 'p2 cbr 50000', 'p1 cbr 100000', 'p2 cc', 'd dh p1 3h', 'd dh p2 3d', 'p2 cc', 'p1 cbr 50000', 'p2 cc', 'd dh p1 7h', 'd dh p2 7d', 'p2 cc', 'p1 cbr 100000', 'p2 cc', 'd dh p1 As', 'd dh p2 4d', 'p1 cbr 100000', 'p2 cbr 200000', 'p1 cc', 'd dh p1 6s', 'd dh p2 8c', 'p1 cc', 'p2 cbr 100000', 'p1 cc', 'p2 sm 9d4h9s3d7d4d8c', 'p1 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 157
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3795000, 2630000]
+_time = '5:01:24'
+
+[158]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3795000, 2630000]
+actions = ['d dh p1 Kd5sKc', 'd dh p2 7h5dTh', 'p2 pb', 'p1 cbr 50000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 158
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3820000, 2605000]
+_time = '5:05:54'
+
+[159]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3820000, 2605000]
+actions = ['d dh p1 AdKdJd', 'd dh p2 Qs9d5c', 'p2 pb', 'p1 cbr 50000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 159
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3845000, 2580000]
+_time = '5:06:42'
+
+[160]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3845000, 2580000]
+actions = ['d dh p1 5d4cQh', 'd dh p2 AdKdKs', 'p1 pb', 'p2 cbr 50000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 160
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3820000, 2605000]
+_time = '5:07:24'
+
+[161]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3820000, 2605000]
+actions = ['d dh p1 Qh4hAh', 'd dh p2 7h4c2d', 'p2 pb', 'p1 cbr 50000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 161
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3845000, 2580000]
+_time = '5:08:18'
+
+[162]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [10000, 10000]
+bring_in = 15000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [3845000, 2580000]
+actions = ['d dh p1 Ts7sAs', 'd dh p2 Qc3s3c', 'p2 pb', 'p1 cbr 50000', 'p2 cc', 'd dh p1 5s', 'd dh p2 2d', 'p1 cbr 50000', 'p2 cc', 'd dh p1 Ac', 'd dh p2 Qs', 'p1 cbr 100000', 'p2 cc', 'd dh p1 4s', 'd dh p2 6s', 'p1 cbr 100000', 'p2 cc', 'd dh p1 5c', 'd dh p2 8c', 'p1 cbr 100000', 'p2 cc', 'p1 sm Ts7sAs5sAc4s5c', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 162
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4255000, 2170000]
+_time = '5:09:06'
+
+[163]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4255000, 2170000]
+actions = ['d dh p1 9d8d7d', 'd dh p2 9s2cAd', 'p1 pb', 'p2 cbr 60000', 'p1 cbr 120000', 'p2 cc', 'd dh p1 9c', 'd dh p2 6c', 'p2 cc', 'p1 cbr 60000', 'p2 cc', 'd dh p1 6s', 'd dh p2 Qs', 'p2 cc', 'p1 cbr 120000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 163
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4450000, 1975000]
+_time = '5:13:50'
+
+[164]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4450000, 1975000]
+actions = ['d dh p1 Jd7h9s', 'd dh p2 AsTcAh', 'p1 pb', 'p2 cbr 60000', 'p1 cc', 'd dh p1 Td', 'd dh p2 Ks', 'p2 cbr 60000', 'p1 cc', 'd dh p1 6h', 'd dh p2 3d', 'p2 cbr 120000', 'p1 cc', 'd dh p1 Kh', 'd dh p2 2d', 'p2 cbr 120000', 'p1 cc', 'd dh p1 9d', 'd dh p2 2s', 'p2 cbr 120000', 'p1 cc', 'p2 sm AsTcAhKs3d2d2s', 'p1 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 164
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3955000, 2470000]
+_time = '5:15:12'
+
+[165]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [3955000, 2470000]
+actions = ['d dh p1 9c4s7s', 'd dh p2 Qh2cKh', 'p1 pb', 'p2 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 165
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3920000, 2505000]
+_time = '5:18:18'
+
+[166]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [3920000, 2505000]
+actions = ['d dh p1 Qs6d5s', 'd dh p2 Qc7cJc', 'p1 pb', 'p2 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 166
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3885000, 2540000]
+_time = '5:19:12'
+
+[167]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [3885000, 2540000]
+actions = ['d dh p1 Ks6c3h', 'd dh p2 8c2hTc', 'p1 pb', 'p2 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 167
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3850000, 2575000]
+_time = '5:19:48'
+
+[168]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [3850000, 2575000]
+actions = ['d dh p1 3d2h6h', 'd dh p2 7h4d9s', 'p1 pb', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 168
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3865000, 2560000]
+_time = '5:20:36'
+
+[169]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [3865000, 2560000]
+actions = ['d dh p1 AhJh6h', 'd dh p2 Jd6d9h', 'p1 pb', 'p2 cc', 'd dh p1 2s', 'd dh p2 Ad', 'p2 cbr 60000', 'p1 cc', 'd dh p1 2d', 'd dh p2 5s', 'p1 cbr 120000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 169
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3960000, 2465000]
+_time = '5:21:12'
+
+[170]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [3960000, 2465000]
+actions = ['d dh p1 Td2d9d', 'd dh p2 Qd8cKh', 'p1 pb', 'p2 cbr 60000', 'p1 cbr 120000', 'p2 cc', 'd dh p1 Qs', 'd dh p2 2c', 'p2 cc', 'p1 cbr 60000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 170
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4095000, 2330000]
+_time = '5:22:36'
+
+[171]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4095000, 2330000]
+actions = ['d dh p1 5d2s6c', 'd dh p2 KcQd7d', 'p1 pb', 'p2 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 171
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4060000, 2365000]
+_time = '5:23:54'
+
+[172]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4060000, 2365000]
+actions = ['d dh p1 Kd2s4h', 'd dh p2 Ad6d9h', 'p1 pb', 'p2 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 172
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4025000, 2400000]
+_time = '5:24:42'
+
+[173]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4025000, 2400000]
+actions = ['d dh p1 Td5hJh', 'd dh p2 Ad8c2s', 'p2 pb', 'p1 cbr 60000', 'p2 cbr 120000', 'p1 cc', 'd dh p1 2h', 'd dh p2 2c', 'p2 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 173
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3890000, 2535000]
+_time = '5:25:18'
+
+[174]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [3890000, 2535000]
+actions = ['d dh p1 Js6sTh', 'd dh p2 Kc4h6c', 'p2 pb', 'p1 cbr 60000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 174
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3925000, 2500000]
+_time = '5:26:42'
+
+[175]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [3925000, 2500000]
+actions = ['d dh p1 JhJd5s', 'd dh p2 9c2s6h', 'p1 pb', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 175
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3940000, 2485000]
+_time = '5:27:50'
+
+[176]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [3940000, 2485000]
+actions = ['d dh p1 Qs5sAs', 'd dh p2 Kc2c7c', 'p2 pb', 'p1 cbr 60000', 'p2 cc', 'd dh p1 7h', 'd dh p2 8d', 'p1 cc', 'p2 cbr 60000', 'p1 cc', 'd dh p1 2s', 'd dh p2 7s', 'p2 cbr 120000', 'p1 cc', 'd dh p1 9c', 'd dh p2 Td', 'p2 cbr 120000', 'p1 cc', 'd dh p1 6d', 'd dh p2 4s', 'p2 cbr 120000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 176
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3565000, 2860000]
+_time = '5:28:00'
+
+[177]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [3565000, 2860000]
+actions = ['d dh p1 3d3cKd', 'd dh p2 Qh3s2d', 'p2 pb', 'p1 cbr 60000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 177
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3600000, 2825000]
+_time = '5:30:30'
+
+[178]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [3600000, 2825000]
+actions = ['d dh p1 8c6sTh', 'd dh p2 Ad8sTs', 'p1 pb', 'p2 cc', 'd dh p1 Td', 'd dh p2 3d', 'p1 cbr 60000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 178
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3635000, 2790000]
+_time = '5:31:44'
+
+[179]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [3635000, 2790000]
+actions = ['d dh p1 Kh4sKs', 'd dh p2 Jh5c7c', 'p2 pb', 'p1 cbr 60000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 179
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3670000, 2755000]
+_time = '5:32:40'
+
+[180]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [3670000, 2755000]
+actions = ['d dh p1 Tc4h2c', 'd dh p2 6d3c8d', 'p1 pb', 'p2 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 180
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3635000, 2790000]
+_time = '5:33:30'
+
+[181]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [3635000, 2790000]
+actions = ['d dh p1 6c2cAd', 'd dh p2 Kd7dQh', 'p2 pb', 'p1 cbr 60000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 181
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3670000, 2755000]
+_time = '5:34:14'
+
+[182]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [3670000, 2755000]
+actions = ['d dh p1 Qh4c9h', 'd dh p2 Kd7s2d', 'p2 pb', 'p1 cbr 60000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 182
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3705000, 2720000]
+_time = '5:35:00'
+
+[183]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [3705000, 2720000]
+actions = ['d dh p1 Qh8d8c', 'd dh p2 Kh7d4s', 'p2 pb', 'p1 cbr 60000', 'p2 cc', 'd dh p1 3h', 'd dh p2 Th', 'p2 cc', 'p1 cc', 'd dh p1 2d', 'd dh p2 7c', 'p2 cbr 120000', 'p1 cbr 240000', 'p2 cc', 'd dh p1 2h', 'd dh p2 2c', 'p1 cbr 120000', 'p2 cc', 'd dh p1 6h', 'd dh p2 Qd', 'p1 cbr 120000', 'p2 cc', 'p1 sm Qh8d8c3h2d2h6h', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 183
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4260000, 2165000]
+_time = '5:35:44'
+
+[184]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4260000, 2165000]
+actions = ['d dh p1 Td5hAh', 'd dh p2 9d5dTs', 'p2 pb', 'p1 cbr 60000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 184
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4295000, 2130000]
+_time = '5:40:56'
+
+[185]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4295000, 2130000]
+actions = ['d dh p1 Kd8h9h', 'd dh p2 AcKsAh', 'p1 pb', 'p2 cbr 60000', 'p1 cc', 'd dh p1 Qh', 'd dh p2 5d', 'p2 cc', 'p1 cbr 60000', 'p2 cc', 'd dh p1 8s', 'd dh p2 6h', 'p2 cc', 'p1 cbr 120000', 'p2 cc', 'd dh p1 4c', 'd dh p2 8c', 'p2 cc', 'p1 cbr 120000', 'p2 cbr 240000', 'p1 cc', 'd dh p1 2h', 'd dh p2 3s', 'p2 cbr 120000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 185
+players = ['OBST', 'VOLPE']
+finishing_stacks = [3800000, 2625000]
+_time = '5:41:48'
+
+[186]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4535000, 1890000]
+actions = ['d dh p1 7h3h7s', 'd dh p2 QdTs2h', 'p2 pb', 'p1 cbr 60000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 186
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4570000, 1855000]
+_time = '5:49:10'
+
+[187]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4570000, 1855000]
+actions = ['d dh p1 6c3sTd', 'd dh p2 JsJc7d', 'p2 pb', 'p1 cbr 60000', 'p2 cbr 120000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 187
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4495000, 1930000]
+_time = '5:49:42'
+
+[188]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4495000, 1930000]
+actions = ['d dh p1 AhQs3h', 'd dh p2 8h4dJs', 'p1 pb', 'p2 cbr 60000', 'p1 cbr 120000', 'p2 cc', 'd dh p1 7d', 'd dh p2 5s', 'p2 cc', 'p1 cbr 60000', 'p2 cc', 'd dh p1 Qd', 'd dh p2 Ac', 'p2 cbr 120000', 'p1 cbr 240000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 188
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4810000, 1615000]
+_time = '5:50:32'
+
+[189]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4810000, 1615000]
+actions = ['d dh p1 Jd2d9s', 'd dh p2 Kc4d3c', 'p2 pb', 'p1 cbr 60000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 189
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4845000, 1580000]
+_time = '5:52:38'
+
+[190]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4845000, 1580000]
+actions = ['d dh p1 Ts8c4c', 'd dh p2 Ac2h7h', 'p1 pb', 'p2 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 190
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4810000, 1615000]
+_time = '5:53:24'
+
+[191]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4810000, 1615000]
+actions = ['d dh p1 QhJs5d', 'd dh p2 Tc6d9d', 'p1 pb', 'p2 cbr 60000', 'p1 cc', 'd dh p1 2h', 'd dh p2 Qs', 'p2 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 191
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4735000, 1690000]
+_time = '5:54:12'
+
+[192]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4735000, 1690000]
+actions = ['d dh p1 Kh7c5d', 'd dh p2 Jh5s8d', 'p1 pb', 'p2 cc', 'd dh p1 As', 'd dh p2 4s', 'p1 cc', 'p2 cc', 'd dh p1 2c', 'd dh p2 5h', 'p1 cc', 'p2 cbr 120000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 192
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4700000, 1725000]
+_time = '5:55:06'
+
+[193]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4700000, 1725000]
+actions = ['d dh p1 Kh8dJh', 'd dh p2 7d7c9s', 'p2 pb', 'p1 cbr 60000', 'p2 cbr 120000', 'p1 cc', 'd dh p1 Jd', 'd dh p2 Jc', 'p1 cbr 60000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 193
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4835000, 1590000]
+_time = '5:56:28'
+
+[194]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4835000, 1590000]
+actions = ['d dh p1 Jc5dTs', 'd dh p2 AcTd2h', 'p2 pb', 'p1 cbr 60000', 'p2 cc', 'd dh p1 7c', 'd dh p2 4d', 'p1 cbr 60000', 'p2 cc', 'd dh p1 2s', 'd dh p2 Js', 'p2 cc', 'p1 cc', 'd dh p1 9c', 'd dh p2 5c', 'p2 cbr 120000', 'p1 cc', 'd dh p1 3s', 'd dh p2 Qh', 'p2 cc', 'p1 cbr 120000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 194
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5090000, 1335000]
+_time = '5:57:40'
+
+[195]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [5090000, 1335000]
+actions = ['d dh p1 9c2h3d', 'd dh p2 Qc7cTh', 'p1 pb', 'p2 cc', 'd dh p1 2s', 'd dh p2 3h', 'p2 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 195
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5055000, 1370000]
+_time = '6:02:22'
+
+[196]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [5055000, 1370000]
+actions = ['d dh p1 9d4d2c', 'd dh p2 6s4c3s', 'p1 pb', 'p2 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 196
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5020000, 1405000]
+_time = '6:03:26'
+
+[197]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [5020000, 1405000]
+actions = ['d dh p1 As3cJd', 'd dh p2 9c7s3h', 'p2 pb', 'p1 cbr 60000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 197
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5055000, 1370000]
+_time = '6:04:14'
+
+[198]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [5055000, 1370000]
+actions = ['d dh p1 Ac6sKh', 'd dh p2 QhJcQd', 'p2 pb', 'p1 cbr 60000', 'p2 cc', 'd dh p1 Jh', 'd dh p2 2s', 'p1 cbr 60000', 'p2 cc', 'd dh p1 Qs', 'd dh p2 Ah', 'p2 cc', 'p1 cc', 'd dh p1 3h', 'd dh p2 As', 'p2 cbr 120000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 198
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4920000, 1505000]
+_time = '6:05:04'
+
+[199]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4920000, 1505000]
+actions = ['d dh p1 9d6cKc', 'd dh p2 QcTc7s', 'p2 pb', 'p1 cbr 60000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 199
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4955000, 1470000]
+_time = '6:06:58'
+
+[200]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4955000, 1470000]
+actions = ['d dh p1 AdAc2c', 'd dh p2 Kd4cJd', 'p1 pb', 'p2 cbr 60000', 'p1 cbr 120000', 'p2 cc', 'd dh p1 4h', 'd dh p2 Js', 'p2 cbr 60000', 'p1 cc', 'd dh p1 5h', 'd dh p2 6s', 'p2 cc', 'p1 cbr 120000', 'p2 cc', 'd dh p1 Qc', 'd dh p2 8s', 'p2 cc', 'p1 cc', 'd dh p1 7d', 'd dh p2 6c', 'p2 cc', 'p1 cc', 'p2 sm Kd4cJdJs6s8s6c', 'p1 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 200
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4640000, 1785000]
+_time = '6:07:44'
+
+[201]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4640000, 1785000]
+actions = ['d dh p1 Th8hKs', 'd dh p2 9c5d7d', 'p2 pb', 'p1 cbr 60000', 'p2 cbr 120000', 'p1 cc', 'd dh p1 As', 'd dh p2 6c', 'p1 cbr 60000', 'p2 cc', 'd dh p1 Qh', 'd dh p2 Qc', 'p1 cbr 120000', 'p2 cc', 'd dh p1 7s', 'd dh p2 Jd', 'p1 cbr 120000', 'p2 cbr 240000', 'p1 cc', 'd dh p1 8c', 'd dh p2 Kd', 'p1 cc', 'p2 cbr 120000', 'p1 cc', 'p2 sm 9c5d7d6cQcJdKd', 'p1 sm Th8hKsAsQh7s8c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 201
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5315000, 1110000]
+_time = '6:10:58'
+
+[202]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [5315000, 1110000]
+actions = ['d dh p1 Ah3c8h', 'd dh p2 QsQd8d', 'p2 pb', 'p1 cbr 60000', 'p2 cbr 120000', 'p1 cc', 'd dh p1 Jc', 'd dh p2 4h', 'p1 cc', 'p2 cbr 60000', 'p1 cc', 'd dh p1 5c', 'd dh p2 3h', 'p1 cc', 'p2 cbr 120000', 'p1 cc', 'd dh p1 6d', 'd dh p2 7h', 'p1 cc', 'p2 cbr 120000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 202
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5000000, 1425000]
+_time = '6:17:34'
+
+[203]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [5000000, 1425000]
+actions = ['d dh p1 5c3c4d', 'd dh p2 9s2cJh', 'p1 pb', 'p2 cc', 'd dh p1 8c', 'd dh p2 4s', 'p2 cbr 60000', 'p1 cbr 120000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 203
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5095000, 1330000]
+_time = '6:20:10'
+
+[204]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [5095000, 1330000]
+actions = ['d dh p1 Tc4h4c', 'd dh p2 Kh8sQc', 'p1 pb', 'p2 cbr 60000', 'p1 cbr 120000', 'p2 cc', 'd dh p1 As', 'd dh p2 5s', 'p1 cbr 60000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 204
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5230000, 1195000]
+_time = '6:21:30'
+
+[205]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [5230000, 1195000]
+actions = ['d dh p1 Th6cJc', 'd dh p2 QsQh2s', 'p2 pb', 'p1 cbr 60000', 'p2 cc', 'd dh p1 4c', 'd dh p2 As', 'p2 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 205
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5155000, 1270000]
+_time = '6:22:50'
+
+[206]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [5155000, 1270000]
+actions = ['d dh p1 Jc5sAs', 'd dh p2 6c5d7c', 'p2 pb', 'p1 cbr 60000', 'p2 cc', 'd dh p1 7s', 'd dh p2 5h', 'p1 cbr 60000', 'p2 cc', 'd dh p1 Jh', 'd dh p2 Qc', 'p1 cbr 120000', 'p2 cc', 'd dh p1 7d', 'd dh p2 2d', 'p1 cbr 120000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 206
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5410000, 1015000]
+_time = '6:24:08'
+
+[207]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [5410000, 1015000]
+actions = ['d dh p1 AsKd9d', 'd dh p2 7h3h3d', 'p2 pb', 'p1 cbr 60000', 'p2 cbr 120000', 'p1 cc', 'd dh p1 5s', 'd dh p2 6d', 'p1 cc', 'p2 cbr 60000', 'p1 cc', 'd dh p1 Th', 'd dh p2 Jd', 'p2 cbr 120000', 'p1 cc', 'd dh p1 Ad', 'd dh p2 Td', 'p1 cc', 'p2 cbr 120000', 'p1 cc', 'd dh p1 ??', 'd dh p2 Ts', 'p1 cc', 'p2 cbr 120000', 'p1 cc', 'p2 sm 7h3h3d6dJdTdTs', 'p1 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 207
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4855000, 1570000]
+_time = '6:26:02'
+
+[208]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4855000, 1570000]
+actions = ['d dh p1 9s3sTc', 'd dh p2 Td7s4s', 'p2 pb', 'p1 cbr 60000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 208
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4890000, 1535000]
+_time = '6:29:34'
+
+[209]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4890000, 1535000]
+actions = ['d dh p1 7h3hJd', 'd dh p2 Jc4d9s', 'p2 pb', 'p1 cbr 60000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 209
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4925000, 1500000]
+_time = '6:30:08'
+
+[210]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4925000, 1500000]
+actions = ['d dh p1 9s9h4c', 'd dh p2 Ac6dQc', 'p1 pb', 'p2 cbr 60000', 'p1 cbr 120000', 'p2 cc', 'd dh p1 3c', 'd dh p2 2h', 'p2 cc', 'p1 cbr 60000', 'p2 cc', 'd dh p1 5c', 'd dh p2 7h', 'p2 cc', 'p1 cbr 120000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 210
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5120000, 1305000]
+_time = '6:30:46'
+
+[211]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [5120000, 1305000]
+actions = ['d dh p1 8s4c3h', 'd dh p2 Ts8h7c', 'p1 pb', 'p2 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 211
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5085000, 1340000]
+_time = '6:32:14'
+
+[212]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [5085000, 1340000]
+actions = ['d dh p1 5d3cTh', 'd dh p2 KhJh2h', 'p2 pb', 'p1 cbr 60000', 'p2 cbr 120000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 212
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5010000, 1415000]
+_time = '6:32:50'
+
+[213]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [5010000, 1415000]
+actions = ['d dh p1 JsTsAc', 'd dh p2 7h5hJd', 'p2 pb', 'p1 cbr 60000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 213
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5045000, 1380000]
+_time = '6:33:32'
+
+[214]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [5045000, 1380000]
+actions = ['d dh p1 Ts3cAd', 'd dh p2 KsJs7h', 'p2 pb', 'p1 cbr 60000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 214
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5080000, 1345000]
+_time = '6:34:10'
+
+[215]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [5080000, 1345000]
+actions = ['d dh p1 7h7d2d', 'd dh p2 9d8c7s', 'p1 pb', 'p2 cbr 60000', 'p1 cbr 120000', 'p2 cbr 180000', 'p1 cc', 'd dh p1 Td', 'd dh p2 9h', 'p1 cc', 'p2 cbr 60000', 'p1 cc', 'd dh p1 Ad', 'd dh p2 5h', 'p1 cbr 120000', 'p2 cc', 'd dh p1 7c', 'd dh p2 As', 'p1 cbr 120000', 'p2 cc', 'd dh p1 Qs', 'd dh p2 6s', 'p1 cbr 120000', 'p2 cbr 240000', 'p1 cc', 'p2 sm 9d8c7s9h5hAs6s', 'p1 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 215
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4345000, 2080000]
+_time = '6:34:54'
+
+[216]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4345000, 2080000]
+actions = ['d dh p1 5s5d9c', 'd dh p2 AdAcTh', 'p1 pb', 'p2 cc', 'd dh p1 4s', 'd dh p2 Tc', 'p2 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 216
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4310000, 2115000]
+_time = '6:38:08'
+
+[217]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4310000, 2115000]
+actions = ['d dh p1 Jd9h3c', 'd dh p2 Ac4h7h', 'p1 pb', 'p2 cc', 'd dh p1 8c', 'd dh p2 8s', 'p2 cbr 60000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 217
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4275000, 2150000]
+_time = '6:39:04'
+
+[218]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4275000, 2150000]
+actions = ['d dh p1 Ah6d9d', 'd dh p2 Th6h5d', 'p2 pb', 'p1 cbr 60000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 218
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4310000, 2115000]
+_time = '6:39:58'
+
+[219]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4310000, 2115000]
+actions = ['d dh p1 9h6cKh', 'd dh p2 AhKd2c', 'p2 pb', 'p1 cbr 60000', 'p2 cc', 'd dh p1 6h', 'd dh p2 4s', 'p1 cbr 60000', 'p2 cc', 'd dh p1 5d', 'd dh p2 9c', 'p1 cc', 'p2 cc', 'd dh p1 Qc', 'd dh p2 6d', 'p1 cbr 120000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 219
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4445000, 1980000]
+_time = '6:40:38'
+
+[220]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4445000, 1980000]
+actions = ['d dh p1 Ac7sKs', 'd dh p2 Kh2c3d', 'p2 pb', 'p1 cbr 60000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 220
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4480000, 1945000]
+_time = '6:42:38'
+
+[221]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4480000, 1945000]
+actions = ['d dh p1 QcJdJs', 'd dh p2 AhTh5d', 'p2 pb', 'p1 cbr 60000', 'p2 cbr 120000', 'p1 cc', 'd dh p1 4d', 'd dh p2 Kh', 'p2 cbr 60000', 'p1 cc', 'd dh p1 5s', 'd dh p2 5c', 'p2 cbr 120000', 'p1 cc', 'd dh p1 7s', 'd dh p2 3c', 'p2 cbr 120000', 'p1 cc', 'd dh p1 8d', 'd dh p2 Qh', 'p2 cbr 120000', 'p1 cc', 'p2 sm AhTh5dKh5c3cQh', 'p1 sm QcJdJs4d5s7s8d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 221
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5035000, 1390000]
+_time = '6:43:18'
+
+[222]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [5030000, 1395000]
+actions = ['d dh p1 8h4s2c', 'd dh p2 JcThJh', 'p1 pb', 'p2 cbr 80000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 222
+players = ['OBST', 'VOLPE']
+finishing_stacks = [4990000, 1435000]
+_time = '6:49:36'
+
+[223]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [4990000, 1435000]
+actions = ['d dh p1 KhQs2d', 'd dh p2 Ad6c5d', 'p1 pb', 'p2 cbr 80000', 'p1 cc', 'd dh p1 Jc', 'd dh p2 4h', 'p1 cc', 'p2 cbr 80000', 'p1 cc', 'd dh p1 5c', 'd dh p2 Js', 'p2 cbr 160000', 'p1 cc', 'd dh p1 6h', 'd dh p2 2s', 'p1 cc', 'p2 cc', 'd dh p1 5s', 'd dh p2 9c', 'p1 cbr 160000', 'p2 cc', 'p1 sm KhQs2dJc5c6h5s', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 223
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5490000, 935000]
+_time = '6:50:26'
+
+[224]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [5490000, 935000]
+actions = ['d dh p1 AcKc3c', 'd dh p2 Js3dTd', 'p1 pb', 'p2 cbr 80000', 'p1 cbr 160000', 'p2 cc', 'd dh p1 4h', 'd dh p2 9d', 'p2 cbr 80000', 'p1 cc', 'd dh p1 8s', 'd dh p2 Kh', 'p2 cbr 160000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 224
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5230000, 1195000]
+_time = '6:54:18'
+
+[225]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [5230000, 1195000]
+actions = ['d dh p1 Js9s8c', 'd dh p2 Kc4hTc', 'p1 pb', 'p2 cc', 'd dh p1 5s', 'd dh p2 2c', 'p2 cbr 80000', 'p1 cc', 'd dh p1 5c', 'd dh p2 7h', 'p1 cbr 160000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 225
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5350000, 1075000]
+_time = '6:56:42'
+
+[226]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [5470000, 955000]
+actions = ['d dh p1 Ks7s4s', 'd dh p2 As8cQc', 'p1 pb', 'p2 cbr 80000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 226
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5430000, 995000]
+_time = '7:00:24'
+
+[227]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [5430000, 995000]
+actions = ['d dh p1 9c4c8h', 'd dh p2 9s4dAh', 'p1 pb', 'p2 cbr 80000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 227
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5390000, 1035000]
+_time = '7:00:36'
+
+[228]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [5390000, 1035000]
+actions = ['d dh p1 KsJs3d', 'd dh p2 Jc7hQs', 'p1 pb', 'p2 cbr 80000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 228
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5350000, 1075000]
+_time = '7:01:18'
+
+[229]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [5350000, 1075000]
+actions = ['d dh p1 9h7hJd', 'd dh p2 Td4sAh', 'p1 pb', 'p2 cbr 80000', 'p1 cc', 'd dh p1 Qs', 'd dh p2 4h', 'p2 cc', 'p1 cbr 80000', 'p2 cc', 'd dh p1 3d', 'd dh p2 3c', 'p2 cc', 'p1 cc', 'd dh p1 6s', 'd dh p2 2c', 'p2 cbr 160000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 229
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5170000, 1255000]
+_time = '7:02:00'
+
+[230]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [5170000, 1255000]
+actions = ['d dh p1 As6hQc', 'd dh p2 6d4c8c', 'p2 pb', 'p1 cbr 80000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 230
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5210000, 1215000]
+_time = '7:03:54'
+
+[231]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [5210000, 1215000]
+actions = ['d dh p1 4s3cJc', 'd dh p2 9d8cQs', 'p1 pb', 'p2 cbr 80000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 231
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5170000, 1255000]
+_time = '7:04:54'
+
+[232]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [5170000, 1255000]
+actions = ['d dh p1 7d3s8h', 'd dh p2 Ks2sAs', 'p1 pb', 'p2 cbr 80000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 232
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5130000, 1295000]
+_time = '7:05:36'
+
+[233]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [5130000, 1295000]
+actions = ['d dh p1 Kc3cAc', 'd dh p2 5s4dTd', 'p2 pb', 'p1 cbr 80000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 233
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5170000, 1255000]
+_time = '7:06:12'
+
+[234]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [5170000, 1255000]
+actions = ['d dh p1 QhJd3h', 'd dh p2 Kc5s7c', 'p1 pb', 'p2 cc', 'd dh p1 9d', 'd dh p2 3c', 'p1 cc', 'p2 cbr 80000', 'p1 cc', 'd dh p1 8d', 'd dh p2 2c', 'p1 cc', 'p2 cbr 160000', 'p1 cc', 'd dh p1 As', 'd dh p2 Jh', 'p1 cc', 'p2 cc', 'd dh p1 3d', 'd dh p2 4s', 'p1 cc', 'p2 cbr 160000', 'p1 cc', 'p2 sm Kc5s7c3c2cJh4s', 'p1 sm QhJd3h9d8dAs3d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 234
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5610000, 815000]
+_time = '7:07:00'
+
+[235]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [5610000, 815000]
+actions = ['d dh p1 8h5d9h', 'd dh p2 8c7hAh', 'p1 pb', 'p2 cbr 80000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 235
+players = ['OBST', 'VOLPE']
+finishing_stacks = [5570000, 855000]
+_time = '7:10:18'
+
+[236]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [5570000, 855000]
+actions = ['d dh p1 KhKc5c', 'd dh p2 QsTc4c', 'p2 pb', 'p1 cc', 'd dh p1 3s', 'd dh p2 6h', 'p2 cc', 'p1 cc', 'd dh p1 Ts', 'd dh p2 5s', 'p1 cc', 'p2 cc', 'd dh p1 2d', 'd dh p2 Th', 'p2 cbr 160000', 'p1 cbr 320000', 'p2 cc', 'd dh p1 3d', 'd dh p2 Ks', 'p2 cc', 'p1 cbr 160000', 'p2 cc', 'p1 sm KhKc5c3sTs2d3d', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 236
+players = ['OBST', 'VOLPE']
+finishing_stacks = [6090000, 335000]
+_time = '7:11:12'
+
+[237]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [6090000, 335000]
+actions = ['d dh p1 QhTd5h', 'd dh p2 Js??2d', 'p2 pb', 'p1 cbr 80000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 237
+players = ['OBST', 'VOLPE']
+finishing_stacks = [6130000, 295000]
+_time = '7:14:30'
+
+[238]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [6130000, 295000]
+actions = ['d dh p1 9s9cJh', 'd dh p2 Jd5dKs', 'p1 pb', 'p2 cc', 'd dh p1 Qh', 'd dh p2 4s', 'p2 cc', 'p1 cbr 80000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 238
+players = ['OBST', 'VOLPE']
+finishing_stacks = [6170000, 255000]
+_time = '7:15:42'

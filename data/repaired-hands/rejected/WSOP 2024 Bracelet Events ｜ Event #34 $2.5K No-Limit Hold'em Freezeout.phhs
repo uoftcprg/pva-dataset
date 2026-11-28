@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [6750000, 2875000, 4250000, 18150000, 5425000, 1550000, 5400000]
+actions = ['d dh p1 Ks9s', 'd dh p2 Jd9d', 'd dh p3 Th4c', 'd dh p4 Js2h', 'd dh p5 As5h', 'd dh p6 AcTd', 'd dh p7 4d3h', 'p3 f', 'p4 f', 'p5 cbr 525000', 'p6 cbr 1100000', 'p7 f', 'p1 f', 'p2 f', 'p5 cbr 1675000', 'p6 cc', 'p5 sm As5h', 'p6 sm AcTd', 'd db Kd2s5c', 'd db 8c', 'd db 7c']
+event = '''WSOP 2024 Bracelet Events ｜ Event #34 $2.5K No-Limit Hold'em Freezeout'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['LEWIS', 'GUILBERT', 'REICHARD', 'GALIANA', 'HELPPI', 'LEONARD', 'AUSMUS']
+finishing_stacks = [6625000, 2375000, 4250000, 18150000, 7600000, 0, 5400000]
+_time = '0:05:12'
+_note = '''Helppi's 4-bet is shown as 4-BET TO 1.55M (0:10:14), which is only Leonard's all-in total (Leonard 1.55M, 450K behind after his 3-bet to 1.1M); it is written as the minimum legal re-raise to 1.675M, and Leonard's ALL IN 1.55M (0:10:20) is a call. Pot 3,725,000 and Helppi's 7.6M after the 7c river (0:11:28) match.'''

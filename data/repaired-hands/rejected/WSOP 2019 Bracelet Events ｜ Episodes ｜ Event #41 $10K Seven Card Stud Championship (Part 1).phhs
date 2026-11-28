@@ -1,0 +1,37 @@
+[1]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [561000, 1752000, 836000, 1115000, 678000, 111000, 233000]
+actions = ['d dh p1 ??????', 'd dh p2 ??????', 'd dh p3 QhThJs', 'd dh p4 ??????', 'd dh p5 ??????', 'd dh p6 8c6h6d', 'd dh p7 AcKc2s', 'p7 pb', 'p1 f', 'p2 f', 'p3 cbr 25000', 'p4 f', 'p5 f', 'p6 cbr 50000', 'p7 f', 'p3 cc', 'd dh p3 Tc', 'd dh p6 7d', 'p3 cbr 25000', 'p6 cbr 50000', 'p3 cbr 75000', 'p6 cc', 'p3 sm QhThJsTc', 'p6 sm 8c6h6d7d', 'd dh p3 4c', 'd dh p6 Qs', 'd dh p3 Qd', 'd dh p6 Kh', 'd dh p3 6s', 'd dh p6 7s', 'p6 sm 8c6h6d7dQsKh7s', 'p3 sm QhThJsTc4cQd6s']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #41 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['SINGER', 'NEGREANU', 'BAKER', 'TRYBA', 'HENNIGAN', 'KASSELA', 'SEMIN']
+finishing_stacks = [556000, 1747000, 979000, 1110000, 673000, 0, 221000]
+_time = '0:15:28'
+_note = '''Baker's fourth-street re-raise is shown as RE-RAISE TO 56,000 (0:16:18), Kassela's all-in total, because Kassela had only 6K left (CALL ALL-IN 6,000, 0:16:20); in limit it is a full raise to 75K, and PokerKit returns the uncalled 19K. All cards of Baker, Kassela and Semin checked at 0:15:50, 0:17:04 and 0:17:16; the folded players' up cards are never readable (turned face down), so they stay unknown. Baker wins 254K (979K, +143K at 0:17:20).'''
+
+[2]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [7000, 7000, 7000, 7000, 7000, 7000]
+bring_in = 10000
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [123000, 2527000, 1062000, 72000, 862000, 640000]
+actions = ['d dh p1 6d3h6h', 'd dh p2 ??????', 'd dh p3 QsQdJc', 'd dh p4 Jd8dAd', 'd dh p5 ??????', 'd dh p6 ??????', 'p1 pb', 'p2 f', 'p3 cbr 30000', 'p4 cbr 60000', 'p5 f', 'p6 f', 'p1 f', 'p3 cbr 90000', 'p4 cc', 'p3 sm QsQdJc', 'p4 sm Jd8dAd', 'd dh p3 3s', 'd dh p4 9c', 'd dh p3 Kh', 'd dh p4 Ts', 'd dh p3 3c', 'd dh p4 8c', 'd dh p3 5d', 'd dh p4 5h', 'p4 sm Jd8dAd9cTs8c5h', 'p3 sm QsQdJc3sKh3c5d']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #41 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['SINGER', 'NEGREANU', 'BAKER', 'TRYBA', 'HENNIGAN', 'SEMIN']
+finishing_stacks = [106000, 2520000, 1172000, 0, 855000, 633000]
+_time = '0:37:18'
+_note = '''Baker's third-street re-raise is shown as RE-RAISE TO 65,000 (0:37:36), Tryba's all-in total, because Tryba had only 5K left (CALL ALL-IN 5,000, 0:37:38); in limit it is a full raise to 90K, and PokerKit returns the uncalled 25K. Cards checked at 0:37:30, 0:38:38 and 0:38:46 (Tryba Jd8d/Ad 9c Ts 8c/5h, Baker QsQd/Jc 3s Kh 3c/5d); Baker wins 182K (+110K at 0:38:48). The folded players' up cards are never shown.'''

@@ -1,0 +1,755 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0, 0, 0, 0]
+min_bet = 600000
+starting_stacks = [21025000, 16150000, 9950000, 9675000, 13575000, 11850000, 5025000]
+actions = ['d dh p1 7d3d', 'd dh p2 9h9c', 'd dh p3 5s2h', 'd dh p4 AsKh', 'd dh p5 Qh6d', 'd dh p6 6c5d', 'd dh p7 Qc5h', 'p3 f', 'p4 cbr 1200000', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 cbr 3100000', 'p4 cbr 9675000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 1
+players = ['WILLIS', 'SMITH', 'MARINO', 'WANG', 'BORELLA', 'FUNAYAMA', 'SHERER']
+finishing_stacks = [20725000, 12450000, 9950000, 13675000, 13575000, 11850000, 5025000]
+_time = '0:00:18'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0, 0, 0, 0]
+min_bet = 600000
+starting_stacks = [12450000, 9950000, 13675000, 13575000, 11850000, 5025000, 20725000]
+actions = ['d dh p1 Td5c', 'd dh p2 8h4s', 'd dh p3 Kc7h', 'd dh p4 Js9d', 'd dh p5 Ks8c', 'd dh p6 ????', 'd dh p7 7c6c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 1300000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 2
+players = ['SMITH', 'MARINO', 'WANG', 'BORELLA', 'FUNAYAMA', 'SHERER', 'WILLIS']
+finishing_stacks = [12150000, 8750000, 13675000, 13575000, 11850000, 5025000, 22225000]
+_time = '0:01:54'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0, 0, 0, 0]
+min_bet = 600000
+starting_stacks = [8750000, 13675000, 13575000, 11850000, 5025000, 22225000, 12150000]
+actions = ['d dh p1 Qs2s', 'd dh p2 Ac5h', 'd dh p3 JdTc', 'd dh p4 As2c', 'd dh p5 Kd6d', 'd dh p6 7d6s', 'd dh p7 Th3s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 cbr 1500000', 'p2 cbr 8750000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 3
+players = ['MARINO', 'WANG', 'BORELLA', 'FUNAYAMA', 'SHERER', 'WILLIS', 'SMITH']
+finishing_stacks = [7250000, 15175000, 13575000, 11850000, 5025000, 22225000, 12150000]
+_time = '0:03:24'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0, 0, 0, 0]
+min_bet = 600000
+starting_stacks = [15175000, 13575000, 11850000, 5025000, 22225000, 12150000, 7250000]
+actions = ['d dh p1 As3c', 'd dh p2 2s2c', 'd dh p3 Js7h', 'd dh p4 Ts9h', 'd dh p5 KdQh', 'd dh p6 8h6s', 'd dh p7 9s7d', 'p3 f', 'p4 f', 'p5 cbr 1300000', 'p6 f', 'p7 f', 'p1 f', 'p2 cc', 'd db 5c9cTh', 'p2 cc', 'p5 cc', 'd db 4c', 'p2 cc', 'p5 cc', 'd db Qd', 'p2 cc', 'p5 cbr 1600000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 4
+players = ['WANG', 'BORELLA', 'FUNAYAMA', 'SHERER', 'WILLIS', 'SMITH', 'MARINO']
+finishing_stacks = [14875000, 11675000, 11850000, 5025000, 24425000, 12150000, 7250000]
+_time = '0:05:18'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0, 0, 0, 0]
+min_bet = 600000
+starting_stacks = [11675000, 11850000, 5025000, 24425000, 12150000, 7250000, 14875000]
+actions = ['d dh p1 5s3h', 'd dh p2 Th4c', 'd dh p3 9d4s', 'd dh p4 8h3d', 'd dh p5 7h2h', 'd dh p6 Qd3c', 'd dh p7 6h6c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 11675000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 5
+players = ['BORELLA', 'FUNAYAMA', 'SHERER', 'WILLIS', 'SMITH', 'MARINO', 'WANG']
+finishing_stacks = [11375000, 10650000, 5025000, 24425000, 12150000, 7250000, 16375000]
+_time = '0:08:06'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0, 0, 0, 0]
+min_bet = 600000
+starting_stacks = [10650000, 5025000, 24425000, 12150000, 7250000, 16375000, 11375000]
+actions = ['d dh p1 Qd3h', 'd dh p2 Th2c', 'd dh p3 QcJc', 'd dh p4 TdTc', 'd dh p5 KsJh', 'd dh p6 8h4d', 'd dh p7 Kh7h', 'p3 cbr 1300000', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 6
+players = ['FUNAYAMA', 'SHERER', 'WILLIS', 'SMITH', 'MARINO', 'WANG', 'BORELLA']
+finishing_stacks = [10350000, 3825000, 25925000, 12150000, 7250000, 16375000, 11375000]
+_time = '0:09:30'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0, 0, 0, 0]
+min_bet = 600000
+starting_stacks = [3825000, 25925000, 12150000, 7250000, 16375000, 11375000, 10350000]
+actions = ['d dh p1 ????', 'd dh p2 5h4d', 'd dh p3 8d2d', 'd dh p4 Jd7c', 'd dh p5 9h2s', 'd dh p6 Jh7s', 'd dh p7 Qd5c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p1 cbr 3825000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 7
+players = ['SHERER', 'WILLIS', 'SMITH', 'MARINO', 'WANG', 'BORELLA', 'FUNAYAMA']
+finishing_stacks = [5025000, 24725000, 12150000, 7250000, 16375000, 11375000, 10350000]
+_time = '0:10:54'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0, 0, 0, 0]
+min_bet = 600000
+starting_stacks = [24725000, 12150000, 7250000, 16375000, 11375000, 10350000, 5025000]
+actions = ['d dh p1 9d5d', 'd dh p2 9s3s', 'd dh p3 Jc3c', 'd dh p4 Ks5h', 'd dh p5 JsTc', 'd dh p6 6d4d', 'd dh p7 KdTd', 'p3 f', 'p4 f', 'p5 cbr 1200000', 'p6 f', 'p7 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 8
+players = ['WILLIS', 'SMITH', 'MARINO', 'WANG', 'BORELLA', 'FUNAYAMA', 'SHERER']
+finishing_stacks = [24425000, 10950000, 7250000, 16375000, 12875000, 10350000, 5025000]
+_time = '0:13:00'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0, 0, 0, 0]
+min_bet = 600000
+starting_stacks = [10950000, 7250000, 16375000, 12875000, 10350000, 5025000, 24425000]
+actions = ['d dh p1 7d7c', 'd dh p2 9c6s', 'd dh p3 4h3d', 'd dh p4 5h3c', 'd dh p5 Ac8s', 'd dh p6 5c4d', 'd dh p7 Qd6d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 1300000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 9
+players = ['SMITH', 'MARINO', 'WANG', 'BORELLA', 'FUNAYAMA', 'SHERER', 'WILLIS']
+finishing_stacks = [10650000, 6050000, 16375000, 12875000, 10350000, 5025000, 25925000]
+_time = '0:14:24'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0, 0, 0]
+min_bet = 600000
+starting_stacks = [15175000, 12875000, 10350000, 5025000, 25925000, 17900000]
+actions = ['d dh p1 QdJh', 'd dh p2 7s5h', 'd dh p3 As9d', 'd dh p4 4d3d', 'd dh p5 Ah7d', 'd dh p6 Kd3s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 9000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 10
+players = ['WANG', 'BORELLA', 'FUNAYAMA', 'SHERER', 'WILLIS', 'SMITH']
+finishing_stacks = [16375000, 11675000, 10350000, 5025000, 25925000, 17900000]
+_time = '0:18:12'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0, 0, 0]
+min_bet = 600000
+starting_stacks = [11675000, 10350000, 5025000, 25925000, 17900000, 16375000]
+actions = ['d dh p1 Ad6c', 'd dh p2 Ks7d', 'd dh p3 Kd7s', 'd dh p4 Jd8h', 'd dh p5 4c2c', 'd dh p6 3d2d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cbr 2000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 11
+players = ['BORELLA', 'FUNAYAMA', 'SHERER', 'WILLIS', 'SMITH', 'WANG']
+finishing_stacks = [12875000, 9150000, 5025000, 25925000, 17900000, 16375000]
+_time = '0:19:30'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0, 0, 0]
+min_bet = 600000
+starting_stacks = [9150000, 5025000, 25925000, 17900000, 16375000, 12875000]
+actions = ['d dh p1 Td4d', 'd dh p2 Kc7d', 'd dh p3 Qc5d', 'd dh p4 Js3h', 'd dh p5 2d2c', 'd dh p6 9h3c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cc', 'p2 cc', 'd db AhTsAs', 'p1 cbr 600000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 12
+players = ['FUNAYAMA', 'SHERER', 'WILLIS', 'SMITH', 'WANG', 'BORELLA']
+finishing_stacks = [10350000, 3825000, 25925000, 17900000, 16375000, 12875000]
+_time = '0:20:36'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0, 0, 0]
+min_bet = 600000
+starting_stacks = [3825000, 25925000, 17900000, 16375000, 12875000, 10350000]
+actions = ['d dh p1 ????', 'd dh p2 8s4h', 'd dh p3 6h3c', 'd dh p4 Qd5d', 'd dh p5 7s4d', 'd dh p6 Qh4c', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 1200000', 'p1 cbr 3825000', 'p2 f', 'p6 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 13
+players = ['SHERER', 'WILLIS', 'SMITH', 'WANG', 'BORELLA', 'FUNAYAMA']
+finishing_stacks = [6225000, 24725000, 17900000, 16375000, 12875000, 9150000]
+_time = '0:22:00'
+
+[14]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0, 0, 0]
+min_bet = 600000
+starting_stacks = [24725000, 17900000, 16375000, 12875000, 9150000, 6225000]
+actions = ['d dh p1 8h3s', 'd dh p2 Kh2h', 'd dh p3 5d2c', 'd dh p4 Ah4d', 'd dh p5 9d8c', 'd dh p6 KcTc', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 6225000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 14
+players = ['WILLIS', 'SMITH', 'WANG', 'BORELLA', 'FUNAYAMA', 'SHERER']
+finishing_stacks = [24425000, 16700000, 16375000, 12875000, 9150000, 7725000]
+_time = '0:23:06'
+
+[15]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0, 0, 0]
+min_bet = 600000
+starting_stacks = [16700000, 16375000, 12875000, 9150000, 7725000, 24425000]
+actions = ['d dh p1 KcTd', 'd dh p2 Th5c', 'd dh p3 9s3h', 'd dh p4 7h3d', 'd dh p5 Ts6d', 'd dh p6 7s3s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 cc', 'p2 cbr 2200000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 15
+players = ['SMITH', 'WANG', 'BORELLA', 'FUNAYAMA', 'SHERER', 'WILLIS']
+finishing_stacks = [16100000, 16975000, 12875000, 9150000, 7725000, 24425000]
+_time = '0:23:48'
+
+[16]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0, 0, 0]
+min_bet = 600000
+starting_stacks = [16975000, 12875000, 9150000, 7725000, 24425000, 16100000]
+actions = ['d dh p1 KsTh', 'd dh p2 Ad7s', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 2s2d', 'd dh p6 ????', 'p3 f', 'p4 f', 'p5 cbr 1300000', 'p6 f', 'p1 cbr 4300000', 'p2 f', 'p5 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 16
+players = ['WANG', 'BORELLA', 'FUNAYAMA', 'SHERER', 'WILLIS', 'SMITH']
+finishing_stacks = [19475000, 11675000, 9150000, 7725000, 23125000, 16100000]
+_time = '0:25:00'
+
+[17]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0, 0, 0]
+min_bet = 600000
+starting_stacks = [11675000, 9150000, 7725000, 23125000, 16100000, 19475000]
+actions = ['d dh p1 Ts4h', 'd dh p2 Ac9s', 'd dh p3 KdJd', 'd dh p4 8h2d', 'd dh p5 ????', 'd dh p6 Ks7h', 'p3 cbr 7725000', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 17
+players = ['BORELLA', 'FUNAYAMA', 'SHERER', 'WILLIS', 'SMITH', 'WANG']
+finishing_stacks = [11375000, 7950000, 9225000, 23125000, 16100000, 19475000]
+_time = '0:26:24'
+
+[18]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0, 0, 0]
+min_bet = 800000
+starting_stacks = [7950000, 9225000, 23125000, 16100000, 19475000, 11375000]
+actions = ['d dh p1 9s8d', 'd dh p2 ????', 'd dh p3 Jc2c', 'd dh p4 7h3c', 'd dh p5 Jh6s', 'd dh p6 9h3d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 18
+players = ['FUNAYAMA', 'SHERER', 'WILLIS', 'SMITH', 'WANG', 'BORELLA']
+finishing_stacks = [7550000, 9625000, 23125000, 16100000, 19475000, 11375000]
+_time = '0:27:36'
+
+[19]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0, 0, 0]
+min_bet = 800000
+starting_stacks = [9625000, 23125000, 16100000, 19475000, 11375000, 7550000]
+actions = ['d dh p1 7h3d', 'd dh p2 7d4s', 'd dh p3 8h6s', 'd dh p4 Js8c', 'd dh p5 Ks5s', 'd dh p6 Qh2c', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 19
+players = ['SHERER', 'WILLIS', 'SMITH', 'WANG', 'BORELLA', 'FUNAYAMA']
+finishing_stacks = [9225000, 23525000, 16100000, 19475000, 11375000, 7550000]
+_time = '0:27:54'
+
+[20]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0, 0, 0]
+min_bet = 800000
+starting_stacks = [23525000, 16100000, 19475000, 11375000, 7550000, 9225000]
+actions = ['d dh p1 6d3s', 'd dh p2 Ts2s', 'd dh p3 Qc9d', 'd dh p4 6s2h', 'd dh p5 Jc3h', 'd dh p6 7c3d', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 20
+players = ['WILLIS', 'SMITH', 'WANG', 'BORELLA', 'FUNAYAMA', 'SHERER']
+finishing_stacks = [23125000, 16500000, 19475000, 11375000, 7550000, 9225000]
+_time = '0:28:42'
+
+[21]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0, 0, 0]
+min_bet = 800000
+starting_stacks = [16500000, 19475000, 11375000, 7550000, 9225000, 23125000]
+actions = ['d dh p1 Qs4s', 'd dh p2 Th6h', 'd dh p3 Kh5c', 'd dh p4 Jh6d', 'd dh p5 Kd4h', 'd dh p6 7c3s', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 21
+players = ['SMITH', 'WANG', 'BORELLA', 'FUNAYAMA', 'SHERER', 'WILLIS']
+finishing_stacks = [16100000, 19875000, 11375000, 7550000, 9225000, 23125000]
+_time = '0:29:24'
+
+[22]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0, 0, 0]
+min_bet = 800000
+starting_stacks = [19875000, 11375000, 7550000, 9225000, 23125000, 16100000]
+actions = ['d dh p1 9s4s', 'd dh p2 Ts4h', 'd dh p3 Qh8h', 'd dh p4 7h2d', 'd dh p5 Ad5h', 'd dh p6 Jh5s', 'p3 f', 'p4 f', 'p5 cbr 1750000', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 22
+players = ['WANG', 'BORELLA', 'FUNAYAMA', 'SHERER', 'WILLIS', 'SMITH']
+finishing_stacks = [19475000, 9775000, 7550000, 9225000, 25125000, 16100000]
+_time = '0:30:00'
+
+[23]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0, 0, 0]
+min_bet = 800000
+starting_stacks = [9775000, 7550000, 9225000, 25125000, 16100000, 19475000]
+actions = ['d dh p1 Kh3h', 'd dh p2 7d6d', 'd dh p3 Kc2s', 'd dh p4 5s4d', 'd dh p5 Ah5c', 'd dh p6 Js9c', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 1600000', 'p1 f', 'p2 cc', 'd db Td3s4s', 'p2 cc', 'p6 cbr 1200000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 23
+players = ['BORELLA', 'FUNAYAMA', 'SHERER', 'WILLIS', 'SMITH', 'WANG']
+finishing_stacks = [9375000, 5150000, 9225000, 25125000, 16100000, 22275000]
+_time = '0:30:54'
+
+[24]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0, 0, 0]
+min_bet = 800000
+starting_stacks = [5150000, 9225000, 25125000, 16100000, 22275000, 9375000]
+actions = ['d dh p1 Qc2s', 'd dh p2 9d6d', 'd dh p3 Qs6h', 'd dh p4 Kd6s', 'd dh p5 4h2d', 'd dh p6 KsJc', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 2400000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 24
+players = ['FUNAYAMA', 'SHERER', 'WILLIS', 'SMITH', 'WANG', 'BORELLA']
+finishing_stacks = [4750000, 7625000, 25125000, 16100000, 22275000, 11375000]
+_time = '0:32:48'
+
+[25]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0, 0, 0]
+min_bet = 800000
+starting_stacks = [7625000, 25125000, 16100000, 22275000, 11375000, 4750000]
+actions = ['d dh p1 Qs3d', 'd dh p2 9c4d', 'd dh p3 Tc9s', 'd dh p4 KcQd', 'd dh p5 8d4h', 'd dh p6 3c2h', 'p3 f', 'p4 cbr 1600000', 'p5 f', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 25
+players = ['SHERER', 'WILLIS', 'SMITH', 'WANG', 'BORELLA', 'FUNAYAMA']
+finishing_stacks = [7225000, 23525000, 16100000, 24275000, 11375000, 4750000]
+_time = '0:34:42'
+
+[26]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0, 0, 0]
+min_bet = 800000
+starting_stacks = [23525000, 16100000, 24275000, 11375000, 4750000, 7225000]
+actions = ['d dh p1 Qs6c', 'd dh p2 Ah6s', 'd dh p3 ThTc', 'd dh p4 Jd3h', 'd dh p5 8s7c', 'd dh p6 KdQh', 'p3 cbr 1600000', 'p4 f', 'p5 f', 'p6 cbr 7225000', 'p1 f', 'p2 f', 'p3 cc', 'p6 sm KdQh', 'p3 sm ThTc', 'd db 3c9cTs', 'd db 9d', 'd db 4h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 26
+players = ['WILLIS', 'SMITH', 'WANG', 'BORELLA', 'FUNAYAMA', 'SHERER']
+finishing_stacks = [23125000, 14500000, 33500000, 11375000, 4750000, 0]
+_time = '0:35:48'
+
+[27]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0, 0]
+min_bet = 800000
+starting_stacks = [14500000, 33500000, 11375000, 4750000, 23125000]
+actions = ['d dh p1 Ad3c', 'd dh p2 9s8d', 'd dh p3 8h5s', 'd dh p4 5c3h', 'd dh p5 Qs4h', 'p3 f', 'p4 f', 'p5 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 27
+players = ['SMITH', 'WANG', 'BORELLA', 'FUNAYAMA', 'WILLIS']
+finishing_stacks = [14100000, 33900000, 11375000, 4750000, 23125000]
+_time = '0:37:18'
+
+[28]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0, 0]
+min_bet = 800000
+starting_stacks = [33900000, 11375000, 4750000, 23125000, 14100000]
+actions = ['d dh p1 7d5h', 'd dh p2 Tc6d', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 Jc7s', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 1800000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 28
+players = ['WANG', 'BORELLA', 'FUNAYAMA', 'WILLIS', 'SMITH']
+finishing_stacks = [35500000, 9775000, 4750000, 23125000, 14100000]
+_time = '0:38:12'
+
+[29]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0, 0]
+min_bet = 800000
+starting_stacks = [9775000, 4750000, 23125000, 14100000, 35500000]
+actions = ['d dh p1 5d4d', 'd dh p2 Ah9h', 'd dh p3 Jd7d', 'd dh p4 5c2d', 'd dh p5 Jc3c', 'p3 f', 'p4 f', 'p5 cbr 9775000', 'p1 f', 'p2 cc', 'p5 sm Jc3c', 'p2 sm Ah9h', 'd db 2s8sTs', 'd db Js', 'd db Ks']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 29
+players = ['BORELLA', 'FUNAYAMA', 'WILLIS', 'SMITH', 'WANG']
+finishing_stacks = [9375000, 4550000, 23125000, 14100000, 36100000]
+_time = '0:39:12'
+
+[30]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0, 0]
+min_bet = 800000
+starting_stacks = [4550000, 23125000, 14100000, 36100000, 9375000]
+actions = ['d dh p1 As6d', 'd dh p2 Jd6h', 'd dh p3 AhKc', 'd dh p4 Ks6s', 'd dh p5 Ad8s', 'p3 cbr 2800000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 30
+players = ['FUNAYAMA', 'WILLIS', 'SMITH', 'WANG', 'BORELLA']
+finishing_stacks = [4150000, 21525000, 16100000, 36100000, 9375000]
+_time = '0:41:00'
+
+[31]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0, 0]
+min_bet = 800000
+starting_stacks = [21525000, 16100000, 36100000, 9375000, 4150000]
+actions = ['d dh p1 Td8c', 'd dh p2 9s5h', 'd dh p3 AhJs', 'd dh p4 Kd3d', 'd dh p5 7d3c', 'p3 cbr 1600000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 31
+players = ['WILLIS', 'SMITH', 'WANG', 'BORELLA', 'FUNAYAMA']
+finishing_stacks = [21125000, 14500000, 38100000, 9375000, 4150000]
+_time = '0:41:54'
+
+[32]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0, 0]
+min_bet = 800000
+starting_stacks = [14500000, 38100000, 9375000, 4150000, 21125000]
+actions = ['d dh p1 Qc6d', 'd dh p2 Qh5h', 'd dh p3 Ts5d', 'd dh p4 4d3h', 'd dh p5 As4h', 'p3 f', 'p4 f', 'p5 cbr 1750000', 'p1 f', 'p2 cc', 'd db Jc8hAh', 'p2 cc', 'p5 cbr 1600000', 'p2 cc', 'd db Ad', 'p2 cc', 'p5 cbr 2700000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 32
+players = ['SMITH', 'WANG', 'BORELLA', 'FUNAYAMA', 'WILLIS']
+finishing_stacks = [14100000, 33950000, 9375000, 4150000, 25675000]
+_time = '0:42:36'
+
+[33]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0]
+min_bet = 800000
+starting_stacks = [7775000, 31825000, 14100000, 33550000]
+actions = ['d dh p1 9h6s', 'd dh p2 Ah5c', 'd dh p3 6c5s', 'd dh p4 Qc9c', 'p3 f', 'p4 cbr 1600000', 'p1 f', 'p2 cc', 'd db 7sJs4c', 'p2 cc', 'p4 cbr 3000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 33
+players = ['BORELLA', 'WILLIS', 'SMITH', 'WANG']
+finishing_stacks = [7375000, 29425000, 14100000, 36350000]
+_time = '0:48:06'
+
+[34]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0]
+min_bet = 800000
+starting_stacks = [29425000, 14100000, 36350000, 7375000]
+actions = ['d dh p1 As5h', 'd dh p2 Ks6d', 'd dh p3 8h2c', 'd dh p4 8s5s', 'p3 f', 'p4 cbr 7375000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 34
+players = ['WILLIS', 'SMITH', 'WANG', 'BORELLA']
+finishing_stacks = [29025000, 12500000, 36350000, 9375000]
+_time = '0:50:30'
+
+[35]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0]
+min_bet = 800000
+starting_stacks = [12500000, 36350000, 9375000, 29025000]
+actions = ['d dh p1 Th4d', 'd dh p2 7c5d', 'd dh p3 Jd3s', 'd dh p4 KsJc', 'p3 f', 'p4 cbr 1700000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 35
+players = ['SMITH', 'WANG', 'BORELLA', 'WILLIS']
+finishing_stacks = [12100000, 34750000, 9375000, 31025000]
+_time = '0:53:18'
+
+[36]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0]
+min_bet = 800000
+starting_stacks = [34750000, 9375000, 31025000, 12100000]
+actions = ['d dh p1 Ts3s', 'd dh p2 5d3d', 'd dh p3 Ad9s', 'd dh p4 Qs4h', 'p3 cbr 1700000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 36
+players = ['WANG', 'BORELLA', 'WILLIS', 'SMITH']
+finishing_stacks = [34350000, 7775000, 33025000, 12100000]
+_time = '0:54:24'
+
+[37]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0]
+min_bet = 800000
+starting_stacks = [7775000, 33025000, 12100000, 34350000]
+actions = ['d dh p1 Ks2h', 'd dh p2 AsAc', 'd dh p3 Ah5s', 'd dh p4 Jd6d', 'p3 f', 'p4 cbr 2000000', 'p1 cbr 7775000', 'p2 cc', 'p4 f', 'p1 sm Ks2h', 'p2 sm AsAc', 'd db 4s9c2s', 'd db Qd', 'd db 4c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 37
+players = ['BORELLA', 'WILLIS', 'SMITH', 'WANG']
+finishing_stacks = [0, 42800000, 12100000, 32350000]
+_time = '0:55:18'
+
+[38]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000]
+blinds_or_straddles = [500000, 1000000]
+min_bet = 1000000
+starting_stacks = [45000000, 42300000]
+actions = ['d dh p1 Ks6s', 'd dh p2 AdQh', 'p2 cbr 2500000', 'p1 cc', 'd db 8c4c2d', 'p1 cc', 'p2 cbr 1700000', 'p1 cbr 4500000', 'p2 cc', 'd db 3h', 'p1 cc', 'p2 cc', 'd db 6c', 'p1 cc', 'p2 cc', 'p1 sm Ks6s', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 38
+players = ['WANG', 'WILLIS']
+finishing_stacks = [52000000, 35300000]
+_time = '1:03:00'
+
+[39]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000]
+blinds_or_straddles = [500000, 1000000]
+min_bet = 1000000
+starting_stacks = [35300000, 52000000]
+actions = ['d dh p1 Td4d', 'd dh p2 AcKh', 'p2 cbr 2500000', 'p1 cc', 'd db 6dAd7d', 'p1 cc', 'p2 cbr 3500000', 'p1 cc', 'd db 2d', 'p1 cc', 'p2 cbr 7500000', 'p1 cbr 17000000', 'p2 cbr 28000000', 'p1 cbr 28300000', 'p2 cc', 'p1 sm Td4d', 'p2 sm AcKh', 'd db 8d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 39
+players = ['WILLIS', 'WANG']
+finishing_stacks = [69600000, 17700000]
+_time = '1:05:48'
+
+[40]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000]
+blinds_or_straddles = [500000, 1000000]
+min_bet = 1000000
+starting_stacks = [17700000, 69600000]
+actions = ['d dh p1 7c6d', 'd dh p2 6c5c', 'p2 cbr 2500000', 'p1 cc', 'd db 7h9c5s', 'p1 cc', 'p2 cbr 2200000', 'p1 cc', 'd db 6h', 'p1 cc', 'p2 cbr 4200000', 'p1 cc', 'd db 8h', 'p1 cbr 7800000', 'p2 cc', 'p1 sm 7c6d', 'p2 sm 6c5c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 40
+players = ['WANG', 'WILLIS']
+finishing_stacks = [17200000, 70100000]
+_time = '1:11:00'
+
+[41]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000]
+blinds_or_straddles = [500000, 1000000]
+min_bet = 1000000
+starting_stacks = [70100000, 17200000]
+actions = ['d dh p1 Td5d', 'd dh p2 7h4s', 'p2 cc', 'p1 cc', 'd db 7cQhKc', 'p1 cc', 'p2 cc', 'd db 9h', 'p1 cc', 'p2 cbr 1000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 41
+players = ['WILLIS', 'WANG']
+finishing_stacks = [68100000, 19200000]
+_time = '1:16:30'
+
+[42]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000]
+blinds_or_straddles = [500000, 1000000]
+min_bet = 1000000
+starting_stacks = [19200000, 68100000]
+actions = ['d dh p1 Ad5s', 'd dh p2 Jh9h', 'p2 cbr 2500000', 'p1 cc', 'd db AcThJc', 'p1 cc', 'p2 cc', 'd db 7c', 'p1 cbr 4000000', 'p2 cc', 'd db Js', 'p1 cc', 'p2 cbr 11700000', 'p1 cc', 'p2 sm Jh9h', 'p1 sm Ad5s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #3 $500 WSOP Kickoff'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 42
+players = ['WANG', 'WILLIS']
+finishing_stacks = [0, 87300000]
+_time = '1:18:24'

@@ -1,0 +1,18 @@
+[1]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [80000, 150000]
+small_bet = 150000
+big_bet = 300000
+starting_stacks = [605000, 7440000]
+actions = ['d dh p1 8h8c4d2d', 'd dh p2 AsTs4s3h', 'p2 cbr 300000', 'p1 cc', 'd db TdJs6h', 'p1 cc', 'p2 cbr 150000', 'p1 cbr 300000', 'p2 cbr 450000', 'p1 cc', 'p2 sm AsTs4s3h', 'p1 sm 8h8c4d2d', 'd db Qh', 'd db Qd']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #9 $10K Omaha Hi-Lo Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['MILCHMAN', 'ENGEL']
+finishing_stacks = [0, 8045000]
+_time = '0:33:00'
+_note = '''Engel's flop re-raise is shown as RE-RAISE TO 305K (0:35:24) because Milchman's raise to 300K left him only 5K (CALL ALL-IN 5,000 at 0:35:24); in limit it is a full raise to 450K, with the uncalled part returned. Frames confirm the blinds and stacks (0:33:00), the board Td 6h Js Qh Qd and Engel winning 8M +605K (0:36:22).'''

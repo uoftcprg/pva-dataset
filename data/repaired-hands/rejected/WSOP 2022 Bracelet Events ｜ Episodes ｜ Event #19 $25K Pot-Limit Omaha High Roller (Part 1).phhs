@@ -1,0 +1,35 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [3200000, 9575000, 7225000, 15300000, 4300000]
+actions = ['d dh p1 AsJhTc8s', 'd dh p2 9d5s4s3h', 'd dh p3 KcQh8d2d', 'd dh p4 KsTd5h3c', 'd dh p5 8h7s7h2h', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 600000', 'p2 cc', 'd db Ts9c3s', 'p1 cbr 1400000', 'p2 cbr 2800000', 'p1 cc', 'p2 sm 9d5s4s3h', 'p1 sm AsJhTc8s', 'd db Ac', 'd db Qd']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #19 $25K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['LI', 'ARIEH', 'STEIN', 'BRANDES', 'BALL']
+finishing_stacks = [6600000, 6175000, 7225000, 15300000, 4300000]
+_time = '0:13:58'
+_note = '''Arieh's flop raise is shown as RAISE TO 2.6M (0:15:04), Li's all-in total after Li's pot bet of 1.4M, which is below the 2.8M minimum raise; it is written as a raise to 2.8M and PokerKit returns the uncalled 200K, leaving Arieh 6.2M as shown. Li calls all-in 1.2M (0:15:06); the turn Ac and river Qd (0:16:18) give Li the pot of 6,600,000 (+3.4M, 6.6M at 0:16:20).'''
+
+[2]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [4250000, 5575000, 9475000, 20300000]
+actions = ['d dh p1 ????????', 'd dh p2 Qs6s6d5d', 'd dh p3 ????????', 'd dh p4 KhQh6c5s', 'p3 f', 'p4 cbr 500000', 'p1 f', 'p2 cc', 'd db 6h7hKc', 'p2 cc', 'p4 cbr 600000', 'p2 cbr 3100000', 'p4 cbr 5600000', 'p2 cc', 'p4 sm KhQh6c5s', 'p2 sm Qs6s6d5d', 'd db 3c', 'd db Ad']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #19 $25K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['LI', 'ARIEH', 'STEIN', 'BRANDES']
+finishing_stacks = [4150000, 11050000, 9475000, 14925000]
+_time = '0:23:20'
+_note = '''Brandes's flop re-raise is shown as 3-BET TO 4.88M (0:23:58), Arieh's all-in total, which is below the 5.6M minimum after Arieh's pot raise to 3.1M; it is written as a raise to 5.6M and PokerKit returns the uncalled 725K, leaving Brandes 14.9M as shown. The preflop is not broadcast (a break from 0:22:18 to 0:23:20); the flop pot of 1,300,000 and the stacks (Arieh 4.9M, Brandes 19.8M at 0:23:20) show that Brandes and Arieh each put in 500K while Li and Stein folded, kept as Brandes raising to 500K and Arieh calling.'''

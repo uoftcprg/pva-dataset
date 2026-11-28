@@ -1,0 +1,19 @@
+[1]
+variant = 'F7S'
+ante_trimming_status = false
+max_completion_betting_or_raising_count = inf
+antes = [5000, 5000, 5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [155000, 688000, 221000, 375000, 626000, 880000, 775000]
+actions = ['d dh p1 8c4h2h', 'd dh p2 ??????', 'd dh p3 AhKs9h', 'd dh p4 KhJhTd', 'd dh p5 ??????', 'd dh p6 ??????', 'd dh p7 ??????', 'p1 pb', 'p2 f', 'p3 cbr 25000', 'p4 cbr 50000', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p3 cbr 75000', 'p4 cc', 'd dh p3 8s', 'd dh p4 Kc', 'p4 cc', 'p3 cbr 25000', 'p4 cbr 50000', 'p3 cbr 75000', 'p4 cbr 100000', 'p3 cbr 125000', 'p4 cbr 150000', 'p3 cc', 'p4 sm KhJhTdKc', 'p3 sm AhKs9h8s', 'd dh p3 Kd', 'd dh p4 3d', 'd dh p3 Ts', 'd dh p4 Qh', 'd dh p3 9d', 'd dh p4 4d', 'p3 sm AhKs9h8sKdTs9d', 'p4 sm KhJhTdKc3dQh4d']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #19 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['MCCLELLAND', 'HELLMUTH', 'PAZ-GUTIERREZ', 'GOLA', 'CHIDWICK', 'ZINNO', 'CHEN']
+finishing_stacks = [143000, 683000, 474000, 154000, 621000, 875000, 770000]
+_time = '0:19:00'
+_note = '''Fourth street began heads-up (McClelland folded on third street) with seven players still at the table (TABLE 0:19:00), and it has six bets: Paz-Gutierrez BET 25,000 (0:20:16), Gola RAISE TO 50,000 (0:20:26), Paz-Gutierrez RE-RAISE TO 75,000 (0:20:30), Gola RE-RAISE TO 100K (0:20:32), Paz-Gutierrez CAPPED 125K (0:20:37.5), Gola CAPPED 141K (0:20:39), Paz-Gutierrez CALL ALL-IN 16,000 (0:20:40.5), the pot going 367K, 417K, 458K, 474K. This needs Live Action Rule 127 (unlimited raises when the round begins heads-up), written as max_completion_betting_or_raising_count = inf as no other round reaches the cap; the 2023 Tournament Rule 100b would have capped the round at one bet and four raises, i.e. at Paz-Gutierrez's 125K. The pipeline had Gola call 125K and bet fifth street; his raise to 141K (Paz-Gutierrez's all-in total) is written as the full raise to 150K, and the folded players' up cards, never shown, are dealt unknown.'''

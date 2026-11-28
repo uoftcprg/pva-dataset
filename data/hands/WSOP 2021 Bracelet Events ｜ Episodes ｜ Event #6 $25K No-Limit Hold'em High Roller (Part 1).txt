@@ -1,0 +1,383 @@
+[0:00:00] -
+[0:01:22]  || POT: $100,773
+[0:01:40] -
+[0:02:12] TABLE: HEADER: BLINDS 30,000/60,000 ; LIANG 5,140,000 SB ; JAFFE 3,650,000 BB ; MATEOS 2,180,000 ; KANIT 2,630,000 ; CORNELL 7,455,000 D || 
+[0:02:18] MATEOS | Kh 9s || POT: 150,000
+[0:02:20] MATEOS | Kh 9s | | 2.2M || POT: 150,000
+[0:02:26] KANIT | Qd Tc ; MATEOS | Kh 9s | FOLD | 2.2M || POT: 150,000
+[0:02:28] KANIT | Qd Tc | | 2.6M || POT: 150,000
+[0:02:50] CORNELL | 8c 4d ; KANIT | Qd Tc | RAISE TO 125K | 2.5M || POT: 275,000
+[0:02:52] LIANG | 8h 7c ; CORNELL | 8c 4d | FOLD | 7.5M ; KANIT | Qd Tc | RAISE TO 125K | 2.5M || POT: 275,000
+[0:02:54] LIANG | 8h 7c |  | 5.1M ; CORNELL | 8c 4d | FOLD | 7.5M ; KANIT | Qd Tc | RAISE TO 125K | 2.5M || POT: 275,000
+[0:02:56] JAFFE | Ks 6h | BB ; KANIT | Qd Tc | RAISE TO 125K | 2.5M || POT: 275,000
+[0:02:58] JAFFE | Ks 6h | | 3.5M ; KANIT | Qd Tc | RAISE TO 125K | 2.5M || POT: 275,000
+[0:03:12] JAFFE | Ks 6h | 3-BET TO 400K | 3.2M ; KANIT | Qd Tc | RAISE TO 125K | 2.5M || POT: 615,000
+[0:03:24] JAFFE | Ks 6h | +155K | 3.8M ; KANIT | Qd Tc | FOLD | 2.5M || POT: 615,000
+[0:03:26] JAFFE | Ks 6h | +155K | 3.8M ; KANIT | Qd Tc | | 2.5M || POT: 615,000
+[0:03:28] JAFFE | Ks 6h | | 3.8M ; KANIT | Qd Tc | | 2.5M || POT: 615,000
+[0:03:30] TABLE: HEADER: BLINDS 30,000/60,000 ; MATEOS BB 2,180,000 ; CORNELL 7,455,000 ||  GGPOKER
+[0:03:30] -
+[0:03:36] TABLE: HEADER: BLINDS 30,000/60,000 ; LIANG 5,110,000 D ; JAFFE 3,805,000 SB ; MATEOS 2,180,000 BB ; KANIT 2,505,000 ; CORNELL 7,455,000 ||  GGPOKER
+[0:04:00] KANIT | 3c 2s || POT: 150,000
+[0:04:04] KANIT | 3c 2s | | 2.5M || POT: 150,000
+[0:04:08] CORNELL | Kc Jd ; KANIT | 3c 2s | FOLD | 2.5M || POT: 150,000
+[0:04:10] Cornell | Kc Jd || POT: 150,000
+[0:04:12] CORNELL | Kc Jd | | 7.5M || POT: 150,000
+[0:04:24] LIANG | ?? ?? ; CORNELL | Kc Jd || POT: 28
+[0:04:26] JAFFE | ?? ?? | SB ; LIANG | 9c 4d | FOLD ; CORNELL | Kc Jd | RAISE TO 135K | 7.3M || POT: 285,000
+[0:04:28] JAFFE | As Qh ; CORNELL | Kc Jd | RAISE TO 135K | 7.3M || POT: 285,000
+[0:04:30] JAFFE | As Qh | | 3.8M ; CORNELL | Kc Jd | RAISE TO 135K | 7.3M || POT: 285,000
+[0:04:38] MATEOS | 9h 6h ; JAFFE | As Qh | CALL 105K | 3.7M ; CORNELL | Kc Jd | RAISE TO 135K | 7.3M || POT: 390,000
+[0:04:40] MATEOS | 9h 6h |  | 2.1M ; JAFFE | As Qh | CALL 105K | 3.7M ; CORNELL | Kc Jd | RAISE TO 135K | 7.3M || POT: 390,000
+[0:04:42] MATEOS | 9h 6h | | 2.1M ; JAFFE | As Qh | CALL 105K | 3.7M ; CORNELL | Kc Jd | RAISE TO 135K | 7.3M || POT: 390,000
+[0:04:46] JAFFE | As Qh | CALL 105K | 3.7M ; MATEOS | 9h 6h | CALL 75,000 | 2M ; CORNELL | Kc Jd | RAISE TO 135K | 7.3M || POT: 465,000
+[0:04:48] JAFFE | As Qh || 3.7M ; MATEOS | 9h 6h || 2M ; CORNELL | Kc Jd || 7.3M || POT: 465,000
+[0:04:58] -
+[0:05:02] JAFFE | As Qh | 3.7M ; MATEOS | 9h 6h | 2M ; CORNELL | Kc Jd | 7.3M || BOARD: 8h 8s Ts ; POT: 465,000
+[0:05:04] JAFFE | As Qh || 3.7M ; MATEOS | 9h 6h || 2M ; CORNELL | Kc Jd || 7.3M || BOARD: 8h 8s Ts ; POT: 465,000
+[0:05:06] JAFFE | As Qh | | 3.7M ; MATEOS | 9h 6h | | 2M ; CORNELL | Kc Jd | | 7.3M || BOARD: 8h 8s Ts ; POT: 465,000
+[0:05:08] JAFFE | As Qh | CHECK | 3.7M ; MATEOS | 9h 6h | | 2M ; CORNELL | Kc Jd | | 7.3M || BOARD: 8h 8s Ts ; POT: 465,000
+[0:05:10] JAFFE | As Qh | CHECK | 3.7M ; MATEOS | 9h 6h | CHECK | 2M ; CORNELL | Kc Jd | | 7.3M || BOARD: 8h 8s Ts ; POT: 465,000
+[0:05:14] JAFFE | As Qh || 3.7M ; MATEOS | 9h 6h || 2M ; CORNELL | Kc Jd || 7.3M || BOARD: 8h 8s Ts Qd ; POT: 465,000
+[0:05:18] JAFFE | As Qh | CHECK | 3.7M ; MATEOS | 9h 6h | | 2M ; CORNELL | Kc Jd | | 7.3M || BOARD: 8h 8s Ts Qd ; POT: 465,000
+[0:05:24] JAFFE | As Qh | CHECK | 3.7M ; MATEOS | 9h 6h | CHECK | 2M ; CORNELL | Kc Jd | | 7.3M || BOARD: 8h 8s Ts Qd ; POT: 465,000
+[0:05:34] JAFFE | As Qh | CHECK | 3.7M ; MATEOS | 9h 6h | CHECK | 2M ; CORNELL | Kc Jd | BET 175K | 7.1M || BOARD: 8h 8s Ts Qd ; POT: 640,000
+[0:05:42] JAFFE | As Qh | CALL 175K | 3.5M ; MATEOS | 9h 6h | CHECK | 2M ; CORNELL | Kc Jd | BET 175K | 7.1M || BOARD: 8h 8s Ts Qd ; POT: 815,000
+[0:05:44] JAFFE | As Qh | CALL 175K ; CORNELL | Kc Jd | BET 175K | 7.1M || BOARD: 8h 8s Ts Qd ; POT: 815,000
+[0:05:46] -
+[0:05:50] JAFFE | As Qh || 3.5M ; CORNELL | Kc Jd || 7.1M || BOARD: 8h 8s Ts Qd 5h ; POT: 815,000
+[0:06:02] JAFFE | As Qh | BET 150K | 3.3M ; CORNELL | Kc Jd | | 7.1M || BOARD: 8h 8s Ts Qd 5h ; POT: 965,000
+[0:06:06] JAFFE | As Qh ; CORNELL | Kc Jd | | 7.1M || BOARD: 8h 8s Ts Qd 5h ; POT: 965,000
+[0:06:08] JAFFE | As Qh | +505K | 4.3M ; CORNELL | Kc Jd | | 7.1M || BOARD: 8h 8s Ts Qd 5h ; POT: 965,000
+[0:06:12] -
+[0:06:18] TABLE: HEADER: BLINDS 30,000/60,000 ; LIANG 5,110,000 D ; JAFFE 4,310,000 ; MATEOS 1,985,000 SB ; KANIT 2,505,000 BB ; CORNELL 7,145,000 ||  GGPOKER
+[0:07:00] TABLE: HEADER: BLINDS 40,000/80,000 ; LIANG 4,960,000 ; JAFFE 4,185,000 ; MATEOS 1,945,000 D ; KANIT 2,670,000 SB ; CORNELL 7,295,000 BB ||  EVENT #6 - $25K NLH
+[0:07:00] LIANG | Js 7h || POT: 200,000
+[0:07:02] LIANG | Js 7h | | 5M || POT: 200,000
+[0:07:10] JAFFE | ?? ?? ; LIANG | Js 7h | FOLD | 5M || POT: 200,000
+[0:07:12] JAFFE | Qc Tc || POT: 200,000
+[0:07:14] JAFFE | Qc Tc | | 4.2M || POT: 200,000
+[0:07:28] MATEOS | 8s ?? | ?? ; JAFFE | Qc Tc | RAISE TO 175K | 4M || POT: 375,000
+[0:07:30] MATEOS | 8s 7d ; JAFFE | Qc Tc | RAISE TO 175K | 4M || POT: 375,000
+[0:07:32] KANIT | As Kh ; JAFFE | Qc Tc | RAISE TO 175K | 4M || POT: 375,000
+[0:07:34] KANIT | As Kh | | 2.6M ; JAFFE | Qc Tc | RAISE TO 175K | 4M || POT: 375,000
+[0:07:56] CORNELL | 5h 4d ; KANIT | As Kh | 3-BET TO 630K | 2M ; JAFFE | Qc Tc | RAISE TO 175K | 4M || POT: 965,000
+[0:07:58] CORNELL | 5h 4d | FOLD | 7.1M ; KANIT | As Kh | 3-BET TO 630K | 2M ; JAFFE | Qc Tc | RAISE TO 175K | 4M || POT: 965,000
+[0:08:00] KANIT | As Kh | 3-BET TO 630K | 2M ; JAFFE | Qc Tc | RAISE TO 175K | 4M || POT: 965,000
+[0:08:10] KANIT | As / Kh | 3-BET TO 630K | 2M ; JAFFE | Qc Tc | RAISE TO 175K | 4M || POT: 965,000
+[0:08:12] KANIT | As Kh | 3-BET TO 630K | 2M ; JAFFE | Qc Tc | CALL 455K | 3.6M || POT: 1,420,000
+[0:08:14] KANIT | As Kh | | 2M ; JAFFE | Qc Tc | | 3.6M || POT: 1,420,000
+[0:08:22] -
+[0:08:24] KANIT | As Kh | | 2M ; JAFFE | Qc Tc | | 3.6M || BOARD: Qd Jh 6s ; POT: 1,420,000
+[0:08:26] KANIT | As Kh || 2M ; JAFFE | Qc Tc || 3.6M || BOARD: Qd Jh 6s ; POT: 1,420,000
+[0:08:28] KANIT | As, Kh || 2M ; JAFFE | Qc, Tc || 3.6M || BOARD: Qd Jh 6s ; POT: 1,420,000
+[0:08:30] KANIT | As | Kh | | 2M ; JAFFE | Qc | Tc | | 3.6M || BOARD: Qd Jh 6s ; POT: 1,420,000
+[0:08:32] KANIT | As Kh | | 2M ; JAFFE | Qc Tc | | 3.6M || BOARD: Qd Jh 6s ; POT: 1,420,000
+[0:08:36] KANIT | As Kh || 2M ; JAFFE | Qc Tc || 3.6M || BOARD: Qd Jh 6s ; POT: 1,420,000
+[0:08:38] KANIT | As h Kd | | 2M ; JAFFE | Qc Tc | | 3.6M || BOARD: Qd Jh 6s ; POT: 1,420,000
+[0:08:40] -
+[0:08:48] KANIT | As Kh | BET 340K | 1.7M ; JAFFE | Qc Tc | RAISE TO 2.04M | 1.5M || BOARD: Qd Jh 6s ; POT: 3,800,000
+[0:08:56] KANIT | As kh | BET 340K | 1.7M ; JAFFE | Qc Tc | RAISE TO 2.04M | 1.5M || BOARD: Qd Jh 6s ; POT: 3,800,000
+[0:08:58] KANIT | As sKh | BET 340K | 1.7M ; JAFFE | Qc Tc | RAISE TO 2.04M | 1.5M || BOARD: Qd Jh 6s ; POT: 3,800,000
+[0:09:00] KANIT | As Kh | BET 340K | 1.7M ; JAFFE | Qc Tc | RAISE TO 2.04M | 1.5M || BOARD: Qd Jh 6s ; POT: 3,800,000
+[0:09:06] KANIT | As, Kh | CALL ALL-IN 1.7M ; JAFFE | Qc, Tc | RAISE TO 2.04M | 1.5M || BOARD: Qd Jh 6s ; POT: 5,500,000
+[0:09:08] KANIT | As Kh | ALL-IN | - ; JAFFE | Qc Tc | - | 1.5M || BOARD: Qd Jh 6s ; POT: 5,500,000
+[0:09:28] KANIT | As Kh | ALL-IN | - ; JAFFE | Qc Tc | ALL-IN | 1.5M || BOARD: Qd Jh 6s ; POT: 5,500,000
+[0:09:30] -
+[0:09:36] KANIT | As, Kh | ALL-IN | - ; JAFFE | Qc, Tc | - | 1.5M || BOARD: Qd Jh 6s 9c ; POT: 5,500,000
+[0:09:38] KANIT | As Kh | ALL-IN | - ; JAFFE | Qc Tc | - | 1.5M || BOARD: Qd Jh 6s 9c ; POT: 5,500,000
+[0:09:42] KANIT | As Kh | ALL-IN | - ; JAFFE | Qc Tc | | 1.5M || BOARD: Qd Jh 6s 9c ; POT: 5,500,000
+[0:09:44] -
+[0:09:50] KANIT | As Kh | ALL-IN | - ; JAFFE | Qc Tc | ✓ | 7M +2.83M || BOARD: Qd Jh 6s 9c 4h ; POT: 5,500,000
+[0:09:56] -
+[0:10:00] TABLE: HEADER: BLINDS 40,000 / 80,000 ; LIANG 4,960,000 SB ; JAFFE 7,015,000 BB ; MATEOS 1,945,000 ; CORNELL 7,135,000 D || 
+[0:11:10] MUSTAP... | | ELIMINATED || 
+[0:11:12] MUSTAP | ?? ?? | ELIMINATED || 
+[0:11:14] -
+[0:12:02] JAFFE | Jh 5s || POT: 200,000
+[0:12:04] JAFFE | Jh 5s | | 7M || POT: 200,000
+[0:12:10] MATEOS | 4s 4c || POT: 200,000
+[0:12:12] MATEOS | 4s 4c | | 1.9M || POT: 200,000
+[0:12:18] MATEOS | 4s 4c |  | 1.9M || POT: 200,000
+[0:12:20] MATEOS | 4s 4c | ? | 1.9M || POT: 200,000
+[0:12:22] MATEOS | 4s 4c | | 1.9M || POT: 200,000
+[0:12:28] CORNELL | Kh Ts ; MATEOS | 4s 4c | RAISE TO 160K | 1.8M || POT: 360,000
+[0:12:30] CORNELL | Kh Ts | | 7.1M ; MATEOS | 4s 4c | RAISE TO 160K | 1.8M || POT: 360,000
+[0:12:40] LIANG | As 8d ; CORNELL | Kh Ts | 3-BET TO 500K | 6.6M ; MATEOS | 4s 4c | RAISE TO 160K | 1.8M || POT: 820,000
+[0:12:42] LIANG | As 8d | | 4.8M ; CORNELL | Kh Ts | 3-BET TO 500K | 6.6M ; MATEOS | 4s 4c | RAISE TO 160K | 1.8M || POT: 820,000
+[0:12:50] CORNELL | Kh Ts | 3-BET TO 500K | 6.6M ; MATEOS | 4s 4c | RAISE TO 160K | 1.8M || POT: 820,000
+[0:13:12] CORNELL | Kh Ts | 3-BET TO 500K | 6.6M ; MATEOS | 4s 4c | CALL 340K | 1.4M || POT: 1,160,000
+[0:13:14] CORNELL | Kh Ts || 6.6M ; MATEOS | 4s 4c || 1.4M || POT: 1,160,000
+[0:13:20] CORNELL | Kh Ts | SB | 6.6M ; MATEOS | 4s 4c | D | 1.4M || POT: 1,160,000
+[0:13:22] -
+[0:13:28] CORNELL | Kh Ts || 6.6M ; MATEOS | 4s 4c || 1.4M || BOARD: 5h 4d 3s ; POT: 1,160,000
+[0:13:36] CORNELL | Kh Ts | 6.6M ; MATEOS | 4s 4c | 1.4M || BOARD: 5h 4d 3s ; POT: 1,160,000
+[0:13:38] CORNELL | Kh Ts | BET 250K | 6.4M ; MATEOS | 4s 4c | | 1.4M || BOARD: 5h 4d 3s ; POT: 1,410,000
+[0:13:48] CORNELL | Kh Ts | BET 250K | 6.4M ; MATEOS | 4s 4c || BOARD: 5h 4d 3s ; POT:
+[0:13:50] CORNELL | Kh Ts || 6.4M ; MATEOS | 4s 4c || 1.2M || BOARD: 5h 4d 3s ; POT: 1,660,000
+[0:13:54] -
+[0:13:58] CORNELL | Kh Ts || 6.4M ; MATEOS | 4s 4c || 1.2M || BOARD: 5h 4d 3s Js ; POT: 1,660,000
+[0:14:06] CORNELL | Kh Ts | CHECK | 6.4M ; MATEOS | 4s 4c | | 1.2M || BOARD: 5h 4d 3s Js ; POT: 1,660,000
+[0:14:36] CORNELL | Kh Ts | CHECK | 6.4M ; MATEOS | 4s 4c | BET 350K | 845K || BOARD: 5h 4d 3s Js ; POT: 2,010,000
+[0:14:48] CORNELL | Kh Ts | FOLD | 6.4M ; MATEOS | 4s 4c | +910K | 2.9M || BOARD: 5h 4d 3s Js ; POT: 2,010,000
+[0:14:50] CORNELL | Kh Ts | | 6.4M ; MATEOS | 4s 4c | | 2.9M || BOARD: 5h 4d 3s Js ; POT: 2,010,000
+[0:14:52] -
+[0:14:58] AGE: 27 | LONDON, E... || 
+[0:15:00] ADRIAN MATEO | ?? | ? | ? || 
+[0:15:02] -
+[0:15:28] MATEOS | Ah 6c | | 2.7M ; JAFFE | Qs Jh | RAISE TO 250K | 6.8M || POT: 410,000
+[0:15:30] TABLE: HEADER: BLINDS 40,000 / 80,000 ; LIANG 4,760,000 D ; JAFFE 7,055,000 SB ; MATEOS 2,855,000 BB ; CORNELL 6,385,000 ||  EVENT #6 - $25K NLH
+[0:15:46] MATEOS | Ah 6c | 3-BET | 2.7 ; JAFFE | Qs Jh | RAISE TO 250K | 6.8M || POT: 1,010
+[0:15:48] MATEOS | Ah 6c | 3-BET TO 680K | 2.1M ; JAFFE | Qs Jh | RAISE TO 250K | 6.8M || POT: 1,010,000
+[0:16:10] MATEOS | Ah 6c | 3-BET TO 680K | 2.1M ; JAFFE | Qs Jh | 4-BET TO 2.78M | 4.3M || POT: 3,535,000
+[0:16:14] MATEOS | Ah 6c | FOLD | 2.1M ; JAFFE | Qs Jh | +760K | 7.8M || POT: 3,535,000
+[0:16:16] MATEOS | Ah 6c |  | 2.1M ; JAFFE | Qs Jh | ✓ | 7.8M || POT: 3,535,000
+[0:16:18] -
+[0:17:44] CORNELL | Jh 8h | | 5.8M ; MATEOS | 5s 5d | CALL 125K | 3M ; LIANG | Jd 4d | RAISE TO 165K | 4M || POT: 490,000
+[0:17:46] CORNELL | Jh 8h |  | 5.8M ; MATEOS | 5s 5d | CALL 125K | 3M ; LIANG | Jd 4d | RAISE TO 165K | 4M || POT: 490,000
+[0:17:48] TABLE: HEADER: BLINDS 40,000/80,000 ; LIANG 4,175,000 D ; JAFFE 7,735,000 ; MATEOS 3,140,000 SB ; CORNELL 6,005,000 BB ||  EVENT #6 - $25K NLH
+[0:17:50] MATEOS | 5s 5d | CALL 125K | 3M ; CORNELL | Jh 8h | CALL 85,000 | 5.8M ; LIANG | Jd 4d | RAISE TO 165K | 4M || POT: 575,000
+[0:17:52] MATEOS | 5s 5d | | 3M ; CORNELL | Jh 8h | | 5.8M ; LIANG | Jd 4d | | 4M || POT: 575,000
+[0:17:56] -
+[0:18:00] MATEOS | 5s 5d || 3M ; CORNELL | Jh 8h || 5.8M ; LIANG | Jd 4d || 4M || BOARD: Kc Ts 6h ; POT: 575,000
+[0:18:02] MATEOS | 5s 5d | CHECK | 3M ; CORNELL | Jh 8h | | 5.8M ; LIANG | Jd 4d | | 4M || BOARD: Kc Ts 6h ; POT: 575,000
+[0:18:04] MATEOS | 5s 5d | CHECK | 3M ; CORNELL | Jh 8h | CHECK | 5.8M ; LIANG | Jd 4d | | 4M || BOARD: Kc Ts 6h ; POT: 575,000
+[0:18:06] -
+[0:18:10] MATEOS | 5s 5d || 3M ; CORNELL | Jh 8h || 5.8M ; LIANG | Jd 4d || 4M || BOARD: Kc Ts 6h 6s ; POT: 575,000
+[0:18:12] MATEOS | 5s 5d | | 3M ; CORNELL | Jh 8h | | 5.8M ; LIANG | Jd 4d | | 4M || BOARD: Kc Ts 6h 6s ; POT: 575,000
+[0:18:14] MATEOS | 5s 5d | CHECK | 3M ; CORNELL | Jh 8h | | 5.8M ; LIANG | Jd 4d | | 4M || BOARD: Kc Ts 6h 6s ; POT: 575,000
+[0:18:16] MATEOS | 5s 5d | CHECK | 3M ; CORNELL | Jh 8h | CHECK | 5.8M ; LIANG | Jd 4d | | 4M || BOARD: Kc Ts 6h 6s ; POT: 575,000
+[0:18:18] -
+[0:18:22] MATEOS | 5s 5d || 3M ; CORNELL | Jh 8h || 5.8M ; LIANG | Jd 4d || 4M || BOARD: Kc Ts 6h 6s Ac ; POT: 575,000
+[0:18:26] MATEOS | 5s 5d | CHECK | 3M ; CORNELL | Jh 8h | | 5.8M ; LIANG | Jd 4d | | 4M || BOARD: Kc Ts 6h 6s Ac ; POT: 575,000
+[0:18:30] MATEOS | 5s 5d | CHECK | 3M ; CORNELL | Jh 8h | CHECK | 5.8M ; LIANG | Jd 4d | | 4M || BOARD: Kc Ts 6h 6s Ac ; POT: 575,000
+[0:18:32] MATEOS | 5s 5d | +41 | 3.6M ; CORNELL | Jh 8h | C | 5.8M ; LIANG | Jd 4d | C | 4M || BOARD: Kc Ts 6h 6s Ac ; POT: 575,000
+[0:18:34] MATEOS | 5s 5d | +410K | 3.6M ; CORNELL | Jh 8h | | 5.8M ; LIANG | Jd 4d | | 4M || BOARD: Kc Ts 6h 6s Ac ; POT: 575,000
+[0:18:38] -
+[0:18:42] TABLE: HEADER: BLINDS 40,000 / 80,000 ; LIANG 4,010,000 BB ; JAFFE 7,735,000 ; MATEOS 3,550,000 D ; CORNELL 5,760,000 SB ||  TEAM PRO, GGPOKER
+[0:19:32] CORNELL | 5s 5d | CHECK | 5.6M ; LIANG | As 7c | CHECK | 3.8M ; MATEOS | Ks 3s | | 3.4M || BOARD: Jh 2s Jc ; POT: 560,000
+[0:19:44] CORNELL | 5s 5d | CHECK | 5.6M ; LIANG | As 7c | CHECK | 3.8M ; MATEOS | Ks 3s | BET 140K | 3.3M || BOARD: Jh 2s Jc ; POT: 700,000
+[0:19:52] CORNELL | 5s 5d | CALL 140K | 5.5M ; LIANG | As 7c | CHECK | 3.8M ; MATEOS | Ks 3s | BET 140K | 3.3M || BOARD: Jh 2s Jc ; POT: 840,000
+[0:19:54] CORNELL | 5s 5d | CALL 140K | 5.5M ; LIANG | ?? ?? | FOLD ; MATEOS | Ks 3s | BET 140K | 3.3M || BOARD: Jh 2s Jc ; POT: 840,000
+[0:19:56] CORNELL | 5s 5d || 5.5M ; MATEOS | Ks 3s || 3.3M || BOARD: Jh 2s Jc ; POT: 840,000
+[0:20:00] -
+[0:20:02] CORNELL | 5s 5d || 5.5M ; MATEOS | Ks 3s || 3.3M || BOARD: Jh 2s Jc 3c ; POT: 840,000
+[0:20:08] CORNELL | 5s 5d | CHECK | 5.5M ; MATEOS | Ks 3s | | 3.3M || BOARD: Jh 2s Jc 3c ; POT: 840,000
+[0:20:12] CARDS | ACTION | STACK ; ---|---|--- || 
+[0:20:14] ---|---|--- || 
+[0:20:16] CORNELL | 5s 5d || 5.5M ; MATEOS | Ks 3s || 3.3M || BOARD: Jh 2s Jc 3c 8h ; POT: 840,000
+[0:20:38] CORNELL | 5s 5d | BET 285K | 5.2M ; MATEOS | Ks 3s | | 3.3M || BOARD: Jh 2s Jc 3c 8h ; POT: 1,125,000
+[0:21:16] CORNELL | 5s 5d | BET 285K | 5.2M ; MATEOS | Ks 3s | RAISE TO 2.2M | 1.1M || BOARD: Jh 2s Jc 3c 8h ; POT: 3,325,000
+[0:21:38] CORNELL | 5s 5d | FOLD | 5.2M ; MATEOS | Ks 3s | +825K | 4.4M || BOARD: Jh 2s Jc 3c 8h ; POT: 3,325,000
+[0:21:40] CORNELL | 5s 5d | | 5.2M ; MATEOS | Ks 3s | ✓ | 4.4M || BOARD: Jh 2s Jc 3c 8h ; POT: 3,325,000
+[0:21:42] CORNELL | 5s 5d | | 5.2M ; MATEOS | Ks 3s | | 4.4M || BOARD: Jh 2s Jc 3c 8h ; POT: 3,325,000
+[0:21:44] -
+[0:21:48] TABLE: HEADER: BLINDS 40,000/80,000 ; LIANG 3,770,000 SB ; JAFFE 7,735,000 BB ; MATEOS 4,375,000 ; CORNELL 5,175,000 D ||  GG POKER
+[0:22:28] JAFFE | As Td | | 7.6M ; MATEOS | Ac 9d | RAISE TO 160K | 4.2M || POT: 360,000
+[0:22:32] JAFFE | As Td | | 7.6M ; MATEOS | As 9d | RAISE TO 160K | 4.2M || POT: 360,000
+[0:22:38] JAFFE | As Td | CALL 80,000 | 7.5M ; MATEOS | As 9d | RAISE TO 160K | 4.2M || POT: 440,000
+[0:22:40] JAFFE | As Td | | 7.5M ; MATEOS | Ac 9d | | 4.2M || POT: 440,000
+[0:22:42] -
+[0:22:44] JAFFE | As Td || 7.5M ; MATEOS | Ac 9d || 4.2M || POT: 440,000
+[0:22:46] JAFFE | As Td | | 7.5M ; MATEOS | As 9d | | 4.2M || BOARD: 9s 7c 5h ; POT: 440,000
+[0:22:48] JAFFE | As Td || 7.5M ; MATEOS | Ac 9d || 4.2M || BOARD: 9s 7c 5h ; POT: 440,000
+[0:22:50] JAFFE | As Td | CHECK | 7.5M ; MATEOS | Ac 9d | | 4.2M || BOARD: 9s 7c 5h ; POT: 440,000
+[0:23:00] JAFFE | As Td | CHECK | 7.5M ; MATEOS | As 9d | | 4.2M || BOARD: 9s 7c 5h ; POT: 440,000
+[0:23:04] JAFFE | As Td | CHECK | 7.5M ; MATEOS | Ac 9d | | 4.2M || BOARD: 9s 7c 5h ; POT: 440,000
+[0:23:16] JAFFE | As Td | CHECK | 7.5M ; MATEOS | Ac 9d | BET 325K | 3.9M || BOARD: 9s 7c 5h ; POT: 765,000
+[0:23:20] JAFFE | As Td | CALL 325K | 7.2M ; MATEOS | As 9d | BET 325K | 3.9M || BOARD: 9s 7c 5h ; POT: 1,090,000
+[0:23:22] JAFFE | As | Td | | 7.2M ; MATEOS | Ac | 9d | | 3.9M || BOARD: 9s 7c 5h ; POT: 1,090,000
+[0:23:24] -
+[0:23:26] JAFFE | As Td || 7.2M ; MATEOS | As 9d || 3.9M || BOARD: 9s 7c 5h 9c ; POT: 1,090,000
+[0:23:30] JAFFE | As Td | CHECK | 7.2M ; MATEOS | As 9d | | 3.9M || BOARD: 9s 7c 5h 9c ; POT: 1,090,000
+[0:23:32] JAFFE | As Td | CHECK | 7.2M ; MATEOS | Ac 9d | | 3.9M || BOARD: 9s 7c 5h 9c ; POT: 1,090,000
+[0:23:46] JAFFE | As Td | CHECK | 7.2M ; MATEOS | As 9d | | 3.9M || BOARD: 9s 7c 5h 9c ; POT: 1,090,000
+[0:23:48] JAFFE | As Td | CHECK | 7.2M ; MATEOS | Ac 9d || 3.9M || BOARD: 9s 7c 5h 9c ; POT: 1,090,000
+[0:23:50] JAFFE | As Td | CHECK | 7.2M ; MATEOS | Ac 9d | | 3.9M || BOARD: 9s 7c 5h 9c ; POT: 1,090,000
+[0:23:52] JAFFE | As Td | CHECK | 7.2M ; MATEOS | Ac 9d | BET 825K | 3.1M || BOARD: 9s 7c 5h 9c ; POT: 1,915,000
+[0:23:56] JAFFE | As Td | CHECK | 7.2M ; MATEOS | As 9d | BET 825K | 3.1M || BOARD: 9s 7c 5h 9c ; POT: 1,915,000
+[0:24:06] JAFFE | As Td | CALL 825K | 6.3M ; MATEOS | As 9d | BET 825K | 3.1M || BOARD: 9s 7c 5h 9c ; POT: 2,740,000
+[0:24:08] -
+[0:24:12] JAFFE | As Td || 6.3M ; MATEOS | As 9d || 3.1M || BOARD: 9s 7c 5h 9c Jd ; POT: 2,740,000
+[0:24:14] JAFFE | As Td | CHECK | 6.3M ; MATEOS | Ac 9d | | 3.1M || BOARD: 9s 7c 5h 9c Jd ; POT: 2,740,000
+[0:24:16] JAFFE | As Td | CHECK | 6.3M ; MATEOS | As 9d | | 3.1M || BOARD: 9s 7c 5h 9c Jd ; POT: 2,740,000
+[0:24:26] JAFFE | As Td | CHECK | 6.3M ; MATEOS | Ac 9d | | 3.1M || BOARD: 9s 7c 5h 9c Jd ; POT: 2,740,000
+[0:24:28] JAFFE | As Td | CHECK | 6.3M ; MATEOS | As 9d | BET 2.9M | 165K || BOARD: 9s 7c 5h 9c Jd ; POT: 5,640,000
+[0:24:30] JAFFE | As Td | CHECK | 6.3M ; MATEOS | Ac 9d | BET 2.9M | 165K || BOARD: 9s 7c 5h 9c Jd ; POT: 5,640,000
+[0:24:36] JAFFE | As Td | CHECK | 6.3M ; MATEOS | As 9d | BET 2.9M | 165K || BOARD: 9s 7c 5h 9c Jd ; POT: 5,640,000
+[0:24:44] JAFFE | As Td | CHECK | 6.3M ; MATEOS | Ac 9d | BET 2.9M | 165K || BOARD: 9s 7c 5h 9c Jd ; POT: 5,640,000
+[0:25:00] JAFFE | As Td | FOLD | 6.3M ; MATEOS | As 9d | +1.43M | 5.8M || BOARD: 9s 7c 5h 9c Jd ; POT: 5,640,000
+[0:25:02] JAFFE | As Td | BB | 6.3M ; MATEOS | Ac 9d | +1.43M | 5.8M || BOARD: 9s 7c 5h 9c Jd ; POT: 5,640,000
+[0:25:04] JAFFE | As Td | | 6.3M ; MATEOS | Ac 9d | ✓ | 5.8M +1.43M || BOARD: 9s 7c 5h 9c Jd ; POT: 5,640,000
+[0:25:06] JAFFE | As Td | | 6.3M ; MATEOS | Ac 9d | | 5.8M || BOARD: 9s 7c 5h 9c Jd ; POT: 5,640,000
+[0:25:08] -
+[0:25:12] TABLE: HEADER: BLINDS 40,000/80,000 ; LIANG 3,730,000 D ; JAFFE 6,345,000 SB ; MATEOS 5,805,000 BB ; CORNELL 5,175,000 ||  GG POKER
+[0:25:38] MATEOS | Jh 7c ; JAFFE | Kh Kc | 3-BET TO 580K | 5.8M ; CORNELL | Ac 6c | RAISE TO 175K | 5M || POT: 915,000
+[0:25:40] MATEOS | Jh 7c | | 5.6M ; JAFFE | Kh Kc | 3-BET TO 580K | 5.8M ; CORNELL | Ac 6c | RAISE TO 175K | 5M || POT: 915,000
+[0:25:42] MATEOS | Jh 7c | FOLD | 5.6M ; JAFFE | Kh Kc | 3-BET TO 580K | 5.8M ; CORNELL | Ac 6c | RAISE TO 175K | 5M || POT: 915,000
+[0:25:44] JAFFE | Kh Kc | 3-BET TO 580K | 5.8M ; CORNELL | Ac 6c | RAISE TO 175K | 5M || POT: 915,000
+[0:25:54] JAFFE | Kh Kc | 3-BET TO 580K | 5.8M ; CORNELL | Ac 6c | CALL 405K | 4.6M || POT: 1,320,000
+[0:25:56] JAFFE | Kh Kc || 5.8M ; CORNELL | Ac 6c || 4.6M || POT: 1,320,000
+[0:26:02] -
+[0:26:06] JAFFE | Kh Kc || 5.8M ; CORNELL | Ac 6c || 4.6M || BOARD: 3c 2d 4h ; POT: 1,320,000
+[0:26:14] JAFFE | Kh Kc ; CORNELL | Ac 6c || 4.6M || BOARD: 3c 2d 4h ; POT:
+[0:26:16] JAFFE | Kh Kc | BET 550K | 5.2M ; CORNELL | Ac 6c | | 4.6M || BOARD: 3c 2d 4h ; POT: 1,870,000
+[0:26:32] JAFFE | Kh Kc | BET 550K | 5.2M ; CORNELL | Ac 6c | CALL 550K | 4M || BOARD: 3c 2d 4h ; POT: 2,420,000
+[0:26:34] JAFFE | Kh Kc | | 5.2M ; CORNELL | Ac 6c | | 4M || BOARD: 3c 2d 4h ; POT: 2,420,000
+[0:26:36] -
+[0:26:38] JAFFE | Kh Kc || 5.2M ; CORNELL | Ac 6c || 4M || BOARD: 3c 2d 4h 5d ; POT: 2,420,000
+[0:26:46] JAFFE | Kh Kc | CHECK | 5.2M ; CORNELL | Ac 6c | | 4M || BOARD: 3c 2d 4h 5d ; POT: 2,420,000
+[0:26:50] -
+[0:26:52] JAFFE | Kh Kc || 5.2M ; CORNELL | Ac 6c || 4M || BOARD: 3c 2d 4h 5d 4s ; POT: 2,420,000
+[0:27:20] JAFFE | Kh Kc || 5 ; CORNELL | Ac 6c || 4M || BOARD: 3c 2d 4h 5d 4s
+[0:27:22] JAFFE | Kh Kc | BET 400K | 4.8M ; CORNELL | Ac 6c | | 4M || BOARD: 3c 2d 4h 5d 4s ; POT: 2,820,000
+[0:27:36] JAFFE | Kh Kc | BET 400K | 4.8M ; CORNELL | Ac 6c || BOARD: 3c 2d 4h 5d 4s ; POT:
+[0:27:38] JAFFE | Kh Kc | BET 400K | 4.8M ; CORNELL | Ac 6c | RAISE TO 1.7M | 2.3M || BOARD: 3c 2d 4h 5d 4s ; POT: 4,520,000
+[0:27:46] JAFFE | Kh Kc | FOLD | 4.8M ; CORNELL | Ac 6c | +1.69M | 6.9M || BOARD: 3c 2d 4h 5d 4s ; POT: 4,520,000
+[0:27:48] JAFFE | Kh Kc | | 4.8M ; CORNELL | Ac 6c | | 6.9M || BOARD: 3c 2d 4h 5d 4s ; POT: 4,520,000
+[0:27:50] JAFFE | Kh Kc |  | 4.8M ; CORNELL | Ac 6c | +1.69M | 6.9M || BOARD: 3c 2d 4h 5d 4s ; POT: 4,520,000
+[0:27:52] -
+[0:27:54] TABLE: HEADER: BLINDS 40,000 / 80,000 ; LIANG 3,730,000 D ; JAFFE 4,815,000 ; MATEOS 5,645,000 SB ; CORNELL 6,865,000 BB || 
+[0:28:34] LIANG | Kd 5s | | 3.6M ; MATEOS | Jd 5d | RAISE TO 200K | 6.5M || POT: 450,000
+[0:28:36] TABLE: HEADER: BLINDS 50K/100K ; LIANG 3,780,000 BB ; JAFFE 4,365,000 ; MATEOS 6,745,000 D ; CORNELL 6,165,000 SB ||  EVENT #6 - $25K NLH
+[0:28:38] LIANG | Kd 5s |  | 3.6M ; MATEOS | Jd 5d | RAISE TO 200K | 6.5M || POT: 450,000
+[0:28:40] LIANG | Kd 5s | CALL 100K | 3.5M ; MATEOS | Jd 5d | RAISE TO 200K | 6.5M || POT: 550,000
+[0:28:42] LIANG | Kd 5s | | 3.5M ; MATEOS | Jd 5d | | 6.5M || POT: 550,000
+[0:28:44] -
+[0:28:48] LIANG | Kd 5s || 3.5M ; MATEOS | Jd 5d || 6.5M || BOARD: Kh 5c 8d ; POT: 550,000
+[0:28:50] LIANG | Kd 5s | CHECK | 3.5M ; MATEOS | Jd 5d | | 6.5M || BOARD: Kh 5c 8d ; POT: 550,000
+[0:29:08] LIANG | Kd 5s | CHECK | 3.5M ; MATEOS | Jd 5d | BET 135K | 6.4M || BOARD: Kh 5c 8d ; POT: 685,000
+[0:29:24] LIANG | Kd 5s | RAISE TO 465K | 3M ; MATEOS | Jd 5d | BET 135K | 6.4M || BOARD: Kh 5c 8d ; POT: 1,150,000
+[0:29:28] LIANG | Kd 5s | RAISE TO 465K | 3M ; MATEOS | Jd 5d | BE || BOARD: Kh 5c 8d ; POT: 1,
+[0:29:30] LIANG | Kd 5s | RAISE TO 465K | 3M ; MATEOS | Jd 5d | CALL 330K | 6.1M || BOARD: Kh 5c 8d ; POT: 1,480,000
+[0:29:32] LIANG | Kd 5s || 3M ; MATEOS | Jd 5d || 6.1M || BOARD: Kh 5c 8d ; POT: 1,480,000
+[0:29:36] -
+[0:29:38] LIANG | Kd 5s || 3M ; MATEOS | Jd 5d || 6.1M || BOARD: Kh 5c 8d 7s ; POT: 1,480,000
+[0:29:42] LIANG | Kd 5s | CHECK | 3M ; MATEOS | Jd 5d | | 6.1M || BOARD: Kh 5c 8d 7s ; POT: 1,480,000
+[0:29:48] LIANG | Kd 5s | CHECK | 3M ; MATEOS | Jd 5d | CHECK | 6.1M || BOARD: Kh 5c 8d 7s ; POT: 1,480,000
+[0:29:50] -
+[0:29:52] LIANG | Kd 5s || 3M ; MATEOS | Jd 5d || 6.1M || BOARD: Kh 5c 8d 7s Js ; POT: 1,480,000
+[0:30:06] LIANG | Kd 5s | | 3M ; MATEOS | Jd 5d | | 6.1M || BOARD: Kh 5c 8d 7s Js ; POT: 1,480,000
+[0:30:08] LIANG | Kd 5s | BB | 3M ; MATEOS | Jd 5d | D | 6.1M || BOARD: Kh 5c 8d 7s Js ; POT: 1,480,000
+[0:30:12] LIANG | Kd 5s || 3M ; MATEOS | Jd 5d || 6.1M || BOARD: Kh 5c 8d 7s Js ; POT: 1,480,000
+[0:30:28] LIANG | Kd 5s | BET 1.77M | 1.2M ; MATEOS | Jd 5d | | 6.1M || BOARD: Kh 5c 8d 7s Js ; POT: 3,250,000
+[0:31:08] LIANG | Kd 5s | BET 1.77M | 1.2M ; MATEOS | Jd 5d | | 4 || BOARD: Kh 5c 8d 7s Js ; POT:
+[0:31:10] LIANG | Kd 5s | ✓ | 6.3M ; MATEOS | Jd 5d | | 4.3M || BOARD: Kh 5c 8d 7s Js ; POT: 5,020,000
+[0:31:24] -
+[0:31:50] JAMES | ?? ?? ; JESSE K | ?? ?? ; LONG N | ?? ?? || 
+[0:31:56] -
+[0:32:28] LIANG | Kd 9c | | 5.9M || POT: 300,000
+[0:32:30] TABLE: HEADER: BLINDS 60K/120K | BB ANTE 120K ; LIANG 5,925,000 D ; JAFFE 2,035,000 ; MATEOS 5,435,000 SB ; CORNELL 7,460,000 BB ||  EVENT #6 - $25K NLH
+[0:32:36] LIANG | Kd 9c | ?? | 5.9M || POT: 300,000
+[0:32:38] JAFFE | Js 7s ; LIANG | Kd 9c | RAISE TO 240K | 5.7M || POT: 540,000
+[0:32:40] JAFFE | Js 7s | | 2M ; LIANG | Kd 9c | RAISE TO 240K | 5.7M || POT: 540,000
+[0:32:42] MATEOS | Kc 9h ; LIANG | Kd 9c | RAISE TO 240K | 5.7M || POT: 540,000
+[0:32:44] CORNELL | Ac Tc ; LIANG | Kd 9c | RAISE TO 240K | 5.7M || POT: 540,000
+[0:32:46] CORNELL | Ac Tc |  | 7.2M ; LIANG | Kd 9c | RAISE TO 240K | 5.7M || POT: 540,000
+[0:32:54] CORNELL | Ac Tc | CALL 120K | 7.1M ; LIANG | Kd 9c | RAISE TO 240K | 5.7M || POT: 660,000
+[0:32:56] CORNELL | Ac Tc || 7.1M ; LIANG | Kd 9c || 5.7M || POT: 660,000
+[0:33:02] -
+[0:33:06] CORNELL | Ac Tc || 7.1M ; LIANG | Kd 9c || 5.7M || BOARD: 8s Ad 2c ; POT: 660,000
+[0:33:08] CORNELL | Ac Tc | CHECK | 7.1M ; LIANG | Kd 9c | | 5.7M || BOARD: 8s Ad 2c ; POT: 660,000
+[0:33:18] CORNELL | Ac Tc | CHECK | 7.1M ; LIANG | Kd 9c | BET 225K | 5.5M || BOARD: 8s Ad 2c ; POT: 885,000
+[0:33:22] CORNELL | Ac Tc | CALL 225K | 6.9M ; LIANG | Kd 9c | BET 225K | 5.5M || BOARD: 8s Ad 2c ; POT: 1,110,000
+[0:33:24] CORNELL | Ac Tc | | 6.9M ; LIANG | Kd 9c | | 5.5M || BOARD: 8s Ad 2c 2d ; POT: 1,110,000
+[0:33:26] -
+[0:33:30] CORNELL | Ac Tc || 6.9M ; LIANG | Kd 9c || 5.5M || BOARD: 8s Ad 2c 2d ; POT: 1,110,000
+[0:33:32] CORNELL | Ac Tc | CHECK | 6.9M ; LIANG | Kd 9c | | 5.5M || BOARD: 8s Ad 2c 2d ; POT: 1,110,000
+[0:33:38] CORNELL | Ac Tc | CHECK | 6.9M ; LIANG | Kd 9c | CHECK | 5.5M || BOARD: 8s Ad 2c 2d ; POT: 1,110,000
+[0:33:40] -
+[0:33:44] CORNELL | Ac Tc || 6.9M ; LIANG | Kd 9c || 5.5M || BOARD: 8s Ad 2c 2d Kh ; POT: 1,110,000
+[0:33:54] CORNELL | Ac Tc | | 6.9M ; LIANG | Kd 9c | | 5.5M || BOARD: 8s Ad 2c 2d Kh ; POT: 1,110,000
+[0:33:56] -
+[0:34:08] CORNELL | Ac Tc | BET 250K | 6.6M ; LIANG | Kd 9c | | 5.5M || BOARD: 8s Ad 2c 2d Kh ; POT: 1,360,000
+[0:34:12] CORNELL | Ac Tc | +52 | 8M ; LIANG | Kd 9c | FOLD | 5.5M || BOARD: 8s Ad 2c 2d Kh ; POT: 1,360,000
+[0:34:14] CORNELL | Ac Tc | +525K | 8M ; LIANG | Kd 9c | | 5.5M || BOARD: 8s Ad 2c 2d Kh ; POT: 1,360,000
+[0:34:16] CORNELL | Ac Tc | | 8M ; LIANG | Kd 9c | | 5.5M || BOARD: 8s Ad 2c 2d Kh ; POT: 1,360,000
+[0:34:18] TABLE: HEADER: BLINDS 60K / 120K | BB ANTE 120K ; LIANG 5,925 BB ; JAFFE 2,035,000 ; MATEOS 5,435 D ; CORNELL 7,460 SB || 
+[0:34:18] -
+[0:34:24] TABLE: HEADER: BLINDS 60K / 120K | BB ANTE 120K ; LIANG 5,460,000 BB ; JAFFE 2,035,000 ; MATEOS 5,375,000 D ; CORNELL 7,985,000 SB ||  POKER
+[0:34:28] TYLER CORNE[...] | LOS ANGELES, CA | ATTENDED SAN DIEGO STAT[...] | 2ND LIVE WSOP FINAL TABL[...] | FAVORITE TV SHOW: SQUID[...] || 
+[0:34:30] TYLER CORNE | LOS ANGELES, CA | ATTENDED SAN DIEGO STATE | 2ND LIVE WSOP FINAL TABLE | FAVORITE TV SHOW: SQUID || 
+[0:34:32] -
+[0:34:56] MATEOS | Ad Qh | | 5.4M || POT: 300,000
+[0:35:02] CORNELL | ?? ?? ; MATEOS | Ad Qh || POT: 54
+[0:35:04] CORNELL | 8s 5h ; MATEOS | Ad Qh | RAISE TO 240K | 5.1M || POT: 540,000
+[0:35:06] CORNELL | 8s 5h |  | 7.9M ; MATEOS | Ad Qh | RAISE TO 240K | 5.1M || POT: 540,000
+[0:35:10] LIANG | ?? ?? ; CORNELL | 8s 5h | | 7.9M ; MATEOS | Ad Qh | RAISE TO 240K | 5.1M || POT: 540,000
+[0:35:12] LIANG | Ac Ah ; MATEOS | Ad Qh | RAISE TO 240K | 5.1M || POT: 540,000
+[0:35:14] LIANG | Ah Ac | | 5.2M ; MATEOS | Ad Qh | RAISE TO 240K | 5.1M || POT: 540,000
+[0:35:40] LIANG | Ah Ac | 3-BET TO 865K | 4.5M ; MATEOS | Ad Qh | RAISE TO 240K | 5.1M || POT: 1,285,000
+[0:36:00] LIANG | Ah Ac | 3-BET TO 865K | 4.5M ; MATEOS | Ad Qh | CALL 625K | 4.5M || POT: 1,910,000
+[0:36:02] LIANG | Ah Ac || 4.5M ; MATEOS | Ad Qh || 4.5M || POT: 1,910,000
+[0:36:10] -
+[0:36:16] LIANG | Ah Ac | | 4.5M ; MATEOS | Ad Qh | | 4.5M || BOARD: Jh Jd Tc ; POT: 1,910,000
+[0:36:18] LIANG | Ah Ac || 4.5M ; MATEOS | Ad Qh || 4.5M || BOARD: Jh Jd Tc ; POT: 1,910,000
+[0:36:34] LIANG | Ah Ac | | 4.5M ; MATEOS | Ad Qh | | 4.5M || BOARD: Jh Jd Tc ; POT: 1,910,000
+[0:36:36] LIANG | Ah Ac | BB | 4.5M ; MATEOS | Ad Qh | D | 4.5M || BOARD: Jh Jd Tc ; POT: 1,910,000
+[0:36:38] LIANG | Ah Ac | BET 480K | 4M ; MATEOS | Ad Qh | | 4.5M || BOARD: Jh Jd Tc ; POT: 2,390,000
+[0:36:46] LIANG | Ah Ac | BET 480K | 4M ; MATEOS | Ad Qh | CALL 480K | 4M || BOARD: Jh Jd Tc ; POT: 2,870,000
+[0:36:48] LIANG | Ah Ac || 4M ; MATEOS | Ad Qh || 4M || BOARD: Jh Jd Tc ; POT: 2,870,000
+[0:36:50] LIANG | Ah Ac | | 4M ; MATEOS | Ad Qh | | 4M || BOARD: Jh Jd Tc ; POT: 2,870,000
+[0:36:52] -
+[0:36:54] LIANG | Ah Ac || 4M ; MATEOS | Ad Qh || 4M || BOARD: Jh Jd Tc 9d ; POT: 2,870,000
+[0:37:02] LIANG | Ah Ac | CHECK | 4M ; MATEOS | Ad Qh | | 4M || BOARD: Jh Jd Tc 9d ; POT: 2,870,000
+[0:37:10] -
+[0:37:14] LIANG | Ah Ac || 4M ; MATEOS | Ad Qh || 4M || BOARD: Js Jd Tc 9d 9h ; POT: 2,870,000
+[0:37:16] LIANG | Ah Ac || 4M ; MATEOS | Ad Qh || 4M || BOARD: Jh Jd Tc 9d 9h ; POT: 2,870,000
+[0:37:26] LIANG | Ah Ac | BET 600K | 3.4M ; MATEOS | Ad Qh | | 4M || BOARD: Jh Jd Tc 9d 9h ; POT: 3,470,000
+[0:37:34] LIANG | Ah Ac | BET 600K | 3.4M ; MATEOS | Ad Qh || BOARD: Jh Jd Tc 9d 9h ; POT:
+[0:37:36] LIANG | Ah Ac | | 3 ; MATEOS | Ad Qh | | 3.4M || BOARD: Jh Jd Tc 9d 9h ; POT: 4,070,000
+[0:37:38] LIANG | Ah Ac | ✓ | 7.5M ; MATEOS | Ad Qh | | 3.4M || BOARD: Jh Jd Tc 9d 9h ; POT: 4,070,000
+[0:37:40] -
+[0:37:42] TABLE: HEADER: BLINDS 60K/120K | BB ANTE 120K ; LIANG 7,465,000 SB ; JAFFE 2,035,000 BB ; MATEOS 3,430,000 ; CORNELL 7,925,000 D || 
+[0:38:16] CORNELL | Ad 2c || 7.3M ; JAFFE | Kd 7h || 1.7M || POT: 660,000
+[0:38:18] TABLE: HEADER: BLINDS 60K/120K | BB ANTE 120K ; LIANG 7,825,000 ; JAFFE 1,915,000 D ; MATEOS 3,490,000 SB ; CORNELL 7,625,000 BB ||  EVENT #6 - $25K NLH
+[0:38:20] -
+[0:38:24] CORNELL | Ad 2c | | 7.3M ; JAFFE | Kd 7h | | 1.7M || BOARD: Jc 2d 8s ; POT: 660,000
+[0:38:28] CORNELL | Ad 2c | CHECK | 7.3M ; JAFFE | Kd 7h | | 1.7M || BOARD: Jc 2d 8s ; POT: 660,000
+[0:38:40] CORNELL | Ad 2c | CHECK | 7.3M ; JAFFE | Kd 7h | BET 120K | 1.6M || BOARD: Jc 2d 8s ; POT: 780,000
+[0:38:48] CORNELL | Ad 2c | | 7 ; JAFFE | Kd 7h | BET 120K | 1.6M || BOARD: Jc 2d 8s ; POT: 7
+[0:38:50] CORNELL | Ad 2c | CALL 120K | 7.1M ; JAFFE | Kd 7h | BET 120K | 1.6M || BOARD: Jc 2d 8s ; POT: 900,000
+[0:38:52] CORNELL | Ad 2c || 7.1M ; JAFFE | Kd 7h || 1.6M || BOARD: Jc 2d 8s ; POT: 900,000
+[0:38:54] CORNELL | Ad 2c | | 7.1M ; JAFFE | Kd 7h | | 1.6M || BOARD: Jc 2d 8s ; POT: 900,000
+[0:38:56] -
+[0:39:00] CORNELL | Ad 2c || 7.1M ; JAFFE | Kd 7h || 1.6M || BOARD: Jc 2d 8s Ah ; POT: 900,000
+[0:39:02] CORNELL | Ad 2c | CHECK | 7.1M ; JAFFE | Kd 7h | | 1.6M || BOARD: Jc 2d 8s Ah ; POT: 900,000
+[0:39:28] CORNELL | Ad 2c | CHECK | 7.1M ; JAFFE | Kd 7h | BET 475K | 1.1M || BOARD: Jc 2d 8s Ah ; POT: 1,375,000
+[0:39:46] CORNELL | Ad 2c | CALL 475K | 6.7M ; JAFFE | Kd 7h | BET 475K | 1.1M || BOARD: Jc 2d 8s Ah ; POT: 1,850,000
+[0:39:48] CORNELL | Ad 2c || 6.7M ; JAFFE | Kd 7h || 1.1M || BOARD: Jc 2d 8s Ah ; POT: 1,850,000
+[0:39:50] CORNELL | Ad 2c | | 6.7M ; JAFFE | Kd 7h | | 1.1M || BOARD: Jc 2d 8s Ah ; POT: 1,850,000
+[0:39:52] -
+[0:39:54] CORNELL | Ad 2c | | 6.7M ; JAFFE | Kd 7h | | 1.1M || BOARD: Jc 2d 8s Ah Tc ; POT: 1,850,000
+[0:39:56] CORNELL | Ad 2c || 6.7M ; JAFFE | Kd 7h || 1.1M || BOARD: Jc 2d 8s Ah Tc ; POT: 1,850,000
+[0:39:58] CORNELL | Ad 2c | CHECK | 6.7M ; JAFFE | Kd 7h | | 1.1M || BOARD: Jc 2d 8s Ah Tc ; POT: 1,850,000
+[0:40:06] CORNELL | Ad 2c | CHECK | 6.7M ; JAFFE | Kd 7h | BET 900K | 180K || BOARD: Jc 2d 8s Ah Tc ; POT: 2,750,000
+[0:40:22] CORNELL | Ad 2c | CALL 900K | 5.8M ; JAFFE | Kd 7h | BET 900K | 180K || BOARD: Jc 2d 8s Ah Tc ; POT: 3,650,000
+[0:40:24] CORNELL | Ad 2c || 5.8M ; JAFFE | Kd 7h || 180K || BOARD: Jc 2d 8s Ah Tc ; POT: 3,650,000
+[0:40:26] CORNELL | Ad 2c | +1.8M | 9.4M ; JAFFE | Kd 7h | | 180K || BOARD: Jc 2d 8s Ah Tc ; POT: 3,650,000
+[0:40:34] CORNELL | Ad 2c | ✓ | 9.4M ; JAFFE | Kd 7h | | 180K || BOARD: Jc 2d 8s Ah Tc ; POT: 3,650,000
+[0:40:36] -
+[0:40:42] TABLE: HEADER: BLINDS 60K / 120K | BB ANTE 120K ; LIANG 7,825,000 BB ; JAFFE 180,000 ; MATEOS 3,430,000 D ; CORNELL 9,420,000 SB || 
+[0:41:34] JAFFE | ?? ?? || POT: 300,000
+[0:41:36] JAFFE | Kh 5h || POT: 300,000
+[0:41:38] JAFFE | Kh 5h | | 180K || POT: 300,000
+[0:41:44] JAFFE | Kh 5h | R || POT: 4
+[0:41:46] MATEOS | Qd 3h | - | - ; JAFFE | Kh 5h | RAISE ALL-IN 180K | - || POT: 480,000
+[0:41:48] MATEOS | Qd 3h | | 3.4M ; JAFFE | Kh 5h | RAISE ALL-IN 180K || POT: 480,000
+[0:41:50] JAFFE | Kh 5h | RAISE ALL-IN 180K || POT: 480,000
+[0:42:02] LIANG | Ac Kc ; CORNELL | ?? ?? | 3-BET TO 480K ; JAFFE | Kh 5h | RAISE ALL-IN 180K || POT: 900,000
+[0:42:04] LIANG | Ac Kc | | 7.6M ; CORNELL | ?? ?? | 3-BET TO 480K | 8.9M ; JAFFE | Kh 5h | RAISE ALL-IN 180K || POT: 900,000
+[0:42:38] LIANG | Ac Kc | 4-BET TO 1.48M | 6.2M ; CORNELL | ?? ?? | 3-BET TO 480K | 8.9M ; JAFFE | Kh 5h | RAISE ALL-IN 180K || POT: 2,260,000
+[0:42:58] -
+[0:43:06] LIANG | Ac Kc | - | 7.5M ; JAFFE | Kh 5h | ALL-IN | - || POT: 960,000
+[0:43:08] LIANG | Ac Kc || 7.5M ; JAFFE | Kh 5h | ALL-IN | - || BOARD: 3s 4s Jc ; POT: 960,000
+[0:43:10] LIANG | Ac Kc | | 7.5M ; JAFFE | Kh 5h | ALL-IN || BOARD: 3s 4s Jc ; POT: 960,000
+[0:43:12] LIANG | Ac Kc | - | 7.5M ; JAFFE | Kh 5h | ALL-IN | - || BOARD: 3s 4s Jc ; POT: 960,000
+[0:43:16] -
+[0:43:20] LIANG | Ac Kc | | 7.5M ; JAFFE | Kh 5h | ALL-IN || BOARD: 3s 4s Jc 9s ; POT: 960,000
+[0:43:22] LIANG | Ac Kc | - | 7.5M ; JAFFE | Kh 5h | ALL-IN | - || BOARD: 3s 4s Jc 9s ; POT: 960,000
+[0:43:24] -
+[0:43:28] LIANG | Ac Kc | ✓ | 8.5M +660K ; JAFFE | Kh 5h | ALL-IN | - || BOARD: 3s 4s Jc 9s 6h ; POT: 960,000
+[0:43:30] LIANG | Ac Kc | ✓ | 8.5M ; JAFFE | Kh 5h | ALL-IN | - || BOARD: 3s 4s Jc 9s 6h ; POT: 960,000
+[0:43:32] -

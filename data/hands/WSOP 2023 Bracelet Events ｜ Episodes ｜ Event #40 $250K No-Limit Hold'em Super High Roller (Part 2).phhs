@@ -1,0 +1,233 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0, 0]
+min_bet = 800000
+starting_stacks = [6300000, 42200000, 5500000, 39600000, 9700000]
+actions = ['d dh p1 Ac9c', 'd dh p2 4s4c', 'd dh p3 6d5c', 'd dh p4 JhTh', 'd dh p5 Jd5d', 'p3 f', 'p4 cbr 1600000', 'p5 f', 'p1 cbr 5500000', 'p2 f', 'p4 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #40 $250K No-Limit Hold'em Super High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 1
+players = ['BREWER', 'KABRHEL', 'KORNUTH', 'MARTIROSYAN', 'KULEV']
+finishing_stacks = [9500000, 40600000, 5500000, 38000000, 9700000]
+_time = '0:00:48'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0]
+min_bet = 800000
+starting_stacks = [9000000, 45100000, 36000000, 13200000]
+actions = ['d dh p1 8h2h', 'd dh p2 ????', 'd dh p3 ????', 'd dh p4 ????', 'p3 f', 'p4 f', 'p1 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #40 $250K No-Limit Hold'em Super High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 2
+players = ['BREWER', 'KABRHEL', 'MARTIROSYAN', 'KULEV']
+finishing_stacks = [8600000, 45500000, 36000000, 13200000]
+_time = '0:07:42'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0, 0]
+blinds_or_straddles = [400000, 800000, 0, 0]
+min_bet = 800000
+starting_stacks = [18800000, 8600000, 50200000, 25700000]
+actions = ['d dh p1 Tc4c', 'd dh p2 AcKs', 'd dh p3 AdTh', 'd dh p4 KhTd', 'p3 cbr 1800000', 'p4 f', 'p1 f', 'p2 cbr 7800000', 'p3 cc', 'p2 sm AcKs', 'p3 sm AdTh', 'd db 9s4dKc', 'd db 3s', 'd db 2s']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #40 $250K No-Limit Hold'em Super High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 3
+players = ['KULEV', 'BREWER', 'KABRHEL', 'MARTIROSYAN']
+finishing_stacks = [18400000, 16800000, 42400000, 25700000]
+_time = '0:12:30'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000, 0, 0]
+blinds_or_straddles = [500000, 1000000, 0, 0]
+min_bet = 1000000
+starting_stacks = [16400000, 48400000, 23600000, 14900000]
+actions = ['d dh p1 7s4s', 'd dh p2 Qs2d', 'd dh p3 5h4c', 'd dh p4 Ad3h', 'p3 f', 'p4 f', 'p1 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #40 $250K No-Limit Hold'em Super High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 4
+players = ['BREWER', 'KABRHEL', 'MARTIROSYAN', 'KULEV']
+finishing_stacks = [15900000, 48900000, 23600000, 14900000]
+_time = '0:16:00'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000, 0, 0]
+blinds_or_straddles = [500000, 1000000, 0, 0]
+min_bet = 1000000
+starting_stacks = [48900000, 23600000, 14900000, 15900000]
+actions = ['d dh p1 As7s', 'd dh p2 JsJd', 'd dh p3 Ks6d', 'd dh p4 8s5s', 'p3 f', 'p4 f', 'p1 cbr 22600000', 'p2 cc', 'p1 sm As7s', 'p2 sm JsJd', 'd db 4hJc5c', 'd db 7c', 'd db Ac']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #40 $250K No-Limit Hold'em Super High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 5
+players = ['KABRHEL', 'MARTIROSYAN', 'KULEV', 'BREWER']
+finishing_stacks = [26300000, 46200000, 14900000, 15900000]
+_time = '0:16:42'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000, 0, 0]
+blinds_or_straddles = [500000, 1000000, 0, 0]
+min_bet = 1000000
+starting_stacks = [24300000, 48200000, 12400000, 18400000]
+actions = ['d dh p1 ????', 'd dh p2 8h8c', 'd dh p3 QhJd', 'd dh p4 QcJh', 'p3 cbr 6400000', 'p4 f', 'p1 f', 'p2 cbr 12400000', 'p3 cc', 'p2 sm 8h8c', 'p3 sm QhJd', 'd db 8dKs4h', 'd db 5s', 'd db 6h']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #40 $250K No-Limit Hold'em Super High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 6
+players = ['KABRHEL', 'MARTIROSYAN', 'KULEV', 'BREWER']
+finishing_stacks = [23800000, 61100000, 0, 18400000]
+_time = '0:18:48'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000, 0]
+blinds_or_straddles = [500000, 1000000, 0]
+min_bet = 1000000
+starting_stacks = [60000000, 24900000, 18400000]
+actions = ['d dh p1 8s8c', 'd dh p2 9s5s', 'd dh p3 KsQc', 'p3 cbr 2000000', 'p1 cbr 18400000', 'p2 f', 'p3 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #40 $250K No-Limit Hold'em Super High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 7
+players = ['MARTIROSYAN', 'BREWER', 'KABRHEL']
+finishing_stacks = [64000000, 22900000, 16400000]
+_time = '0:21:54'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000, 0]
+blinds_or_straddles = [500000, 1000000, 0]
+min_bet = 1000000
+starting_stacks = [22900000, 16400000, 64000000]
+actions = ['d dh p1 9d7d', 'd dh p2 3s3h', 'd dh p3 Jc6h', 'p3 f', 'p1 cbr 15400000', 'p2 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #40 $250K No-Limit Hold'em Super High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 8
+players = ['BREWER', 'KABRHEL', 'MARTIROSYAN']
+finishing_stacks = [24900000, 14400000, 64000000]
+_time = '0:23:24'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000, 0]
+blinds_or_straddles = [500000, 1000000, 0]
+min_bet = 1000000
+starting_stacks = [14400000, 64000000, 24900000]
+actions = ['d dh p1 Qc2c', 'd dh p2 AsKd', 'd dh p3 5c4d', 'p3 f', 'p1 cbr 14400000', 'p2 cc', 'p1 sm Qc2c', 'p2 sm AsKd', 'd db 2sKc5s', 'd db Js', 'd db Ts']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #40 $250K No-Limit Hold'em Super High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 9
+players = ['KABRHEL', 'MARTIROSYAN', 'BREWER']
+finishing_stacks = [0, 78400000, 24900000]
+_time = '0:25:12'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1000000]
+blinds_or_straddles = [500000, 1000000]
+min_bet = 1000000
+starting_stacks = [24900000, 78400000]
+actions = ['d dh p1 Qs4s', 'd dh p2 6d4h', 'p2 cc', 'p1 cc', 'd db 2sThAs', 'p1 cc', 'p2 cbr 1000000', 'p1 cc', 'd db 9s', 'p1 cc', 'p2 cc', 'd db 2h', 'p1 cbr 21900000', 'p2 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #40 $250K No-Limit Hold'em Super High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 10
+players = ['BREWER', 'MARTIROSYAN']
+finishing_stacks = [26900000, 76400000]
+_time = '0:27:18'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1200000]
+blinds_or_straddles = [600000, 1200000]
+min_bet = 1200000
+starting_stacks = [32400000, 70900000]
+actions = ['d dh p1 KsKc', 'd dh p2 Kh6h', 'p2 cbr 2400000', 'p1 cbr 7500000', 'p2 cc', 'd db 5dKdJc', 'p1 cbr 4000000', 'p2 cc', 'd db 8s', 'p1 cc', 'p2 cbr 5000000', 'p1 cc', 'd db Td', 'p1 cc', 'p2 cc', 'p1 sm KsKc', 'p2 sm']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #40 $250K No-Limit Hold'em Super High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 11
+players = ['BREWER', 'MARTIROSYAN']
+finishing_stacks = [48900000, 54400000]
+_time = '0:31:06'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1200000]
+blinds_or_straddles = [600000, 1200000]
+min_bet = 1200000
+starting_stacks = [69300000, 34000000]
+actions = ['d dh p1 AhTs', 'd dh p2 3s3h', 'p2 cc', 'p1 cbr 4500000', 'p2 cbr 34000000', 'p1 cc', 'p2 sm 3s3h', 'p1 sm AhTs', 'd db 5c8s6h', 'd db 4h', 'd db 9h']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #40 $250K No-Limit Hold'em Super High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 12
+players = ['MARTIROSYAN', 'BREWER']
+finishing_stacks = [34100000, 69200000]
+_time = '0:35:18'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1200000]
+blinds_or_straddles = [600000, 1200000]
+min_bet = 1200000
+starting_stacks = [70400000, 32900000]
+actions = ['d dh p1 Ah7d', 'd dh p2 AdKs', 'p2 cbr 2400000', 'p1 cbr 32900000', 'p2 cc', 'p1 sm Ah7d', 'p2 sm AdKs', 'd db Kh9s5s', 'd db 8s', 'd db 6d']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #40 $250K No-Limit Hold'em Super High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 13
+players = ['BREWER', 'MARTIROSYAN']
+finishing_stacks = [103300000, 0]
+_time = '0:39:06'

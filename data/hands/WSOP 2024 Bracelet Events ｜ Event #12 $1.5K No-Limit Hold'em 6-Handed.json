@@ -1,0 +1,7765 @@
+[
+ {
+  "time": "0:02:12",
+  "variant": "NT",
+  "players": [
+   "PACHECO",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "PALAU",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   1335000,
+   11495000,
+   8050000,
+   9090000,
+   3090000,
+   22185000,
+   8940000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Jd7h",
+   "d dh p2 AsJh",
+   "d dh p3 TdTc",
+   "d dh p4 KdQh",
+   "d dh p5 7c6h",
+   "d dh p6 Js8c",
+   "d dh p7 7d5h",
+   "p3 cbr 400000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 cc",
+   "d db JcTs3d",
+   "p2 cc",
+   "p3 cbr 350000",
+   "p2 cc",
+   "d db 3h",
+   "p2 cbr 500000",
+   "p3 cc",
+   "d db 2d",
+   "p2 cbr 850000",
+   "p3 cbr 4450000",
+   "p2 cc"
+  ],
+  "pot": 11700000,
+  "error": null
+ },
+ {
+  "time": "0:10:06",
+  "variant": "NT",
+  "players": [
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "PALAU",
+   "GORDON",
+   "YEA",
+   "PACHECO"
+  ],
+  "starting_stacks": [
+   5595000,
+   14050000,
+   9090000,
+   3090000,
+   22185000,
+   8940000,
+   1235000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 As4s",
+   "d dh p2 2d2c",
+   "d dh p3 Ah9h",
+   "d dh p4 9s9d",
+   "d dh p5 Jd2h",
+   "d dh p6 AcJh",
+   "d dh p7 Qc6c",
+   "p3 cbr 400000",
+   "p4 cbr 2200000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 3100000,
+  "error": null
+ },
+ {
+  "time": "0:12:48",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "DUBE",
+   "PALAU",
+   "GORDON",
+   "YEA",
+   "PACHECO",
+   "FAN"
+  ],
+  "starting_stacks": [
+   13650000,
+   8690000,
+   3990000,
+   22185000,
+   8940000,
+   1235000,
+   5495000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Qs7d",
+   "d dh p2 Jc2h",
+   "d dh p3 9h2c",
+   "d dh p4 Ks4h",
+   "d dh p5 Qc9c",
+   "d dh p6 JhTs",
+   "d dh p7 Th4c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 400000",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "0:14:00",
+  "variant": "NT",
+  "players": [
+   "DUBE",
+   "PALAU",
+   "GORDON",
+   "YEA",
+   "PACHECO",
+   "FAN",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   8290000,
+   3990000,
+   22185000,
+   9440000,
+   1235000,
+   5495000,
+   13550000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 8s8c",
+   "d dh p2 6d5h",
+   "d dh p3 AsAc",
+   "d dh p4 6s4c",
+   "d dh p5 7d3h",
+   "d dh p6 Ts7s",
+   "d dh p7 Ks8d",
+   "p3 cbr 500000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cc",
+   "p2 f",
+   "d db AdTcTh",
+   "p1 cc",
+   "p3 cc",
+   "d db Kh",
+   "p1 cc",
+   "p3 cc",
+   "d db 5s",
+   "p1 cbr 250000",
+   "p3 cbr 850000",
+   "p1 f"
+  ],
+  "pot": 2500000,
+  "error": null
+ },
+ {
+  "time": "0:18:12",
+  "variant": "NT",
+  "players": [
+   "PALAU",
+   "GORDON",
+   "YEA",
+   "PACHECO",
+   "FAN",
+   "SPASOV",
+   "DUBE"
+  ],
+  "starting_stacks": [
+   3590000,
+   23335000,
+   9440000,
+   1235000,
+   5495000,
+   13550000,
+   7540000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 As8h",
+   "d dh p2 Jc5s",
+   "d dh p3 Jd2c",
+   "d dh p4 Qd4c",
+   "d dh p5 Qs5c",
+   "d dh p6 Js8s",
+   "d dh p7 Td4d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 3590000",
+   "p2 f"
+  ],
+  "pot": 3990000,
+  "error": null
+ },
+ {
+  "time": "0:19:30",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "PACHECO",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "PALAU"
+  ],
+  "starting_stacks": [
+   22935000,
+   9440000,
+   1235000,
+   5495000,
+   13550000,
+   7540000,
+   3990000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Js2c",
+   "d dh p2 Jd9d",
+   "d dh p3 Ac6d",
+   "d dh p4 3d2s",
+   "d dh p5 6c4d",
+   "d dh p6 9h4c",
+   "d dh p7 AsTc",
+   "p3 cbr 700000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 2200000",
+   "p1 f",
+   "p2 f",
+   "p3 cc",
+   "d db Qh5s6h",
+   "d db Qs",
+   "d db 3s"
+  ],
+  "pot": 3400000,
+  "error": null
+ },
+ {
+  "time": "0:22:48",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "PACHECO",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "PALAU",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   9040000,
+   2970000,
+   5495000,
+   13550000,
+   7540000,
+   2755000,
+   22835000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Ah5d",
+   "d dh p2 4d2h",
+   "d dh p3 9s9d",
+   "d dh p4 Js6h",
+   "d dh p5 Qs3c",
+   "d dh p6 KdJd",
+   "d dh p7 Ks8s",
+   "p3 cbr 430000",
+   "p4 f",
+   "p5 f",
+   "p6 cc",
+   "p7 cc",
+   "p1 f",
+   "p2 f",
+   "d db Kh2s5s",
+   "p3 cc",
+   "p6 cbr 425000",
+   "p7 cbr 1600000",
+   "p3 f",
+   "p6 cbr 2325000"
+  ],
+  "pot": 5715000,
+  "error": null
+ },
+ {
+  "time": "0:33:06",
+  "variant": "NT",
+  "players": [
+   "PACHECO",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "PALAU",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   1250000,
+   5475000,
+   13550000,
+   7525000,
+   4000000,
+   22925000,
+   9450000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 9s2c",
+   "d dh p2 QhJd",
+   "d dh p3 Ad8c",
+   "d dh p4 Qc2d",
+   "d dh p5 KsJh",
+   "d dh p6 6c2h",
+   "d dh p7 6s3h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 400000",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 cc",
+   "d db 5d4c7h",
+   "p2 cc",
+   "p5 cc",
+   "d db 5c",
+   "p2 cc",
+   "p5 cc",
+   "d db Td",
+   "p2 cc",
+   "p5 cbr 875000",
+   "p2 f"
+  ],
+  "pot": 1975000,
+  "error": null
+ },
+ {
+  "time": "0:36:42",
+  "variant": "NT",
+  "players": [
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "PALAU",
+   "GORDON",
+   "YEA",
+   "PACHECO"
+  ],
+  "starting_stacks": [
+   4875000,
+   13550000,
+   7525000,
+   4700000,
+   22925000,
+   9450000,
+   1150000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 QsTh",
+   "d dh p2 7d6d",
+   "d dh p3 KhQd",
+   "d dh p4 Ks3d",
+   "d dh p5 AsAd",
+   "d dh p6 Ac6h",
+   "d dh p7 Jd2d",
+   "p3 cbr 400000",
+   "p4 f",
+   "p5 cbr 1000000",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 1900000,
+  "error": null
+ },
+ {
+  "time": "0:38:18",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "DUBE",
+   "PALAU",
+   "GORDON",
+   "YEA",
+   "PACHECO",
+   "FAN"
+  ],
+  "starting_stacks": [
+   13150000,
+   7125000,
+   4700000,
+   23825000,
+   9450000,
+   1150000,
+   4775000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Ac9d",
+   "d dh p2 5d3s",
+   "d dh p3 AhJh",
+   "d dh p4 Qs8h",
+   "d dh p5 Qc5h",
+   "d dh p6 4s4h",
+   "d dh p7 9s8d",
+   "p3 cbr 400000",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 1150000",
+   "p7 f",
+   "p1 f",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 2050000,
+  "error": null
+ },
+ {
+  "time": "0:40:24",
+  "variant": "NT",
+  "players": [
+   "DUBE",
+   "PALAU",
+   "GORDON",
+   "YEA",
+   "PACHECO",
+   "FAN",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   6725000,
+   4300000,
+   23825000,
+   9450000,
+   2050000,
+   4775000,
+   13050000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 8h4d",
+   "d dh p2 Kd9s",
+   "d dh p4 AhQc",
+   "d dh p5 Qh9h",
+   "d dh p6 Jc2d",
+   "d dh p7 Ks9d",
+   "p3 f",
+   "p4 cbr 400000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "0:42:12",
+  "variant": "NT",
+  "players": [
+   "PALAU",
+   "GORDON",
+   "YEA",
+   "PACHECO",
+   "FAN",
+   "SPASOV",
+   "DUBE"
+  ],
+  "starting_stacks": [
+   3900000,
+   23825000,
+   9950000,
+   3100000,
+   4775000,
+   13050000,
+   6625000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Tc9h",
+   "d dh p2 3d2d",
+   "d dh p3 Th7h",
+   "d dh p4 AcTs",
+   "d dh p5 Js8c",
+   "d dh p6 Jc4h",
+   "d dh p7 Jh5d",
+   "p3 f",
+   "p4 cbr 400000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 cc",
+   "d db 8s3cKs",
+   "p2 cbr 500000",
+   "p4 f"
+  ],
+  "pot": 1600000,
+  "error": null
+ },
+ {
+  "time": "0:44:12",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "PACHECO",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "PALAU"
+  ],
+  "starting_stacks": [
+   24325000,
+   9950000,
+   2700000,
+   4775000,
+   13050000,
+   6625000,
+   3800000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Tc4d",
+   "d dh p2 6c5c",
+   "d dh p5 QhTs",
+   "d dh p6 Td3d",
+   "d dh p7 AdJc",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 400000",
+   "p6 f",
+   "p7 cbr 1700000",
+   "p1 f",
+   "p2 f",
+   "p5 f"
+  ],
+  "pot": 2600000,
+  "error": null
+ },
+ {
+  "time": "0:46:06",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "PACHECO",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "PALAU",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   9550000,
+   2700000,
+   4775000,
+   12650000,
+   6625000,
+   4700000,
+   24225000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Qd5c",
+   "d dh p2 Kd6h",
+   "d dh p3 7d4c",
+   "d dh p4 9d4s",
+   "d dh p5 9c2d",
+   "d dh p6 7c3s",
+   "d dh p7 2h2c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 600000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1100000,
+  "error": null
+ },
+ {
+  "time": "0:47:42",
+  "variant": "NT",
+  "players": [
+   "PACHECO",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "PALAU",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   2300000,
+   4775000,
+   12650000,
+   6625000,
+   4700000,
+   24725000,
+   9450000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Ks7d",
+   "d dh p2 8d4d",
+   "d dh p3 Qc5c",
+   "d dh p4 Kh6s",
+   "d dh p5 Ts3s",
+   "d dh p6 6d2h",
+   "d dh p7 Qh2c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 3h3d4s",
+   "p1 cc",
+   "p2 cc",
+   "d db 9s",
+   "p1 cc",
+   "p2 cc",
+   "d db 2d",
+   "p1 cc",
+   "p2 cbr 450000",
+   "p1 f"
+  ],
+  "pot": 1050000,
+  "error": null
+ },
+ {
+  "time": "0:54:00",
+  "variant": "NT",
+  "players": [
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "PALAU",
+   "GORDON",
+   "YEA",
+   "PACHECO"
+  ],
+  "starting_stacks": [
+   4575000,
+   12650000,
+   6625000,
+   4700000,
+   24725000,
+   9450000,
+   2600000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Tc9s",
+   "d dh p2 9h4d",
+   "d dh p3 8h7s",
+   "d dh p4 Kd8c",
+   "d dh p5 QcJc",
+   "d dh p6 Ac3s",
+   "d dh p7 7h7d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 500000",
+   "p6 f",
+   "p7 cbr 2375000",
+   "p1 f",
+   "p2 f",
+   "p5 cc",
+   "d db 4sTdAs",
+   "p5 cbr 225000",
+   "p7 cc",
+   "d db Kh",
+   "d db 6d"
+  ],
+  "pot": 5700000,
+  "error": null
+ },
+ {
+  "time": "0:59:06",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "DUBE",
+   "PALAU",
+   "GORDON",
+   "YEA",
+   "FAN"
+  ],
+  "starting_stacks": [
+   12250000,
+   5625000,
+   3725000,
+   27825000,
+   9450000,
+   4475000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Ad4s",
+   "d dh p2 Tc6c",
+   "d dh p4 QsJd",
+   "d dh p5 9d9c",
+   "d dh p6 Js3s",
+   "p3 f",
+   "p4 cbr 700000",
+   "p5 cc",
+   "p6 f",
+   "p1 f",
+   "p2 f",
+   "d db 3h8s2h",
+   "p4 cbr 800000",
+   "p5 cc",
+   "d db 3d",
+   "p4 cc",
+   "p5 cbr 1400000",
+   "p4 f"
+  ],
+  "pot": 4900000,
+  "error": null
+ },
+ {
+  "time": "1:02:58",
+  "variant": "NT",
+  "players": [
+   "DUBE",
+   "PALAU",
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   5125000,
+   3725000,
+   26325000,
+   11450000,
+   4475000,
+   12125000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 4d3d",
+   "d dh p2 6d5h",
+   "d dh p3 QsJc",
+   "d dh p4 9c5s",
+   "d dh p5 7h7c",
+   "d dh p6 8h2s",
+   "p3 cbr 500000",
+   "p4 f",
+   "p5 cbr 3400000",
+   "p6 f",
+   "p1 f",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 4525000,
+  "error": null
+ },
+ {
+  "time": "1:05:12",
+  "variant": "NT",
+  "players": [
+   "PALAU",
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE"
+  ],
+  "starting_stacks": [
+   3225000,
+   25825000,
+   11300000,
+   5600000,
+   12125000,
+   5000000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 9s4d",
+   "d dh p2 Qc3c",
+   "d dh p3 Jd2d",
+   "d dh p4 Js5s",
+   "d dh p5 KdQs",
+   "d dh p6 9c6d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 500000",
+   "p6 f",
+   "p1 f",
+   "p2 cc",
+   "d db Qh2sJc",
+   "p2 cc",
+   "p5 cbr 450000",
+   "p2 cbr 1200000",
+   "p5 cc",
+   "d db Qd",
+   "p2 cc",
+   "p5 cbr 1200000",
+   "p2 cbr 3600000",
+   "p5 cc",
+   "d db Jh",
+   "p2 cbr 3000000",
+   "p5 cbr 6600000",
+   "p2 cc"
+  ],
+  "pot": 24175000,
+  "error": null
+ },
+ {
+  "time": "1:13:44",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "PALAU"
+  ],
+  "starting_stacks": [
+   25775000,
+   11300000,
+   5600000,
+   12300000,
+   5000000,
+   3100000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 4h4c",
+   "d dh p2 QsQc",
+   "d dh p3 KhKd",
+   "d dh p4 7d5d",
+   "d dh p5 9s6c",
+   "d dh p6 4d2d",
+   "p3 cbr 550000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 2050000",
+   "p2 cbr 11050000",
+   "p3 cc",
+   "p1 f",
+   "d db Th7s6d",
+   "d db 3d",
+   "d db 8h"
+  ],
+  "pot": 18950000,
+  "error": null
+ },
+ {
+  "time": "1:21:28",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "PALAU",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   5450000,
+   13500000,
+   12300000,
+   5000000,
+   3100000,
+   23725000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Ks2c",
+   "d dh p2 Td5s",
+   "d dh p3 7s4s",
+   "d dh p4 As4h",
+   "d dh p5 4d3s",
+   "d dh p6 6h6c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 500000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1125000,
+  "error": null
+ },
+ {
+  "time": "1:22:12",
+  "variant": "NT",
+  "players": [
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "PALAU",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   13000000,
+   12300000,
+   5000000,
+   3100000,
+   24350000,
+   5325000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Th7h",
+   "d dh p2 Jc5c",
+   "d dh p3 KsQd",
+   "d dh p4 7s6d",
+   "d dh p5 8h6c",
+   "d dh p6 Jd7c",
+   "p3 cbr 500000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 cc",
+   "d db 4s9sJh",
+   "p2 cc",
+   "p3 cbr 500000",
+   "p2 cc",
+   "d db 2h",
+   "p2 cc",
+   "p3 cc",
+   "d db 4h",
+   "p2 cbr 750000",
+   "p3 f"
+  ],
+  "pot": 3125000,
+  "error": null
+ },
+ {
+  "time": "1:26:30",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "DUBE",
+   "PALAU",
+   "GORDON",
+   "YEA",
+   "FAN"
+  ],
+  "starting_stacks": [
+   13425000,
+   4000000,
+   3100000,
+   24350000,
+   5325000,
+   12875000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Qh2h",
+   "d dh p2 4c3h",
+   "d dh p3 9s2c",
+   "d dh p4 6c2s",
+   "d dh p5 7s6s",
+   "d dh p6 Js5d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 3750000",
+   "p2 f"
+  ],
+  "pot": 4250000,
+  "error": null
+ },
+ {
+  "time": "1:28:06",
+  "variant": "NT",
+  "players": [
+   "DUBE",
+   "PALAU",
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   3500000,
+   3100000,
+   24350000,
+   5325000,
+   12875000,
+   13925000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Qs4c",
+   "d dh p2 9s6s",
+   "d dh p3 9c4d",
+   "d dh p4 7h7d",
+   "d dh p5 8d2s",
+   "d dh p6 TsTd",
+   "p3 f",
+   "p4 cbr 500000",
+   "p5 f",
+   "p6 cc",
+   "p1 f",
+   "p2 cc",
+   "d db 6h8s3c",
+   "p2 cc",
+   "p4 cbr 425000",
+   "p6 cc",
+   "p2 f",
+   "d db Jh",
+   "p4 cc",
+   "p6 cbr 825000",
+   "p4 cc",
+   "d db 2h",
+   "p4 cc",
+   "p6 cc"
+  ],
+  "pot": 4375000,
+  "error": null
+ },
+ {
+  "time": "1:34:06",
+  "variant": "NT",
+  "players": [
+   "PALAU",
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE"
+  ],
+  "starting_stacks": [
+   2350000,
+   24350000,
+   3575000,
+   12875000,
+   16550000,
+   3375000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Js9d",
+   "d dh p2 Ks9c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 2350000",
+   "p2 f"
+  ],
+  "pot": 2850000,
+  "error": null
+ },
+ {
+  "time": "1:36:18",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "PALAU"
+  ],
+  "starting_stacks": [
+   23850000,
+   3575000,
+   12875000,
+   16550000,
+   3375000,
+   2850000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 9c2c",
+   "d dh p2 Qc3c",
+   "d dh p3 Th7h",
+   "d dh p4 Ac6d",
+   "d dh p5 Ks5d",
+   "d dh p6 Jd9s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 500000",
+   "p1 f",
+   "p2 cc",
+   "d db 7d4c6c",
+   "p2 cc",
+   "p6 cc",
+   "d db Js",
+   "p2 cbr 450000",
+   "p6 cbr 2350000",
+   "p2 f"
+  ],
+  "pot": 4175000,
+  "error": null
+ },
+ {
+  "time": "1:41:46",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "PALAU",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   2375000,
+   12875000,
+   16550000,
+   3375000,
+   4175000,
+   23725000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Kh6d",
+   "d dh p2 7h6h",
+   "d dh p3 Td3c",
+   "d dh p4 QsQc",
+   "d dh p5 9d5s",
+   "d dh p6 9s3d",
+   "p3 f",
+   "p4 cbr 500000",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 cc",
+   "d db Kc7c6c",
+   "p2 cc",
+   "p4 cbr 500000",
+   "p2 cc",
+   "d db Ts",
+   "p2 cc",
+   "p4 cbr 2375000",
+   "p2 cc",
+   "d db Tc"
+  ],
+  "pot": 7125000,
+  "error": null
+ },
+ {
+  "time": "1:47:18",
+  "variant": "NT",
+  "players": [
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "PALAU",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   9250000,
+   16550000,
+   7125000,
+   4175000,
+   23725000,
+   2250000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 7d3d",
+   "d dh p2 9h6d",
+   "d dh p3 Kd5c",
+   "d dh p4 QhTc",
+   "d dh p5 Kh2s",
+   "d dh p6 As2h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 2250000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2875000,
+  "error": null
+ },
+ {
+  "time": "1:47:54",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "DUBE",
+   "PALAU",
+   "GORDON",
+   "YEA",
+   "FAN"
+  ],
+  "starting_stacks": [
+   16050000,
+   7125000,
+   4175000,
+   23725000,
+   2875000,
+   9125000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Kh4d",
+   "d dh p2 Jc9d",
+   "d dh p3 7c2s",
+   "d dh p4 Kc5d",
+   "d dh p5 7s3d",
+   "d dh p6 7d2h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 900000",
+   "p2 cc",
+   "d db 6cKd9c",
+   "p1 cbr 750000",
+   "p2 cc",
+   "d db Ah",
+   "p1 cc",
+   "p2 cc",
+   "d db 5s",
+   "p1 cbr 1150000",
+   "p2 f"
+  ],
+  "pot": 4700000,
+  "error": null
+ },
+ {
+  "time": "1:52:18",
+  "variant": "NT",
+  "players": [
+   "DUBE",
+   "PALAU",
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   5225000,
+   4175000,
+   23725000,
+   2875000,
+   9125000,
+   17950000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 QsQd",
+   "d dh p2 JhTc",
+   "d dh p3 Ac5h",
+   "d dh p4 7s3h",
+   "d dh p5 Ts5d",
+   "d dh p6 Qc2c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 500000",
+   "p1 cbr 5225000",
+   "p2 f",
+   "p6 f"
+  ],
+  "pot": 6225000,
+  "error": null
+ },
+ {
+  "time": "1:54:12",
+  "variant": "NT",
+  "players": [
+   "PALAU",
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE"
+  ],
+  "starting_stacks": [
+   3675000,
+   23725000,
+   2875000,
+   9125000,
+   17450000,
+   6225000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 6d2s",
+   "d dh p2 Jd7c",
+   "d dh p3 Qc8h",
+   "d dh p4 9s6h",
+   "d dh p5 9c5h",
+   "d dh p6 Th4c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 f"
+  ],
+  "pot": 625000,
+  "error": null
+ },
+ {
+  "time": "1:56:20",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "PALAU"
+  ],
+  "starting_stacks": [
+   24225000,
+   2675000,
+   9075000,
+   17450000,
+   6225000,
+   3550000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p3 Ac7h",
+   "d dh p4 Kd8d",
+   "d dh p5 7d3h",
+   "p3 f",
+   "p4 cbr 6000000",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 7000000,
+  "error": null
+ },
+ {
+  "time": "1:59:30",
+  "variant": "NT",
+  "players": [
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "PALAU",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   9075000,
+   18450000,
+   6225000,
+   3550000,
+   24025000,
+   1875000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 8s3h",
+   "d dh p2 AcQh",
+   "d dh p3 Kh5s",
+   "d dh p4 9h9d",
+   "d dh p5 5d2d",
+   "d dh p6 6h2s",
+   "p3 f",
+   "p4 cbr 2000000",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 cbr 3550000",
+   "p4 cc",
+   "d db 6d7sAs",
+   "d db Kd",
+   "d db Ks"
+  ],
+  "pot": 7700000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "2:03:24",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN"
+  ],
+  "starting_stacks": [
+   22200000,
+   6225000,
+   23325000,
+   1875000,
+   8875000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 KsQd",
+   "d dh p2 Qs8h",
+   "d dh p4 Ah7s",
+   "d dh p5 KdQc",
+   "p3 f",
+   "p4 cbr 1875000",
+   "p5 cc",
+   "p1 f",
+   "p2 f",
+   "d db 5d8dKc",
+   "d db 4c",
+   "d db 6c"
+  ],
+  "pot": 4750000,
+  "error": null
+ },
+ {
+  "time": "2:06:12",
+  "variant": "NT",
+  "players": [
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   5425000,
+   23325000,
+   4850000,
+   7800000,
+   22000000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 JcTc",
+   "d dh p2 Ks9h",
+   "d dh p3 5d2h",
+   "d dh p4 7s3c",
+   "d dh p5 7d4d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 600000",
+   "p1 cbr 5425000",
+   "p2 f",
+   "p5 f"
+  ],
+  "pot": 6825000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "2:08:20",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE"
+  ],
+  "starting_stacks": [
+   22525000,
+   4850000,
+   7800000,
+   21400000,
+   6825000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Tc2s",
+   "d dh p2 Th8d",
+   "d dh p4 5h2d",
+   "d dh p5 AhJc",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 600000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "2:09:00",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   4250000,
+   7800000,
+   21400000,
+   7575000,
+   22375000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Th8s",
+   "d dh p2 KsJh",
+   "d dh p4 Qs9h",
+   "d dh p5 4h2s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 7s9d5c",
+   "p1 cbr 300000",
+   "p2 f"
+  ],
+  "pot": 1200000,
+  "error": null
+ },
+ {
+  "time": "2:10:48",
+  "variant": "NT",
+  "players": [
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   7200000,
+   21400000,
+   7575000,
+   22375000,
+   4850000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 7h5s",
+   "d dh p2 Ts5h",
+   "d dh p3 Qs4d",
+   "d dh p4 4h2c",
+   "d dh p5 Kh7c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 750000,
+  "error": null
+ },
+ {
+  "time": "2:12:06",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN"
+  ],
+  "starting_stacks": [
+   21550000,
+   7575000,
+   22375000,
+   4600000,
+   7050000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Th6s",
+   "d dh p2 Td7s",
+   "d dh p4 7c6d",
+   "d dh p5 QdJs",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 650000",
+   "p1 f",
+   "p2 cc",
+   "d db 9s3hKd",
+   "p2 cc",
+   "p5 cbr 425000",
+   "p2 f"
+  ],
+  "pot": 2175000,
+  "error": null
+ },
+ {
+  "time": "2:14:12",
+  "variant": "NT",
+  "players": [
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   6625000,
+   22375000,
+   4600000,
+   8150000,
+   21400000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Jh8d",
+   "d dh p2 Ks9h",
+   "d dh p5 Ad8c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 600000",
+   "p1 f",
+   "p2 cc",
+   "d db Kc9d9c",
+   "p2 cc",
+   "p5 cbr 450000",
+   "p2 cc",
+   "d db Th",
+   "p2 cc",
+   "p5 cc",
+   "d db 2s",
+   "p2 cc",
+   "p5 cc"
+  ],
+  "pot": 2550000,
+  "error": null
+ },
+ {
+  "time": "2:16:24",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE"
+  ],
+  "starting_stacks": [
+   23575000,
+   4600000,
+   8150000,
+   20350000,
+   6475000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Th3h",
+   "d dh p2 4h3c",
+   "d dh p4 JsTs",
+   "d dh p5 Ah5c",
+   "p3 f",
+   "p4 cbr 600000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "2:17:30",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   4000000,
+   8150000,
+   21100000,
+   6475000,
+   23425000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Th9h",
+   "d dh p2 Jc8h",
+   "d dh p3 4c2s",
+   "d dh p4 Js2c",
+   "d dh p5 7h7d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 800000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1550000,
+  "error": null
+ },
+ {
+  "time": "2:18:24",
+  "variant": "NT",
+  "players": [
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   7550000,
+   21100000,
+   6475000,
+   24175000,
+   3850000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Ts8c",
+   "d dh p2 7c4h",
+   "d dh p3 7d5h",
+   "d dh p4 8s3d",
+   "d dh p5 Ks2s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 600000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "2:19:18",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN"
+  ],
+  "starting_stacks": [
+   20500000,
+   6475000,
+   24175000,
+   4600000,
+   7400000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 8s8d",
+   "d dh p2 Kd3s",
+   "d dh p3 Kh4c",
+   "d dh p4 Ts3c",
+   "d dh p5 Qd5c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 1000000",
+   "p2 f"
+  ],
+  "pot": 1600000,
+  "error": null
+ },
+ {
+  "time": "2:20:30",
+  "variant": "NT",
+  "players": [
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   5875000,
+   24175000,
+   4600000,
+   7400000,
+   21100000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 8d4d",
+   "d dh p2 8c2s",
+   "d dh p3 Qc3h",
+   "d dh p4 7d3c",
+   "d dh p5 9d5h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 6h9hAs",
+   "p1 cc",
+   "p2 cbr 400000",
+   "p1 f"
+  ],
+  "pot": 1300000,
+  "error": null
+ },
+ {
+  "time": "2:21:54",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE"
+  ],
+  "starting_stacks": [
+   24475000,
+   4600000,
+   7400000,
+   21100000,
+   5575000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Kh4d",
+   "d dh p2 Jd5s",
+   "d dh p3 Th5c",
+   "d dh p4 Ks2h",
+   "d dh p5 8h3h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db As7cJh",
+   "p1 cbr 300000",
+   "p2 cc",
+   "d db 9s",
+   "p1 cc",
+   "p2 cc",
+   "d db Kd",
+   "p1 cbr 500000",
+   "p2 cc"
+  ],
+  "pot": 2500000,
+  "error": null
+ },
+ {
+  "time": "2:24:18",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   3200000,
+   7400000,
+   21100000,
+   5575000,
+   25875000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 6d2c",
+   "d dh p2 5s2h",
+   "d dh p3 Ts4c",
+   "d dh p4 Js6s",
+   "d dh p5 8d7h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 750000,
+  "error": null
+ },
+ {
+  "time": "2:25:18",
+  "variant": "NT",
+  "players": [
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   7550000,
+   21100000,
+   5575000,
+   25875000,
+   3050000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 7c4d",
+   "d dh p2 Qh8c",
+   "d dh p3 Js2s",
+   "d dh p4 6s5s",
+   "d dh p5 9h7d",
+   "p3 f",
+   "p4 cbr 700000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db Kc9sKd",
+   "p2 cc",
+   "p4 cbr 700000",
+   "p2 f"
+  ],
+  "pot": 2550000,
+  "error": null
+ },
+ {
+  "time": "2:27:00",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN"
+  ],
+  "starting_stacks": [
+   20100000,
+   5575000,
+   27025000,
+   3050000,
+   7400000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 9h8h",
+   "d dh p2 4d2d",
+   "d dh p3 8s2c",
+   "d dh p4 3c2s",
+   "d dh p5 Ac6c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 650000",
+   "p1 cc",
+   "p2 cc",
+   "d db TdAs5s",
+   "p1 cc",
+   "p2 cc",
+   "p5 cc",
+   "d db Jd",
+   "p1 cbr 1100000",
+   "p2 f",
+   "p5 cc",
+   "d db 8c",
+   "p1 cbr 5650000",
+   "p5 f"
+  ],
+  "pot": 10100000,
+  "error": null
+ },
+ {
+  "time": "2:32:54",
+  "variant": "NT",
+  "players": [
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   4625000,
+   27025000,
+   3050000,
+   5650000,
+   22800000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 9d7c",
+   "d dh p2 As7d",
+   "d dh p3 Kh8d",
+   "d dh p4 4c3d",
+   "d dh p5 6c2s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cbr 900000",
+   "p1 f"
+  ],
+  "pot": 1500000,
+  "error": null
+ },
+ {
+  "time": "2:34:36",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE"
+  ],
+  "starting_stacks": [
+   27325000,
+   3050000,
+   5650000,
+   22800000,
+   4325000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Th8d",
+   "d dh p2 Kd6d",
+   "d dh p3 As8c",
+   "d dh p4 Td4d",
+   "d dh p5 Ks7c",
+   "p3 f",
+   "p4 cbr 600000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "2:35:36",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   2450000,
+   5650000,
+   23550000,
+   4325000,
+   27175000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 8d3c",
+   "d dh p2 Tc6s",
+   "d dh p3 Ac7d",
+   "d dh p4 AhKh",
+   "d dh p5 6d3d",
+   "p3 cbr 600000",
+   "p4 cbr 4325000",
+   "p5 f",
+   "p1 f",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 5675000,
+  "error": null
+ },
+ {
+  "time": "2:37:00",
+  "variant": "NT",
+  "players": [
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   5050000,
+   22950000,
+   5675000,
+   27175000,
+   2300000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Th3d",
+   "d dh p2 Tc6d",
+   "d dh p3 5c4h",
+   "d dh p4 Jd8h",
+   "d dh p5 Ks2s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 2300000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 3050000,
+  "error": null
+ },
+ {
+  "time": "2:38:06",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN"
+  ],
+  "starting_stacks": [
+   22350000,
+   5675000,
+   27175000,
+   3050000,
+   4900000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Kc8c",
+   "d dh p2 Tc7s",
+   "d dh p3 QsQh",
+   "d dh p4 Jh4d",
+   "d dh p5 Qd9d",
+   "p3 cbr 600000",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 f",
+   "d db Jc2h9c",
+   "p1 cc",
+   "p3 cbr 800000",
+   "p1 cc",
+   "d db Th",
+   "p1 cc",
+   "p3 cbr 2000000",
+   "p1 cc",
+   "d db Ts",
+   "p1 cc",
+   "p3 cc"
+  ],
+  "pot": 7400000,
+  "error": null
+ },
+ {
+  "time": "2:41:30",
+  "variant": "NT",
+  "players": [
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   5075000,
+   31175000,
+   3050000,
+   4900000,
+   18950000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 6h3s",
+   "d dh p2 8c2h",
+   "d dh p3 8d4s",
+   "d dh p4 Jh3d",
+   "d dh p5 Ts5h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 750000,
+  "error": null
+ },
+ {
+  "time": "2:42:30",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE"
+  ],
+  "starting_stacks": [
+   31325000,
+   3050000,
+   4900000,
+   18950000,
+   4925000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Ah6c",
+   "d dh p2 Ks8d",
+   "d dh p4 Qd9d",
+   "d dh p5 KhJs",
+   "p3 f",
+   "p4 cbr 600000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "2:44:18",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   2450000,
+   4900000,
+   19700000,
+   4925000,
+   31175000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 5s2d",
+   "d dh p2 Jc8s",
+   "d dh p3 6c2c",
+   "d dh p4 Qd2h",
+   "d dh p5 Qc3s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 750000,
+  "error": null
+ },
+ {
+  "time": "2:45:06",
+  "variant": "NT",
+  "players": [
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   5050000,
+   19700000,
+   4925000,
+   31175000,
+   2300000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 JhTh",
+   "d dh p2 Kd5d",
+   "d dh p3 Tc4c",
+   "d dh p4 Jc8s",
+   "d dh p5 8d2s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 5050000",
+   "p2 f"
+  ],
+  "pot": 5650000,
+  "error": null
+ },
+ {
+  "time": "2:46:54",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN"
+  ],
+  "starting_stacks": [
+   19100000,
+   4925000,
+   31175000,
+   2300000,
+   5650000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 2h2d",
+   "d dh p2 Qc6h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 4625000",
+   "p2 f"
+  ],
+  "pot": 5225000,
+  "error": null
+ },
+ {
+  "time": "2:48:00",
+  "variant": "NT",
+  "players": [
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   4325000,
+   31175000,
+   2300000,
+   5650000,
+   19700000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 5h3h",
+   "d dh p2 Kc3c",
+   "d dh p3 9s2d",
+   "d dh p4 6s4h",
+   "d dh p5 Qc6d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 750000,
+  "error": null
+ },
+ {
+  "time": "2:49:24",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE"
+  ],
+  "starting_stacks": [
+   31325000,
+   2300000,
+   5650000,
+   19700000,
+   4175000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 6c3s",
+   "d dh p2 8h7s",
+   "d dh p3 7h3c",
+   "d dh p4 QhTd",
+   "d dh p5 JsJh",
+   "p3 f",
+   "p4 cbr 600000",
+   "p5 cbr 4175000",
+   "p1 f",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 5525000,
+  "error": null
+ },
+ {
+  "time": "2:50:36",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   1700000,
+   5650000,
+   19100000,
+   5525000,
+   31175000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 8s8h",
+   "d dh p2 9h2s",
+   "d dh p3 Tc8c",
+   "d dh p4 6h3c",
+   "d dh p5 3s2c",
+   "p3 cbr 600000",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 1700000",
+   "p2 f",
+   "p3 cc",
+   "d db 6dAd4c",
+   "d db As",
+   "d db Ks"
+  ],
+  "pot": 4000000,
+  "error": null
+ },
+ {
+  "time": "2:52:54",
+  "variant": "NT",
+  "players": [
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   5050000,
+   17400000,
+   5525000,
+   31175000,
+   4000000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Qh3h",
+   "d dh p2 6s6h",
+   "d dh p3 Kc4c",
+   "d dh p4 5h5c",
+   "d dh p5 QcTh",
+   "p3 f",
+   "p4 cbr 900000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db AhQs9d",
+   "p2 cc",
+   "p4 cbr 1000000",
+   "p2 f"
+  ],
+  "pot": 3250000,
+  "error": null
+ },
+ {
+  "time": "2:54:54",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN"
+  ],
+  "starting_stacks": [
+   16200000,
+   5525000,
+   32525000,
+   4000000,
+   4900000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 6d2h",
+   "d dh p2 9h6c",
+   "d dh p3 Jc2s",
+   "d dh p4 Td5c",
+   "d dh p5 QhTh",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 2500000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 3250000,
+  "error": null
+ },
+ {
+  "time": "2:57:18",
+  "variant": "NT",
+  "players": [
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   4925000,
+   32525000,
+   4000000,
+   5650000,
+   16050000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 AsAd",
+   "d dh p2 Td9s",
+   "d dh p3 8d3h",
+   "d dh p4 4h2h",
+   "d dh p5 Ts7s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 800000",
+   "p1 cbr 4925000",
+   "p2 f",
+   "p5 f"
+  ],
+  "pot": 6525000,
+  "error": null
+ },
+ {
+  "time": "2:58:42",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE"
+  ],
+  "starting_stacks": [
+   31725000,
+   4000000,
+   5650000,
+   15250000,
+   6525000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 5d3s",
+   "d dh p2 Js4s",
+   "d dh p4 As9h",
+   "d dh p5 9c7s",
+   "p3 f",
+   "p4 cbr 800000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "2:59:48",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   3200000,
+   5650000,
+   16250000,
+   6525000,
+   31525000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 As4c",
+   "d dh p2 Tc6c",
+   "d dh p3 KsKd",
+   "d dh p4 Jc9c",
+   "d dh p5 Kc2h",
+   "p3 cbr 800000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "3:01:12",
+  "variant": "NT",
+  "players": [
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   4850000,
+   17250000,
+   6525000,
+   31525000,
+   3000000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Qc2d",
+   "d dh p2 Kh3h",
+   "d dh p3 Jc9s",
+   "d dh p4 Qs6s",
+   "d dh p5 7s7c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 3000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 4000000,
+  "error": null
+ },
+ {
+  "time": "3:02:24",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN"
+  ],
+  "starting_stacks": [
+   16450000,
+   6525000,
+   31525000,
+   4000000,
+   4650000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Ts5c",
+   "d dh p2 7c4s",
+   "d dh p3 Qc3s",
+   "d dh p4 TdTc",
+   "d dh p5 Ac3d",
+   "p3 f",
+   "p4 cbr 4000000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 5000000,
+  "error": null
+ },
+ {
+  "time": "3:03:18",
+  "variant": "NT",
+  "players": [
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   5725000,
+   31525000,
+   5000000,
+   4650000,
+   16250000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Ad3d",
+   "d dh p2 7s4s",
+   "d dh p3 Kh9d",
+   "d dh p4 9h2h",
+   "d dh p5 5s4h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 5725000",
+   "p2 f"
+  ],
+  "pot": 6525000,
+  "error": null
+ },
+ {
+  "time": "3:04:18",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE"
+  ],
+  "starting_stacks": [
+   30725000,
+   5000000,
+   4650000,
+   16250000,
+   6525000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 7h6s",
+   "d dh p2 4h3d",
+   "d dh p3 KdJc",
+   "d dh p4 Ts6d",
+   "d dh p5 8s5d",
+   "p3 cbr 850000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1850000,
+  "error": null
+ },
+ {
+  "time": "3:05:36",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   4200000,
+   5650000,
+   16250000,
+   6525000,
+   30525000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 AdTc",
+   "d dh p2 Jd2d",
+   "d dh p3 Qd8s",
+   "d dh p4 6d5d",
+   "d dh p5 6s3c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 1000000",
+   "p1 cbr 4200000",
+   "p2 f",
+   "p5 f"
+  ],
+  "pot": 6000000,
+  "error": null
+ },
+ {
+  "time": "3:06:54",
+  "variant": "NT",
+  "players": [
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   4850000,
+   16250000,
+   6525000,
+   29525000,
+   6000000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 As2c",
+   "d dh p2 Qs7h",
+   "d dh p3 KhJd",
+   "d dh p4 Js9d",
+   "d dh p5 Ac9c",
+   "p3 cbr 800000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "3:07:54",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN"
+  ],
+  "starting_stacks": [
+   15450000,
+   7525000,
+   29525000,
+   6000000,
+   4650000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Kd5d",
+   "d dh p2 4c2s",
+   "d dh p3 Th7d",
+   "d dh p4 9s6c",
+   "d dh p5 AcQh",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 3000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 4000000,
+  "error": null
+ },
+ {
+  "time": "3:10:00",
+  "variant": "NT",
+  "players": [
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   6725000,
+   29525000,
+   6000000,
+   5650000,
+   15250000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 5d2h",
+   "d dh p2 Jd2d",
+   "d dh p3 6c5h",
+   "d dh p4 7c6h",
+   "d dh p5 4d3d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "3:11:06",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE"
+  ],
+  "starting_stacks": [
+   29725000,
+   6000000,
+   5650000,
+   15250000,
+   6525000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 9d7c",
+   "d dh p2 JsTs",
+   "d dh p3 Ah4h",
+   "d dh p4 Qs3c",
+   "d dh p5 Qd3s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cbr 1100000",
+   "p1 cc",
+   "d db 7s3dTh",
+   "p1 cc",
+   "p2 cbr 700000",
+   "p1 cbr 2400000",
+   "p2 cbr 4500000",
+   "p1 cc",
+   "d db 5s",
+   "d db Qh"
+  ],
+  "pot": 11600000,
+  "error": null
+ },
+ {
+  "time": "3:15:00",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   11600000,
+   5650000,
+   15250000,
+   6525000,
+   24125000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Qc6c",
+   "d dh p2 Jc3h",
+   "d dh p3 7s3s",
+   "d dh p4 Td8c",
+   "d dh p5 Qs4h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 8s2dAs",
+   "p1 cc",
+   "p2 cbr 400000",
+   "p1 f"
+  ],
+  "pot": 1600000,
+  "error": null
+ },
+ {
+  "time": "3:17:00",
+  "variant": "NT",
+  "players": [
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   6050000,
+   15250000,
+   6525000,
+   24125000,
+   11200000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 7c2h",
+   "d dh p2 8s7h",
+   "d dh p3 AcJc",
+   "d dh p4 5d2d",
+   "d dh p5 4d3c",
+   "p3 cbr 800000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "3:18:12",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN"
+  ],
+  "starting_stacks": [
+   14450000,
+   7525000,
+   24125000,
+   11200000,
+   5850000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Jc5c",
+   "d dh p2 AcKs",
+   "d dh p3 Kc6s",
+   "d dh p4 4h3d",
+   "d dh p5 Ad5d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 850000",
+   "p1 f",
+   "p2 cbr 5850000",
+   "p5 f"
+  ],
+  "pot": 7300000,
+  "error": null
+ },
+ {
+  "time": "3:19:48",
+  "variant": "NT",
+  "players": [
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   8575000,
+   24125000,
+   11200000,
+   5000000,
+   14250000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 7h2d",
+   "d dh p2 Js3d",
+   "d dh p3 JcTs",
+   "d dh p4 QdJh",
+   "d dh p5 Qc4s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "3:20:36",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE"
+  ],
+  "starting_stacks": [
+   24325000,
+   11200000,
+   5000000,
+   14250000,
+   8375000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Qh3h",
+   "d dh p2 Th5c",
+   "d dh p3 Jd5d",
+   "d dh p4 Qc9h",
+   "d dh p5 3s2d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 1000000",
+   "p2 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "3:21:36",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   10400000,
+   5000000,
+   14250000,
+   8375000,
+   25125000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 7c3s",
+   "d dh p2 Qh8d",
+   "d dh p3 Jh8h",
+   "d dh p4 KsJc",
+   "d dh p5 6h2h",
+   "p3 f",
+   "p4 cbr 800000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "3:23:18",
+  "variant": "NT",
+  "players": [
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   4200000,
+   14250000,
+   9375000,
+   25125000,
+   10200000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Ac6s",
+   "d dh p2 Qh8d",
+   "d dh p3 QcTh",
+   "d dh p4 Td6h",
+   "d dh p5 6d5d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 4200000",
+   "p2 f"
+  ],
+  "pot": 5000000,
+  "error": null
+ },
+ {
+  "time": "3:24:42",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN"
+  ],
+  "starting_stacks": [
+   13450000,
+   9375000,
+   25125000,
+   10200000,
+   5000000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 AcKd",
+   "d dh p2 8h8d",
+   "d dh p3 Qs4d",
+   "d dh p4 Ad3s",
+   "d dh p5 Js2s",
+   "p3 f",
+   "p4 cbr 800000",
+   "p5 f",
+   "p1 cbr 2800000",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 4400000,
+  "error": null
+ },
+ {
+  "time": "3:26:36",
+  "variant": "NT",
+  "players": [
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   8575000,
+   25125000,
+   9400000,
+   5000000,
+   15050000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 9d4c",
+   "d dh p2 9c8s",
+   "d dh p3 7d4d",
+   "d dh p4 9h8c",
+   "d dh p5 9s2h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "3:27:18",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE"
+  ],
+  "starting_stacks": [
+   25325000,
+   9400000,
+   5000000,
+   15050000,
+   8375000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Qd4h",
+   "d dh p2 9s4s",
+   "d dh p3 AsJd",
+   "d dh p4 Qc7c",
+   "d dh p5 Qh8d",
+   "p3 cbr 3000000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 4000000,
+  "error": null
+ },
+ {
+  "time": "3:29:00",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   8600000,
+   6000000,
+   15050000,
+   8375000,
+   25125000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 8h7d",
+   "d dh p2 Qd2h",
+   "d dh p3 9d3d",
+   "d dh p4 Th6s",
+   "d dh p5 4d4c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 1400000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2400000,
+  "error": null
+ },
+ {
+  "time": "3:30:00",
+  "variant": "NT",
+  "players": [
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   5200000,
+   15050000,
+   8375000,
+   26125000,
+   8400000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 As3s",
+   "d dh p2 Kc6c",
+   "d dh p3 Js7h",
+   "d dh p4 9d2h",
+   "d dh p5 Jd3h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 3d8dJc",
+   "p1 cc",
+   "p2 cc",
+   "d db Ah",
+   "p1 cbr 400000",
+   "p2 cc",
+   "d db Qd",
+   "p1 cbr 3000000",
+   "p2 cc"
+  ],
+  "pot": 8000000,
+  "error": null
+ },
+ {
+  "time": "3:40:30",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN"
+  ],
+  "starting_stacks": [
+   10850000,
+   8375000,
+   26125000,
+   8400000,
+   9400000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Ah4h",
+   "d dh p2 Qh2d",
+   "d dh p3 7c2c",
+   "d dh p4 Js6c",
+   "d dh p5 Kd7s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 7975000",
+   "p2 f"
+  ],
+  "pot": 8775000,
+  "error": null
+ },
+ {
+  "time": "3:41:42",
+  "variant": "NT",
+  "players": [
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   7575000,
+   26125000,
+   8400000,
+   9400000,
+   11650000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Qd5d",
+   "d dh p2 8d7s",
+   "d dh p3 7h2s",
+   "d dh p4 8s2c",
+   "d dh p5 Kh6s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db QhThAc",
+   "p1 cc",
+   "p2 cc",
+   "d db Jh",
+   "p1 cc",
+   "p2 cc",
+   "d db Ts",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 1200000,
+  "error": null
+ },
+ {
+  "time": "3:43:12",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE"
+  ],
+  "starting_stacks": [
+   25325000,
+   8400000,
+   9400000,
+   11650000,
+   8375000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 8h6c",
+   "d dh p2 Ac2s",
+   "d dh p3 9d7s",
+   "d dh p4 Qs8s",
+   "d dh p5 Jc4c",
+   "p3 f",
+   "p4 cbr 800000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db AsThTc",
+   "p2 cc",
+   "p4 cbr 500000",
+   "p2 cc",
+   "d db 5s",
+   "p2 cc",
+   "p4 cc",
+   "d db 7c",
+   "p2 cbr 700000",
+   "p4 f"
+  ],
+  "pot": 3900000,
+  "error": null
+ },
+ {
+  "time": "3:45:48",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   9900000,
+   9400000,
+   10350000,
+   8375000,
+   25125000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 4c3d",
+   "d dh p2 Kc5c",
+   "d dh p3 As5h",
+   "d dh p4 Qc3h",
+   "d dh p5 Td6c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "3:46:36",
+  "variant": "NT",
+  "players": [
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   9600000,
+   10350000,
+   8375000,
+   25125000,
+   9700000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Ks8d",
+   "d dh p2 9d5c",
+   "d dh p3 9s2d",
+   "d dh p4 Kc5s",
+   "d dh p5 Jd8c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 1250000",
+   "p2 f"
+  ],
+  "pot": 2050000,
+  "error": null
+ },
+ {
+  "time": "3:48:12",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN"
+  ],
+  "starting_stacks": [
+   9550000,
+   8375000,
+   25125000,
+   9700000,
+   10400000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Qc5s",
+   "d dh p2 QsQd",
+   "d dh p3 8h3s",
+   "d dh p4 7s4s",
+   "d dh p5 Td4h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 1200000",
+   "p2 cbr 2600000",
+   "p1 f"
+  ],
+  "pot": 4200000,
+  "error": null
+ },
+ {
+  "time": "3:51:30",
+  "variant": "NT",
+  "players": [
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   9575000,
+   25125000,
+   9700000,
+   10400000,
+   8350000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 As9c",
+   "d dh p2 4h3s",
+   "d dh p3 Jc5c",
+   "d dh p4 9s8d",
+   "d dh p5 6h3d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db Qs4sQc",
+   "p1 cc",
+   "p2 cbr 400000",
+   "p1 cc",
+   "d db 7s",
+   "p1 cc",
+   "p2 cc",
+   "d db Kc",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "3:53:24",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE"
+  ],
+  "starting_stacks": [
+   25925000,
+   9700000,
+   10400000,
+   8350000,
+   8775000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Th7h",
+   "d dh p2 Qs4s",
+   "d dh p3 JdJc",
+   "d dh p4 Ad6d",
+   "d dh p5 9d3s",
+   "p3 cbr 850000",
+   "p4 cbr 1900000",
+   "p5 f",
+   "p1 f",
+   "p2 f",
+   "p3 cc",
+   "d db Kh8h6h",
+   "p3 cc",
+   "p4 cbr 800000",
+   "p3 cc",
+   "d db 4c",
+   "p3 cc",
+   "p4 cc",
+   "d db As",
+   "p3 cbr 4000000",
+   "p4 cc"
+  ],
+  "pot": 14400000,
+  "error": null
+ },
+ {
+  "time": "4:01:42",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   8900000,
+   3750000,
+   15800000,
+   8675000,
+   26075000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 9d2s",
+   "d dh p2 Td7d",
+   "d dh p3 Kd3h",
+   "d dh p4 Js6s",
+   "d dh p5 5h3c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 1500000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2750000,
+  "error": null
+ },
+ {
+  "time": "4:02:48",
+  "variant": "NT",
+  "players": [
+   "FAN",
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   2750000,
+   15800000,
+   8675000,
+   27325000,
+   8650000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ts9h",
+   "d dh p2 Jd3c",
+   "d dh p3 QsQd",
+   "d dh p4 9d7h",
+   "d dh p5 KsKc",
+   "p3 cbr 1000000",
+   "p4 f",
+   "p5 cbr 2700000",
+   "p1 f",
+   "p2 f",
+   "p3 cbr 8650000",
+   "p5 cc",
+   "d db 6d9s8s",
+   "d db 3d",
+   "d db 3h"
+  ],
+  "pot": 18550000,
+  "error": null
+ },
+ {
+  "time": "4:06:24",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN"
+  ],
+  "starting_stacks": [
+   14800000,
+   25000,
+   27325000,
+   18550000,
+   2500000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 9h4h",
+   "d dh p2 2s2h",
+   "d dh p3 9c7h",
+   "d dh p4 8c4s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "d db KsTd5s",
+   "d db 7d",
+   "d db 6s"
+  ],
+  "pot": 275000,
+  "error": null
+ },
+ {
+  "time": "4:09:06",
+  "variant": "NT",
+  "players": [
+   "DUBE",
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   50000,
+   27325000,
+   18550000,
+   2500000,
+   14775000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 7s4h",
+   "d dh p2 KhKd",
+   "d dh p3 Js7d",
+   "d dh p5 Tc2s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "d db 9dThTd",
+   "d db Kc",
+   "d db Ad"
+  ],
+  "pot": 1050000,
+  "error": null
+ },
+ {
+  "time": "4:10:24",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "FAN",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   27375000,
+   18550000,
+   2500000,
+   14775000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ks9c",
+   "d dh p2 5d2d",
+   "d dh p3 Td6c",
+   "d dh p4 AdKd",
+   "p3 f",
+   "p4 cbr 1000000",
+   "p1 cc",
+   "p2 cc",
+   "d db 7d7c8s",
+   "p1 cc",
+   "p2 cc",
+   "p4 cc",
+   "d db 8c",
+   "p1 cbr 800000",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 4300000,
+  "error": null
+ },
+ {
+  "time": "4:13:12",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "FAN",
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   17050000,
+   2500000,
+   13775000,
+   29875000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 AsTc",
+   "d dh p2 Js3h",
+   "d dh p4 9h3d",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 2000000",
+   "p2 f"
+  ],
+  "pot": 3000000,
+  "error": null
+ },
+ {
+  "time": "4:14:30",
+  "variant": "NT",
+  "players": [
+   "FAN",
+   "SPASOV",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   1500000,
+   13775000,
+   29875000,
+   18050000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Jc4s",
+   "d dh p2 8h6d",
+   "d dh p3 Jh8c",
+   "d dh p4 Tc4c",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 1250000,
+  "error": null
+ },
+ {
+  "time": "4:15:30",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON",
+   "YEA",
+   "FAN"
+  ],
+  "starting_stacks": [
+   14025000,
+   29875000,
+   18050000,
+   1250000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Qc2c",
+   "d dh p2 7h7c",
+   "d dh p3 5s4d",
+   "d dh p4 Ks8d",
+   "p3 f",
+   "p4 cbr 1200000",
+   "p1 f",
+   "p2 cbr 1250000",
+   "p4 cc",
+   "d db 4c2h9d",
+   "d db Ts",
+   "d db 4h"
+  ],
+  "pot": 3250000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "4:18:18",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   31375000,
+   18050000,
+   13775000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 8h3c",
+   "d dh p2 7s4s",
+   "d dh p3 Jd9s",
+   "p3 cbr 1000000",
+   "p1 f",
+   "p2 cc",
+   "d db KhJh5s",
+   "p2 cc",
+   "p3 cbr 750000",
+   "p2 f"
+  ],
+  "pot": 3500000,
+  "error": null
+ },
+ {
+  "time": "4:19:24",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   16550000,
+   15525000,
+   31125000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 QsTh",
+   "d dh p2 Ah5d",
+   "d dh p3 TdTc",
+   "p3 cbr 1500000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2750000,
+  "error": null
+ },
+ {
+  "time": "4:20:30",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   14525000,
+   32375000,
+   16300000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ah5h",
+   "d dh p2 7s6c",
+   "d dh p3 Qc3c",
+   "p3 cbr 1000000",
+   "p1 cbr 14525000",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 16525000,
+  "error": null
+ },
+ {
+  "time": "4:21:48",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   31375000,
+   15300000,
+   16525000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ts7h",
+   "d dh p2 Jd4h",
+   "d dh p3 AcJs",
+   "p3 cbr 1000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2250000,
+  "error": null
+ },
+ {
+  "time": "4:22:42",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   14300000,
+   17775000,
+   31125000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ts5h",
+   "d dh p2 Kd2s",
+   "d dh p3 As2c",
+   "p3 cbr 1500000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2750000,
+  "error": null
+ },
+ {
+  "time": "4:23:24",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   16775000,
+   32375000,
+   14050000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Qd5s",
+   "d dh p2 Js8d",
+   "d dh p3 JdTs",
+   "p3 cbr 1000000",
+   "p1 f",
+   "p2 cc",
+   "d db Ad2h6s",
+   "p2 cc",
+   "p3 cbr 700000",
+   "p2 f"
+  ],
+  "pot": 3450000,
+  "error": null
+ },
+ {
+  "time": "4:24:42",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   30875000,
+   15800000,
+   16525000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ks7c",
+   "d dh p2 QsTs",
+   "d dh p3 JcTc",
+   "p3 cbr 1000000",
+   "p1 cbr 2075000",
+   "p2 f",
+   "p3 cc",
+   "d db QcAd9d",
+   "p1 cbr 2000000",
+   "p3 cc",
+   "d db 3d",
+   "p1 cc",
+   "p3 cc",
+   "d db 2s",
+   "p1 cc",
+   "p3 cbr 3000000",
+   "p1 f"
+  ],
+  "pot": 12150000,
+  "error": null
+ },
+ {
+  "time": "4:29:30",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   14800000,
+   21600000,
+   26800000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 4c2c",
+   "d dh p2 Jc3c",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db Js4h6s",
+   "p1 cbr 675000",
+   "p2 cc",
+   "d db Ad",
+   "p1 cbr 1750000",
+   "p2 cc",
+   "d db Th",
+   "p1 cbr 3200000",
+   "p2 cc"
+  ],
+  "pot": 12750000,
+  "error": null
+ },
+ {
+  "time": "4:34:30",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   27725000,
+   26800000,
+   8675000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Th6c",
+   "d dh p2 8s5s",
+   "d dh p3 AcJd",
+   "p3 cbr 1000000",
+   "p1 f",
+   "p2 cc",
+   "d db 2hTs9s",
+   "p2 cc",
+   "p3 cc",
+   "d db 9d",
+   "p2 cbr 1500000",
+   "p3 cc",
+   "d db 5h",
+   "p2 cc",
+   "p3 cc"
+  ],
+  "pot": 5750000,
+  "error": null
+ },
+ {
+  "time": "4:36:42",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   29550000,
+   6175000,
+   27475000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 KhJd",
+   "d dh p2 Ts4c",
+   "d dh p3 9c8h",
+   "p3 cbr 1000000",
+   "p1 cbr 2800000",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 4800000,
+  "error": null
+ },
+ {
+  "time": "4:37:48",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   5175000,
+   26475000,
+   31550000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Qh3d",
+   "d dh p2 9h8s",
+   "d dh p3 Td9s",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 1250000,
+  "error": null
+ },
+ {
+  "time": "4:38:36",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   26725000,
+   31550000,
+   4925000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 7h6d",
+   "d dh p2 Ac3h",
+   "d dh p3 9d4h",
+   "p3 f",
+   "p1 cc",
+   "p2 cbr 1500000",
+   "p1 f"
+  ],
+  "pot": 2500000,
+  "error": null
+ },
+ {
+  "time": "4:39:48",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   32050000,
+   4925000,
+   26225000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 9s2s",
+   "d dh p2 7d3s",
+   "d dh p3 AcKc",
+   "p3 cbr 1000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2250000,
+  "error": null
+ },
+ {
+  "time": "4:40:36",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   3925000,
+   27475000,
+   31800000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 8s7c",
+   "d dh p2 Ts5s",
+   "d dh p3 Ad9h",
+   "p3 cbr 1500000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 2750000,
+  "error": null
+ },
+ {
+  "time": "4:41:24",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   26475000,
+   33050000,
+   3675000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 QsTh",
+   "d dh p2 Ad9h",
+   "d dh p3 AhKd",
+   "p3 cbr 3675000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 4925000,
+  "error": null
+ },
+ {
+  "time": "4:42:18",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "YEA",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   32050000,
+   4925000,
+   26225000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 QsTd",
+   "d dh p2 Js6s",
+   "d dh p3 9d3d",
+   "p3 f",
+   "p1 cbr 1250000",
+   "p2 cc",
+   "d db Tc3c5c",
+   "p1 cbr 3175000",
+   "p2 f"
+  ],
+  "pot": 6175000,
+  "error": null
+ },
+ {
+  "time": "4:43:48",
+  "variant": "NT",
+  "players": [
+   "YEA",
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   3175000,
+   26225000,
+   33800000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Tc5c",
+   "d dh p2 JdJc",
+   "d dh p3 7d4h",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 1250000,
+  "error": null
+ },
+ {
+  "time": "4:44:36",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON",
+   "YEA"
+  ],
+  "starting_stacks": [
+   26475000,
+   33800000,
+   2925000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 9c5h",
+   "d dh p2 AcKh",
+   "d dh p3 As9h",
+   "p3 cbr 2925000",
+   "p1 f",
+   "p2 cc",
+   "d db 3h4sTc",
+   "d db 7h",
+   "d db 6h"
+  ],
+  "pot": 6600000,
+  "error": null
+ },
+ {
+  "time": "4:47:56",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   26900000,
+   36300000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Kc9d",
+   "d dh p2 Ts9c",
+   "p2 cbr 1500000",
+   "p1 cc",
+   "d db 4h4c5s",
+   "p1 cc",
+   "p2 cbr 2000000",
+   "p1 f"
+  ],
+  "pot": 5500000,
+  "error": null
+ },
+ {
+  "time": "4:49:06",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   38300000,
+   24900000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 5h2s",
+   "d dh p2 6s4s",
+   "p2 cbr 1000000",
+   "p1 f"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "4:50:00",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   25900000,
+   37300000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ah8h",
+   "d dh p2 As5s",
+   "p2 cbr 1500000",
+   "p1 cc",
+   "d db Kh6hJd",
+   "p1 cc",
+   "p2 cbr 1500000",
+   "p1 cc",
+   "d db 2s",
+   "p1 cc",
+   "p2 cc",
+   "d db 4c",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 6500000,
+  "error": null
+ },
+ {
+  "time": "4:52:12",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   34300000,
+   28900000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Kh2s",
+   "d dh p2 AdQc",
+   "p2 cbr 1000000",
+   "p1 cc",
+   "d db 9d8d3d",
+   "p1 cc",
+   "p2 cbr 750000",
+   "p1 f"
+  ],
+  "pot": 3250000,
+  "error": null
+ },
+ {
+  "time": "4:53:24",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   30400000,
+   32800000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Qh3h",
+   "d dh p2 Tc2d",
+   "p2 f"
+  ],
+  "pot": 1250000,
+  "error": null
+ },
+ {
+  "time": "4:53:54",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   32550000,
+   30650000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Js4s",
+   "d dh p2 Ad6c",
+   "p2 cbr 1000000",
+   "p1 cc",
+   "d db As2c7c",
+   "p1 cc",
+   "p2 cbr 750000",
+   "p1 cbr 2000000",
+   "p2 cc",
+   "d db 6d",
+   "p1 cbr 3500000",
+   "p2 cc",
+   "d db Qh",
+   "p1 cbr 4500000",
+   "p2 cbr 17000000",
+   "p1 f"
+  ],
+  "pot": 34500000,
+  "error": null
+ },
+ {
+  "time": "5:00:18",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   22050000,
+   41150000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 7d4c",
+   "d dh p2 Ad7s",
+   "p2 cbr 1000000",
+   "p1 f"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "5:00:54",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   42150000,
+   21050000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Kh2c",
+   "d dh p2 8c6d",
+   "p2 cbr 1000000",
+   "p1 cc",
+   "d db JcKdTh",
+   "p1 cc",
+   "p2 cc",
+   "d db 9c",
+   "p1 cc",
+   "p2 cbr 1000000",
+   "p1 cc",
+   "d db 8h",
+   "p1 cc",
+   "p2 cbr 1500000",
+   "p1 cc"
+  ],
+  "pot": 7500000,
+  "error": null
+ },
+ {
+  "time": "5:03:06",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   17550000,
+   45650000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Tc9s",
+   "d dh p2 Ad5h",
+   "p2 cbr 1200000",
+   "p1 cc",
+   "d db 7dKh2s",
+   "p1 cc",
+   "p2 cbr 800000",
+   "p1 f"
+  ],
+  "pot": 3800000,
+  "error": null
+ },
+ {
+  "time": "5:04:00",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   47450000,
+   15750000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Jd3h",
+   "d dh p2 Td8h",
+   "p2 cbr 1200000",
+   "p1 cc",
+   "d db Jc2s9d",
+   "p1 cc",
+   "p2 cbr 1500000",
+   "p1 cc",
+   "d db Tc",
+   "p1 cc",
+   "p2 cc",
+   "d db 8c",
+   "p1 cc",
+   "p2 cbr 2000000",
+   "p1 cc"
+  ],
+  "pot": 10000000,
+  "error": null
+ },
+ {
+  "time": "5:06:18",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   21050000,
+   42150000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 QdJc",
+   "d dh p2 8s8d",
+   "p2 cbr 1200000",
+   "p1 cc",
+   "d db 9hKs3c",
+   "p1 cc",
+   "p2 cbr 800000",
+   "p1 cc",
+   "d db Th",
+   "p1 cc",
+   "p2 cc",
+   "d db 8h",
+   "p1 cbr 3000000",
+   "p2 cbr 8500000",
+   "p1 cbr 18450000",
+   "p2 f"
+  ],
+  "pot": 31550000,
+  "error": null
+ },
+ {
+  "time": "5:10:18",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   31650000,
+   31550000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 QhQd",
+   "d dh p2 Jd7d",
+   "p2 cc",
+   "p1 cbr 2700000",
+   "p2 f"
+  ],
+  "pot": 3900000,
+  "error": null
+ },
+ {
+  "time": "5:11:36",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   30950000,
+   32250000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 QhJs",
+   "d dh p2 3s2d",
+   "p2 cc",
+   "p1 cbr 2100000",
+   "p2 f"
+  ],
+  "pot": 3300000,
+  "error": null
+ },
+ {
+  "time": "5:12:30",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   31650000,
+   31550000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 6c5s",
+   "d dh p2 4s2d",
+   "p2 f"
+  ],
+  "pot": 1500000,
+  "error": null
+ },
+ {
+  "time": "5:13:06",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   31250000,
+   31950000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Ts5s",
+   "d dh p2 Ah9s",
+   "p2 cbr 1200000",
+   "p1 cc",
+   "d db KdAcQc",
+   "p1 cc",
+   "p2 cbr 1100000",
+   "p1 f"
+  ],
+  "pot": 4100000,
+  "error": null
+ },
+ {
+  "time": "5:14:24",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   33750000,
+   29450000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 7d2d",
+   "d dh p2 Td7s",
+   "p2 f"
+  ],
+  "pot": 1500000,
+  "error": null
+ },
+ {
+  "time": "5:14:54",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   29150000,
+   34050000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Qs6h",
+   "d dh p2 As5d",
+   "p2 cbr 1200000",
+   "p1 cbr 3600000",
+   "p2 cc",
+   "d db Kd5c8d",
+   "p1 cc",
+   "p2 cc",
+   "d db 4s",
+   "p1 cbr 3000000",
+   "p2 cc",
+   "d db Th",
+   "p1 cbr 3000000",
+   "p2 f"
+  ],
+  "pot": 16800000,
+  "error": null
+ },
+ {
+  "time": "5:20:30",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   27450000,
+   35750000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 5s4d",
+   "d dh p2 Ts9h",
+   "p2 cbr 1400000",
+   "p1 cc",
+   "d db 8sTcKd",
+   "p1 cc",
+   "p2 cbr 2000000",
+   "p1 f"
+  ],
+  "pot": 5400000,
+  "error": null
+ },
+ {
+  "time": "5:21:54",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   37750000,
+   25450000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Qh6h",
+   "d dh p2 As5s",
+   "p2 cbr 1200000",
+   "p1 cc",
+   "d db 6d5dTd",
+   "p1 cc",
+   "p2 cbr 800000",
+   "p1 cc",
+   "d db 4s",
+   "p1 cc",
+   "p2 cc",
+   "d db 9d",
+   "p1 cbr 2000000",
+   "p2 f"
+  ],
+  "pot": 6600000,
+  "error": null
+ },
+ {
+  "time": "5:23:42",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   23450000,
+   39750000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Jh7s",
+   "d dh p2 8h3d",
+   "p2 f"
+  ],
+  "pot": 1500000,
+  "error": null
+ },
+ {
+  "time": "5:24:34",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   39450000,
+   23750000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Ac3s",
+   "d dh p2 9s7d",
+   "p2 cbr 1200000",
+   "p1 cbr 3600000",
+   "p2 f"
+  ],
+  "pot": 5400000,
+  "error": null
+ },
+ {
+  "time": "5:25:24",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   22550000,
+   40650000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 JcTh",
+   "d dh p2 KsTc",
+   "p2 cbr 1800000",
+   "p1 cc",
+   "d db 8h9sJd",
+   "p1 cc",
+   "p2 cc",
+   "d db 3s",
+   "p1 cbr 3500000",
+   "p2 cc",
+   "d db 6c",
+   "p1 cbr 6750000",
+   "p2 f"
+  ],
+  "pot": 17950000,
+  "error": null
+ },
+ {
+  "time": "5:29:56",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   35350000,
+   27850000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 7h6s",
+   "d dh p2 5s2h",
+   "p2 cc",
+   "p1 cc",
+   "d db 6dQdJh",
+   "p1 cc",
+   "p2 cbr 600000",
+   "p1 cbr 1800000",
+   "p2 f"
+  ],
+  "pot": 4200000,
+  "error": null
+ },
+ {
+  "time": "5:30:54",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   26650000,
+   36550000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 As6h",
+   "d dh p2 QcTd",
+   "p2 cbr 1800000",
+   "p1 cc",
+   "d db Jh4c7h",
+   "p1 cc",
+   "p2 cbr 2500000",
+   "p1 f"
+  ],
+  "pot": 6700000,
+  "error": null
+ },
+ {
+  "time": "5:32:30",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   38950000,
+   24250000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Js9h",
+   "d dh p2 Qh6s",
+   "p2 cbr 1200000",
+   "p1 cc",
+   "d db Jc6h3d",
+   "p1 cc",
+   "p2 cbr 1000000",
+   "p1 cbr 2500000",
+   "p2 cc",
+   "d db 8s",
+   "p1 cc",
+   "p2 cc",
+   "d db Qs",
+   "p1 cbr 2500000",
+   "p2 cbr 12000000",
+   "p1 f"
+  ],
+  "pot": 22000000,
+  "error": "ValueError('the pot is 22500000, but 22000000 is shown')"
+ },
+ {
+  "time": "5:39:00",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   30750000,
+   32450000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 7h4d",
+   "d dh p2 9h7s",
+   "p2 cbr 1200000",
+   "p1 cc",
+   "d db 6h2sTh",
+   "p1 cc",
+   "p2 cc",
+   "d db 2d",
+   "p1 cc",
+   "p2 cbr 1500000",
+   "p1 f"
+  ],
+  "pot": 4500000,
+  "error": null
+ },
+ {
+  "time": "5:40:36",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   34250000,
+   28950000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Ts9s",
+   "d dh p2 AcJc",
+   "p2 cbr 1200000",
+   "p1 cc",
+   "d db 3c5c8s",
+   "p1 cc",
+   "p2 cbr 600000",
+   "p1 cc",
+   "d db 6s",
+   "p1 cc",
+   "p2 cc",
+   "d db Kc",
+   "p1 cc",
+   "p2 cbr 3300000",
+   "p1 f"
+  ],
+  "pot": 7500000,
+  "error": null
+ },
+ {
+  "time": "5:43:42",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   31350000,
+   31850000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Jc3d",
+   "d dh p2 Th8d",
+   "p2 cbr 1900000",
+   "p1 f"
+  ],
+  "pot": 3100000,
+  "error": null
+ },
+ {
+  "time": "5:44:12",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   33050000,
+   30150000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Ah7s",
+   "d dh p2 8s3c",
+   "p2 cc",
+   "p1 cbr 1600000",
+   "p2 f"
+  ],
+  "pot": 2800000,
+  "error": null
+ },
+ {
+  "time": "5:45:18",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   29550000,
+   33650000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Kc2c",
+   "d dh p2 4d3d",
+   "p2 cc",
+   "p1 cc",
+   "d db 5d5sQc",
+   "p1 cc",
+   "p2 cc",
+   "d db Qd",
+   "p1 cc",
+   "p2 cbr 1200000",
+   "p1 cc",
+   "d db Ad",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 4200000,
+  "error": null
+ },
+ {
+  "time": "5:47:24",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   36050000,
+   27150000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 9c2d",
+   "d dh p2 5c4d",
+   "p2 cc",
+   "p1 cc",
+   "d db AhJs8c",
+   "p1 cc",
+   "p2 cbr 600000",
+   "p1 f"
+  ],
+  "pot": 2400000,
+  "error": null
+ },
+ {
+  "time": "5:48:24",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   28350000,
+   34850000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 AcQc",
+   "d dh p2 8h6h",
+   "p2 cc",
+   "p1 cbr 2200000",
+   "p2 cc",
+   "d db Jh5c3c",
+   "p1 cbr 1500000",
+   "p2 f"
+  ],
+  "pot": 6500000,
+  "error": null
+ },
+ {
+  "time": "5:50:18",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   32650000,
+   30550000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 5s4d",
+   "d dh p2 Kd9s",
+   "p2 cc",
+   "p1 cc",
+   "d db JdJhKh",
+   "p1 cc",
+   "p2 cbr 1600000",
+   "p1 f"
+  ],
+  "pot": 3400000,
+  "error": null
+ },
+ {
+  "time": "5:51:24",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   31750000,
+   31450000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Ks8d",
+   "d dh p2 Kh4d",
+   "p2 cbr 1800000",
+   "p1 cc",
+   "d db 8hAhTs",
+   "p1 cc",
+   "p2 cbr 2000000",
+   "p1 f"
+  ],
+  "pot": 6200000,
+  "error": null
+ },
+ {
+  "time": "5:53:24",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   33850000,
+   29350000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Qh5d",
+   "d dh p2 Ad3d",
+   "p2 cbr 1200000",
+   "p1 cc",
+   "d db 6c7d2c",
+   "p1 cc",
+   "p2 cc",
+   "d db Ks",
+   "p1 cc",
+   "p2 cc",
+   "d db 8c",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 3000000,
+  "error": null
+ },
+ {
+  "time": "5:54:30",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   31150000,
+   32050000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Th9c",
+   "d dh p2 Ac5d",
+   "p2 cbr 1800000",
+   "p1 cc",
+   "d db Kh6dKd",
+   "p1 cc",
+   "p2 cc",
+   "d db Jc",
+   "p1 cc",
+   "p2 cbr 1800000",
+   "p1 f"
+  ],
+  "pot": 6000000,
+  "error": null
+ },
+ {
+  "time": "5:56:12",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   34450000,
+   28750000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 9s7d",
+   "d dh p2 6c2d",
+   "p2 cc",
+   "p1 cc",
+   "d db 6hKc8d",
+   "p1 cc",
+   "p2 cbr 600000",
+   "p1 cbr 1200000",
+   "p2 cc",
+   "d db Qh",
+   "p1 cbr 1200000",
+   "p2 cc",
+   "d db 5h",
+   "p1 cbr 6000000",
+   "p2 f"
+  ],
+  "pot": 12600000,
+  "error": null
+ },
+ {
+  "time": "5:59:48",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   25750000,
+   37450000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 5c3h",
+   "d dh p2 Qh7s",
+   "p2 cc",
+   "p1 cc",
+   "d db 4hJdAd",
+   "p1 cc",
+   "p2 cc",
+   "d db Jc",
+   "p1 cc",
+   "p2 cc",
+   "d db 2h",
+   "p1 cbr 1600000",
+   "p2 f"
+  ],
+  "pot": 3400000,
+  "error": null
+ },
+ {
+  "time": "6:02:06",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   36850000,
+   26350000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Jd5c",
+   "d dh p2 5d4c",
+   "p2 cbr 1200000",
+   "p1 f"
+  ],
+  "pot": 2400000,
+  "error": null
+ },
+ {
+  "time": "6:03:56",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   27600000,
+   35600000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Kh9d",
+   "d dh p2 Qh8d",
+   "p2 cbr 1900000",
+   "p1 cc",
+   "d db Ks7c5c",
+   "p1 cc",
+   "p2 cbr 2000000",
+   "p1 cc",
+   "d db Ts",
+   "p1 cc",
+   "p2 cc",
+   "d db Ac",
+   "p1 cc",
+   "p2 cbr 3000000",
+   "p1 cc"
+  ],
+  "pot": 14600000,
+  "error": null
+ },
+ {
+  "time": "6:06:24",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   28700000,
+   34500000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Qd7s",
+   "d dh p2 8d7d",
+   "p2 cc",
+   "p1 cbr 2800000",
+   "p2 cc",
+   "d db Jd4hAd",
+   "p1 cbr 3000000",
+   "p2 cc",
+   "d db Js",
+   "p1 cc",
+   "p2 cbr 2200000",
+   "p1 f"
+  ],
+  "pot": 14600000,
+  "error": null
+ },
+ {
+  "time": "6:09:12",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   41100000,
+   22100000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Qh6s",
+   "d dh p2 Js4c",
+   "p2 cc",
+   "p1 cc",
+   "d db AsTh4h",
+   "p1 cc",
+   "p2 cc",
+   "d db 3h",
+   "p1 cc",
+   "p2 cbr 1500000",
+   "p1 cc",
+   "d db 2c",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 5400000,
+  "error": null
+ },
+ {
+  "time": "6:11:06",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   25200000,
+   38000000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Qc7d",
+   "d dh p2 6s4d",
+   "p2 cbr 1600000",
+   "p1 f"
+  ],
+  "pot": 3200000,
+  "error": null
+ },
+ {
+  "time": "6:12:06",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   39600000,
+   23600000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 9s4c",
+   "d dh p2 Tc4h",
+   "p2 f"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "6:12:36",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   23200000,
+   40000000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Js5s",
+   "d dh p2 Ac9d",
+   "p2 cbr 1600000",
+   "p1 cc",
+   "d db 7h2s2d",
+   "p1 cc",
+   "p2 cbr 1200000",
+   "p1 f"
+  ],
+  "pot": 5200000,
+  "error": null
+ },
+ {
+  "time": "6:13:48",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   42400000,
+   20800000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Jc4s",
+   "d dh p2 9d3s",
+   "p2 f"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "6:14:42",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   20400000,
+   42800000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 As8d",
+   "d dh p2 Tc3h",
+   "p2 cc",
+   "p1 cbr 2000000",
+   "p2 f"
+  ],
+  "pot": 3600000,
+  "error": null
+ },
+ {
+  "time": "6:15:24",
+  "variant": "NT",
+  "players": [
+   "SPASOV",
+   "GORDON"
+  ],
+  "starting_stacks": [
+   42000000,
+   21200000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 Th2c",
+   "d dh p2 Kh4c",
+   "p2 cbr 1600000",
+   "p1 f"
+  ],
+  "pot": 3200000,
+  "error": null
+ },
+ {
+  "time": "6:16:06",
+  "variant": "NT",
+  "players": [
+   "GORDON",
+   "SPASOV"
+  ],
+  "starting_stacks": [
+   22800000,
+   40400000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 As7c",
+   "d dh p2 8h6h",
+   "p2 cc",
+   "p1 cbr 2300000",
+   "p2 cc",
+   "d db AhTcJh",
+   "p1 cbr 2500000",
+   "p2 cc",
+   "d db Th",
+   "p1 cc",
+   "p2 cbr 4200000",
+   "p1 cbr 17200000",
+   "p2 cc",
+   "d db 3d"
+  ],
+  "pot": 44800000,
+  "error": null
+ }
+]

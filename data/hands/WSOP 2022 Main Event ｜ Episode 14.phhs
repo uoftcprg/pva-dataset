@@ -1,0 +1,197 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [68600000, 28850000, 70400000, 86800000, 41800000, 73100000, 97725000, 52650000]
+actions = ['d dh p1 ????', 'd dh p2 Jh5h', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 ????', 'd dh p7 9c7c', 'd dh p8 ????', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 4000000', 'p8 f', 'p1 f', 'p2 cc', 'd db 2sJcKh', 'p2 cc', 'p7 cbr 2000000', 'p2 cc', 'd db Tc', 'p2 cc', 'p7 cbr 20850000', 'p2 cc', 'p7 sm 9c7c', 'p2 sm Jh5h', 'd db 7h']
+event = 'WSOP 2022 Main Event ｜ Episode 14'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 1
+players = ['EAMES', 'FARNES', 'DUCZAK', 'JORSTAD', 'SOUKI', 'ATTENBOROUGH', 'DOBRIC', 'DUEK']
+finishing_stacks = [67600000, 56700000, 70400000, 86800000, 41800000, 73100000, 70875000, 52650000]
+_time = '0:02:14'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2000000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1000000, 2000000, 0, 0, 0, 0, 0, 0]
+min_bet = 2000000
+starting_stacks = [66400000, 86800000, 41800000, 78100000, 70875000, 52650000, 67600000, 55700000]
+actions = ['d dh p1 Jd2d', 'd dh p2 Qh4s', 'd dh p3 AdQd', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 Ac2c', 'd dh p7 As8c', 'd dh p8 JhTd', 'p3 cbr 4000000', 'p4 f', 'p5 f', 'p6 cbr 10500000', 'p7 f', 'p8 f', 'p1 f', 'p2 f', 'p3 cc', 'd db 9h4h8d', 'p3 cc', 'p6 cbr 5500000', 'p3 cc', 'd db Jc', 'p3 cc', 'p6 cc', 'd db Kd', 'p3 cc', 'p6 cbr 25800000', 'p3 f']
+event = 'WSOP 2022 Main Event ｜ Episode 14'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 2
+players = ['DUCZAK', 'JORSTAD', 'SOUKI', 'ATTENBOROUGH', 'DOBRIC', 'DUEK', 'EAMES', 'FARNES']
+finishing_stacks = [65400000, 82800000, 25800000, 78100000, 70875000, 73650000, 67600000, 55700000]
+_time = '0:05:14'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1250000, 2500000, 0, 0, 0, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [101850000, 70875000, 57400000, 67600000, 55700000, 65400000, 81550000, 19550000]
+actions = ['d dh p1 Jc3s', 'd dh p2 QsJs', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 ????', 'd dh p7 ????', 'd dh p8 AsAh', 'p3 f', 'p4 f', 'p5 f', 'p6 f', 'p7 f', 'p8 cbr 19550000', 'p1 f', 'p2 cc', 'p8 sm AsAh', 'p2 sm QsJs', 'd db 8hTdAc', 'd db Kh', 'd db 4d']
+event = 'WSOP 2022 Main Event ｜ Episode 14'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 3
+players = ['ATTENBOROUGH', 'DOBRIC', 'DUEK', 'EAMES', 'FARNES', 'DUCZAK', 'JORSTAD', 'SOUKI']
+finishing_stacks = [100600000, 91675000, 57400000, 67600000, 55700000, 65400000, 81550000, 0]
+_time = '0:09:38'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1250000, 2500000, 0, 0, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [58650000, 51350000, 71950000, 59150000, 77800000, 116850000, 84175000]
+actions = ['d dh p1 ????', 'd dh p2 AhAc', 'd dh p3 ????', 'd dh p4 AdKd', 'd dh p5 ????', 'd dh p6 ????', 'd dh p7 ????', 'p3 f', 'p4 cbr 6000000', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 cc', 'd db Td9s4d', 'p2 cc', 'p4 cbr 6500000', 'p2 cbr 14300000', 'p4 cbr 42850000', 'p2 cc', 'p4 sm AdKd', 'p2 sm AhAc', 'd db Qh', 'd db 4s']
+event = 'WSOP 2022 Main Event ｜ Episode 14'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 4
+players = ['DUEK', 'EAMES', 'FARNES', 'DUCZAK', 'JORSTAD', 'ATTENBOROUGH', 'DOBRIC']
+finishing_stacks = [57400000, 101450000, 71950000, 10300000, 77800000, 116850000, 84175000]
+_time = '0:14:02'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [1250000, 2500000, 0, 0, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [101450000, 71950000, 10300000, 77800000, 116850000, 84175000, 57400000]
+actions = ['d dh p1 Kh9s', 'd dh p2 7s2d', 'd dh p3 7d6d', 'd dh p4 4s4h', 'd dh p5 6c2s', 'd dh p6 Qd9d', 'd dh p7 AsKd', 'p3 cbr 10300000', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 20000000', 'p1 f', 'p2 f', 'p7 sm AsKd', 'p3 sm 7d6d', 'd db 8d2cJs', 'd db Jc', 'd db Ah']
+event = 'WSOP 2022 Main Event ｜ Episode 14'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 5
+players = ['EAMES', 'FARNES', 'DUCZAK', 'JORSTAD', 'ATTENBOROUGH', 'DOBRIC', 'DUEK']
+finishing_stacks = [100200000, 66950000, 0, 77800000, 116850000, 84175000, 73950000]
+_time = '0:17:50'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0, 0]
+blinds_or_straddles = [1250000, 2500000, 0, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [55425000, 99825000, 88950000, 30000000, 103175000, 142550000]
+actions = ['d dh p1 ????', 'd dh p2 Ac9s', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 Td7d', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 5000000', 'p1 f', 'p2 cc', 'd db QhJdTs', 'p2 cc', 'p6 cc', 'd db 7h', 'p2 cc', 'p6 cbr 9000000', 'p2 cbr 25000000', 'p6 cc', 'd db Kd', 'p2 cbr 67325000', 'p6 f']
+event = 'WSOP 2022 Main Event ｜ Episode 14'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 6
+players = ['DOBRIC', 'DUEK', 'EAMES', 'FARNES', 'JORSTAD', 'ATTENBOROUGH']
+finishing_stacks = [54175000, 131075000, 88950000, 30000000, 103175000, 112550000]
+_time = '0:22:22'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 2500000, 0, 0, 0, 0]
+blinds_or_straddles = [1250000, 2500000, 0, 0, 0, 0]
+min_bet = 2500000
+starting_stacks = [31250000, 103175000, 112550000, 54175000, 136075000, 82700000]
+actions = ['d dh p1 2s2d', 'd dh p2 9d7c', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 9c8c', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 5000000', 'p1 cc', 'p2 cc', 'd db 6d6c5c', 'p1 cbr 26250000', 'p2 f', 'p6 cc', 'p1 sm 2s2d', 'p6 sm 9c8c', 'd db 3d', 'd db 3s']
+event = 'WSOP 2022 Main Event ｜ Episode 14'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 7
+players = ['FARNES', 'JORSTAD', 'ATTENBOROUGH', 'DOBRIC', 'DUEK', 'EAMES']
+finishing_stacks = [0, 95675000, 112550000, 54175000, 136075000, 121450000]
+_time = '0:25:46'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [50600000, 124600000, 103000000, 137400000, 104300000]
+actions = ['d dh p1 ????', 'd dh p2 AdKd', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 Ts9s', 'p3 f', 'p4 f', 'p5 cc', 'p1 f', 'p2 cc', 'd db 8d3c5s', 'p2 cc', 'p5 cc', 'd db 9h', 'p2 cc', 'p5 cbr 7500000', 'p2 cc', 'd db Kc', 'p2 cc', 'p5 cbr 16500000', 'p2 cc', 'p5 sm Ts9s', 'p2 sm AdKd']
+event = 'WSOP 2022 Main Event ｜ Episode 14'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 8
+players = ['DOBRIC', 'DUEK', 'EAMES', 'JORSTAD', 'ATTENBOROUGH']
+finishing_stacks = [49100000, 153100000, 103000000, 137400000, 77300000]
+_time = '0:29:26'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [127400000, 98300000, 70100000, 139100000, 85000000]
+actions = ['d dh p1 AcQs', 'd dh p2 Jh9c', 'd dh p3 6d6c', 'd dh p4 8h3c', 'd dh p5 8s7s', 'p3 cbr 6000000', 'p4 f', 'p5 f', 'p1 cbr 21000000', 'p2 f', 'p3 cbr 70100000', 'p1 cc', 'p3 sm 6d6c', 'p1 sm AcQs', 'd db QcKh7c', 'd db Td', 'd db 8c']
+event = 'WSOP 2022 Main Event ｜ Episode 14'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 9
+players = ['JORSTAD', 'ATTENBOROUGH', 'DOBRIC', 'DUEK', 'EAMES']
+finishing_stacks = [203500000, 92300000, 0, 139100000, 85000000]
+_time = '0:32:16'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [134800000, 116100000, 108000000, 161000000]
+actions = ['d dh p1 ????', 'd dh p2 9s8c', 'd dh p3 ????', 'd dh p4 7h5h', 'p3 f', 'p4 cbr 6500000', 'p1 f', 'p2 cc', 'd db 3s6d7c', 'p2 cbr 8000000', 'p4 cc', 'd db Qh', 'p2 cbr 21000000', 'p4 cc', 'd db 6s', 'p2 cc', 'p4 cc', 'p2 sm 9s8c', 'p4 sm 7h5h']
+event = 'WSOP 2022 Main Event ｜ Episode 14'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 10
+players = ['ATTENBOROUGH', 'DUEK', 'EAMES', 'JORSTAD']
+finishing_stacks = [133300000, 77600000, 108000000, 201000000]
+_time = '0:37:44'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0]
+min_bet = 3000000
+starting_stacks = [73600000, 75000000, 221500000, 149800000]
+actions = ['d dh p1 5h2h', 'd dh p2 AdJc', 'd dh p3 KhKd', 'd dh p4 8c7d', 'p3 cbr 6000000', 'p4 f', 'p1 f', 'p2 cbr 72000000', 'p3 cc', 'p2 sm AdJc', 'p3 sm KhKd', 'd db ThJs8h', 'd db 3s', 'd db 6h']
+event = 'WSOP 2022 Main Event ｜ Episode 14'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 11
+players = ['DUEK', 'EAMES', 'JORSTAD', 'ATTENBOROUGH']
+finishing_stacks = [72100000, 0, 298000000, 149800000]
+_time = '0:40:28'

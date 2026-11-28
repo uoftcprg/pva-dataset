@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [120000, 0, 0, 0, 0]
+blinds_or_straddles = [120000, 0, 0, 0, 0]
+min_bet = 120000
+starting_stacks = [8095000, 5140000, 3910000, 3230000, 1745000]
+actions = ['d dh p1 6s4s', 'd dh p2 ????', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 Ks6c', 'p2 f', 'p3 f', 'p4 f', 'p5 cbr 275000', 'p1 cc', 'd db 9sQh9h', 'p1 cc', 'p5 cbr 125000', 'p1 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #4 Tournament of Champions (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['WHITE', 'GREGORY', 'MCCLELLAND', 'GAHSHAN', 'DAY']
+finishing_stacks = [7700000, 5140000, 3910000, 3230000, 2140000]
+_time = '0:33:10'
+_note = '''Dead small blind: Hotte-McKinnon, the previous BB, was eliminated, so Day has the button (the D marker sits on Day in the TABLE at 0:33:12 and by his box), White posts the BB and the pot is 240,000 with no SB (0:33:12); players now start at White and end at Day, so White checks first on the flop (0:34:08) and folds to Day's 125K bet (0:34:22). Day ends with 2.14M (+395K) at 0:34:32.'''

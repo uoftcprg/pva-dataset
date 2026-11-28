@@ -1,0 +1,206 @@
+[
+ {
+  "time": "0:04:24",
+  "variant": "PO",
+  "players": [
+   "BREWER",
+   "LENG",
+   "CATES",
+   "VOLPE",
+   "ELEZRA"
+  ],
+  "starting_stacks": [
+   4225000,
+   1625000,
+   3875000,
+   4360000,
+   4720000
+  ],
+  "antes": [
+   0,
+   50000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   25000,
+   50000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 50000,
+  "actions": [
+   "d dh p1 KcJsTh9h",
+   "d dh p2 AsAh3d2h",
+   "d dh p3 Ks7c5c4h",
+   "d dh p4 KhQdTs5h",
+   "d dh p5 Qc9d9c6c",
+   "p3 f",
+   "p4 f",
+   "p5 cc",
+   "p1 cc",
+   "p2 cbr 200000",
+   "p5 cc",
+   "p1 cc",
+   "d db 6s2c3s",
+   "p1 cc",
+   "p2 cc",
+   "p5 cc",
+   "d db 7d",
+   "p1 cc",
+   "p2 cc",
+   "p5 cc",
+   "d db 8s",
+   "p1 cbr 150000",
+   "p2 cbr 1100000",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 1900000,
+  "error": null
+ },
+ {
+  "time": "0:10:34",
+  "variant": "FT",
+  "players": [
+   "LENG",
+   "CATES",
+   "VOLPE",
+   "ELEZRA",
+   "BREWER"
+  ],
+  "starting_stacks": [
+   2175000,
+   3875000,
+   4360000,
+   4520000,
+   3875000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 100000,
+  "big_bet": 200000,
+  "actions": [
+   "d dh p1 JcTd",
+   "d dh p2 4s3h",
+   "d dh p3 6s2h",
+   "d dh p4 Kh5d",
+   "d dh p5 Ac7c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 200000",
+   "p1 cc",
+   "p2 f",
+   "d db 9c9sJh",
+   "p1 cc",
+   "p5 cc",
+   "d db 4h",
+   "p1 cbr 200000",
+   "p5 cc",
+   "d db Qh",
+   "p1 cc",
+   "p5 cc"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "0:12:00",
+  "variant": "FT",
+  "players": [
+   "CATES",
+   "VOLPE",
+   "ELEZRA",
+   "BREWER",
+   "LENG"
+  ],
+  "starting_stacks": [
+   3775000,
+   4360000,
+   4520000,
+   3475000,
+   2675000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   50000,
+   100000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 100000,
+  "big_bet": 200000,
+  "actions": [
+   "d dh p1 5d4h",
+   "d dh p2 4s3s",
+   "d dh p3 Ts7d",
+   "d dh p4 Js9d",
+   "d dh p5 9s3c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 200000",
+   "p2 cc",
+   "d db 2d6hAd",
+   "p1 cbr 100000",
+   "p2 cc",
+   "d db Jc",
+   "p1 cc",
+   "p2 cbr 200000",
+   "p1 cbr 400000",
+   "p2 f"
+  ],
+  "pot": 1200000,
+  "error": null
+ },
+ {
+  "time": "0:15:54",
+  "variant": "FR",
+  "players": [
+   "CATES",
+   "VOLPE",
+   "ELEZRA",
+   "BREWER",
+   "LENG"
+  ],
+  "starting_stacks": [
+   5780000,
+   3235000,
+   2295000,
+   2430000,
+   5165000
+  ],
+  "antes": [
+   30000,
+   30000,
+   30000,
+   30000,
+   30000
+  ],
+  "bring_in": 30000,
+  "actions": [],
+  "pot": 1860000,
+  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
+ }
+]

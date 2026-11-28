@@ -1,0 +1,233 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 150000, 0, 0, 0]
+blinds_or_straddles = [75000, 150000, 0, 0, 0]
+min_bet = 150000
+starting_stacks = [7925000, 9775000, 4175000, 1675000, 8225000]
+actions = ['d dh p1 KcQh8s4h', 'd dh p2 TsTc6d2h', 'd dh p3 9s9c8d4s', 'd dh p4 AsKhJcTd', 'd dh p5 QcJd7d2d', 'p3 f', 'p4 cbr 525000', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #28 $50K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 1
+players = ['COWEN', 'KARAKITUKOV', 'DUDLEY', 'BLEZNICK', 'LAMB']
+finishing_stacks = [7850000, 9475000, 4175000, 2050000, 8225000]
+_time = '0:02:54'
+
+[2]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 150000, 0, 0, 0]
+blinds_or_straddles = [75000, 150000, 0, 0, 0]
+min_bet = 150000
+starting_stacks = [9475000, 4175000, 2050000, 8225000, 7850000]
+actions = ['d dh p1 Ts7h6c3h', 'd dh p2 AdAcKh8h', 'd dh p3 KsKdQc7d', 'd dh p4 JsJh4c2d', 'd dh p5 KcQh9h3s', 'p3 cbr 525000', 'p4 f', 'p5 f', 'p1 f', 'p2 cbr 1650000', 'p3 cbr 2050000', 'p2 cc', 'p3 sm KsKdQc7d', 'p2 sm AdAcKh8h', 'd db 3d6s6h', 'd db 4h', 'd db 3c']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #28 $50K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 2
+players = ['KARAKITUKOV', 'DUDLEY', 'BLEZNICK', 'LAMB', 'COWEN']
+finishing_stacks = [9400000, 6300000, 0, 8225000, 7850000]
+_time = '0:04:00'
+
+[3]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 150000, 0, 0]
+blinds_or_straddles = [75000, 150000, 0, 0]
+min_bet = 150000
+starting_stacks = [6300000, 8225000, 7850000, 9400000]
+actions = ['d dh p1 AsAc3s3h', 'd dh p2 9h9d4d4c', 'd dh p3 JdTh7h5h', 'd dh p4 Qd8s4h2h', 'p3 f', 'p4 f', 'p1 cc', 'p2 cc', 'd db 9cQs7d', 'p1 cbr 175000', 'p2 cbr 525000', 'p1 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #28 $50K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 3
+players = ['DUDLEY', 'LAMB', 'COWEN', 'KARAKITUKOV']
+finishing_stacks = [5975000, 8550000, 7850000, 9400000]
+_time = '0:08:22'
+
+[4]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 150000, 0, 0]
+blinds_or_straddles = [75000, 150000, 0, 0]
+min_bet = 150000
+starting_stacks = [8550000, 7850000, 9400000, 5975000]
+actions = ['d dh p1 Td9s4c3s', 'd dh p2 As9d7s3h', 'd dh p3 AcJc8d4d', 'd dh p4 AdKcQd9c', 'p3 cbr 375000', 'p4 cc', 'p1 f', 'p2 cc', 'd db KsAh3c', 'p2 cc', 'p3 cbr 550000', 'p4 cc', 'p2 f', 'd db 6c', 'p3 cc', 'p4 cbr 1750000', 'p3 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #28 $50K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 4
+players = ['LAMB', 'COWEN', 'KARAKITUKOV', 'DUDLEY']
+finishing_stacks = [8475000, 7325000, 8475000, 7500000]
+_time = '0:11:42'
+
+[5]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 150000, 0, 0]
+blinds_or_straddles = [75000, 150000, 0, 0]
+min_bet = 150000
+starting_stacks = [7325000, 8475000, 7500000, 8475000]
+actions = ['d dh p1 AdQhJs6s', 'd dh p2 8s8h6d2c', 'd dh p3 Jd9c7h3h', 'd dh p4 Ks7c5h3s', 'p3 f', 'p4 f', 'p1 cc', 'p2 cc', 'd db 8d9dAh', 'p1 cc', 'p2 cbr 275000', 'p1 cc', 'd db 2h', 'p1 cc', 'p2 cbr 1000000', 'p1 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #28 $50K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 5
+players = ['COWEN', 'KARAKITUKOV', 'DUDLEY', 'LAMB']
+finishing_stacks = [6900000, 8900000, 7500000, 8475000]
+_time = '0:14:24'
+
+[6]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [6500000, 10000000, 6925000, 8350000]
+actions = ['d dh p1 AsJs7s7h', 'd dh p2 KsKcJh5c', 'd dh p3 9d6h5h4h', 'd dh p4 AcQdTc4s', 'p3 f', 'p4 cbr 525000', 'p1 f', 'p2 cc', 'd db Td4cTh', 'p2 cc', 'p4 cbr 325000', 'p2 cc', 'd db Qs', 'p2 cc', 'p4 cbr 950000', 'p2 cc', 'd db Qc', 'p2 cc', 'p4 cbr 3150000', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #28 $50K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 6
+players = ['COWEN', 'KARAKITUKOV', 'DUDLEY', 'LAMB']
+finishing_stacks = [6400000, 8000000, 6925000, 10450000]
+_time = '0:17:28'
+
+[7]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [7025000, 7300000, 7975000, 9475000]
+actions = ['d dh p1 ????????', 'd dh p2 Kc4c3s3c', 'd dh p3 AdKsJs9d', 'd dh p4 ????????', 'p3 cbr 550000', 'p4 f', 'p1 f', 'p2 cc', 'd db JdQc9c', 'p2 cc', 'p3 cc', 'd db 2s', 'p2 cbr 850000', 'p3 cc', 'd db Qs', 'p2 cc', 'p3 cc', 'p2 sm Kc4c3s3c', 'p3 sm AdKsJs9d']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #28 $50K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 7
+players = ['COWEN', 'KARAKITUKOV', 'DUDLEY', 'LAMB']
+finishing_stacks = [6925000, 5700000, 9675000, 9475000]
+_time = '0:22:16'
+
+[8]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [9275000, 9475000, 7425000, 5600000]
+actions = ['d dh p1 AsAdTh3c', 'd dh p2 Ks8d6s6d', 'd dh p3 JdTc5d3h', 'd dh p4 KcQd5c3s', 'p3 f', 'p4 cbr 500000', 'p1 cbr 1700000', 'p2 f', 'p4 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #28 $50K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 8
+players = ['DUDLEY', 'LAMB', 'COWEN', 'KARAKITUKOV']
+finishing_stacks = [10175000, 9075000, 7425000, 5100000]
+_time = '0:25:50'
+
+[9]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [11275000, 9475000, 5975000, 5050000]
+actions = ['d dh p1 QsJcTh9c', 'd dh p2 AdQc9d7h', 'd dh p3 AsAhKh7s', 'd dh p4 AcJs6h5h', 'p3 cbr 550000', 'p4 f', 'p1 cbr 1900000', 'p2 f', 'p3 cbr 5975000', 'p1 cc', 'p3 sm AsAhKh7s', 'p1 sm QsJcTh9c', 'd db 5dKs7c', 'd db 3d', 'd db Jh']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #28 $50K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 9
+players = ['DUDLEY', 'LAMB', 'COWEN', 'KARAKITUKOV']
+finishing_stacks = [5300000, 8975000, 12450000, 5050000]
+_time = '0:27:36'
+
+[10]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [5700000, 5300000, 9475000, 11300000]
+actions = ['d dh p1 KhTs8s5d', 'd dh p2 Jd9d9c3c', 'd dh p3 JsJhTc5c', 'd dh p4 Th6s4h3h', 'p3 f', 'p4 cbr 550000', 'p1 f', 'p2 cc', 'd db 5sQhQs', 'p2 cc', 'p4 cbr 300000', 'p2 cc', 'd db 7c', 'p2 cc', 'p4 cbr 1250000', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #28 $50K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 10
+players = ['KARAKITUKOV', 'DUDLEY', 'LAMB', 'COWEN']
+finishing_stacks = [5575000, 4200000, 9475000, 12525000]
+_time = '0:32:06'
+
+[11]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [4200000, 9475000, 12525000, 5575000]
+actions = ['d dh p1 AsAhKs2d', 'd dh p2 KhKdQd6s', 'd dh p3 AdQsJsTd', 'd dh p4 9d8c5h4h', 'p3 cbr 550000', 'p4 f', 'p1 cbr 1900000', 'p2 f', 'p3 cc', 'd db 4d3sKc', 'p1 cbr 2300000', 'p3 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #28 $50K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 11
+players = ['DUDLEY', 'LAMB', 'COWEN', 'KARAKITUKOV']
+finishing_stacks = [6600000, 8975000, 10625000, 5575000]
+_time = '0:35:00'
+
+[12]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [6650000, 8950000, 10500000, 5675000]
+actions = ['d dh p1 AcKcJh6h', 'd dh p2 QdTd8c7d', 'd dh p3 ????????', 'd dh p4 AsTh9s8d', 'p3 f', 'p4 cbr 600000', 'p1 cbr 2050000', 'p2 f', 'p4 cc', 'd db 5h7c3c', 'p1 cbr 3625000', 'p4 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #28 $50K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 12
+players = ['DUDLEY', 'LAMB', 'COWEN', 'KARAKITUKOV']
+finishing_stacks = [9200000, 8450000, 10500000, 3625000]
+_time = '0:38:16'
+
+[13]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [8450000, 10500000, 3625000, 9200000]
+actions = ['d dh p1 Jd9h8d7c', 'd dh p2 KdKc8h3h', 'd dh p3 KhTh4s4c', 'd dh p4 9d7d5h2d', 'p3 f', 'p4 f', 'p1 cc', 'p2 cc', 'd db JhTd9c', 'p1 cc', 'p2 cbr 275000', 'p1 cc', 'd db Ad', 'p1 cc', 'p2 cbr 925000', 'p1 cc', 'd db 2h', 'p1 cc', 'p2 cbr 1125000', 'p1 cc', 'p2 sm KdKc8h3h', 'p1 sm Jd9h8d7c']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #28 $50K Pot-Limit Omaha High Roller (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 13
+players = ['LAMB', 'COWEN', 'KARAKITUKOV', 'DUDLEY']
+finishing_stacks = [11275000, 7675000, 3625000, 9200000]
+_time = '0:39:42'

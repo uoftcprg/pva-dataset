@@ -1,0 +1,722 @@
+[
+ {
+  "time": "0:02:32",
+  "variant": "NT",
+  "players": [
+   "PECHIE",
+   "LEIBGORIN",
+   "ROBBINS",
+   "PARYS",
+   "BIFARELLA",
+   "ZOLOTOW",
+   "DIBERNARDI"
+  ],
+  "starting_stacks": [
+   8600000,
+   4125000,
+   3350000,
+   14200000,
+   8700000,
+   2400000,
+   2825000
+  ],
+  "antes": [
+   0,
+   150000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   75000,
+   150000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 Ah9c",
+   "d dh p2 Qc6h",
+   "d dh p3 8d8c",
+   "d dh p4 Td8h",
+   "d dh p5 Ts5s",
+   "d dh p6 3s2s",
+   "d dh p7 KhTc",
+   "p3 cbr 350000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 725000,
+  "error": null
+ },
+ {
+  "time": "0:03:58",
+  "variant": "NT",
+  "players": [
+   "ROBBINS",
+   "PARYS",
+   "BIFARELLA",
+   "ZOLOTOW",
+   "DIBERNARDI",
+   "PECHIE",
+   "LEIBGORIN"
+  ],
+  "starting_stacks": [
+   3425000,
+   14200000,
+   8700000,
+   2775000,
+   2825000,
+   8525000,
+   3750000
+  ],
+  "antes": [
+   0,
+   150000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   75000,
+   150000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 AsJh",
+   "d dh p2 Ts3h",
+   "d dh p3 5h2h",
+   "d dh p4 Qc3s",
+   "d dh p5 Ad4d",
+   "d dh p6 Ks7d",
+   "d dh p7 Tc6s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 300000",
+   "p6 f",
+   "p7 f",
+   "p1 cc",
+   "p2 f",
+   "d db 5dAh7h",
+   "p1 cc",
+   "p5 cc",
+   "d db Js",
+   "p1 cbr 350000",
+   "p5 cc",
+   "d db 9c",
+   "p1 cbr 775000",
+   "p5 f"
+  ],
+  "pot": 2375000,
+  "error": null
+ },
+ {
+  "time": "0:09:16",
+  "variant": "NT",
+  "players": [
+   "LEIBGORIN",
+   "ROBBINS",
+   "PARYS",
+   "BIFARELLA",
+   "ZOLOTOW",
+   "DIBERNARDI",
+   "PECHIE"
+  ],
+  "starting_stacks": [
+   3900000,
+   4375000,
+   13750000,
+   9300000,
+   2400000,
+   2175000,
+   8300000
+  ],
+  "antes": [
+   0,
+   150000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   75000,
+   150000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 AsAh",
+   "d dh p2 Kd3s",
+   "d dh p3 KhQc",
+   "p3 cbr 300000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cc",
+   "p2 f",
+   "d db 2sTd8c",
+   "p1 cc",
+   "p3 cbr 350000",
+   "p1 cbr 775000",
+   "p3 cc",
+   "d db Qs",
+   "p1 cbr 2825000",
+   "p3 f"
+  ],
+  "pot": 5275000,
+  "error": null
+ },
+ {
+  "time": "0:12:54",
+  "variant": "NT",
+  "players": [
+   "PECHIE",
+   "LEIBGORIN",
+   "ROBBINS",
+   "PARYS",
+   "BIFARELLA",
+   "ZOLOTOW",
+   "DIBERNARDI"
+  ],
+  "starting_stacks": [
+   7900000,
+   5125000,
+   4000000,
+   14225000,
+   8075000,
+   2175000,
+   2700000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 KdJs",
+   "d dh p2 9h4c",
+   "d dh p3 Qd7h",
+   "d dh p4 5h4s",
+   "d dh p5 Jd2c",
+   "d dh p6 Ad4h",
+   "d dh p7 9d9c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 2175000",
+   "p7 cbr 2700000",
+   "p1 f",
+   "p2 f",
+   "d db 3s6dJc",
+   "d db As",
+   "d db 5c"
+  ],
+  "pot": 5375000,
+  "error": null
+ },
+ {
+  "time": "0:16:08",
+  "variant": "NT",
+  "players": [
+   "ROBBINS",
+   "PARYS",
+   "BIFARELLA",
+   "ZOLOTOW",
+   "DIBERNARDI",
+   "PECHIE",
+   "LEIBGORIN"
+  ],
+  "starting_stacks": [
+   3600000,
+   14225000,
+   8075000,
+   4850000,
+   525000,
+   8300000,
+   4625000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Jd8c",
+   "d dh p2 Jh5h",
+   "d dh p4 As8d",
+   "d dh p5 KcQh",
+   "d dh p6 Th7h",
+   "d dh p7 Td6c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 525000",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 cc",
+   "d db QcAc4c",
+   "d db 4d",
+   "d db Kd"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "0:18:20",
+  "variant": "NT",
+  "players": [
+   "PECHIE",
+   "LEIBGORIN",
+   "ROBBINS",
+   "PARYS",
+   "BIFARELLA",
+   "ZOLOTOW",
+   "DIBERNARDI"
+  ],
+  "starting_stacks": [
+   8400000,
+   4175000,
+   3500000,
+   14850000,
+   7575000,
+   4850000,
+   850000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Ks3s",
+   "d dh p2 Qs4s",
+   "d dh p3 Th8d",
+   "d dh p4 Qh2c",
+   "d dh p5 6h4d",
+   "d dh p6 9c7d",
+   "d dh p7 9h8h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 850000",
+   "p1 f",
+   "p2 cc",
+   "d db 9sAc8c",
+   "d db Qd",
+   "d db 7h"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "0:22:06",
+  "variant": "NT",
+  "players": [
+   "BIFARELLA",
+   "ZOLOTOW",
+   "DIBERNARDI",
+   "PECHIE",
+   "LEIBGORIN",
+   "ROBBINS",
+   "PARYS"
+  ],
+  "starting_stacks": [
+   6250000,
+   5625000,
+   2000000,
+   9375000,
+   1825000,
+   2500000,
+   16650000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 5s3d",
+   "d dh p2 Qd2c",
+   "d dh p3 AdKc",
+   "d dh p4 9c5d",
+   "d dh p5 AcJh",
+   "d dh p6 6d3s",
+   "d dh p7 Kh3h",
+   "p3 cbr 2000000",
+   "p4 f",
+   "p5 cc",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f",
+   "d db 6s2dTs",
+   "d db As",
+   "d db Ah"
+  ],
+  "pot": 4450000,
+  "error": null
+ },
+ {
+  "time": "0:25:12",
+  "variant": "NT",
+  "players": [
+   "ZOLOTOW",
+   "DIBERNARDI",
+   "PECHIE",
+   "ROBBINS",
+   "PARYS",
+   "BIFARELLA"
+  ],
+  "starting_stacks": [
+   5125000,
+   4450000,
+   9375000,
+   2500000,
+   16650000,
+   6125000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 KcQs",
+   "d dh p2 Tc4s",
+   "d dh p3 3h2h",
+   "d dh p4 Qh8h",
+   "d dh p5 Jd5c",
+   "d dh p6 Kd7s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 525000",
+   "p1 cbr 1625000",
+   "p2 f",
+   "p6 f"
+  ],
+  "pot": 2650000,
+  "error": null
+ },
+ {
+  "time": "0:27:06",
+  "variant": "NT",
+  "players": [
+   "DIBERNARDI",
+   "PECHIE",
+   "ROBBINS",
+   "PARYS",
+   "BIFARELLA",
+   "ZOLOTOW"
+  ],
+  "starting_stacks": [
+   4300000,
+   9925000,
+   2500000,
+   17550000,
+   4975000,
+   4975000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 As7h",
+   "d dh p2 6c5s",
+   "d dh p4 KsTs",
+   "d dh p6 AdQh",
+   "p3 f",
+   "p4 cbr 525000",
+   "p5 f",
+   "p6 cc",
+   "p1 f",
+   "p2 cc",
+   "d db Jh3dQc",
+   "p2 cc",
+   "p4 cbr 550000",
+   "p6 cbr 1550000",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 4050000,
+  "error": null
+ },
+ {
+  "time": "0:30:36",
+  "variant": "NT",
+  "players": [
+   "ROBBINS",
+   "PARYS",
+   "BIFARELLA",
+   "ZOLOTOW",
+   "DIBERNARDI",
+   "PECHIE"
+  ],
+  "starting_stacks": [
+   3600000,
+   17025000,
+   5575000,
+   4625000,
+   4950000,
+   8450000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Ac9d",
+   "d dh p2 Qs4d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 3600000",
+   "p2 f"
+  ],
+  "pot": 4200000,
+  "error": null
+ },
+ {
+  "time": "0:31:24",
+  "variant": "NT",
+  "players": [
+   "PARYS",
+   "BIFARELLA",
+   "ZOLOTOW",
+   "DIBERNARDI",
+   "PECHIE",
+   "ROBBINS"
+  ],
+  "starting_stacks": [
+   16425000,
+   5575000,
+   4625000,
+   4950000,
+   8450000,
+   4200000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Kc4h",
+   "d dh p2 KsTc",
+   "d dh p3 7h2c",
+   "d dh p4 Ac9s",
+   "d dh p5 7c6d",
+   "d dh p6 Td3h",
+   "p3 f",
+   "p4 cbr 600000",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 cc",
+   "d db Qc6hKd",
+   "p2 cc",
+   "p4 cbr 400000",
+   "p2 cc",
+   "d db 8c",
+   "p2 cc",
+   "p4 cbr 950000",
+   "p2 cc",
+   "d db 5c",
+   "p2 cc",
+   "p4 cbr 3000000",
+   "p2 cc"
+  ],
+  "pot": 10350000,
+  "error": null
+ },
+ {
+  "time": "0:37:12",
+  "variant": "NT",
+  "players": [
+   "BIFARELLA",
+   "ZOLOTOW",
+   "PECHIE",
+   "ROBBINS",
+   "PARYS"
+  ],
+  "starting_stacks": [
+   11100000,
+   5700000,
+   7700000,
+   3450000,
+   16275000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Jh8h",
+   "d dh p2 3s3c",
+   "d dh p3 QdQc",
+   "d dh p5 Ts9s",
+   "p3 cbr 650000",
+   "p4 f",
+   "p5 cc",
+   "p1 f",
+   "p2 cc",
+   "d db 7hTcJs",
+   "p2 cc",
+   "p3 cbr 900000",
+   "p5 cc",
+   "p2 f",
+   "d db 3d",
+   "p3 cc",
+   "p5 cc",
+   "d db 9c",
+   "p3 cc",
+   "p5 cbr 1000000",
+   "p3 f"
+  ],
+  "pot": 5200000,
+  "error": null
+ }
+]

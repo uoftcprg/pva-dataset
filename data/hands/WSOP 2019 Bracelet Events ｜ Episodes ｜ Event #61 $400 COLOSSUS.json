@@ -1,0 +1,546 @@
+[
+ {
+  "time": "0:01:36",
+  "variant": "NT",
+  "players": [
+   "LOPEZ",
+   "PARK",
+   "KAPALAS",
+   "BARBER",
+   "KALMAN",
+   "SAHO",
+   "MILLER",
+   "DEPAULO"
+  ],
+  "starting_stacks": [
+   40200000,
+   37600000,
+   135700000,
+   84400000,
+   50000000,
+   81400000,
+   25000000,
+   70000000
+  ],
+  "antes": [
+   0,
+   3000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1500000,
+   3000000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 3000000,
+  "actions": [
+   "d dh p3 Th5h",
+   "d dh p4 JdJc",
+   "d dh p5 KhJh",
+   "d dh p6 9d4s",
+   "d dh p7 As7s",
+   "d dh p8 Kc7d",
+   "d dh p1 9c6s",
+   "d dh p2 Js6c",
+   "p3 f",
+   "p4 cbr 6000000",
+   "p5 cbr 50000000",
+   "p6 f",
+   "p7 f",
+   "p8 f",
+   "p1 f",
+   "p2 f",
+   "p4 cc",
+   "d db 6hTs2d",
+   "d db Qh",
+   "d db 3c"
+  ],
+  "pot": 107500000,
+  "error": null
+ },
+ {
+  "time": "0:06:54",
+  "variant": "NT",
+  "players": [
+   "KAPALAS",
+   "BARBER",
+   "SAHO",
+   "DEPAULO",
+   "LOPEZ",
+   "PARK"
+  ],
+  "starting_stacks": [
+   212000000,
+   109500000,
+   38500000,
+   43500000,
+   64500000,
+   58500000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 9s9d",
+   "d dh p2 6d5s",
+   "d dh p3 7s2h",
+   "d dh p4 AhAd",
+   "d dh p5 As7c",
+   "d dh p6 KsKh",
+   "p3 f",
+   "p4 cbr 43500000",
+   "p5 f",
+   "p6 cc",
+   "p1 f",
+   "p2 f",
+   "d db 4sJs3h",
+   "d db 4d",
+   "d db Ac"
+  ],
+  "pot": 97000000,
+  "error": null
+ },
+ {
+  "time": "0:11:42",
+  "variant": "NT",
+  "players": [
+   "LOPEZ",
+   "PARK",
+   "KAPALAS",
+   "BARBER",
+   "SAHO",
+   "DEPAULO"
+  ],
+  "starting_stacks": [
+   60500000,
+   15000000,
+   229000000,
+   68000000,
+   69500000,
+   84500000
+  ],
+  "antes": [
+   0,
+   5000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p6 KsKh",
+   "d dh p1 Qd9c",
+   "d dh p2 AsQs",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 60500000",
+   "p1 f",
+   "p2 cc",
+   "d db 3h9sTd",
+   "d db Jh",
+   "d db 8c"
+  ],
+  "pot": 73000000,
+  "error": null
+ },
+ {
+  "time": "0:14:46",
+  "variant": "NT",
+  "players": [
+   "KAPALAS",
+   "BARBER",
+   "SAHO",
+   "DEPAULO",
+   "LOPEZ",
+   "PARK"
+  ],
+  "starting_stacks": [
+   269000000,
+   68000000,
+   57000000,
+   74500000,
+   45500000,
+   12500000
+  ],
+  "antes": [
+   0,
+   5000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 AcQs",
+   "d dh p2 5c2d",
+   "d dh p6 As3d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 12500000",
+   "p1 cbr 63000000",
+   "p2 f",
+   "d db 7d3c3s",
+   "d db Kd",
+   "d db Td"
+  ],
+  "pot": 85500000,
+  "error": null
+ },
+ {
+  "time": "0:17:06",
+  "variant": "NT",
+  "players": [
+   "DEPAULO",
+   "LOPEZ",
+   "PARK",
+   "KAPALAS",
+   "BARBER",
+   "SAHO"
+  ],
+  "starting_stacks": [
+   64500000,
+   45500000,
+   45000000,
+   269500000,
+   55500000,
+   44500000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 Ah9c",
+   "d dh p2 8d4h",
+   "d dh p3 Ac5s",
+   "d dh p4 Kd3d",
+   "d dh p5 Ts2d",
+   "d dh p6 QsQd",
+   "p3 cbr 45000000",
+   "p4 f",
+   "p5 f",
+   "p6 cc",
+   "p1 f",
+   "p2 f",
+   "d db 4dThJs",
+   "d db 3h",
+   "d db Ad"
+  ],
+  "pot": 104500000,
+  "error": null
+ },
+ {
+  "time": "0:20:06",
+  "variant": "NT",
+  "players": [
+   "LOPEZ",
+   "PARK",
+   "KAPALAS",
+   "BARBER",
+   "DEPAULO"
+  ],
+  "starting_stacks": [
+   33500000,
+   104500000,
+   269500000,
+   55500000,
+   61500000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 Td7c",
+   "d dh p2 AhQs",
+   "d dh p3 Qc9s",
+   "d dh p4 4d2c",
+   "d dh p5 Kd6s",
+   "p3 cbr 98500000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 3cAs9h",
+   "d db 8d",
+   "d db Ks"
+  ],
+  "pot": 206000000,
+  "error": null
+ },
+ {
+  "time": "0:25:58",
+  "variant": "NT",
+  "players": [
+   "KAPALAS",
+   "BARBER",
+   "DEPAULO",
+   "LOPEZ",
+   "PARK"
+  ],
+  "starting_stacks": [
+   106000000,
+   48000000,
+   98000000,
+   48000000,
+   225000000
+  ],
+  "antes": [
+   0,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   4000000,
+   8000000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 8000000,
+  "actions": [
+   "d dh p1 AsAd",
+   "d dh p2 Ac3s",
+   "d dh p3 Kd5d",
+   "d dh p4 Th6c",
+   "d dh p5 Ts4c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 40000000",
+   "p2 cc",
+   "d db 4d3dKs",
+   "d db Qh",
+   "d db 6d"
+  ],
+  "pot": 88000000,
+  "error": null
+ },
+ {
+  "time": "0:29:06",
+  "variant": "NT",
+  "players": [
+   "LOPEZ",
+   "PARK",
+   "KAPALAS",
+   "DEPAULO"
+  ],
+  "starting_stacks": [
+   69000000,
+   312000000,
+   84000000,
+   60000000
+  ],
+  "antes": [
+   0,
+   8000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   4000000,
+   8000000,
+   0,
+   0
+  ],
+  "min_bet": 8000000,
+  "actions": [
+   "d dh p1 As3h",
+   "d dh p2 QhTh",
+   "d dh p3 5h4h",
+   "d dh p4 9s6d",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 69000000",
+   "p2 cc",
+   "d db JcKhQs",
+   "d db 7h",
+   "d db Ah"
+  ],
+  "pot": 146000000,
+  "error": null
+ },
+ {
+  "time": "0:32:36",
+  "variant": "NT",
+  "players": [
+   "KAPALAS",
+   "DEPAULO",
+   "PARK"
+  ],
+  "starting_stacks": [
+   88000000,
+   60000000,
+   377000000
+  ],
+  "antes": [
+   0,
+   8000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   4000000,
+   8000000,
+   0
+  ],
+  "min_bet": 8000000,
+  "actions": [
+   "d dh p1 AhAc",
+   "d dh p2 8c3d",
+   "d dh p3 6s4d",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 8h4cKc",
+   "p1 cbr 8000000",
+   "p2 cbr 44000000",
+   "p1 cc",
+   "d db Kd",
+   "d db Th"
+  ],
+  "pot": 112000000,
+  "error": null
+ },
+ {
+  "time": "0:36:40",
+  "variant": "NT",
+  "players": [
+   "PARK",
+   "KAPALAS"
+  ],
+  "starting_stacks": [
+   376000000,
+   149000000
+  ],
+  "antes": [
+   10000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000000,
+   5000000
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 Ks8c",
+   "d dh p2 6s3s",
+   "p2 cbr 20000000",
+   "p1 cc",
+   "d db KhQc6d",
+   "p1 cc",
+   "p2 cbr 16000000",
+   "p1 cc",
+   "d db Jd",
+   "p1 cc",
+   "p2 cc",
+   "d db 2h",
+   "p1 cbr 40000000",
+   "p2 f"
+  ],
+  "pot": 122000000,
+  "error": null
+ },
+ {
+  "time": "0:39:00",
+  "variant": "NT",
+  "players": [
+   "KAPALAS",
+   "PARK"
+  ],
+  "starting_stacks": [
+   88000000,
+   437000000
+  ],
+  "antes": [
+   10000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   10000000,
+   5000000
+  ],
+  "min_bet": 10000000,
+  "actions": [
+   "d dh p1 As3h",
+   "d dh p2 Kd2c",
+   "p2 cbr 25000000",
+   "p1 cbr 78000000",
+   "p2 cc",
+   "d db 2h2d8h",
+   "d db 8s",
+   "d db Js"
+  ],
+  "pot": 166000000,
+  "error": null
+ }
+]

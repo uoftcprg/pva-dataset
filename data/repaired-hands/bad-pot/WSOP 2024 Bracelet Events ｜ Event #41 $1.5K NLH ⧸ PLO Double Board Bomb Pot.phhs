@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [10700000, 22100000]
+actions = ['d dh p1 KhQs', 'd dh p2 Td9s', 'p2 cbr 1500000', 'p1 cbr 10100000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HACHEM', 'LUO']
+finishing_stacks = [12200000, 20600000]
+_time = '8:19:48'
+_note = '''Luo, not Hachem, is on the button: the player boxes show the D next to Luo and BB next to Hachem (8:20:18-8:22:30), while the TABLE header's marker at 8:19:48 is left over from the hand before, which made the pipeline invent a limp by Hachem. Luo raises to 1.5M from the small blind (8:21:36, POT 2,700,000); Hachem, with 9.5M left after the big blind and the 600K big blind ante, moves all in for 10.1M (8:22:24, POT 12,200,000), and Luo folds (8:22:30). Finishing stacks match the next TABLE (8:22:36: Hachem 12,200,000, Luo 20,600,000).'''

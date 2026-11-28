@@ -1,0 +1,537 @@
+[
+ {
+  "time": "0:01:42",
+  "variant": "PO",
+  "players": [
+   "COWEN",
+   "KARAKITUKOV",
+   "DUDLEY",
+   "LAMB"
+  ],
+  "starting_stacks": [
+   7675000,
+   3625000,
+   9200000,
+   11275000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Qh8d7h6s",
+   "d dh p2 Qs8h7s4h",
+   "d dh p3 KdKcTc9s",
+   "p3 cbr 700000",
+   "p4 f",
+   "p1 f",
+   "p2 cc",
+   "d db 3h8cAh",
+   "p2 cc",
+   "p3 cbr 400000",
+   "p2 cc",
+   "d db 4s",
+   "p2 cc",
+   "p3 cc",
+   "d db Td",
+   "p2 cbr 575000",
+   "p3 cc"
+  ],
+  "pot": 3800000,
+  "error": null
+ },
+ {
+  "time": "0:05:12",
+  "variant": "PO",
+  "players": [
+   "KARAKITUKOV",
+   "DUDLEY",
+   "LAMB",
+   "COWEN"
+  ],
+  "starting_stacks": [
+   5450000,
+   7525000,
+   11275000,
+   7525000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 JcTs6s5d",
+   "d dh p2 Kd7c4s2h",
+   "d dh p3 QhQc8d5s",
+   "d dh p4 AcJhTc8c",
+   "p3 f",
+   "p4 cbr 600000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "0:07:00",
+  "variant": "PO",
+  "players": [
+   "LAMB",
+   "COWEN",
+   "KARAKITUKOV",
+   "DUDLEY"
+  ],
+  "starting_stacks": [
+   11575000,
+   8275000,
+   5300000,
+   6625000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Th9h8h8d",
+   "d dh p2 AdJs3s2h",
+   "d dh p3 7s7h6d5d",
+   "d dh p4 Jc7c4c2s",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db AhKhQd",
+   "p1 cc",
+   "p2 cc",
+   "d db Qs",
+   "p1 cc",
+   "p2 cc",
+   "d db 4h",
+   "p1 cbr 375000",
+   "p2 cc"
+  ],
+  "pot": 1650000,
+  "error": null
+ },
+ {
+  "time": "0:10:30",
+  "variant": "PO",
+  "players": [
+   "COWEN",
+   "KARAKITUKOV",
+   "DUDLEY",
+   "LAMB"
+  ],
+  "starting_stacks": [
+   7525000,
+   2800000,
+   5100000,
+   16350000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 AhQhJhTs",
+   "d dh p2 JcTc6d5c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 900000",
+   "p2 cc",
+   "d db 9dJs4h",
+   "p1 cbr 1600000",
+   "p2 cc",
+   "d db As",
+   "d db 3d"
+  ],
+  "pot": 5300000,
+  "error": null
+ },
+ {
+  "time": "0:14:56",
+  "variant": "PO",
+  "players": [
+   "DUDLEY",
+   "LAMB",
+   "COWEN"
+  ],
+  "starting_stacks": [
+   5100000,
+   16350000,
+   10325000
+  ],
+  "antes": [
+   300000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Ts8h4c2c",
+   "d dh p2 As7d5h4s",
+   "d dh p3 Qc3h3d3c",
+   "p2 cbr 775000",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 1375000,
+  "error": null
+ },
+ {
+  "time": "0:15:24",
+  "variant": "PO",
+  "players": [
+   "DUDLEY",
+   "LAMB",
+   "COWEN"
+  ],
+  "starting_stacks": [
+   4500000,
+   16950000,
+   10325000
+  ],
+  "antes": [
+   0,
+   300000,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Js9d8d8c",
+   "d dh p2 Ac5h4s3c",
+   "d dh p3 As8h6s4d",
+   "p3 cbr 600000",
+   "p1 f",
+   "p2 cc",
+   "d db 2sQsAd",
+   "p2 cc",
+   "p3 cbr 550000",
+   "p2 cc",
+   "d db 2d",
+   "p2 cc",
+   "p3 cbr 850000",
+   "p2 cc",
+   "d db 5s",
+   "p2 cc",
+   "p3 cbr 2400000",
+   "p2 cc"
+  ],
+  "pot": 9250000,
+  "error": null
+ },
+ {
+  "time": "0:21:00",
+  "variant": "PO",
+  "players": [
+   "LAMB",
+   "COWEN",
+   "DUDLEY"
+  ],
+  "starting_stacks": [
+   9575000,
+   19650000,
+   2550000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 6h6d5d3d",
+   "d dh p2 KcTs4s4c",
+   "d dh p3 9d8d6s3c",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 4d3sAd",
+   "p1 cc",
+   "p2 cc",
+   "d db 7c",
+   "p1 cc",
+   "p2 cbr 550000",
+   "p1 cc",
+   "d db 4h",
+   "p1 cc",
+   "p2 cbr 2300000",
+   "p1 cc"
+  ],
+  "pot": 6900000,
+  "error": null
+ },
+ {
+  "time": "0:24:10",
+  "variant": "PO",
+  "players": [
+   "LAMB",
+   "COWEN",
+   "DUDLEY"
+  ],
+  "starting_stacks": [
+   5525000,
+   23700000,
+   2550000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 AcJdTh7c",
+   "d dh p3 AdKh4d3d",
+   "p3 cbr 1400000",
+   "p1 cbr 2550000",
+   "p2 f",
+   "p3 cc",
+   "d db 5c6d8h",
+   "d db Kc",
+   "d db As"
+  ],
+  "pot": 5900000,
+  "error": null
+ },
+ {
+  "time": "0:24:36",
+  "variant": "PO",
+  "players": [
+   "DUDLEY",
+   "LAMB",
+   "COWEN"
+  ],
+  "starting_stacks": [
+   6300000,
+   2975000,
+   22500000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 KsKh5c3d",
+   "d dh p2 AhQd6c4h",
+   "d dh p3 Th5d2h2c",
+   "p3 f",
+   "p1 cbr 1200000",
+   "p2 cc",
+   "d db Ts9d8d",
+   "p1 cbr 1375000",
+   "p2 f"
+  ],
+  "pot": 4175000,
+  "error": null
+ },
+ {
+  "time": "0:26:00",
+  "variant": "PO",
+  "players": [
+   "LAMB",
+   "COWEN",
+   "DUDLEY"
+  ],
+  "starting_stacks": [
+   1375000,
+   22500000,
+   7900000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 KdJd7s6d",
+   "d dh p2 7h5s4d3s",
+   "d dh p3 Ah9s9h3h",
+   "p3 f",
+   "p1 cbr 1200000",
+   "p2 cbr 1375000",
+   "p1 cc",
+   "d db Js3c2s",
+   "d db 6c",
+   "d db 4s"
+  ],
+  "pot": 3150000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:31:00",
+  "variant": "PO",
+  "players": [
+   "COWEN",
+   "DUDLEY"
+  ],
+  "starting_stacks": [
+   24175000,
+   7600000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 AhQs7d3d",
+   "d dh p2 QdQcTs4c",
+   "p2 cbr 1500000",
+   "p1 cbr 4500000",
+   "p2 cbr 7600000",
+   "p1 cc",
+   "d db 6d2h8c",
+   "d db Kh",
+   "d db Jc"
+  ],
+  "pot": 15700000,
+  "error": null
+ },
+ {
+  "time": "0:34:54",
+  "variant": "PO",
+  "players": [
+   "DUDLEY",
+   "COWEN"
+  ],
+  "starting_stacks": [
+   15450000,
+   16325000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 JdTc9h8d",
+   "d dh p2 KsJs7c2c",
+   "p2 cbr 1200000",
+   "p1 cc",
+   "d db 4s3cTs",
+   "p1 cc",
+   "p2 cbr 1800000",
+   "p1 cc",
+   "d db 7s",
+   "p1 cc",
+   "p2 cbr 1450000",
+   "p1 f"
+  ],
+  "pot": 7950000,
+  "error": null
+ },
+ {
+  "time": "0:38:06",
+  "variant": "PO",
+  "players": [
+   "DUDLEY",
+   "COWEN"
+  ],
+  "starting_stacks": [
+   12700000,
+   19075000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 KsKdQc4s",
+   "d dh p2 Jd9c8d5s",
+   "p2 cbr 1200000",
+   "p1 cbr 3600000",
+   "p2 cc",
+   "d db 6h7sJs",
+   "p1 cbr 7700000",
+   "p2 cbr 8600000",
+   "p1 cc",
+   "d db 9d",
+   "d db 9s"
+  ],
+  "pot": 24900000,
+  "error": "ValueError('Unable to repair the hand history')"
+ }
+]

@@ -1,0 +1,591 @@
+[
+ {
+  "time": "0:01:58",
+  "variant": "NT",
+  "players": [
+   "NEGREANU",
+   "ADAMS",
+   "NITSCHE",
+   "KURGANOV",
+   "TILSTON",
+   "SCHULMAN"
+  ],
+  "starting_stacks": [
+   2650000,
+   11175000,
+   12200000,
+   9650000,
+   12700000,
+   11025000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 KsJs",
+   "d dh p2 AhJd",
+   "d dh p3 6s2s",
+   "d dh p4 Ac7h",
+   "d dh p5 8s5h",
+   "d dh p6 Jc3s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 2650000",
+   "p2 cc",
+   "d db 9d9sKd",
+   "d db 4d",
+   "d db 2c"
+  ],
+  "pot": 5550000,
+  "error": null
+ },
+ {
+  "time": "0:05:08",
+  "variant": "NT",
+  "players": [
+   "NITSCHE",
+   "KURGANOV",
+   "TILSTON",
+   "SCHULMAN",
+   "NEGREANU",
+   "ADAMS"
+  ],
+  "starting_stacks": [
+   11700000,
+   9650000,
+   12700000,
+   11025000,
+   5550000,
+   8775000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 JsJh",
+   "d dh p2 3h2d",
+   "d dh p4 AdTd",
+   "d dh p5 KsKh",
+   "d dh p6 Kd6d",
+   "p3 f",
+   "p4 cbr 600000",
+   "p5 cbr 5550000",
+   "p6 f",
+   "p1 cbr 11000000",
+   "p2 f",
+   "p4 f",
+   "d db 2sThQs",
+   "d db As",
+   "d db Qc"
+  ],
+  "pot": 17775000,
+  "error": null
+ },
+ {
+  "time": "0:09:00",
+  "variant": "NT",
+  "players": [
+   "KURGANOV",
+   "TILSTON",
+   "SCHULMAN",
+   "NEGREANU",
+   "ADAMS",
+   "NITSCHE"
+  ],
+  "starting_stacks": [
+   9050000,
+   12700000,
+   10425000,
+   12300000,
+   8775000,
+   6150000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Tc9h",
+   "d dh p2 Js5s",
+   "d dh p3 Ac6d",
+   "d dh p4 7h7d",
+   "d dh p5 8c7c",
+   "d dh p6 Kc9c",
+   "p3 f",
+   "p4 cbr 750000",
+   "p5 f",
+   "p6 cc",
+   "p1 f",
+   "p2 cc",
+   "d db 2d9sQh",
+   "p2 cc",
+   "p4 cc",
+   "p6 cc",
+   "d db 3d",
+   "p2 cc",
+   "p4 cbr 1000000",
+   "p6 cc",
+   "p2 f",
+   "d db Kd",
+   "p4 cc",
+   "p6 cbr 4375000",
+   "p4 f"
+  ],
+  "pot": 9075000,
+  "error": null
+ },
+ {
+  "time": "0:14:04",
+  "variant": "NT",
+  "players": [
+   "NEGREANU",
+   "ADAMS",
+   "NITSCHE",
+   "KURGANOV",
+   "TILSTON",
+   "SCHULMAN"
+  ],
+  "starting_stacks": [
+   9950000,
+   8775000,
+   7150000,
+   12350000,
+   11500000,
+   9675000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 AsJd",
+   "d dh p2 Tc5d",
+   "d dh p3 6c2s",
+   "d dh p4 Jc8c",
+   "d dh p5 7s2h",
+   "d dh p6 Ks8s",
+   "p3 f",
+   "p4 cbr 650000",
+   "p5 f",
+   "p6 f",
+   "p1 cc",
+   "p2 f",
+   "d db 9s8d3d",
+   "p1 cc",
+   "p4 cc",
+   "d db 5h",
+   "p1 cbr 850000",
+   "p4 cc",
+   "d db Qh",
+   "p1 cbr 2100000",
+   "p4 cc"
+  ],
+  "pot": 7800000,
+  "error": null
+ },
+ {
+  "time": "0:21:04",
+  "variant": "NT",
+  "players": [
+   "SCHULMAN",
+   "NEGREANU",
+   "ADAMS",
+   "NITSCHE",
+   "KURGANOV",
+   "TILSTON"
+  ],
+  "starting_stacks": [
+   10125000,
+   7850000,
+   8025000,
+   6400000,
+   14825000,
+   12175000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Jd6s",
+   "d dh p2 5s2c",
+   "d dh p3 6c3d",
+   "d dh p4 3s2s",
+   "d dh p5 KcQc",
+   "d dh p6 9c7c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 650000",
+   "p6 cbr 1850000",
+   "p1 f",
+   "p2 f",
+   "p5 cc",
+   "d db 9d8h4d",
+   "p5 cc",
+   "p6 cbr 2500000",
+   "p5 f"
+  ],
+  "pot": 6950000,
+  "error": null
+ },
+ {
+  "time": "0:24:36",
+  "variant": "NT",
+  "players": [
+   "NEGREANU",
+   "ADAMS",
+   "NITSCHE",
+   "KURGANOV",
+   "TILSTON",
+   "SCHULMAN"
+  ],
+  "starting_stacks": [
+   6350000,
+   8025000,
+   4850000,
+   12925000,
+   15575000,
+   11675000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Jh6h",
+   "d dh p2 Js9d",
+   "d dh p3 5s3s",
+   "d dh p4 Jd7c",
+   "d dh p5 Ah5h",
+   "d dh p6 Ad9h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 800000",
+   "p6 cc",
+   "p1 f",
+   "p2 cc",
+   "d db TsQdAs",
+   "p2 cc",
+   "p5 cc",
+   "p6 cbr 900000",
+   "p2 f",
+   "p5 cc",
+   "d db 3d",
+   "p5 cc",
+   "p6 cbr 2400000",
+   "p5 f"
+  ],
+  "pot": 7200000,
+  "error": null
+ },
+ {
+  "time": "0:29:00",
+  "variant": "NT",
+  "players": [
+   "TILSTON",
+   "SCHULMAN",
+   "NEGREANU",
+   "ADAMS",
+   "NITSCHE",
+   "KURGANOV"
+  ],
+  "starting_stacks": [
+   13075000,
+   14775000,
+   7550000,
+   7625000,
+   4450000,
+   11925000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Qc6c",
+   "d dh p2 Th5c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 7c4s8s",
+   "p1 cc",
+   "p2 cbr 800000",
+   "p1 cc",
+   "d db 3s",
+   "p1 cc",
+   "p2 cc",
+   "d db Ts",
+   "p1 cbr 400000",
+   "p2 cc"
+  ],
+  "pot": 3600000,
+  "error": null
+ },
+ {
+  "time": "0:32:48",
+  "variant": "NT",
+  "players": [
+   "SCHULMAN",
+   "NEGREANU",
+   "ADAMS",
+   "NITSCHE",
+   "KURGANOV",
+   "TILSTON"
+  ],
+  "starting_stacks": [
+   16375000,
+   7550000,
+   7625000,
+   4450000,
+   11925000,
+   11475000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 9c8d",
+   "d dh p2 9d3c",
+   "d dh p3 Js2c",
+   "d dh p4 Kc4s",
+   "d dh p5 5s5c",
+   "d dh p6 AcTc",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 900000",
+   "p6 cc",
+   "p1 f",
+   "p2 f",
+   "d db Jd4d9s",
+   "p5 cc",
+   "p6 cc",
+   "d db 2h",
+   "p5 cc",
+   "p6 cc",
+   "d db As",
+   "p5 cc",
+   "p6 cbr 2000000",
+   "p5 f"
+  ],
+  "pot": 4800000,
+  "error": null
+ },
+ {
+  "time": "0:37:54",
+  "variant": "NT",
+  "players": [
+   "NITSCHE",
+   "KURGANOV",
+   "TILSTON",
+   "SCHULMAN",
+   "NEGREANU",
+   "ADAMS"
+  ],
+  "starting_stacks": [
+   3450000,
+   11025000,
+   13375000,
+   17425000,
+   7750000,
+   6375000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Kh6d",
+   "d dh p2 Qh6s",
+   "d dh p3 Qd7d",
+   "d dh p4 Ks5s",
+   "d dh p5 Kc8h",
+   "d dh p6 Th4c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 3450000",
+   "p2 cc",
+   "d db 6h8c9c",
+   "d db 9s",
+   "d db Qc"
+  ],
+  "pot": 7400000,
+  "error": null
+ },
+ {
+  "time": "0:40:56",
+  "variant": "NT",
+  "players": [
+   "KURGANOV",
+   "TILSTON",
+   "SCHULMAN",
+   "NEGREANU",
+   "ADAMS"
+  ],
+  "starting_stacks": [
+   14475000,
+   13375000,
+   17425000,
+   7750000,
+   6375000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 As9h",
+   "d dh p2 Td6c",
+   "d dh p3 Js4h",
+   "d dh p4 Ks2h",
+   "d dh p5 Kh9c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 6375000",
+   "p1 cbr 12900000",
+   "p2 f",
+   "d db Tc2c3d",
+   "d db 5s",
+   "d db 4s"
+  ],
+  "pot": 20250000,
+  "error": null
+ }
+]

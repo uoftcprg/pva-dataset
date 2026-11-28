@@ -1,0 +1,56 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+pot_limit_overbetting_status = true
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [10550000, 14750000, 12525000, 9450000, 24175000]
+actions = ['d dh p1 5d4h4c2c', 'd dh p2 Kd8s8c7h', 'd dh p3 Td9c8h4s', 'd dh p4 Jd9d3s2d', 'd dh p5 AhKsQd2s', 'p3 f', 'p4 f', 'p5 cbr 900000', 'p1 f', 'p2 cc', 'd db 4d6dQc', 'p2 cc', 'p5 cc', 'd db 7d', 'p2 cc', 'p5 cc', 'd db Jh', 'p2 cbr 2500000', 'p5 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HELPPI', 'CAHN', 'WANG', 'RAST', 'ELDRIDGE']
+finishing_stacks = [10400000, 15800000, 12525000, 9450000, 23275000]
+_time = '0:15:48'
+_note = '''CAHN's river bet is shown as BET 2.5M with POT 4,750,000 (0:18:33), but the pot before it is 2,250,000 (0:17:12-0:18:32), so 2.5M is 250K over the pot limit; it is kept as broadcast with pot_limit_overbetting_status (2023 WSOP Tournament Rules, Pot Limit d), as an over-bet that stood when ELDRIDGE folded (0:18:34). The pot field is the 2,250,000 shown before the bet and won by CAHN (✓ 1.05M), and the finishing stacks match the next TABLE line (0:18:42).'''
+
+[2]
+variant = 'PO'
+ante_trimming_status = false
+pot_limit_overbetting_status = true
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [5200000, 49350000, 16875000]
+actions = ['d dh p1 AhAc9d7c', 'd dh p2 ThTd8d5s', 'd dh p3 AdJc5c4c', 'p3 f', 'p1 cbr 1500000', 'p2 cbr 5200000', 'p1 cc', 'p2 sm ThTd8d5s', 'p1 sm AhAc9d7c', 'd db 6c5d3c', 'd db 3d', 'd db 7h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['CAHN', 'RAST', 'ELDRIDGE']
+finishing_stacks = [10900000, 43650000, 16875000]
+_time = '2:30:06'
+_note = '''Uncorrected pot-limit over-bet (2023 Tournament Rules, Section VIII, Pot Limit d): facing Cahn's RAISE TO 1.5M (2:31:34, POT 2,500,000), where PokerKit's pot-limit maximum is 5,000,000, Rast 3-BET TO 5.2M (2:32:04, POT 7,200,000), and Cahn called ALL IN 5.2M (2:32:06, POT 10,900,000), with no correction in a 2 fps clip (2:32:01-2:32:11), so pot_limit_overbetting_status is set and the 200K over-bet is kept as broadcast. Added Eldridge's folded hand Ad Jc 5c 4c (2:30:54-2:31:12); the rest is the pipeline's hand.'''
+
+[3]
+variant = 'PO'
+ante_trimming_status = false
+pot_limit_overbetting_status = true
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [16350000, 6800000, 48275000]
+actions = ['d dh p1 Td9h5c3h', 'd dh p2 AdKsQd2d', 'd dh p3 AsQc6s5s', 'p3 cbr 1750000', 'p1 f', 'p2 cbr 6300000', 'p3 cc', 'p2 sm AdKsQd2d', 'p3 sm AsQc6s5s', 'd db 8h5h9c', 'd db 7h', 'd db 4d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['ELDRIDGE', 'CAHN', 'RAST']
+finishing_stacks = [16100000, 0, 55325000]
+_time = '2:58:00'
+_note = '''Uncorrected pot-limit over-bet (2023 Tournament Rules, Section VIII, Pot Limit d): facing Rast's RAISE TO 1.75M (2:58:44, POT 3,000,000), where PokerKit's pot-limit maximum is 6,000,000, Cahn went ALL IN 6.3M (2:59:02, POT 8,800,000) and Rast CALL 4.55M (2:59:04, POT 13,350,000, still 13,350,000 on the flop at 2:59:44), with no correction in a 2 fps clip (2:58:58-2:59:08), so pot_limit_overbetting_status is set and the 300K over-bet is kept as broadcast. The pipeline's actions and cards are otherwise unchanged.'''

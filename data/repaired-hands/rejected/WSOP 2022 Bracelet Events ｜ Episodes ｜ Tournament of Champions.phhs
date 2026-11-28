@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 60000, 0, 0, 0]
+blinds_or_straddles = [30000, 60000, 0, 0, 0]
+min_bet = 60000
+starting_stacks = [3215000, 725000, 1580000, 4790000, 3785000]
+actions = ['d dh p1 ????', 'd dh p2 KsQc', 'd dh p3 Ah6h', 'd dh p4 ????', 'd dh p5 ????', 'p3 cbr 120000', 'p4 f', 'p5 f', 'p1 f', 'p2 cc', 'd db 4h8cKh', 'p2 cc', 'p3 cbr 60000', 'p2 cc', 'd db 3h', 'p2 cbr 480000', 'p3 cc', 'd db 8d', 'p2 cc', 'p3 cbr 60000', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Tournament of Champions'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['COWEN', 'ESLAMI', 'MESSICK', 'KAUPP', 'GARZA']
+finishing_stacks = [3185000, 5000, 2330000, 4790000, 3785000]
+_time = '0:16:58'
+_note = '''Messick's river bet is shown as BET 5,000 (0:18:36) because Eslami had only 5K left after his 480K turn bet (0:18:08); a no-limit bet must be at least the 60K big blind, so it is written as 60K and PokerKit returns it when Eslami folds (0:18:40). Messick ends with 2,330,000, as in the TABLE at 0:18:48.'''

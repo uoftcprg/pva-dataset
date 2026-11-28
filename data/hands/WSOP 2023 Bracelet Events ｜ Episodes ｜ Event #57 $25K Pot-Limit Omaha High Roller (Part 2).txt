@@ -1,0 +1,455 @@
+[0:00:00] -
+[0:00:54] TABLE: HEADER: BLINDS 150K/300K | BB ANTE 300K ; MARTINEZ 27,825,000 D ; LAU 28,325,000 SB ; ANDREJEVIC 11,200,000 BB ||  2023 WSOP - $25K POT-LIMIT OMAHA
+[0:00:54] MARTINEZ | Qs Th 8s 5d | |  27.8M || POT: 750,000
+[0:00:56] MARTINEZ | Qs Th 8s 5d | | 27.8M || POT: 750,000
+[0:00:58] LAU | As Ac Qd 4h || POT: 750,000
+[0:01:00] LAU | As Ac Qd 4h | | 28.2M || POT: 750,000
+[0:01:12] LAU | As Ac Qd 4h | | 28.2M || POT: 750
+[0:01:14] ANDREJEVIC | Qh Qc 7s 2h ; LAU | As Ac Qd 4h | RAISE TO 900K | 27.4M || POT: 1,500,000
+[0:01:16] ANDREJEVIC | Qh Qc 7s 2h |  | 10.6M ; LAU | As Ac Qd 4h | RAISE TO 900K | 27.4M || POT: 1,500,000
+[0:01:22] ANDREJEVIC | Qh Qc 7s 2h | | 10.6M ; LAU | As Ac Qd 4h | RAISE TO 900K | 27.4M || POT: 1,500,000
+[0:01:26] ANDREJEVIC | Qh Qc 7s 2h | CALL 600K / RAISE TO 900K | 10M / 27.4M || POT: 2,100,000
+[0:01:28] LAU | As Ad Qd 4h | | 27.4M ; ANDREJEVIC | Qh Qc 7s 2h | | 10M || POT: 2,100,000
+[0:01:30] -
+[0:01:36] LAU | As Ac Qd 4h | | 27.4M ; ANDREJEVIC | Qh Qc 7s 2h | | 10M || BOARD: Kh 2c 8h ; POT: 2,100,000
+[0:01:38] LAU | As Ks? — wait, reading carefully: LAU | As Ac Qd 4h | | 27.4M ; ANDREJEVIC | Qh Qc 7s 2h | | 10M ; LAU | As Ac Qd 4h | | 27.4M ; ANDREJEVIC | Qh Qc 7s 2h | | 10M || BOARD: Kh 2c 8h ; POT: 2,100,000
+[0:01:40] LAU | As Ks... ; LAU | As Ac Qd 4h | | 27.4M ; ANDREJEVIC | Qh Qc 7s 2h | | 10M || BOARD: Kh 2c 8h ; POT: 2,100,000
+[0:01:46] LAU | As Ac Qd 4h | | 27.4M ; ANDREJEVIC | Qh Qc 7s 2h | | 10M || BOARD: Kh 2c 8h ; POT: 2,100,000
+[0:01:48] LAU | As Ad Qd 4h | CHECK | 27.4M ; ANDREJEVIC | Qh Qc 7s 2h | | 10M || BOARD: Kh 2c 8h ; POT: 2,100,000
+[0:01:50] LAU | As Ks... ; ANDREJEVIC | Qh Qc 7s 2h | | 10M ; LAU | As Ac Qd 4h | CHECK | 27.4M ; ANDREJEVIC | Qh Qc 7s 2h | | 10M || BOARD: Kh 2c 8h ; POT: 2,100,000
+[0:01:52] LAU | As Ac Qd 4h | CHECK | 27.4M ; ANDREJEVIC | Qh Qc 7s 2h | | 10M || BOARD: Kh 2c 8h ; POT: 2,100,000
+[0:01:54] LAU | As Ks... ; LAU | As Ac Qd 4h | CHECK | 27.4M ; ANDREJEVIC | Qh Qc 7s 2h | | 10M || BOARD: Kh 2c 8h ; POT: 2,100,000
+[0:01:56] LAU | As As Qd 4h | CHECK | 27.4M ; ANDREJEVIC | Qh Qc 7s 2h | | 10M || BOARD: Kh 2c 8h ; POT: 2,100,000
+[0:01:58] LAU | As Ac Qd 4h | CHECK | 27.4M ; ANDREJEVIC | Qh Qc 7s 2h | CHECK | 10M || BOARD: Kh 2c 8h ; POT: 2,100,000
+[0:02:00] -
+[0:02:02] LAU | As Ac Qd 4h | | 27.4M ; ANDREJEVIC | Qh Qc 7s 2h | | 10M || BOARD: Kh 2c 8h Kc ; POT: 2,100,000
+[0:02:06] LAU | As Ac Qd 4h || 27.4M ; ANDREJEVIC | Qh Qc 7s 2h || 10M || BOARD: Kh 2c 8h Kc ; POT: 2,100,000
+[0:02:14] LAU | As Ad Qd 4h || 27.4M ; ANDREJEVIC | Qh Qc 7s 2h || 10M || BOARD: Kh 2c 8h Kc ; POT: 2,100,000
+[0:02:16] LAU | Ac Ad Qs 4h || 27.4M ; ANDREJEVIC | Qh Qc 7s 2h || 10M || BOARD: Kh 2c 8h Kc ; POT: 2,100,000
+[0:02:18] LAU | As Ac Qd 4h || 27.4M ; ANDREJEVIC | Qh Qc 7s 2h || 10M || BOARD: Kh 2c 8h Kc ; POT: 2,100,000
+[0:02:20] LAU | As Ad Qc 4h || 27.4M ; ANDREJEVIC | Qh Qc 7s 2h || 10M || BOARD: Kh 2c 8h Kc ; POT: 2,100,000
+[0:02:22] LAU | As Ac Qd 4h | | 27.4M ; ANDREJEVIC | Qh Qc 7s 2h | | 10M || BOARD: Kh 2c 8h Kc ; POT: 2,100,000
+[0:02:24] LAU | As Ks... ; LAU | As Ac Qd 4h | | 27.4M ; ANDREJEVIC | Qh Qc 7s 2h | | 10M || BOARD: Kh 2c 8h Kc ; POT: 2,100,000
+[0:02:26] LAU | As Ac Qd 4h || 27.4M ; ANDREJEVIC | Qh Qc 7s 2h || 10M || BOARD: Kh 2c 8h Kc ; POT: 2,100,000
+[0:02:28] LAU | As Ks Ad Kc? ; LAU | As Ac Qd 4h | BET 650K | 26.8M ; ANDREJEVIC | Qh Qc 7s 2h | | 10M || BOARD: Kh 2c 8h Kc ; POT: 2,750,000
+[0:02:30] LAU | As Ac Qd 4h | BET 650K | 26.8M ; ANDREJEVIC | Qh Qc 7s 2h | | 10M || BOARD: Kh 2c 8h Kc ; POT: 2,750,000
+[0:02:42] LAU | As Ac Qd 4h | BET 650K | 26.8M ; ANDREJEVIC | Qh Qc 7s 2h | CALL 650K | 9.35M || BOARD: Kh 2c 8h Kc ; POT: 3,400,000
+[0:02:44] LAU | As Ac Qd 4h || 26.8M ; ANDREJEVIC | Qh Qc 7s 2h || 9.35M || BOARD: Kh 2c 8h Kc ; POT: 3,400,000
+[0:02:46] -
+[0:02:48] LAU | As Ac Qd 4h || 26.8M ; ANDREJEVIC | Qh Qc 7s 2h || 9.35M || BOARD: Kh 2c 8h Kc Td ; POT: 3,400,000
+[0:03:06] LAU | As Ac Qd 4h | CHECK | 26.8M ; ANDREJEVIC | Qh Qc 7s 2h | | 9.35M || BOARD: Kh 2c 8h Kc Td ; POT: 3,400,000
+[0:03:08] LAU | Ac? | ... ; LAU | As Ac Qd 4h | CHECK | 26.8M ; ANDREJEVIC | Qh Qc 7s 2h | | 9.35M || BOARD: Kh 2c 8h Kc Td ; POT: 3,400,000
+[0:03:10] LAU | Ah As Qd 4h | CHECK | 26.8M ; ANDREJEVIC | Qh Qc 7s 2h | | 9.35M || BOARD: Kh 2c 8h Kc Td ; POT: 3,400,000
+[0:03:12] LAU | As Ad Qc 4h | CHECK | 26.8M ; ANDREJEVIC | Qh Qc 7s 2h | CHECK | 9.35M || BOARD: Kh 2c 8h Kc Td ; POT: 3,400,000
+[0:03:14] LAU | As Ac Qd 4h | | +1.85M ; ANDREJEVIC | Qh Qc 7s 2h | | 9.35M || BOARD: Kh 2c 8h Kc Td ; POT: 3,400,000
+[0:03:16] LAU | As 1d? — let me read precisely: Ac? Cards shown: As, Ac, Qd, 4h | | 30.2M ; ANDREJEVIC | Qh, Qc, 7s, 2h | | 9.35M ; LAU | As Ac Qd 4h | | 30.2M ; ANDREJEVIC | Qh Qc 7s 2h | | 9.35M || BOARD: Kh 2c 8h Kc Td ; POT: 3,400,000
+[0:03:18] -
+[0:03:42] TABLE: HEADER: BLINDS 150K / 300K | BB ANTE 300K ; MARTINEZ 26,750,000 D ; LAU 33,500,000 SB ; ANDREJEVIC 7,100,000 BB || 
+[0:03:46] MARTINEZ | As Ah Td 8d || POT: 750,000
+[0:03:48] MARTINEZ | As Ad Td 8d | | 26.8M || POT: 750,000
+[0:03:50] MARTINEZ | As Ah Td 8d | | 26.8M || POT: 750,000
+[0:03:54] MARTINEZ | As Ah Td 8d |  | 26.8M || POT: 750,000
+[0:03:56] MARTINEZ | As Ah Td 8d... ; MARTINEZ | As Ah | | 26.8M || POT: 750,000
+[0:03:58] MARTINEZ | As Ah Td 8d | | 26.8M || POT: 750,000
+[0:04:04] MARTINEZ | As Ad Th 8d | | 26.8M || POT: 750,000
+[0:04:06] LAU | Kc Tc 9h 4s ; MARTINEZ | As Ah Td 8d | RAISE TO 750K | 26M || POT: 1,500,000
+[0:04:08] ANDREJEVIC | Qh Qd 7d 3h ; LAU | Kc Tc 9h 4s | FOLD | 33.4M ; MARTINEZ | As Ah Td 8d | RAISE TO 750K | 26M || POT: 1,500,000
+[0:04:10] ANDREJEVIC | Qh Qd 7d 3h | | 6.5M ; MARTINEZ | As Ah Td 8d | RAISE TO 750K | 26M || POT: 1,500,000
+[0:04:12] TABLE: HEADER: BLINDS 150K/300K | BB ANTE 300K ; MARTINEZ 26,750,000 ; LAU 33,500,000 ; ANDREJEVIC 7,100,000 ||  2023 WSOP - $25K POT-LIMIT OMAHA
+[0:04:18] TABLE: HEADER: BLINDS 150K / 300K | BB ANTE 300K ; MARTINEZ 26,750,000 D ; LAU 33,500,000 SB ; ANDREJEVIC 7,100,000 BB ||  2023 WSOP - $25K POT-LIMIT OMAHA
+[0:04:42] ANDREJEVIC | Qh Qd 7d 3h | 3-BET TO 2.4M | 4.4M ; MARTINEZ | As Ah Td 8d | RAISE TO 750K | 26M || POT: 3,600,000
+[0:04:52] ANDREJEVIC | Qh Qd 7d 3h | 3-BET TO 2.4M | 4.4M ; MARTINEZ | As Ah Td 8d | 4-BET TO 6.8M | 20M || POT: 9,650,000
+[0:04:54] ANDREJEVIC | Qh Qd 7d 3h | CALL ALL-IN 4.4M ; MARTINEZ | As Ah Td 8d | 4-BET TO 6.8M | 20M || POT: 14,050,000
+[0:04:56] ANDREJEVIC | Qh Qd 7d 3h | ALL-IN ; MARTINEZ | As Ah Td 8d | | 20M || POT: 14,050,000
+[0:05:26] -
+[0:05:30] ANDREJEVIC | Qh Qd 7d 3h | ALL-IN ; MARTINEZ | As Ah Td 8d | | 20M || POT: 14,050,000
+[0:05:32] ANDREJEVIC | Qh Qd 7d 3h | ALL-IN ; MARTINEZ | As Ah Td 8d | | 20M || BOARD: Jh Qc Ac ; POT: 14,050,000
+[0:05:46] -
+[0:05:50] ANDREJEVIC | Qh Qd 7d 3h | ALL-IN ; MARTINEZ | As Ah Td 8d | | 20M || BOARD: Jh Qc Ac Ks ; POT: 14,050,000
+[0:06:02] -
+[0:06:04] ANDREJEVIC | Qh Qd 7d 3h | ALL-IN ; MARTINEZ | As Ah Td 8d | | 20M || BOARD: Jh Qc Ac Ks 8c ; POT: 14,050,000
+[0:06:06] ANDREJEVIC | Qh Qd 7d 3h | ALL-IN ; MARTINEZ | As Ah Td 8d | +7.25M | 34M || BOARD: Jh Qc Ac Ks 8c ; POT: 14,050,000
+[0:06:08] ANDREJEVIC | Qh Qd 7d 3h ; MARTINEZ | As Ah Td 8d | | 34M || BOARD: Jh Qc Ac Ks 8c ; POT: 14,050,000
+[0:06:10] -
+[0:06:56] NAME | CARDS | ACTION | STACK lines: || POT: 109,392
+[0:06:58]  || POT: 109,392
+[0:07:04] Since the rows are a name list with no cards, actions, or chip counts shown in this crop, I can't produce the requested NAME | CARDS | ACTION | STACK lines reliably. The partial names are also truncated, so I can't give full names. || POT: 309,392
+[0:07:06] Format: NAME | CARDS | ACTION | STACK || POT: 209,392
+[0:07:08]  || POT: 609,392
+[0:07:10] SERG | ?? ?? ; KA K | ?? ?? ; AND | ?? ?? ; ROG | ?? ?? ; MAD | ?? ?? ; QUA | ?? ?? ; FIRA | ?? ?? ; JERE | ?? ?? ; CHA | ?? ?? || POT: 209,392
+[0:07:12]  || POT: 209,392
+[0:07:16]  || POT: 309,392
+[0:07:20]  || POT: 509,392
+[0:07:22]  || POT: 109,392
+[0:07:24] -
+[0:09:48] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K ; MARTINEZ 33,975,000 BB ; LAU 33,375,000 D ||  2023 WSOP - $25K POT-LIMIT OMAHA
+[0:09:48] LAU | Ks Ts 9s 6c || POT: 1,000,000
+[0:09:50] LAU | Ks Ts 9s 6c |  | 33.2M || POT: 1,000,000
+[0:09:54] LAU | Ks Ts 9s 6c | | 33.2M || POT: 1,000,000
+[0:10:00] MARTINEZ | As 7s 5d ; LAU | Ks Ts 9s 6c | CALL 200K | 33 || POT: 1,200,000
+[0:10:02] MARTINEZ | As Kc 7s 5d ; LAU | Ks Ts 9s 6c | CALL 200K | 33M || POT: 1,200,000
+[0:10:04] MARTINEZ | As 7s 5d |  | 33.2M ; LAU | Ks Ts 9s 6c | CALL 200K | 33M || POT: 1,200,000
+[0:10:06] MARTINEZ | As Kc 7s 5d |  | 33.2M ; LAU | Ks Ts 9s 6c | CALL 200K | 33M || POT: 1,200,000
+[0:10:16] MARTINEZ | As Kc 7s 5d | RAISE TO 1.2M ; LAU | Ks Ts 9s 6c | CALL 200K | 33M || POT: 2,000,000
+[0:10:18] MARTINEZ | As Kc 7s 5d | RAISE TO 1.2M | 32.4M ; LAU | Ks Ts 9s 6c | CALL 200K | 33M || POT: 2,000,000
+[0:10:24] MARTINEZ | As Kc 7s 5d | RAISE TO 1.2M | 32.4M ; LAU | Ks Ts 9s 6c | CALL 800K | 32.2M || POT: 2,800,000
+[0:10:26] MARTINEZ | As Kc 7s 5d | | 32.4M ; LAU | Ks Ts 9s 6c | | 32.2M || POT: 2,800,000
+[0:10:28] MARTINEZ | As Kc 7s 5d || 32.4M ; LAU | Ks Ts 9s 6c || 32.2M || POT: 2,800,000
+[0:10:34] MARTINEZ | As Kc 7s 5d || 32.4M ; LAU | Ks Ts 9s 6c || 32.2M || BOARD: 4c 5h Ad ; POT: 2,800,000
+[0:10:44] MARTINEZ | As Kc 7s 5d | | 32.4M ; LAU | Ks Ts 9s 6c | | 32.2M || BOARD: 4c 5h Ad ; POT: 2,800,000
+[0:10:46] MARTINEZ | As Kc 7s 5d | BET 1M ; LAU | Ks Ts 9s 6c | | 32.2M || BOARD: 4c 5h Ad ; POT: 3,800,000
+[0:10:48] MARTINEZ | As Kc 7s 5d | +1.2M ; LAU | Ks Ts 9s 6c | FOLD | 32.2M || BOARD: 4c 5h Ad ; POT: 3,800,000
+[0:10:50] MARTINEZ | As Kc 7s 5d | +1.2M | 35.2M ; LAU | Ks Ts 9s 6c | | 32.2M || BOARD: 4c 5h Ad ; POT: 3,800,000
+[0:10:52] -
+[0:10:54] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K ; MARTINEZ 35,175,000 D ; LAU 32,175,000 BB ||  PokerGOPlay.com
+[0:11:16]  || POT: 1,000
+[0:11:18] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K ; MARTINEZ 36,975,000 BB ; LAU 30,375,000 D ||  2023 WSOP - $25K POT-LIMIT OMAHA
+[0:11:18] LAU | Js Tc 3d 2h || POT: 1,000,000
+[0:11:20] LAU | Js Tc 3d 2h | | 30.2M || POT: 1,000,000
+[0:11:22] MARTINEZ | ?? ?? ; LAU | Js Tc 3d 2h | | 30.2 || 
+[0:11:24] MARTINEZ | Ks 8c 5s 4d ; LAU | Js Tc 3d 2h | CALL 200K | 30M || POT: 1,200,000
+[0:11:26] MARTINEZ | Ks 8c 5s 4d | CHECK | 36.2M ; LAU | Js Tc 3d 2h | CALL 200K | 30M || POT: 1,200,000
+[0:11:28] MARTINEZ | Ks 8c 5s 4d | | 36.2M ; LAU | Js Tc 3d 2h | | 30M || POT: 1,200,000
+[0:11:30] -
+[0:11:34] MARTINEZ | Ks 8c 5s 4d | | 36.2M ; LAU | Js Tc 3d 2h | | 30M || BOARD: 7s Kd 4c ; POT: 1,200,000
+[0:11:36] MARTINEZ | Ks 8c 5s 4d | CHECK | 36.2M ; LAU | Js Tc 3d 2h | | 30M || BOARD: 7s Kd 4c ; POT: 1,200,000
+[0:11:42] MARTINEZ | Ks 8c 5s 4d | CHECK | 36.2M ; LAU | Js Tc 3d 2h | CHECK | 30M || BOARD: 7s Kd 4c ; POT: 1,200,000
+[0:11:44] -
+[0:11:48] MARTINEZ | Ks 8c 5s 4d || 36.2M ; LAU | Js Tc 3d 2h || 30M || BOARD: 7s Kd 4c Ts ; POT: 1,200,000
+[0:12:02] MARTINEZ | Ks 8c 5s 4d | BET 800K | 35.4M ; LAU | Js Tc 3d 2h | | 30M || BOARD: 7s Kd 4c Ts ; POT: 2,000,000
+[0:12:22] MARTINEZ | Ks 8c 5s 4d | BET 800K | 35.4M ; LAU | Js Tc 3d 2h | RAISE POT TO 3.6M | 26.4M || BOARD: 7s Kd 4c Ts ; POT: 5,600,000
+[0:12:44] MARTINEZ | Ks 8c 5s 4d | CALL 2.8M | 32 ; LAU | Js Tc 3d 2h | RAISE POT TO 3.6M | 26.4M || BOARD: 7s Kd 4c Ts ; POT: 8,400,000
+[0:12:46] MARTINEZ | Ks 8c 5s 4d || 32.6M ; LAU | Js Tc 3d 2h || 26.4M || BOARD: 7s Kd 4c Ts ; POT: 8,400,000
+[0:12:56] -
+[0:13:00] MARTINEZ | Ks 8c 5s 4d || 32.6M ; LAU | Js Tc 3d 2h || 26.4M || BOARD: 7s Kd 4c Ts 2d ; POT: 8,400,000
+[0:13:04] MARTINEZ | Ks 8c 5s 4d | CHECK | 32.6M ; LAU | Js Tc 3d 2h | | 26.4M || BOARD: 7s Kd 4c Ts 2d ; POT: 8,400,000
+[0:13:06] MARTINEZ | Ks 8c 5s 4d | CHECK | 32.6M ; LAU | Js Tc 3d 2h | CHECK | 26.4M || BOARD: 7s Kd 4c Ts 2d ; POT: 8,400,000
+[0:13:08] MARTINEZ | Ks 8c 5s 4d | +4M | 41M ; LAU | Js Tc 3d 2h | | 26.4M || BOARD: 7s Kd 4c Ts 2d ; POT: 8,400,000
+[0:13:12] -
+[0:13:48] TABLE: HEADER: BLINDS 200K / 400K | BB ANTE 400K ; MARTINEZ 40,975,000 D ; LAU 26,375,000 BB ||  2023 WSOP - $25K POT-LIMIT OMAHA
+[0:13:48] MARTINEZ | Ad Ac Qh 2h | | 40.8M || POT: 1,000,000
+[0:13:54] MARTINEZ | Ad Ac Qh 2h |  | 40.8M || POT: 1,000,000
+[0:13:56] LAU | ?? ?? ?? ?? ; MARTINEZ | Ad Ac Qh 2h | R | 40 || POT: 2
+[0:13:58] LAU | 9d 8h 7h 4s ; MARTINEZ | Ad Ac Qh 2h | RAISE TO 1.2M | 39.8M || POT: 2,000,000
+[0:14:00] LAU | 9d 8h 7h 4s |  | 25.6M ; MARTINEZ | Ad Ac Qh 2h | RAISE TO 1.2M | 39.8M || POT: 2,000,000
+[0:14:02] LAU | 9d 8h 7h 4s | CALL 800K | 24.8M ; MARTINEZ | Ad Ac Qh 2h | RAISE TO 1.2M | 39.8M || POT: 2,800,000
+[0:14:04] LAU | 9d 8h 7h 4s | | 24.8M ; MARTINEZ | Ad Ac Qh 2h | | 39.8M || POT: 2,800,000
+[0:14:06] -
+[0:14:10] LAU | 9d 8h 7h 4s | | 24.8M ; MARTINEZ | Ad Ac Qh 2h | | 39.8M || BOARD: 2c 8d Th ; POT: 2,800,000
+[0:14:12] LAU | 9d 8h 7h 4s | CHECK | 24.8M ; MARTINEZ | Ad Ac Qh 2h | | 39.8M || BOARD: 2c 8d Th ; POT: 2,800,000
+[0:14:16] -
+[0:14:20] LAU | 9d 8h 7h 4s || 24.8M ; MARTINEZ | Ad Ac Qh 2h || 39.8M || BOARD: 2c 8d Th 3c ; POT: 2,800,000
+[0:14:26] LAU | 9d 8h 7h 4s | | 24.8M ; MARTINEZ | Ad Ac Qh 2h | | 39.8M || BOARD: 2c 8d Th 3c ; POT: 2,800,000
+[0:14:28] LAU | 9d 8h 7h 4s | CHECK | 24.8M ; MARTINEZ | Ad Ac Qh 2h | | 39.8M || BOARD: 2c 8d Th 3c ; POT: 2,800,000
+[0:14:42] LAU | 9d 8h 7h 4s | CHECK | 24.8M ; MARTINEZ | Ad Ac Qh 2h | | 39.8M || BOARD: 2c 8d Th 3c ; POT:
+[0:14:44] LAU | 9d 8h 7h 4s | CHECK | 24.8M ; MARTINEZ | Ad Ac Qh 2h | BET 1.6M | 38.2M || BOARD: 2c 8d Th 3c ; POT: 4,400,000
+[0:14:56] LAU | 9d 8h 7h 4s | CALL 1.6M | 23.2M ; MARTINEZ | Ad Ac Qh 2h | BET 1.6M | 38.2M || BOARD: 2c 8d Th 3c ; POT: 6,000,000
+[0:14:58] LAU | 9d 8h 7h 4s | | 23.2M ; MARTINEZ | Ad Ac Qh 2h | | 38.2M || BOARD: 2c 8d Th 3c ; POT: 6,000,000
+[0:15:00] -
+[0:15:02] LAU | 9d 8h 7h 4s || 23.2M ; MARTINEZ | Ad Ac Qh 2h || 38.2M || BOARD: 2c 8d Th 3c 3d ; POT: 6,000,000
+[0:15:04] LAU | 9d 8h 7h 4s | CHECK | 23.2M ; MARTINEZ | Ad Ac Qh 2h | | 38.2M || BOARD: 2c 8d Th 3c 3d ; POT: 6,000,000
+[0:15:30] LAU | 9d 8h 7h 4s | CHECK | 23.2M ; MARTINEZ | Ad Ac Qh 2h | BET 3.8M | 34.4M || BOARD: 2c 8d Th 3c 3d ; POT: 9,800,000
+[0:15:38] LAU | 9d 8h 7h 4s | FOLD | 23.2M ; MARTINEZ | Ad Ac Qh 2h | +3.2M | 44.2M || BOARD: 2c 8d Th 3c 3d ; POT: 9,800,000
+[0:15:40] -
+[0:15:56]  || POT: 209,392
+[0:15:58]  || POT: 509,392 ; POT: 361,585
+[0:16:00] TABLE: HEADER: NONE ||  61,585
+[0:16:00]  || POT: 109,392
+[0:16:02]  || POT: 309,392
+[0:16:04] -
+[0:16:16] MARTINEZ | Ah Qc Jc 5s | | 43.4M ; LAU | 5h 5d 4s 2h | CALL 200K | 22.8M || POT: 1,200,000
+[0:16:18] TABLE: HEADER: BLINDS 200K / 400K | BB ANTE 400K ; MARTINEZ 44,175,000 BB ; LAU 23,175,000 D ||  2023 WSOP - $25K POT-LIMIT OMAHA
+[0:16:24] MARTINEZ | Ah Qc Jc 5s | RAISE TO 1.2M ; LAU | 5h 5d 4s 2h | CALL 200K | 22.8M || POT: 2,000,000
+[0:16:26] MARTINEZ | Ah Qc Jc 5s | RAISE TO 1.2M | 42.6M ; LAU | 5h 5d 4s 2h | CALL 200K | 22.8M || POT: 2,000,000
+[0:16:32] MARTINEZ | Ah Qc Jc 5s | RAISE TO 1.2M | 42.6M ; LAU | 5h 5d 4s 2h | CALL 800K || POT: 2,800,000
+[0:16:34] -
+[0:16:40] MARTINEZ | Ah Qc Jc 5s | | 42.6M ; LAU | 5h 5d 4s 2h | | 22M || BOARD: 2d 8c 3c ; POT: 2,800,000
+[0:16:42] MARTINEZ | Ah Qc Jc 5s || 42.6M ; LAU | 5h 5d 4s 2h || 22M || BOARD: 2d 8c 3c ; POT: 2,800,000
+[0:16:44] MARTINEZ | Ah Qc Jc 5s | CHECK | 42.6M ; LAU | 5h 5d 4s 2h | | 22M || BOARD: 2d 8c 3c ; POT: 2,800,000
+[0:16:54] MARTINEZ | Ah Qc Jc 5s | CHECK | 42.6M ; LAU | 5h 5d 4s 2h | CHECK | 22M || BOARD: 2d 8c 3c ; POT: 2,800,000
+[0:16:56] -
+[0:16:58] MARTINEZ | Ah Qc Jc 5s | | 42.6M ; LAU | 5h 5d 4s 2h | | 22M || BOARD: 2d 8c 3c Th ; POT: 2,800,000
+[0:17:00] MARTINEZ | Ah Qc Jc 5s || 42.6M ; LAU | 5h 5d 4s 2h || 22M || BOARD: 2d 8c 3c Th ; POT: 2,800,000
+[0:17:02] MARTINEZ | Ah Qc Jc 5s | CHECK | 42.6M ; LAU | 5h 5d 4s 2h | 22M || BOARD: 2d 8c 3c Th ; POT: 2,800,000
+[0:17:04] MARTINEZ | Ah Qc Jc 5s | CHECK | 42.6M ; LAU | 5h 5d 4s 2h | | 22M || BOARD: 2d 8c 3c Th ; POT: 2,800,000
+[0:17:08] MARTINEZ | Ah Qc Jc 5s | CHECK | 42.6M ; LAU | 5h 5d 4s 2h | CHECK | 22M || BOARD: 2d 8c 3c Th ; POT: 2,800,000
+[0:17:10] -
+[0:17:12] MARTINEZ | Ah Qc Jc 5s || 42.6M ; LAU | 5h 5d 4s 2h || 22M || BOARD: 2d 8c 3c Th 5c ; POT: 2,800,000
+[0:17:26] MARTINEZ | Ah Qc Jc 5s | BET POT 2.8M | 39.8M ; LAU | 5h 5d 4s 2h | | 22M || BOARD: 2d 8c 3c Th 5c ; POT: 5,600,000
+[0:17:38] MARTINEZ | Ah Qc Jc 5s | BET POT 2.8M | 39.8M ; LAU | 5h 5d 4s 2h | CALL 2.8M | 19.2M || BOARD: 2d 8c 3c Th 5c ; POT: 8,400,000
+[0:17:40] MARTINEZ | Ah Qc Jc 5s || 39.8M ; LAU | 5h 5d 4s 2h || 19.2M || BOARD: 2d 8c 3c Th 5c ; POT: 8,400,000
+[0:17:42] MARTINEZ | Ah Qc Jc 5s | ✓ | 48.2M ; LAU | 5h 5d 4s 2h | | 19.2M || BOARD: 2d 8c 3c Th 5c ; POT: 8,400,000
+[0:17:44] MARTINEZ | Ah Qc Jc 5s | +4M | 48.2M ; LAU | 5h 5d 4s 2h | | 19.2M || BOARD: 2d 8c 3c Th 5c ; POT: 8,400,000
+[0:17:46] -
+[0:17:48] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K ; MARTINEZ 48,175,000 D ; LAU 19,175,000 BB ||  PokerGOPlay.com
+[0:18:40] MARTINEZ | Ah Kh 7h 2s | | 46.8M || POT: 1,000,000
+[0:18:42] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K ; MARTINEZ 46,975,000 D ; LAU 20,375,000 BB ||  2023 WSOP - $25K POT-LIMIT OMAHA
+[0:18:48] LAU | Ad Ks 6d 3d ; MARTINEZ | Ah Kh 7h 2s | RAISE TO 1.2M | 45.8M || POT: 2,000,000
+[0:18:50] LAU | Ad Ks 6d 3d | | 19.6M ; MARTINEZ | Ah Kh 7h 2s | RAISE TO 1.2M | 45.8M || POT: 2,000,000
+[0:18:52] LAU | Ad Ks 6d 3d | | 19 ; MARTINEZ | Ah Kh 7h 2s | RAISE TO 1.2M | 45.8M || POT: 2
+[0:18:54] LAU | Ad Ks 6d 3d || 18.8M ; MARTINEZ | Ah Kh 7h 2s || 45.8M || POT: 2,800,000
+[0:18:58] -
+[0:19:00] LAU | Ad Kc 6d 3d || 18.8M ; MARTINEZ | Ah Kh 7h 2s || 45.8M || POT: 2,800,000
+[0:19:02] LAU | Ad Kс 6d 3d || 18.8M ; MARTINEZ | Ah Kh 7h 2s || 45.8M || BOARD: Ac 2c 4h ; POT: 2,800,000
+[0:19:04] LAU | Ad Ks 6d 3d | CHECK | 18.8M ; MARTINEZ | Ah Kh 7h 2s | | 45.8M || BOARD: Ac 2c 4h ; POT: 2,800,000
+[0:19:06] -
+[0:19:08] LAU | Ad Ks 6d 3d || 18.8M ; MARTINEZ | Ah Kh 7h 2s || 45.8M || BOARD: Ac 2c 4h 7s ; POT: 2,800,000
+[0:19:24] LAU | Ad As 6d 3d |  | 18.8M ; MARTINEZ | Ah Kh 7h 2s |  | 45.8M || BOARD: Ac 2c 4h 7s ; POT: 2,800,000
+[0:19:26] LAU | Ad 6d 3d Kс | | 18.8M ; MARTINEZ | Ah Kh 7h 2s | | 45.8M ; LAU | Ad Ks 6d 3d | | 18.8M ; MARTINEZ | Ah Kh 7h 2s | | 45.8M || BOARD: Ac 2c 4h 7s ; POT: 2,800,000
+[0:19:28] LAU | Ad Ks 6d 3d || 18.8M ; MARTINEZ | Ah Kh 7h 2s || 45.8M || BOARD: Ac 2c 4h 7s ; POT: 2,800,000
+[0:19:34] LAU | Ad 6d 3d Kс | BET 1.8M | 17M ; MARTINEZ | Ah Kh 7h 2s | | 45.8M || BOARD: Ac 2c 4h 7s ; POT: 4,600,000
+[0:19:36] LAU | Ad Kс 6d 3d | BET 1.8M | 17M ; MARTINEZ | Ah Kh 7h 2s | | 45.8M || BOARD: Ac 2c 4h 7s ; POT: 4,600,000
+[0:19:40] LAU | Ad Ks 6d 3d | BET 1.8M | 17M ; MARTINEZ | Ah Kh 7h 2s | | 45.8M || BOARD: Ac 2c 4h 7s ; POT: 4,600,000
+[0:19:46] LAU | Ad Ks 6d 3d | BET 1.8M | 17M ; MARTINEZ | Ah Kh 7h 2s | CALL 1.8M | 44M || BOARD: Ac 2c 4h 7s ; POT: 6,400,000
+[0:19:48] -
+[0:19:52] LAU | Ad Kh 6d 3d || 17M ; MARTINEZ | Ah Kh 7h 2s || 44M || BOARD: Ac 2c 4h 7s 4d ; POT: 6,400,000
+[0:19:54] LAU | Ad Ks 6d 3d || 17M ; MARTINEZ | Ah Kh 7h 2s || 44M || BOARD: Ac 2c 4h 7s 4d ; POT: 6,400,000
+[0:20:14] LAU | Ad As 6d 3d || 17M ; MARTINEZ | Ah Kh 7h 2s || 44M || BOARD: Ac 2c 4h 7s 4d ; POT: 6,400,000
+[0:20:16] LAU | Ad As 6d 3d... wait, card reading: Ad Ks 6d 3d | BET 2.8M | 14.2M ; MARTINEZ | Ah Kh 7h 2s | | 44M || BOARD: Ac 2c 4h 7s 4d ; POT: 9,200,000
+[0:20:18] LAU | Ad Kс 6d 3d | BET 2.8M | 14.2M ; MARTINEZ | Ah Kh 7h 2s | | 44M ; LAU | Ad Ks 6d 3d | BET 2.8M | 14.2M ; MARTINEZ | Ah Kh 7h 2s | | 44M || BOARD: Ac 2c 4h 7s 4d ; POT: 9,200,000
+[0:20:20] LAU | Ad Ks 6d 3d | BET 2.8M | 14.2M ; MARTINEZ | Ah Kh 7h 2s | | 44M || BOARD: Ac 2c 4h 7s 4d ; POT: 9,200,000
+[0:20:26] LAU | Ad 6d Kс... ; Let me transcribe carefully: LAU | Ad Ks 6d 3d | BET 2.8M | 14.2M ; MARTINEZ | Ah Kh 7h 2s | | 44M || BOARD: Ac 2c 4h 7s 4d ; POT: 9,200,000
+[0:20:28] LAU | Ad 4? ... ; LAU | Ad Ks 6d 3d | BET 2.8M | 14.2M ; MARTINEZ | Ah Kh 7h 2s | | 44M || BOARD: Ac 2c 4h 7s 4d ; POT: 9,200,000
+[0:20:30] LAU | Ad Ks 6d 3d | BET 2.8M | 14.2M ; MARTINEZ | Ah Kh 7h 2s | | 44M || BOARD: Ac 2c 4h 7s 4d ; POT: 9,200,000
+[0:20:44] LAU | Ad Ks 6d 3d | BET 2.8M | 14.2M ; MARTINEZ | Ah Kh 7h 2s | CALL 2.8M | 41.2M || BOARD: Ac 2c 4h 7s 4d ; POT: 12,000,000
+[0:20:46] LAU | Ad Ks 6d 3d || 14.2M ; MARTINEZ | Ah Kh 7h 2s || 41.2M || BOARD: Ac 2c 4h 7s 4d ; POT: 12,000,000
+[0:20:48] LAU | Ad Ks 6d 3d | | 14.2M ; MARTINEZ | Ah Kh 7h 2s | +6.2M | 53.2M || BOARD: Ac 2c 4h 7s 4d ; POT: 12,000,000
+[0:20:50] LAU | Ad As 6d 3d | | 14.2M ; MARTINEZ | Ah Kh 7h 2s | | 53.2M +6.2M || BOARD: Ac 2c 4h 7s 4d ; POT: 12,000,000
+[0:20:52] LAU | Ad 6d 3d Kc? | | 14.2M ; MARTINEZ | Ah Kh 7h 2s | +6.2M | 53.2M || BOARD: Ac 2c 4h 7s 4d ; POT: 12,000,000
+[0:20:54] -
+[0:21:32]  || POT: 6.3M
+[0:21:56] -
+[0:22:08] MARTINEZ | 9s 9h 8d 7d |  | 46.4M || POT: 1,000,000
+[0:22:12] TABLE: HEADER: BLINDS 200K / 400K | BB ANTE 400K ; MARTINEZ 46,575,000 D ; LAU 20,775,000 BB ||  2023 WSOP - $25K POT-LIMIT OMAHA
+[0:22:14] MARTINEZ | 9s 9h 8d 7d | | 46.4M || POT: 1,000,000
+[0:22:16] LAU | Kc 8c 7s 7c ; MARTINEZ | 9s 9h 8d 7d | | 45M || 
+[0:22:18] LAU | Kc 8c 7s 7c | | 20M ; MARTINEZ | 9s 9h 8d 7d | | 46.4M || POT:
+[0:22:20] LAU | Kc 8c 7s 7c | | 20M ; MARTINEZ | 9s 9h 8d 7d | RAISE TO 1.2M | 45.4M || POT: 2,000,000
+[0:22:22] LAU | Kc 8c 7s 7c | CALL 800K | 19.2M ; MARTINEZ | 9s 9h 8d 7d | RAISE TO 1.2M | 45.4M || POT: 2,800,000
+[0:22:24] LAU | Kc 8c 7s 7c || 19.2M ; MARTINEZ | 9s 9h 8d 7d || 45.4M || POT: 2,800,000
+[0:22:26] -
+[0:22:28] LAU | Kc 8c | 19.2M ; MARTINEZ | 9s 9h 8d 7d | 45.4M ; LAU | Kc 8c 7s 7c | | 19.2M ; MARTINEZ | 9s 9h 8d 7d | | 45.4M || POT: 2,800,000
+[0:22:30] LAU | Kc 8c 7s 7c || 19.2M ; MARTINEZ | 9s 9h 8d 7d || 45.4M || POT: 2,800,000
+[0:22:32] LAU | Kc 8c 7s 7c || 19.2M ; MARTINEZ | 9s 9h 8d 7d || 45.4M || BOARD: 5d 3s 4s ; POT: 2,800,000
+[0:22:36] LAU | Kc 8c 7s 7c | CHECK | 19.2M ; MARTINEZ | 9s 9h 8d 7d | | 45.4M || BOARD: 5d 3s 4s ; POT: 2,800,000
+[0:22:42] -
+[0:22:44] LAU | Kc 8c 7s 7c | | 19.2M ; MARTINEZ | 9s 9h 8d 7d | | 45.4M || BOARD: 5d 3s 4s Jd ; POT: 2,800,000
+[0:22:46] LAU | Kc 8c 7s 7c || 19.2M ; MARTINEZ | 9s 9h 8d 7d || 45.4M || BOARD: 5d 3s 4s Jd ; POT: 2,800,000
+[0:23:02] LAU | Kc 8c 7s 7c | | 19.2M ; MARTINEZ | 9s 9h 8d 7d | | 45.4M || BOARD: 5d 3s 4s Jd ; POT: 2,800,000
+[0:23:04] LAU | Kc 8c 7s 7c | BET POT 2.8M | 16.4M ; MARTINEZ | 9s 9h 8d 7d | | 45.4M || BOARD: 5d 3s 4s Jd ; POT: 5,600,000
+[0:23:30] LAU | Kc 8c 7s 7c | BET POT 2.8M | 16.4M ; MARTINEZ | 9s 9h 8d 7d | CALL 2.8M | 42.6M || BOARD: 5d 3s 4s Jd ; POT: 8,400,000
+[0:23:32] LAU | Kc 8c 7s 7c || 16.4M ; MARTINEZ | 9s 9h 8d 7d || 42.6M || BOARD: 5d 3s 4s Jd ; POT: 8,400,000
+[0:23:36] LAU | Kc 8c 7s 7c | | 16.4M ; MARTINEZ | 9s 9h 8d 7d | | 42.6M || BOARD: 5d 3s 4s Jd ; POT: 8,400,000
+[0:23:38] -
+[0:23:40] LAU | Kc 8c 7s 7c || 16.4M ; MARTINEZ | 9s 9h 8d 7d || 42.6M || BOARD: 5d 3s 4s Jd 3c ; POT: 8,400,000
+[0:23:58] LAU | Kc 8c 7s 7c | CHECK | 16.4M ; MARTINEZ | 9s 9h 8d 7d | | 42.6M || BOARD: 5d 3s 4s Jd 3c ; POT: 8,400,000
+[0:24:00] LAU | Kc 8c 7s 7c | CHECK | 16.4M ; MARTINEZ | 9s 9h 8d 7d | | 4.4M || BOARD: 5d 3s 4s Jd 3c ; POT: 8,400,000
+[0:24:02] LAU | Kc 8c 7s 7c | | 16.4M ; MARTINEZ | 9s 9h 8d 7d | ✓ | 51M +4.4M || BOARD: 5d 3s 4s Jd 3c ; POT: 8,400,000
+[0:24:04] LAU | Kc 8c 7s 7c | | 16.4M ; MARTINEZ | 9s 9h 8d 7d | | 51M || BOARD: 5d 3s 4s Jd 3c ; POT: 8,400,000
+[0:24:08] LAU | Kc 8c 7s 7c | | 16.4M ; MARTINEZ | 9s 9h 8d 7d | | 51M || BOARD: 5d 3s 4s Jd ; POT: 8,400,000
+[0:24:10] -
+[0:24:24] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K ; MARTINEZ 50,175,000 D ; LAU 17,175,000 BB ||  2023 WSOP - $25K POT-LIMIT OMAHA
+[0:24:24] MARTINEZ | Ah 7h 5s 5d || POT: 1,000,000
+[0:24:26] MARTINEZ | Ah 7h 5s 5d |  | 50M || POT: 1,000,000
+[0:24:28] MARTINEZ | Ah 7h 5s 5d | | 50M || POT: 1,000,000
+[0:24:34] LAU | Ks Qd 8d 5c ; MARTINEZ | Ah 7h 5s 5d | RAISE TO 1.2M | 49M || POT: 2,000,000
+[0:24:36] LAU | Ks Qd 8d 5c | | 16.4M ; MARTINEZ | Ah 7h 5s 5d | RAISE TO 1.2M | 49M || POT: 2,000,000
+[0:24:44] LAU | Ks Qd 8d 5c | CALL 800K | 15.6M ; MARTINEZ | Ah 7h 5s 5d | RAISE TO 1.2M | 49M || POT: 2,800,000
+[0:24:46] LAU | Ks Qd 8d 5c || 15.6M ; MARTINEZ | Ah 7h 5s 5d || 49M || POT: 2,800,000
+[0:24:52] LAU | Ks Qd 8d 5c || 15.6M ; MARTINEZ | Ah 7h 5s 5d || 49M || BOARD: 3h 4s 7c ; POT: 2,800,000
+[0:24:54] LAU | Ks Qd 8d 5c | | 15.6M ; MARTINEZ | Ah 7h 5s 5d | | 49M || BOARD: 3h 4s 7c ; POT: 2,800,000
+[0:24:56] LAU | Ks Qd 8d 5c | CHECK | 15.6M ; MARTINEZ | Ah 7h 5s 5d | | 49M || BOARD: 3h 4s 7c ; POT: 2,800,000
+[0:25:06] LAU | Ks Qd 8d 5c | CHECK | 15.6M ; MARTINEZ | Ah 7h 5s 5d | BET 1M | 48M || BOARD: 3h 4s 7c ; POT: 3,800,000
+[0:25:14] LAU | Ks Qd 8d 5c | CALL 1M | 14.6M ; MARTINEZ | Ah 7h 5s 5d | BET 1M | 48M || BOARD: 3h 4s 7c ; POT: 4,800,000
+[0:25:16] -
+[0:25:20] LAU | Ks Qd 8d 5c | CHECK | 14.6M ; MARTINEZ | Ah 7h 5s 5d | | 48M || BOARD: 3h 4s 7c 6h ; POT: 4,800,000
+[0:25:36] LAU | Ks Qd 8d 5c | CHECK | 14.6M ; MARTINEZ | Ah 7h 5s 5d | BET 2.4M | 45.6M || BOARD: 3h 4s 7c 6h ; POT: 7,200,000
+[0:26:06] LAU | Ks Qd 8d 5c | RAISE POT TO 12M | 2.58M ; MARTINEZ | Ah 7h 5s 5d | BET 2.4M | 45.6M || BOARD: 3h 4s 7c 6h ; POT: 19,200,000
+[0:26:26] LAU | Ks Qd 8d 5c | CALL ALL-IN 2.575M ; MARTINEZ | Ah 7h 5s 5d | 3-BET TO 14.6M | 33.4M || BOARD: 3h 4s 7c 6h ; POT: 33,950,000
+[0:26:28] LAU | Ks Qd 8d 5c | ALL-IN | - ; MARTINEZ | Ah 7h 5s 5d | - | 33.4M || BOARD: 3h 4s 7c 6h ; POT: 33,950,000
+[0:26:40] LAU | Ks Qd 8d 5c | ALL-IN ; MARTINEZ | Ah 7h 5s 5d | |33.4M || BOARD: 3h 4s 7c 6h ; POT: 33,950,000
+[0:26:42] LAU | Ks Qd 8d 5c | ALL-IN ; MARTINEZ | Ah 7h 5s 5d | | 33.4M || BOARD: 3h 4s 7c 6h ; POT: 33,950,000
+[0:26:46] LAU | Ks Qd 8d 5c | ALL-IN | - ; MARTINEZ | Ah 7h 5s 5d | - | 33.4M || BOARD: 3h 4s 7c 6h ; POT: 33,950,000
+[0:26:52] LAU | Ks Qd 8d 5c | ALL-IN ; MARTINEZ | Ah 7h 5s 5d | | 33.4M || BOARD: 3h 4s 7c 6h ; POT: 33,950,000
+[0:26:58] LAU | Ks Qd 8d 5c | ALL-IN | - ; MARTINEZ | Ah 7h 5s 5d || 33.4M || BOARD: 3h 4s 7c 6h ; POT: 33,950,000
+[0:27:00] LAU | Ks Qd 8d 5c | ALL-IN | - ; MARTINEZ | Ah 7h 5s 5d | - | 33.4M || BOARD: 3h 4s 7c 6h ; POT: 33,950,000
+[0:27:02] -
+[0:27:06] LAU | Ks Qd 8d 5c | ✓ | 34M ; MARTINEZ | Ah 7h 5s 5d | | 33.4M || BOARD: 3h 4s 7c 6h 2c ; POT: 33,950,000
+[0:27:08] LAU | Ks Qd 8d 5c | +16.8M | 34M ; MARTINEZ | Ah 7h 5s 5d | | 33.4M || BOARD: 3h 4s 7c 6h 2c ; POT: 33,950,000
+[0:27:10] LAU | Ks Qd 8d 5c | | 34M ; MARTINEZ | Ah 7h 5s 5d | | 33.4M || BOARD: 3h 4s 7c 6h 2c ; POT: 33,950,000
+[0:27:12] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K || 
+[0:27:12] -
+[0:27:56] MARTINEZ | 8c 7d 6d 2h | | 32.4M || POT: 1,000,000
+[0:27:58] MARTINEZ | 8c 7d 6d 2h |  | 32.4M || POT: 1,000,000
+[0:28:00] TABLE: HEADER: BLINDS 200K/400K | BB ANTE 400K ; MARTINEZ 32,600,000 D ; LAU 34,750,000 BB ||  2023 WSOP - $25K POT-LIMIT OMAHA
+[0:28:02] MARTINEZ | 8c 7d 6d 2h | | 32.4M || POT: 1,000,000
+[0:28:06] LAU | Ah 9s 4h 3d ; MARTINEZ | 8c 7d 6d 2h | CALL 200K | 32.2M || POT: 1,200,000
+[0:28:08] LAU | Ah 9s 4h 3d | CHECK | 34M ; MARTINEZ | 8c 7d 6d 2h | CALL 200K | 32.2M || POT: 1,200,000
+[0:28:10] -
+[0:28:14] LAU | Ah 9s 4h 3d || 34M ; MARTINEZ | 8c 7d 6d 2h || 32.2M || POT: 1,200,000
+[0:28:16] LAU | Ah 9s 4h 3d | | 34M ; MARTINEZ | 8c 7d 6d 2h | | 32.2M || BOARD: Ad 8h 5s ; POT: 1,200,000
+[0:28:18] LAU | Ah 9s 4h 3d | CHECK | 34M ; MARTINEZ | 8c 7d 6d 2h | | 32.2M || BOARD: As 8h 5s ; POT: 1,200,000
+[0:28:20] LAU | Ah 9s 4h 3d | CHECK | 34M ; MARTINEZ | 8c 7d 6d 2h | | 32.2M || BOARD: Ad 8h 5s ; POT: 1,200,000
+[0:28:22] -
+[0:28:26] LAU | Ah 9s 4h 3d || 34M ; MARTINEZ | 8c 7d 6d 2h || 32.2M || BOARD: As 8h 5s 2s ; POT: 1,200,000
+[0:28:28] LAU | Ah 9s 4h 3d | | 34M ; MARTINEZ | 8c 7d 6d 2h | | 32.2M || BOARD: As 8h 5s 2s ; POT: 1,200,000
+[0:28:30] LAU | Ad 9s 4h 3d | | 34M ; MARTINEZ | 8c 7d 6d 2h | | 32.2M || BOARD: As 8h 5s 2s ; POT: 1,200,000
+[0:28:32] LAU | Ah 9s 4h 3d || 34M ; MARTINEZ | 8c 7d 6d 2h || 32.2M || BOARD: Ad 8h 5s 2s ; POT: 1,200,000
+[0:28:34] LAU | Ah 9s 4h 3d | | 34M ; MARTINEZ | 8c 7d 6d 2h | | 32.2M || BOARD: As 8h 5s 2s ; POT: 1,200,000
+[0:28:36] LAU | Ah 9s 4h 3d | BET 1M ; MARTINEZ | 8c 7d 6d 2h | | 32.2M || BOARD: As 8h 5s 2s ; POT: 2,200,000
+[0:28:38] LAU | Ah 9s 4h 3d | BET 1M | 33M ; MARTINEZ | 8c 7d 6d 2h | | 32.2M || BOARD: Ad 8h 5s 2s ; POT: 2,200,000
+[0:28:48] LAU | Ah 9s 4h 3d | BET 1M | 33M ; MARTINEZ | 8c 7d 6d 2h | | 32.2M || BOARD: As 8h 5s 2s ; POT: 2,200,000
+[0:28:50] LAU | Ah 9s 4h 3d | BET 1M | 33M ; MARTINEZ | 8c 7d 6d 2h | CALL 1M | 3 || BOARD: Ad 8h 5s 2s ; POT: 3,200,000
+[0:28:52] LAU | Ah 9s 4h 3d | | 33M ; MARTINEZ | 8c 7d 6d 2h | | 31.2M || BOARD: Ad 8h 5s 2s ; POT: 3,200,000
+[0:28:54] -
+[0:28:58] LAU | Ah 9s 4h 3d || 33M ; MARTINEZ | 8c 7d 6d 2h || 31.2M || BOARD: As 8h 5s 2s 4c ; POT: 3,200,000
+[0:29:06] LAU | Ah 9s 4h 3d |  | 33M ; MARTINEZ | 8c 7d 6d 2h |  | 31.2M || BOARD: Ad 8h 5s 2s 4c ; POT: 3,200,000
+[0:29:08] LAU | Ah 9s 4h 3d || 33M ; MARTINEZ | 8c 7d 6d 2h || 31.2M || BOARD: Ad 8h 5s 2s 4c ; POT: 3,200,000
+[0:29:10] LAU | Ah 9s 4h 3d | CHECK | 33M ; MARTINEZ | 8c 7d 6d 2h | | 31.2M || BOARD: Ad 8h 5s 2s 4c ; POT: 3,200,000
+[0:29:18] LAU | Ah 9s 4h 3d | CHECK | 33M ; MARTINEZ | 8c 7d 6d 2h | | 31.2M || BOARD: As 8h 5s 2s 4c ; POT: 3,200,000
+[0:29:28] LAU | Ah 9s 4h 3d | CHECK | 33M ; MARTINEZ | 8c 7d 6d 2h || 31.2M || BOARD: Ad 8h 5s 2s 4c ; POT: 3,200,000
+[0:29:30] LAU | Ah 9s 4h 3d | CHECK | 33M ; MARTINEZ | 8c 7d 6d 2h || 31 || BOARD: Ad 8h 5s 2s 4c ; POT: 6
+[0:29:32] LAU | Ah 9s 4h 3d | CHECK | 33M ; MARTINEZ | 8c 7d 6d 2h | BET POT 3.2M | 28M || BOARD: Ad 8h 5s 2s 4c ; POT: 6,400,000
+[0:29:34] LAU | Ad 9s 4h 3d | CHECK | 33M ; MARTINEZ | 8c 7d 6d 2h | BET POT 3.2M | 28M || BOARD: As 8h 5s 2s 4c ; POT: 6,400,000
+[0:29:36] LAU | Ah 9s 4h 3d | CHECK | 33M ; MARTINEZ | 8c 7d 6d 2h | BET POT 3.2M | 28M || BOARD: As 8h 5s 2s 4c ; POT: 6,400,000
+[0:29:40] LAU | Ah 9s 4h 3d | CALL 3.2M | 29.8M ; MARTINEZ | 8c 7d 6d 2h | BET POT 3.2M | 28M || BOARD: Ad 8h 5s 2s 4c ; POT: 9,600,000
+[0:29:42] LAU | Ah 9s 4h 3d | | 29.8M ; MARTINEZ | 8c 7d 6d 2h | | 37.6M || BOARD: Ad 8h 5s 2s 4c ; POT: 9,600,000
+[0:29:44] LAU | Ah 9s 4h 3d | | 29.8M ; MARTINEZ | 8c 7d 6d 2h | +5M | 37.6M || BOARD: Ad 8h 5s 2s 4c ; POT: 9,600,000
+[0:29:46] LAU | Ah 9s 4h 3d | | 29.8M ; MARTINEZ | 8c 7d 6d 2h | | 37.6M || BOARD: As 8h 5s 2s 4c ; POT: 9,600,000
+[0:29:48] LAU | Ah 9s 4h 3d | | 29.8M ; MARTINEZ | 8c 7d 6d 2h | | 37.6M || BOARD: Ad 8h 5s 2s ; POT: 9,600,00
+[0:29:50] -
+[0:30:16] MARTINEZ | Ac Qh 4s 4h | | 35.4M || POT: 1,250,000
+[0:30:18] TABLE: HEADER: BLINDS 250K / 500K | BB ANTE 500K ; MARTINEZ 35,600,000 D ; LAU 31,750,000 BB ||  2023 WSOP - $25K POT-LIMIT OMAHA
+[0:30:18] MARTINEZ | Ac Qh 4s 4h |  | 35.4M || POT: 1,250,000
+[0:30:22] LAU | ?? ?? ; MARTINEZ | Ac Qh 4s 4h | RAISE TO 1.5M || POT: 2,500,000
+[0:30:24] LAU | Jc 7c 6c 5h ; MARTINEZ | Ac Qh 4s 4h | RAISE TO 1.5M | 34.1M || POT: 2,500,000
+[0:30:26] LAU | Jc 7c 6c 5h | | 30.8M ; MARTINEZ | Ac Qh 4s 4h | RAISE TO 1.5M | 34.1M || POT: 2,500,000
+[0:30:28] LAU | Jc 7c 6c 5h | CALL 1M ; MARTINEZ | Ac Qh 4s 4h | RAISE TO 1.5M | 34.1M || POT: 3,500,000
+[0:30:30] LAU | Jc 7c 6c 5h || 29.8M ; MARTINEZ | Ac Qh 4s 4h || 34.1M || POT: 3,500,000
+[0:30:34] -
+[0:30:38] LAU | Jc 7c 6c 5h || 29.8M ; MARTINEZ | Ac Qh 4s 4h || 34.1M || BOARD: 8d 4d 5c ; POT: 3,500,000
+[0:30:42] LAU | Jc 7c 6c 5h | CHECK | 29.8M ; MARTINEZ | Ac Qh 4s 4h | | 34.1M || BOARD: 8d 4d 5c ; POT: 3,500,000
+[0:30:46] LAU | Jc 7c 6c 5h | CHECK | 29.8M ; MARTINEZ | Ac Qh 4s 4h | CHECK | 34.1M || BOARD: 8d 4d 5c ; POT: 3,500,000
+[0:30:48] -
+[0:30:50] LAU | Jc 7c 6c 5h || 29.8M ; MARTINEZ | Ac Qh 4s 4h || 34.1M || BOARD: 8d 4d 5c 9s ; POT: 3,500,000
+[0:31:04] LAU | Jc 7c 6c 5h || 29.8M ; MARTINEZ | Ac Qh 4s 4h || 34.1M || BOARD: 8d 4d 5c 9s
+[0:31:06] LAU | Jc 7c 6c 5h | BET POT 3.5M | 26.3M ; MARTINEZ | Ac Qh 4s 4h | | 34.1M || BOARD: 8d 4d 5c 9s ; POT: 7,000,000
+[0:31:26] LAU | Jc 7c 6c 5h | BET POT 3.5M | 26.3M ; MARTINEZ | Ac Qh 4s 4h | | 34.1M || BOARD: 8d 4d 5c 9s ; POT: 7,
+[0:31:28] LAU | Jc 7c 6c 5h | BET POT 3.5M | 26.3M ; MARTINEZ | Ac Qh 4s 4h | CALL 3.5M | 30.6M || BOARD: 8d 4d 5c 9s ; POT: 10,500,000
+[0:31:30] LAU | Jc 7c 6c 5h || 26.3M ; MARTINEZ | Ac Qh 4s 4h || 30.6M || BOARD: 8d 4d 5c 9s ; POT: 10,500,000
+[0:31:32] -
+[0:31:34] LAU | Jc 7c 6c 5h || 26.3M ; MARTINEZ | Ac Qh 4s 4h || 30.6M || BOARD: 8d 4d 5c 9s 7h ; POT: 10,500,000
+[0:31:52] LAU | Jc 7c 6c 5h | CHECK | 26.3M ; MARTINEZ | Ac Qh 4s 4h | | 30.6M || BOARD: 8d 4d 5c 9s 7h ; POT: 10,500,000
+[0:31:54] LAU | Jc 7c 6c 5h | CHECK | 26.3M ; MARTINEZ | Ac Qh 4s 4h | CHECK | 30.6M || BOARD: 8d 4d 5c 9s 7h ; POT: 10,500,000
+[0:31:56] LAU | Jc 7c 6c 5h | +5M | 36.8M ; MARTINEZ | Ac Qh 4s 4h | | 30.6M || BOARD: 8d 4d 5c 9s 7h ; POT: 10,500,000
+[0:31:58] -
+[0:32:26] MARTINEZ | Qc Js 9c 6c | | 31.9M || POT: 1,250,000
+[0:32:30] TABLE: HEADER: BLINDS 250K / 500K | BB ANTE 500K ; MARTINEZ 32,100,000 D ; LAU 35,250,000 BB ||  2023 WSOP - $25K POT-LIMIT OMAHA
+[0:32:36] LAU | ?? ?? ; MARTINEZ | Qc Js 9c 6c | RAISE TO 1.5 || POT: 2,500,000
+[0:32:38] LAU | Th Tc 8s 4h | CALL 1M ; MARTINEZ | Qc Js 9c 6c | RAISE TO 1.5M | 30.6M || POT: 3,500,000
+[0:32:40] LAU | Th Tc 8s 4h | | 33.3M ; MARTINEZ | Qc Js 9c 6c | | 30.6M || POT: 3,500,000
+[0:32:42] LAU | Th Tc 8s 4h || 33.3M ; MARTINEZ | Qc Js 9c 6c || 30.6M || POT: 3,500,000
+[0:32:50] LAU | Th Tc 8s 4h || 33.3M ; MARTINEZ | Qc Js 9c 6c || 30.6M || BOARD: Ts Jh 9h ; POT: 3,500,000
+[0:32:52] LAU | Th Tc 8s 4h | CHECK | 33.3M ; MARTINEZ | Qc Js 9c 6c | | 30.6M || BOARD: Ts Jh 9h ; POT: 3,500,000
+[0:32:56] LAU | Th Tc 8s 4h | CHECK | 33.3M ; MARTINEZ | Qc Js 9c 6c | CHECK | 30.6M || BOARD: Ts Jh 9h ; POT: 3,500,000
+[0:32:58] -
+[0:33:00] LAU | Th Tc 8s 4h | | 33.3M ; MARTINEZ | Qc Js 9c 6c | | 30.6M || BOARD: Ts Jh 9h 6s ; POT: 3,500,000
+[0:33:02] LAU | Th Tc 8s 4h || 33.3M ; MARTINEZ | Qc Js 9c 6c || 30.6M || BOARD: Ts Jh 9h 6s ; POT: 3,500,000
+[0:33:18] LAU | Th Th 8s 4h || 33.3M ; MARTINEZ | Qc Js 9c 6c || 30.6M || BOARD: Ts Jh 9h 6s ; POT: 3
+[0:33:20] LAU | Th Tc 8s 4h | BET 2.5M | 30.8M ; MARTINEZ | Qc Js 9c 6c | | 30.6M || BOARD: Ts Jh 9h 6s ; POT: 6,000,000
+[0:33:38] LAU | Th Tc 8s 4h | BET 2.5M | 30.8M ; MARTINEZ | Qc Js 9c 6c | CALL 2.5M | 28.1M || BOARD: Ts Jh 9h 6s ; POT: 8,500,000
+[0:33:40] LAU | Th Tc 8s 4h || 30.8M ; MARTINEZ | Qc Js 9c 6c || 28.1M || BOARD: Ts Jh 9h 6s ; POT: 8,500,000
+[0:33:42] -
+[0:33:44] LAU | Th Tc 8s 4h | | 30.8M ; MARTINEZ | Qc Js 9c 6c | | 28.1M || BOARD: Ts Jh 9h 6s 3c ; POT: 8,500,000
+[0:33:46] LAU | Th Tc 8s 4h || 30.8M ; MARTINEZ | Qc Js 9c 6c || 28.1M || BOARD: Ts Jh 9h 6s 3c ; POT: 8,500,000
+[0:34:06] LAU | Th Tc 8s 4h | BET 4.5M | 26.3M ; MARTINEZ | Qc Js 9c 6c | | 28.1M || BOARD: Ts Jh 9h 6s 3c ; POT: 13,000,000
+[0:34:08] LAU | Th Tc 8s 4h | BET 4.5M | 26.3M ; MARTINEZ | Qc Js 9c 6c | | 28.1M || BOARD: Th Js 9h 6s 3c ; POT: 13,000,000
+[0:34:10] LAU | Th Tc 8s 4h | BET 4.5M | 26.3M ; MARTINEZ | Qc Js 9c 6c | | 28.1M || BOARD: Th Jh 9h 6s 3c ; POT: 13,000,000
+[0:34:12] LAU | Th Tc 8s 4h | BET 4.5M | 26.3M ; MARTINEZ | Qc Js 9c 6c | | 28.1M || BOARD: Ts Jh 9h 6s 3c ; POT: 13,000,000
+[0:35:02] LAU | Th Tc 8s 4h | +8.5M ; MARTINEZ | 9c Js 9c 6c | CALL 4.5M | 23.6M || BOARD: Ts Jh 9h 6s 3c ; POT: 17,500,000
+[0:35:04] LAU | Th Tc 8s 4h | +8.5M | 43.8M ; MARTINEZ | 0c Js 9c 6c | | 23.6M || BOARD: Ts Jh 9h 6s 3c ; POT: 17,500,000
+[0:35:06] LAU | Th Tc 8s 4h | | 43.8M ; MARTINEZ | 0c Js 9c 6c | | 23.6M || BOARD: Tc Jh 9h 6s 3c ; POT: 17,500,000
+[0:35:08] -
+[0:35:22]  || POT: $1.4M
+[0:35:40] -
+[0:35:42] TABLE: HEADER: BLINDS 250K / 500K | BB ANTE 500K ; MARTINEZ 22,600,000 D ; LAU 44,750,000 BB ||  2023 WSOP - $25K POT-LIMIT OMAHA
+[0:35:42] MARTINEZ | Qs Jh 8h 7d || POT: 1,250,000
+[0:35:44] MARTINEZ | Qs Jh 8h 7d | | 22.4M || POT: 1,250,000
+[0:35:52] MARTINEZ | Qs Jh 8h 7d | | 22.4M || POT: 1,250
+[0:35:54] LAU | Ah 6s 6h 5s ; MARTINEZ | Qs Jh 8h 7d | RAISE TO 1.5M | 21.1M || POT: 2,500,000
+[0:35:56] LAU | Ah 6s 6h 5s |  | 43.8M ; MARTINEZ | Qs Jh 8h 7d | RAISE TO 1.5M | 21.1M || POT: 2,500,000
+[0:35:58] LAU | Ah 6s 6h 5s | CALL 1M | 42.8M ; MARTINEZ | Qs Jh 8h 7d | RAISE TO 1.5M | 21.1M || POT: 3,500,000
+[0:36:00] LAU | Ah 6s 6h 5s | | 42.8M ; MARTINEZ | Qs Jh 8h 7d | | 21.1M || POT: 3,500,000
+[0:36:02] -
+[0:36:08] LAU | Ah 6s 6h 5s | | 42.8M ; MARTINEZ | Qs Jh 8h 7d | | 21.1M || BOARD: 9h 2h Qd ; POT: 3,500,000
+[0:36:10] LAU | Ah 6s 6h 5s | CHECK | 42.8M ; MARTINEZ | Qs Jh 8h 7d | | 21.1M || BOARD: 9h 2h Qd ; POT: 3,500,000
+[0:36:24] LAU | Ah 6s 6h 5s | CHECK | 42.8M ; MARTINEZ | Qs Jh 8h 7d | BET 2M | 19.1M || BOARD: 9h 2h Qd ; POT: 5,500,000
+[0:36:38] LAU | Ah 6s 6h 5s | CALL 2M | 40.8M ; MARTINEZ | Qs Jh 8h 7d | BET 2M | 19.1M || BOARD: 9h 2h Qd ; POT: 7,500,000
+[0:36:40] LAU | Ah 6s 6h 5s | | 40.8M ; MARTINEZ | Qs Jh 8h 7d | | 19.1M || BOARD: 9h 2h Qd ; POT: 7,500,000
+[0:36:42] -
+[0:36:44] LAU | Ah 6s 6h 5s || 40.8M ; MARTINEZ | Qs Jh 8h 7d || 19.1M || BOARD: 9h 2h Qd 5h ; POT: 7,500,000
+[0:36:52] LAU | Ah 6s 6h 5s | CHECK | 40.8M ; MARTINEZ | Qs Jh 8h 7d | | 19.1M || BOARD: 9h 2h Qd 5h ; POT: 7,500,000
+[0:36:58] LAU | Ah 6s 6h 5s | CHECK | 40.8M ; MARTINEZ | Qs Jh 8h 7d | C | 19.1M || BOARD: 9h 2h Qd 5h ; POT: 7,500,000
+[0:37:00] -
+[0:37:02] LAU | Ah 6s 6h 5s || 40.8M ; MARTINEZ | Qs Jh 8h 7d || 19.1M || BOARD: 9h 2h Qd 5h 4h ; POT: 7,500,000
+[0:37:24] LAU | Ah 6s 6h 5s | BET 6M | 34.8M ; MARTINEZ | Qs Jh 8h 7d || 19.1M || BOARD: 9h 2h Qd 5h 4h ; POT: 13,500,000
+[0:37:26] LAU | Ah 6s 6h 5s | BET 6M | 34.8M ; MARTINEZ | Qs Jh 8h 7d | | 19.1M || BOARD: 9h 2h Qd 5h 4h ; POT: 13,500,000
+[0:37:28] LAU | Ah 6s 6h 5s | BET 6M | 34.8M ; MARTINEZ | Qs Jh 8h 7d | CALL 6M | 13.1M || BOARD: 9h 2h Qd 5h 4h ; POT: 19,500,000
+[0:37:30] LAU | Ah 6s 6h 5s | +9.5M | 54.3M ; MARTINEZ | Qs Jh 8h 7d | | 13.1M || BOARD: 9h 2h Qd 5h 4h ; POT: 19,500,000
+[0:37:32] LAU | Ah 6s 6h 5s | +9.5M | 54.3M ; MARTINEZ | Qs Jh 8h 7d | | 13.1M || BOARD: 9h 2h Od 5h 4h ; POT: 19,500,000
+[0:37:34] LAU | Ah 6h 6h 5s | +9.5M | 54.3M ; MARTINEZ | Qs Jh 8h 7d | | 13.1M || BOARD: 9h 2h Od 5h 4h ; POT: 19,500,000
+[0:37:36] LAU | Ah 6h 5s | ✓ | 54.3M ; MARTINEZ | Qs Jh 8h 7d | | 13.1M || BOARD: 9h 2h 0d 5h 4h ; POT: 19,500,000
+[0:37:38] LAU | Ah 6h 6h 5s | | 54.3M ; MARTINEZ | Qs Jh 8h 7d | | 13.1M || BOARD: 9h 2h Qd 5h 4h ; POT: 19,500,000
+[0:37:40] -
+[0:38:30] TABLE: HEADER: BLINDS 250K / 500K | BB ANTE 500K ; MARTINEZ 15,000,000 BB ; LAU 52,350,000 D || 
+[0:38:34] LAU | Ac Ks Qc Ts || POT: 1,250,000
+[0:38:38] LAU | Ac Ks Qc Ts | | 52.1M || POT: 1,250,000
+[0:38:48] MARTINEZ | Ah Ad 7s 4s ; LAU | Ac Ks Qc Ts | CALL 250K || POT: 1,500,000
+[0:38:50] MARTINEZ | Ah Ad 7s 4s ; LAU | Ac Ks Qc Ts | CALL 250K | 51.9M || POT: 1,500,000
+[0:38:52] MARTINEZ | Ah Ad 7s 4s | | 14M ; LAU | Ac Ks Qc Ts | CALL 250K | 51.9M || POT: 1,500,000
+[0:38:54] MARTINEZ | Ah Ad 7s 4s | RAISE TO 1.5M ; LAU | Ac Ks Qc Ts | CALL 250K | 51.9M || POT: 2,500,000
+[0:38:56] MARTINEZ | Ah Ad 7s 4s | RAISE TO 1.5M | 13M ; LAU | Ac Ks Qc Ts | CALL 250K | 51.9M || POT: 2,500,000
+[0:39:02] MARTINEZ | Ah Ad 7s 4s | RAISE TO 1.5M | 13M ; LAU | Ac Ks Qc Ts | 3-BET TO 4.5M || POT: 6,500,000
+[0:39:04] MARTINEZ | Ah Ad 7s 4s | RAISE TO 1.5M | 13M ; LAU | Ac Ks Qc Ts | 3-BET TO 4.5M | 47.9M || POT: 6,500,000
+[0:39:28] MARTINEZ | Ah Ad 7s 4s | | 13M ; LAU | Ac Ks Qc Ts | 3-BET TO 4.5M | 47.9M || POT: 6,500,000
+[0:39:30] MARTINEZ | Ah Ad 7s 4s | 4-BET TO 13.5M | 1M ; LAU | Ac Ks Qc Ts | 3-BET TO 4.5M | 47.9M || POT: 18,500,000
+[0:40:02] MARTINEZ | Ah Ad 7s 4s | 4-BET TO 13.5M | 1M ; LAU | Ac Ks Qc Ts | 5-BET TO 14.5M | 37.9M || POT: 28,500,000
+[0:40:04] MARTINEZ | Ah Ad 7s 4s | CALL ALL-IN 1M ; LAU | Ac Ks Qc Ts | 5-BET TO 14.5M | 37.9M || POT: 29,500,000
+[0:40:06] MARTINEZ | Ah Ad 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | 37.9M || POT: 29,500,000
+[0:40:08] MARTINEZ | Ah Ad 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | | 37.9M || POT: 29,500,000
+[0:40:20] MARTINEZ | Ah Ad 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | |37.9M || POT: 29,500,000
+[0:40:22] MARTINEZ | Ah Ad 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts || POT: 29,500,000
+[0:40:24] MARTINEZ | Ah Ad 7s 4s | ALL-IN | - ; LAU | Ac Ks Qc Ts | | 37.9M || POT: 29,500,000
+[0:40:26] MARTINEZ | Ah 8d... ; Wait, let me read the cards carefully as shown: MARTINEZ | Ah Ad 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | | 37.9M ; MARTINEZ | Ah Ad 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | | 37.9M || POT: 29,500,000
+[0:40:28] MARTINEZ | Ah Ad 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts || 37.9M || POT: 29,500,000
+[0:40:30] MARTINEZ | Ah Ad 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | 37.9M || POT: 29,500,000
+[0:40:32] MARTINEZ | Ah As 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | | 37.9M || POT: 29,500,000
+[0:40:34] MARTINEZ | Ah Ad 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | - | 37.9M || POT: 29,500,000
+[0:40:36] MARTINEZ | Ah 2d 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | | 37.9M || POT: 29,500,000
+[0:40:38] -
+[0:40:40] MARTINEZ | Ah As 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | | 37.9M || POT: 29,500,000
+[0:40:42] MARTINEZ | Ah 2d 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | | 37.9M || BOARD: 9c 6h Td ; POT: 29,500,000
+[0:40:44] MARTINEZ | Ah As 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | 37.9M || BOARD: 9c 6h Td ; POT: 29,500,000
+[0:40:46] MARTINEZ | Ah As 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | | 37.9M || BOARD: 9c 6h Td ; POT: 29,500,000
+[0:40:48] MARTINEZ | Ah Ad 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | | 37.9M || BOARD: 9c 6h Td ; POT: 29,500,000
+[0:40:52] MARTINEZ | Ah As 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | | 37.9M || BOARD: 9c 6h Td ; POT: 29,500,000
+[0:40:54] -
+[0:40:56] MARTINEZ | Ah Ad 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | | 37.9M || BOARD: 9c 6h Td 9h ; POT: 29,500,000
+[0:41:00] MARTINEZ | Ah Ad 7s 4s | ALL-IN | - ; LAU | Ac Ks Qc Ts | | 37.9M || BOARD: 9c 6h Td 9h ; POT: 29,500,000
+[0:41:02] MARTINEZ | Ah As 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | | 37.9M || BOARD: 9c 6h Td 9h ; POT: 29,500,000
+[0:41:04] MARTINEZ | Ah Ad 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts || 37.9M || BOARD: 9c 6h Td 9h ; POT: 29,500,000
+[0:41:08] MARTINEZ | Ah Ad 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts ||  37.9M || BOARD: 9c 6h Td 9h ; POT: 29,500,000
+[0:41:10] MARTINEZ | Ah Ad 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | | 37.9M || BOARD: 9c 6h Td 9h ; POT: 29,500,000
+[0:41:14] MARTINEZ | Ah As 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | | 37.9M || BOARD: 9c 6h Td 9h ; POT: 29,500,000
+[0:41:16] -
+[0:41:18] MARTINEZ | Ah 2d 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | ✓ | 67.4M +15M || BOARD: 9c 6h Td 9h Js ; POT: 29,500,000
+[0:41:20] MARTINEZ | Ah Ad 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | ✓ | 67.4M +15M || BOARD: 9c 6h Td 9h Js ; POT: 29,500,000
+[0:41:22] MARTINEZ | Ah As 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | ✓ | 67.4M || BOARD: 9c 6h Td 9h Js ; POT: 29,500,000
+[0:41:24] -
+[0:42:30] TABLE: HEADER: B ; MARTINEZ 15,000,000 BB ; LAU 52,350,000 D ||  2023 WSOP - $25K POT-LIMIT OMAHA
+[0:42:30] MARTINEZ | Ah Ad 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | ✓ | +15 || BOARD: 9c 6h Td 9h Js ; POT: 29,500,000
+[0:42:32] MARTINEZ | Ah Ad 7s 4s | ALL-IN ; LAU | Ac Ks Qc Ts | ✓ | 67.4M || BOARD: 9c 6h Td 9h Js ; POT: 29,500,000
+[0:42:36] -
+[0:42:38]  || POT: $209,392
+[0:42:56]  || POT: $209,392 ; POT: $161,585 ; POT: $209,392
+[0:42:58] -

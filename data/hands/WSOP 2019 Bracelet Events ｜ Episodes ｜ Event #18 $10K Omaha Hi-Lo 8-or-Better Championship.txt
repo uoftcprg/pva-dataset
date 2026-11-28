@@ -1,0 +1,545 @@
+[0:00:00] -
+[0:02:00] TABLE: HEADER: BLINDS 30,000 / 60,000 ; CAMPBELL 1,145,000 ; O'DELL 760,000 ; GUAGENTI 2,690,000 ; MIZRACHI 3,725,000 ; SCHWARTZ D 250,000 ; AHMED 2,360,000 || 
+[0:02:06] O'DELL | Qs 6s 3c 2s | 60,000 TO CALL || POT: 90,000
+[0:02:18] TABLE: HEADER: BLINDS 30,000/60,000 ; CAMPBELL 1,145,000 ; O'DELL 760,000 ; GUAGENTI 2,690,000 ; MIZRACHI 3,725,000 ; SCHWARTZ 250,000 ; AHMED 2,360,000 ||  $10K OMAHA 8 OR BETTER
+[0:02:18] GUAGENTI | Th 7d 5d 2h | 60,000 TO CALL || POT: 90,000
+[0:02:20] Guagenti | Th 7d 5d 2h | 60,000 TO CALL || POT: 90,000
+[0:02:22] MIZR | 8h 8c | ?? | ?? ; GUAGENTI | Th 7d 5d 2h | 60,000 TO CALL || POT: 90,000
+[0:02:24] TABLE: HEADER: BLINDS 30,000 / 60,000 ; CAMPBELL 1,145,000 ; O'DELL 760,000 ; GUAGENTI 2,690,000 ; MIZRACHI 3,725,000 ; SCHWARTZ D 250,000 ; AHMED 2,360,000 ||  $10K OMAHA 8 OR BETTER
+[0:02:24] MIZRACHI | 8h 8c 7s 3h | 60,000 TO CALL || POT: 90,000
+[0:02:28] SCHWARTZ | Ac Js Tc 5h | 60,000 TO CALL || POT: 90,000
+[0:02:30] SCHWARTZ | Ac Js Tc 5h | RAISE TO 12 || POT: 210,000
+[0:02:32] AHMED | Qh Jd 9s 8s | 90,000 TO CALL ; SCHWARTZ | Ac Js Tc 5h | RAISE TO 120K || POT: 210,000
+[0:02:40] CAMPBELL | Ks 8d 5s 2c | 60,000 TO CALL ; SCHWARTZ | Ac Js Tc 5h | RAISE TO 120K || POT: 210,000
+[0:02:42] CAMPBELL | Ks 8d 5s 2c | CALL 60,000 ; SCHWARTZ | Ac Js Tc 5h | RAISE TO 120K || POT: 270,000
+[0:02:44] CAMPBELL | Ks 8d 5s 2c | BB | 1M ; SCHWARTZ | Ac Js Tc 5h | D | 130K || POT: 270,000
+[0:02:58] CAMPBELL | Ks 8d 5s 2c |  | 1M ; SCHWARTZ | Ac Js Tc 5h |  | 130K || POT: 270,000
+[0:03:00] CAMPBELL | Ks 8d 5s 2c | BB | 1M ; SCHWARTZ | Ac Js Tc 5h | D | 130K || BOARD: 7h Kd 9d ; POT: 270,000
+[0:03:02] CAMPBELL | Ks 8d 5s 2c | BET 60,000 | 965K ; SCHWARTZ | As Js Tc 5h | 60,000 TO CALL | 130K || BOARD: 7h Kd 9d ; POT: 330,000
+[0:03:04] CAMPBELL | Ks 8d 5s 2c | BET 60,000 | 965K ; SCHWARTZ | Ac Js Tc 5h | 60,000 TO CALL | 130K || BOARD: 7h Kd 9d ; POT: 330,000
+[0:03:10] -
+[0:03:16] CAMPBELL | Ks 8d 5s 2c | RE-RAISE TO 130K | 895K ; SCHWARTZ | Ac Js Tc 5h | CALL ALL-IN 10,000 || BOARD: 7h Kd 9d ; POT: 530,000
+[0:03:18] CAMPBELL | Ks 8d 5s 2c | BB | 895K ; SCHWARTZ | Ac Js Tc 5h | D ALL-IN || BOARD: 7h Kd 9d ; POT: 530,000
+[0:03:20] CAMPBELL | Ks 8d 5s 2c | BB | 895K ; SCHWARTZ | Ac Js Tc 5h | ALL-IN || BOARD: 7h Kd 9d ; POT: 530,000
+[0:03:24] Campbell | Ks 8d 5s 2c | BB | 895K ; Schwartz | Ac Js Tc 5h | ALL-IN || BOARD: 7h Kd 9d ; POT: 530,000
+[0:03:28] CAMPBELL | Ks 8d 5s 2c | BB | 895K ; SCHWARTZ | Ac Js Tc 5h | ALL-IN || BOARD: 7h Kd 9d ; POT: 530,000
+[0:03:30] TABLE: HEADER: BLINDS 30,000/60,000 ; CAMPBELL 1,145,000 ; O'DELL 760,000 ; GUAGENTI 2,690,000 ; MIZRACHI 3,725,000 ; SCHWARTZ 250,000 ; AHMED 2,360,000 ||  $10K OMAHA 8 OR BETTER
+[0:03:34] CAMPBELL | Ks 8d 5s 2c | BB | 895K ; SCHWARTZ | As Jс Tc 5h | ALL-IN || BOARD: 7h Kd 9d ; POT: 530,000
+[0:03:36] TABLE: HEADER: BLINDS 30,000 / 60,000 ; CAMPBELL 1,145,000 ; O'DELL 760,000 ; GUAGENTI 2,690,000 ; MIZRACHI 3,725,000 ; SCHWARTZ 250,000 D ; AHMED 2,360,000 ||  $10K OMAHA 8 OR BETTER
+[0:03:36] CAMPBELL | Ks 8d 5s 2c | BB | 895K ; SCHWARTZ | Ac Js Tc 5h | D ALL-IN || BOARD: 7h Kd 9d ; POT: 530,000
+[0:03:38] CAMPBELL | Ks 8d 5s 2c | BB | 895K ; SCHWARTZ | As Jc Ts 5h | ALL-IN || BOARD: 7h Kd 9d ; POT: 530,000
+[0:03:40] CAMPBELL | Ks 8d 5s 2c | BB | 895K ; SCHWARTZ | Ac Js Tc 5h | ALL-IN || BOARD: 7h Kd 9d ; POT: 530,000
+[0:03:46] CAMPBELL | Kh 8d 5s 2c | BB | 895K ; SCHWARTZ | As Jc Tc 5h | ALL-IN || BOARD: 7h Kd 9d ; POT: 530,000
+[0:03:48] Campbell | Ks 8d 5s 2c | BB | 895K ; Schwartz | Ac Js Tc 5h | ALL-IN || BOARD: 7h Kd 9d ; POT: 530,000
+[0:03:50] CAMPBELL | Ks 8d 5s 2c | BB | 895K ; SCHWARTZ | Ac Js Tc 5h | ALL-IN || BOARD: 7h Kd 9d ; POT: 530,000
+[0:04:06] CAMPBELL | Kс 8d 5s 2c | BB | 895K ; SCHWARTZ | Ac Js Tc 5h | ALL-IN || BOARD: 7h Kd 9d ; POT: 530,000
+[0:04:08] -
+[0:04:12] CAMPBELL | Ks 8d 5s 2c | BB | 895K ; SCHWARTZ | Ac Js Tc 5h | ALL-IN || BOARD: 7h Kd 9d Kh ; POT: 530,000
+[0:04:38] -
+[0:05:56] GUAGENTI | Ac Kc Tc 3d | RE-RAISE TO 240K ; O'DELL | Ts 5c 3h 2d | 80,000 TO CALL || POT: 480,000
+[0:05:58] GUAGENTI | Ac Kc Tc 3d | RE-RAISE TO 240K ; O'DELL | Ts 5c 3h 2d | 80,000 TO CA || 
+[0:06:00] TABLE: HEADER: BLINDS 40,000/80,000 ; O'DELL 1,985,000 D ; GUAGENTI 780,000 ; MIZRACHI 5,715,000 ; AHMED 2,490,000 ||  $10K OMAHA 8 OR BETTER
+[0:06:00] GUAGENTI | Ac Kc Tc 3d | RE-RAISE TO 240 | 540K ; O'DELL | Ts 5c 3h 2d | CALL 80,000 | 1.7M || BOARD: 2c 6s 9s ; POT: 560,000
+[0:06:02] GUAGENTI | Ac Kc Tc 3d | BET 80,000 | 460K ; O'DELL | Ts 5c 3h 2d | 80,000 TO CALL | 1.7M || BOARD: 2c 6s 9s ; POT: 640,000
+[0:06:04] GUAGENTI | Ac Kc Tc 3d | BET 80,000 | 460K ; O'DELL | Ts 5c 3h 2d | CALL 80,000 | 1.7M || BOARD: 2c 6s 9s ; POT: 720,000
+[0:06:06] -
+[0:06:08] GUAGENTI | Ac Kc Tc 3d | BET 160K | 300K ; O'DELL | Ts 5c 3h 2d | 160K TO CALL | 1.7M || BOARD: 2c 6s 9s Td ; POT: 880,000
+[0:06:12] GUAGENTI | As Kc Td 3d | BET 160K | 300K ; O'DELL | Ts 5c 3h 2d | 160K TO CALL | 1.7M || BOARD: 2c 6s 9s Td ; POT: 880,000
+[0:06:14] GUAGENTI | Ac Kc Tc 3d | BET 160K | 300K ; O'DELL | Tс 5c 3h 2d | 160K TO CALL | 1.7M ; O'DELL | Ts 5c 3h 2d | 160K TO CALL | 1.7M || BOARD: 2c 6s 9s Td ; POT: 880,000
+[0:06:16] GUAGENTI | Ac Kc Tc 3d | BET 160K | 300K ; O'DELL | Ts 5c 3h 2d | 160K TO CALL | 1.3M || BOARD: 2c 6s 9s Td ; POT: 880,000
+[0:06:18] GUAGENTI | Ac Kc Tc 3d | 160K TO CALL | 300K ; O'DELL | Ts 5c 3h 2d | RAISE TO 320K | 1.3M || BOARD: 2c 6s 9s Td ; POT: 1,200,000
+[0:06:46] GUAGENTI | Ac Kc Tc 3d | RAISE ALL-IN 460K ; O'DELL | Ts 5c 3h 2d | 140K TO CALL | 1.3M || BOARD: 2c 6s 9s Td ; POT: 1,500,000
+[0:06:48] GUAGENTI | Ac Kc Tc 3d | RAISE ALL-IN 460K ; O'DELL | Ts 5c 3h 2d | CALL 140K | 1.2M || BOARD: 2c 6s 9s Td ; POT: 1,640,000
+[0:06:50] GUAGENTI | Ac Kc Tc 3d | ALL-IN ; O'DELL | Ts 5c 3h 2d | | 1.2M || BOARD: 2c 6s 9s Td ; POT: 1,640,000
+[0:07:18] GUAGENTI | Ac Kc Tc 3d | ALL-IN ; O'DELL | Ts 5c 3h 2d | | 1.2M || BOARD: 2c 6s 9s Td ?? ; POT: 1,640,000
+[0:07:20] -
+[0:07:24] GUAGENTI | Ac Kc Tc 3d | ALL-IN ; O'DELL | Ts 5c 3h 2d | | 1.2M || BOARD: 2c 6s 9s Td ?? ; POT: 1,640,000
+[0:07:26] GUAGENTI | Ac Kc Tc 3d | ALL-IN ; O'DELL | Ts 5c 3h 2d | | 1.2M || BOARD: 2c 6s 9s Td Qc ; POT: 1,640,000
+[0:07:28] -
+[0:08:06] TABLE: HEADER: BLINDS 50K/100K ; O'DELL 3,945,000 ; MIZRACHI 4,155,000 ; AHMED D 2,870,000 || 
+[0:08:08] AHMED | Qs Js Th ?? | ?? | ?? || POT: 150,000
+[0:08:10] AHMED | Qs Js Th Td | 100K TO CALL || POT: 150,000
+[0:08:12] Ahmed | Qs Js Th Td | 100K TO CALL || POT: 150,000
+[0:08:16] AHMED | Qs Js Th Td | 100K TO CALL || POT: 150,000
+[0:08:22] Ahmed | Qs Js Th Td | 100K TO CALL || POT: 150,000
+[0:08:26] AHMED | Qs Js Th Td | RAISE TO 200 || POT: 350,000
+[0:08:28] Ahmed | Qs Js Th Td | RAISE TO 200K || POT: 350,000
+[0:08:30] AHMED | Qs Js Th Td | RAISE TO 200K || POT: 350,000
+[0:08:32] O'DELL | As Ad Kc 2c | 150K TO CALL ; AHMED | Qs Js Th Td | RAISE TO 200K || POT: 350,000
+[0:08:38] O'DELL | As Ad Kc 2s | RE-RAISE TO 300K ; AHMED | Qs Js Th Td | RAISE TO 200K || POT: 600,000
+[0:08:40] MIZRACHI | Qh Qc 2d ?? | CALL 200K ; O'DELL | As Ad Kc 2c | RE-RAISE TO 300K ; AHMED | Qs Js Th Td | 100K TO CALL || POT: 800,000
+[0:08:42] O'DELL | As Ad Kc 2c | RE-RAISE TO 300K ; MIZRACHI | Qh Qc 2d ?? | CALL 200K ; AHMED | Qs Js Th Td | CALL 100K || POT: 900,000
+[0:08:44] O'DELL | As Ad Kc 2c | SB | 3.6M ; MIZRACHI | Qh Qc 2d ?? | BB | 3.9M ; AHMED | Qs Js Th Td | D | 2.6M || POT: 900,000
+[0:08:48] -
+[0:08:52] O'DELL | As Ad Kc 2c | SB | 3.6M ; MIZRACHI | Qh Qc 2d ?? | BB | 3.9M ; AHMED | Qs Js Th Td | D | 2.6M || POT: 900,000
+[0:08:54] O'DELL | As Ad Kc 2c | BET 100 | 3.5M ; MIZRACHI | Qh Qc 2d ?? ?? | 100K TO CA | 3.9M ; AHMED | Qs Js Th Td | | 2.6M || BOARD: 8h 3h 9c ; POT: 1,000,000
+[0:08:56] O'DELL | As Ad Kc 2c | BET 100K | 3.5M ; MIZRACHI | Qh Qc 2d ?? ?? | 100K TO CALL | 3.9M ; AHMED | Qs Js Th Td | | 2.6M || BOARD: 8h 3h 9c ; POT: 1,000,000
+[0:09:00] O'DELL | As Ad Kc 2c | BET 100K | 3.5M ; MIZRACHI | Qh Qc 2d ?? | CALL 100K | 3.8M ; AHMED | Qs Js Th Td | 100K TO CALL | 2.6M || BOARD: 8h 3h 9c ; POT: 1,100,000
+[0:09:02] -
+[0:09:08] O'DELL | As Ad Kc 2c | SB | 3.5M ; MIZRACHI | Qh Qc 2d ?? | BB | 3.8M ; AHMED | Qs Js Th Td | D | 2.5M || BOARD: 8h 3h 9c Jc ; POT: 1,200,000
+[0:09:10] O'DELL | As Ad Kc 2c | SB | 3.3M ; MIZRACHI | Qh Qc 2d ?? | BB | 3.8M ; AHMED | Qs Js Th Td | D | 2.5M || BOARD: 8h 3h 9c Jc ; POT: 1,400,000
+[0:09:12] O'DELL | As Ad Kc 2c | BET 200K | 3.3M ; MIZRACHI | Qh Qc 2d ?? ?? | 200K TO CALL | 3.8M ; AHMED | Qs Js Th Td | | 2.5M || BOARD: 8h 3h 9c Jc ; POT: 1,400,000
+[0:09:14] O'DELL | As Ad Ks 2c | BET 200K | 3.3M ; MIZRACHI | Qh Qc 2d ?? ?? | 200K TO CALL | 3.8M ; AHMED | Qs Js Th Td | | 2.5M || BOARD: 8h 3h 9c Jc ; POT: 1,400,000
+[0:09:16] O'DELL | As Ad Kc 2c | BET 200K | 3.3M ; MIZRACHI | Qh Qc 2d ?? | 200K TO CALL | 3.8M ; AHMED | Qs Js Th Td | | 2.5M || BOARD: 8h 3h 9c Jc ; POT: 1,400,000
+[0:09:18] O'DELL | As Ad Kc 2c | BET 200K | 3.3M ; MIZRACHI | Qh Qc 3c 2d | 200K TO CALL | 3.8M ; AHMED | Qs Js Th Td | | 2.5M || BOARD: 8h 3h 9c Jc ; POT: 1,400,000
+[0:09:20] O'DELL | As Ad Kc 2c | BET 200K | 3.3M ; MIZRACHI | Qh Qc 3c 2d | C | 3.6M ; AHMED | Qs Js Th Td | 2 | 2.5M || BOARD: 8h 3h 9c Jc ; POT: 1,600,000
+[0:09:22] O'DELL | As Ad Kc 2c | BET 200K | 3.3M ; MIZRACHI | Qh Qc 3c 2d | CALL 200K | 3.6M ; AHMED | Qs Js Th Td | 200K TO CALL | 2.5M || BOARD: 8h 3h 9c Jc ; POT: 1,600,000
+[0:09:32] -
+[0:09:44] O'DELL | As Ad Kc 2c | SB | 3.3M ; MIZRACHI | Qh Qc 3c 2d | BB | 3.6M ; AHMED | Qs Js Th Td | D | 2.3M || BOARD: 8h 3h 9c Jc ; POT: 1,800,000
+[0:09:46] O'DELL | As Ad Kc 2c | SB | 3.3M ; MIZRACHI | Qh Qc 3c 2d | BB | 3.6M ; AHMED | Qs Js Th Td | D | 2.3M || BOARD: 8h 3h 9c Jc Ts ; POT: 1,800,000
+[0:09:48] O'DELL | As Ad Kc 2c || 3.3M ; MIZRACHI | Qh Qc 3c 2d || 3.6M ; AHMED | Qs Js Th Td || 2.3M || BOARD: 8h 3h 9c Jc Ts ; POT: 1,800,000
+[0:09:52] O'DELL | As Ad Kc 2c | SB | 3.3M ; MIZRACHI | Qh Qc 3c 2d | BB | 3.6M ; AHMED | Qs Js Th Td | D | 2.3M || BOARD: 8h 3h 9c Jc Ts ; POT: 1,800,000
+[0:09:56] O'DELL | As Ad Kc 2c | CHECK | 3.3M ; MIZRACHI | Qh Qc 3c 2d | CHECK | 3.6M ; AHMED | Qs Js Th Td | | 2.3M || BOARD: 8h 3h 9c Jc Ts ; POT: 1,800,000
+[0:09:58] O'DELL | As As Kc 2c | CHECK | 3.3M ; MIZRACHI | Qh Qc 3c 2d | CHECK | 3.6M ; AHMED | Qs Js Th Td | D | 2.3M || BOARD: 8h 3h 9c Jc Ts ; POT: 1,800,000
+[0:10:00] O'DELL | As As Kc 2c | 200K TO CALL | 3.1M ; MIZRACHI | Qh Qc 3c 2d | C | 3.6M ; AHMED | Qs Js Th Td | BET 200K | 2.1M || BOARD: 8h 3h 9c Jc Ts ; POT:
+[0:10:02] O'DELL | As Ad Kc 2c | 200K TO CALL | 3.1M ; MIZRACHI | Qh Qc 3s 2d | 200K TO CALL | 3.6M ; AHMED | Qs Js Th Td | BET 200K | 2.1M || BOARD: 8h 3h 9c Jc Ts ; POT: 2,200,000
+[0:10:04] O'DELL | As Ad Kc 2c | 200K TO CALL | 3.1M ; MIZRACHI | Qh Qc 3c 2d | 200K TO CALL | 3.6M ; AHMED | Qs Js Th Td | BET 200K | 2.1M || BOARD: 8h 3h 9c Jc Ts ; POT: 2,200,000
+[0:10:08] O'DELL | As Ad Kc 2c | 200K TO CALL | 3.1M ; MIZRACHI | Qh Qc 3s 2d | 200K TO CALL | 3.6M ; AHMED | Qs Js Th Td | BET 200K | 2.1M || BOARD: 8h 3h 9c Jc Ts ; POT: 2,200,000
+[0:10:10] O'DELL | As Ad Kc 2c | 200K TO CALL | 3.1M ; MIZRACHI | Qh Qc 3c 2d | 200K TO CALL ; AHMED | Qs Js Th Td | BET 200K | 2.1M || BOARD: 8h 3h 9c Jc Ts ; POT: 2,200,000
+[0:10:12] O'DELL | As Ad Kc 2c | SB | 3.1M ; AHMED | Qs Js Th Td | D | 4.3M || BOARD: 8h 3h 9c Jc Ts ; POT: 2,200,000
+[0:10:14] O'DELL | Ah Ad Kc 2c | SB | 3.1M ; AHMED | Qs Js Th Td | D | 4.3M || BOARD: 8h 3h 9c Jc Ts ; POT: 2,200,000
+[0:10:18] O'DELL | Ac Ad Kc 2c | SB | 3.1M ; AHMED | Qs Js Th Td | D | 4.3M +1.4M || BOARD: 8h 3h 9c Jc Ts ; POT: 2,200,000
+[0:10:20] O'DELL | As Ad Kc 2c | SB | 3.1M ; AHMED | Qs Js Th Td | D | 4.3M +1.4M || BOARD: 8h 3h 9c Jc Ts ; POT: 2,200,000
+[0:10:22] O'DELL | As Ad Kc 2c | SB | 3.1M ; AHMED | Qs Js Th Td | D | 4.3M || BOARD: 8h 3h 9c Jc Ts ; POT: 2,200,000
+[0:10:24] O'DELL | Ah Ad Kc 2c | SB | 3.1M ; AHMED | Qs Js Th Td | D +1 | 4.3M || BOARD: 8h 3h 9c Jc Ts ; POT: 2,200,000
+[0:10:26]  || POT: 2,200,000
+[0:10:28] -
+[0:10:30] TABLE: HEADER: BLINDS 50K/100K ; O'DELL 3,145,000 D ; MIZRACHI 3,555,000 ; AHMED 4,270,000 || 
+[0:10:42] TABLE: HEADER: BLINDS 50K / 100K ; O'DELL 3,145,000 ; MIZRACHI 3,555,000 ; AHMED 4,270,000 || 
+[0:11:06] TABLE: HEADER: BLINDS 50K / 100K ; O'DELL 1,745,000 ; MIZRACHI 3,705,000 ; AHMED D 5,520,000 || 
+[0:11:14]  || POT: 150,000
+[0:11:16] Ahmed | Jh 9h 8h 6h | 100K TO CALL || POT: 150,000
+[0:11:20] AHMED | Jh 9h 8h 6h | 100K TO CALL || POT: 150,000
+[0:11:24]  || POT: 150,000
+[0:11:26] O'DELL | Kd Qs 9d 6c | SB | 50,00 || 
+[0:11:28] MIZRACHI | Ks Qd 5c 3s | BB ; O'DELL | Kd Qs 9d 6c | SB, CALL 50,000 || POT: 200,000
+[0:11:30] -
+[0:11:34] O'DELL | Kd Qs 9d 6c | SB | 1.6M ; MIZRACHI | Ks Qd 5c 3s | BB | 3.6M || POT: 200,000
+[0:11:36] O'DELL | Kd Qs 9d 6c | SB | 1.6M ; MIZRACHI | Ks Qd 5c 3s | BB | 3.6M || BOARD: Kh Tc 2d ; POT: 200,000
+[0:11:38] O'DELL | Kd Qs 9d 6c | CHECK | 1.6M ; MIZRACHI | Ks Qd 5c 3s | | 3.6M || BOARD: Kh Tc 2d ; POT: 200,000
+[0:11:40] -
+[0:11:42] O'DELL | Kd Qs 9d 6c | 10 | 1.5M ; MIZRACHI | Ks Qd 5c 3s | BE | 3.5M || BOARD: Kh Tc 2d Kc ; POT: 400,000
+[0:11:44] O'DELL | Kd Qs 9d 6c | CHECK | 1.5M ; MIZRACHI | Ks Qd 5c 3s | | 3.5M || BOARD: Kh Tc 2d Kc ; POT: 400,000
+[0:11:46] O'DELL | Kd Qs 9d 6c | 200K TO CALL | 1.3M ; MIZRACHI | Ks Qd 5c 3s | BET 200K | 3.3M || BOARD: Kh Tc 2d Kc ; POT:
+[0:11:48] O'DELL | Kd Qs 9d 6c | 200K T | 1.5M ; MIZRACHI | Ks Qd 5c 3s | BET 200K | 3.3M || BOARD: Kh Tc 2d Kc ; POT:
+[0:11:50] O'DELL | Kd Qs 9d 6c | RAISE TO 400K | 1.1M ; MIZRACHI | Ks Qd 5c 3s | 200K TO CALL | 3.3M || BOARD: Kh Tc 2d Kc ; POT: 1,000,000
+[0:11:58] -
+[0:12:00] O'DELL | Kd Qs 9d 6c | SB | 1.1M ; MIZRACHI | Ks Qd 5c 3s | BB | 3.1M || BOARD: Kh Tc 2d Kc ; POT: 1,200,000
+[0:12:02] O'DELL | Kd Qs 9d 6c | SB | 945K ; MIZRACHI | Ks Qd 5c 3s | BB | 3.1M || BOARD: Kh Tc 2d Kc 3h ; POT: $10K
+[0:12:04] O'DELL | Kd Qs 9d 6c | BET 200K | 945K ; MIZRACHI | Ks Qd 5c 3s | 200K TO CALL | 3.1M || BOARD: Kh Tc 2d Kc 3h ; POT: 1,400,000
+[0:12:06] O'DELL | Kd Qs 9d 6c | BET 200 | 945K ; MIZRACHI | Ks Qd 5c 3s | 200K TO CA | 2.7M || BOARD: Kh Tc 2d Kc 3h ; POT:
+[0:12:08] O'DELL | Kd Qs 9d 6c | 200K TO CALL | 945K ; MIZRACHI | As Qd 5c 3s | RAISE TO 400K | 2.7M || BOARD: Kh Tc 2d Kc 3h ; POT: 1,800,000
+[0:12:10] O'DELL | Kd Qs 9d 6c | 200K TO CALL | 945K ; MIZRACHI | Ks Qd 5c 3s | RAISE TO 400K | 2.7M || BOARD: Kh Tc 2d Kc 3h ; POT: 1,800,000
+[0:12:12] O'DELL | Kd Qs 9d 6c | CALL 200K | 745K ; MIZRACHI | Ks Qd 5c 3s | RAISE TO 400K | 2.7M || BOARD: Kh Tc 2d Kc 3h ; POT: 2,000,000
+[0:12:14] O'DELL | Kd Qs 9d 6c | SB | 745K ; MIZRACHI | Ks Qd 5c 3s | BB | 2.7M || BOARD: Kh Tc 2d Kc 3h ; POT: 2,000,000
+[0:12:16] O'DELL | Kd Os 9d 6c | SB | 745K ; MIZRACHI | Ks 0d 5c 3s | BB +1M ✓ | 4.7M || BOARD: Kh Tc 2d Kc 3h ; POT: 2,000,000
+[0:12:18] O'DELL | Kd Qc 9d 6c | SB | 745K ; MIZRACHI | Ks Qd 5c 3s | ✓ | 4.7M || BOARD: Kh Tc 2d Kc 3h ; POT: 2,000,000
+[0:12:20] O'DELL | Kd Os 9d 6c | SB | 745K ; MIZRACHI | Ks Od 5c 3s | BB, ✓ | 4.7M +1M || BOARD: Kh Tc 2d Kc 3h ; POT: 2,000,000
+[0:12:22] O'DELL | Kd Os 9d 6c | SB | 745K ; MIZRACHI | Ks 0d 5c 3s | BB | 4.7M || BOARD: Kh Tc 2d Kc 3h ; POT: 2,000,000
+[0:12:24] TABLE: HEADER: BLINDS 50K / 100K ; O'DELL 745,000 ; MIZRACHI 4,705,000 ; AHMED 5,520,000 ||  888poker
+[0:12:24] -
+[0:13:00] TABLE: HEADER: BLINDS 50K / 100K ; O'DELL 995,000 ; MIZRACHI 4,655,000 ; AHMED 5,320,000 ||  888poker
+[0:13:08] O'DELL | Jh Td 9s 8s | 100K TO CALL ; AHMED | Qs 6c 3s ?? | RAISE TO 200K || POT: 300,000
+[0:13:12] O'DELL | Jh Td 9s 8s | | 100K ; AHMED | Qs 6c 3s ?? | RAISE TO 200K || 
+[0:13:14] -
+[0:13:18] AHMED | Qs 6c 3s ?? | SB | 5.1M ; O'DELL | Jh Td 9s 8s | BB | 795K || POT: 400,000
+[0:13:22] AHMED | ?? ?? | SB | 5.1M ; O'DELL | Jh Td 9s 8s | BB | 795K || BOARD: Qh Ts Js ; POT: 400,000
+[0:13:24] AHMED | As Qs 6c 3s | SB | 5M ; O'DELL | Jh Td 9s 8s | BB | 795K || BOARD: Qh Ts Js ; POT:
+[0:13:26] AHMED | As Qs 6c 3s | BET 100K | 5M ; O'DELL | Jh Td 9s 8s | 100K TO CAL | 695K || BOARD: Qh Ts Js ; POT:
+[0:13:28] AHMED | As Qs 6c 3s | BET 100K | 5M ; O'DELL | Jh Td 9s 8s | CALL 100K | 695K || BOARD: Qh Ts Js Kc ; POT: 600,000
+[0:13:30] AHMED | As Qs 6c 3s | SB | 5M ; O'DELL | Jh Td 9s 8s | BB | 695K || BOARD: Qh Ts Js 2c ; POT: 600,000
+[0:13:32] AHMED | As Qs 6c 3s || 5M ; O'DELL | Jh Td 9s 8s || 695K || BOARD: Qh Ts Js 2c ; POT: 600,000
+[0:13:34] AHMED | As Qs 6c 3s | CHECK | 5M ; O'DELL | Jh Td 9s 8s | | 695K || BOARD: Qh Ts Js 2c ; POT: 600,000
+[0:13:36] TABLE: HEADER: BLINDS 50K / 100K ; O'DELL 995,000 ; MIZRACHI D 4,655,000 ; AHMED 5,320,000 ||  $10K OMAHA 8 OR BETTER
+[0:13:36] AHMED | As Qs 6c 3s | 200K TO CALL | 5M ; O'DELL | Jh Td 9s 8s | BET 200K | 495K || BOARD: Qh Ts Js 2c ; POT: 800,000
+[0:13:42] -
+[0:13:44] AHMED | As Qs 6c 3s || 4.8M ; O'DELL | Jh Td 9s 8s || 495K || BOARD: Qh Ts Js 2c 5s ; POT: 1,000,000
+[0:13:46] AHMED | As Qs 6c 3s | SB | 4.8M ; O'DELL | Jh Td 9s 8s | BB | 495K || BOARD: Qh Ts Js 2c 5s ; POT: 1,000,000
+[0:13:48] TABLE: HEADER: BLINDS 50K/100K ; O'DELL 995,000 ; MIZRACHI 4,655,000 ; AHMED 5,320,000 ||  $10K OMAHA 8 OR BETTER
+[0:13:50] AHMED | As Qs 6c 3s | CHECK | 4.8M ; O'DELL | Jh Td 9s 8s | | 495K || BOARD: Qh Ts Js 2c 5s ; POT: 1,000,000
+[0:13:52] AHMED | As Qs 6c 3s | CHECK | 4.8M ; O'DELL | Jh Td 9s 8s | | 295K || BOARD: Qh Ts Js 2c 5s ; POT: 1,000,000
+[0:13:54] AHMED | As Qs 6c 3s | 200K TO CALL | 4.8M ; O'DELL | Jh Td 9s 8s | BET 200K | 295K || BOARD: Qh Ts Js 2c 5s ; POT: 1,200,000
+[0:14:00] AHMED | As Qs 6c 3s | RAISE TO 400K | 4.4M ; O'DELL | Jh Td 9s 8s | 200K TO CALL | 295K || BOARD: Qh Ts Js 2c 5s ; POT: 1,600,000
+[0:14:04] AHMED | As Qs 6c 3s | RAISE TO 400K | 4.4M ; O'DELL | Jh Td 9s 8s | CALL 200K | 95K || BOARD: Qh Td Js 2c 5s ; POT: 1,800,000
+[0:14:06] AHMED | As Qs 6c 3s | SB | 4.4M ; O'DELL | Jh Td 9s 8s | BB | 95K || BOARD: Qh Ts Js 2c 5s ; POT: 1,800,000
+[0:14:10] AHMED | As Qs 6c 3s || 4.4M ; O'DELL | Jh Td 9s 8s || 95K || BOARD: Qh Ts Js 2c 5s ; POT: 1,800,000
+[0:14:12] AHMED | As Qs 6c 3s | +900K | 6.2M ; O'DELL | Ih Td 9s 8s | | 95K || BOARD: Qh Ts Js 2c 5s ; POT: 1,800,000
+[0:14:14] AHMED | As Qs 6c 3s | SB | 6.2M +900K ; O'DELL | Ih Td 9s 8s | BB | 95K || BOARD: Qh Ts Js 2c 5s ; POT: 1,800,000
+[0:14:16] AHMED | As Qs 6c 3s | SB +900K | 6.2M ; O'DELL | Ih Td 9s 8s | BB | 95K || BOARD: Qh Ts Js 2c 5s ; POT: 1,800,000
+[0:14:18] AHMED | As Qs 6c 3s | +900K | 6.2M ; O'DELL | Ih Td 9s 8s | | 95K || BOARD: Qh Ts Js 2c 5s ; POT: 1,800,000
+[0:14:20] AHMED | As Qs ; O'DELL | Ih Td 9? 8s || POT: 1,800,000
+[0:14:22] -
+[0:14:24] TABLE: HEADER: BLINDS 50K / 100K ; O'DELL 95,000 ; MIZRACHI 4,655,000 ; AHMED D 6,220,000 || 
+[0:14:54] TABLE: HEADER: BLINDS 50K / 100K ; O'DELL 175,000 D ; MIZRACHI 4,710,000 ; AHMED 6,120,000 ||  888poker
+[0:14:58] MIZRACHI | 8s 7d 6h 6d | 125K TO CALL ; O'DELL | Js Ts 5d ?? | RAISE ALL-IN 175K || POT: 325,000
+[0:15:06] MIZRACHI | 8s 7d 6h 6d ; O'DELL | Js Ts 5d ?? | RAISE ALL-IN 175K || POT: 450,000
+[0:15:08] AHMED | Jh 5c 3d 2s | 75,000 TO CALL ; MIZRACHI | 8s 7d 6h 6d | CALL 125K ; O'DELL | Js Ts 5d ?? | RAISE ALL-IN 175K || POT: 450,000
+[0:15:12] -
+[0:15:26] O'DELL | Js Ts | ALL-IN ; MIZRACHI | 8s 7d 6h 6d | | 4.5M ; AHMED | Jh 5c 3d 2s | | 5.9M || BOARD: 9s 4c 4h ; POT: 525,000
+[0:15:28] O'DELL | Js Ts 7h 5d | ALL-IN ; MIZRACHI | 8s 7d 6h 6d | SB | 4.5M ; AHMED | Jh 5c 3d 2s | BB | 5.9M || BOARD: 9s 4c 4h ; POT: 525,000
+[0:15:30] O'DELL | Js Ts 7h 5d | ALL-IN ; MIZRACHI | 8s 7d 6h 6d | | 4.5M ; AHMED | Jh 5c 3d 2s | | 5.9M || BOARD: 9s 4c 4h ; POT: 525,000
+[0:15:32] O'DELL | Js Ts 7h 5d | ALL-IN ; MIZRACHI | 8s 7d 6h 6d | | 4.5M ; AHMED | Jh 5c 3d 2s | | 5.9M || BOARD: 9s 4c 4h 7h ; POT: 525,000
+[0:15:34] O'DELL | Js Ts 7h 5d | ALL-IN ; MIZRACHI | 8s 7d 6h 6d | CHECK | 4.5M ; AHMED | Jh 5c 3d 2s | CHECK | 5.9M || BOARD: 9s 4c 4h 7h 2c ; POT: 525,000
+[0:15:38] O'DELL | Js Ts Td 5d | ALL-IN ; MIZRACHI | 8s 7d 6h 6d | | 4.5M ; AHMED | Jh 5c 3d 2s | | 5.9M || BOARD: 9s 4c 4h 7h 2c ; POT: 525,000
+[0:15:40] O'DELL | As Ts Td 5d | D | 265K ; MIZRACHI | 8s 7d 6h 6d | SB | 4.5M ; AHMED | Jh 5c 3d 2s | BB | 6.2M || BOARD: 9s 4c 4h 7h 2c ; POT: 525,000
+[0:15:42] O'DELL | 1s Ts Td 5d | WINS HIGH +90,000 | 265K ; MIZRACHI | 8s 7c 6h 6d | | 4.5M ; AHMED | 1h 5c 3d 7s | WINS LOW +85,000 | 6.2M || BOARD: 9s 4c 4h 7h 2c ; POT: 525,000
+[0:15:44] O'DELL | 1s Ts Td 5d | WINS HIGH +90,000 | 265K ; MIZRACHI | 8s 7d 6h 6d | | 4.5M ; AHMED | 1h 5c 3d 7s | WINS LOW +85,000 | 6.2M || BOARD: 9s 4c 4h 7h 2c ; POT: 525,000
+[0:15:46] O'DELL | Js... wait, reading carefully: the first card is partially hidden, then Ts and Td visible, 5d partially visible, and a checkmark. ; O'DELL | ?? Ts Td 5d | WINS HIGH +90,000 | 265K ; MIZRACHI | 8s 7d 6h 6d | | 4.5M ; AHMED | 1h 5c 3d 7s | WINS LOW +85,000 | 6.2M || BOARD: 9s 4c 4h 7h 2c ; POT: 525,000
+[0:15:48] O'DELL | 1s Ts Td 5d | WINS HIGH +90,000 | 265K ; MIZRACHI | 8s 7s 6h 6d | | 4.5M ; AHMED | 1h 5c 3d 7s | WINS LOW +85,000 | 6.2M || BOARD: 9s 4c 4h 7h 2c ; POT: 525,000
+[0:15:50] O'DELL | 1s Ts Td 5d | WINS HIGH + | 265K ; MIZRACHI | 8s 7d 6h 6d | SB | 4.5M ; AHMED | 1h 5c 3d 7s | WINS LOW +8 | 6.2M || BOARD: 9s 4c 4h 7h 2c ; POT: 525,000
+[0:15:52]  || POT: 525,000
+[0:15:54] TABLE: HEADER: BLINDS 50K / 100K ; O'DELL 265,000 ; MIZRACHI 4,535,000 ; AHMED 6,205,000 || 
+[0:15:54] -
+[0:16:30] TABLE: HEADER: BLINDS 50K / 100K ; O'DELL 275,000 ; MIZRACHI D 4,535,000 ; AHMED 6,205,000 ||  888poker
+[0:16:42] TABLE: HEADER: BLINDS 50K / 100K ; O'DELL 275,000 ; MIZRACHI 4,535,000 ; AHMED 6,205,000 ||  888poker, 888poker
+[0:16:48] MIZRACHI | Kd Jh Jc 6d | 100K TO CALL || POT: 150,000
+[0:16:50] MIZRACHI | Kd Jh Jc 6d | CALL 100 || POT: 250,000
+[0:16:52] MIZRACHI | Kd Jh Jc 6d | CALL 100K || POT: 300,000
+[0:16:54] O'DELL | Qh 7c 4c 2s | BB ; AHMED | Td 5d 2c ?? | CALL 50,000 ; MIZRACHI | Kd Jh Jc 6d | CALL 100K || POT: 300,000
+[0:16:56] O'DELL | Qh 7c 4c 2s | CHECK ; AHMED | Td 5d 2c ?? | CALL 50,000 ; MIZRACHI | Kd Jh Jc 6d | CALL 100K || POT: 300,000
+[0:16:58] -
+[0:17:02] AHMED | Td 5d 2c ?? | SB | 6.1M ; O'DELL | Qh 7c 4c 2s | BB | 175K ; MIZRACHI | Kd Jh Jc 6d | D | 4.4M || BOARD: Ah 3h Ks ; POT: 300,000
+[0:17:06] TABLE: HEADER: BLINDS 50K/100K ; O'DELL 275,000 ; MIZRACHI D 4,535,000 ; AHMED 6,205,000 ||  $10K OMAHA 8 OR BETTER
+[0:17:06] AHMED | Qs Td 5d 2c | CHECK | 6.1M ; O'DELL | Qh 7c 4c 2s | BET 10 | 75K ; MIZRACHI | Kd Jh Jc 6d | 100K TO | 4.4M || BOARD: As 3h Ks ; POT: 400,000
+[0:17:08] AHMED | Qs Td 5d 2c | 100K TO CAL | 6.1M ; O'DELL | Qh 7c 4c 2s | BET 100K | 75K ; MIZRACHI | Kd Jh Jc 6d | 100K TO CALL | 4.4M || BOARD: Ah 3h Ks ; POT: 400,000
+[0:17:10] AHMED | Qs Td 5d 2c | 100K TO CALL | 6.1M ; O'DELL | Qh 7c 4c 2s | BET 100K | 75K || BOARD: Ah 3h Ks ; POT: 400,000
+[0:17:12] AHMED | Qs Td 5d 2c | RAISE TO 175K | 5.9M ; O'DELL | Qh 7c 4c 2s | 75,000 TO CALL || BOARD: Ah 3h Ks ; POT: 650,000
+[0:17:14] AHMED | Qs Td 5d 2c | SB | 5.9M ; O'DELL | Qh 7c 4c 2s | BB ALL || BOARD: Ah 3h Ks ; POT: 650,000
+[0:17:16] AHMED | Qs Td 5d 2c | SB | 5.9M ; O'DELL | Qh 7c 4c 2s | ALL-IN || BOARD: Ah 3h Ks ; POT: 650,000
+[0:17:28] AHMED | Qs Td 5d 2c | | 5.9M ; O'DELL | Qh 7c 4c 2s | ALL-IN || BOARD: Ah 3h Ks ; POT: 650,000
+[0:17:32] AHMED | Qs Td 5d 2c | | 5.9M ; O'DELL | Qh 7c 4c 2s | ALL-IN || BOARD: As 3h Kh ; POT: 650,000
+[0:17:34] -
+[0:17:36] TABLE: HEADER: BLINDS 50K / 100K ; O'DELL 275,000 ; MIZRACHI 4,535,000 ; AHMED 6,205,000 ||  $10K OMAHA 8 OR BETTER
+[0:17:36] AHMED | Qs Td 5d 2c | | 5.9M ; O'DELL | Qh 7c 4c 2s | ALL-IN || BOARD: As 3h Ks ; POT: 650,000
+[0:17:38] AHMED | Qs Td 5d 2s | SB | 5.9M ; O'DELL | Qh 7c 4c 2s | ALL-IN || BOARD: As 3h Ks 7d ; POT: 650,000
+[0:17:40] AHMED | Qs Th 5d 2c | | 5.9M ; O'DELL | Qh 7c 4c 2s | ALL-IN || BOARD: Ah 3h Ks 7d ; POT: 650,000
+[0:17:42] TABLE: HEADER: BLINDS 50K / 100K ; O'DELL 275,000 ; MIZRACHI 4,535,000 D ; AHMED 6,205,000 ||  $10K OMAHA 8 OR BETTER
+[0:17:42] AHMED | Qs Td 5d 2c | | 5.9M ; O'DELL | Qh 7c 4c 2s | ALL-IN || BOARD: Ah 3h Ks 7d ; POT: 650,000
+[0:17:44] AHMED | Qs Td 5d 2c | SB | 5.9M ; O'DELL | Qh 7c 4c 2s | ALL-IN || BOARD: Ah 3h Ks 7d ; POT: 650,000
+[0:17:48] TABLE: HEADER: BLINDS 50K / 100K ; O'DELL 275,000 ; MIZRACHI 4,535,000 ; AHMED 6,205,000 ||  $10K OMAHA 8 OR BETTER
+[0:17:48] AHMED | Qs Td 5d 2c | | 5.9M ; O'DELL | Qh 7c 4c 2s | ALL-IN || BOARD: Ah 3h Ks 7d ; POT: 650,000
+[0:17:50] AHMED | Qs Td 5d 2c | | 5.9M ; O'DELL | Qh 7c 4c 2s | ALL-IN || BOARD: As 3h Ks 7d ; POT: 650,000
+[0:17:52] AHMED | Qs Th 5d 2c | | 5.9M ; O'DELL | Qh 7c 4c 2s | ALL-IN || BOARD: As 3h Ks 7d ; POT: 650,000
+[0:17:54] -
+[0:17:56] AHMED | Qs Td 5d 2c | SB | 5.9M ; O'DELL | Qh 7c 4c 2s | ALL-IN || BOARD: As 3h Ks 7d ; POT: 650,000
+[0:17:58] AHMED | Qs Td 5d 2c | SB | 5.9M ; O'DELL | Qh 7c 4c 2s | ALL-IN || BOARD: Ah 3h Ks 7d As ; POT: 650,000
+[0:18:00] TABLE: HEADER: BLINDS 50K / 100K ; O'DELL 275,000 ; MIZRACHI D 4,535,000 ; AHMED 6,205,000 ||  $10K OMAHA 8 OR BETTER
+[0:18:00] AHMED | 0s Td 5d 2c | SB | 5.9M ; O'DELL | Qh 7c 4s 2s | BB | 650K || BOARD: Ah 3h Kc 7d Ad ; POT: 650,000
+[0:18:02] AHMED | 0s Td 5d 2c | SB | 5.9M ; O'DELL | Qh 7c 4c 7s | BB, SCOOPS +375K | 650K || BOARD: Ah 3h Kc 7d Ad ; POT: 650,000
+[0:18:04] AHMED | 0s Td 5d 2c | SB | 5.9M ; O'DELL | Qh 7c 4c 7s | BB | 650K || BOARD: Ah 3h Kс 7d Ad ; POT: 650,000
+[0:18:06] AHMED | 0s Td 5d 2c | SB | 5.9M ; O'DELL | Qh 7c 4c 7s | BB | 650K || BOARD: Ah 3h Ks 7d As ; POT: 650,000
+[0:18:08] -
+[0:18:12] TABLE: HEADER: BLINDS 50K / 100K ; O'DELL 650,000 ; MIZRACHI 4,435,000 ; AHMED D 5,930,000 ||  888poker
+[0:18:18] TABLE: HEADER: BLINDS 50K / 100K ; MIZRACHI 4,435,000 ; AHMED D 5,930,000 || 
+[0:18:24] TABLE: HEADER: BLINDS 50K/100K ; O'DELL 640,000 ; MIZRACHI 4,435,000 ; AHMED D 5,930,000 || 
+[0:18:40] MIZRACHI | As Ah 7d 5c | 100K TO CALL || POT: 350,000
+[0:18:42] TABLE: HEADER: BLINDS 50K / 100K ; O'DELL 590,000 ; MIZRACHI 4,685,000 ; AHMED 5,730,000 ||  $10K OMAHA 8 OR BETTER
+[0:18:42] O'DELL | Kd Tc 5h 2h | 100K TO CALL ; MIZRACHI | As Ah 7d 5c | 100K TO CALL || POT: 350,000
+[0:19:06] TABLE: HEADER: BLINDS 50K / 100K ; O'DELL 590,000 ; MIZRACHI D 4,685,000 ; AHMED 5,730,000 ||  $10K OMAHA 8 OR BETTER
+[0:19:06] O'DELL | Kd Tc 5h 2h | CALL 100K ; MIZRACHI | As Ah 7d 5c | 100K TO CALL || POT: 450,000
+[0:19:08] -
+[0:19:10] O'DELL | Kd Tc 5h 2h | BB | 390K ; MIZRACHI | As Ah 7d 5c | D | 4.5M || POT: 450,000
+[0:19:12] O'DELL | Kd Tc 5h 2h | BB | 390K ; MIZRACHI | As Ah 7d 5c | D | 4.5M || BOARD: 4d Js Qd ; POT: 450,000
+[0:19:14] O'DELL | Kd Tc 5h 2h | BET 100K | 290K ; MIZRACHI | As Ah 7d 5c | 100K TO CALL | 4.4M || BOARD: 4d Js Qd ; POT: 650,000
+[0:19:16] O'DELL | Kd Tc 5h 2h | BB | 290K ; MIZRACHI | As Ah 7d 5c | D | 4.4M || BOARD: 4d Js Qd ; POT: 650,000
+[0:19:18] TABLE: HEADER: BLINDS 50K / 100K ; O'DELL 590,000 ; MIZRACHI 4,685,000 ; AHMED 5,730,000 ||  $10K OMAHA 8 OR BETTER
+[0:19:18] O'DELL | Kd Tc 5h 2h | BB | 90K ; MIZRACHI | As Ah 7d 5c | D | 4.4M || BOARD: 4d Js Qd 9s ; POT:
+[0:19:20] O'DELL | Kd Tc 5h 2h | BB | 90K ; MIZRACHI | As Ah 7d 5c | D | 4.1M || BOARD: 4d Js Qd 9s ; POT:
+[0:19:22] O'DELL | Kd Tc 5h 2h ; MIZRACHI | As Ah 7d 5c | RAISE TO 290K | 4.1M || BOARD: 4d Js Qd 9s ; POT: 1,230,000
+[0:19:24] O'DELL | Kd Tc 5h 2h | C | - ; MIZRACHI | As Ah 7d 5c | R | 4.1M || BOARD: 4d Js Qd 9s ; POT: 1,230,000
+[0:19:26] O'DELL | Kd Tc 5h 2h | ALL-IN ; MIZRACHI | As Ah 7d 5c | D | 4.1M || BOARD: 4d Js Qd 9s ; POT: 1,230,000
+[0:19:34] O'DELL | Kd Tc 5h 2h | ALL-IN ; MIZRACHI | As Ah 7d 5c | | 4.1M || BOARD: 4d Js Qd 9s [unrevealed] ; POT: 1,230,000
+[0:19:36] O'DELL | Kd Tc 5h 2h | ALL-IN ; MIZRACHI | As Ah 7d 5c | D | 4.1M || BOARD: 4d Js Qd 9s ?? ; POT: 1,230,000
+[0:19:38] O'DELL | Kd Tc 5h 2h | ALL-IN ; MIZRACHI | As Ah 7d 5c | D | 4.1M || BOARD: 4d Js Qd 9s ; POT: 1,230,000
+[0:19:44] O'DELL | Kd Tc 5h 2h | ALL | 1.2M ; MIZRACHI | As Ah 7h 5c | D | 4.1M || BOARD: 4d Js Qd 9s Kh ; POT: 1,230,000
+[0:19:46] O'DELL | Kd Tc 5h 2h | BB +640K | 1.2M ; MIZRACHI | As Ah 7d 5c | D | 4.1M || BOARD: 4d Js Qd 9s Kh ; POT: 1,230,000
+[0:19:48] O'DELL | Kd Tc 5h 2h | BB | 1.2M ; MIZRACHI | Ah Ad 7h 5c | D | 4.1M || BOARD: 4d Js Qd 9s Kh ; POT: 1,230,000
+[0:19:50] O'DELL | Kd Tc 5h 2h | BB | 1.2M ; MIZRACHI | Ac Ad 7d 5c | D | 4.1M || BOARD: 4d Js Qd 9s Kh ; POT: 1,230,000
+[0:19:52] -
+[0:20:14] Ahmed | Qd 5s 3h 3d | 100K TO CALL || POT: 150,000
+[0:20:16] O'DELL | Ks Kh 8d 5h | 50,000 TO CALL || POT: 150,000
+[0:20:18] TABLE: HEADER: BLINDS 50K / 100K ; O'DELL 1,330,000 ; MIZRACHI 4,195,000 ; AHMED D 5,480,000 ||  $10K OMAHA 8 OR BETTER
+[0:20:22] O'DELL | Ks Kh 8d 5h | CALL 50, || POT: 200,000
+[0:20:24] MIZRACHI | Kd Th 8s 4d | CHECK ; O'DELL | As Kh 8d 5h | CALL 50,000 || POT: 200,000
+[0:20:26] -
+[0:20:32] O'DELL | Ks Kh 8d 5h | CHECK | 1.2M ; MIZRACHI | Kd Th 8s 4d | CHECK | 4.1M || BOARD: 8h Jh 3c ; POT: 200,000
+[0:20:34] O'DELL | Ks Kh 8d 5h | BET 200K | 1M ; MIZRACHI | Kd Th 8s 4d | 200K TO CALL | 4.1M || BOARD: 8h Jh 3c Js ; POT: 400,000
+[0:20:36] O'DELL | Ks Kh 8d 5h | 200K TO CALL | 1M ; MIZRACHI | Kd Th 8s 4d | RAISE TO 400K | 3.7M || BOARD: 8h Jh 3c Js ; POT: 800,000
+[0:20:40] -
+[0:20:42] O'DELL | Ks Kh 8d 5h | SB | 830K ; MIZRACHI | Kd Th 8s 4d | BB | 3.7M || BOARD: 8h Jh 3c Js ; POT: 1,000,000
+[0:20:44] O'DELL | Ks Kh 8d 5h | BET 2 | 630K ; MIZRACHI | Kd Th 8s 4d | 200K T | 3.7M || BOARD: 8h Jh 3c Js 2h ; POT: 1,200,000
+[0:20:46] O'DELL | Ks Kh 8d 5h | BET 200K | 630K ; MIZRACHI | Kd Th 8s 4d | 200K TO CALL | 3.7M || BOARD: 8h Jh 3c Js 2h ; POT: 1,200,000
+[0:20:56] O'DELL | Ks Kh 8d 5h | BET 200K | 630K ; MIZRACHI | Kd Th 8s 4d | CALL 200K | 3.5M || BOARD: 8h Jh 3c Js 2h ; POT: 1,400,000
+[0:20:58] O'DELL | Ks Kh 8d 5h | +700K | 2M ; MIZRACHI | Kd Th 8s 4d | | 3.5M || BOARD: 8h Jh 3c Js 2h ; POT: 1,400,000
+[0:21:00] O'DELL | Ks Kh 8s 5h ✓ hmm — let me transcribe precisely. ; O'DELL | Ks Kh 8s 5h | SB | 2M ; MIZRACHI | Kd Th 8s 4d | BB | 3.5M ; O'DELL | Ks Kh 8s 5h | SB | 2M ; MIZRACHI | Kd Th 8s 4d | BB | 3.5M || BOARD: 8h Jh 3c Js 2h ; POT: 1,400,000
+[0:21:02] O'DELL | Ks Kh 8d 5h | SB | 2M ; MIZRACHI | Kd Th 8s 4d | BB | 3.5M || BOARD: 8h Jh 3c Jс 2h ; BOARD: 8h Jh 3c Js 2h ; POT: 1,400,000
+[0:21:04] -
+[0:21:06] TABLE: HEADER: BLINDS 50K / 100K ; O'DELL 2,030,000 D ; MIZRACHI 3,495,000 ; AHMED 5,480,000 ||  888poker 888poker
+[0:21:36] TABLE: HEADER: BLINDS 60K / 120K ; O'DELL 2,170,000 D ; MIZRACHI 2,920,000 ; AHMED 5,925,000 || 
+[0:21:44] O'DELL | Kh Ts Td 9s | 120K TO CALL || POT: 180,000
+[0:22:00] O'DELL | Kh Ts Td 9s | - | - || POT: 420,000
+[0:22:02] MIZRACHI | 9h 7h 7d 5h | 180K TO CALL ; O'DELL | Kh Ts Td 9s | RAISE TO 240K || POT: 420,000
+[0:22:06] TABLE: HEADER: BLINDS 60K / 120K ; O'DELL 2,170,000 ; MIZRACHI 2,920,000 ; AHMED 5,925,000 ||  $10K OMAHA 8 OR BETTER
+[0:22:06] O'DELL | Kh Ts Td 9s | RAISE TO 240K || POT: 540,000
+[0:22:08] AHMED | 6h 4c 3h ?? | BB | 5.7M ; O'DELL | Kh Ts Td 9s | D | 1.9M || POT: 540,000
+[0:22:10] -
+[0:22:14] AHMED | 6h 4c 3h ?? | BB | 5.7M ; O'DELL | Kh Ts Td 9s | D | 1.9M || POT: 540,000
+[0:22:16] AHMED | 6h 4c 3h ?? | BB | 5.7M ; O'DELL | Kh Ts Td 9s | D | 1.9M || BOARD: 3s 6d Ks ; POT: 540,000
+[0:22:20] AHMED | 6h 4c 3h | CHECK | 5.7M ; O'DELL | Kh Ts Td 9s | D | 1.9M || BOARD: 3s 6d Ks ; POT: 540,000
+[0:22:22] AHMED | 6h 4c 3h | 120K TO CALL | 5.7M ; O'DELL | Kh Ts Td 9s | BET 120K | 1.8M || BOARD: 3s 6d Ks ; POT: 660,000
+[0:22:24] TABLE: HEADER: BLINDS 60K / 120K ; O'DELL 2,170,000 D ; MIZRACHI 2,920,000 ; AHMED 5,925,000 ||  $10K OMAHA 8 OR BETTER
+[0:22:24] AHMED | 8s 6h 4c 3h | 120K TO CALL | 5.7M ; O'DELL | Kh Ts Td 9s | BET 120K | 1.8M || BOARD: 3s 6d Ks ; POT: 660,000
+[0:22:28] AHMED | 8s 6h 4c 3h | CALL 120K | 5.6M ; O'DELL | Kh Ts Td 9s | BET 120K | 1.8M || BOARD: 3s 6d Ks ; POT: 780,000
+[0:22:30] -
+[0:22:32] Ahmed | 8s 6h 4c 3h | BB | 5.6M ; O'Dell | Kh Ts Td 9s | D | 1.8M || BOARD: 3s 6d Ks ; POT: 780,000
+[0:22:34] AHMED | 8s 6h 4c 3h | BB | 5.6M ; O'DELL | Kh Ts Td 9s | D | 1.8M || BOARD: 3s 6d Ks Jd ; POT: 780,000
+[0:22:38] AHMED | 8s 6h 4c 3h | BB | 5.6M ; O'DELL | Kh Ts Td 9s | D | 1.6M || BOARD: 3s 6d Ks Jd ; POT: 1,020,000
+[0:22:40] AHMED | 8s 6h 4c 3h | 240K TO CALL | 5.6M ; O'DELL | Kh Ts Td 9s | BET 240K | 1.6M || BOARD: 3s 6d Ks Jd ; POT: 1,020,000
+[0:22:52] -
+[0:22:54] AHMED | 8s 6h 4c 3h | BB | 5.3M ; O'DELL | Kh Ts Td 9s | D | 1.6M || BOARD: 3s 6d Ks Jd ; POT: 1,260,000
+[0:22:56] AHMED | 8s 6h 4c 3h | BB | 5.3M ; O'DELL | Kh Ts Td 9s | D | 1.6M || BOARD: 3s 6d Ks Jd Tc ; POT: 1,260,000
+[0:22:58] AHMED | 8s 6h 4c 3h | CHECK | 5.3M ; O'DELL | Kh Ts Td 9s | | 1.6M || BOARD: 3s 6d Ks Jd Tc ; POT: 1,260,000
+[0:23:00] AHMED | 8s 6h 4c 3h | CHECK | 5.3M ; O'DELL | Kh TS TD 9s | D | 1.6M || BOARD: 3s 6d Ks Jd Tc ; POT: 1,260,000
+[0:23:02] AHMED | 8s 6h 4c 3h | BB | 5.3M ; O'DELL | Kh Ts Td 9s | D | 1.3M || BOARD: 3s 6d Ks Jd Tc ; POT: 1,500,000
+[0:23:04] AHMED | 8s 6h 4c 3h | 240K TO CALL | 5.3M ; O'DELL | Kh Ts Td 9s | BET 240K | 1.3M || BOARD: 3s 6d Ks Jd Tc ; POT: 1,500,000
+[0:23:06] TABLE: HEADER: BLINDS 60K / 120K ; O'DELL 2,170,000 ; MIZRACHI 2,920,000 ; AHMED 5,925,000 ||  $10K OMAHA 8 OR BETTER
+[0:23:12] TABLE: HEADER: BLINDS 60K/120K ; O'DELL 2,170,000 D ; MIZRACHI 2,920,000 ; AHMED 5,925,000 ||  $10K OMAHA 8 OR BETTER
+[0:23:26] -
+[0:23:36] AHMED | 8s 6h 4c 3h | 240K TO CALL | 5.3M ; O'DELL | Kh Ts Td 9s | BET 240K | 1.3M || BOARD: 3s 6d Ks Jd Tc ; POT: 1,500,000
+[0:23:48] AHMED | 8s 6h 4s 3h | 240K TO CALL | 5.3M ; O'DELL | Kh Ts Td 9s | BET 240K | 1.3M || BOARD: 3s 6d Ks Jd Tc ; POT: 1,500,000
+[0:23:50] AHMED | 8s 6h 4c 3h | 240K TO CALL | 5.3M ; O'DELL | Kh TS Td 9s | BET 240K | 1.3M || BOARD: 3s 6d Ks Jd Tc ; POT: 1,500,000
+[0:23:52] -
+[0:24:04] AHMED | 8s 6h 4s 3h | 240K TO CALL | 5.3M ; O'DELL | Kh Ts Td 9s | BET 240K | 1.3M || BOARD: 3s 6d Ks Jd Tc ; POT: 1,500,000
+[0:24:06] AHMED | 8s 6h 4c 3h | 240K TO CALL | 5.3M ; O'DELL | Kh Ts Td 9s | BET 240K | 1.3M || BOARD: 3s 6d Ks Jd Tc ; POT: 1,500,000
+[0:24:14] AHMED | 8s 6h 4c 3h | FOLD | 5.3M ; O'DELL | Kh Ts Td 9s | +660K | 2.8M || BOARD: 3s 6d Ks Jd Tc ; POT: 1,500,000
+[0:24:16] AHMED | 8s 6h 4c 3h | BB | 5.3M ; O'DELL | Kh Ts Td 9s | D +660K | 2.8M || BOARD: 3s 6d Ks Jd Tc ; POT: 1,500,000
+[0:24:26] AHMED | 8s 6h 4c 3h | BB | 5.3M ; O'DELL | Kh Ts Td 9s | D | 2.8M || BOARD: 3s 6d Ks Jd Tc ; POT: 1,500,000
+[0:24:28] -
+[0:24:30] TABLE: HEADER: BLINDS 60K / 120K ; O'DELL 2,830,000 ; MIZRACHI D 2,860,000 ; AHMED 5,325,000 ||  888poker
+[0:25:00] TABLE: HEADER: BLINDS 60K / 120K ; O'DELL 2,950,000 ; MIZRACHI D 3,460,000 ; AHMED 4,605,000 || 
+[0:25:26] MIZRACHI | Td 7s 4c 3h | 120K TO CALL || POT: 180,000
+[0:25:32] AHMED | Ac Qh 7d 4h | 60,000 TO CALL || POT: 180,000
+[0:25:34] AHMED | Ac Qh 7d 4h | RAISE TO 240K || POT: 360,000
+[0:25:46] AHMED | Ac Qh 7d 4h | RAISE TO 240K ; O'DELL | Qc 9s ?? ?? | CALL 120K || POT: 480,000
+[0:25:48] -
+[0:25:52] AHMED | Ac Qh 7d 4h | SB | 4.4M ; O'DELL | Qc 9s ?? ?? | BB | 2.7M || POT: 480,000
+[0:25:58] AHMED | Ac Qh 7d 4h | SB | 4.4M ; O'DELL | Qc 9s ?? ?? | BB | 2.7M || BOARD: Kh 4s 3c ; POT: 480,000
+[0:26:02] AHMED | Ac Qh 7d 4h | SB | 4.4M ; O'DELL | Qc 9s 5c 2c | BB | 2.7M || BOARD: Kh 4s 3c ; POT: 480,000
+[0:26:04] AHMED | Ac Qh 7d 4h | CHECK | 4.4M ; O'DELL | Qc 9s 5c 2s | BET 1 | 2.6M || BOARD: Kh 4s 3c ; POT: 600,000
+[0:26:06] -
+[0:26:10] AHMED | Ac Qh 7d 4h | SB | 4.2M ; O'DELL | Qc 9s 5c 2s | BB | 2.6M || BOARD: Kh 4s 3c Jd ; POT: 720,000
+[0:26:12] AHMED | Ac Qh 7d 4h | CHECK | 4.2M ; O'DELL | Qc 9s 5c 2s | | 2.6M || BOARD: Kh 4s 3c Jd ; POT: 720,000
+[0:26:14] -
+[0:26:16] AHMED | Ac Qh 7d 4h | SB | 4.2M ; O'DELL | Qc 9s 5c 2s | BB | 2.6M || BOARD: Kh 4s 3c Jd ; POT: 720,000
+[0:26:18] AHMED | Ac Qh 7d 4h | SB | 4.2M ; O'DELL | Qc 9s 5c 2s | BB | 2.6M || BOARD: Kh 4s 3c Jd Ah ; POT: 720,000
+[0:26:20] AHMED | Ac Qh 7d 4h || 4.2M ; O'DELL | Qc 9s 5c 2s || 2.6M || BOARD: Kh 4s 3c Jd Ah ; POT: 720,000
+[0:26:22] AHMED | Ac Qh 7d 4h | CHECK | 4.2M ; O'DELL | Qc 9s 5c 2s | BE | 2.4M || BOARD: Kh 4s 3c Jd Ah ; POT: 960,000
+[0:26:24] AHMED | Ac Qh 7d 4h | CHECK | 4.2M ; O'DELL | Qc 9s 5c 2s | BET 240K | 2.4M || BOARD: Kh 4s 3c Jd Ah ; POT: 960,000
+[0:26:26] AHMED | Ac Qh 7d 4h || 4M ; O'DELL | Qc 9s 5c 2s | BET 240K | 2.4M || BOARD: Kh 4s 3c Jd Ah ; POT: 1,200,000
+[0:26:28] AHMED | Ac Qh 7d 4h | SB | 4M ; O'DELL | Qc 9s 5c 2s | BB | 3.6M || BOARD: Kh 4s 3c Jd Ah ; POT: 1,200,000
+[0:26:30] AHMED | Ac 0h 7d 4h | SB | 4M ; O'DELL | 0c 9s 5c 2s | BB | 3.6M || BOARD: Kh 4s 3c Jd Ah ; POT: 1,200,000
+[0:26:32] AHMED | Ac 0h 7d 4h | SB | 4I ; O'DELL | 0c 9s 5c 2s | BB | 3.6 || BOARD: Kh 4s 3c Jd Ah ; POT: 1,200,000
+[0:26:34] -
+[0:26:36] TABLE: HEADER: BLINDS 60K / 120K ; O'DELL 3,550,000 ; MIZRACHI 3,460,000 ; D AHMED 4,005,000 || 
+[0:27:00] TABLE: HEADER: BLINDS 60K / 120K ; O'DELL 3,490,000 ; MIZRACHI D 3,820,000 ; AHMED 3,705,000 || 
+[0:27:10]  || POT: 180,000
+[0:27:12] Mizrachi | Jd 8h 8c 4h | 120K TO CALL || POT: 180,000
+[0:27:14] AHMED | Kh Kc 6s 4d | 60,000 TO CALL || POT: 180,000
+[0:27:16] AHMED | Kh Kc 6s 4d | R || POT: 360,000
+[0:27:18] AHMED | Kh Kc 6s 4d | RAISE TO 240K || POT: 360,000
+[0:27:22] O'DELL | Ks Kd 9s 2s ; AHMED | Kh Kc 6s 4d | RAISE TO 240K || POT: 480,000
+[0:27:24] -
+[0:27:28] AHMED | Kh Kc 6s 4d | SB | 3.5M ; O'DELL | Ks Kd 9s 2s | BB | 3.3M || POT: 480,000
+[0:27:30] TABLE: HEADER: BLINDS 60K / 120K ; O'DELL 3,490,000 ; MIZRACHI 3,820,000 ; AHMED 3,705,000 ||  $10K OMAHA 8 OR BETTER
+[0:27:32] AHMED | Kh Kc 6s 4d | SB | 3.5M ; O'DELL | Ks Kd 9s 2s | BB | 3.3M || BOARD: Qs 4c Td ; POT: 480,000
+[0:27:34] AHMED | Kh Kc 6s 4d | SB | 3.3M ; O'DELL | Ks Kd 9s 2s | BB | 3.3M || BOARD: Qs 4c Td ; POT: 600,000
+[0:27:36] TABLE: HEADER: BLINDS 60K / 120K ; O'DELL 3,490,000 ; MIZRACHI D 3,820,000 ; AHMED 3,705,000 ||  $10K OMAHA 8 OR BETTER
+[0:27:36] AHMED | Kh Kc 6s 4d | BET 120K | 3.3M ; O'DELL | Ks Kd 9s 2s | 120K TO CALL | 3.3M || BOARD: Qs 4c Td ; POT: 600,000
+[0:27:38] AHMED | Kh Kc 6s 4d | SB | 3.3M ; O'DELL | Ks Kd 9s 2s | BB | 3M || BOARD: Qs 4c Td ; POT: 840,000
+[0:27:40] AHMED | Kh Kc 6s 4d | CALL 120K | 3.2M ; O'DELL | Ks Kd 9s 2s | RAISE TO 240K | 3M || BOARD: Qs 4c Td ; POT: 960,000
+[0:27:42] AHMED | Kh Kc 6s 4d | SB | 3.2M ; O'DELL | Ks Kd 9s 2s | BB | 3M || BOARD: Qs 4c Td ; POT: 960,000
+[0:27:44] -
+[0:27:46] AHMED | Kh Kc 6s 4d || 3.2M ; O'DELL | Ks Kd 9s 2s || 3M || BOARD: Qs 4c Td Jc ; POT: 960,000
+[0:27:48] AHMED | Kh Ks 6s 4d | CHECK | 3.2M ; O'DELL | Ks Kd 9s 2s | 100% BB | 3M || BOARD: Qs 4c Td Jc ; POT: 960,000
+[0:27:50] AHMED | Kh Kc 6s 4d | 240K TO CALL | 3.2M ; O'DELL | Ks Kd 9s 2s | BET 240K | 2.8M || BOARD: Qs 4c Td Jc ; POT: 1,200,000
+[0:27:58] AHMED | Kh Kc 6s 4d | RAISE TO 480K | 2.7M ; O'DELL | Ks Kd 9s 2s | 240K TO CALL | 2.8M || BOARD: Qs 4c Td Jc ; POT: 1,680,000
+[0:28:00] TABLE: HEADER: BLINDS 60K / 120K ; O'DELL 3,490,000 ; MIZRACHI 3,820,000 ; AHMED 3,705,000 ||  $10K OMAHA 8 OR BETTER
+[0:28:02] AHMED | Kh Ks 6s 4d | RAISE TO 480K | 2.7M ; O'DELL | Ks Kd 9s 2s | CALL 240K | 2.5M || BOARD: Qs 4c Td Jc ; POT: 1,920,000
+[0:28:04] AHMED | Kh Kc 6s 4d || 2.7M ; O'DELL | Ks Kd 9s 2s || 2.5M || BOARD: Qs 4c Td Jc 8? ; POT: 1,920,000
+[0:28:06] -
+[0:28:10] AHMED | Kh Kc 6s 4d || 2.7M ; O'DELL | Ks Kd 9s 2s || 2.5M || BOARD: Qs 4c Td Jc Ad ; POT: 1,920,000
+[0:28:12] TABLE: HEADER: BLINDS 60K / 120K ; O'DELL 3,490,000 ; MIZRACHI D 3,820,000 ; AHMED 3,705,000 ||  $10K OMAHA 8 OR BETTER
+[0:28:12] AHMED | Kh Kc 6s 4d || 2.5M ; O'DELL | Ks Kd 9s 2s || 2.5M || BOARD: Qs 4c Td Jc Ad ; POT:
+[0:28:14] AHMED | Kh Kc 6s 4d | BET 240K | 2.5M ; O'DELL | Ks Kd 9s 2s | 2 | 2.3M || BOARD: Qs 4c Td Jc Ad ; POT: 2,400,000
+[0:28:16] AHMED | Kh Kc 6s 4d | SB | 2.5M ; O'DELL | Ks Kd 9s 2s | BB | 2.3M || BOARD: Qs 4c Td Jc Ad ; POT: 2,400,000
+[0:28:18] AHMED | Kh Kc 6s 4d || 2.5M ; O'DELL | Ks Kd 9s 2s || 2.3M || BOARD: Qs 4c Td Jc Ad ; POT: 2,400,000
+[0:28:32] AHMED | Kh Kc 6s 4d || SB | 2.5M ; O'DELL | Ks Kd 9s 2s || BB | 2.3M || BOARD: Qs 4c Td Jc Ad ; POT: 2,400,000
+[0:28:34] AHMED | Kh Kc 6s 4d | SB | 2.5M ; O'DELL | Ks Kd 9s 2s | BB | 2.3M || BOARD: Qs 4c Td Jc Ad ; POT: 2,400,000
+[0:28:36] AHMED | Kh Kc 6s 4d || 2.5M ; O'DELL | Ks Kd 9s 2s || 2.3M || BOARD: Qs 4c Td Jc Ad ; POT: 2,400,000
+[0:28:50] AHMED | Kh Kc 6s 4d | SB | 2.5M ; O'DELL | Ks Kd 9s 2s | BB | 2.3M || BOARD: Qs 4c Td Jc Ad ; POT: 2,400,000
+[0:29:02] AHMED | Kh Kc 6s 4d || 2.5M ; O'DELL | Ks Kd 9s 2s || 2.3M || BOARD: Qs 4c Td Jc Ad ; POT: 2,400,000
+[0:29:06] -
+[0:29:24] AHMED | Kh Kc 6s 4d || 2.5M ; O'DELL | Ks Kd 9s 2s || 2.3M || BOARD: Qs 4c Td Jc Ad ; POT: 2,400,000
+[0:29:28] AHMED | Kh Kc 6s 4d || 2.5M ; O'DELL | Ks Kd 9s 2s | ✓ | 4.7M || BOARD: Qs 4c Td Jc Ad ; POT: 2,400,000
+[0:29:30] TABLE: HEADER: BLINDS 60K/120K ; O'DELL 3,490,000 ; MIZRACHI 3,820,000 ; AHMED 3,705,000 ||  $10K OMAHA 8 OR BETTER
+[0:29:30] AHMED | Kh Kc 6s 4d | SB | 2.5M ; O'DELL | Ks Kd 9s 2s | BB +1.2M | 4.7M || BOARD: Qs 4c Td Jc Ad ; POT: 2,400,000
+[0:29:32] AHME | Kc Ac Ah? ; O'DEL | Kh? Kd 9s 2s || POT: 2,400,000
+[0:29:34] -
+[0:30:18] TABLE: HEADER: BLINDS 75K / 150K ; O'DELL 4,870,000 ; MIZRACHI D 3,355,000 ; AHMED 2,790,000 ||  888poker 888poker
+[0:30:22] MIZRACHI | Kh Kc 9c 3c | 150K TO CALL || POT: 225,000
+[0:30:24] MIZRACHI | Kh Kc 9c 3c | 150K TO CALL | D || POT: 225,000
+[0:30:28] MIZRACHI | Kh Kc 9c 3c | 150K TO CALL || POT: 225,000
+[0:30:30] TABLE: HEADER: BLINDS 75K / 150K ; O'DELL 4,870,000 ; MIZRACHI 3,355,000 ; AHMED 2,790,000 ||  $10K OMAHA 8 OR BETTER
+[0:30:32] Mizrachi | Kh Kc 9c 3c | RAISE TO 30 || POT: 525,000
+[0:30:34] AHMED | Ah 6c 5h 4c | 225K TO CALL ; MIZRACHI | Kh Kc 9c 3c | RAISE TO 300K || POT: 525,000
+[0:30:36] TABLE: HEADER: BLINDS 75K/150K ; O'DELL 4,870,000 ; MIZRACHI D 3,355,000 ; AHMED 2,790,000 ||  $10K OMAHA 8 OR BETTER
+[0:30:48] AHMED | Ah 6c 5h 4c | RE-RAISE TO ; MIZRACHI | Kh Kc 9c 3c | RAISE TO 300K || POT: 900,000
+[0:30:50] O'DELL | As Ad 7h 6d | 300K TO CALL ; AHMED | Ah 6c 5h 4c | RE-RAISE TO 450K ; MIZRACHI | Kh Kc 9c 3c | RAISE TO 300K || POT: 900,000
+[0:30:52] O'DELL | As Ad 7h 6d | RE-RAISE TO 600K ; AHMED | Ah 6c 5h 4c | RE-RAISE TO 450K ; MIZRACHI | Kh Kc 9c 3c | 300K TO CALL || POT: 1,350,000
+[0:30:54] O'DELL | As Ad 7h 6d | RE-RAISE TO 600K ; AHMED | Ah 6c 5h 4c | 150K ; MIZRACHI | Kh Kc 9c 3c | CAL || POT: 1,650,000
+[0:30:56] AHMED | Ah 6c 5h 4c | CALL 150K ; O'DELL | As Ad 7h 6d | RE-RAISE TO 600K ; MIZRACHI | Kh Kc 9c 3c | CALL 300K || POT: 1,800,000
+[0:30:58] AHMED | Ah 6c 5h 4c | SB | 2.2M ; O'DELL | As Ad 7h 6d | BB | 4.3M ; MIZRACHI | Kh Kc 9c 3c | D | 2.8M || POT: 1,800,000
+[0:31:00] TABLE: HEADER: BLINDS 75K / 150K ; O'DELL 4,870,000 ; MIZRACHI 3,355,000 ; AHMED 2,790,000 ||  $10K OMAHA 8 OR BETTER
+[0:31:02] -
+[0:31:06] TABLE: HEADER: BLINDS 75K / 150K ; O'DELL 4,870,000 ; MIZRACHI D 3,355,000 ; AHMED 2,790,000 ||  $10K OMAHA 8 OR BETTER
+[0:31:06] AHMED | Ah 6c 5h 4c | SB | 2.2M ; O'DELL | As Ad 7h 6d | BB | 4.3M ; MIZRACHI | Kh Kc 9c 3c | D | 2.8M || POT: 1,800,000
+[0:31:10] AHMED | Ah 6c 5h 4c | CHECK | 2.2M ; O'DELL | As Ad 7h 6d | | 4.3M ; MIZRACHI | Kh Kc 9c 3c | | 2.8M || BOARD: 8c Jd 3d ; POT: 1,800,000
+[0:31:12] AHMED | Ah 6c 5h 4c | 150K T | 2.2M ; O'DELL | As Ad 7h 6d | BET 150K | 4.1M ; MIZRACHI | Kh Kc 9c 3c | 150K TO CALL | 2.6M || BOARD: 8c Jd 3d ; POT: 2,100,000
+[0:31:14] AHMED | Ah 6c 5h 4c | 150K TO CALL | 2.2M ; O'DELL | As Ad 7h 6d | BET 150K | 4.1M ; MIZRACHI | Kh Kc 9c 3c | 150K TO CALL | 2.6M || BOARD: 8c Jd 3d ; POT: 2,100,000
+[0:31:16] AHMED | Ah 6c 5h 4c | CALL 150 | 2M ; O'DELL | As Ad 7h 6d | BET 150K | 4.1M ; MIZRACHI | Kh Kc 9c 3c | 150K TO CALL | 2.6M || BOARD: 8c Jd 3d ; POT: 2,250,000
+[0:31:18] AHMED | Ah 6c 5h 4c | SB | 2M ; O'DELL | As Ad 7h 6d | BB | 4.1M ; MIZRACHI | Kh Kc 9c 3c | D | 2.6M || BOARD: 8c Jd 3d ; POT: 2,250,000
+[0:31:22] -
+[0:31:28] AHMED | Ah 6c 5h 4c | SB | 2M ; O'DELL | As Ad 7h 6d | BB | 4.1M ; MIZRACHI | Kh Kc 9c 3c | D | 2.6M || BOARD: 8c Jd 3d ; POT: 2,250,000
+[0:31:30] AHMED | Ah 6c 5h 4c | SB | 2M ; O'DELL | As Ad 7h 6d | BB | 4.1M ; MIZRACHI | Kh Kc 9c 3c | D | 2.6M || BOARD: 8c Jd 3d Js ; POT: 2,250,000
+[0:31:32] AHMED | Ah 6c 5h 4c | C | 2M ; O'DELL | As Ad 7h 6d | | 4.1M ; MIZRACHI | Kh Kc 9c 3c | | 2.6M || BOARD: 8c Jd 3d Js 9d ; POT: 2,250,000
+[0:31:34] AHMED | Ah 6c 5h 4c | CHECK | 2M ; O'DELL | As Ad 7h 6d | BET 300K | 3.8M ; MIZRACHI | Kh Kc 9s 3s | 300K TO CALL | 2.6M || BOARD: 8c Jd 3d Js ; POT: 2,550,000
+[0:31:36] TABLE: HEADER: BLINDS 75K / 150K ; O'DELL 4,870,000 ; MIZRACHI 3,355,000 ; AHMED 2,790,000 ||  $10K OMAHA 8 OR BETTER
+[0:31:38] AHMED | Ah 6c 5h 4c | | 2M ; O'DELL | As Ad 7h 6d | BET 300K | 3.8M ; MIZRACHI | Kh Kc 9c 3c | | 2.3M || BOARD: 8c Jd 3d Js ; POT: 2,850,000
+[0:31:40] AHMED | ?? ?? ?? ?? ; O'DELL | As Ad 7h 6d | BET 300K | 3.8M ; MIZRACHI | Kh Kc 9c 3c | CALL 300K | 2.3M || BOARD: 8c Jd 3d Js ; POT: 2,850,000
+[0:31:42] -
+[0:31:46] O'DELL | As Ad 7h 6d | BB | 3.8M ; MIZRACHI | Kh Kc 9c 3c | D | 2.3M || BOARD: 8c Jd 3d Js 2d ; POT: 2,850,000
+[0:31:48] TABLE: HEADER: BLINDS 75K / 150K ; O'DELL 4,870,000 ; MIZRACHI D 3,355,000 ; AHMED 2,790,000 ||  $10K OMAHA 8 OR BETTER
+[0:31:48] O'DELL | As Ad 7h 6d | BET 300K | 3.5M ; MIZRACHI | Kh Kc 9c 3c | 300K TO CALL | 2.3M || BOARD: 8c Jd 3d Js 2d ; POT: 3,150,000
+[0:32:06] O'DELL | As Ad 7h 6d | +1.8M | 6.7M ; MIZRACHI | Kh Kc 9c 3c | FOLD | 2.3M || BOARD: 8c Jd 3d Js 2d ; POT: 3,150,000
+[0:32:08] O'DELL | As Ad 7h 6d | BB | 6.7M ; MIZRACHI | Kh Kc 9c 3c | D | 2.3M || BOARD: 8c Jd 3d Js 2d ; POT: 3,150,000
+[0:32:12] TABLE: HEADER: BLINDS 75K / 150K ; O'DELL 6,670,000 ; MIZRACHI 2,305,000 ; AHMED 2,040,000 ||  888poker
+[0:32:12] -
+[0:32:18] TABLE: HEADER: BLINDS 75K / 150K ; O'DELL 6,670,000 ; MIZRACHI 2,305,000 ; AHMED D 2,040,000 ||  888poker
+[0:32:38]  || POT: 225,000
+[0:32:40] Ahmed | Jd Jc Th 4c | 150K TO CALL || POT: 225,000
+[0:32:44] AHMED | Jd Jc Th 4c | 150K TO CALL || POT: 225,000
+[0:32:48]  || POT: 225,000
+[0:32:50] O'DELL | As 9s 8h 6h | 75,000 TO CALL || POT: 225,000
+[0:33:02] MIZRACHI | Td 7c 5s 5d | BB ; O'DELL | As 9s 8h 6h | CALL 75,000 || POT: 300,000
+[0:33:04] O'DELL | As 9s 8h 6h | CALL 75,000 ; MIZRACHI | Td 7c 5s 5d | CHECK || POT: 300,000
+[0:33:06] -
+[0:33:08] O'DELL | As 9s 8h 6h | SB | 6.5M ; MIZRACHI | Td 7c 5s 5d | BB | 2.2M || POT: 300,000
+[0:33:10] O'DELL | As 9s 8h 6h || 6.5M ; MIZRACHI | Td 7c 5s 5d || 2.2M || POT: 300,000
+[0:33:12] O'DELL | As 9s 8h 6h | SB | 6.4M ; MIZRACHI | Td 7c 5s 5d | BB | 2.2M || BOARD: 2s 2c 4s ; POT:
+[0:33:14] O'DELL | As 9s 8h 6h | BET 150K | 6.4M ; MIZRACHI | Td 7c 5s 5d | 150K TO CALL | 2.2M || BOARD: 2s 2c 4s ; POT: 450,000
+[0:33:18] O'DELL | As 9s 8h 6h | BET 150K | 6.4M ; MIZRACHI | Td 7c 5s 5d | CALL 150K | 2M || BOARD: 2s 2c 4s ; POT: 600,000
+[0:33:20] -
+[0:33:22] O'DELL | As 9s 8h 6h | SB | 6.4M ; MIZRACHI | Td 7c 5s 5d | BB | 2M || BOARD: 2s 2c 4s ; POT: 600,000
+[0:33:24] O'DELL | As 9s 8h 6h | CHECK | 6.4M ; MIZRACHI | Td 7c 5s 5d | | 1.7M || BOARD: 2s 2c 4s 3s ; POT: 600,000
+[0:33:26] O'DELL | As 9s 8h 6h | RAISE TO 600K | 5.8M ; MIZRACHI | Td 7c 5s 5d | 300K TO CALL | 1.7M || BOARD: 2s 2c 4s 3s ; POT: 1,500,000
+[0:33:54] -
+[0:34:10] O'DELL | As 9s 8h 6h | SB | 5.8M ; MIZRACHI | Td 7c 5s 5d | BB | 1.4M || BOARD: 2s 2c 4s 3s ; POT: 1,800,000
+[0:34:12] O'DELL | As 9s 8h 6h | BET | 5.5M ; MIZRACHI | Td 7c 5s 5d | 300K | 1.4M || BOARD: 2s 2c 4s 3s Ac ; POT: 2,100,000
+[0:34:14] O'DELL | As 9s 8h 6h | BET 300K | 5.5M ; MIZRACHI | Td 7c 5s 5d | 300K TO CALL | 1.4M || BOARD: 2s 2c 4s 3s Ac ; POT: 2,100,000
+[0:34:18] O'DELL | As 9s 8h 6h | BET 300K | 5.5M ; MIZRACHI | Td 7c 5s 5d | CALL 3 | 1.1M || BOARD: 2s 2c 4s 3s Ac ; POT: 2,400,000
+[0:34:20] O'DELL | As 9s | SB | 7.9M ; MIZRACHI | Td 7c | BB | 1.1M || BOARD: 2s 2c 4s 3s Ac ; POT: 2,400,000
+[0:34:22] O'DELL | As 9s 8h 6h | ✓ | 7.9M ; MIZRACHI | Td 7c 5s 5d | | 1.1M || BOARD: 2s 2c 4s 3s Ac ; POT: 2,400,000
+[0:34:24] O'DELL | As 9s 8h 6h | SB | 7.9M ; MIZRACHI | Td 7c 5s 5d | BB | 1.1M || BOARD: 2s 2c 4s 3s Ac ; POT: 2,400,000
+[0:34:28] -
+[0:34:30] TABLE: HEADER: BLINDS 75K / 150K ; O'DELL 7,870,000 D ; MIZRACHI 1,105,000 ; AHMED 2,040,000 ||  888poker
+[0:34:54] TABLE: HEADER: BLINDS 75K / 150K ; O'DELL 7,870,000 ; MIZRACHI 1,105,000 ; AHMED 2,040,000 ||  888poker
+[0:35:00] TABLE: HEADER: BLINDS 75K / 150K ; O'DELL 7,870,000 D ; MIZRACHI 1,105,000 ; AHMED 2,040,000 ||  888poker
+[0:35:10]  || POT: 225,000
+[0:35:12] O'DELL | 8s 6d 5h 2h | 150K TO CALL || POT: 225,000
+[0:35:22] MIZRACHI | 9c 7c 3d 2d | 225K TO CALL ; O'DELL | 8s 6d 5h 2h | RAISE TO 300K || POT: 525,000
+[0:35:26] AHMED | Kd Ts 4s 4d | 150K TO CALL ; MIZRACHI | 9c 7c 3d 2d | CALL 225K ; O'DELL | 8s 6d 5h 2h | RAISE TO 300K || POT: 750,000
+[0:35:32] MIZRACHI | 9c 7c 3d 2d | SB | 805K ; O'DELL | 8s 6d 5h 2d | D | 7.6M || POT: 750,000
+[0:35:36] -
+[0:35:40] MIZRACHI | 9c 7c 3d 2d | SB | 805K ; O'DELL | 8s 6d 5h 2h | D | 7.6M || POT: 750,000
+[0:35:44] -
+[0:35:46] MIZRACHI | 9c 7c 3d 2d | SB | 805K ; O'DELL | 8s 6d 5h 2h | D | 7.6M || BOARD: 5c Th 5s ; POT: 750,000
+[0:35:48] MIZRACHI | 9c 7c 3d 2d | SB | 805K ; O'DELL | 8s 6d 5h 2h | D | 7.6M || BOARD: 5c Th 5s 8c ; POT: 750,000
+[0:35:50] MIZRACHI | 9c 7c 3d 2d | SB | 805K ; O'DELL | 8s 6d 5h 2d | D | 7.6M || BOARD: 5c Th 5s 8c ; POT: 750,000
+[0:35:52] MIZRACHI | 9c 7c 3d 2d | CHECK | 805K ; O'DELL | 8s 6d 5h 2h | | 7.6M || BOARD: 5c Th 5s 8c ; POT: 750,000
+[0:35:54] MIZRACHI | 9c 7c 3d 2d | 300K TO CALL | 805K ; O'DELL | 8s 6d 5h 2h | BET 300K | 7.3M || BOARD: 5c Th 5s 8c ; POT: 1,050,000
+[0:35:58] -
+[0:36:02] MIZRACHI | 9c 7c 3d 2d | SB | 505K ; O'DELL | 8s 6d 5h 2h | D | 7.3M || BOARD: 5c Th 5s 8c Td ; POT: 1,350,000
+[0:36:04] MIZRACHI | 9c 7c 3d 2d | BET 300K | 205K ; O'DELL | 8s 6d 5h 2h | 300K TO CALL | 7.3M || BOARD: 5c Th 5s 8c Td ; POT: 1,650,000
+[0:36:06] MIZRACHI | 9c 7c 3d 2d | BET 30 | 205K ; O'DELL | 8s 6d 5h 2h | 300K TO | 6.8M || BOARD: 5c Th 5s 8c Td ; POT:
+[0:36:08] MIZRACHI | 9c 7c 3d 2d | 205K TO CALL | 205K ; O'DELL | 8s 6d 5h 2h | RAISE TO 505K | 6.8M || BOARD: 5c Th 5s 8c Td ; POT: 2,155,000
+[0:36:22] MIZRACHI | 9c 7c 3d 2d | 205K TO CALL | 205K ; O'DELL | 8s 6d 5h 2h | RAISE TO 505K | 8.9M || BOARD: 5c Th 5s 8c Td ; POT: 2,155,000
+[0:36:24] MIZRACHI | 9c 7c 3d 2d | FOLD | 205K ; O'DELL | 8s 6d 5h 2h | +1.05M | 8.9M || BOARD: 5c Th 5s 8c Td ; POT: 2,155,000
+[0:36:26] MIZRACHI | 9c 7c 3d 2d | SB | 205K ; O'DELL | 8s 6d 5h 2h | D ✓ | 8.9M +1.05M || BOARD: 5c Th 5s 8c Td ; POT: 2,155,000
+[0:36:28] MIZRACHI | 9c 7c 3d 2d | SB | 205K ; O'DELL | 8s 6d 5h 2h | D | 8.9M +1.05M || BOARD: 5c Th 5s 8c Td ; POT: 2,155,000
+[0:36:30] M | ?? | ? | ? ; O' | ?? | ? | ? || POT: 2,155,000
+[0:36:32] -
+[0:36:36] TABLE: HEADER: BLINDS 75K / 150K ; O'DELL 8,920,000 ; MIZRACHI D 205,000 ; AHMED 1,890,000 ||  CHIP LEADER
+[0:37:06] TABLE: HEADER: BLINDS 75K/150K ; O'DELL 8,770,000 ; MIZRACHI 205,000 ; AHMED D 2,040,000 || 
+[0:37:12] TABLE: HEADER: BLINDS 75K / 150K ; O'DELL 8,770,000 ; MIZRACHI 355,000 ; AHMED D 2,040,000 ||  888poker
+[0:37:20] CARDS | ACTION | STACK ; ---|---|--- || POT: 225,000
+[0:37:22] O'DELL | Qc 7h 7c 6h | RAISE T || POT: 450,000
+[0:37:24] O'DELL | Qc 7h 7c 6h | RAISE TO 300K || POT: 450,000
+[0:37:28] MIZRACHI | Qd Jc 3c 2h | RAISE ALL-IN 355K ; O'DELL | Qc 7h 7c 6h | 55,000 TO CALL || POT: 655,000
+[0:37:30] MIZRACHI | Qd Jc 3c 2h | RAISE ALL-IN 355K ; O'DELL | Qc 7h 7c 6h | CALL 55,000 || POT: 710,000
+[0:37:32] MIZRACHI | Qd Jc 3c 2h | ALL-IN ; O'DELL | Qc 7h 7c 6h || POT: 710,000
+[0:37:50] -
+[0:38:04] MIZRACHI | Qd Jc 3c 2h | ALL-IN ; O'DELL | Qc 7h 7c 6h || BOARD: Qh Jd 8c ; POT: 710,000
+[0:38:08] MIZRACHI | Qd Jc 3c 2h | ALL-IN ; O'DELL | Qc 7h 7c 6h | SB || BOARD: Qh Jd 8c ; POT: 710,000
+[0:38:10] -
+[0:38:22] MIZRACHI | Qd Jc 3c 2h | ALL-IN ; O'DELL | Qc 7h 7c 6h || BOARD: Qh Jd 8c 4h ; POT: 710,000
+[0:38:32] -
+[0:38:36] MIZRACHI | Qd Jc 3c 2h | ALL-IN ; O'DELL | Qc 7h 7c 6h || BOARD: Qh Jd 8c 4h ; POT: 710,000
+[0:38:38] MIZRACHI | Qd Jc 3c 2h 7 | ALL-IN ; O'DELL | Qc 7h 7c 6h | ✓ || BOARD: Qh Jd 8c 4h Kh ; POT: 710,000
+[0:38:40] MIZRACHI | Od Jc 3c 2h | ALL-IN ; O'DELL | Oc 7h 7c 6h | SB | +355K || BOARD: Qh Jd 8c 4h Kh ; POT: 710,000
+[0:38:42] -
+[0:39:52] AHMED | Qs Qh 9d 8h | 75,000 TO CALL || POT: 225,000
+[0:39:54] TABLE: HEADER: BLINDS 75K/150K ; O'DELL 9,500,000 ; AHMED D 1,525,000 ||  $10K OMAHA 8 OR BETTER
+[0:39:58] Ahmed | Qs Qh 9d 8h | 75,000 TO CALL || POT: 225,000
+[0:40:00] TABLE: HEADER: BLINDS 75K/150K ; O'DELL 9,500,000 ; AHMED 1,525,000 ||  $10K OMAHA 8 OR BETTER
+[0:40:00] O'DE | Kd Ks ?? ?? ; AHMED | Qs Qh 9d 8h | CALL 75,000 || POT: 300,000
+[0:40:02] O'DELL | Kd Kc 7d 3c | RAISE TO 300K ; AHMED | Qs Qh 9d 8h | 150K TO CALL || POT: 450,000
+[0:40:04] -
+[0:40:06] TABLE: HEADER: BLINDS 75K/150K ; O'DELL 9,500,000 ; AHMED D 1,525,000 ||  $10K OMAHA 8 OR BETTER
+[0:40:06] O'DELL | Kd Kc 7d 3c | BB | 9.2M ; AHMED | Qs Qh 9d 8h | D | 1.2M || POT: 600,000
+[0:40:10] O'DELL | Kd Kc 7d 3c | BET 150K | 9.1M ; AHMED | Qs Qh 9d 8h | 150K TO CALL | 1.2M || BOARD: 4h 4d 9s ; POT: 750,000
+[0:40:20] -
+[0:40:22] O'DELL | Kd Kc 7d 3c | BB | 9.1M ; AHMED | Qs Qh 9d 8h | D | 1.1M || BOARD: 4h 4d 9s ; POT: 900,000
+[0:40:24] O'DELL | Kd Kc 7d 3c | BET 300K | 8.8M ; AHMED | Qs Qh 9d 8h | 300K TO CALL | 1.1M || BOARD: 4h 4d 9s 8s ; POT: 1,200,000
+[0:40:34] -
+[0:40:36] O'DELL | Kd Kc 7d 3c | BB | 8.8M ; AHMED | Qs Qh 9d 8h | D | 775K || BOARD: 4h 4d 9s 8s ; POT: 1,500,000
+[0:40:38] O'DELL | Kd Kc 7d 3c | CHECK | 8.8M ; AHMED | Qs Qh 9d 8h | CHECK | 775K || BOARD: 4h 4d 9s 8s 5d ; POT: 1,500,000
+[0:40:40] O'DELL | Kd Kc 7d 3c | BB | 10.3M ; AHMED | Os Od 9d 8h | D | 775K || BOARD: 4h 4d 9s 8s 5d ; POT: 1,500,000
+[0:40:46] -
+[0:40:48] TABLE: HEADER: BLINDS 75K / 150K ; O'DELL 10,250,000 D ; AHMED 775,000 ||  888poker
+[0:41:06] TABLE: HEADER: BLINDS 75K/150K ; O'DELL 10,250,000 ; AHMED 775,000 || 
+[0:41:12] TABLE: HEADER: BLINDS 75K/150K ; O'DELL 10,250,000 D ; AHMED 775,000 || 
+[0:41:18] TABLE: HEADER: BLINDS 75K/150K ; O'DELL 10,250,000 ; AHMED 775,000 ||  888poker
+[0:41:20]  || POT: 450,000
+[0:41:22] AHMED | Qh Jc 5d 2c | 150K TO CALL ; O'DELL | 2s ?? ?? ?? | RAISE TO 300K || POT: 450,000
+[0:41:26] -
+[0:41:30] TABLE: HEADER: BLINDS 75K / 150K ; O'DELL 10,250,000 D ; AHMED 775,000 ||  $10K OMAHA 8 OR BETTER
+[0:41:30] AHMED | Qh Jc 5d 2c | BB | 475K ; O'DELL | 9s 2s ?? ?? | D | 10M || POT: 600,000
+[0:41:32] AHMED | Qh Jc 5d 2c | CHECK | 475K ; O'DELL | 9s 2s ?? ?? | D | 10M || BOARD: 8s 7h Qs ; POT: 600,000
+[0:41:36] AHMED | Qh Jc 5d 2c | BB | 475K ; O'DELL | Ah 9s 8d 2s | D | 9.8M || BOARD: 8s 7h Qs ; POT: 750,000
+[0:41:38] AHMED | Qh Jc 5d 2c | BB | 325K ; O'DELL | Ah 9s 8d 2s | BET 150K | 9.8M || BOARD: 8s 7h Qs ; POT: 900,000
+[0:41:40] -
+[0:41:42] AHMED | Qh Jc 5d 2c | BB | 325K ; O'DELL | Ah 9s 8d 2s | D | 9.8M || BOARD: 8s 7h Qs Qd ; POT: 900,000
+[0:41:44] AHMED | Qh Jc 5d 2c | BB | 25K ; O'DELL | Ah 9s 8d 2s | D | 9.8M || BOARD: 8s 7h Qs Qd ; POT: 1,200,000
+[0:41:46] AHMED | Qh Jc 5d 2c | BB | 25K ; O'DELL | Ah 9s 8d 2s | D | 9.5M || BOARD: 8s 7h Qs Qd ; POT:
+[0:41:48] AHMED | Qh Jc 5d 2c | 25,000 TO CALL ; O'DELL | Ah 9s 8d 2s | RAISE TO 325K | 9.5M || BOARD: 8s 7h Qs Qd ; POT: 1,550,000
+[0:41:50] AHMED | Qh Jc 5d 2c | ALL-IN ; O'DELL | Ah 9s 8d 2s | | 9.5M || BOARD: 8s 7h Qs Qd ; POT: 1,550,000
+[0:41:52] AHMED | Qh Jc 5d 2c | ALL-IN ; O'DELL | Ah 9s 8d 2s | D | 9.5M || BOARD: 8s 7h Qs Qd ? ; POT: 1,550,000
+[0:41:54] AHMED | Qh Jc 5d 2c | ALL-IN ; O'DELL | Ah 9s 8d 2s | D | 9.5M || BOARD: 8s 7h Qs Qd ; POT: 1,550,000
+[0:42:06] AHMED | Qh Jc 5d 2c | ALL-IN ; O'DELL | Ah 9s 8d 2s | | 9.5M || BOARD: 8s 7h Qs Qd ; POT: 1,550,000
+[0:42:10] AHMED | Qh Jc 5d 2c | ALL-IN | - ; O'DELL | Ah 9s 8d 2s | D | 9.5M || BOARD: 8s 7h Qs Qd ; POT: 1,550,000
+[0:42:12] AHMED | Qh Jc 5d 2c | ALL-IN ; O'DELL | Ah 9s 8d 2s | - | 9.5M || BOARD: 8s 7h Qs Qd ; POT: 1,550,000
+[0:42:14] AHMED | Qh Jc 5d 2c | ALL-IN ; O'DELL | Ah 9s 8d 2s | | 9.5M || BOARD: 8s 7h Qs Qd ; POT: 1,550,000
+[0:42:16] -
+[0:42:20] AHMED | Qh Jc 5d 2c | ALL-IN ; O'DELL | Ah 9s 8d 2s | D | 9.5M || BOARD: 8s 7h Qs Qd ; POT: 1,550,000
+[0:42:22] AHMED | Qh Jc 5d 2c | ALL-IN ; O'DELL | Ah 9s 8d 2s | | 9.5M || BOARD: 8s 7h Qs Qd 7s ; POT: 1,550,000
+[0:42:24] -

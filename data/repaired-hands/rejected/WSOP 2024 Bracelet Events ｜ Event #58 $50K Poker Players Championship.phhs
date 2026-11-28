@@ -1,0 +1,36 @@
+[1]
+variant = 'FR'
+ante_trimming_status = false
+antes = [100000, 100000]
+bring_in = 100000
+small_bet = 300000
+big_bet = 600000
+starting_stacks = [18550000, 8150000]
+actions = ['d dh p1 AdQd7s', 'd dh p2 Ks6dKd', 'p2 pb', 'p1 cbr 300000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['YOCKEY', 'NEGREANU']
+finishing_stacks = [18750000, 7950000]
+_time = '3:33:24'
+_note = '''Dealt Negreanu's third street, Ks 6d down and Kd up (3:33:38), which was missing, so PokerKit could not give him the bring-in. Yockey's completion to 300K is not captioned but the pot goes from 300,000 to 600,000 (3:33:38-3:33:40) before Negreanu folds (3:33:42); finishing stacks match the TABLE at 3:33:44 (18,750,000 and 7,950,000).'''
+
+[2]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [100000, 250000]
+min_bet = 250000
+starting_stacks = [7100000, 19600000]
+actions = ['d dh p1 9c6s3s2c', 'd dh p2 AdQsJc7s', 'p2 cbr 750000', 'p1 cc', 'd db 7cTc7h', 'p1 cc', 'p2 cbr 600000', 'p1 cbr 3550000', 'p2 cbr 6500000', 'p1 cc', 'p2 sm AdQsJc7s', 'p1 sm 9c6s3s2c', 'd db Qh', 'd db Qc']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['YOCKEY', 'NEGREANU']
+finishing_stacks = [0, 26700000]
+_time = '6:25:30'
+_note = '''Negreanu's flop re-raise is shown as 3-BET TO 6.1M (6:26:34), which is Yockey's whole flop stack; Yockey then goes ALL IN 6.1M (6:26:36), so it is written as the minimum legal re-raise to 6.5M (Yockey raised 600K to 3.55M) and PokerKit returns the uncalled 400K. Turn Qh (6:27:10) and river Qc (6:27:14) are on the board graphic; Yockey is ELIMINATED and Negreanu wins the POT 13,950,000 (✓ 7.1M, 27M at 6:27:14).'''

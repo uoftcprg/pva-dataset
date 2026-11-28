@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [18290000, 7315000, 2100000, 3355000]
+actions = ['d dh p1 2h2d', 'd dh p2 Qs3c', 'd dh p3 KsTs', 'd dh p4 7h7c', 'p3 cbr 975000', 'p4 cbr 3355000', 'p1 f', 'p2 f', 'p3 cc', 'p4 sm 7h7c', 'p3 sm KsTs', 'd db KhQd3d', 'd db 4d', 'd db 2c']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #2 $25K No-Limit Hold'em High Roller 6-Handed (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['VUILLEUMIER', 'KORNUTH', 'WINTER', 'HALLAY']
+finishing_stacks = [18190000, 6915000, 4700000, 1255000]
+_time = '0:05:10'
+_note = '''Only the pot changed: the largest pot shown is 4,830,000 (0:06:22-0:06:26, after Hallay's RAISE ALL-IN 3.355M and before the graphic cut it to the effective 2.1M); 4,700,000 is the pot after Winter's all-in call (0:06:32). The actions, cards and board Kh Qd 3d 4d 2c (0:07:28) check out, and the finishing stacks match the TABLE at 0:07:36.'''

@@ -1,0 +1,143 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [8425000, 5325000, 34525000, 9800000, 28325000, 26000000]
+actions = ['d dh p1 AsQd', 'd dh p2 8c7h', 'd dh p3 KsKc', 'd dh p4 6s4h', 'd dh p5 5h5c', 'd dh p6 Qh7d', 'p3 cbr 875000', 'p4 f', 'p5 cc', 'p6 f', 'p1 cbr 8425000', 'p2 f', 'p3 cbr 28325000', 'p5 f', 'p3 sm KsKc', 'p1 sm AsQd', 'd db 4c2hAc', 'd db Th', 'd db 3s']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #37 $800 No-Limit Hold'em Deepstack (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 1
+players = ['EVARD', 'MOKHAMMAD', 'MITCHELL', 'UNDERWOOD', 'BOGNANNI', 'HALLAY']
+finishing_stacks = [18525000, 4525000, 26100000, 9800000, 27450000, 26000000]
+_time = '0:01:42'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [25425000, 26000000, 20250000, 4725000, 25700000, 10300000]
+actions = ['d dh p1 Jc4s', 'd dh p2 KdTc', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'd dh p6 AsJs', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 850000', 'p1 f', 'p2 cc', 'd db 9c3sTd', 'p2 cc', 'p6 cc', 'd db Qd', 'p2 cc', 'p6 cc', 'd db Qs', 'p2 cbr 2000000', 'p6 cc', 'p2 sm KdTc', 'p6 sm']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #37 $800 No-Limit Hold'em Deepstack (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 2
+players = ['BOGNANNI', 'HALLAY', 'EVARD', 'MOKHAMMAD', 'MITCHELL', 'UNDERWOOD']
+finishing_stacks = [25225000, 29050000, 20250000, 4725000, 25700000, 7450000]
+_time = '0:05:44'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [6250000, 26725000, 31250000, 19250000, 3225000, 25700000]
+actions = ['d dh p1 AdTh', 'd dh p2 Tc9c', 'd dh p3 ????', 'd dh p4 AhKh', 'd dh p5 Ac5c', 'd dh p6 8h8d', 'p3 f', 'p4 cbr 800000', 'p5 f', 'p6 cc', 'p1 f', 'p2 cc', 'd db 4h4dQc', 'p2 cc', 'p4 cbr 725000', 'p6 cc', 'p2 f', 'd db Jc', 'p4 cc', 'p6 cc', 'd db 8s', 'p4 cc', 'p6 cbr 850000', 'p4 f']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #37 $800 No-Limit Hold'em Deepstack (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 3
+players = ['UNDERWOOD', 'BOGNANNI', 'HALLAY', 'EVARD', 'MOKHAMMAD', 'MITCHELL']
+finishing_stacks = [6050000, 25525000, 31250000, 17725000, 3225000, 28625000]
+_time = '0:09:26'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0, 0]
+min_bet = 500000
+starting_stacks = [25375000, 31500000, 15475000, 35250000, 4800000]
+actions = ['d dh p1 KcQc', 'd dh p2 QhTh', 'd dh p3 7h6h', 'd dh p4 Qd8s', 'd dh p5 9c4s', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cbr 1800000', 'p1 cc', 'd db Td3d9h', 'p1 cc', 'p2 cbr 2000000', 'p1 cc', 'd db 7c', 'p1 cc', 'p2 cbr 4000000', 'p1 f']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #37 $800 No-Limit Hold'em Deepstack (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 4
+players = ['BOGNANNI', 'HALLAY', 'EVARD', 'MITCHELL', 'UNDERWOOD']
+finishing_stacks = [21575000, 35300000, 15475000, 35250000, 4800000]
+_time = '0:18:06'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0, 0]
+min_bet = 500000
+starting_stacks = [13975000, 39950000, 6050000, 16875000, 35550000]
+actions = ['d dh p1 Ts2d', 'd dh p2 QcJd', 'd dh p3 Js4c', 'd dh p4 Tc8d', 'd dh p5 Ks5d', 'p3 f', 'p4 f', 'p5 cbr 1000000', 'p1 f', 'p2 cc', 'd db 4d7d3c', 'p2 cbr 1200000', 'p5 cbr 3500000', 'p2 f']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #37 $800 No-Limit Hold'em Deepstack (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 5
+players = ['EVARD', 'MITCHELL', 'UNDERWOOD', 'BOGNANNI', 'HALLAY']
+finishing_stacks = [13725000, 37250000, 6050000, 16875000, 38500000]
+_time = '0:23:00'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0]
+min_bet = 600000
+starting_stacks = [28400000, 35500000, 11700000, 36800000]
+actions = ['d dh p1 6c4h', 'd dh p2 As2s', 'd dh p3 ????', 'd dh p4 Kd5d', 'p3 f', 'p4 f', 'p1 cc', 'p2 cc', 'd db JdTs4s', 'p1 cc', 'p2 cbr 1100000', 'p1 cc', 'd db 2d', 'p1 cc', 'p2 cbr 3000000', 'p1 cc', 'd db Jc', 'p1 cc', 'p2 cc', 'p1 sm 6c4h', 'p2 sm']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #37 $800 No-Limit Hold'em Deepstack (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 6
+players = ['BOGNANNI', 'HALLAY', 'EVARD', 'MITCHELL']
+finishing_stacks = [33700000, 30200000, 11700000, 36800000]
+_time = '0:32:08'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0]
+min_bet = 600000
+starting_stacks = [30200000, 6000000, 38000000, 38200000]
+actions = ['d dh p1 ????', 'd dh p2 Tc4c', 'd dh p3 AhKh', 'd dh p4 9h9d', 'p3 cbr 1400000', 'p4 cc', 'p1 f', 'p2 f', 'd db 6cJh5c', 'p3 cbr 2100000', 'p4 cc', 'd db Ks', 'p3 cbr 3000000', 'p4 cc', 'd db 4s', 'p3 cc', 'p4 cc', 'p3 sm AhKh', 'p4 sm']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #37 $800 No-Limit Hold'em Deepstack (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 7
+players = ['HALLAY', 'EVARD', 'MITCHELL', 'BOGNANNI']
+finishing_stacks = [29900000, 4800000, 46000000, 31700000]
+_time = '0:36:02'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0]
+min_bet = 600000
+starting_stacks = [4800000, 46000000, 31700000, 29900000]
+actions = ['d dh p1 AdQs', 'd dh p2 Qc2s', 'd dh p3 6s5c', 'd dh p4 5s5d', 'p3 f', 'p4 cbr 1200000', 'p1 cbr 4800000', 'p2 f', 'p4 cc', 'p1 sm AdQs', 'p4 sm 5s5d', 'd db 9s3h2d', 'd db 7c', 'd db 7h']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #37 $800 No-Limit Hold'em Deepstack (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 8
+players = ['EVARD', 'MITCHELL', 'BOGNANNI', 'HALLAY']
+finishing_stacks = [0, 44800000, 31700000, 35900000]
+_time = '0:40:54'

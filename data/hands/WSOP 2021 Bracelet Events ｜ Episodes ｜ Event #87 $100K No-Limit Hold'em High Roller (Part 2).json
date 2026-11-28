@@ -1,0 +1,537 @@
+[
+ {
+  "time": "0:01:52",
+  "variant": "NT",
+  "players": [
+   "RABICHOW",
+   "ADDAMO",
+   "SOVEREL"
+  ],
+  "starting_stacks": [
+   10225000,
+   10675000,
+   17500000
+  ],
+  "antes": [
+   0,
+   300000,
+   0
+  ],
+  "blinds_or_straddles": [
+   0,
+   300000,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Jh9s",
+   "d dh p2 4c3h",
+   "d dh p3 8c2d",
+   "p3 cbr 600000",
+   "p1 f",
+   "p2 cc",
+   "d db 6d7sKh",
+   "p2 cc",
+   "p3 cbr 500000",
+   "p2 cc",
+   "d db Jc",
+   "p2 cc",
+   "p3 cc",
+   "d db Js",
+   "p2 cbr 1800000",
+   "p3 f"
+  ],
+  "pot": 4300000,
+  "error": null
+ },
+ {
+  "time": "0:05:32",
+  "variant": "NT",
+  "players": [
+   "ADDAMO",
+   "RABICHOW",
+   "SOVEREL"
+  ],
+  "starting_stacks": [
+   12325000,
+   9525000,
+   16550000
+  ],
+  "antes": [
+   0,
+   300000,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 AdJs",
+   "d dh p2 Ac2d",
+   "d dh p3 AhTd",
+   "p3 cbr 600000",
+   "p1 cc",
+   "p2 cc",
+   "d db 8d5d7h",
+   "p1 cc",
+   "p2 cc",
+   "p3 cc",
+   "d db 6d",
+   "p1 cc",
+   "p2 cc",
+   "p3 cbr 525000",
+   "p1 cbr 1900000",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 4525000,
+  "error": null
+ },
+ {
+  "time": "0:10:12",
+  "variant": "NT",
+  "players": [
+   "SOVEREL",
+   "ADDAMO",
+   "RABICHOW"
+  ],
+  "starting_stacks": [
+   14825000,
+   15100000,
+   8475000
+  ],
+  "antes": [
+   0,
+   300000,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Kh3h",
+   "d dh p2 8s3c",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db Ah8hQc",
+   "p1 cbr 300000",
+   "p2 cc",
+   "d db Qs",
+   "p1 cc",
+   "p2 cbr 375000",
+   "p1 cc",
+   "d db 8d",
+   "p1 cc",
+   "p2 cbr 2900000",
+   "p1 f"
+  ],
+  "pot": 5150000,
+  "error": null
+ },
+ {
+  "time": "0:15:34",
+  "variant": "NT",
+  "players": [
+   "SOVEREL",
+   "ADDAMO",
+   "RABICHOW"
+  ],
+  "starting_stacks": [
+   12650000,
+   19750000,
+   6000000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Qs6c",
+   "d dh p2 9s5c",
+   "d dh p3 As3s",
+   "p3 cbr 6000000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 7000000,
+  "error": null
+ },
+ {
+  "time": "0:16:18",
+  "variant": "NT",
+  "players": [
+   "ADDAMO",
+   "RABICHOW",
+   "SOVEREL"
+  ],
+  "starting_stacks": [
+   18950000,
+   7000000,
+   12450000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 4h3c",
+   "d dh p2 9d5h",
+   "d dh p3 9s2d",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db KdTd7d",
+   "p1 cc",
+   "p2 cbr 600000",
+   "p1 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "0:19:42",
+  "variant": "NT",
+  "players": [
+   "RABICHOW",
+   "SOVEREL",
+   "ADDAMO"
+  ],
+  "starting_stacks": [
+   7900000,
+   11450000,
+   19050000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 KsTh",
+   "d dh p2 Kd8d",
+   "d dh p3 QdQc",
+   "p3 cbr 800000",
+   "p1 cbr 2100000",
+   "p2 f",
+   "p3 cbr 3400000",
+   "p1 f"
+  ],
+  "pot": 6300000,
+  "error": null
+ },
+ {
+  "time": "0:23:30",
+  "variant": "NT",
+  "players": [
+   "SOVEREL",
+   "ADDAMO",
+   "RABICHOW"
+  ],
+  "starting_stacks": [
+   10650000,
+   21950000,
+   5800000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 9d9c",
+   "d dh p2 As7h",
+   "d dh p3 8s4s",
+   "p3 f",
+   "p1 cc",
+   "p2 cbr 10700000",
+   "p1 cc",
+   "d db KhJh5h",
+   "d db 3s",
+   "d db 3c"
+  ],
+  "pot": 21700000,
+  "error": null
+ },
+ {
+  "time": "0:27:16",
+  "variant": "NT",
+  "players": [
+   "SOVEREL",
+   "ADDAMO",
+   "RABICHOW"
+  ],
+  "starting_stacks": [
+   19700000,
+   10700000,
+   8000000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 9s6c",
+   "d dh p2 3s3c",
+   "p3 f",
+   "p1 cbr 1200000",
+   "p2 cbr 10300000",
+   "p1 f"
+  ],
+  "pot": 11900000,
+  "error": null
+ },
+ {
+  "time": "0:28:24",
+  "variant": "NT",
+  "players": [
+   "ADDAMO",
+   "RABICHOW",
+   "SOVEREL"
+  ],
+  "starting_stacks": [
+   11900000,
+   8000000,
+   18500000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 JdTd",
+   "d dh p2 8c5h",
+   "d dh p3 AcJs",
+   "p3 cbr 800000",
+   "p1 cbr 6000000",
+   "p2 f",
+   "p3 cbr 11900000",
+   "p1 cc",
+   "d db 3h7c3s",
+   "d db Th",
+   "d db 6h"
+  ],
+  "pot": 24600000,
+  "error": null
+ },
+ {
+  "time": "0:31:40",
+  "variant": "NT",
+  "players": [
+   "RABICHOW",
+   "SOVEREL",
+   "ADDAMO"
+  ],
+  "starting_stacks": [
+   6200000,
+   5600000,
+   26600000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 4h3d",
+   "d dh p2 Jh2c",
+   "d dh p3 5d4c",
+   "p3 cbr 800000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "0:32:54",
+  "variant": "NT",
+  "players": [
+   "ADDAMO",
+   "RABICHOW",
+   "SOVEREL"
+  ],
+  "starting_stacks": [
+   28000000,
+   6000000,
+   4400000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 AsJd",
+   "d dh p2 Qs9c",
+   "d dh p3 AhTd",
+   "p3 cbr 4400000",
+   "p1 cc",
+   "p2 f",
+   "d db JsJcTh",
+   "d db Ks",
+   "d db 2c"
+  ],
+  "pot": 9800000,
+  "error": null
+ },
+ {
+  "time": "0:35:52",
+  "variant": "NT",
+  "players": [
+   "RABICHOW",
+   "ADDAMO"
+  ],
+  "starting_stacks": [
+   6000000,
+   32400000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Qh8c",
+   "d dh p2 8h4d",
+   "p2 cc",
+   "p1 cc",
+   "d db JcAsQd",
+   "p1 cc",
+   "p2 cbr 500000",
+   "p1 cc",
+   "d db Qc",
+   "p1 cc",
+   "p2 cc",
+   "d db Jh",
+   "p1 cbr 4500000",
+   "p2 f"
+  ],
+  "pot": 7000000,
+  "error": null
+ },
+ {
+  "time": "0:38:18",
+  "variant": "NT",
+  "players": [
+   "ADDAMO",
+   "RABICHOW"
+  ],
+  "starting_stacks": [
+   31400000,
+   7000000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Kc5s",
+   "d dh p2 Ts7d",
+   "p2 cc",
+   "p1 cbr 7000000",
+   "p2 f"
+  ],
+  "pot": 8000000,
+  "error": null
+ },
+ {
+  "time": "0:40:00",
+  "variant": "NT",
+  "players": [
+   "RABICHOW",
+   "ADDAMO"
+  ],
+  "starting_stacks": [
+   6500000,
+   31900000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 As6h",
+   "d dh p2 Kc2s",
+   "p2 cbr 6000000",
+   "p1 cc",
+   "d db 2h5h5d",
+   "d db Qs",
+   "d db 7h"
+  ],
+  "pot": 12500000,
+  "error": null
+ }
+]

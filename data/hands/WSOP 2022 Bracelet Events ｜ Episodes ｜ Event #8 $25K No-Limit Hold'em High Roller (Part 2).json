@@ -1,0 +1,710 @@
+[
+ {
+  "time": "0:01:30",
+  "variant": "NT",
+  "players": [
+   "EVESLAGE",
+   "ALDEMIR",
+   "SCHUTTEN",
+   "BREWER",
+   "SCHINDLER",
+   "ARIEH"
+  ],
+  "starting_stacks": [
+   17600000,
+   2800000,
+   4925000,
+   5125000,
+   4600000,
+   2625000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Kc5c",
+   "d dh p2 8d2c",
+   "d dh p3 4c2s",
+   "d dh p4 Qh9d",
+   "d dh p5 AsTs",
+   "d dh p6 9h9c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 500000",
+   "p6 cbr 2625000",
+   "p1 f",
+   "p2 f",
+   "p5 f"
+  ],
+  "pot": 3750000,
+  "error": null
+ },
+ {
+  "time": "0:04:36",
+  "variant": "NT",
+  "players": [
+   "ALDEMIR",
+   "SCHUTTEN",
+   "BREWER",
+   "SCHINDLER",
+   "ARIEH",
+   "EVESLAGE"
+  ],
+  "starting_stacks": [
+   2300000,
+   4925000,
+   5125000,
+   4100000,
+   3750000,
+   17475000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 8s2c",
+   "d dh p2 8c7s",
+   "d dh p3 Jd6c",
+   "d dh p4 Ks9c",
+   "d dh p5 QcJs",
+   "d dh p6 QhTs",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 4675000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 5300000,
+  "error": null
+ },
+ {
+  "time": "0:06:02",
+  "variant": "NT",
+  "players": [
+   "ALDEMIR",
+   "SCHUTTEN",
+   "BREWER",
+   "SCHINDLER",
+   "ARIEH",
+   "EVESLAGE"
+  ],
+  "starting_stacks": [
+   1675000,
+   4800000,
+   6575000,
+   4100000,
+   3125000,
+   17400000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 KsQd",
+   "d dh p2 AdJc",
+   "d dh p3 QcTh",
+   "d dh p4 Jh3d",
+   "d dh p5 6s2d",
+   "d dh p6 Kh8h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 4550000",
+   "p1 cc",
+   "p2 cc",
+   "d db 5sAh7h",
+   "d db 4s",
+   "d db 6d"
+  ],
+  "pot": 6725000,
+  "error": "ValueError('the pot is 11025000, but 6725000 is shown')"
+ },
+ {
+  "time": "0:10:22",
+  "variant": "NT",
+  "players": [
+   "BREWER",
+   "SCHINDLER",
+   "ARIEH",
+   "EVESLAGE"
+  ],
+  "starting_stacks": [
+   6575000,
+   4100000,
+   3125000,
+   23875000
+  ],
+  "antes": [
+   250000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 JcTc",
+   "d dh p4 5h5d",
+   "p2 f",
+   "p3 f",
+   "p4 cbr 6325000",
+   "p1 f"
+  ],
+  "pot": 6825000,
+  "error": null
+ },
+ {
+  "time": "0:10:42",
+  "variant": "NT",
+  "players": [
+   "BREWER",
+   "SCHINDLER",
+   "ARIEH",
+   "EVESLAGE"
+  ],
+  "starting_stacks": [
+   6075000,
+   4100000,
+   3125000,
+   24375000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Qd8c",
+   "d dh p2 5s5d",
+   "d dh p3 3c2c",
+   "d dh p4 Ks4c",
+   "p3 f",
+   "p4 cbr 500000",
+   "p1 f",
+   "p2 cbr 3850000",
+   "p4 f"
+  ],
+  "pot": 4725000,
+  "error": null
+ },
+ {
+  "time": "0:11:42",
+  "variant": "NT",
+  "players": [
+   "SCHINDLER",
+   "ARIEH",
+   "EVESLAGE",
+   "BREWER"
+  ],
+  "starting_stacks": [
+   4725000,
+   3125000,
+   23875000,
+   5950000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 5c2h",
+   "d dh p2 5s2d",
+   "d dh p3 AsAd",
+   "d dh p4 8h2s",
+   "p3 cbr 500000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1125000,
+  "error": null
+ },
+ {
+  "time": "0:12:24",
+  "variant": "NT",
+  "players": [
+   "ARIEH",
+   "EVESLAGE",
+   "BREWER",
+   "SCHINDLER"
+  ],
+  "starting_stacks": [
+   2625000,
+   24500000,
+   5950000,
+   4600000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Ac7h",
+   "d dh p2 4d4c",
+   "d dh p4 9h6d",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 2625000",
+   "p2 cc",
+   "d db 3hAhAd",
+   "d db 8c",
+   "d db 8s"
+  ],
+  "pot": 5500000,
+  "error": null
+ },
+ {
+  "time": "0:14:48",
+  "variant": "NT",
+  "players": [
+   "SCHINDLER",
+   "ARIEH",
+   "EVESLAGE",
+   "BREWER"
+  ],
+  "starting_stacks": [
+   4700000,
+   5100000,
+   23300000,
+   4575000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 7h3h",
+   "d dh p2 6s6c",
+   "d dh p3 Jh7c",
+   "d dh p4 KsTs",
+   "p3 f",
+   "p4 cbr 4575000",
+   "p1 f",
+   "p2 cc",
+   "d db 2cAh4c",
+   "d db 2s",
+   "d db Qd"
+  ],
+  "pot": 9525000,
+  "error": null
+ },
+ {
+  "time": "0:17:12",
+  "variant": "NT",
+  "players": [
+   "EVESLAGE",
+   "SCHINDLER",
+   "ARIEH"
+  ],
+  "starting_stacks": [
+   23425000,
+   4575000,
+   9675000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 6d4h",
+   "d dh p2 Td5d",
+   "d dh p3 Kd6h",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 625000,
+  "error": null
+ },
+ {
+  "time": "0:17:30",
+  "variant": "NT",
+  "players": [
+   "SCHINDLER",
+   "ARIEH",
+   "EVESLAGE"
+  ],
+  "starting_stacks": [
+   4700000,
+   9675000,
+   23300000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 8d7d",
+   "d dh p2 AsQd",
+   "d dh p3 AcJh",
+   "p3 cbr 500000",
+   "p1 f",
+   "p2 cbr 3200000",
+   "p3 f"
+  ],
+  "pot": 4075000,
+  "error": null
+ },
+ {
+  "time": "0:20:00",
+  "variant": "NT",
+  "players": [
+   "EVESLAGE",
+   "SCHINDLER",
+   "ARIEH"
+  ],
+  "starting_stacks": [
+   20400000,
+   8050000,
+   9225000
+  ],
+  "antes": [
+   0,
+   300000,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Ad8c",
+   "d dh p2 6c5s",
+   "d dh p3 Kh4s",
+   "p3 cbr 600000",
+   "p1 f",
+   "p2 cc",
+   "d db 5h4c5c",
+   "p2 cc",
+   "p3 cbr 400000",
+   "p2 cbr 1200000",
+   "p3 cc",
+   "d db 4d",
+   "p2 cbr 1350000",
+   "p3 cc",
+   "d db Ah",
+   "p2 cbr 4600000",
+   "p3 cc"
+  ],
+  "pot": 15950000,
+  "error": null
+ },
+ {
+  "time": "0:26:22",
+  "variant": "NT",
+  "players": [
+   "SCHINDLER",
+   "ARIEH",
+   "EVESLAGE"
+  ],
+  "starting_stacks": [
+   15950000,
+   1475000,
+   20250000
+  ],
+  "antes": [
+   0,
+   300000,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 7d6c",
+   "d dh p2 QcJs",
+   "d dh p3 7c5s",
+   "p3 f",
+   "p1 cbr 1175000",
+   "p2 cc",
+   "d db 7s4sQs",
+   "d db 2d",
+   "d db 2s"
+  ],
+  "pot": 2650000,
+  "error": null
+ },
+ {
+  "time": "0:28:06",
+  "variant": "NT",
+  "players": [
+   "ARIEH",
+   "EVESLAGE",
+   "SCHINDLER"
+  ],
+  "starting_stacks": [
+   2650000,
+   20250000,
+   14775000
+  ],
+  "antes": [
+   0,
+   300000,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 JsJd",
+   "d dh p2 Kc6s",
+   "d dh p3 2h2c",
+   "p3 cbr 600000",
+   "p1 cbr 2650000",
+   "p2 f",
+   "p3 cc",
+   "d db 5sAd2s",
+   "d db 3s",
+   "d db Kd"
+  ],
+  "pot": 5900000,
+  "error": null
+ },
+ {
+  "time": "0:32:14",
+  "variant": "NT",
+  "players": [
+   "SCHINDLER",
+   "EVESLAGE"
+  ],
+  "starting_stacks": [
+   17475000,
+   20200000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Td9h",
+   "d dh p2 AcTc",
+   "p2 cbr 750000",
+   "p1 cc",
+   "d db 6c2c9d",
+   "p1 cc",
+   "p2 cbr 1200000",
+   "p1 cc",
+   "d db 2s",
+   "p1 cc",
+   "p2 cc",
+   "d db 7c",
+   "p1 cc",
+   "p2 cbr 3000000",
+   "p1 cc"
+  ],
+  "pot": 10200000,
+  "error": null
+ },
+ {
+  "time": "0:36:02",
+  "variant": "NT",
+  "players": [
+   "EVESLAGE",
+   "SCHINDLER"
+  ],
+  "starting_stacks": [
+   28425000,
+   9250000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Qh9h",
+   "d dh p2 7h5h",
+   "p2 cc",
+   "p1 cbr 1400000",
+   "p2 cc",
+   "d db 6h4s2c",
+   "p1 cbr 2000000",
+   "p2 cc",
+   "d db 9c",
+   "p1 cbr 5850000",
+   "p2 f"
+  ],
+  "pot": 13050000,
+  "error": null
+ },
+ {
+  "time": "0:38:24",
+  "variant": "NT",
+  "players": [
+   "SCHINDLER",
+   "EVESLAGE"
+  ],
+  "starting_stacks": [
+   5850000,
+   31825000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Js3d",
+   "d dh p2 As3h",
+   "p2 cbr 5450000",
+   "p1 f"
+  ],
+  "pot": 6250000,
+  "error": null
+ },
+ {
+  "time": "0:39:12",
+  "variant": "NT",
+  "players": [
+   "EVESLAGE",
+   "SCHINDLER"
+  ],
+  "starting_stacks": [
+   32625000,
+   5050000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Kh3d",
+   "d dh p2 Tc6h",
+   "p2 cc",
+   "p1 cc",
+   "d db Kc6c9s",
+   "p1 cc",
+   "p2 cc",
+   "d db 3c",
+   "p1 cbr 800000",
+   "p2 cc",
+   "d db Th",
+   "p1 cbr 3850000",
+   "p2 cc"
+  ],
+  "pot": 10500000,
+  "error": null
+ }
+]

@@ -1,0 +1,541 @@
+[0:00:00] -
+[0:01:20]  || POT: 41,125
+[0:01:24]  || POT: 41,125 ; POT: 41,125
+[0:01:40] -
+[0:02:20] OBST | Td 8c | | 5.11M || POT: 240,000
+[0:02:24] TABLE: HEADER: BLINDS 40,000/80,000 | BB ANTE 120K ; OBST 5,110,000 ; SHAKERCHI 10,170,000 D ; RAST 4,545,000 SB ; ASHTON 7,380,000 ; TONG 2,500,000 BB ||  2023 WSOP $50K PPC - FINAL TABLE / NO LIMIT HOLD'EM
+[0:02:26] SHAKERCHI | 6d 5h ; OBST | | FOLD || POT: 240,000
+[0:02:28] SHAKERCHI | 6d 5h | | 10.2M || POT: 240,000
+[0:02:40] RAST | Qh 7h ; SHAKERCHI | 6d 5h | RAISE TO 170K | 10M || POT: 410,000
+[0:02:42] RAST | Qh 7h | | 4.55M ; SHAKERCHI | 6d 5h | RAISE TO 170K | 10M || POT: 410,000
+[0:02:44] ASHTON | 7s 4s ; RAST | | FOLD ; SHAKERCHI | 6d 5h | RAISE TO 170K | 10M || POT: 410,000
+[0:02:46] ASHTON | 7s 4s | | 7.34M ; SHAKERCHI | 6d 5h | RAISE TO 170K | 10M || POT: 410,000
+[0:02:50] TONG | Js 8h ; ASHTO | | FOLD ; SHAKERCHI | 6d 5h | RAISE TO 170K | 10M || POT: 410,000
+[0:02:52] TONG | Js 8h | | 2.3M ; SHAKERCHI | 6d 5h | RAISE TO 170K | 10M || POT: 410,000
+[0:03:14] TONG | Js 8h | | 2.3M ; SHAKERCHI | 6d 5h | RAISE TO 170K | 10M || POT: 4
+[0:03:16] TONG | Js 8h | CALL 90,000 | 2.21M ; SHAKERCHI | 6d 5h | RAISE TO 170,000 | 10M || POT: 500,000
+[0:03:18] TONG | Js 8h || 2.21M ; SHAKERCHI | 6d 5h || 10M || POT: 500,000
+[0:03:20] -
+[0:03:22] TONG | Js 8h || 2.21M ; SHAKERCHI | 6d 5h || 10M || BOARD: Jc Ts 2d ; POT: 500,000
+[0:03:24] TONG | Js 8h | | 2.21M ; SHAKERCHI | 6d 5h | | 10M || BOARD: Jc Ts 2d ; POT: 500,000
+[0:03:28] TONG | Js 8h | CHECK | 2.21M ; SHAKERCHI | 6d 5h | | 10M || BOARD: Jc Ts 2d ; POT: 500,000
+[0:03:42] TONG | Js 8h | CHECK | 2.21M ; SHAKERCHI | 6d 5h | BET 140K | 9.86M || BOARD: Jc Ts 2d ; POT: 640,000
+[0:03:56] TONG | Js 8h | CALL 140K | 2.07M ; SHAKERCHI | 6d 5h | BET 140K | 9.86M || BOARD: Jc Ts 2d ; POT: 780,000
+[0:03:58] TONG | Js 8h | | 2.07M ; SHAKERCHI | 6d 5h | | 9.86M || BOARD: Jc Ts 2d ; POT: 780,000
+[0:04:00] -
+[0:04:02] TONG | Js 8h || 2.07M ; SHAKERCHI | 6d 5h || 9.86M || BOARD: Jc Ts 2d As ; POT: 780,000
+[0:04:06] TONG | Js 8h | CHECK | 2.07M ; SHAKERCHI | 6d 5h | | 9.86M || BOARD: Jc Ts 2d As ; POT: 780,000
+[0:04:26] TONG | Js 8h | CHECK | 2.07M ; SHAKERCHI | 6d 5h | BET 325K | 9.54M || BOARD: Jc Ts 2d As ; POT: 1,105,000
+[0:05:00] TONG | Js 8h | CALL 325K ; SHAKERCHI | 6d 5h | BET 325K | 9.54M || BOARD: Jc Ts 2d As ; POT: 1,430,000
+[0:05:02] TONG | Js 8h || 1.75M ; SHAKERCHI | 6d 5h || 9.54M || BOARD: Jc Ts 2d As ; POT: 1,430,000
+[0:05:04] -
+[0:05:06] TONG | Js 8h || 1.75M ; SHAKERCHI | 6d 5h || 9.54M || BOARD: Jc Ts 2d As Qs ; POT: 1,430,000
+[0:05:10] -
+[0:05:24] TONG | Js 8h | CHECK | 1.75M ; SHAKERCHI | 6d 5h | | 9.54M || BOARD: Jc Ts 2d As Qs ; POT: 1,430,000
+[0:05:26] TONG | Js 8h | CHECK | 1.75M ; SHAKERCHI | 6d 5h | BET 600K || BOARD: Jc Ts 2d As Qs ; POT: 2,030,000
+[0:05:28] TONG | Js 8h | CHECK | 1.75M ; SHAKERCHI | 6d 5h | BET 600K | 8.94M || BOARD: Jc Ts 2d As Qs ; POT: 2,030,000
+[0:06:14] TONG | Js 8h | CALL 600K | 1.15M ; SHAKERCHI | 6d 5h | BET 600K | 8.94M || BOARD: Jc Ts 2d As Qs ; POT: 2,630,000
+[0:06:16] TONG | Js 8h | +1.28M ✓ | 3.78M ; SHAKERCHI | 6d 5h | | 8.94M || BOARD: Jc Ts 2d As Qs ; POT: 2,630,000
+[0:06:18] TONG | Js 8h | ✓ | 3.78M ; SHAKERCHI | 6d 5h | | 8.94M || BOARD: Jc Ts 2d As Qs ; POT: 2,630,000
+[0:06:20] TONG | Js 8h | +1.28M | 3.78M ; SHAKERCHI | 6d 5h | | 8.94M || BOARD: Jc Ts 2d As Qs ; POT: 2,630,000
+[0:06:22] -
+[0:06:50] SHAKERCHI | Ac 5h | | 8.94M || POT: 240,000
+[0:06:54] TABLE: HEADER: BLINDS 40,000/80,000 | BB ANTE 120K ; OBST 5,110,000 BB ; SHAKERCHI 8,935,000 ; RAST 4,545,000 ; ASHTON 7,340,000 D ; TONG 3,775,000 SB ||  2023 WSOP $50K PPC - FINAL TABLE / NO LIMIT HOLD'EM
+[0:07:00] RAST | Qc Js ; SHAKERCHI | Ac 5h | RAISE TO 170K | 8.77M || POT: 410,000
+[0:07:02] RAST | Qc Js | | 4.55M ; SHAKERCHI | Ac 5h | RAISE TO 170K | 8.77M || POT: 410,000
+[0:07:18] ASHTON | As Qh ; SHAKERCHI | Ac 5h | RAISE TO 170K | 8.77M || POT: 410,000
+[0:07:20] ASHTON | As Qh | | 7.34M ; SHAKERCHI | Ac 5h | RAISE TO 170K | 8.77M || POT: 410,000
+[0:07:22] ASHTON | As Qh | | 7.34M ; SHAKERCHI | As 5h | RAISE TO 170K | 8.77M || POT: 410,000
+[0:07:26] ASHTON | As Qh | | 7.34M ; SHAKERCHI | Ac 5h | RAISE TO 170K | 8.77M || POT: 410,000
+[0:07:44] ASHTON | As Qh | | 7.34M ; SHAKERCHI | As 5h | RAISE TO 170K | 8.77M || POT: 410,000
+[0:07:46] TONG | Th 5d ; ASHTON | As Qh | CALL 170K | 7.17M ; SHAKERCHI | Ac 5h | RAISE TO 170K | 8.77M || POT: 580,000
+[0:07:48] OBST | Qs 4s ; TONG | Th 5d | FOLD | 3.74M ; ASHTON | As Qh | CALL 170K | 7.17M ; SHAKERCHI | Ac 5h | RAISE TO 170K | 8.77M || POT: 580,000
+[0:07:50] OBST | Qs 4s ; ASHTON | As Qh | CALL 170K | 7.17M ; SHAKERCHI | Ac 5h | RAISE TO 170K | 8.77M || POT: 580,000
+[0:07:52] OBST | Qs 4s |  | 4.91M ; ASHTON | As Qh | CALL 170K | 7.17M ; SHAKERCHI | Ac 5h | RAISE TO 170K | 8.77M || POT: 580,000
+[0:07:54] OBST | Qs 4s | | 4.91M ; ASHTON | As Qh | CALL 170K | 7.17M ; SHAKERCHI | As 5h | RAISE TO 170K | 8.77M || POT: 580,000
+[0:07:56] OBST | Qs 4s | | 4.91M ; ASHTON | As Qh | CALL 170K | 7.17M ; SHAKERCHI | Ac 5h | RAISE TO 170K | 8.77M || POT: 580,000
+[0:08:10] OBST | Qs 4s |  | 4.91M ; ASHTON | As Qh | CALL 170K | 7.17M ; SHAKERCHI | Ac 5h | RAISE TO 170K | 8.77M || POT: 580,000
+[0:08:18] OBST | Qs 4s | | 4.91M ; ASHTON | As Qh | CALL 170K | 7.17M ; SHAKERCHI | Ac 5h | RAISE TO 170K | 8.77M || POT: 580,000
+[0:08:32] OBST | Qs 4s | 3-BET TO 875K | 4.12M ; ASHTON | As Qh | CALL 170K | 7.17M ; SHAKERCHI | Ac 5h | RAISE TO 170K | 8.77M || POT: 1,375,000
+[0:08:34] OBST | Qs 4s | 3-BET TO 875K | 4.12M ; ASHTON | As Qh | CALL 170K | 7.17M || POT: 1,375,000
+[0:09:04] OBST | Qs 4s | 3-BET TO 875K | 4.12M ; ASHTON | As Qh | CALL | 7.17M || POT: 1,375
+[0:09:06] OBST | Qs 4s | 3-BET TO 875K | 4.12M ; ASHTON | As Qh | 4-BET TO 4.99M | 2.35M || POT: 6,195,000
+[0:09:14] OBST | Qs 4s | FOLD | 4.12M ; ASHTON | As Qh | +1.21M | 8.55M || POT: 6,195,000
+[0:09:16] OBST | Qs 4s | | 4.12M ; ASHTON | As Qh | | 8.55M || POT: 6,195,000
+[0:09:18] -
+[0:11:32] ASHTON | Jh Th 4d | ?? | 8.23M ; RAST | 6d 7c 3s | ?? | 4.68M || POT: 300,000
+[0:11:34] TONG | Qs 8h / 2h ?? | ?? ; RAST | 6d ?? / 7c 3s ?? | BRINGS IN 50,000 | 4.68M || POT: 300,000
+[0:11:36] TABLE: HEADER: LIMITS 200K/400K | ANTE 50K ; OBST 4,000,000 ; SHAKERCHI 7,700,000 ; RAST 4,775,000 ; ASHTON 8,275,000 ; TONG 4,950,000 ||  2023 WSOP $50K PPC - FINAL TABLE / SEVEN CARD STUD
+[0:11:36] TONG | Qs ?? / 8h 2h | | 4.9M ; RAST | 6d ?? / 7c 3s | BRINGS IN 50,000 | 4.68M || POT: 300,000
+[0:11:38] OBST | Ac Qd / Jс ?? ; TONG | Qs 8h / 2h ?? | FOLD | 4.9M ; RAST | 6d 7c / 3s ?? | BRINGS IN 50,000 | 4.68M ; OBST | Ac / Qd Js ; TONG | Qs / 8h 2h | FOLD | 4.9M ; RAST | 6d / 7c 3s | BRINGS IN 50,000 | 4.68M || POT: 300,000
+[0:11:40] OBST | Ac ?? ?? / Qd Js ?? ; RAST | 6d ?? ?? / 7c 3s ?? | BRINGS IN 50,000 | 4.68M || POT: 300,000
+[0:11:42] OBST | Ac Qd / Js ?? ?? ?? ?? | | 3.95M ; RAST | 6d ?? ?? ?? ?? | BRINGS IN 50,000 | 4.68M ; OBST | Ac Qd Js | | 3.95M ; RAST | 7c 3s | BRINGS IN 50,000 | 4.68M || POT: 300,000
+[0:11:44] OBST | Ac ?? ?? / Qd Js ?? ?? | | 3.95M ; RAST | 6d ?? ?? / 7c 3s ?? | BRINGS IN 50,000 | 4.68M || POT: 300,000
+[0:11:46] SHAKERCHI | 8c / Ts 9s ; OBST | Ac Qd Js | COMPLETES 200K | 3.75 ; RAST | 6d 7c 3s | BRINGS IN 50,000 | 4.68M || POT: 500,000
+[0:11:48] SHAKERCHI | Ts 9s ; OBST | Ac Qd Js | COMPLETES 200K | 3.75M ; RAST | 6d 7c 3s | BRINGS IN 50,000 | 4.68M || POT: 500,000
+[0:11:50] SHAKERCHI | 8c Ts 9s | RAISE TO 400K | 7.25M ; OBST | Ac Qd Js | COMPLETES 200K | 3.75M ; RAST | 6d 7c 3s | BRINGS IN 50,000 | 4.68M || POT: 900,000
+[0:11:52] SHAKERCHI | 8c Ts 9s | RAISE TO 400K | 7.25M ; OBST | Ac Qd Js | COMPLETES 200K | 3.75M || POT: 900,000
+[0:11:54] SHAKERCHI | Ts 9s | RAISE TO 400K | 7.25M ; OBST | Qd Js | COMPLETES 200K | 3.75M || POT: 900,000
+[0:11:56] SHAKERCHI | 8c ?? ?? ?? / Ts 9s ?? ?? | RAISE TO 400K | 7.25M ; OBST | Ac ?? ?? ?? / Qd Js ?? ?? | COMPLETES 200K | 3.75M || POT: 900,000
+[0:11:58] SHAKERCHI | Ts 9s | RAISE TO 400K | 7.25M ; OBST | Qd Js | CALL 200K | 3.55M || POT: 1,100,000
+[0:12:00] SHAKERCHI | 8c Ts 9s || 7.25M ; OBST | Ac Qd Js || 3.55M || POT: 1,100,000
+[0:12:02] -
+[0:12:06] SHAKERCHI | 8c 4c / Ts 9s | | 7.25M ; OBST | Ac Kc / Qd Js | | 3.55M || POT: 1,100,000
+[0:12:08] SHAKERCHI | 8c 4c / Ts 9s || 7.25M ; OBST | Ac Kc / Qd Js || 3.55M || POT: 1,100,000
+[0:12:14] SHAKERCHI | 8c 4c / Ts 9s | | 7.25M ; OBST | Ac Kc / Qd Js | CHECK | 3.55M || POT: 1,100,000
+[0:12:16] SHAKERCHI | 8c 4c / Ts 9s | BET 200K | 7.05M ; OBST | Ac Kc / Qd Js | CHECK | 3.55M || POT: 1,300,000
+[0:12:24] SHAKERCHI | Ts 9s / 8c 4c | BET 200K | 7.05M ; OBST | Qd Js / Ac Kc | CALL 200K || POT: 1,500,000
+[0:12:26] -
+[0:12:30] SHAKERCHI | 8c 4c 7h / Ts 9s || 7.05M ; OBST | Ac Kc 5s / Qd Js || 3.35M || POT: 1,500,000
+[0:12:34] SHAKERCHI | 8c 4c 7h / Ts 9s ?? | | 7.05M ; OBST | Ac Kc 5s / Qd Js ?? | CHECK | 3.35M || POT: 1,500,000
+[0:12:36] SHAKERCHI | 8c 4c 7h / Ts 9s | | 7.05M ; OBST | Ac Kc 5s / Qd Js | CHECK | 3.35M || POT: 1,500,000
+[0:12:38] SHAKERCHI | 8c 4c 7h / Ts 9s ?? | BET 400K ; OBST | Ac Kc 5s / Qd Js ?? | CHECK | 3.35M || POT: 1,900,000
+[0:12:40] SHAKERCHI | 8c 4c 7h / Ts 9s | BET 400K | 6.65M ; OBST | Ac Kc 5s / Qd Js | CHECK | 3.35M || POT: 1,900,000
+[0:12:52] SHAKERCHI | Ts 9s / 8c 4c 7h | BET 400K | 6.65M ; OBST | Qd Js / Ac Kc 5s | CALL 400K || POT: 2,300,000
+[0:12:54] SHAKERCHI | 8c 4c 7h / Ts 9s || 6.65M ; OBST | Ac Kc 5s / Qd Js || 2.95M || POT: 2,300,000
+[0:12:56] -
+[0:12:58] SHAKERCHI | 8c 4c 7h 6c / Ts 9s | | 6.65M ; OBST | Ac Kc 5s 2d / Qd Js | | 2.95M || POT: 2,300,000
+[0:13:00] SHAKERCHI | 8c 4c 7h 6c / Ts 9s || 6.65M ; OBST | Ac Kc 5s 2d / Qd Js || 2.95M || POT: 2,300,000
+[0:13:02] SHAKERCHI | 8c 4c 7h 6c / Ts 9s || 6.65M ; OBST | Ac Kc 5s 2d / Qd Js || 2.95M ; SHAKERCHI | Ts 9s | | 6.65M ; OBST | Qd Js | CHECK | 2.95M || POT: 2,300,000
+[0:13:04] SHAKERCHI | 8c 4c 7h 6c / Ts 9s ?? | | 6.65M ; OBST | Ac Kc 5s 2d / Qd Js ?? | CHECK | 2.95M || POT: 2,300,000
+[0:13:08] SHAKERCHI | 8c 4c 7h 6c / Ts 9s ?? ?? | BET 400K | 6.25M ; OBST | Ac Kc 5s 2d / Qd Js ?? ?? | CHECK | 2.95M || POT: 2,700,000
+[0:13:12] SHAKERCHI | 8c 4c 7h 6c / Ts 9s | BET 400K | 6.25M ; OBST | Ac Kc 5s 2d / Qd Js | CHECK | 2.95M || POT: 2,700,000
+[0:13:16] SHAKERCHI | TOP ROW: 8c 4c 7h 6c / BOTTOM ROW: Ts 9s ?? | BET 400K | 6.25M ; OBST | TOP ROW: Ac Kc 5s 2d / BOTTOM ROW: Qd Js ?? | CHECK | 2.95M || POT: 2,700,000
+[0:13:18] SHAKERCHI | 8c 4c 7h 6c / Ts 9s ?? | BET 400K | 6.25M ; OBST | Ac Kc 5s 2d / Qd Js ?? | CHECK | 2.95M || POT: 2,700,000
+[0:13:28] SHAKERCHI | 8c 4c 7h 6c / Ts 9s | BET 400K | 6.25M ; OBST | Ac Kc 5s 2d / Qd Js | CHECK | 2.95M || POT: 2,700,000
+[0:13:30] SHAKERCHI | 8c 4c 7h 6c / Ts 9s ?? ?? | BET 400K | 6.25M ; OBST | Ac Kc 5s 2d / Qd Js ?? ?? | CHECK | 2.95M || POT: 2,700,000
+[0:13:32] SHAKERCHI | 8c 4c 7h 6c / Ts 9s ?? | BET 400K | 6.25M ; OBST | Ac Kc 5s 2d / Qd Js ?? | CHECK | 2.95M || POT: 2,700,000
+[0:13:34] SHAKERCHI | 8c 4c 7h 6c / Ts 9s | BET 400K | 6.25M ; OBST | Ac Kc 5s 2d / Qd Js | CALL 400K | 2.55M || POT: 3,100,000
+[0:13:36] SHAKERCHI | 8c 4c 7h 6c / Ts 9s || 6.25M ; OBST | Ac Kc 5s 2d / Qd Js || 2.55M || POT: 3,100,000
+[0:13:38] SHAKERCHI | 8c 4c 7h 6c / Ts 9s Qc | | 6.25M ; OBST | Ac Kc 5s 2d / Qd Js Ad | | 2.55M || POT: 3,100,000
+[0:13:40] SHAKERCHI | TOP ROW: 8c 4c 7h 6c / BOTTOM ROW: Ts 9s Qc | | 6.25M ; OBST | TOP ROW: Ac Kc 5s 2d / BOTTOM ROW: Qd Js Ad | | 2.55M || POT: 3,100,000
+[0:13:42] SHAKERCHI | 8c 4c 7h 6c / Ts 9s Qc || 6.25M ; OBST | Ac Kc 5s 2d / Qd Js Ad || 2.55M || POT: 3,100,000
+[0:13:50] SHAKERCHI | 8c 4c 7h 6c / Ts 9s Qc | | 6.25M ; OBST | Ac Kc 5s 2d / Qd Js Ad | CHECK | 2.55M || POT: 3,100,000
+[0:13:58] SHAKERCHI | 8c 4c 7h 6c / Ts 9s Qc | | 6.25M ; OBST | Ac Kc 5s 2d / Qd Js Ad | CHECK | 2.55M || POT: 3
+[0:14:00] SHAKERCHI | 8c 4c 7h 6c / Ts 9s Qc | BET 400K | 5.85M ; OBST | Ac Kc 5s 2d / Qd Js Ad | CHECK | 2.55M || POT: 3,500,000
+[0:14:06] SHAKERCHI | 8c 4c 7h 6c / Ts 9s Qc | BET 400K | 5.85M ; OBST | Ac Kc 5s 2d / Qd Js Ad | C | 2.55M || POT: 3
+[0:14:08] SHAKERCHI | 8c 4c 7h 6c / Ts 9s Qc | BET 400K | 5.85M ; OBST | Ac Kc 5s 2d / Qd Js Ad | CALL 400K | 2.15M || POT: 3,900,000
+[0:14:10] SHAKERCHI | 8c 4c 7h 6c / Ts 9s Qc | | 9.75M ; OBST | Ac Kc 5s 2d / Qd Js Ad | | 2.15M || POT: 3,900,000
+[0:14:12] SHAKERCHI | 8c 4c 7h 6c / Ts 9s Qc | ✓ | 9.75M ; OBST | Ac Kc 5s 2d / Qd Js Ad | | 2.15M || POT: 3,900,000
+[0:14:14] SHAKERCHI | 8c 4c 7h 6c / Ts 9s Tc / ACTION: check mark | 9.75M ; OBST | Ac Kc 5s 2d / Td Js Ad | | 2.15M || POT: 3,900,000
+[0:14:16] SHAKERCHI | Ts 9s ?? | ... | 9.75M ; OBST | 0d Js Ad | ... | 2.15M ; SHAKERCHI | TOP ROW: 8c 4c 7h 6c / BOTTOM ROW: Ts 9s ?? | | 9.75M ; OBST | TOP ROW: Ac Kc 5s 2d / BOTTOM ROW: 9d Js Ad | | 2.15M || POT: 3,900,000
+[0:14:18] TABLE: HEADER: LIMITS 200K/400K | ANTE 50K ; OBST 2,150,000 ; SHAKERCHI 9,750,000 ; RAST 4,675,000 ; ASHTON 8,225,000 ; TONG 4,900,000 ||  ard
+[0:14:18] -
+[0:14:46] RAST | 8c 9d 8h ?? ; SHAKERCHI | 2c Js Jc ?? | BRINGS IN | 50,000 || POT: 300,000
+[0:14:48] TABLE: HEADER: LIMITS 200K/400K | ANTE 50K ; OBST 2,550,000 ; SHAKERCHI 11,150,000 ; RAST 4,425,000 ; ASHTON 6,925,000 ; TONG 4,650,000 ||  2023 WSOP $50K PPC - FINAL TABLE / SEVEN CARD STUD
+[0:14:48] RAST | 8c 9d / 8h ?? | | 4.38M ; SHAKERCHI | 2c Js / Jc ?? | BRINGS IN 50,000 | 11.1M || POT: 300,000
+[0:14:50] RAST | 8c ?? ?? ?? / 9d 8h ?? ?? | | 4.38M ; SHAKERCHI | 2c ?? ?? ?? / Js Jc ?? ?? | BRINGS IN 50,000 | 11.1M || POT: 300,000
+[0:14:52] RAST | 8c 9d / 8h ?? | | 4.38M ; SHAKERCHI | 2c ?? / Js Jc ?? | BRINGS IN 50,000 | 11.1M || POT: 300,000
+[0:14:54] ASHTON | 4s / Qs Ts ; RAST | 8c / 9d 8h | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c / Js Jc | BRINGS IN 50,000 | 11.1M || POT: 500,000
+[0:14:56] ASHTON | 4s / Qs Ts | | 6.88M ; RAST | 8c / 9d 8h | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c / Js Jc | BRINGS IN 50,000 | 11.1M || POT: 500,000
+[0:15:02] ASHTON | 4s ?? ?? / Qs Ts ?? ?? | | 6.88M ; RAST | 8c ?? ?? / 9d 8h ?? ?? | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c ?? ?? / Js Jc ?? | BRINGS IN 50,000 | 11.1M || POT: 500,000
+[0:15:04] ASHTON | 4s ?? ?? ?? / Qs Ts ?? ?? | | 6.88M ; RAST | 8c ?? ?? ?? / 9d 8h ?? ?? | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c ?? ?? ?? / Js Jc ?? ?? | BRINGS IN 50,000 | 11.1M || POT: 500,000
+[0:15:06] ASHTON | 4s / Qs Ts | | 6.88M ; RAST | 8c / 9d 8h | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c / Js Jc | BRINGS IN 50,000 | 11.1M || POT: 500,000
+[0:15:08] ASHTON | 4s ?? | | 6.88M ; RAST | 8c ?? | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c ?? | BRINGS IN 50,000 | 11.1M || POT: 500,000
+[0:15:10] ASHTON | 4s ?? ?? ?? / Qs Ts ?? ?? | | 6.88M ; RAST | 8c ?? ?? ?? / 9d 8h ?? ?? | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c ?? ?? ?? / Js Jc ?? ?? | BRINGS IN 50,000 | 11.1M || POT: 500,000
+[0:15:12] ASHTON | 4s ?? ?? ?? ?? ?? | | 6.88M ; RAST | 8c ?? ?? ?? ?? ?? | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c ?? ?? ?? ?? ?? | BRINGS IN 50,000 | 11.1M || POT: 500,000
+[0:15:14] TONG | 8d ?? ?? ?? / Qd 3c ?? ?? ; ASHTON | 4s ?? ?? ?? / Qs Ts ?? ?? | CALL 200K | 6.68M ; RAST | 8c ?? ?? ?? / 9d 8h ?? ?? | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c ?? ?? ?? / Js Jc ?? ?? | BRINGS IN 50,000 | 11.1M || POT: 700,000
+[0:15:16] OBST | Qh Tc ; TONG | 8d | FOLD | 4.6M ; ASHTON | 4s | CALL 200K | 6.68M ; RAST | 8c | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c | BRINGS IN 50,000 | 11.1M ; OBST | Qh Tc ; TONG | 8d / Qd 3c | FOLD | 4.6M ; ASHTON | 4s / Qs Ts | CALL 200K | 6.68M ; RAST | 8c / 9d 8h | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c / Js Jc | BRINGS IN 50,000 | 11.1M || POT: 700,000
+[0:15:18] OBST | Th / Qh Tc ; ASHTON | 4s / Qs Ts | CALL 200K | 6.68M ; RAST | 8c / 9d 8h | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c / Js Jc | BRINGS IN 50,000 | 11.1M || POT: 700,000
+[0:15:20] OBST | Th Qh Tc | | 2.5M ; ASHTON | 4s Qs Ts | CALL 200K | 6.68M ; RAST | 8c 9d 8h | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c Js Jc | BRINGS IN 50,000 | 11.1M || POT: 700,000
+[0:15:22] OBST | Th Qh Tc?? | | 2.5M ; OBST | Th / Qh Tc | | 2.5M ; ASHTON | 4s / Qs Ts | CALL 200K | 6.68M ; RAST | 8c / 9d 8h | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c / Js Jc | BRINGS IN 50,000 | 11.1M || POT: 700,000
+[0:15:24] OBST | Th Qh Tc?? | | 2.5M ; ASHTON | 4s Qs Ts | CALL 200K | 6.68M ; RAST | 8c 9d 8h | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c Js Jc | BRINGS IN 50,000 | 11.1M || POT: 700,000
+[0:15:26] OBST | Th Qh Tc?? | — | 2.5M ; ASHTON | 4s Qs Ts | CALL 200K | 6.68M ; RAST | 8c 9d 8h | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c Js Jc | BRINGS IN 50,000 | 11.1M || POT: 700,000
+[0:15:28] OBST | Th ?? / Qh Tc | | 2.5M ; ASHTON | 4s ?? / Qs Ts | CALL 200K | 6.68M ; RAST | 8c ?? / 9d 8h | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c ?? / Js Jc | BRINGS IN 50,000 | 11.1M || POT: 700,000
+[0:15:30] OBST | Th Qh / Qh Tc | RAISE TO 400K | 2.1M ; ASHTON | 4s / Qs Ts | CALL 200K | 6.68M ; RAST | 8c / 9d 8h | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c / Js Jc | BRINGS IN 50,000 | 11.1M || POT: 1,100,000
+[0:15:32] OBST | Th / Qh Tc | RAISE TO 400K | 2.1M ; ASHTON | 4s / Qs Ts | CALL 200K | 6.68M ; RAST | 8c / 9d 8h | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c / Js Jc | BRINGS IN 50,000 | 11.1M || POT: 1,100,000
+[0:15:34] OBST | Th Qh / Tc | RAISE TO 400K | 2.1M ; ASHTON | 4s Qs Ts | CALL 200K | 6.68M ; RAST | 8c 9d 8h | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c Js Jc | BRINGS IN 50,000 | 11.1M || POT: 1,100,000
+[0:15:36] OBST | Th Qh Tc | RAISE TO 400K | 2.1M ; ASHTON | 4s Qs Ts | CALL 200K | 6.68M ; RAST | 8c 9d 8h | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c Js Jc | BRINGS IN 50,000 | 11.1M || POT: 1,100,000
+[0:15:38] OBST | Th Kh / Qh Tc | RAISE TO 400K | 2.1M ; ASHTON | 4s / Qs Ts | CALL 200K | 6.68M ; RAST | 8c / 9d 8h | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c | BRINGS IN 50,000 | 11.1M || POT: 1,100,000
+[0:15:40] OBST | Th / Qh Tc | RAISE TO 400K | 2.1M ; ASHTON | 4s / Qs Ts | CALL 200K | 6.68M ; RAST | 8c / 9d 8h | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c / Js Jc | BRINGS IN 50,000 | 11.1M || POT: 1,100,000
+[0:15:44] OBST | Th / Qh Tc | RAISE TO 400K | 2.1M ; ASHTON | 4s / Qs Ts | CALL 200K | 6.68M ; RAST | 8c / 9d 8h | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c / Js Jc | RE-RAISE TO 600K | 10.5M || POT: 1,650,000
+[0:15:48] OBST | Qh Tc | RAISE TO 400K | 2.1M ; ASHTON | Qs Ts | CALL 200K | 6.68M ; RAST | 9d 8h | COMPLETES 200K | 4.18M ; SHAKERCHI | Js Jc | RE-RAISE TO 600K | 10.5M || POT: 1,650,000
+[0:15:54] OBST | Th Qh Tc | RAISE TO 400K | 2.1M ; ASHTON | 4s Qs Ts | CALL 200K | 6.68M ; RAST | 8c 9d 8h | COMPLETES 200K | 4.18M ; SHAKERCHI | 2c Js Jc | RE-RAISE TO 600K | 10.5M || POT: 1,650,000
+[0:15:56] OBST | Th Qh Tc | RAISE TO 400K | 2.1M ; ASHTON | 4s Qs Ts | CALL 200K | 6.68M ; RAST | 8c 9d 8h | FOLD | 4.18M ; SHAKERCHI | 2c Js Jc | RE-RAISE TO 600K | 10.5M || POT: 1,650,000
+[0:15:58] OBST | Qh Tc / Th | RAISE TO 400K | 2.1M ; ASHTON | Qs Ts / 4s | CALL 200K | 6.68M ; SHAKERCHI | Js Jc / 2c | RE-RAISE TO 600K | 10.5M || POT: 1,650,000
+[0:16:00] OBST | Th Qh / Th? ... ; OBST | Qh Tc | RAISE TO 400K | 2.1M ; ASHTON | 4s | Qs Ts | CALL 200K | 6.68M ; SHAKERCHI | 2c | Js Jc | RE-RAISE TO 600K | 10.5M ; OBST | Th / Qh Tc | RAISE TO 400K | 2.1M ; ASHTON | 4s / Qs Ts | CALL 200K | 6.68M ; SHAKERCHI | 2c / Js Jc | RE-RAISE TO 600K | 10.5M || POT: 1,650,000
+[0:16:02] OBST | Qh Th | RAISE TO 400K | 2.1M ; ASHTON | 4s Qs Ts | CALL 200K | 6.68M ; SHAKERCHI | 2c Js Jc | RE-RAISE TO 600K | 10.5M || POT: 1,650,000
+[0:16:04] OBST | Th Qh / Tc | RAISE TO 400K | 2.1M ; ASHTON | 4s Qs / Ts | CALL 200K | 6.68M ; SHAKERCHI | 2c Js / Jc | RE-RAISE TO 600K | 10.5M || POT: 1,650,000
+[0:16:06] OBST | Qh Th | RAISE TO 400K | 2.1M ; ASHTON | Qs 4s | CALL 200K | 6.68M ; SHAKERCHI | Js Jc | RE-RAISE TO 600K | 10.5M || POT: 1,650,000
+[0:16:08] OBST | Th Qh | RAISE TO 400K | 2.1M ; ASHTON | 4s Qs | CALL 200K | 6.68M ; SHAKERCHI | 2c Js | RE-RAISE TO 600K | 10.5M || POT: 1,650,000
+[0:16:10] OBST | Th Qh Tc | RAISE TO 400K | 2.1M ; ASHTON | 4s Qs Ts | CALL 200K | 6.68M ; SHAKERCHI | 2c Js Jc | RE-RAISE TO 600K | 10.5M || POT: 1,650,000
+[0:16:12] OBST | Th / Qh Tc | RAISE TO 400K | 2.1M ; ASHTON | 4s / Qs Ts | CALL 200K | 6.68M ; SHAKERCHI | 2c / Js Jc | RE-RAISE TO 600K | 10.5M || POT: 1,650,000
+[0:16:14] OBST | Qh Tc | RAISE TO 400K | 2.1M ; ASHTON | 4s Qs Ts | CALL 200K | 6.68M ; SHAKERCHI | 2c Js Jc | RE-RAISE TO 600K | 10.5M || POT: 1,650,000
+[0:16:16] OBST | Th Qh / ?? | RAISE TO 400K | 2.1M ; ASHTON | 4s Qs | CALL 200K | 6.68M ; SHAKERCHI | 2c Js | RE-RAISE TO 600K | 10.5M || POT: 1,650,000
+[0:16:18] OBST | Qh Th / ?? ?? | RAISE TO 400K | 2.1M ; ASHTON | 4s ?? / Qs Ts | CALL 200K | 6.68M ; SHAKERCHI | 2c ?? / Js Jc | RE-RAISE TO 600K | 10.5M || POT: 1,650,000
+[0:16:20] OBST | Qh Th / Tc ?? | RAISE TO 400K | 2.1M ; ASHTON | 4s / Qs Ts | CALL 200K | 6.68M ; SHAKERCHI | 2c / Js Jc | RE-RAISE TO 600K | 10.5M || POT: 1,650,000
+[0:16:22] OBST | Th Qh Tc | RAISE TO 400K | 2.1M ; ASHTON | 4s Qs Ts | FOLD | 6.68M ; SHAKERCHI | 2c Js Jc | RE-RAISE TO 600K | 10.5M || POT: 1,650,000
+[0:16:24] OBST | Th Qh Tc | RAISE TO 400K | 2.1M ; SHAKERCHI | 2c Js Jc | RE-RAISE TO 600K | 10.5M || POT: 1,650,000
+[0:16:30] OBST | Qh Th / Tc ?? ?? | CALL 200K | 1.9M ; SHAKERCHI | Js Jc / 2c ?? ?? ?? | RE-RAISE TO 600K | 10.5M || POT: 1,850,000
+[0:16:32] OBST | Th Qh / Tc ?? || 1.9M ; SHAKERCHI | 2c Js / Jc ?? || 10.5M || POT: 1,850,000
+[0:16:34] -
+[0:16:38] OBST | Th 6c / Qh Tc | | 1.9M ; SHAKERCHI | 2c 4h / Js Jc | | 10.5M || POT: 1,850,000
+[0:16:40] OBST | Th 6c / Qh Tc || 1.9M ; SHAKERCHI | 2c 4h / Js Jc || 10.5M || POT: 1,850,000
+[0:16:42] OBST | Th 6c / Qh Tc | CHECK | 1.9M ; SHAKERCHI | 2c 4h / Js Jc | | 10.5M || POT: 1,850,000
+[0:16:44] OBST | Qh Tc / Th 6c ... wait, need to structure per the rules: two rows of cards for each box. ; OBST | TOP ROW: Th 6c / BOTTOM ROW: Qh Tc | CHECK | 1.9M ; SHAKERCHI | TOP ROW: 2c 4h / BOTTOM ROW: Js Jc | BET 200K | 10.3M || POT: 2,050,000
+[0:16:46] OBST | TOP ROW: Th 6c / BOTTOM ROW: Qh Tc | CHECK | 1.9M ; SHAKERCHI | TOP ROW: 2c 4h / BOTTOM ROW: Js Jc | BET 200K | 10.3M || POT: 2,050,000
+[0:16:48] OBST | Th 6c / Qh Tc | CHECK | 1.9M ; SHAKERCHI | 2c 4h / Js Jc | BET 200K | 10.3M || POT: 2,050,000
+[0:16:56] OBST | Qh Tc / Th 6c | CHECK | 1.9M ; SHAKERCHI | Js Jc / 2c 4h | BET 200K | 10.3M || POT: 2,050,000
+[0:17:00] OBST | Qh Tc / Th 6c ; SHAKERCHI | Js Jc / 2c 4h | BET 200K | 10.3M || POT: 2
+[0:17:02] -
+[0:17:06] OBST | Th 6c Kc / Qh Tc ?? || 1.7M ; SHAKERCHI | 2c 4h 7h / Js Jc ?? || 10.3M || POT: 2,250,000
+[0:17:10] OBST | Th 6c Kc / Qh Tc || 1.7M ; SHAKERCHI | 2c 4h 7h / Js Jc || 10.3M || POT: 2,250,000
+[0:17:16] OBST | Th 6c Kc / Qh Tc | CHECK | 1.7M ; SHAKERCHI | 2c 4h 7h / Js Jc | | 10.3 || 
+[0:17:18] OBST | Th 6c Kc / Qh Tc | CHECK | 1.7M ; SHAKERCHI | 2c 4h 7h / Js Jc | BET 400K | 9.9M || POT: 2,650,000
+[0:17:26] OBST | Th 6c Kc / Qh Tc ?? | CHECK | 1.7M ; SHAKERCHI | 2c 4h 7h / Js Jc ?? | BET 400K | 9.9M || POT: 2,650,000
+[0:17:32] OBST | Qh Td / Th 6c Kc? Let me re-read carefully. ; OBST | Th 6c Kc / Qh Tc | CHECK | 1.7M ; SHAKERCHI | 2c 4h 7h / Js Jc | BET 400K | 9.9M || POT: 2,650,000
+[0:17:34] OBST | Th 6c Kc / Qh Tc | CHECK | 1.7M ; SHAKERCHI | 2c 4h 7h / Js Jc | BET 400K | 9.9M || POT: 2,650,000
+[0:17:42] OBST | Th 6c Kc / Qh Tc || 1.7M ; SHAKERCHI | 2c 4h 7h / Js Jc | BET 400K | 9.9M || POT: 2
+[0:17:44] OBST | Th 6c Kc / Qh Tc ?? | CALL | 1.3M ; SHAKERCHI | 2c 4h 7h / Js Jc ?? | BET 4 | 9.9M || POT: 3,050,000
+[0:17:46] -
+[0:17:50] OBST | TOP ROW: Th 6c Kc Ah / BOTTOM ROW: Qh Tc ?? | | 1.3M ; SHAKERCHI | TOP ROW: 2c 4h 7h 6h / BOTTOM ROW: Js Jc ?? | | 9.9M || POT: 3,050,000
+[0:17:52] OBST | Th 6c Kc Ah / Qh Tc ?? || 1.3M ; SHAKERCHI | 2c 4h 7h 6h / Js Jc ?? || 9.9M || POT: 3,050,000
+[0:17:58] OBST | Th 6c Kc Ah / Qh Tc ?? ?? | CHECK | 1.3M ; SHAKERCHI | 2c 4h 7h 6h / Js Jc ?? ?? | | 9.9M || POT: 3,050,000
+[0:18:00] OBST | Qh Tc / Th 6c Kc Ah | CHECK | 1.3M ; SHAKERCHI | Js Jc / 2c 4h 7h 6h | BET 400K | 9.5M || POT: 3,450,000
+[0:18:02] OBST | Th 6c Kc Ah / Qh Tc ?? | CHECK | 1.3M ; SHAKERCHI | 2c 4h 7h 6h / Js Jc ?? | BET 400K | 9.5M || POT: 3,450,000
+[0:18:08] OBST | Th 6c Kc Ah / Qh Tc ?? ?? | CHECK | 1.3M ; SHAKERCHI | 2c 4h 7h 6h / Js Jc ?? ?? | BET 400K | 9.5M || POT: 3,450,000
+[0:18:14] OBST | Qh Td / Ah Kc 6c Th... ; OBST | Th 6c Kc Ah / Qh Tc ?? | CHECK | 1.3M ; SHAKERCHI | 2c 4h 7h 6h / Js Jc ?? | BET 400K | 9.5M || POT: 3,450,000
+[0:18:16] OBST | Qh Tc | CHECK | 1.3M ; SHAKERCHI | Js Jc | BET 400K | 9.5M || POT: 3,450,000
+[0:18:18] OBST | TOP ROW: Th 6c Kc Ah / BOTTOM ROW: Qh Tc ?? | CALL 400K | 900K ; SHAKERCHI | TOP ROW: 2c 4h 7h 6h / BOTTOM ROW: Js Jc ?? | BET 400K | 9.5M || POT: 3,850,000
+[0:18:20] OBST | Th 6c Kc Ah / Qh Tc ?? || 900K ; SHAKERCHI | 2c 4h 7h 6h / Js Jc ?? || 9.5M || POT: 3,850,000
+[0:18:22] OBST | Th 6c Kc Ah / Qh Tc ?? ?? || 900K ; SHAKERCHI | 2c 4h 7h 6h / Js Jc ?? ?? || 9.5M || POT: 3,850,000
+[0:18:24] OBST | Qh Tc || 900K ; SHAKERCHI | Jc Js || 9.5M || POT: 3,850,000
+[0:18:26] OBST | Th 6c Kc Ah / Qh Tc 6d 100% | | 900K ; SHAKERCHI | 2c 4h 7h 6h / Js Jc 9c 0% | | 9.5M || POT: 3,850,000
+[0:18:28] OBST | TOP ROW: Th 6c Kc Ah / BOTTOM ROW: Qh Tc 6d || 900K ; SHAKERCHI | TOP ROW: 2c 4h 7h 6h / BOTTOM ROW: Js Jc 9c || 9.5M || POT: 3,850,000
+[0:18:30] OBST | Th 6c Kc Ah / Qh Tc 6d || 900K ; SHAKERCHI | 2c 4h 7h 6h / Js Jc 9c || 9.5M || POT: 3,850,000
+[0:18:34] OBST | Ts Ks 6c Ac / Qh Tc 6d || 900K ; OBST | TOP ROW: Th 6c Kc Ah / BOTTOM ROW: Qh Tc 6d || 900K ; SHAKERCHI | TOP ROW: 2c 4h 7h 6h / BOTTOM ROW: Js Jc 9c || 9.5M || POT: 3,850,000
+[0:18:36] OBST | Ah Kc 6d 6h / Qh Tc... ; OBST | TOP ROW: Th 6c Kc Ah / BOTTOM ROW: Qh Tc 6d || 900K ; SHAKERCHI | TOP ROW: 2c 4h 7h 6h / BOTTOM ROW: Js Jc 9c || 9.5M || POT: 3,850,000
+[0:18:38] OBST | Th 6c Kc Ah / Qh Tc 6d || 900K ; SHAKERCHI | 2c 4h 7h 6h / Js Jc 9c || 9.5M || POT: 3,850,000
+[0:18:40] OBST | Th 6c Kc Ah / Qh Tc 6d | CHECK | 900K ; SHAKERCHI | 2c 4h 7h 6h / Js Jc 9c | | 9.5M || POT: 3,850,000
+[0:18:42] OBST | Th 6c Kc Ah / 0h Tc 6d | +2.2M | 4.75M ; SHAKERCHI | 2c 4h 7h 6h / Js Jc 9c | CHECK | 9.5M || POT: 3,850,000
+[0:18:44] OBST | Th 6c Kc Ah / Qh Tc 6d | +2.2M | 4.75M ; SHAKERCHI | 2c 4h 7h 6h / Js Jc 9c | | 9.5M || POT: 3,850,000
+[0:18:56] -
+[0:19:00] TABLE: HEADER: LIMITS 200K/400K | ANTE 50K ; OBST 4,750,000 ; SHAKERCHI 9,500,000 ; RAST 4,175,000 ; ASHTON 6,675,000 ; TONG 4,600,000 || 
+[0:19:36] TABLE: HEADER: LIMITS 200K/400K ; OBST 4,750,000 ; SHAKERCHI 9,500,000 D ; RAST 4,175,000 SB ; ASHTON 6,675,000 BB ; TONG 4,600,000 ||  2023 WSOP $50K PPC - FINAL TABLE / OMAHA HI/LO 8 OR BETTER
+[0:19:36] TONG | Ad Ts 3d 2s || POT: 300,000
+[0:19:38] TONG | Ad Ts 3d 2s | | 4.6M || POT: 300,000
+[0:19:46] TONG | Ad Ts 3d 2s | | 4.6M || 
+[0:19:48] OBST | 8d 7d 5d 4d ; TONG | Ad Ts 3d 2s | RAISE TO 400K | 4.2M || POT: 700,000
+[0:19:50] OBST | 8d 7d 5d 4d | | 4.75M ; TONG | Ad Ts 3d 2s | RAISE TO 400K | 4.2M || POT: 700,000
+[0:19:56] SHAKERCHI | Jc 9s 9d 6s ; OBST | ?? ?? | FOLD ; TONG | Ad Ts 3d 2s | RAISE TO 400K | 4.2M || POT: 700,000
+[0:19:58] RAST | ?? ?? ?? ?? ; SHAKERCHI | Jc 9s 9d 6s | | 9.5M ; TONG | Ad Ts 3d 2s | RAISE TO 400K | 4.2M || POT: 700,000
+[0:20:00] RAST | As 8c 7s 5h ; TONG | Ad Ts 3d 2s | RAISE TO 400K | 4.2M || POT: 700,000
+[0:20:02] RAST | As 8c 7s 5h | | 4.08M ; TONG | Ad Ts 3d 2s | RAISE TO 400K | 4.2M || POT: 700,000
+[0:20:18] ASHTON | Kc Td 7c 5c ; RAST | | FOLD ; TONG | Ad Ts 3d 2s | RAISE TO 400K | 4.2M || POT: 700,000
+[0:20:20] ASHTON | Kc Td 7c 5c | | 6.48M ; TONG | Ad Ts 3d 2s | RAISE TO 400K | 4.2M || POT: 700,000
+[0:20:22] ASHTON | Kc Td 7c 5c | | 6.4 ; TONG | Ad Ts 3d 2s | RAISE TO 400K | 4.2M || 
+[0:20:24] -
+[0:20:28] ASHTON | Kc Td 7c 5c | | 6.28M ; TONG | Ad Ts 3d 2s | | 4.2M || BOARD: 3s 7h Ks ; POT: 900,000
+[0:20:32] ASHTON | Kc Td 7c 5c || 6.28M ; TONG | Ad Ts 3d 2s || 4.2M || BOARD: 3s 7h Ks ; POT: 900,000
+[0:20:34] ASHTON | Kc Td 7c 5c | CHECK | 6.28M ; TONG | Ad Ts 3d 2s | | 4.2M || BOARD: 3s 7h Ks ; POT: 900,000
+[0:20:36] ASHTON | Kc Td 7c 5c | CHECK | 6.28M ; TONG | Ad Ts 3d 2s | BET 200K | 4M || BOARD: 3s 7h Ks ; POT: 1,100,000
+[0:20:50] -
+[0:20:52] ASHTON | Kc Td 7c 5c | | 6.08M ; TONG | Ad Ts 3d 2s | | 4M || BOARD: 3s 7h Ks 8s ; POT: 1,300,000
+[0:20:56] ASHTON | Kc Td 7c 5c | 6.08M ; TONG | Ad Ts 3d 2s | 4M || BOARD: 3s 7h Ks 8s ; POT: 1,300,000
+[0:20:58] ASHTON | Kc Td 7c 5c | CHECK | 6.08M ; TONG | Ad Ts 3d 2s | | 4M || BOARD: 3s 7h Ks 8s ; POT: 1,300,000
+[0:21:04] ASHTON | Kc Td 7c 5c | CHECK | 6.08M ; TONG | Ad Ts 3d 2s | BET 400K | 3.6M || BOARD: 3s 7h Ks 8s ; POT: 1,700,000
+[0:21:12] -
+[0:21:14] ASHTON | Kc Td 7c 5c | CALL 400K | 5.68M ; TONG | Ad Ts 3d 2s | BET 400K | 3.6M || BOARD: 3s 7h Ks 8s Ah ; POT: 2,100,000
+[0:21:16] ASHTON | Kc Th 7c 5c || 5.68M ; TONG | Ad Ts 3d 2s || 3.6M || BOARD: 3s 7h Ks 8s Ah ; POT: 2,100,000
+[0:21:18] ASHTON | Kc Td 7c 5c | | 5.68M ; TONG | Ad Ts 3d 2s | | 3.6M || BOARD: 3s 7h Ks 8s Ah ; POT: 2,100,000
+[0:21:22] ASHTON | Kc Td 7c 5c || 5.68M ; TONG | Ad Ts 3d 2s || 3.6M || BOARD: 3s 7h Ks 8s Ah ; POT: 2,100,000
+[0:21:24] ASHTON | Kc Td 7c 5c | CHECK | 5.68M ; TONG | Ad Ts 3d 2s | | 3.6M || BOARD: 3s 7h Ks 8s Ah ; POT: 2,100,000
+[0:21:28] ASHTON | Kc Td 7c 5c | CHECK | 5.68M ; TONG | Ad Ts 3d 2s | BET 400K | 3.2M || BOARD: 3s 7h Ks 8s Ah ; POT: 2,500,000
+[0:21:30] ASHTON | Kc Td 7c 5c | CALL 400K | 5.28M ; TONG | Ad Ts 3d 2s | BET 400K | 3.2M || BOARD: 3s 7h Ks 8s Ah ; POT: 2,900,000
+[0:21:32] ASHTON | Kc Td 7c 5c | | 5.28M ; TONG | Ad Ts 3d 2s | | 3.2M || BOARD: 3s 7h Ks 8s Ah ; POT: 2,900,000
+[0:21:34] ASHTON | Kc Td 7c 5c | | 5.28M ; TONG | Ad Ts 3d 2s | SCOOPS +1.5M | 6.1M || BOARD: 3s 7h Ks 8s Ah ; POT: 2,900,000
+[0:21:38] -
+[0:22:42] TABLE: HEADER: LIMITS 200K / 400K | ANTE 50K ; OBST 6,550,000 ; SHAKERCHI 7,675,000 ; RAST 3,775,000 ; ASHTON 7,500,000 ; TONG 4,200,000 ||  PokerGOPlay.com
+[0:22:44] SHAKERCHI | 5s / 8s 6s ; OBST | Kc / 7c 3h | BRINGS IN 50,000 || POT: 300,000
+[0:22:46] RAST | 8h 3s 2c ; SHAKERCHI | 5s 8s 6s | COMPLETES 200K | 7.43M ; OBST | Kc 7c 3h | BRINGS IN 50,000 | 6.45M || POT: 500,000
+[0:22:48] RAST | 8h ?? ?? / 3s 2c | | 3.73M ; SHAKERCHI | 5s ?? ?? / 8s 6s | COMPLETES 200K | 7.43M ; OBST | Kc ?? ?? / 7c 3h | BRINGS IN 50,000 | 6.45M || POT: 500,000
+[0:22:50] RAST | 8h 3s 2c | | 3.73M ; SHAKERCHI | 5s 8s 6s | COMPLETES 200K | 7.43M ; OBST | Kc 7c 3h | BRINGS IN 50,000 | 6.45M || POT: 500,000
+[0:22:52] RAST | 8h ?? ?? / 3s 2c ?? ?? | | 3.73M ; SHAKERCHI | 5s ?? ?? ?? / 8s 6s ?? ?? | COMPLETES 200K | 7.43M ; OBST | Kc ?? ?? ?? / 7c 3h ?? ?? | BRINGS IN 50,000 | 6.45M || POT: 500,000
+[0:22:54] ASHTON | 2d Qd 7h ?? ?? ; RAST | 8h 3s 2c ?? ?? | CALL 200K | 3.53M ; SHAKERCHI | 5s 8s 6s ?? ?? | COMPLETES 200K | 7.43M ; OBST | Kc 7c 3h ?? ?? | BRINGS IN 50,000 | 6.45M || POT: 700,000
+[0:22:56] ASHTON | 2d ?? ?? ?? / Qd 7h ?? ?? ; RAST | 8h ?? ?? ?? / 3s 2c ?? ?? | CALL 200K | 3.53M ; SHAKERCHI | 5s ?? ?? ?? / 8s 6s ?? ?? | COMPLETES 200K | 7.43M ; OBST | Kc ?? ?? ?? / 7c 3h ?? ?? | BRINGS IN 50,000 | 6.45M || POT: 700,000
+[0:22:58] ASHTON | 2d / Qd 7h | | 7.45M ; RAST | 8h / 3s 2c | CALL 200K | 3.53M ; SHAKERCHI | 5s / 8s 6s | COMPLETES 200K | 7.43M ; OBST | Kc / 7c 3h | BRINGS IN 50,000 | 6.45M || POT: 700,000
+[0:23:00] TONG | 9d 8c ; ASHTON | 2d / Qd 7h | FOLD | 7.45M ; RAST | 8h / 3s 2c | CALL 200K | 3.53M ; SHAKERCHI | 5s / 8s 6s | COMPLETES 200K | 7.43M ; OBST | Kc / 7c 3h | BRINGS IN 50,000 | 6.45M || POT: 700,000
+[0:23:02] TONG | 5c ?? / 9d 8c ; RAST | 8h ?? / 3s 2c | CALL 200K | 3.53M ; SHAKERCHI | 5s ?? / 8s 6s | COMPLETES 200K | 7.43M ; OBST | Kc ?? / 7c 3h | BRINGS IN 50,000 | 6.45M || POT: 700,000
+[0:23:04] RAST | 8h 3s 2c | CALL 200K | 3.53M ; SHAKERCHI | 5s 8s 6s | COMPLETES 200K | 7.43M ; OBST | Kc 7c 3h | BRINGS IN 50,000 | 6.45M || POT: 700,000
+[0:23:06] RAST | 8h ??  3s 2c ?? | CALL 200K | 3.53M ; SHAKERCHI | 5s ??  8s 6s ?? | COMPLETES 200K | 7.43M || POT: 700,000
+[0:23:08] RAST | 8h ??  ?? / 3s 2c ?? || 3.53M ; SHAKERCHI | 5s ?? ?? ?? / 8s 6s ?? || 7.43M || POT: 700,000
+[0:23:10] -
+[0:23:14] RAST | 8h 6c / 3s 2c || 3.53M ; SHAKERCHI | 5s Jh / 8s 6s || 7.43M || POT: 700,000
+[0:23:20] -
+[0:23:26] RAST | 8h 6c / 3s 2c || 3.53M ; SHAKERCHI | 5s Jh / 8s 6s || 7.43M || POT: 700,000
+[0:23:30] RAST | TOP ROW: 8h 6c Js ?? / BOTTOM ROW: 3s 2c ?? | BET 200K | 3.33M ; SHAKERCHI | TOP ROW: 5s Jh Ks ?? / BOTTOM ROW: 8s 6s ?? | CALL 200K | 7.23M || POT: 1,100,000
+[0:23:32] RAST | 8h 6c Jс / 3s 2c | BET 400K | 2.93M ; SHAKERCHI | 5s Jh Ks / 8s 6s | CALL 400K | 6 || POT: 1,900,000
+[0:23:34] RAST | 8h 6c Js / 3s 2c ?? || 2.93M ; SHAKERCHI | 5s Jh Ks / 8s 6s ?? | | 6.83M || POT: 1,900,000
+[0:23:36] CARDS | ACTION | STACK ; ---|---|--- || 
+[0:23:38] -
+[0:23:40] RAST | 8h 6c / Jc... wait, reading carefully: ; RAST | 8h 6c Js Kd / 3s 2c ?? || 2.93M ; SHAKERCHI | 5s Jh Ks / 8s 6s ?? || 6.83M || POT: 1,900,000
+[0:23:42] RAST | 8h 6c Js 3c / 3s 2c ?? | BET 400K | 2.53M ; SHAKERCHI | 5s Jh Ks Kd / 8s 6s ?? | | 6.83M || POT: 2,300,000
+[0:23:44] RAST | 8h 6c Js 3c / 3s 2c ?? | +1.05M | 4.8 ; SHAKERCHI | 5s Jh Ks Kd / 8s 6s ?? | FOLD | 6.83M || POT: 2,300,000
+[0:23:46] RAST | 8h 6c Jh 3c / 3s 2c ?? | +1.05M | 4.83M ; SHAKERCHI | 5s Jh Ks Kd / 8s 6s ?? | | 6.83M || POT: 2,300,000
+[0:23:48] -
+[0:24:06]  || POT: $7.5M
+[0:24:20] -
+[0:24:22] RAST | 2d 4s 3d | | 4.53M ; SHAKERCHI | 3c As 6h | CALL 50,000 | 5.33M ; OBST | Kh 6s 3h | BRINGS IN 50,000 | 6.5M || POT: 350,000
+[0:24:24] TABLE: HEADER: LIMITS 200K / 400K | ANTE 50K ; OBST 6,600,000 ; SHAKERCHI 5,425,000 ; RAST 4,575,000 ; ASHTON 7,050,000 ; TONG 6,050,000 ||  2023 WSOP $50K PPC - FINAL TABLE  RAZZ
+[0:24:34] ASHTON | Kd ?? ?? ?? ; RAST | 2d 4s 3d | COMPLETES 200K | 4.33M ; SHAKERCHI | 3c As 6h | CALL 50,000 | 5.33M ; OBST | Kh 6s 3h | BRINGS IN 50,000 | 6.5M ; Correction to the first line, using the exact layout: ASHTON | Kd Tc 9c || POT: 550,000
+[0:24:36] TONG | 5h 4h ; ASHTON | Kd Tc 9c | FOLD | 7M ; RAST | 2d 4s 3d | COMPLETES 200K | 4.33M ; SHAKERCHI | 3c As 6h | CALL 50,000 | 5.33M ; OBST | Kh 6s 3h | BRINGS IN 50,000 | 6.5M || POT: 550,000
+[0:24:38] TONG | Js 5h 4h | ?? ; RAST | 2d 4s 3d | COMPLETES 200K | 4.33M ; SHAKERCHI | 3c As 6h | CALL 50,000 | 5.33M ; OBST | Kh 6s 3h | BRINGS IN 50,000 | 6.5M || POT: 550,000
+[0:24:40] RAST | 2d ?? ?? ?? / 4s 3d ?? ?? ?? | COMPLETES 200K | 4.33M ; SHAKERCHI | 3c ?? ?? ?? / As 6h ?? ?? ?? | CALL 50,000 | 5.33M ; OBST | Kh ?? ?? ?? / 6s 3h ?? ?? ?? | BRINGS IN 50,000 | 6.5M || POT: 550,000
+[0:24:42] RAST | 2d 4s 3d | COMPLETES 200K | 4.33M ; SHAKERCHI | 3c As 6h | CALL 50,000 | 5.33M ; OBST | Kh 6s 3h | FOLD | 6.5M || POT: 550,000
+[0:24:44] RAST | 2d 4s 3d ?? ?? / ?? ?? ?? ?? ?? | COMPLETES 200K | 4.33M ; SHAKERCHI | 3c As 6h ?? ?? / ?? ?? ?? ?? ?? | CALL 50,000 | 5.33M || POT: 550,000
+[0:24:46] RAST | 2d / 4s 3d | COMPLETES 200K | 4.33M ; SHAKERCHI | 3c / As 6h | RAISE TO 400K | 4.98M || POT: 900,000
+[0:24:48] RAST | 2d 4s 3d ?? ?? | COMPLETES 200K | 4.33M ; SHAKERCHI | 3c As 6h ?? ?? | RAISE TO 400K | 4.98M || POT: 900,000
+[0:24:50] RAST | 2d 4s 3d | COMPLETES 200K | 4.33M ; SHAKERCHI | 3c As 6h | RAISE TO 400K | 4.98M || POT: 900,000
+[0:24:52] RAST | 4s 3d | COMPLETES 200K | 4.33M ; SHAKERCHI | As 6h | RAISE TO 400K | 4.98M || POT: 900,000
+[0:24:54] RAST | 2d 4s 3d ?? ?? ?? ?? | COMPLETES 200K | 4.33M ; SHAKERCHI | 3c As 6h | RAISE TO 400K | 4.98M || POT: 900,000
+[0:24:56] RAST | 2d 4s 3d ?? ?? | COMPLETES 200K | 4.33M ; SHAKERCHI | 3c As 6h ?? ?? | RAISE TO 400K | 4.98M || POT: 900,000
+[0:25:00] RAST | 2d 4s 3d ?? ?? | CALL 200K | 4.13M ; SHAKERCHI | 3c As 6h ?? ?? | RAISE TO 400K | 4.98M || POT: 1,100,000
+[0:25:02] -
+[0:25:06] RAST | 2d 8s / 4s 3d | BET 200K ; SHAKERCHI | 3c Jc / As 6h | | 4.98M || POT: 1,300,000
+[0:25:08] RAST | 2d 8s / 4s 3d | BET 200K | 3.93M ; SHAKERCHI | 3c Jc / As 6h | CALL 200K || POT: 1,500,000
+[0:25:10] -
+[0:25:14] RAST | 4s 3d | | 3.93M ; SHAKERCHI | As 6h | | 4.78M || POT: 1,500,000
+[0:25:16] RAST | 2d 8s 3s / 4s 3d || 3.93M ; SHAKERCHI | 3c Jc Ah / As 6h || 4.78M || POT: 1,500,000
+[0:25:20] RAST | 2d 8s 3s / 4s 3d | BET 400K | 4.78M... ; RAST | TOP ROW: 2d 8s 3s ?? / BOTTOM ROW: 4s 3d ?? | BET 400K ; SHAKERCHI | TOP ROW: 3c Jc Ah ?? / BOTTOM ROW: As 6h ?? | | 4.78M || POT: 1,900,000
+[0:25:22] RAST | 2d 8s 3s / 4s 3d | BET 400K | 3.53M ; SHAKERCHI | 3c Jc Ah / As 6h | | 4.78M || POT: 1,900,000
+[0:25:24] RAST | 2d 8s 3s / 4s 3d | BET 400K | 3.53M ; SHAKERCHI | 3c Jc Ah / As 6h | CALL 400K | 4.38M || POT: 2,300,000
+[0:25:26] -
+[0:25:30] RAST | 2d 8s 3s 5s / 4s 3d | | 3.53M ; SHAKERCHI | 3c Jc Ah / As 6h | | 4.38M || POT: 2,300,000
+[0:25:32] RAST | 2d 8s 3s 5s / 4s 3d ?? || 3.53M ; SHAKERCHI | 3c Jc Ah ?? / As 6h ?? || 4.38M || POT: 2,300,000
+[0:25:34] RAST | 2d 8s 3s 5s / 4s 3d ?? || 3.53M ; SHAKERCHI | 3c Jc Ah 7d / As 6h ?? || 4.38M || POT: 2,300,000
+[0:25:42] RAST | TOP ROW: 2d 8s 3s 5s / BOTTOM ROW: 4s 3d ?? | BET 400K | 3.13M ; SHAKERCHI | TOP ROW: 3c Jc Ad 7d / BOTTOM ROW: As 6d ?? | | 4.38M || POT: 2,700,000
+[0:25:44] RAST | 2d 8s 3s 5s / 4s 3d ?? | BET 400K | 3.13M ; SHAKERCHI | 3c Jc Ah 7d / As 6h ?? | CALL 400K | 3.98M || POT: 3,100,000
+[0:25:46] RAST | 2d 8s 3s 5s / 4s 3d ?? || 3.13M ; SHAKERCHI | 3c Jc Ah 7d / As 6h ?? || 3.98M || POT: 3,100,000
+[0:25:48] RAST | 4s 3d 6c / 2d 8s 3s 5s | | 3.13M ; SHAKERCHI | Ac 3c Jc Ah 7d / As 6h 5d | | 3.98M || POT: 3,100,000
+[0:25:50] RAST | 2d 8s 3s 5s / 4s 3d 6c || 3.13M ; SHAKERCHI | 3c Jc Ah 7d / As 6h 5d || 3.98M || POT: 3,100,000
+[0:26:04] RAST | 2d 8s 3s 5s / 4s 3d 6c | BET 400K ; SHAKERCHI | 3c Jc Ah 7d / As 6h 5d | | 3.98M || POT: 3,500,000
+[0:26:06] RAST | 2d 8s 3s 5s / 4s 3d 6c | BET 400K | 2.73M ; SHAKERCHI | 3c Jc Ah 7d / As 6h 5d | CALL 400K | 3.58M || POT: 3,900,000
+[0:26:08] RAST | 2d 8s 3s 5s / 4s 3d 6c [checkmark] | | 6.63M ; SHAKERCHI | 3c Jc Ah 7d / As 6h 5d | | 3.58M || POT: 3,900,000
+[0:26:10] RAST | 2d 8s 3s 5s / 4s 3d 6c ✓ | | 6.63M ; SHAKERCHI | 3c Jc Ah 7d / As 6h 5d | | 3.58M || POT: 3,900,000
+[0:26:12] RAST | TOP ROW: 2d 8s 3s 5s / BOTTOM ROW: 4s 3d 6c | | 6.63M ; SHAKERCHI | TOP ROW: 3c Jc Ah 7d / BOTTOM ROW: As 6h 5d | | 3.58M || POT: 3,900,000
+[0:26:14] -
+[0:26:52] RAST | 7h ?? ?? / 6c 4c ?? ?? | | 7.83M ; SHAKERCHI | Ah ?? ?? / Td 8d ?? ?? | COMPLETES 200K | 3.28M ; OBST | Jh ?? ?? / Kd 5c ?? ?? | BRINGS IN 50,000 | 5.55M || POT: 500,000
+[0:26:54] TABLE: HEADER: LIMITS 200K/400K | ANTE 50K ; OBST 5,650,000 ; SHAKERCHI 3,525,000 ; RAST 7,875,000 ; ASHTON 6,900,000 ; TONG 5,750,000 ||  2023 WSOP $50K PPC - FINAL TABLE / RAZZ
+[0:26:54] RAST | 7h 6c 4c | | 7.83M ; SHAKERCHI | Ah Td 8d | COMPLETES 200K | 3.28M ; OBST | Jh Kd 5c | BRINGS IN 50,000 | 5.55M || POT: 500,000
+[0:26:58] RAST | 7h 6c 4c ?? ?? | | 7.83M ; SHAKERCHI | Ah Th 8d ?? ?? | COMPLETES 200K | 3.28M ; OBST | Jh Kd 5c ?? ?? | BRINGS IN 50,000 | 5.55M || POT: 500,000
+[0:27:00] RAST | 7h 6c 4c | | 7.83M ; SHAKERCHI | Ah Tc 8d | COMPLETES 200K | 3.28M ; OBST | Jh Kd 5c | BRINGS IN 50,000 | 5.55M || POT: 500,000
+[0:27:02] RAST | 7h 6c 4c | | 7.83M ; SHAKERCHI | Ah Td 8d | COMPLETES 200K | 3.28M ; OBST | Jh Kd 5c | BRINGS IN 50,000 | 5.55M || POT: 500,000
+[0:27:04] RAST | 7h 6c 4c ?? | | 7.83M ; SHAKERCHI | Ah Td 8d ?? | COMPLETES 200K | 3.28M ; OBST | Jh Kd 5c ?? | BRINGS IN 50,000 | 5.55M || POT: 500,000
+[0:27:06] RAST | 7h 6c 4c | | 7.83M ; SHAKERCHI | Ah Th 8d | COMPLETES 200K | 3.28M ; OBST | Jh Kd 5c | BRINGS IN 50,000 | 5.55M || POT: 500,000
+[0:27:08] ASHTON | ?? ?? ; RAST | 7h ?? ?? ?? / 6c 4c | CALL 200K ; SHAKERCHI | Ah ?? ?? ?? / Th 8d | COMPLETES 200K | 3.28M ; OBST | Jh ?? ?? ?? / Kd 5c | BRINGS IN 50,000 | 5.55M || POT: 700,000
+[0:27:10] TONG | ?? ?? ; ASHTON | 2c ?? | Kс... ; TONG | ?? ?? ; ASHTON | 2c Ks 6d ; RAST | 7h 6c 4c | CALL 200K | 7.63M ; SHAKERCHI | Ah Th 8d | COMPLETES 200K | 3.28M ; OBST | Jh Kd 5c | BRINGS IN 50,000 | 5.55M || POT: 700,000
+[0:27:12] TONG | 5d 7s 3c ; RAST | 7h 6c 4c | CALL 200K | 7.63M ; SHAKERCHI | Ah Th 8d | COMPLETES 200K | 3.28M ; OBST | Jh Kd 5c | BRINGS IN 50,000 | 5.55M || POT: 700,000
+[0:27:14] TONG | 5d 7s 3c | | 5.7M ; RAST | 7h 6c 4c | CALL 200K | 7.63M ; SHAKERCHI | Ah Th 8d | COMPLETES 200K | 3.28M ; OBST | Jh Kd 5c | BRINGS IN 50,000 | 5.55M || POT: 700,000
+[0:27:16] TONG | 5d 7s 3c | | 5.7M ; RAST | 7h 6c 4c | CALL 200K | 7.63M ; SHAKERCHI | Ah Td 8d | COMPLETES 200K | 3.28M ; OBST | Jh Kd 5c | BRINGS IN 50,000 | 5.55M || POT: 700,000
+[0:27:18] TONG | 7s 3c | CALL 200K ; RAST | 7h 6c 4c | CALL 200K | 7.63M ; SHAKERCHI | Ah Td 8d | COMPLETES 200K | 3.28M ; OBST | Jh Kd 5c | BRINGS IN 50,000 | 5.55M || POT: 900,000
+[0:27:20] TONG | 5d 7s 3c | CALL 200K | 5.5M ; RAST | 7h 6c 4c | CALL 200K | 7.63M ; SHAKERCHI | Ah Th 8d | COMPLETES 200K | 3.28M ; OBST | Jh Kd 5c | FOLD | 5.55M || POT: 900,000
+[0:27:22] TONG | 5d 7s 3c || 5.5M ; RAST | 7h 6c 4c || 7.63M ; SHAKERCHI | Ah Th 8d || 3.28M || POT: 900,000
+[0:27:24] -
+[0:27:30] TONG | 5d 3d / 7s 3c | | 5.5M ; RAST | 7h / 6c 4c | | 7.63M ; SHAKERCHI | Ah Js / Th 8d | | 3.28M || POT: 900,000
+[0:27:32] TONG | 5d 3d / 7s 3c | | 5.5M ; RAST | 7h Qh / 6c 4c | | 7.63M ; SHAKERCHI | Ah Js / Th 8d | | 3.28M || POT: 900,000
+[0:27:34] TONG | 5d 3d / 7s 3c || 5.5M ; RAST | 7h Qh / 6c 4c || 7.63M ; SHAKERCHI | Ah Js / Th 8d || 3.28M || POT: 900,000
+[0:27:36] TONG | 5d 3d / 7s 3c | BET 200K | 5.3M ; RAST | 7h Qh / 6c 4c | | 7.63M ; SHAKERCHI | Ah Js / Th 8d | | 3.28M || POT: 1,100,000
+[0:27:38] TONG | 5d 3d / 7s 3c | BET 200K | 5.3M ; RAST | 7h Qh / 6c 4c | | 7.63M ; SHAKERCHI | Ah Jс / Th 8d | CALL 200K | 3.08M || POT: 1,300,000
+[0:27:40] TONG | 5d 3d / 7s 3c | BET 200K | 5.3M ; RAST | 7h Qh / 6c 4c | | 7.63M ; SHAKERCHI | Ah Js / Th 8d | CALL 200K | 3.08M || POT: 1,300,000
+[0:27:46] TONG | 5d 3d / 7s 3c | BET 200K | 5.3M ; RAST | 7h Qh / 6c 4c | | 7.63M ; SHAKERCHI | Ah Js / Th 8d | CALL 200K | 3.08M || POT: 1,
+[0:27:48] TONG | 5d 3d / 7s 3c | BET 200K | 5.3M ; RAST | 7h Qh / 6c 4c | CALL 200K | 7.43M ; SHAKERCHI | Ah Js / Th 8d | CALL 200K | 3.08M || POT: 1,500,000
+[0:27:50] -
+[0:27:56] TONG | 7s 3c || 5.3M ; RAST | 6c 4c || 7.43M ; SHAKERCHI | Th 8d || 3.08M || POT: 1,500,000
+[0:27:58] TONG | 5d 3d As 7s 3c ?? | ?? | 5.3M ; RAST | 7h Qh 5s 6c 4c ?? | ?? | 7.43M ; SHAKERCHI | Ah Js 7c Th 8d ?? | ?? | 3.08M || POT: 1,500,000
+[0:28:00] TONG | 5d 3d As / 7s 3c || 5.3M ; RAST | 7h Qh 5s / 6c 4c || 7.43M ; SHAKERCHI | Ah Js 7c / Th 8d || 3.08M || POT: 1,500,000
+[0:28:02] TONG | 5d 3d As / 7s 3c | BET 400K | 4.9M ; RAST | 7h Qh 5s / 6c 4c | | 7.43M ; SHAKERCHI | Ah Js 7c / Th 8d | | 3.08M || POT: 1,900,000
+[0:28:04] TONG | 5d 3d / 7s 3c | BET 400K | 4.9M ; RAST | 7h Qh 5s / 6c 4c | | 7.43M ; SHAKERCHI | Ah Js 7c / Th 8d | | 3.08M || POT: 1,900,000
+[0:28:06] TONG | 5d 3d As / 7s 3c ?? | BET 400K | 4.9M ; RAST | 7h Qh 5s / 6c 4c ?? | | 7.43M ; SHAKERCHI | Ah Js 7c / Th 8d ?? | | 3.08M || POT: 1,900,000
+[0:28:08] TONG | TOP ROW: 5d 3d As ?? / BOTTOM ROW: 7s 3c ?? | BET 400K | 4.9M ; RAST | TOP ROW: 7h Qh 5s ?? / BOTTOM ROW: 6c 4c ?? | | 7.43M ; SHAKERCHI | TOP ROW: Ah Js 7c ?? / BOTTOM ROW: Th 8d ?? | | 3.08M || POT: 1,900,000
+[0:28:10] TONG | TOP ROW: 5d 3d As ?? / BOTTOM ROW: 7s 3c ?? ?? ; wait, the card layout is two rows per box. ; TONG | TOP ROW: 5d 3d As ?? / BOTTOM ROW: 7s 3c ?? | BET 400K | 4.9M ; RAST | TOP ROW: 7h Qh 5s ?? / BOTTOM ROW: 6c 4c ?? | | 7.43M || POT: 1,900,000
+[0:28:12] TONG | 5d 3d As / 7s 3c ?? | BET 400K | 4.9M ; RAST | 7h Qh 5s / 6c 4c ?? | | 7.43M || POT: 1,900,000
+[0:28:14] TONG | 5d 3d Ah 7s 3c | BET 400K | 4.9M ; RAST | 7h Qh 5s 6c 4c | | 7.43M || POT: 1,900,000
+[0:28:16] TONG | TOP ROW: 5d 3d As ?? / BOTTOM ROW: 7s 3c ?? | BET 400K | 4.9M ; RAST | TOP ROW: 7h Qh 5s ?? / BOTTOM ROW: 6c 4c ?? | | 7.43M || POT: 1,900,000
+[0:28:18] TONG | TOP ROW: 5d 3d As ??  / BOTTOM ROW: 7s 3c ?? | BET 400K | 4.9M ; RAST | TOP ROW: 7h Qh 5s ?? / BOTTOM ROW: 6c 4c ?? | | 7.43M || POT: 1,900,000
+[0:28:20] TONG | 5d 3d As / 7s 3c ?? | BET 400K | 4.9M ; RAST | 7h Qh 5s / 6c 4c ?? | | 7.43M || POT: 1,900,000
+[0:28:30] TONG | 5d 3d As / 7s 3c | BET 400K | 4.9M ; RAST | 7h Qh 5s / 6c 4c | | 7.43M || POT: 1,900,000
+[0:28:32] TONG | 5d 3d As ?? / 7s 3c ?? | BET 400K | 4.9M ; RAST | 7h Qh 5s ?? / 6c 4c ?? | | 7.43M || POT: 1,900,000
+[0:28:34] TONG | 5d 3d / 7s 3c | BET 400K | 4.9M ; RAST | 7h Qh 5s / 6c 4c | | 7.43M || POT: 1,900,000
+[0:28:36] TONG | 5d 3d As / 7s 3c ?? | BET 400K | 4.9M ; RAST | 7h Qh 5s / 6c 4c ?? | CALL 400K | 7.03M || POT: 2,300,000
+[0:28:38]  || BOARD: 7d 5d
+[0:28:40]  || BOARD: NONE visible as overlay graphics ; POT: NONE
+[0:28:42] TONG | 5d 3d / 7s 3c | | 4.9M ; RAST | 7h Qh 5s 3s / 6c 4c | | 7.03M || POT: 2,300,000
+[0:28:44] TONG | 5d 3d As Jc / 7s 3c ?? || 4.9M ; RAST | 7h Qh 5s 3s / 6c 4c ?? || 7.03M || POT: 2,300,000
+[0:28:46] TONG | 5d 3d / As Jc / 7s 3c ?? || 4.9M ; RAST | 7h Qh / 5s 3s / 6c 4c ?? || 7.03M || POT: 2,300,000
+[0:28:48] TONG | 5d 3d As Jc / 7s 3c ?? | | 4.9M ; RAST | 7h Qh 5s 3s / 6c 4c ?? | | 7.03M || POT: 2,300,000
+[0:28:50] TONG | 5d 3d As Jc / 7s 3c ?? || 4.9M ; RAST | 7h Qh 5s 3s / 6c 4c ?? || 7.03M || POT: 2,300,000
+[0:29:00] TONG | 5d 3d / As Jc / 7s 3c ?? || 4.9M ; RAST | 7h Qh 5s 3s / 6c 4c ?? || 7.03M || POT: 2,300,000
+[0:29:02] TONG | 5d 3d Ac Jc / 7s 3c ?? || 4.9M ; RAST | 7h Qh 5s 3s / 6c 4c ?? || 7.03M || POT: 2,300,000
+[0:29:04] TONG | 5d 3d As Jc / 7s 3c ?? | CHECK | 4.9M ; RAST | 7h Qh 5s 3s / 6c 4c ?? | | 7.03M || POT: 2,300,000
+[0:29:16] TONG | 5d 3d As Jc / 7s 3c ?? | CHECK | 4.9M ; RAST | 7h Qh 5s 3s / 6c 4c ?? | BET 4 || POT: 2,700
+[0:29:18] TONG | 5d 3d As Jc / 7s 3c ?? | CHECK | 4.9M ; RAST | 7h Qh 5s 3s / 6c 4c ?? | BET 400K | 6.63M || POT: 2,700,000
+[0:29:22] TONG | 5d 3d As Jc / 7s 3c ?? | CALL 400K | 4.5M ; RAST | 7h Qh 5s 3s / 6c 4c ?? | BET 400K | 6.63M || POT: 3,100,000
+[0:29:24] TONG | 5d 3d As Jc / 7s 3c ?? || 4.5M ; RAST | 7h Qh 5s 3s / 6c 4c ?? || 6.63M || POT: 3,100,000
+[0:29:26] TONG | TOP ROW: 5d 3d As Jc / BOTTOM ROW: 7s 3c 4s | | 4.5M ; RAST | TOP ROW: 7h Qh 5s 3s / BOTTOM ROW: 6c 4c 2s | | 6.63M || POT: 3,100,000
+[0:29:28] TONG | TOP ROW: 5d 3d As Jc / BOTTOM ROW: 7s 3c 4s || 4.5M ; RAST | TOP ROW: 7h Qh 5s 3s / BOTTOM ROW: 6c 4c 2s || 6.63M || POT: 3,100,000
+[0:29:32] TONG | 5d 3d As Jc / 7s 3c 4s || 4.5M ; RAST | 7h Qh 5s 3s / 6c 4c 2s || 6.63M || POT: 3,100,000
+[0:29:44] TONG | TOP ROW: 5d 3d As Jc / BOTTOM ROW: 7s 3c 4s || 4.5M ; RAST | TOP ROW: 7h Qh 5s 3s / BOTTOM ROW: 6c 4c 2s || 6.63M || POT: 3
+[0:29:46] TONG | 5d 3d As Jc / 7s 3c 4s | BET 400K | 4.1M ; RAST | 7h Qh 5s 3s / 6c 4c 2s | | 6.63M || POT: 3,500,000
+[0:29:50] TONG | TOP ROW: 5d 3d As Jc / BOTTOM ROW: 7s 3c 4s | BET 400K | 4.1M ; RAST | TOP ROW: 7h Qh 5s 3s / BOTTOM ROW: 6c 4c 2s | | 6.63M || POT: 3,500,000
+[0:29:58] TONG | 5d 3d As Jc / 7s 3c 4s | BET 400K | 4.1M ; RAST | 7h Qh 5s 3s / 6c 4c 2s | | 6.63M || POT: 3,500,000
+[0:30:00] TONG | TOP ROW: 5d 3d As Jc / BOTTOM ROW: 7s 3c 4s ?? | BET 400K | 4.1M ; RAST | TOP ROW: 7h ?? 5s 3s / BOTTOM ROW: 6c 4c 2s ?? | +2.25M | 10.1M || POT: 3,900,000
+[0:30:02] TONG | 5d 3d As Jc / 7s 3c 4s ?? | | 4.1M ; RAST | 7h Qh 5s 3s / 6c 4c 2s ✓ | | 10.1M || POT: 3,900,000
+[0:30:04] TONG | 5d 3d As Jc / 7s 3c 4s ?? | | 4.1M ; RAST | 7h Qh 5s 3s / 6c 4c 2s | ✓ | 10.1M || POT: 3,900,000
+[0:30:06] TONG | TOP ROW: 5d 3d As Jc / BOTTOM ROW: 7s 3c 4s | | 4.1M ; RAST | TOP ROW: 7h 8h 5s 3s / BOTTOM ROW: 6c 4c 2s | ✓ | 10.1M || POT: 3,900,000
+[0:30:08] TONG | 5d 3d As Jc / 7s 3c 4s | | 4.1M ; RAST | 7h Qh 5s 3s / 6c 4c 2s | ✓ | 10.1M || POT: 3,900,000
+[0:30:10] TONG | 5d 3d As Jc / 7s 3c 4s ?? | | 4.1M ; RAST | 7h Qh 5s 3s / 6c 4c 2s | ✓ | 10.1M +2.25M || POT: 3,900,000
+[0:30:12] TONG | 5d 3d As Jc / 7s 3c 4s | | 4.1M ; RAST | 7h 8h 5s 3s / 6c 4c 2s | ✓ | 10.1M || POT: 3,900,000
+[0:30:14] -
+[0:31:18] TABLE: HEADER: BLINDS 50,000 / 100K | BB ANTE 100K ; OBST 5,550,000 BB ; SHAKERCHI 3,075,000 ; RAST 10,125,000 ; ASHTON 6,850,000 D ; TONG 4,100,000 SB || 
+[0:31:26] SHAKERCHI | Qc Jh 8s 2c || POT: 250,000
+[0:31:28] SHAKERCHI | Qc Jh 8s 2c | | 3.08M || POT: 250,000
+[0:31:36] RAST | Kh Td 8d | - | - ; SHAKERCHI | Qc Jh 8s 2c | FOLD | 3.08M || POT: 250,000
+[0:31:38] RAST | Kh Td 8d 3s || POT: 250,000
+[0:31:40] RAST | Kh Td 8d 3s | | 10.1M || POT: 250,000
+[0:31:52] ASHTON | Ah Ac ; RAST | Kh Td 8d 3s | FOLD | 10.1M || POT: 250,000
+[0:31:54] Ashton | Ah Ac 7h 2d || POT: 250,000
+[0:31:56] Ashton | Ah Ac 7h 2d | | 6.85M || POT: 250,000
+[0:31:58] ASHTON | Ah Ac 7h 2d | | 6.85M || POT: 250,000
+[0:32:06] ASHTON | Ah Ac 7h 2d |  | 6.85M || POT: 250,000
+[0:32:08] ASHTON | Ah Ac 7h 2d | |  6.85M || POT: 250,000
+[0:32:10] ASHTON | Ah Ac 7h 2d | | 6.85M || POT: 250,000
+[0:32:16] TONG | Qh Qd Tc 2h ; ASHTON | Ah Ac 7h 2d | RAISE TO 350K | 6.5M || POT: 600,000
+[0:32:18] TONG | Qh Qd Tc 2h | | 4.05M ; ASHTON | Ah Ac 7h 2d | RAISE TO 350K | 6.5M || POT: 600,000
+[0:32:30] TONG | Qh Qd Tc 2h | FOL | 4.05M ; ASHTON | Ah Ac 7h 2d | RAISE TO 350K | 6.5M || POT: 600,000
+[0:32:32] OBST | As 5s 6d Jc ; ASHTON | Ah Ad 7h 2d | RAISE TO 350K | 6.5M || POT: 600,000
+[0:32:34] OBST | As Jc 6d 5s | | 5.35M ; ASHTON | Ah Ac 7h 2d | RAISE TO 350K | 6.5M || POT: 600,000
+[0:32:42] OBST | As Js 6d 5s | | 5.35M ; ASHTON | Ah Ac 7h 2d | RAISE TO 350K | 6.5M || POT: 600,000
+[0:32:50] OBST | As Jc 6d 5s | | 5.35M ; ASHTON | Ah Ac 7h 2d | RAISE TO 350K | 6.5M || POT: 600,000
+[0:32:54] OBST | As Js 6d 5s | | 5.35M ; ASHTON | Ah Ac 7h 2d | RAISE TO 350K | 6.5M || POT: 600,000
+[0:32:56] OBST | As Js 6d 5s | 3-BET TO 1.1M | 4.35M ; ASHTON | Ah Ac 7h 2d | RAISE TO 350K | 6.5M || POT: 1,600,000
+[0:32:58] OBST | As Jc 6d 5s | 3-BET TO 1.1M | 4.35M ; ASHTON | Ah Ac 7h 2d | RAISE TO 350K | 6.5M || POT: 1,600,000
+[0:33:00] OBST | As 6d Js 5s | 3-BET TO 1.1M | 4.35M ; ASHTON | Ah 7h Ac 2d | RAISE TO 350K | 6.5M || POT: 1,600,000
+[0:33:02] OBST | As Js 6d 5s | 3-BET TO 1.1M | 4.35M ; ASHTON | Ah Ac 7h 2d | RAISE TO 350K | 6.5M || POT: 1,600,000
+[0:33:04] OBST | As 6d Js 5s | 3-BET TO 1.1M | 4.35M ; ASHTON | Ah Ac 7h 2d | RAISE TO 350K | 6.5M || POT: 1,600,000
+[0:33:06] OBST | As 6d... let me transcribe precisely: As Jc 6d 5s | 3-BET TO 1.1M | 4.35M ; ASHTON | Ah Ac 7h 2d | RAISE TO 350K | 6.5M || POT: 1,600,000
+[0:33:08] OBST | As Jc 6d 5s | 3-BET TO 1.1M | 4.35M ; ASHTON | Ah Ac 7h 2d | RAISE TO 350K | 6.5M || POT: 1,600,000
+[0:33:10] OBST | As 5s / Jc 6d | 3-BET TO 1.1M | 4.35M ; ASHTON | Ah Ac 7h 2d | RAISE TO 350K | 6.5M || POT: 1,600,000
+[0:33:12] OBST | As Js 6d 5s | 3-BET TO 1.1M | 4.35M ; ASHTON | Ah Ac 7h 2d | 4-BET TO 3.35M | 3.5M || POT: 4,600,000
+[0:33:14] OBST | As Jc 6d 5s | 3-BET TO 1.1M | 4.35M ; ASHTON | Ah Ac 7h 2d | 4-BET TO 3.35M | 3.5M || POT: 4,600,000
+[0:33:26] OBST | As 5s Jc 6d... ; OBST | As Jc 6d 5s | 3-BET TO 1.1M | 4.35M ; ASHTON | Ah Ac 7h 2d | 4-BET TO 3.35M | 3.5M || POT: 4,600,000
+[0:33:28] -
+[0:33:50] ASHTON | 6s 5h | | 7.75M || POT: 300,000
+[0:33:52] TONG | 3h 3d | ? | ? ; AS | ? | ? | ? ; FC | ? | ? | ? || POT: 300,000
+[0:33:54] TABLE: HEADER: LIMITS 200K/400K ; OBST 3,800,000 D ; SHAKERCHI 3,175,000 SB ; RAST 10,625,000 BB ; ASHTON 7,750,000 ; TONG 4,350,000 ||  2023 WSOP $50K PPC - FINAL TABLE / LIMIT HOLD'EM
+[0:33:54] TONG | 3h 3d | | 4.35M || POT: 300,000
+[0:34:06] TONG | 3h 3d | RAISE TO 400K | 3.95M || POT: 700,000
+[0:34:08] OBST | ?? ?? ; TONG | 3h 3d | RAISE TO 400K | 3.95M || POT: 700,000
+[0:34:10] OBST | Jc 4d ; TONG | 3h 3d | RAISE TO 400K | 3.95M || POT: 700,000
+[0:34:12] SHAKERCHI | Td 4c ; OBST | Jc 4d | FOLD | 3.8M ; TONG | 3h 3d | RAISE TO 400K | 3.95M || POT: 700,000
+[0:34:14] SHAKERCHI | Td 4c | | 3.08M ; TONG | 3h 3d | RAISE TO 400K | 3.95M || POT: 700,000
+[0:34:16] RAST | Tc 9s ; TONG | 3h 3d | RAISE TO 400K | 3.95M || POT: 700,000
+[0:34:18] RAST | Tc 9s | | 10.4M ; TONG | 3h 3d | RAISE TO 400K | 3.95M || POT: 700,000
+[0:34:36] -
+[0:34:40] RAST | Tc 9s || 10.2M ; TONG | 3h 3d || 3.95M || POT: 900,000
+[0:34:42] RAST | Tc 9s || 10.2M ; TONG | 3h 3d || 3.95M || BOARD: Ts 9d 5d ; POT: 900,000
+[0:34:46] RAST | Tc 9s | CHECK | 10.2M ; TONG | 3h 3d | | 3.95M || BOARD: Ts 9d 5d ; POT: 900,000
+[0:34:54] RAST | Tc 9s | CHECK | 10.2M ; TONG | 3h 3d | BET 200K | 3.75M || BOARD: Ts 9d 5d ; POT: 1,100,000
+[0:35:04] RAST | Tc 9s | RAISE TO 400K | 9.83M ; TONG | 3h 3d | BET 200K | 3.75M || BOARD: Ts 9d 5d ; POT: 1,500,000
+[0:35:06] RAST | Tc 9s | RAISE TO 400K | 9.83M ; TONG | 3h 3d | BET 200K | 3.75M || BOARD: Tc 9d 5d ; POT: 1,500,000
+[0:35:08] RAST | Tc 9s | RAISE TO 400K | 9.83M ; TONG | 3h 3d | CALL 200K | 3.55M || BOARD: Ts 9d 5d ; POT: 1,700,000
+[0:35:10] RAST | Tc 9s || 9.83M ; TONG | 3h 3d || 3.55M || BOARD: Ts 9d 5d ; POT: 1,700,000
+[0:35:12] -
+[0:35:14] RAST | Tc 9s || 9.83M ; TONG | 3h 3d || 3.55M || BOARD: Ts 9d 5d Kc ; POT: 1,700,000
+[0:35:28] RAST | Tc 9s | BET 400K | 9.43M ; TONG | 3h 3d | | 3.55M || BOARD: Ts 9d 5d Kc ; POT: 2,100,000
+[0:35:38] RAST | Tc 9s | BET 400K | 9.43M ; TONG | 3h 3d | CALL 400K | 3.15M || BOARD: Tc 9d 5d Kc ; POT: 2,500,000
+[0:35:40] RAST | Tc 9s || 9.43M ; TONG | 3h 3d || 3.15M || BOARD: Ts 9d 5d Kc ; POT: 2,500,000
+[0:35:42] -
+[0:35:44] RAST | Tc 9s || 9.43M ; TONG | 3h 3d || 3.15M || BOARD: Ts 9d 5d Kc Qh ; POT: 2,500,000
+[0:35:58] RAST | Tc 9s | CHECK | 9.43M ; TONG | 3h 3d | | 3.15M || BOARD: Ts 9d 5d Kc Qh ; POT: 2,500,000
+[0:36:00] RAST | Tc 9s | CHECK | 9.43M ; TONG | 3h 3d | CHECK | 3.15M || BOARD: Ts 9d 5d Kc Qh ; POT: 2,500,000
+[0:36:02] RAST | Tc 9s | +1.3M | 11.9M ; TONG | 3h 3d | | 3.15M || BOARD: Ts 9d 5d Kc Qh ; POT: 2,500,000
+[0:36:06] RAST | Tc 9s | ✓ | 11.9M ; TONG | 3h 3d | | 3.15M || BOARD: Ts 9d 5d Kc Qh ; POT: 2,500,000
+[0:36:08] -
+[0:36:30] TABLE: HEADER: LIMITS 200K/400K ; OBST 3,800,000 ; SHAKERCHI 3,075,000 D ; RAST 11,925,000 SB ; ASHTON 7,750,000 BB ; TONG 3,150,000 ||  2023 WSOP $50K PPC - FINAL TABLE
+[0:36:30] TONG | 7d 3d || POT: 300,000
+[0:36:34] TONG | 7d 3d | | 3.15M || POT: 300,000
+[0:36:38] OBST | 5c 3h || POT: 300,000
+[0:36:40] OBST | 5c 3h | | 3.8M || POT: 300,000
+[0:36:42] SHAKERCHI | Qc 9s ; OBST | 5c 3h | FOLD | 3.8M || POT: 300,000
+[0:36:44] SHAKERCHI | Qc 9s || POT: 300,000
+[0:36:46] RAST | Kс Kс ; SHAKERCHI | Qc 9s | RAISE TO 400K | 2.68M || POT: 700,000
+[0:36:48] RAST | Ks Kc | | 11.8M ; SHAKERCHI | Qc 9s | RAISE TO 400K | 2.68M || POT: 700,000
+[0:37:04] ASHTON | Td 4d ; RAST | Ks Kc | RE-RAISE TO 600K ; SHAKERCHI | Qc 9s | RAISE TO 400K | 2.68M || POT: 1,200,000
+[0:37:06] ASHTON | Td 4d ; RAST | Ks Kc | RE-RAISE TO 600K | 11.3M ; SHAKERCHI | Qc 9s | RAISE TO 400K | 2.68M || POT: 1,200,000
+[0:37:08] ASHTON | Td 4d | | 7.55M ; RAST | Ks Kc | RE-RAISE TO 600K | 11.3M ; SHAKERCHI | Qc 9s | RAISE TO 400K | 2.68M || POT: 1,200,000
+[0:37:12] RAST | Ks Kc | RE-RAISE TO 600K | 11.3M ; SHAKERCHI | Qc 9s | RAISE TO 400K | 2.68M || POT: 1,200,000
+[0:37:14] RAST | Ks Kc | RE-RAISE TO 600K | 11.3M ; SHAKERCHI | Qc 9s | CALL 200K | 2.48M || POT: 1,400,000
+[0:37:16] RAST | Ks Kc || 11.3M ; SHAKERCHI | Qc 9s || 2.48M || POT: 1,400,000
+[0:37:18] -
+[0:37:20] RAST | Ks Kc | | 11.3M ; SHAKERCHI | Qc 9s | | 2.48M || BOARD: 9h 2c Jc ; POT: 1,400,000
+[0:37:22] RAST | Ks Kc || 11.3M ; SHAKERCHI | Qc 9s || 2.48M || BOARD: 9h 2c Jc ; POT: 1,400,000
+[0:37:28] RAST | Ks Kc | BET 200K | 11.1M ; SHAKERCHI | Qc 9s | | 2.48M || BOARD: 9h 2c Jc ; POT: 1,600,000
+[0:37:30] RAST | Ks Kc | BET 200K | 11.1M ; SHAKERCHI | Qc 9s | CALL 200K || BOARD: 9h 2c Jc ; POT: 1,800,000
+[0:37:32] -
+[0:37:34] RAST | Ks Kc | ?? | 11.1M ; SHAKERCHI | Qc 9s | ?? | 2.28M ; RAST | Ks Kc | | 11.1M ; SHAKERCHI | Qc 9s | | 2.28M || BOARD: 9h 2c Jc Jd ; POT: 1,800,000
+[0:37:36] RAST | Ks Kc || 11.1M ; SHAKERCHI | Qc 9s || 2.28M || BOARD: 9h 2c Jc Jd ; POT: 1,800,000
+[0:37:46] RAST | Ks Kc | BET 400K | 10.7M ; SHAKERCHI | Qc 9s | | 2.28M || BOARD: 9h 2c Jc Jd ; POT: 2,200,000
+[0:37:48] RAST | Kס Kc | BET 400K | 10.7M ; SHAKERCHI | Qc 9s | | 2.2B || BOARD: 9h 2c Jc Jd ; POT:
+[0:37:50] RAST | Ks Kc || 10.7M ; SHAKERCHI | Qc 9s || 1.88M || BOARD: 9h 2c Jc Jd ; POT: 2,600,000
+[0:37:52] -
+[0:37:56] RAST | Ks Kc || 10.7M ; SHAKERCHI | Qc 9s || 1.88M || BOARD: 9h 2c Jc Jd Tc ; POT: 2,600,000
+[0:38:06] RAST | Ks Kc | BET 400K | 10.3M ; SHAKERCHI | Qc 9s | | 1.88M || BOARD: 9h 2c Jc Jd Tc ; POT: 3,000,000
+[0:38:08] RAST | Ks Kc | BET 400K | 10.3M ; SHAKERCHI | Qc 9s | CALL 400K | 1.48M || BOARD: 9h 2c Jc Jd Tc ; POT: 3,400,000
+[0:38:10] RAST | Ks Kc || 10.3M ; SHAKERCHI | Qc 9s || 1.48M || BOARD: 9h 2c Jc Jd Tc ; POT: 3,400,000
+[0:38:12] RAST | Ks Kc | +1.8M | 13.7M ; SHAKERCHI | Qc 9s | | 1.48M || BOARD: 9h 2c Jc Jd Tc ; POT: 3,400,000
+[0:38:18] RAST | Ks Kc | | 13.7M ; SHAKERCHI | Qc 9s | | 1.48M || BOARD: 9h 2c Jc Jd Tc ; POT: 3,400,000
+[0:38:20] -
+[0:39:18] TABLE: HEADER: LIMITS 200K/400K | ANTE 50K ; OBST 5,650,000 ; SHAKERCHI 3,525,000 ; RAST 7,875,000 ; ASHTON 6,900,000 ; TONG 5,750,000 ||  2023 WSOP $50K PPC - FINAL TABLE / RAZZ
+[0:39:18] TONG | TOP ROW: 5d 3d As Jc / BOTTOM ROW: 7s 3c 4s | BET 400K | 4.1M ; RAST | TOP ROW: 7h Qh 5s 3s / BOTTOM ROW: 6c 4c 2s | CALL 400K | 6.23M || POT: 3,900,000
+[0:39:20] TONG | TOP ROW: 5d 3d As Jc / BOTTOM ROW: 7s 3c 4s | | 4.1M ; RAST | TOP ROW: 7h 8h 5s 3s / BOTTOM ROW: 6c 4c 2s | ✓ | 10.1M || POT: 3,900,000
+[0:39:22] TONG | TOP ROW: 5d 3d As Jc / BOTTOM ROW: 7s 3c 4s ?? | | 4.1M ; RAST | TOP ROW: 7h ?? 5s 3s / BOTTOM ROW: 6c 4c 2s ✓ | | 10.1M || POT: 3,900,000
+[0:39:24] -
+[0:39:28] OBST | Ah 4h | | 3.5M || POT: 300,000
+[0:39:30] TABLE: HEADER: LIMITS 200K / 400K ; OBST 3,500,000 ; SHAKERCHI 1,475,000 D ; RAST 14,425,000 SB ; ASHTON 7,450,000 BB ; TONG 2,850,000 ||  2023 WSOP $50K PPC - FINAL TABLE  LIMIT HOLD'EM  PokerGOPla
+[0:39:32] SHAKERCHI | Ts Td ; OBST | Ah 4h | RAISE TO 400K || POT: 700,000
+[0:39:34] SHAKERCHI | Ts Td ; OBST | Ah 4h | RAISE TO 400K | 3.1M || POT: 700,000
+[0:39:36] SHAKERCHI | Ts Td | | 1.48M ; OBST | Ah 4h | RAISE TO 400K | 3.1M || POT: 700,000
+[0:39:38] RAST | Jd 3d ; SHAKERCHI | Ts Td | RE-RAISE TO 600K | 875K ; OBST | Ah 4h | RAISE TO 400K | 3.1M || POT: 1,300,000
+[0:39:40] ASHTON | 8d 7s ; RAST | Jd 3d | FOLD | 14.3M ; SHAKERCHI | Ts Td | RE-RAISE TO 600K | 875K ; OBST | Ah 4h | RAISE TO 400K | 3.1M || POT: 1,300,000
+[0:39:42] ASHTON | 8d 7s ; SHAKERCHI | Ts Td | RE-RAISE TO 600K | 875K ; OBST | Ah 4h | RAISE TO 400K | 3.1M || POT: 1,300,000
+[0:39:44] SHAKERCHI | Ts Td | RE-RAISE TO 600K | 875K ; OBST | Ah 4h | RAISE TO 400K | 3.1M || POT: 1,300,000
+[0:39:58] OBST | Ah 4h | CALL 200K | 2.9M ; SHAKERCHI | Ts Td | RE-RAISE TO 600K | 875K || POT: 1,500,000
+[0:40:00] OBST | Ah 4h || 2.9M ; SHAKERCHI | Ts Td || 875K || POT: 1,500,000
+[0:40:06] -
+[0:40:08] OBST | Ah 4h | | 2.9M ; SHAKERCHI | Ts Td | | 875K || BOARD: Ac Qd Kh ; POT: 1,500,000
+[0:40:10] OBST | Ah 4h || 2.9M ; SHAKERCHI | Ts Td || 875K || BOARD: Ac Qd Kh ; POT: 1,500,000
+[0:40:12] OBST | Ah 4h | CHECK | 2.9M ; SHAKERCHI | Ts Td | | 875K || BOARD: Ac Qd Kh ; POT: 1,500,000
+[0:40:20] OBST | Ah 4h | CHECK | 2.9M ; SHAKERCHI | Ts Td | BET 200K | 675K || BOARD: Ac Qd Kh ; POT: 1,700,000
+[0:40:40] OBST | Ah 4h | | 2.9M ; SHAKERCHI | Ts Td | BET 200K | 675K || BOARD: Ac Qd Kh
+[0:40:42] OBST | Ah 4h | RAISE TO 400K | 2.5M ; SHAKERCHI | Ts Td | BET 200K | 675K || BOARD: As Qd Kh ; POT: 2,100,000
+[0:40:46] OBST | Ah 4h | RAISE TO 400K | 2.5M ; SHAKERCHI | Ts Td | CALL 200K | 475K || BOARD: Ac Qd Kh ; POT: 2,300,000
+[0:40:48] OBST | Ah 4h || 2.5M ; SHAKERCHI | Ts Td || 475K || BOARD: Ac Qd Kh ; POT: 2,300,000
+[0:40:52] -
+[0:40:56] OBST | Ah 4h || 2.5M ; SHAKERCHI | Ts Td || 475K || BOARD: Ac Qd Kh 6c ; POT: 2,300,000
+[0:40:58] OBST | Ah 4h | BET 400K | 2.1M ; SHAKERCHI | Ts Td | | 475K || BOARD: Ac Qd Kh 6c ; POT: 2,700,000
+[0:41:00] OBST | Ah 4h | +1.3M | 4.8M ; SHAKERCHI | Ts Td | FOLD | 475K || BOARD: Ac Qd Kh 6c ; POT: 2,700,000
+[0:41:02] OBST | Ah 4h | +1.3M | 4.8M ; SHAKERCHI | Ts Td | | 475K || BOARD: Ac Qd Kh 6c ; POT: 2,700,000
+[0:41:04] -
+[0:41:06] TABLE: HEADER: LIMITS 200K/400K ; OBST 4,800,000 ; SHAKERCHI 475,000 ; RAST 14,325,000 D ; ASHTON 7,250,000 SB ; TONG 2,850,000 BB ||  PokerGOPlay.com
+[0:41:58] OBST | Qc 9h 4h 3s 3h | | 4.8M || POT: 300,000
+[0:42:00] TABLE: HEADER: BLINDS 50,000 / 100K | BB ANTE 150K ; OBST 4,800,000 ; SHAKERCHI 475,000 ; RAST 14,325,000 D ; ASHTON 7,250,000 SB ; TONG 2,850,000 BB ||  2023 WSOP $50K PPC - FINAL TABLE; 2-7 SINGLE DRAW
+[0:42:06] SHAKERCHI | Qd 8h 5s 4d 3d ; OBST | Qc 9h 4h 3s 3h | FOLD | 4.8M || POT: 300,000
+[0:42:08] SHAKERCHI | Qd 8h 5s 4d 3d || POT: 300,000
+[0:42:10] SHAKERCHI | Qd 8h 5s 4d 3d | | 475K || POT: 300,000
+[0:42:14] RAST | Ks Kc Ts 7s 5c ; SHAKERCHI | Qd 8h 5s 4d 3d | RAISE TO 200K | 275K || POT: 500,000
+[0:42:16] RAST | Kс Kc Ts 7s 5c | | 14.3M ; SHAKERCHI | Qd 8h 5s 4d 3d | RAISE TO 200K | 275K || POT: 500,000
+[0:42:18] RAST | Ks Kc Ts 7s 5c |  | 14.3M ; SHAKERCHI | Qd 8h 5s 4d 3d |  RAISE TO 200K | 275K || POT: 500,000
+[0:42:22] RAST | Ks Kc Ts 7s 5c | | 14.3M ; SHAKERCHI | Qd 8h 5s 4d 3d | RAISE TO 200K | 275K || POT: 500,000
+[0:42:24] ASHTON | Js Jc 9s 7h 6s ; SHAKERCHI | Qd 8h 5s 4d 3d | RAISE TO 200K | 275K || POT: 500,000
+[0:42:26] ASHTON | Js Jc 9s 7h 6s | | 7.2M ; SHAKERCHI | Qd 8h 5s 4d 3d | RAISE TO 200K | 275K || POT: 500,000
+[0:42:40] TONG | Ah Ad Ac Jd 9d ; ASHTON | Js Jc 9s 7h 6s | FOLD | 7.2M ; SHAKERCHI | Qd 8h 5s 4d 3d | RAISE TO 200K | 275K || POT: 500,000
+[0:42:42] TONG | Ah Ad Ac Jd 9d ; SHAKERCHI | Qd 8h 5s 4d 3d | RAISE TO 200K | 275K || POT: 500,000
+[0:42:44] TONG | Ah Ad Ac Jd 9d | | 2.6M ; SHAKERCHI | Qd 8h 5s 4d 3d | RAISE TO 200K | 275K || POT: 500,000
+[0:43:04] TONG | Ah Ad Ac Jd 9d | FOLD | 2.6M ; SHAKERCHI | Qd 8h 5s 4d 3d | | +300K || POT: 500,000
+[0:43:06] TONG | Ah Ad Ac Jd 9d | | 2.6M ; SHAKERCHI | Qd 8h 5s 4d 3d | +300K | 775K || POT: 500,000
+[0:43:10] TONG | Ah Ad Kc Jd 9d | | 2.6M ; SHAKERCHI | Qd 8h 5s 4d 3d | +300K | 775K || POT: 500,000
+[0:43:12] TONG | Ah Ad Ac Jd 9d | | 2.6M ; SHAKERCHI | Qd 8h 5s 4d 3d | | 775K || POT: 500,000
+[0:43:14] -
+[0:43:18] TABLE: HEADER: BLINDS 50,000 / 100K | BB ANTE 150K ; OBST 4,800,000 BB ; SHAKERCHI 775,000 ; RAST 14,325,000 ; ASHTON 7,200,000 D ; TONG 2,600,000 SB || 
+[0:43:24]  || POT: 41,125 ; POT: 41,125
+[0:43:36] -

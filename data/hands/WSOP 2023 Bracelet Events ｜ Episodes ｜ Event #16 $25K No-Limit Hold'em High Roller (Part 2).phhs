@@ -1,0 +1,215 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [11125000, 11575000, 22450000]
+actions = ['d dh p1 AdJs', 'd dh p2 8c2c', 'd dh p3 7s7d', 'p3 cbr 800000', 'p1 cbr 11125000', 'p2 f', 'p3 cc', 'p1 sm AdJs', 'p3 sm 7s7d', 'd db 4hAhJh', 'd db 6d', 'd db 5d']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #16 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 1
+players = ['HAXTON', '''O'DONNELL''', 'ELIAS']
+finishing_stacks = [23050000, 10775000, 11325000]
+_time = '0:01:44'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [14375000, 9325000, 21450000]
+actions = ['d dh p1 Ac9d', 'd dh p2 Kh7d', 'd dh p3 Jd4c', 'p3 f', 'p1 cbr 8925000', 'p2 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #16 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 2
+players = ['''O'DONNELL''', 'ELIAS', 'HAXTON']
+finishing_stacks = [15175000, 8525000, 21450000]
+_time = '0:04:50'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [8525000, 21450000, 15175000]
+actions = ['d dh p1 5d3d', 'd dh p2 Td7d', 'd dh p3 8s8d', 'p3 cbr 800000', 'p1 f', 'p2 cc', 'd db JcQc8h', 'p2 cc', 'p3 cbr 900000', 'p2 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #16 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 3
+players = ['ELIAS', 'HAXTON', '''O'DONNELL''']
+finishing_stacks = [8325000, 20250000, 16575000]
+_time = '0:05:48'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [20250000, 16575000, 8325000]
+actions = ['d dh p1 AcKc', 'd dh p2 Ts2s', 'd dh p3 Kh6h', 'p3 cbr 800000', 'p1 cbr 2075000', 'p2 f', 'p3 cc', 'd db Ah9h6d', 'p1 cbr 1500000', 'p3 cc', 'd db Jc', 'p1 cbr 2300000', 'p3 cbr 4750000', 'p1 cc', 'p3 sm Kh6h', 'p1 sm AcKc', 'd db 6c']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #16 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 4
+players = ['HAXTON', '''O'DONNELL''', 'ELIAS']
+finishing_stacks = [11925000, 15775000, 17450000]
+_time = '0:08:14'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [16650000, 11925000, 16575000]
+actions = ['d dh p1 AdJs', 'd dh p2 8h7h', 'd dh p3 Ks2d', 'p3 f', 'p1 cbr 1300000', 'p2 cbr 11525000', 'p1 cc', 'p2 sm 8h7h', 'p1 sm AdJs', 'd db KdQh3d', 'd db 7c', 'd db 3c']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #16 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 5
+players = ['ELIAS', 'HAXTON', '''O'DONNELL''']
+finishing_stacks = [5125000, 23450000, 16575000]
+_time = '0:15:00'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [15425000, 2425000, 27300000]
+actions = ['d dh p1 Kh7d', 'd dh p2 AcKd', 'd dh p3 Qc3d', 'p3 f', 'p1 cbr 2025000', 'p2 cc', 'p1 sm Kh7d', 'p2 sm AcKd', 'd db 6s8s6d', 'd db 3c', 'd db 6c']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #16 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 6
+players = ['''O'DONNELL''', 'ELIAS', 'HAXTON']
+finishing_stacks = [13400000, 4450000, 27300000]
+_time = '0:17:46'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [4450000, 27300000, 13400000]
+actions = ['d dh p1 AcJd', 'd dh p2 8s7s', 'd dh p3 Ad7h', 'p3 cbr 800000', 'p1 cbr 4450000', 'p2 f', 'p3 cc', 'p1 sm AcJd', 'p3 sm Ad7h', 'd db 5sJhKh', 'd db 4h', 'd db Qc']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #16 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 7
+players = ['ELIAS', 'HAXTON', '''O'DONNELL''']
+finishing_stacks = [9700000, 26500000, 8950000]
+_time = '0:20:52'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [26500000, 8950000, 9700000]
+actions = ['d dh p1 9c7s', 'd dh p2 9h7c', 'd dh p3 ????', 'p3 f', 'p1 cc', 'p2 cc', 'd db 7dJc4s', 'p1 cc', 'p2 cc', 'd db 9d', 'p1 cc', 'p2 cbr 600000', 'p1 cbr 2800000', 'p2 cbr 8150000', 'p1 cc', 'p2 sm 9h7c', 'p1 sm 9c7s', 'd db Qh']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #16 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 8
+players = ['HAXTON', '''O'DONNELL''', 'ELIAS']
+finishing_stacks = [26700000, 8750000, 9700000]
+_time = '0:23:30'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [8750000, 9700000, 26700000]
+actions = ['d dh p1 3s3c', 'd dh p2 9s4d', 'd dh p3 Ks2d', 'p3 f', 'p1 cbr 8750000', 'p2 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #16 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 9
+players = ['''O'DONNELL''', 'ELIAS', 'HAXTON']
+finishing_stacks = [9750000, 8700000, 26700000]
+_time = '0:24:32'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [19450000, 25700000]
+actions = ['d dh p1 7d4h', 'd dh p2 9d2c', 'p2 cc', 'p1 cc', 'd db AcQc5s', 'p1 cc', 'p2 cc', 'd db 5d', 'p1 cc', 'p2 cc', 'd db 6d', 'p1 cc', 'p2 cbr 900000', 'p1 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #16 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 10
+players = ['''O'DONNELL''', 'HAXTON']
+finishing_stacks = [18450000, 26700000]
+_time = '0:31:14'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [19750000, 25400000]
+actions = ['d dh p1 9s2d', 'd dh p2 QsTc', 'p2 cc', 'p1 cbr 2000000', 'p2 cc', 'd db 9h5c4s', 'p1 cbr 1500000', 'p2 cc', 'd db 7c', 'p1 cc', 'p2 cbr 3000000', 'p1 cc', 'd db Qc', 'p1 cc', 'p2 cbr 12800000', 'p1 f']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #16 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 11
+players = ['''O'DONNELL''', 'HAXTON']
+finishing_stacks = [12750000, 32400000]
+_time = '0:33:48'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [33900000, 11250000]
+actions = ['d dh p1 AsJc', 'd dh p2 AdTh', 'p2 cc', 'p1 cbr 11300000', 'p2 cc', 'p1 sm AsJc', 'p2 sm AdTh', 'd db 3d3hTc', 'd db Qd', 'd db Jd']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #16 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 12
+players = ['HAXTON', '''O'DONNELL''']
+finishing_stacks = [45150000, 0]
+_time = '0:39:50'

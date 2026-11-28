@@ -1,0 +1,18 @@
+[1]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [30000, 30000, 30000]
+bring_in = 30000
+small_bet = 120000
+big_bet = 240000
+starting_stacks = [560000, 9385000, 1155000]
+actions = ['d dh p1 Ad7dJc', 'd dh p2 Kc9d9s', 'd dh p3 Ts2d9h', 'p3 pb', 'p1 cbr 120000', 'p2 cbr 240000', 'p3 f', 'p1 cc', 'd dh p1 Kd', 'd dh p2 Ac', 'p2 cbr 120000', 'p1 cc', 'd dh p1 2s', 'd dh p2 4s', 'p2 cbr 240000', 'p1 cc', 'p2 sm Kc9d9sAc4s', 'p1 sm Ad7dJcKd2s', 'd dh p1 4c', 'd dh p2 6s', 'd dh p1 Tc', 'd dh p2 Js', 'p1 sm Ad7dJcKd2s4cTc', 'p2 sm Kc9d9sAc4s6sJs']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #54 $10K H.O.R.S.E. Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['RUBEN', 'GORODINSKY', 'LIVINGSTON']
+finishing_stacks = [0, 10005000, 1095000]
+_time = '0:31:42'
+_note = '''Gorodinsky's fifth-street BET 170K (0:33:14) is only Ruben's all-in amount (Ruben had 170K left after calling 120K on fourth, 0:32:56); in limit it is the full 240K bet, Ruben calls all-in 170K (0:33:18) and the uncalled 70K returns (pot 1,180,000). All cards checked at 0:31:52-0:33:48 (Livingston Ts2d/9h brings in, Ruben Ad7d/Jc Kd 2s 4c/Tc, Gorodinsky Kc9d/9s Ac 4s 6s/Js); Gorodinsky's nines win, 10M (+620K) at 0:33:48.'''

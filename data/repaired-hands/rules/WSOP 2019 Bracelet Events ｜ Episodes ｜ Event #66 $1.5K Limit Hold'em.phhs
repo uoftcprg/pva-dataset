@@ -1,0 +1,38 @@
+[1]
+variant = 'FT'
+ante_trimming_status = false
+full_blind_or_straddle_status = true
+antes = [0, 0, 0]
+blinds_or_straddles = [25000, 50000, 0]
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [1990000, 45000, 4465000]
+actions = ['d dh p1 AcJh', 'd dh p2 Qh9d', 'd dh p3 Qs6h', 'p3 cbr 100000', 'p1 cc', 'd db 4c2h5s', 'p1 cc', 'p3 cc', 'd db 3c', 'p1 cc', 'p3 cbr 100000', 'p1 cc', 'd db 7h', 'p1 cc', 'p3 cbr 100000', 'p1 cc', 'p3 sm Qs6h', 'p1 sm AcJh', 'p2 sm Qh9d']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #66 $1.5K Limit Hold'em'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['KIM', 'LOVE', 'BAKER']
+finishing_stacks = [1690000, 0, 4810000]
+_time = '0:28:00'
+_note = '''Live Action Rule 150 (full blind): Love's big blind is all-in for 45,000 of the 50,000 blind (TABLE LOVE 45,000 at 0:28:00, POT 70,000 at 0:28:28), yet Baker's RAISE TO 100K is measured from the full blind (Kim 75,000 TO CALL, POT 170,000 at 0:28:42; 135K / 110K after Kim calls, 0:28:46), so full_blind_or_straddle_status is set. The pipeline's actions are unchanged and match the frames (Kim Ac Jh, Love Qh 9d, Baker Qs 6h at 0:28:48; flop 4c 2h 5s checked, Baker bets 100K on the 3c turn and 7h river and Kim calls, 0:29:12-0:29:36), ending Baker +345K at 4.8M and Kim 1.7M (0:29:38).'''
+
+[2]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [25000, 50000]
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [6145000, 355000]
+actions = ['d dh p1 JhJd', 'd dh p2 Ad9d', 'p2 cbr 100000', 'p1 cbr 150000', 'p2 cc', 'd db 8h9s2d', 'p1 cbr 50000', 'p2 cbr 100000', 'p1 cbr 150000', 'p2 cbr 200000', 'p1 cbr 250000', 'p2 cc', 'p1 sm JhJd', 'p2 sm Ad9d', 'd db 4d', 'd db 7h']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #66 $1.5K Limit Hold'em'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['BAKER', 'KIM']
+finishing_stacks = [6500000, 0]
+_time = '0:40:06'
+_note = '''WSOP limit cap of one bet and four raises (2023 Tournament Rule 100b, Live Action Rule 126): the heads-up flop has five bets, Baker BET 50,000 (0:40:48), Kim RAISE TO 100K (0:40:51), Baker RE-RAISE TO 150K (0:40:54), Kim RE-RAISE TO 200K leaving 5K (0:40:59, POT 650,000), then Baker raises again (POT 705,000 at 0:41:00, though his box still reads 50,000 TO CALL) and Kim CALL ALL-IN 5,000 (POT 710,000, 0:41:02). Changed the pipeline's end of the flop (Kim to 205K, Baker calls) to Kim's re-raise to 200K and Baker's raise to Kim's all-in total written as the full limit raise to 250K (the uncalled 45K is returned); turn 4d (0:41:32), river 7h (0:41:58), Baker +355K to 6.5M (0:42:00).'''

@@ -1,0 +1,641 @@
+[
+ {
+  "time": "0:01:36",
+  "variant": "NT",
+  "players": [
+   "RICHARDSON",
+   "HUSAYNUE",
+   "JAMASI",
+   "MASH",
+   "FONTAINE",
+   "MATUSOW",
+   "MCNURLAN"
+  ],
+  "starting_stacks": [
+   38900000,
+   4600000,
+   9700000,
+   14350000,
+   9725000,
+   7775000,
+   34300000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 AdQd",
+   "d dh p2 Ts9c",
+   "d dh p3 Qc8d",
+   "d dh p4 Kd2h",
+   "d dh p5 AhTh",
+   "d dh p6 6d3c",
+   "d dh p7 Jc2c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 9725000",
+   "p6 f",
+   "p7 f",
+   "p1 cc",
+   "p2 f",
+   "d db Td Js 2d",
+   "d db 7s",
+   "d db 9h"
+  ],
+  "pot": 20450000,
+  "error": null
+ },
+ {
+  "time": "0:05:24",
+  "variant": "NT",
+  "players": [
+   "HUSAYNUE",
+   "JAMASI",
+   "MASH",
+   "FONTAINE",
+   "MATUSOW",
+   "MCNURLAN",
+   "RICHARDSON"
+  ],
+  "starting_stacks": [
+   3600000,
+   9700000,
+   14350000,
+   20400000,
+   7775000,
+   34300000,
+   29200000
+  ],
+  "antes": [
+   0,
+   500000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Ac3h",
+   "d dh p2 Kh9h",
+   "d dh p3 Kd5s",
+   "d dh p4 Jd6s",
+   "d dh p5 8s7h",
+   "d dh p6 5c4d",
+   "d dh p7 Qh6c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 1100000",
+   "p1 cbr 3600000",
+   "p2 f",
+   "p7 cc",
+   "d db Qs 3s 7d",
+   "d db Tc",
+   "d db Qd"
+  ],
+  "pot": 8200000,
+  "error": null
+ },
+ {
+  "time": "0:09:42",
+  "variant": "NT",
+  "players": [
+   "RICHARDSON",
+   "MASH",
+   "FONTAINE",
+   "MATUSOW",
+   "MCNURLAN"
+  ],
+  "starting_stacks": [
+   41650000,
+   26250000,
+   14000000,
+   5925000,
+   31500000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 QhJs",
+   "d dh p2 4h4d",
+   "d dh p3 Tc2h",
+   "d dh p4 Jd3d",
+   "d dh p5 9s8s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 1800000",
+   "p1 cbr 4600000",
+   "p2 f",
+   "p5 cbr 10300000",
+   "p1 cc",
+   "d db 3d Kd Ah",
+   "p1 cc",
+   "p5 cbr 21200000",
+   "p1 f"
+  ],
+  "pot": 43000000,
+  "error": "UserWarning(\"A card being dealt 3d is not recommended to be dealt. For more details, please consult the method 'pokerkit.state.State.get_dealable_cards()'.\")"
+ },
+ {
+  "time": "0:12:54",
+  "variant": "NT",
+  "players": [
+   "MASH",
+   "FONTAINE",
+   "MATUSOW",
+   "MCNURLAN",
+   "RICHARDSON"
+  ],
+  "starting_stacks": [
+   25050000,
+   14000000,
+   5925000,
+   43000000,
+   31350000
+  ],
+  "antes": [
+   0,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Ts7s",
+   "d dh p2 Kc3c",
+   "d dh p3 Ac5c",
+   "d dh p4 5h5d",
+   "d dh p5 6d2h",
+   "p3 cbr 5925000",
+   "p4 cc",
+   "p5 f",
+   "p1 f",
+   "p2 f",
+   "d db 8d Jc 4d",
+   "d db Td",
+   "d db 9s"
+  ],
+  "pot": 13350000,
+  "error": null
+ },
+ {
+  "time": "0:16:28",
+  "variant": "NT",
+  "players": [
+   "MASH",
+   "FONTAINE",
+   "MCNURLAN",
+   "RICHARDSON"
+  ],
+  "starting_stacks": [
+   22000000,
+   18325000,
+   46625000,
+   32200000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 TdTc",
+   "d dh p2 7h7d",
+   "d dh p4 JsJd",
+   "p3 f",
+   "p4 cbr 2000000",
+   "p1 cbr 22000000",
+   "p2 f",
+   "p4 cc",
+   "d db 3c Ts 4h",
+   "d db 6s",
+   "d db 8d"
+  ],
+  "pot": 46000000,
+  "error": null
+ },
+ {
+  "time": "0:18:30",
+  "variant": "NT",
+  "players": [
+   "FONTAINE",
+   "MCNURLAN",
+   "RICHARDSON",
+   "MASH"
+  ],
+  "starting_stacks": [
+   28650000,
+   30300000,
+   18775000,
+   40500000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Kc3d",
+   "d dh p2 Qs4d",
+   "d dh p3 4s3s",
+   "d dh p4 AcQh",
+   "p3 f",
+   "p4 cbr 3000000",
+   "p1 f",
+   "p2 cc",
+   "d db 5h Kd Qd",
+   "p2 cc",
+   "p4 cc",
+   "d db 6h",
+   "p2 cbr 3500000",
+   "p4 cc",
+   "d db 2c",
+   "p2 cbr 3500000",
+   "p4 cc"
+  ],
+  "pot": 21500000,
+  "error": null
+ },
+ {
+  "time": "0:21:18",
+  "variant": "NT",
+  "players": [
+   "MCNURLAN",
+   "RICHARDSON",
+   "MASH",
+   "FONTAINE"
+  ],
+  "starting_stacks": [
+   19300000,
+   18775000,
+   52000000,
+   28150000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Qd5d",
+   "d dh p2 Ad8s",
+   "d dh p3 AsJh",
+   "d dh p4 9h8c",
+   "p3 cbr 3000000",
+   "p4 f",
+   "p1 f",
+   "p2 cbr 17775000",
+   "p3 cc",
+   "d db 2h 6c 2s",
+   "d db 7s",
+   "d db Qs"
+  ],
+  "pot": 37050000,
+  "error": null
+ },
+ {
+  "time": "0:24:24",
+  "variant": "NT",
+  "players": [
+   "MASH",
+   "FONTAINE",
+   "MCNURLAN"
+  ],
+  "starting_stacks": [
+   71275000,
+   28150000,
+   18800000
+  ],
+  "antes": [
+   1000000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 9h9d",
+   "d dh p3 AcQc",
+   "p2 f",
+   "p3 cbr 18800000",
+   "p1 cc",
+   "d db 4h Qd Ad",
+   "d db 5d",
+   "d db 6d"
+  ],
+  "pot": 38600000,
+  "error": null
+ },
+ {
+  "time": "0:27:36",
+  "variant": "NT",
+  "players": [
+   "FONTAINE",
+   "MASH"
+  ],
+  "starting_stacks": [
+   30150000,
+   88200000
+  ],
+  "antes": [
+   1000000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1000000,
+   500000
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Ad8s",
+   "d dh p2 As2s",
+   "p2 cbr 3000000",
+   "p1 cbr 7500000",
+   "p2 cbr 29150000",
+   "p1 cc",
+   "d db Jd Kh Qc",
+   "d db 9h",
+   "d db 8c"
+  ],
+  "pot": 59300000,
+  "error": null
+ },
+ {
+  "time": "0:31:18",
+  "variant": "NT",
+  "players": [
+   "MASH",
+   "FONTAINE"
+  ],
+  "starting_stacks": [
+   78500000,
+   39850000
+  ],
+  "antes": [
+   1200000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1200000,
+   600000
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 9h6s",
+   "d dh p2 6c4c",
+   "p2 cc",
+   "p1 cc",
+   "d db 7h 8d 5h",
+   "p1 cc",
+   "p2 cc",
+   "d db Th",
+   "p1 cbr 3000000",
+   "p2 cbr 9000000",
+   "p1 cc",
+   "d db 5c",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 21600000,
+  "error": null
+ },
+ {
+  "time": "0:34:12",
+  "variant": "NT",
+  "players": [
+   "FONTAINE",
+   "MASH"
+  ],
+  "starting_stacks": [
+   31950000,
+   86400000
+  ],
+  "antes": [
+   1600000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1600000,
+   800000
+  ],
+  "min_bet": 1600000,
+  "actions": [
+   "d dh p1 8c3c",
+   "d dh p2 Js2d",
+   "p2 f"
+  ],
+  "pot": 4000000,
+  "error": null
+ },
+ {
+  "time": "0:34:24",
+  "variant": "NT",
+  "players": [
+   "MASH",
+   "FONTAINE"
+  ],
+  "starting_stacks": [
+   85600000,
+   32750000
+  ],
+  "antes": [
+   1600000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1600000,
+   800000
+  ],
+  "min_bet": 1600000,
+  "actions": [
+   "d dh p1 QdJc",
+   "d dh p2 AsKh",
+   "p2 cbr 3400000",
+   "p1 cbr 32750000",
+   "p2 cc",
+   "d db 5d 7d 6h",
+   "d db 6d",
+   "d db Tc"
+  ],
+  "pot": 67100000,
+  "error": null
+ },
+ {
+  "time": "0:36:42",
+  "variant": "NT",
+  "players": [
+   "FONTAINE",
+   "MASH"
+  ],
+  "starting_stacks": [
+   67100000,
+   51250000
+  ],
+  "antes": [
+   1600000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1600000,
+   800000
+  ],
+  "min_bet": 1600000,
+  "actions": [
+   "d dh p1 7c6c",
+   "d dh p2 Ah7h",
+   "p2 cbr 4000000",
+   "p1 cc",
+   "d db 7d 2d 8d",
+   "p1 cc",
+   "p2 cc",
+   "d db 2s",
+   "p1 cbr 3500000",
+   "p2 cc",
+   "d db 5s",
+   "p1 cc",
+   "p2 cbr 5000000",
+   "p1 f"
+  ],
+  "pot": 21600000,
+  "error": null
+ },
+ {
+  "time": "0:40:34",
+  "variant": "NT",
+  "players": [
+   "FONTAINE",
+   "MASH"
+  ],
+  "starting_stacks": [
+   49900000,
+   68450000
+  ],
+  "antes": [
+   1600000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1600000,
+   800000
+  ],
+  "min_bet": 1600000,
+  "actions": [
+   "d dh p1 Ts3s",
+   "d dh p2 Jd3h",
+   "p2 f"
+  ],
+  "pot": 4000000,
+  "error": null
+ },
+ {
+  "time": "0:40:48",
+  "variant": "NT",
+  "players": [
+   "MASH",
+   "FONTAINE"
+  ],
+  "starting_stacks": [
+   67650000,
+   50700000
+  ],
+  "antes": [
+   1600000,
+   0
+  ],
+  "blinds_or_straddles": [
+   1600000,
+   800000
+  ],
+  "min_bet": 1600000,
+  "actions": [
+   "d dh p1 QsQc",
+   "d dh p2 AhJh",
+   "p2 cbr 4500000",
+   "p1 cbr 11000000",
+   "p2 cbr 50700000",
+   "p1 cc",
+   "d db 3s 7h 6c",
+   "d db 3d",
+   "d db 8c"
+  ],
+  "pot": 103000000,
+  "error": null
+ }
+]

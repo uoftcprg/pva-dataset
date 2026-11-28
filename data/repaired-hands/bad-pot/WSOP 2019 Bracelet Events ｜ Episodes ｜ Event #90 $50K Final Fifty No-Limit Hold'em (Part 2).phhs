@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [500000, 0, 0]
+blinds_or_straddles = [500000, 0, 0]
+min_bet = 500000
+starting_stacks = [1250000, 30600000, 5050000]
+actions = ['d dh p1 Kh5d', 'd dh p2 Kd9d', 'd dh p3 Jh5s', 'p2 cbr 5050000', 'p3 f', 'p1 cc', 'p2 sm Kd9d', 'p1 sm Kh5d', 'd db 7d8h6c', 'd db 3s', 'd db 2h']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #90 $50K Final Fifty No-Limit Hold'em (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['ADDAMO', 'TANG', 'SOVEREL']
+finishing_stacks = [0, 31850000, 5050000]
+_time = '0:30:54'
+_note = '''No small blind this hand (dead SB): Addamo posts the BB and BB ante, so the order is Addamo, Tang, Soverel (button). The broadcast pot (2,000,000) leaves out the 4.3M of Tang's raise that nobody could call. The river 2h is on the full-screen board graphic at 0:32:46; Addamo finished 3rd (0:32:58).'''

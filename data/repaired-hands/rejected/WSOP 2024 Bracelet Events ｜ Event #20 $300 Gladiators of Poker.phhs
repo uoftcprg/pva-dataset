@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 10000000, 0, 0, 0]
+blinds_or_straddles = [5000000, 10000000, 0, 0, 0]
+min_bet = 10000000
+starting_stacks = [137000000, 115500000, 92000000, 93500000, 183500000]
+actions = ['d dh p1 AsQh', 'd dh p2 7c3d', 'd dh p3 9s3s', 'd dh p4 KdQs', 'd dh p5 8s8d', 'p3 f', 'p4 cbr 93500000', 'p5 cbr 177000000', 'p1 f', 'p2 f', 'p5 sm 8s8d', 'p4 sm KdQs', 'd db 4dTd5c', 'd db 6s', 'd db 6h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #20 $300 Gladiators of Poker'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HERRICK', 'BRITTON', 'WINTERS', 'MORGAN', 'VU']
+finishing_stacks = [132000000, 95500000, 92000000, 0, 302000000]
+_time = '3:07:54'
+_note = '''Vu's 3-BET TO 137M (3:09:36, 47M behind) is exactly Herrick's whole 137,000,000 stack, the most anyone left could call, but below the 177M minimum re-raise over Morgan's 93.5M all-in, so it is written as the minimum raise to 177M and PokerKit returns the uncalled part. The pot is set to the 212,000,000 shown after Herrick and Britton fold (3:10:00-3:11:04) instead of the 255,500,000 that only exists with the 137M amount; Vu ends at 302M (3:11:04).'''

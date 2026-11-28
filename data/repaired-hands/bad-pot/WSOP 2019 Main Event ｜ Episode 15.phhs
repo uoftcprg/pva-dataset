@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000]
+blinds_or_straddles = [1500000, 3000000]
+min_bet = 3000000
+starting_stacks = [200500000, 314500000]
+actions = ['d dh p1 5d2s', 'd dh p2 QdTc', 'p2 cbr 6500000', 'p1 cc', 'd db 5hTd3d', 'p1 cc', 'p2 cbr 6500000', 'p1 cc', 'd db Qc', 'p1 cc', 'p2 cbr 13500000', 'p1 cc', 'd db 4h', 'p1 cc', 'p2 cbr 35000000', 'p1 cc', 'p2 sm QdTc', 'p1 sm']
+event = 'WSOP 2019 Main Event ｜ Episode 15'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['SAMMARTINO', 'ENSAN']
+finishing_stacks = [136000000, 379000000]
+_time = '0:30:38'
+_note = '''Sammartino calls Ensan's 35M river bet instead of folding: at 0:33:54 his stack drops from 171M to 136M and the pot grows from 91M to 126M, and Ensan shows down QdTc and wins (379M at 0:33:58); the next TABLE line at 0:34:06 shows Ensan 379,000,000 and Sammartino 136,000,000. The preflop is not shown (the hand joins on the flop at 0:30:38 after a montage); Ensan's raise to 6.5M and Sammartino's call are kept from the pipeline, which matches the 16M flop pot and the stacks (314.5M to 308M, 200.5M to 191M).'''

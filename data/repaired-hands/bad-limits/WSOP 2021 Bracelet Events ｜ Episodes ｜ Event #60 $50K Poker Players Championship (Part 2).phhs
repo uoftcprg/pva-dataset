@@ -1,0 +1,94 @@
+[1]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [100000, 100000, 100000]
+bring_in = 100000
+small_bet = 300000
+big_bet = 600000
+starting_stacks = [5375000, 6075000, 7450000]
+actions = ['d dh p1 6c4sJc', 'd dh p2 3s3h7d', 'd dh p3 KdTc8h', 'p2 pb', 'p3 f', 'p1 cc', 'd dh p1 4c', 'd dh p2 2c', 'p1 cbr 300000', 'p2 cc', 'd dh p1 Ah', 'd dh p2 Js', 'p1 cc', 'p2 cc', 'd dh p1 Qd', 'd dh p2 8c', 'p1 cc', 'p2 cc', 'd dh p1 9d', 'd dh p2 3c', 'p1 cc', 'p2 cbr 600000', 'p1 cc', 'p2 sm 3s3h7d2cJs8c3c', 'p1 sm']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #60 $50K Poker Players Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['CATES', 'VOLPE', 'LENG']
+finishing_stacks = [4275000, 7275000, 7350000]
+_time = '0:17:18'
+_note = '''Added the limits from the TABLE header (LIMITS 300K/600K, 0:17:18) and wrote the bring-in as 'p2 pb'; the actions and cards check out against the boxes (0:17:56-0:19:56). Volpe wins +1.2M to 7.3M and Cates has 4.3M (0:19:56).'''
+
+[2]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [100000, 100000, 100000]
+bring_in = 100000
+small_bet = 300000
+big_bet = 600000
+starting_stacks = [4275000, 7275000, 7350000]
+actions = ['d dh p1 Ac7d2s', 'd dh p2 Ks4dQd', 'd dh p3 4s4h2c', 'p3 pb', 'p1 f', 'p2 cbr 300000', 'p3 cbr 600000', 'p2 cc', 'd dh p2 Ts', 'd dh p3 Jc', 'p2 cc', 'p3 cbr 300000', 'p2 cc', 'd dh p2 Th', 'd dh p3 Js', 'p3 cbr 600000', 'p2 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #60 $50K Poker Players Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['CATES', 'VOLPE', 'LENG']
+finishing_stacks = [4175000, 6275000, 8450000]
+_time = '0:20:06'
+_note = '''Added the limits from the TABLE header (LIMITS 300K/600K, 0:20:06), wrote the bring-in as 'p3 pb', and dealt Cates's third street (Ac 7d down, 2s up, 0:20:48; Leng's 2c is the lower deuce, so Leng brings in); the other actions and cards check out (0:20:52-0:21:46). Finishing stacks match the TABLE at 0:21:54.'''
+
+[3]
+variant = 'FR'
+ante_trimming_status = false
+antes = [100000, 100000, 100000]
+bring_in = 100000
+small_bet = 300000
+big_bet = 600000
+starting_stacks = [7025000, 4925000, 6950000]
+actions = ['d dh p1 QhJs9c', 'd dh p2 Kd5c5h', 'd dh p3 Kc2c5d', 'p1 pb', 'p2 f', 'p3 cbr 300000', 'p1 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #60 $50K Poker Players Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['CATES', 'VOLPE', 'LENG']
+finishing_stacks = [6825000, 4825000, 7250000]
+_time = '0:24:42'
+_note = '''The game is razz, not stud (RAZZ under the pot at 0:24:58, and Cates brings in with the high 9c), and the limits come from the TABLE header (LIMITS 300K/600K, 0:24:42). Added Volpe's third street (5h up, Kd 5c down; his box disappears at 0:24:58, so he folds) and wrote the bring-in as 'p1 pb'; Leng completes to 300K, Cates folds, Leng +300K to 7.3M (0:25:00-0:25:04).'''
+
+[4]
+variant = 'FR'
+ante_trimming_status = false
+antes = [100000, 100000, 100000]
+bring_in = 100000
+small_bet = 300000
+big_bet = 600000
+starting_stacks = [6825000, 4025000, 8050000]
+actions = ['d dh p1 Ks7s4s', 'd dh p2 8d3dTh', 'd dh p3 8s6cJd', 'p3 pb', 'p1 cbr 300000', 'p2 cc', 'p3 cc', 'd dh p1 6s', 'd dh p2 5s', 'd dh p3 Jc', 'p1 cbr 300000', 'p2 cc', 'p3 f', 'd dh p1 Ah', 'd dh p2 Ad', 'p1 cbr 600000', 'p2 cc', 'd dh p1 Qc', 'd dh p2 3c', 'p2 cbr 600000', 'p1 cc', 'd dh p1 2d', 'd dh p2 4h', 'p2 cbr 600000', 'p1 cc', 'p2 sm 8d3dTh5sAd3c4h', 'p1 sm Ks7s4s6sAhQc2d']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #60 $50K Poker Players Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['CATES', 'VOLPE', 'LENG']
+finishing_stacks = [9725000, 1525000, 7650000]
+_time = '0:27:18'
+_note = '''The game is razz, not stud (RAZZ under the pot at 0:27:38 and 0:28:10; Leng brings in with the high Jd), so the low board acts first: Cates bets fourth and fifth street (0:27:56, 0:28:10) and Volpe bets sixth and seventh (0:28:31, 0:28:44), each called; the limits come from the TABLE header (LIMITS 300K/600K, 0:27:18). Volpe's sixth card is the 3c (the graphic corrects 3s to 3c at 0:28:30); Cates wins +2.9M to 9.7M (0:29:02).'''
+
+[5]
+variant = 'FR'
+ante_trimming_status = false
+antes = [100000, 100000, 100000]
+bring_in = 100000
+small_bet = 300000
+big_bet = 600000
+starting_stacks = [9725000, 1525000, 7650000]
+actions = ['d dh p1 3s2cQh', 'd dh p2 6h5c5d', 'd dh p3 8h3c3h', 'p1 pb', 'p2 f', 'p3 cbr 300000', 'p1 cc', 'd dh p1 6s', 'd dh p3 4s', 'p3 cbr 300000', 'p1 cc', 'd dh p1 Td', 'd dh p3 Js', 'p3 cbr 600000', 'p1 cc', 'd dh p1 9h', 'd dh p3 9s', 'p3 cbr 600000', 'p1 cc', 'd dh p1 Tc', 'd dh p3 4c', 'p3 cbr 600000', 'p1 cc', 'p3 sm 8h3c3h4sJs9s4c', 'p1 sm 3s2cQh6sTd9hTc']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #60 $50K Poker Players Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['CATES', 'VOLPE', 'LENG']
+finishing_stacks = [12325000, 1425000, 5150000]
+_time = '0:29:18'
+_note = '''The game is razz, not stud (RAZZ under the pot at 0:29:56 and 0:30:46; Cates brings in with the high Qh), so Leng's low board acts first and bets every street from fourth on with Cates calling, with no Cates checks (0:30:04-0:32:04); the limits come from the TABLE header (LIMITS 300K/600K, 0:29:18). Leng's fifth card is the Js (0:30:46); finishing stacks match the TABLE at 0:32:18.'''

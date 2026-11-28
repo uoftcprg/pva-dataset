@@ -1,0 +1,35 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [17175000, 50175000]
+actions = ['d dh p1 KsQd8d5c', 'd dh p2 Ah7h5s5d', 'p2 cbr 1200000', 'p1 cc', 'd db 3h4s7c', 'p1 cc', 'p2 cbr 1000000', 'p1 cc', 'd db 6h', 'p1 cc', 'p2 cbr 2400000', 'p1 cbr 12000000', 'p2 cbr 21600000', 'p1 cc', 'p2 sm Ah7h5s5d', 'p1 sm KsQd8d5c', 'd db 2c']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #57 $25K Pot-Limit Omaha High Roller (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['LAU', 'MARTINEZ']
+finishing_stacks = [33950000, 33400000]
+_time = '0:24:24'
+_note = '''Martinez's turn 3-BET TO 14.6M (0:26:26) is Lau's all-in total (Lau had 2.575M behind after RAISE POT TO 12M at 0:26:06 and shows CALL ALL-IN 2.575M at 0:26:26), below the 21.6M minimum re-raise, so it is written as the minimum raise to 21.6M and PokerKit returns the uncalled 7.025M. River 2c confirmed at 0:27:06; Lau finishes with 34M (+16.8M) and Martinez with 33.4M at 0:27:08.'''
+
+[2]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [15000000, 52350000]
+actions = ['d dh p1 AhAd7s4s', 'd dh p2 AcKsQcTs', 'p2 cc', 'p1 cbr 1500000', 'p2 cbr 4500000', 'p1 cbr 13500000', 'p2 cbr 22500000', 'p1 cc', 'p2 sm AcKsQcTs', 'p1 sm AhAd7s4s', 'd db 9c6hTd', 'd db 9h', 'd db Js']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #57 $25K Pot-Limit Omaha High Roller (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['MARTINEZ', 'LAU']
+finishing_stacks = [0, 67350000]
+_time = '0:38:30'
+_note = '''Lau's preflop 5-BET TO 14.5M (0:40:02) is Martinez's all-in total (Martinez had 1M behind after 4-BET TO 13.5M at 0:39:30 and shows CALL ALL-IN 1M at 0:40:04), below the 22.5M minimum re-raise, so it is written as the minimum raise to 22.5M and PokerKit returns the uncalled 8M. Martinez's Ah Ad 7s 4s and the board 9c 6h Td 9h Js confirmed (0:40:04, 0:41:18); Lau finishes with 67.4M (+15M) at 0:41:20.'''

@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [6050000, 9650000, 10375000, 6575000, 12500000]
+actions = ['d dh p1 AcJc', 'd dh p2 KdKc', 'd dh p3 Jd5s', 'd dh p4 6h5c', 'd dh p5 Ad8d', 'p3 f', 'p4 f', 'p5 cbr 600000', 'p1 cbr 4650000', 'p2 cbr 9350000', 'p5 f', 'p1 cc', 'p2 sm KdKc', 'p1 sm AcJc', 'd db JhQd4c', 'd db 5d', 'd db 2d']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #16 $25K No-Limit Hold'em High Roller (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['HRABEC', 'ELIAS', 'SPENCER', 'HAXTON', '''O'DONNELL''']
+finishing_stacks = [0, 16300000, 10375000, 6575000, 11900000]
+_time = '0:33:54'
+_note = '''Added the river 2d, shown only on the full-screen GG board graphic (0:36:44) and the corner board (0:36:46), where Elias wins with 16.3M (+6.65M) and Hrabec is eliminated in 5th (0:36:50). Set pot to the largest shown, 14,900,000 at 0:35:40 (Elias's 9.35M all-in before O'Donnell folded and the uncalled 3.3M came back; 13,000,000 after Hrabec's call).'''

@@ -1,0 +1,630 @@
+[0:00:00] -
+[0:01:54] TABLE: HEADER: LIMITS 12,000 / 24,000 | ANTE 3,000 ; THIPTINNAKON 60,000 ; VORNICU 262,000 ; PORTER 61,000 ; ZINNO 1,219,000 ; ELEZRA 1,221,000 ; SINGER 30,000 ||  $1,500 SEVEN-CARD STUD
+[0:01:54] PORTER | 7s 5s | BRINGS IN 3,000 || POT: 21,000
+[0:02:00] Porter | 7s 5s | BRINGS IN 3,000 ; Porter | 7s 5s ?? ?? ?? | BRINGS IN 3,000 || POT: 21,000
+[0:02:02] PORTER | TOP ROW: 3c ?? ?? ?? / BOTTOM ROW: 7s 5s ?? | BRINGS IN 3,000 || POT: 21,000
+[0:02:04] PORTER | 7s 5s | BRINGS IN 3,000 || POT: 21,000
+[0:02:08] PORTER | 3c ?? ?? ?? / 7s 5s ?? | BRINGS IN 3,000 || POT: 33,000
+[0:02:10] ELEZRA | 7h ?? ?? / Ks 6h ?? ?? | COMPLETES 12,000 ; PORTER | 3c ?? ?? / 7s 5s ?? | BRINGS IN 3,000 || POT: 33,000
+[0:02:12] ELEZRA | 7h ?? ?? ?? / Kc 6h ?? ?? | COMPLETES 12,000 ; PORTER | ?? ?? ?? / 3c ?? ?? / 7s 5s ?? | BRINGS IN 3,000 || POT: 33,000
+[0:02:14] ELEZRA | 7h ?? ?? ?? / Kh 6h ?? | COMPLETES 12,000 ; PORTER | 3c ?? ?? ?? / 7s 5s ?? | BRINGS IN 3,000 || POT: 33,000
+[0:02:16] ELEZRA | 7h Ks 6h ?? ?? | COMPLETES 12,000 ; PORTER | 7s 5s ?? | 9,000 TO CALL || POT: 33,000
+[0:02:18] ELEZRA | 7h ?? ?? / Ks 6h ?? | ✓ | +18,000 ; PORTER | 3c ?? ?? / 7s 5s ?? | FOLD || POT: 33,000
+[0:02:20] ELEZRA | 7h ?? ?? / Kc 6h ?? ✓ | ✓ | +18,000 ; PORTER | 3c ?? ?? / 7s 5s ?? || POT: 33,000
+[0:02:22] ELEZRA | 7h ?? ?? ?? / Kc 6h ?? ?? ; ELEZRA | TOP ROW: 7h ?? ?? ?? / BOTTOM ROW: Ks 6h ?? ?? ; PORTER | TOP ROW: 3c ?? ?? ?? / BOTTOM ROW: 7s 5s ?? || POT: 33,000
+[0:02:24] TABLE: HEADER: LIMITS 12,000 / 24,000 | ANTE 3,000 ; THIPTINNAKON 57,000 ; VORNICU 259,000 ; PORTER 55,000 ; ZINNO 1,216,000 ; ELEZRA 1,239,000 ; SINGER 27,000 ||  poker
+[0:02:24] -
+[0:03:04] VORNICU | Kh ?? ?? / Jc 2h ?? | COMPLETES 12,000 ; THIPTINNAKON | 5c ?? ?? / Th Tc ?? | BRINGS IN 3,000 || POT: 33,000
+[0:03:06] TABLE: HEADER: LIMITS 12,000 / 24,000 | ANTE 3,000 ; THIPTINNAKON 48,000 ; VORNICU 250,000 ; PORTER 46,000 ; ZINNO 1,270,000 ; ELEZRA 1,224,000 ; SINGER 15,000 ||  $1,500 SEVEN-CARD STUD
+[0:03:06] VORNICU | Kh ?? ?? ?? / Jc 2h ?? ?? | COMPLETES 12,000 ; THIPTINNAKON | 5c ?? ?? ?? / Th Tc ?? | BRINGS IN 3,000 || POT: 33,000
+[0:03:08] VORNICU | Jc 2h | COMPLETES 12,000 ; THIPTINNAKON | Th Tc | BRINGS IN 3,000 || POT: 33,000
+[0:03:10] VORNICU | Kh ?? ?? ?? / Jc 2h ?? ?? | COMPLETES 12,000 ; THIPTINNAKON | 5c ?? ?? ?? / Th Tc ?? ?? | BRINGS IN 3,000 || POT: 33,000
+[0:03:12] VORNICU | Kh ?? ?? ?? / Jc 2h ?? ?? | COMPLETES 12,000 ; 5c ?? ?? ?? / Th Tc ?? ?? | THIPTINNAKON | BRINGS IN 3,000 ; VORNICU | Jc 2h | COMPLETES 12,000 ; THIPTINNAKON | Th Tc | BRINGS IN 3,000 || POT: 33,000
+[0:03:14] SINGER | 6d ?? ?? ?? / Ac 3d ?? | CALL ALL-IN 12,000 ; VORNICU | Kh ?? ?? ?? / Jc 2h ?? | COMPLETES 12,000 ; THIPTINNAKON | 5c ?? ?? ?? / Th Tc ?? | 9,000 TO CALL || POT: 45,000
+[0:03:16] SINGER | 6d ?? ?? ?? / Ac 3d ?? | CALL ALL-IN 12,000 ; VORNICU | ?? ?? ?? / Kh ?? ?? ?? / Jc 2h ?? | COMPLETES 12,000 ; THIPTINNAKON | 5c ?? ?? ?? / Th Tc ?? | 9,000 TO CALL || POT: 45,000
+[0:03:18] SINGER | Ac 3d | CALL ALL-IN 12,000 ; VORNICU | Kh Jc 2h | COMPLETES 12,000 ; THIPTINNAKON | 5c | 9,000 TO CALL ; SINGER | Ac 3d | CALL ALL-IN 12,000 ; VORNICU | Kh / Jc 2h | COMPLETES 12,000 ; THIPTINNAKON | 5c / Th Tc | 9,000 TO CALL || POT: 45,000
+[0:03:20] SINGER | 6d ?? ?? ?? / Ac 3d ?? | CALL ALL-IN 12,000 ; VORNICU | ?? ?? ?? / Kh ?? ?? / Jc 2h ?? | COMPLETES 12,000 ; THIPTINNAKON | 5c ?? ?? ?? / Th Tc ?? | 9,000 TO CALL || POT: 45,000
+[0:03:22] SINGER | 6d ?? ?? ?? / Ac 3d ?? ?? | CALL ALL-IN 12,000 ; VORNICU | Kh ?? ?? ?? / Jc 2h ?? ?? | COMPLETES 12,000 ; THIPTINNAKON | 5c ?? ?? ?? / Th Tc ?? ?? | CALL 9,000 || POT: 54,000
+[0:03:24] SINGER | 6d ?? ?? ?? | ALL-IN ; VORNICU | Ac 3d ?? ?? | | 235K ; THIPTINNAKON | Kh Jc 2h ?? | | 33K ; SINGER | Ac 3d | ALL-IN ; VORNICU | Kh Jc 2h | | 235K ; THIPTINNAKON | 5c Th Tc | D | 33K ; SINGER | Ac 3d | ALL-IN ; VORNICU | Kh Jc | | 235K ; THIPTINNAKON | Th Tc | | 33K || POT: 54,000
+[0:03:26] SINGER | 6d ??  ?? ?? / Ac 3d ?? ?? | ALL-IN ; VORNICU | Kh ?? ?? ?? / Jc 2h ?? ?? | | 235K ; THIPTINNAKON | 5c ?? ?? ?? / Th Tc ?? ?? | D | 33K || POT: 54,000
+[0:03:28] SINGER | 6d ??, Ac 3d ?? ?? | ALL-IN ; VORNICU | Kh ?? ??, Jc 2h ?? ?? | | 235K ; THIPTINNAKON | 5c ?? ??, Th Tc ?? ?? | | 33K || POT: 54,000
+[0:03:30] SINGER | 6d ??? ??? ??? / Ac 3d ??? ??? | ALL-IN ; VORNICU | Kh ??? ??? ??? / Jc 2h ??? ??? | | 235K ; THIPTINNAKON | 5c ??? ??? ??? / Th Tc ??? ??? | | 33K || POT: 54,000
+[0:03:32] -
+[0:03:52] SINGER | 6d 5s / Ac 3d | ALL-IN ; VORNICU | Kh Ad / Jc 2h | | 235K ; THIPTINNAKON | 5c 6c / Th Tc | D | 33K || POT: 54,000
+[0:03:54] SINGER | 6d 5s / Ac 3d | ALL-IN ; VORNICU | Kh Ah / Jc 2h | | 235K ; THIPTINNAKON | 5c 6c / Th Tc | | 33K || POT: 54,000
+[0:03:56] SINGER | 6d 5s / Ac 3h | ALL-IN ; VORNICU | Kh Ah / Jc 2h | |235K ; THIPTINNAKON | 5c 6c / Th Tc | D | 33K || POT: 54,000
+[0:03:58] SINGER | 6d 5s / ?? ?? | ALL-IN ; SINGER | Ac 3d | ALL-IN ; VORNICU | Kh Ad / ?? ?? | BET 12,000 | 223K ; VORNICU | Jc 2h | BET 12,000 | 223K ; THIPTINNAKON | 5c 6c / ?? ?? | 12,000 TO CALL | 33K ; THIPTINNAKON | Th Tc | 12,000 TO CALL | 33K || POT: 66,000
+[0:04:00] SINGER | 6d 5s / Ac 3d | ALL-IN ; VORNICU | Kh Ad / Jc 2h | BET 12,000 | 223K ; THIPTINNAKON | 5c 6c / Th Tc | 12,000 TO CALL | 33K || POT: 66,000
+[0:04:04] SINGER | 6d 5s ?? ?? / Ac 3d ?? ?? | ALL-IN ; VORNICU | Kh Ad ?? ?? / Jc 2h ?? ?? | BET 12,000 | 223K ; THIPTINNAKON | 5c 6c ?? ?? / Th Tc ?? ?? | 12,000 TO CALL | 33K || POT: 66,000
+[0:04:06] SINGER | 6d 5s / Ah 3d | ALL-IN ; VORNICU | Kh Ad / Jc 2h | BET 12,000 | 223K ; THIPTINNAKON | 5c 6c / Th Ts | 12,000 TO CALL | 33K || POT: 66,000
+[0:04:08] SINGER | 6d 5s / Ac 3d | ALL-IN ; VORNICU | Kh Ad / Jc 2h | BET 12,000 | 223K ; THIPTINNAKON | 5c 6c / Th Tc | 12,000 TO CALL | 33K || POT: 66,000
+[0:04:12] SINGER | 6d 5s / Ac 3d | ALL-IN ; VORNICU | Kh Ad / Jc 2h | BET 12,000 | 223K ; THIPTINNAKON | 5c 6c / Th Ts | 12,000 TO CALL | 33K || POT: 66,000
+[0:04:16] SINGER | 6d 5s ?? ?? / Ac 3d ?? ?? | ALL-IN ; VORNICU | Kh Ad ?? ?? / Jc 2h ?? ?? | BET 12,000 | 223K ; THIPTINNAKON | 5c 6c ?? ?? / Th Tc ?? ?? | 12,000 TO CALL | 33K || POT: 66,000
+[0:04:22] SINGER | 6d 5s / Ac 3d | ALL-IN ; VORNICU | Kh Ad / Jc 2h | BET 12,000 | 223K ; THIPTINNAKON | 5c 6c / Th Tc | 12,000 TO CALL | 33K || POT: 66,000
+[0:04:26] SINGER | 6d 5s | ALL-IN ; VORNICU | Kh Ad / Jc 2h | BET 12,000 | 223K ; THIPTINNAKON | 5c 6c / Th Tc | 12,000 TO CALL | 33K || POT: 66,000
+[0:04:28] 6d 5s ?? ?? | SINGER | ALL-IN... wait, let me transcribe carefully per box. ; Singer | 6d 5s ?? ?? / Ac 3d ?? ?? | ALL-IN ; Vornicu | Kh Ad ?? ?? / Jc 2h ?? ?? | BET 12,000 | 223K ; Thiptinnakon | 5c 6c ?? ?? / Th Ts ?? ?? | 12,000 TO CALL | 33K ; SINGER | 6d 5s ?? ?? / Ac 3d ?? ?? | ALL-IN ; VORNICU | Kh Ad ?? ?? / Jc 2h ?? ?? | BET 12,000 | 223K ; THIPTINNAKON | 5c 6c ?? ?? / Th Ts ?? ?? | 12,000 TO CALL | 33K || POT: 66,000
+[0:04:30] SINGER | 6d 5s ?? ?? / Ac 3d ?? ?? | ALL-IN ; VORNICU | Kh Ad ?? ?? / Jc 2h ?? ?? | BET 12,000 | 223K ; THIPTINNAKON | 5c 6c ?? ?? / Th Tc ?? ?? | CALL 12,000 | 21K || POT: 54K / 24K
+[0:04:32] SINGER | 6d 5s / Ac 3d | ALL-IN ; VORNICU | Kh Ad / Jc 2h | | 223K ; THIPTINNAKON | 5c 6c / Th Tc | D | 21K || POT: 54K / 24K
+[0:04:34] -
+[0:04:44] SINGER | 6d 5s Td ?? / Ac 3d ?? | ALL-IN ; VORNICU | Kh Ah Kd ?? / Jc 2h ?? | | 223K ; THIPTINNAKON | 5c 6c Jd ?? / Th Tc ?? | D | 21K || POT: 54K / 24K
+[0:04:46] 6d 5s Td / Ac 3d | SINGER | ALL-IN ; SINGER | 6d 5s Td ?? / Ac 3d ?? | ALL-IN ; VORNICU | Kh Ah Kc / Jc 2h ?? | BET 21,000 | 202K ; THIPTINNAKON | 5c 6c Jd ?? / Th Tc ?? | 21,000 TO CALL | 21K || POT: 54K / 45K
+[0:04:48] SINGER | 6d 5s Td ?? / Ac 3d ?? | ALL-IN ; VORNICU | Kh Ah Kd ?? / Jc 2h ?? | BET 21,000 | 202K ; THIPTINNAKON | 5c 6c Jd ?? / Th Tc ?? | 21,000 TO CALL | 21K || POT: 54K / 45K
+[0:04:50] SINGER | 6d 5s Td ?? / ?? ?? ?? ?? → wait, let me transcribe carefully per box. ; SINGER | Ac 3d | ALL-IN ; VORNICU | Kh Ah Kd ?? / Jc 2h | BET 21,000 | 223K ; THIPTINNAKON | 5c 6c Jd ?? / Th Tc | 21,000 TO CALL | 21K || POT: 54K / 24K
+[0:04:52] SINGER | 6d 5s Td / Ac 3d | ALL-IN ; VORNICU | Kh Ad Kd / Jc 2h | | 223K || POT: 54K / 24K
+[0:04:54] SINGER | Ac 3d | ALL-IN ; VORNICU | Jc 2h | | 223K || POT: 54K / 24K
+[0:04:56] SINGER | 6d 5s Td / Ac 3d | ALL-IN ; VORNICU | Kh Ad Kd / Js 2h | 223K || POT: 54K / 24K
+[0:04:58] SINGER | 6d 5s Td / Ac 3d | ALL-IN ; VORNICU | Kh Ad Kd / Js 2h | | 223K || POT: 54K / 24K
+[0:05:00] SINGER | 6d 5s Td ?? / Ac 3d ?? | ALL-IN ; VORNICU | Kh Ad Kd ?? / Js 2h ?? | | 223K || POT: 54K / 24K
+[0:05:02] SINGER | 6d 5s Td ?? / Ac 3d ?? | ALL-IN ; VORNICU | Kh Ad Kd ?? / Js 2h ?? | 223K || POT: 54K / 24K
+[0:05:04] -
+[0:05:14] SINGER | Ac 3d | ALL-IN ; VORNICU | Jc 2h | | 223K || POT: 54K / 24K
+[0:05:16] SINGER | 6d 5s Td 9c / Ac 3d ?? ?? | ALL-IN ; VORNICU | Kh Ad Kd Ad / Jc 2h ?? ?? | 223K || POT: 54K / 24K
+[0:05:18] SINGER | 6d 5s Td 9c / Ac 3d ?? ?? | ALL-IN ; VORNICU | Kh Ad Kd Ad / Jc 2h ?? ?? || 223K || POT: 54K / 24K
+[0:05:20] SINGER | Ac 3d | ALL-IN ; VORNICU | Jc 2h | 223K || POT: 54K / 24K
+[0:05:22] SINGER | 6d 5s Td 9c / Ac 3d ?? ?? | ALL-IN ; VORNICU | Kh Ad Kd Ad / Jc 2h As | | 223K || POT: 54K / 24K
+[0:05:24] SINGER | 6d 5s Td 9c / Ac 3d 7s | ALL-IN ; VORNICU | Kh Ad Kd Ad / Jc 2h As | 223K || POT: 54K / 24K
+[0:05:26] SINGER | TOP ROW: 6d 5s Td 9c / BOTTOM ROW: Ac 3d 7s ?? | ALL-IN ; VORNICU | TOP ROW: ?? ?? ?? ?? / BOTTOM ROW: Ks Ah Kd Ad | ?? | 301K ; SINGER | 6d 5s Td 9c / Ac 3d 7s | ALL-IN ; VORNICU | Jc ?? Ah Ks ... | ✓ | 301K || POT: 54K / 24K
+[0:05:28] -
+[0:05:40] VALENTIN VO... | @mblasterx | ROMANIAN POKER PRO... SAN DIEGO, CA | 12 WSOP CIRCUIT RING... | STUDIED MATHEMATIC... UNIVERSITY OF BUCHA... || 
+[0:05:42] Valentin V... | ?? || 
+[0:05:44] -
+[0:06:02] ELEZRA | 3d ?? ?? ?? / Ad 8d ?? | BRINGS IN 3,000 || POT: 18,000
+[0:06:04] ELEZRA | TOP ROW: 3d ?? ?? ?? / BOTTOM ROW: Ad 8d ?? | BRINGS IN 3,000 || POT: 18,000
+[0:06:06] TABLE: HEADER: LIMITS 12,000 / 24,000 | ANTE 3,000 ; THIPTINNAKON 39,000 ; VORNICU 181,000 ; PORTER 43,000 ; ZINNO 1,252,000 ; ELEZRA 1,338,000 ||  $1,500 SEVEN-CARD STUD
+[0:06:06] ELEZRA | 3d ?? ?? ?? / Ad 8d ?? ?? | BRINGS IN 3,000 ; ELEZRA | TOP ROW: 3d ?? ?? ?? / BOTTOM ROW: Ad 8d ?? ?? | BRINGS IN 3,000 || POT: 18,000
+[0:06:08] ELEZRA | Ad 8d | BRINGS IN 3,000 || POT: 18,000
+[0:06:10] ELEZRA | 3d ?? ?? ?? / Ad 8d ?? | BRINGS IN 3,000 || POT: 18,000
+[0:06:14] ELEZRA | 3d ?? ?? ?? / Ad 8d ?? ?? | BRINGS IN 3,000 ; ELEZRA | TOP ROW: 3d ?? ?? ?? / BOTTOM ROW: Ad 8d ?? ?? | BRINGS IN 3,000 || POT: 18,000
+[0:06:16] ELEZRA | Ad 8d | BRINGS IN 3,000 ; ELEZRA | Ad 8d | BRINGS IN 3,000 ; Note: there is also a partial box above it showing 3d and face-down cards, which has no name or action text visible, so I have not transcribed it as a player box. If you want it included, it would read: | 3d ?? ?? ?? || POT: 18,000
+[0:06:18] ELEZRA | 3d ?? ?? ?? / Ad 8d ?? ?? | BRINGS IN 3,000 || POT: 30,000
+[0:06:20] PORTER | Jh ?? ?? ?? / 5h 5d ?? | COMPLETES 12,000 ; ELEZRA | 3d ?? ?? ?? / Ad 8d ?? | BRINGS IN 3,000 || POT: 30,000
+[0:06:26] PORTER | Jh ?? ?? ?? / 5h 5d ?? ?? ?? | COMPLETES 12,000 ; ELEZRA | 3d ?? ?? ?? / Ad 8d ?? ?? ?? | B || POT: 30,000
+[0:06:28] PORTER | Jh ?? ?? ?? / 5h 5d ?? | COMPLETES 12,000 ; ELEZRA | 3d ?? ?? ?? / Ad 8d ?? | 9,000 TO CALL || POT: 30,000
+[0:06:30] PORTER | Jh ?? ?? ?? / 5h 5d ?? ?? | COMPLETES 12,000 ; ELEZRA | 3d ?? ?? ?? / Ad 8d ?? ?? | 9, || POT: $1,500
+[0:06:32] PORTER | Jh ?? ?? ?? / 5h 5d ?? ?? | COMPLET | 28K ; ELEZRA | 3d ?? ?? ?? / Ad 8d ?? ?? | CALL | 1.3M || POT: 39,000
+[0:06:34] PORTER | Jh ?? ?? ?? / 5h 5d ?? ?? | | 28K ; ELEZRA | 3d ?? ?? ?? / Ad 8d ?? ?? | | 1.3M || POT: 39,000
+[0:06:36] PORTER | Jh 5h 5d ?? ?? || 28K ; ELEZRA | 3d ?? ?? ?? || 1.3M ; PORTER | Jh 5h 5d ?? ?? || 28K ; ELEZRA | 3d ?? ?? ?? || 1.3M ; PORTER | Jh 5h 5d ?? ?? || 28K ; ELEZRA | 3d ?? ?? ?? || 1.3M || POT: 39,000
+[0:06:38] -
+[0:06:44] PORTER | Jh ?? ?? ?? / 5h 5d ?? ?? | | 28K ; ELEZRA | 3d 9h ?? ?? / Ad 8d ?? ?? | | 1.3M || POT: 39,000
+[0:06:46] PORTER | 5h 5d ?? ?? | 65 | 28K ; ELEZRA | Ad 8h ?? ?? | 35 | 1.3M || POT: 39,000
+[0:06:48] PORTER | Jh Qd / 5h 5d | BET 12,000 | 16K ; ELEZRA | 3d 9h / Ad 8d | 12,000 TO CALL | 1.3M || POT: 51,000
+[0:06:50] PORTER | Jh Qd ?? ?? | BET 12,000 | 16K ; ELEZRA | 3d 9h ?? ?? | CALL 12,000 | 1.3M || POT: 63,000
+[0:06:52] -
+[0:06:56] PORTER | Jh Qd / 5h 5d | | 16K ; ELEZRA | 3d 9h / Ad 8d | | 1.3M || POT: 63,000
+[0:06:58] PORTER | Jh Qh / 5h 5d | | 16K ; ELEZRA | 3d 9h 4d / Ad 8d | | 1.3M || POT: 63,000
+[0:07:00] PORTER | Jh Qd 2h / 5h 5d ?? ?? || 16K ; ELEZRA | 3d 9h 4d / Ad 8d ?? ?? || 1.3M || POT: 63,000
+[0:07:02] PORTER | Jh Qd 2h / 5h 5d ?? ?? ?? ?? || 16K ; ELEZRA | 3d 9h 4d / Ad 8d ?? ?? ?? ?? || 1.3M || POT: 63,000
+[0:07:04] PORTER | Jh Qd 2h / 5h 5d ?? ?? ?? ?? | | 16K ; ELEZRA | 3d 9h 4d / Ad 8d ?? ?? ?? ?? | | 1.3M || POT: 63,000
+[0:07:06] PORTER | Jh Qd 2h / 5h 5d ?? ?? | | 16K ; ELEZRA | 3d 9h 4d / Ad 8d ?? ?? | | 1.3M || POT: 63,000
+[0:07:08] PORTER | Jh Qd 2h / 5h 5d ?? ?? | ALL-IN 16,000 ; ELEZRA | 3d 9h 4d ?? / Ad 8d ?? ?? | 16,000 TO CALL | 1.3M || POT: 79,000
+[0:07:10] PORTER | Jh Qd 2h / 5h 5d ?? ?? ?? | ALL-IN 16,000 ; ELEZRA | 3d 9h 4d / Ad 8d ?? ?? ?? | CALL 16,000 | 1.3M || POT: 95,000
+[0:07:12] PORTER | Jh Qd 2h / 5h 5d ?? ?? ?? | ALL-IN ; ELEZRA | 3d 9h 4d / Ad 8d ?? ?? ?? | | 1.3M || POT: 95,000
+[0:07:16] PORTER | Jh Qd 2h / 5h 5d | ALL-IN ; ELEZRA | 3d 9h 4d / Ad 8d | | 1.3M || POT: 95,000
+[0:07:18] PORTER | Jh Qd 2h / 5h 5d ?? ?? | ALL-IN ; ELEZRA | 3d 9h 4d / Ad 8d ?? ?? | | 1.3M || POT: 95,000
+[0:07:20] PORTER | Jh Qd 2h / 5h 5d ?? | ALL-IN | - ; ELEZRA | 3d 9h 4d / Ad 8d ?? | | 1.3M || POT: 95,000
+[0:07:22] PORTER | Jh Qd 2h / 5h 5d | ALL-IN ; ELEZRA | 3d 9h 4d / Ad 8d | | 1.3M || POT: 95,000
+[0:07:24] -
+[0:07:32] PORTER | Jh Qd 2h 7s / 5h 5d ?? ?? | ALL-IN ; ELEZRA | 3d 9h 4d 6d / Ad 8d ?? ?? | | 1.3M || POT: 95,000
+[0:07:34] PORTER | Jh Qd 2h 7s / 5h 5d ?? | ALL-IN ; ELEZRA | 3d 9h 4d 6d / Ad 8d ?? | | 1.3M || POT: 95,000
+[0:07:36] PORTER | Jh Qd 2h 7s / 5h 5d ?? | ALL-IN ; ELEZRA | 3d 9h 4d 6d / Ad 8d ?? || 1.3M || POT: 95,000
+[0:07:38] PORTER | Jh Qd 2h 7s / 5h 5d 6c | ALL-IN ; ELEZRA | 3d 9h 4d 6d / Ad 8d ?? | | 1.3M || POT: 95,000
+[0:07:40] PORTER | 5h 5d 6c... ; PORTER | 1h 0d 2h 7s / 5h 5d 6c ?? | ALL-IN ; ELEZRA | 3d 9h 4d 6d / Ad 8d 9s ?? | | 1.4M || POT: 95,000
+[0:07:42] PORTER | Th Td 2h 7s / 5h 5d 6s ?? ; ELEZRA | 3d 9h 4d 6d / Ad 8d ?? ?? | | 1.4M || POT: 95,000
+[0:07:44] -
+[0:08:42] TABLE: HEADER: LIMITS 20,000 / 40,000 | ANTE 5,000 ; VORNICU 284,000 ; ZINNO 1,117,000 ; ELEZRA 1,452,000 ||  888poker
+[0:09:18] ZINNO | Ks 6s | BRINGS IN 5,000 || POT: $1,500
+[0:09:20] ELEZRA | Kh Kc ?? | COMPLETES 20,000 ; ZINNO | Ks 6c ?? | BRIN || POT: $1,500
+[0:09:22] VORNICU | 7c Ts ?? ?? ?? ?? ?? | RAISE TO 40,000 ; ELEZRA | 8s Kh Kc ?? ?? | 20,000 TO CALL ; ZINNO | As 6c | 35,000 TO CALL || POT: 80,000
+[0:09:24] VORNICU | 7c ?? ?? ?? / Ts ?? ?? | D ; ELEZRA | 8s ?? ?? ?? / Kh Kc ?? ?? | | 20.0 || POT: $1,500
+[0:09:26] VORNICU | 7c ?? ?? ?? / Ts ?? ?? | 20,000 TO CALL ; ELEZRA | 8s ?? ?? ?? / Kh Kc ?? | RE-RAISE TO 60,000 || POT: 120,000
+[0:09:28] VORNICU | Ts ?? ?? ?? | CALL 20,000 ; ELEZRA | Kh Kc | RE-RAISE TO 60,000 || POT: 140,000
+[0:09:30] -
+[0:09:36] VORNICU | 7c 7h / Ts ?? | D | 219K ; ELEZRA | 8s 4c / Kh Kc || 1.4M || POT: 140,000
+[0:09:42] VORNICU | 7c 7h / Ts ?? | D | 219K ; ELEZRA | 8s 4c / Kh Kc | | 1.4M || POT: 140,000
+[0:09:44] VORNICU | 7c 7h / ?? ?? / Ts ?? | D | 179K ; ELEZRA | 8s 4c / ?? ??? / Kh Kc / ?? | | 1.4M || POT: $1,500 SEVEN-CARD STUD
+[0:09:46] VORNICU | 7c 7h / Ts ?? | BET 40,000 | 179K ; ELEZRA | 8s 4c / Kh Kc | 40,000 TO CALL | 1.3M || POT: 220,000
+[0:09:48] -
+[0:09:56] VORNICU | 7c 7h 4s ?? / Ts ?? ?? | D | 179K ; ELEZRA | 8s 4c 4d ?? / Kh Kc ?? | | 1.3M || POT: 220,000
+[0:09:58] VORNICU | 7c 7h 4s ?? / Ts ?? ?? ?? | CHECK | 179K ; ELEZRA | 8s 4c 4d ?? / Kh Kc ?? ?? | | 1.3M || POT: 220,000
+[0:10:00] VORNICU | Ts ?? ?? | 40,000 TO CALL | 139K ; ELEZRA | Ks Kh ?? ?? | BET 40,000 | 1.3M || POT: 260,000
+[0:10:02] VORNICU | 7c 7h 4s ?? / Ts ?? ?? ?? | CALL 40,000 | 139K ; ELEZRA | 8s 4c 4d ?? / Kh Kc ?? ?? | BET 40,000 | 1.3M || POT: 300,000
+[0:10:04] VORNICU | 7c 7h 4s ?? / Ts ?? ?? | D | 139K ; ELEZRA | 8s 4c 4d ?? / Kh Kc ?? | | 1.3M || POT: 300,000
+[0:10:06] -
+[0:10:14] VORNICU | Ts ?? | D | 139K ; ELEZRA | Kh Kc | | 1.3M || POT: 300,000
+[0:10:16] VORNICU | Ts ?? ?? | CHECK | 139K ; ELEZRA | Kh Kc ?? | | 1.3M || POT: 300,000
+[0:10:18] VORNICU | Ts ?? ?? | 40,000 TO CALL | 139K ; ELEZRA | Kh Kc ?? ?? | BET 40,000 | 1.3M || POT: 340,000
+[0:10:20] VORNICU | Ts ?? / ?? ?? hmm — let me transcribe carefully. ; VORNICU | Ts ?? | 40,000 TO CALL | 139K ; ELEZRA | Kh Kc | BET 40,000 | 1.3M || POT: 340,000
+[0:10:22] VORNICU | Ts ?? | 40,000 TO CALL | 99K ; ELEZRA | Kh Kc ?? ?? | BET 40,000 | 1.3M || POT: 340,000
+[0:10:24] VORNICU | 7c 7h 4s 2h / Ts ?? ?? ?? | CALL 40,000 | 99K ; ELEZRA | 8s 4c 4d 9d / Kh Kc ?? ?? | BET 40,000 | 1.3M || POT: 380,000
+[0:10:26] VORNICU | 7c 7h 4s 2h / Ts ?? ?? | D | 99K ; ELEZRA | 8s 4c 4d 9d / Kh Kc ?? | | 1.3M || POT: 380,000
+[0:10:30] VORNICU | Ts ?? ?? | D | 99K ; ELEZRA | Kh Kc ?? | | 1.3M || POT: 380,000
+[0:10:32] VORNICU | 7c 7h 4s 2h / Ts ?? ?? ?? | D | 99K ; ELEZRA | 8s 4c 4d 9d / Kh Kc ?? ?? | | 1.3M || POT: 380,000
+[0:10:34] VORNICU | Ts ?? ?? | D | 99K ; ELEZRA | Ks Kh ?? ?? | | 1.3M || POT: 380,000
+[0:10:36] VORNICU | Ts ?? ?? | D | 99K ; ELEZRA | Kh Kc | | 1.3M || POT: 380,000
+[0:10:38] VORNICU | 7c 7h 4s 2h / Ts 6d ?? ?? | D | 99K ; ELEZRA | 8s 4c 4d 9d / Kh Kc Js || 1.3M || POT: 380,000
+[0:10:44] VORNICU | 7c 7h 4s 2h / Ts 6d ?? | CHECK | 99K ; ELEZRA | 8s 4c 4d 9d / Kh Kc Js | | 1.3M || POT: 380,000
+[0:10:46] VORNICU | 7c 7h 4s 2h / Ts 6d ?? ?? | CHECK | 99K ; ELEZRA | 8s 4c 4d 9d / Kh Kc Js | | 1.3M || POT: 380,000
+[0:10:48] VORNICU | 7c 7h 4s 2h / Ts 6d ?? ?? | 40,000 TO CALL | 99K ; ELEZRA | 8s 4c 4d 9d / Kh Kc Js | BET 40,000 | 1.2M || POT: 420,000
+[0:10:52] VORNICU | 7c 7h 4s 2h / Ts 6d ?? | 40,000 TO CALL | 99K ; ELEZRA | 8s 4c 4d 9d / Kh Kc Js | BET 40,000 | 1.2M || POT: 420,000
+[0:10:58] VORNICU | 7c 7h 4s 2h / Ts 6d ?? ?? | 40,000 TO CALL | 99K ; ELEZRA | 8s 4c 4d 9d / Kh Kc Js | BET 40,000 | 1.2M || POT: 420,000
+[0:11:12] VORNICU | 7c 7h 4s 2h / Ts 6d ?? | 40,000 TO CALL | 99K ; ELEZRA | 8s 4c 4d 9d / Kh Kc Js | BET 40,000 | 1.2M || POT: 420,000
+[0:11:14] VORNICU | Ts 6d ?? | 40,000 TO CALL | 99K ; ELEZRA | Ks Kh Js... ; ELEZRA | Kh Kc Js | BET 40,000 | 1.2M || POT: 420,000
+[0:11:16] VORNICU | 7c 7h 4s 2h / Ts 6d Th | 40,000 TO CALL | 99K ; ELEZRA | 8s 4c 4d 9d / Kh Kc Js | BET 40,000 | 1.2M || POT: 420,000
+[0:11:42] VORNICU | Ts 6d Th / 7c 7h 4s 2h | 40,000 TO CALL | 99K ; ELEZRA | 8s 4c 4d 9d / Kh Kc Js | BET 40,000 | 1.2M || POT: 420,000
+[0:11:44] VORNICU | Ts 6d Th / 7c 7h 4s 2h | 40,000 TO CALL | 99K ; ELEZRA | Ks Kh Jd... ; VORNICU | 7c 7h 4s 2h / Ts 6d Th | 40,000 TO CALL | 99K ; ELEZRA | 8s 4c 4d 9d / Kh Kc Js | BET 40,000 | 1.2M || POT: 420,000
+[0:11:46] VORNICU | 7c 7h 4s 2h / Ts 6d Th | 40,000 TO CALL | 99K ; ELEZRA | 8s 4c 4d 9d / Kh Kc Js | BET 40,000 | 1.2M || POT: 420,000
+[0:12:32] VORNICU | 7c 7h 4s 2h / Ts 6d Th | CALL 40,000 | 59K ; ELEZRA | 8s 4c 4d 9d / Kh Kc Js | BET 40,000 | 1.2M || POT: 460,000
+[0:12:34] VORNICU | 7c 7h 4s 2h / Ts 6d Th ?? | D | 59K ; ELEZRA | 8s 4c 4d 9d / Kh Kc Js | ✓ | 1.7M +235K || POT: 460,000
+[0:12:36] VORNICU | 7c 7h 4s 2h / Ts 6d Th | D | 59K ; ELEZRA | 8s 4c 4d 9d / Kh Kc Js ✓ | +235K | 1.7M || POT: 460,000
+[0:12:38] VORNICU | 7c 7h 4s 2h / Ts 6d Th | D | 59K ; ELEZRA | 8s 4c 4d 9d / Kh Kc Js | ✓ | 1.7M || POT: 460,000
+[0:12:40] VORNICU | 7c 7h 4s 2h / Ts 6d Th | D | 59K ; ELEZRA | 8s 4c 4d 9d / Kh Kc Js | ✓ | 1.7M +235K || POT: 460,000
+[0:12:42] VORNICU | 7c 7h 4s 2h / Ts 6d Th | D | 59K ; ELEZRA | 8s 4c 4d 9d / Kh Kc Js | | 1.7M || POT: 460,000
+[0:12:44] -
+[0:13:34] ELEZRA | Kh Kc Th ?? ?? | COMPLETES 20,000 ; ZINNO | 5h 4h 3s ?? ?? | BRINGS IN 5,000 || POT: 40,000
+[0:13:36] TABLE: HEADER: LIMITS 20,000 / 40,000 | ANTE 5,000 ; VORNICU 69,000 ; ZINNO 852,000 ; ELEZRA 1,932,000 ||  $1,500 SEVEN-CARD STUD
+[0:13:36] ELEZRA | Kh ?? ?? ?? / Kc Th ?? | COMPLETES 20,000 ; ZINNO | 5h ?? ?? ?? / 4h 3s ?? | BRINGS IN 5,000 || POT: 40,000
+[0:13:38] ELEZRA | Kh Kc Th ?? ?? | COMPLETES 20,000 ; ZINNO | 5h ?? ?? | BRINGS IN 5,000 ; ELEZRA | Kh / Kc Th | COMPLETES 20,000 ; ZINNO | 5h / 4h 3s | BRINGS IN 5,000 || POT: 40,000
+[0:13:40] ELEZRA | Kh ?? ?? ?? / Kc Th ?? ?? | COMPLETES 20,000 ; ZINNO | 5h ?? ??  / 4h 3s ?? | 35,000 TO || POT: 80,000
+[0:13:42] VORNICU | 8d ?? ?? ?? / Ad 5s ?? ?? | RAISE TO 40,000 ; ELEZRA | Kh ?? ?? ?? / Kc Th ?? ?? | COMPLETES 20,000 ; ZINNO | 5h ?? ?? ?? / 4h 3s ?? ?? | 35,000 TO CALL || POT: 80,000
+[0:13:44] VORNICU | 8d ?? ?? ?? / Ad 5s ?? ?? | RAISE TO 40,000 ; ELEZRA | Kh ?? ?? ?? / Kc Th ?? ?? | 20,000 TO CALL ; ZINNO | 5h ?? ?? ?? / 4h 3s ?? ?? | 35,000 TO CALL || POT: 80,000
+[0:13:46] VORNICU | 8d ?? ?? ?? / Ad 5s ?? ?? | RAISE TO 40,000 ; ELEZRA | Kh ?? ?? ?? / Kc Th ?? | 20,000 TO CALL || POT: 80,000
+[0:13:48] VORNICU | 8d ?? ?? ?? / Ad 5s ?? | 20,000 TO CALL ; ELEZRA | Kh ?? ?? ?? / Kc Th ?? | RE-RAISE TO 60,000 || POT: 120,000
+[0:13:50] -
+[0:13:54] VORNICU | 8d ?? ?? ?? / Ad 5s ?? ?? | ALL IN ; ELEZRA | ?? ?? ?? ?? / Kh ?? ?? ?? || POT: 148,000
+[0:13:56] VORNICU | 8d ?? ?? ?? / Ad 5s ?? ?? | ALL-IN ; ELEZRA | ?? ?? ?? / Kh ?? ?? ?? / Kc Th ?? ?? || POT: 148,000
+[0:13:58] VORNICU | Ad 5s ?? ?? | ALL-IN ; ELEZRA | Kc Th ?? ?? ; VORNICU | Ad 5s ?? ?? | ALL-IN ; ELEZRA | Kc Th ?? ?? ; VORNICU | Ad 5s ?? ?? | ALL-IN ; ELEZRA | Kc Th ?? ?? || POT: 148,000
+[0:14:00] VORNICU | 8d ?? ?? ?? / Ad 5s ?? ?? | ALL-IN ; ELEZRA | ?? ?? ?? ?? / Kh ?? ?? ?? / Kc Th ?? ?? || POT: 148,000
+[0:14:02] VORNICU | 8d ?? ?? ?? / Ad 5s ?? ?? | ALL-IN ; ELEZRA | Kh ?? ??  / Kc Th ?? ?? || POT: 148,000
+[0:14:04] VORNICU | 8d ?? ?? ?? / Ad 5s ?? ?? | ALL-IN ; ELEZRA | Kh ?? ?? ?? / Kc Th ?? ?? || POT: 148,000
+[0:14:06] VORNICU | 8d ?? ?? / Ad 5s ?? | ALL-IN ; ELEZRA | Kh ?? ?? / Kc Th ?? || POT: 148,000
+[0:14:08] VORNICU | 8d ?? ?? / Ad 5s ?? | ALL-IN ; ELEZRA | ?? ?? ?? / Kh ?? ?? / Kc Th ?? || POT: 148,000
+[0:14:10] VORNICU | 8d ?? ?? ?? / Ad 5s ?? ?? | ALL-IN ; ELEZRA | Kh ?? ?? ?? / Kc Th ?? ?? || POT: 148,000
+[0:14:14] -
+[0:14:20] VORNICU | 8d 7h / Ad 5s | ALL-IN ; ELEZRA | Kh 7d / Kc Th || POT: 148,000
+[0:14:26] VORNICU | 8d 7h ?? ?? / Ad 5s ?? ?? | ALL-IN ; ELEZRA | Kh 7d ?? ?? / Kc Th ?? ?? || POT: 148,000
+[0:14:28] VORNICU | 8d 7h / Ad 5s | ALL-IN ; ELEZRA | Kh 7d / Kc Th ; VORNICU | 8d 7h / Ad 5s | ALL-IN ; ELEZRA | Kh 7d / Kc Th || POT: 148,000
+[0:14:30] -
+[0:14:36] VORNICU | 8d 7h Td ?? / Ad 5s ?? ?? | ALL-IN | 20 ; ELEZRA | Kh 7d 8h ?? / Kc Th ?? ?? | | 80 || POT: 148,000
+[0:14:38] VORNICU | 8d 7h Th ?? / Ad 5s ?? | ALL-IN ; ELEZRA | Kh 7d 8h ?? / Kc Th ?? || POT: 148,000
+[0:14:40] VORNICU | 8d 7h Td ?? / Ad 5s ?? | ALL-IN ; ELEZRA | Kh 7d 8h ?? / Kc Th ?? || POT: 148,000
+[0:14:46] VORNICU | 8d 7h Td ?? / Ad 5s ?? ?? | ALL-IN ; ELEZRA | Kh 7d 8h ?? / Kc Th ?? ?? || POT: 148,000
+[0:14:48] VORNICU | 8d 7h Th ?? / Ad 5s ?? | ALL-IN ; ELEZRA | Kh 7d 8h ?? / Kc Th ?? || POT: 148,000
+[0:14:50] VORNICU | 8d 7h Td / Ad 5s ?? | ALL-IN ; ELEZRA | Kh 7d 8h / Kc Th ?? || POT: 148,000
+[0:14:52] -
+[0:14:58] VORNICU | 8d 7h Ts 9d / Ad 5s ?? | ALL-IN | 3 ; ELEZRA | Kh 7d 8h Ad / Kc Th ?? | | 6 || POT: 148,000
+[0:15:00] VORNICU | 8d 7h Td 9d / Ad 5s ?? | ALL-IN ; ELEZRA | Kh 7d 8h Ad / Kc Th ?? || POT: 148,000
+[0:15:04] VORNICU | 8d 7h Td 9d / Ad 5s ?? | ALL-IN ; ELEZRA | Kh 7d 8h Ah / Kc Th ?? || POT: 148,000
+[0:15:06] VORNICU | 8d 7h Ts 9d / Ad 5s ?? | ALL-IN ; ELEZRA | Kh 7d 8h Ad / Kc Th ?? || POT: 148,000
+[0:15:08] VORNICU | Ad 5s ?? ?? | ALL-IN ; ELEZRA | Kc Th ?? ?? || POT: 148,000
+[0:15:10] VORNICU | 8d 7h Td 9d / Ad 5s ?? | ALL-IN ; ELEZRA | Kh 7d 8h Ah / Kc Th ?? || POT: 148,000
+[0:15:14] VORNICU | 8d 7h Td 9d / Ad 5s ?? ?? | ALL-IN ; ELEZRA | Kh 7d 8h Ad / Kc Th ?? ?? || POT: 148,000
+[0:15:16] VORNICU | 8d 7h Td 9d / Ad 5s ?? ?? | ALL-IN ; ELEZRA | Kh 7d 8h Ah / Kc Th ?? ?? || POT: 148,000
+[0:15:18] VORNICU | 8d 7h Td 9d / Ad 5s ?? | ALL-IN ; ELEZRA | Kh 7d 8h Ad / Kc Th ?? || POT: 148,000
+[0:15:20] VORNICU | 8d 7h Td 9d / Ad 5s | ALL-IN ; ELEZRA | Kh 7d 8h Ad / Kc Th || POT: 148,000
+[0:15:22] VORNICU | TOP ROW: 8d 7h Td 9d / BOTTOM ROW: Ad 5s 8s | ALL-IN ; ELEZRA | TOP ROW: Kh 7d 8h Ah / BOTTOM ROW: Kc Th || POT: 148,000
+[0:15:24] VORNICU | 8d 7h Td 9d / Ad 5s 8s ?? | ALL-IN ; ELEZRA | Kh 7d 8h Ad / Kc Th 6d ✓ | | +79,000 || POT: 148,000
+[0:15:26] VORNICU | 8d 7h Td 9d / Ad 5s 8s ?? | ALL-IN ; ELEZRA | Kh 7d 8h Ah / Kc Th 6d ?? | ✓ | +79,000 || POT: 148,000
+[0:15:30] VORNICU | Ad 5h 8s ?? | ALL-IN ; ELEZRA | Kc Th ?? ?? | ✓ | +79,000 || POT: 148,000
+[0:15:32] VORNICU | Ad 5s 8s ?? | ALL-IN ; ELEZRA | Kc Th ?? ?? | ✓ | +79,000 || POT: 148,000
+[0:15:34] VORNICU | 8d 7h Td 9d / Ac 5s 8s ?? | ALL-IN ; ELEZRA | Kh 7d 8h Ah / Kc Th 6d ?? | ✓ | +79,000 || POT: 148,000
+[0:15:36] VORNICU | 8d 7h Td 9d / Ad 5s 8s ?? | ALL-IN ; ELEZRA | Kh 7d 8h Ah / Kc Th 6d ?? | ✓ || POT: 148,000
+[0:15:38] VORNICU | 8d 7h Td 9d / Ad 5s 8s ?? | ALL-IN ; ELEZRA | Kh 7d 8h Ah / Kc Th 6d ?? | ✓ | +79,000 || POT: 148,000
+[0:15:40] VORNICU | 8d 7h Td 9d / Ah 5s Rs | D ; ELEZRA | Kh 7d 8h Ah / Kc Th 6d || POT: 148,000
+[0:15:42] TABLE: HEADER: LIMITS 20,000 / 40,000 | ANTE 5,000 ; VORNI 69,0 ; ZINN 852,0 ||  DOLLAR SHAVE
+[0:15:42]  || POT: 148,000
+[0:15:44] -
+[0:16:54] TABLE: HEADER: LIMITS 20,000 / 40,000 | ANTE 5,000 ; ZINNO 917,000 ; ELEZRA 1,936,000 || 
+[0:17:02] ZINNO | 4h ?? ?? ?? / 6c 5h ?? ?? | BRINGS IN 5,000 || POT: 15,000
+[0:17:04] ELEZRA | Th ?? ?? ?? / 9c 5d ?? | COMPLETES 20,000 ; ZINNO | 4h ?? ?? ?? / 6c 5h ?? | 15,000 TO CALL || POT: 35,000
+[0:17:06] ELEZRA | Th ??  ??  ?? / 9c 5d ?? | COMPLETES 20,000 ; ZINNO | 4h ??  ??  ?? / 6c 5h ?? | 15,000 TO CALL || POT: 35,000
+[0:17:08] ZINNO | 6c 5h ?? ?? | 15,000 TO CALL ; ELEZRA | 9c 5d ?? ?? | COMPLETES 20,000 || POT: 35,000
+[0:17:10] ELEZRA | Th ?? ?? ?? / 9c 5d ?? | COMPLETES 20,000 ; ZINNO | 4h ?? ?? ?? / 6c 5h ?? | 15,000 TO CALL || POT: 35,000
+[0:17:12] ELEZRA | Th ??  ?? ?? / 9c 5d ?? ?? | COMPLETES 20,000 ; ZINNO | ?? ?? ?? ?? / 4h 6c 5h ?? | CALL 15,000 || POT: 50,000
+[0:17:14] -
+[0:17:20] ELEZRA | Th Qd / 9c 5d | BET 20,000 | 1.9M ; ZINNO | 4h 8s / 6c 5h | 20,000 TO CALL | 892K || POT: 70,000
+[0:17:22] ELEZRA | Th Qd / 9c 5d | BET 20,000 | 1.9M ; ZINNO | 4h 8s / 6c 5h | CALL 20,000 | 872K || POT: 90,000
+[0:17:24] -
+[0:17:28] ELEZRA | Th Qd 9d / 9c 5d / 11% | BET 40,000 | 1.9M ; ZINNO | 4h 8s 7h / 6c 5h / 89% | 40,000 TO CALL | 872K || POT: 130,000
+[0:17:30] ELEZRA | Th Qd 9d / 9c 5d | BET 40,000 | 1.9M ; ZINNO | 4h 8s 7h / 6c 5h | 40,000 TO CALL | 872K || POT: 130,000
+[0:17:36] ELEZRA | Th Qd 9d / 9c 5d | BET 40,000 | 1.9M ; ZINNO | 4h 8s 7h / 6c 5h | CALL 40,000 | 832K || POT: 170,000
+[0:17:38] -
+[0:17:42] ELEZRA | TOP ROW: Th Qd 9d Tc / BOTTOM ROW: 9c 5d ?? 9% | | 1.9M ; ZINNO | TOP ROW: 4h 8s 7h 6h / BOTTOM ROW: 6c 5h ?? 91% | D | 832K || POT: 170,000
+[0:17:44] ELEZRA | Th Qd 9d Tc / 9c 5d ?? ?? | CHECK | 1.9M ; ZINNO | 4h 8s 7h 6h / 6c 5h ?? ?? | | 832K || POT: 170,000
+[0:17:50] ELEZRA | Th Qd 9d Tc / 9c 5d ?? | CHECK | 1.9M ; ZINNO | 4h 8s 7h 6h / 6c 5h ?? | D | 832K || POT: 170,000
+[0:17:52] ELEZRA | Th Qd 9d Tc / 9c 5d ?? | 40,000 TO CALL | 1.9M ; ZINNO | 4h 8s 7h 6d / 6c 5h ?? | BET 40,000 | 792K || POT: 210,000
+[0:17:54] ELEZRA | Th Qd 9d Tc / 9c 5d ?? | 40,000 TO CALL | 1.9M ; ZINNO | 4h 8s 7h 6h / 6c 5h ?? | BET 40,000 | 792K || POT: 210,000
+[0:17:56] ELEZRA | TOP ROW: Th Qd 9d Tc / BOTTOM ROW: 9c 5d ?? | CALL 40,000 | 1.8M ; ZINNO | TOP ROW: 4h 8s 7h 6h / BOTTOM ROW: 6c 5h ?? | BET 40,000 | 792K || POT: 250,000
+[0:17:58] ELEZRA | TOP ROW: Th Qd 9d Tc / BOTTOM ROW: 9c 5d ?? || 1.8M ; ZINNO | TOP ROW: 4h 8s 7h 6h / BOTTOM ROW: 6c 5h ?? || 792K || POT: 250,000
+[0:18:00] ELEZRA | Th Qd 9d Tc / 9c 5d ?? || 1.8M ; ZINNO | 4h 8s 7h 6h / 6c 5h ?? || 792K || POT: 250,000
+[0:18:02] ELEZRA | Th Qd 9d Tc / 9c 5d Ah || 1.8M ; ZINNO | 4h 8s 7h 6h / 6c 5h ?? | 100% D | 792K || POT: 250,000
+[0:18:04] ELEZRA | Th Qd 9d Tc / 9c 5d As 0% | 1.8M ; ZINNO | 4h 8s 7h 6h / 6c 5h ?? ?? | 792K || POT: 250,000
+[0:18:06] ELEZRA | Th Qd 9d Tc / 9c 5d Ah | CHECK | 1.8M ; ZINNO | 4h 8s 7h 6h / 6c 5h ?? | | 792K || POT: 250,000
+[0:18:08] ELEZRA | TOP ROW: Th Qd 9d Tc / BOTTOM ROW: 9c 5d As | CHECK | 1.8M ; ZINNO | TOP ROW: 4h 8s 7h 6h / BOTTOM ROW: 6c 5h ?? | | 792K || POT: 250,000
+[0:18:10] ELEZRA | TOP ROW: Th Qd 9d Tc / BOTTOM ROW: 9c 5d As 0% | 40,000 TO CALL | 1.8M ; ZINNO | TOP ROW: 4h 8s 7h 6h / BOTTOM ROW: 6c 5h Js 100% | BET 40,000 | 752K || POT: 290,000
+[0:18:12] ELEZRA | Th Qd 9d Tc / 9c 5d As | 40,000 TO CALL | 1.8M ; ZINNO | 4h 8s 7h 6h / 6c 5h Js | BET 40,000 | 752K || POT: 290,000
+[0:18:14] ELEZRA | TOP ROW: Th Qd 9d Tc / BOTTOM ROW: 9c 5d As | 40,000 TO CALL | 1.8M ; ZINNO | TOP ROW: 4h 8s 7h 6h / BOTTOM ROW: 6c 5h Js | BET 40,000 | 752K || POT: 290,000
+[0:18:34] ELEZRA | Th Qd 9d Tc / 9c 5d As | 40,000 TO CALL | 1.8M ; ZINNO | 4h 8s 7h 6h / 6c 5h Js | BET 40,000 | 752K || POT: 290,000
+[0:18:38] ELEZRA | TOP ROW: Th Qd 9d Tc / BOTTOM ROW: 9c 5d As | 40,000 TO CALL | 1.8M ; ZINNO | 4h 8s 7h 6h / 6c 5h Js | BET 40,000 | 752K || POT: 290,000
+[0:18:42] ELEZRA | TOP ROW: Th Qd 9d Tc / BOTTOM ROW: 9c 5d As | 40,000 TO CALL | 1.8M ; ZINNO | TOP ROW: 4h 8s 7h 6h / BOTTOM ROW: 6c 5h Js | BET 40,000 | 752K || POT: 290,000
+[0:18:46] ELEZRA | Th Qd 9d Tc / 9c 5d As | 40,000 TO CALL | 1.8M ; ZINNO | 4h 8s 7h 6h / 6c 5h Js | BET 40,000 | 752K || POT: 290,000
+[0:18:52] ELEZRA | Th Qd 9d Tc / 9c 5d As 0% | 40,000 TO CALL | 1.8M ; ZINNO | 4h 8s 7h 6h / 6c 5h Js 100% | BET 40,000 | 752K || POT: 290,000
+[0:18:54] ELEZRA | TOP ROW: Th Qd 9d Tc / BOTTOM ROW: 9c 5d As | 40,000 TO CALL | 1.8M ; ZINNO | TOP ROW: 4h 8s 7h 6h / BOTTOM ROW: 6c 5h Js | BET 40,000 | 752K || POT: 290,000
+[0:18:58] ELEZRA | Th Qd 9d Tc / 9c 5d Ad 2s | 40,000 TO CALL | 1.8M ; ZINNO | 4h 8s 7h 6h / 6c 5h Js | BET 40,000 | 752K || POT: 290,000
+[0:19:00] ELEZRA | Th Qd 9d Tc / 9c 5d As | 40,000 TO CALL | 1.8M ; ZINNO | 4h 8s 7h 6h / 6c 5h Js | BET 40,000 | 752K || POT: 290,000
+[0:19:02] ELEZRA | Th Qd 9d Tc / 9c 5d As 0% | 40,000 TO CALL | 1.8M ; ZINNO | 4h 8s 7h 6h / 6c 5h Js 100% | BET 40,000 | 752K || POT: 290,000
+[0:19:04] ELEZRA | Th Qd 9d Tc / 9c 5d As 2 ?? | 40,000 TO CALL | 1.8M ; ZINNO | 4h 8s 7h 6h / 6c 5h Js | BET 40,000 | 752K || POT: 290,000
+[0:19:06] ELEZRA | TOP ROW: Th Qd 9d Tc / BOTTOM ROW: 9c 5d As | 40,000 TO CALL | 1.8M ; ZINNO | TOP ROW: 4h 8s 7h 6h / BOTTOM ROW: 6c 5h Js | BET 40,000 | 752K || POT: 290,000
+[0:19:16] ELEZRA | Th Qd 9d Tc / 9c 5d As 0% ... ; ELEZRA | TOP ROW / BOTTOM ROW | 40,000 TO CALL | 1.8M ; ZINNO | TOP ROW / BOTTOM ROW | BET 40,000 | 752K ; ELEZRA | Th Qd 9d Tc / 9c 5d As | 40,000 TO CALL | 1.8M ; ZINNO | 4h 8s 7h 6h / 6c 5h Js | BET 40,000 | 752K || POT: 290,000
+[0:19:18] ELEZRA | Th Qd 9d Tc / 9c 5d As 0% | 40,000 TO CALL | 1.8M ; ZINNO | 4h 8s 7h 6h / 6c 5h Js 100% | BET 40,000 | 752K || POT: 290,000
+[0:19:20] ELEZRA | TOP ROW: Th Qd 9d Tc / BOTTOM ROW: 9c 5d As | 40,000 TO CALL | 1.8M ; ZINNO | 4h 8s 7h 6h / 6c 5h Jс | BET 40,000 | 752K || POT: 290,000
+[0:19:22] ELEZRA | Th Qd 9d Tc / 9c 5d As | 40,000 TO CALL | 1.8M ; ZINNO | 4h 8s 7h 6h / 6c 5h Js | BET 40,000 | 752K || POT: 290,000
+[0:19:28] EZRA | Th Qd 9h Tc / 9c 5d As 0% | | 1.8M ; ZINNO | 4h 8s 7h 6h / 6c 5h Js 100% | BET 40,000 | 752K || POT: 330,000
+[0:19:30] ELEZRA | 9c 5d Ad | C | 1.8M ; ZINNO | 6c 5h Ks | D | 1.1M || POT: 330,000
+[0:19:32] ELEZRA | TOP ROW: Th Qd 9d Tc / BOTTOM ROW: 9c 5d As ?? | | 1.8M ; ZINNO | TOP ROW: 6c 5h Ad ... | BOTTOM ROW: 4h 8s 7h 6h | D | 1.1M || POT: 330,000
+[0:19:34] -
+[0:19:48] TABLE: HEADER: LIMITS 25,000 / 50,000 | ANTE 5,000 ; ZINNO 1,069,000 ; ELEZRA 1,784,000 || 
+[0:20:12] TABLE: HEADER: LIMITS 25,000 / 50,000 | ANTE 5,000 ; ZINNO 1,064,000 ; ELEZRA 1,789,000 ||  888poker
+[0:20:38] ZINNO | 8d ?? ?? ?? / Ad 7d ?? ?? | BRINGS IN 7,000 || POT: 17,000
+[0:20:40] ELEZRA | Ks ?? ?? ?? / Js 7h ?? ?? | COMPLETES 25,000 ; ZINNO | 8d ?? ?? ?? / Ad 7d ?? | 18,000 TO CALL || POT: 42,000
+[0:20:42] ELEZRA | Ks ?? ?? ?? / Js 7h ?? ?? | COMPLETES 25,000 ; ZINNO | 8d ?? ?? ?? / Ad 7d ?? ?? | 18,000 TO CALL || POT: 42,000
+[0:20:44] ELEZRA | Ks ?? ?? ?? / Js 7h ?? ?? | COMPLETES 25,000 ; ZINNO | 8d ?? ?? ?? / Ad 7d ?? ?? | CALL 18,000 || POT: 60,000
+[0:20:46] -
+[0:20:50] ELEZRA | Ks Ad / Js 7h || 1.8M ; ZINNO | 8d 8h / Ad 7d || 1M || POT: 60,000
+[0:20:52] ELEZRA | Ks As ?? ?? / Js 7h ?? ?? | | 1.8M ; ZINNO | 8d 8h ?? ?? / Ad 7d ?? ?? | D | 1M || POT: 60,000
+[0:20:54] ELEZRA | KsAs ?? ?? / Js7h ?? ?? | | 1.8M ; ZINNO | ?? ?? / 8d8h ?? ?? / AdKd... ; ELEZRA | KsAs ?? ?? / Js7h ?? ?? | | 1.8M ; ZINNO | 8d8h ?? ?? / Ad7d ?? ?? | | 1M || POT: 60,000
+[0:20:56] ELEZRA | Ks As / Js 7h || 1.8M ; ZINNO | 8d 8h / Ad 7d || 1M || POT: 60,000
+[0:20:58] ELEZRA | Js 7h ?? ?? | 25,000 TO CALL | 1.8M ; ZINNO | 8d 8h ?? ?? / Ad 7d ?? ?? | BET 25,000 | 1M ; ELEZRA | Ks As ?? ?? / Js 7h ?? ?? | 25,000 TO CALL | 1.8M ; ZINNO | 8d 8h ?? ?? / Ad 7d ?? ?? | BET 25,000 | 1M || POT: 85,000
+[0:21:00] ELEZRA | Js 7h | 25,000 TO CALL | 1.8M ; ZINNO | 8d 8h / Ad 7d | BET 25,000 | 1M || POT: 85,000
+[0:21:02] ELEZRA | Js 7h / ?? ?? | CALL 25,000 | 1.7M ; ZINNO | Ad 7d / 8d 8h / ?? ?? | BET 25,000 | 1M || POT: 110,000
+[0:21:04] -
+[0:21:08] ELEZRA | Kh As Ac ?? / Js 7h ?? || 1.7M ; ZINNO | 8d 8h 6d ?? / Ad 7d ?? || 1M || POT: 110,000
+[0:21:10] ELEZRA | Ks Ad Ac ?? / Js 7h ?? || 1.7M ; ZINNO | 8d 8h 6d ?? / Ad 7d ?? || 1M ; ELEZRA | Ks Ad Ac ?? / Js 7h ?? || 1.7M ; ZINNO | 8d 8h 6d ?? / Ad 7d ?? || 1M || POT: 110,000
+[0:21:12] ZINNO | Ad 7d?? | 50,000 TO CALL | 1M ; ELEZRA | Js 7h?? | BET 50,000 | 1.7M ; ELEZRA | Js 7h?? | BET 50,000 | 1.7M ; ZINNO | Ad 7d?? | 50,000 TO CALL | 1M || POT: 160,000
+[0:21:14] ELEZRA | Js 7h ?? | BET 50,000 | 1.7M ; ZINNO | 8d 8h 6d ?? | 50,000 TO CALL | 1M ; ELEZRA | Js 7h | BET 50,000 | 1.7M ; ZINNO | Ad 7d | 50,000 TO CALL | 1M || POT: 160,000
+[0:21:16] ELEZRA | Kс Ас Ах ?? / Js 7h ?? | BET 50,000 | 1.7M ; ZINNO | 8d 8h 6d ?? / Ad 7d ?? | 50,000 TO CALL | 1M || POT: 160,000
+[0:21:18] ZINNO | Ad 7d | 50,000 TO CALL | 1M ; ELEZRA | Js 7h | BET 50,000 | 1.7M ; ELEZRA | Js 7h | BET 50,000 | 1.7M ; ZINNO | Ad 7d | 50,000 TO CALL | 1M || POT: 160,000
+[0:21:20] ELEZRA | Ks Ah Ac / Js 7h ?? | BET 50,000 | 1.7M ; ZINNO | 8d 8h 6d / Ad 7d ?? | 50,000 TO CALL | 1M || POT: 160,000
+[0:21:22] ELEZRA | Js 7h ?? ?? | BET 50,000 | 1.7M ; ZINNO | Ad 7d ?? ?? | CALL 50,000 | 959K || POT: 210,000
+[0:21:24] -
+[0:21:28] ELEZRA | Ks Ah Ac Jc / Js 7h ?? | | 1.7M ; ZINNO | 8d 8h 6d 5c / Ad 7d ?? | D | 959K || POT: 210,000
+[0:21:30] ELEZRA | Ks Ad Ac Jc / Js 7h ?? ?? | | 1.7M ; ZINNO | 8d 8h 6d 5c / Ad 7d ?? | | 959K || POT: 210,000
+[0:21:32] ELEZRA | Kh As Ac Jc / Js 7h ?? ?? | BET 50,000 | 1.6M ; ZINNO | 8d 8h 6d 5c / Ad 7d ?? ?? | 50,000 TO CALL | 959K || POT: 260,000
+[0:21:34] ELEZRA | Js 7h ?? ?? | BET 50,000 | 1.6M ; ZINNO | As 7h ?? ?? | 50,000 TO CALL | 959K || POT: 260,000
+[0:21:38] ELEZRA | Js 7h ?? | BET 50,000 | 1.6M ; ZINNO | Ad 7h ?? | 50,000 TO CALL | 959K ; ELEZRA | Js 7h ?? | BET 50,000 | 1.6M ; ZINNO | As 7h ?? | 50,000 TO CALL | 959K || POT: 260,000
+[0:21:40] ELEZRA | Ks Ad Ac Js / Js 7h ?? ?? | 50,000 TO CALL | 1.6M ; ZINNO | 8d 8h 6d 5c / Ad 7d ?? ?? | RAISE TO 100K | 859K || POT: 360,000
+[0:21:42] ELEZRA | Js 7h ?? | CALL 50,000 | 1.6M ; ZINNO | 8d 8h 6d 5c / Ad 7d ?? | RAISE TO 100K | 859K || POT: 410,000
+[0:21:44] ELEZRA | Jh 7h ?? ?? | | 1.6M ; ZINNO | Ad 7d ?? ?? | D | 859K || POT: 410,000
+[0:21:46] ELEZRA | Js 7h 7s || 1.6M ; ZINNO | ?? ?? || 859K ; ELEZRA | Ks As Ac Jc / Js 7h 7s || 1.6M ; ZINNO | 8d 8h 6d 5c / Ad 7d Jd || 859K || POT: 410,000
+[0:21:48] ELEZRA | Ks Ad Ac Jc / Js 7h 7s || 1.6M ; ZINNO | 8d 8h 6d 5c / Ad 7d Jd || 859K || POT: 410,000
+[0:21:50] ELEZRA | Ks As Ac Jc / Js 7h 7s || 1.6M ; ZINNO | 8d 8h 6d 5c / Ad 7d Jd || 859K || POT: 410,000
+[0:21:52] ELEZRA | KsAsAcJc / JsJh7s?? || 1.6M ; ZINNO | 8d8h6d5c / AdJd7d?? || 859K || POT: 410,000
+[0:21:54] ELEZRA | Kh Ah Ac Jc / Js 7h 7s || 1.6M ; ZINNO | 8d 8h 6d 5c / Ad 7d Jd || 859K || POT: 410,000
+[0:21:56] ELEZRA | Ks Ad Ac Jc / Js 7h 7s || 1.6M ; ZINNO | 8d 8h 6d 5c / Ad 7h Jd || 859K || POT: 410,000
+[0:21:58] ELEZRA | Ks Ad Ac Js / Js 7h 7s || 1.6M ; ZINNO | 8d 8h 6d 5c / Ad 7h Jd || 859K || POT: 410,000
+[0:22:00] ELEZRA | Js 7h 7s / Ks As Ad Jc | BET 50,000 | 1.5M ; ZINNO | Ad 7d Jd / 8d 8h 6d 5c | 50,000 TO CALL | 859K || POT: 460,000
+[0:22:02] ELEZRA | Kc Ac Ac Jc / Js 7h 7s | BET 50,000 | 1.5M ; ZINNO | 8d 8h 6d 5c / Ad 7d Jd | 50,000 TO CALL | 859K || POT: 460,000
+[0:22:04] ELEZRA | TOP ROW: Ks As Ac Jc / BOTTOM ROW: Js 7h 7s | BET 50,000 | 1.5M ; ZINNO | Ad 7h Jd | 50,000 TO CALL | 859K || POT: 460,000
+[0:22:06] ELEZRA | KsAsAcJc / JsJ... ; ELEZRA | TOP ROW: Ks As Ac Jc / BOTTOM ROW: Js 7h 7s | BET 50,000 | 1.5M ; ZINNO | TOP ROW: 8d 8h 6d 5c / BOTTOM ROW: Ad 7d Jd | 50,000 TO CALL | 859K || POT: 460,000
+[0:22:08] ELEZRA | Kс Ad Ac Jc / Js 7h 7s | BET 50,000 | 1.5M ; ZINNO | 8d 8h 6d 5c / Ad 7d Jd | 50,000 TO CALL | 859K || POT: 460,000
+[0:22:10] ELEZRA | Ks As Ac Jc / Js 7h 7s | BET 50,000 | 1.5M ; ZINNO | 8d 8h 6d 5c / Ad 7d Jd | 50,000 TO CALL | 859K || POT: 460,000
+[0:22:14] ELEZRA | Ks Ah Ad Jc / Js 7h 7s 0% | BET 50,000 | 1.5M ; ZINNO | 8d 8h 6d 5c / Ad 7d Jd 100% | 50,000 TO CALL | 859K || POT: 460,000
+[0:22:16] ZINNO | ?? ?? | 50,000 TO CALL | 859K ; ELEZRA | ?? ?? | BET 50,000 | 1.5M || POT: 460,000
+[0:22:18] ELEZRA | Ks As Ad Jc / Js 7h 7s | BET 50,000 | 1.5M ; ZINNO | 8d 8h 6d 5c / Ad 7d Jd | 50,000 TO CALL | 859K || POT: 460,000
+[0:22:20] ELEZRA | Kс Ас Ас Jс / Js 7h 7s | BET 50,000 | 1.5M ; ZINNO | 8d 8h 6d 5c / Ad 7d Jd | 50,000 TO CALL | 859K || POT: 460,000
+[0:22:22] ELEZRA | Ks As Ac Jc / Js 7h 7s | BET 50,000 | 1.5M ; ZINNO | 8d 8h 6d 5c / Ad 7d Jd | 50,000 TO CALL | 859K || POT: 460,000
+[0:22:24] ELEZRA | Kc Ac As Jc / Js 7h 7s | BET 50,000 | 1.5M ; ZINNO | Ad 7d Jd 8d 8h 6d 5c | 50,000 TO CALL | 859K || POT: 460,000
+[0:22:26] ELEZRA | Kâ™  Aâ™  Aâ™£ Jâ™£ / Jâ™  7â™¥ 7â™  | BET 50,000 | 1.5M ; ZINNO | Aâ™¦ 7â™¦ Jâ™¦ | 50,000 TO CALL | 859K || POT: 460,000
+[0:22:28] ELEZRA | Kc Ad Ac Jc / Js 7h 7s | BET 50,000 | 1.5M ; ZINNO | 8d 8h 6d 5c / Ad 7d Jd | 50,000 TO CALL | 859K || POT: 460,000
+[0:22:30] ELEZRA | Js 7h 7s / Ks As Ac Jc | BET 50,000 | 1.5M ; ZINNO | 8d 8h 6d 5c / Ad 7d Jd | CALL 50 | 809K || POT: 510,000
+[0:22:32] ELEZRA | Kс Ah Ac Jc / Ks 7h 7s ?? | — | 1.5M ; ZINNO | Ad 7d Jd 8d 8h 6d 5c | ✓ D | 1.3M ; ELEZRA | Ks Ah Ac Jc / Ah 7h 7s | — | 1.5M ; ZINNO | Ad 7d Jd / 8d 8h 6d 5c | ✓ D | 1.3M || POT: 510,000
+[0:22:34] ELEZRA | Ah As Ac Jc / Js 7h 7s ?? | | 1.5M ; ZINNO | Ad 7d Jd / 8d 8h 6d 5c | ✓ | 1.3M || POT: 510,000
+[0:22:36] ELEZRA | Kс... let me be precise with the cards shown. ; ELEZRA | Ks Ad Ac Jc / Js 7h 7s | | 1.5M ; ZINNO | 8d 8h 6d 5c / Ad 7d Jd | ✓ | 1.3M ; ELEZRA | Ks Ad Ac Jc / Js 7h 7s | | 1.5M ; ZINNO | 8d 8h 6d 5c / Ad 7d Jd | ✓ | 1.3M || POT: 510,000
+[0:22:38] ELEZRA | Ks Ah? ... let me read carefully. ; ELEZRA | TOP ROW: Ks As Ac Jc / BOTTOM ROW: Jd 7h 7s | | 1.5M ; ZINNO | TOP ROW: 8d 8h 6d 5c / BOTTOM ROW: Ad 7d Jd | D | 1.3M +255K || POT: 510,000
+[0:22:40] -
+[0:23:08] ELEZRA | Qc Ah Th 8s / 8h 6c 2c | CHECK | 1.4M ; ZINNO | 4c 6h Ks 3s / 5d 3d 4s | | 1M || POT: 434,000
+[0:23:10] ELEZRA | TOP ROW: Qc Ah Ts 8s / BOTTOM ROW: 8h 6c 2c | CHECK | 1.4M ; ZINNO | TOP ROW: 4c 6h Ks 3s / BOTTOM ROW: 5d 3d 4s | | 1M || POT: 434,000
+[0:23:12] TABLE: HEADER: LIMITS 30,000 / 60,000 | ANTE 7,000 ; ZINNO 1,225,000 ; ELEZRA 1,628,000 ||  $1,500 SEVEN-CARD STUD
+[0:23:16] ELEZRA | 8h 6c 2c / Qc Ah Th 8s | CHECK | 1.4M ; ZINNO | 4c 6h Ks 3s / 5d 3d 4s | | 1M || POT: 434,000
+[0:23:24] ELEZRA | TOP ROW: Qc Ah Ts 8s / BOTTOM ROW: 8h 6c 2c | CHECK | 1.4M ; ZINNO | TOP ROW: 4c 6h Ks 3s / BOTTOM ROW: 5d 3d 4s | D | 1M || POT: 434,000
+[0:23:26] ELEZRA | 8h 6c 7c | CHECK | 1.4M ; ZINNO | 5d 3d 4s | | 1.4M || POT: 434,000
+[0:23:28] ZINNO | 5d 3d 4s | ✓ | 1.4M +217K ; ELEZRA | 4c 6h Ks 3s | — | 1.4M || POT: 434,000
+[0:23:30] ELEZRA | Qc Ah Td 8s / Rh 6c 7c | | 1.4M ; ZINNO | 4c 6h Ks 3s / 5h 3d 4s | | 1.4M +217K || POT: 434,000
+[0:23:32] ELEZRA | 8h 6c 7c | | 1.4M ; ZINNO | 5s 3d 4s | D | 1.4M || POT: 434,000
+[0:23:34] ELEZRA | Rh 6c 7c | | 1.4M ; ZINNO | 5d 3d 4s | D | 1.4M ; ELEZRA | Rh 6c 7c | | 1.4M ; ELEZRA | Qh 6c 7c | | 1.4M ; ZINNO | 5d 3d 4s | D | 1.4M || POT: 434,000
+[0:23:36] TABLE: HEADER: LIMITS 30,000 / 60,000 | ANTE 7,000 ; ZINNO 1,442,000 ; ELEZRA 1,411,000 || 
+[0:23:36] -
+[0:24:06] TABLE: HEADER: LIMITS 30,000 / 60,000 | ANTE 7,000 ; ZINNO 1,473,000 ; ELEZRA 1,380,000 || 
+[0:24:08] ELEZRA | 7s ?? ?? | ?? ?? ?? ; Qh Jc ?? | BRINGS IN 10,000 ; ELEZRA | 7s ?? ?? ?? / Qh Jd ?? | BRINGS IN 10,000 || POT: 24,000
+[0:24:10] ZINNO | Qd ?? ?? ?? / Ad 3d ?? ?? | COMPLETES 30,000 ; ELEZRA | 7s ?? ?? ?? / Qh Jh ?? | 20,000 TO CALL || POT: 54,000
+[0:24:12] ZINNO | Qd ?? ?? ?? / Ad 3d ?? | COMPLETES 30,000 ; ELEZRA | 7s ?? ?? ?? / Qh Jh ?? | 20,000 TO CALL || POT: 54,000
+[0:24:14] ZINNO | Qd ?? ?? ?? / Ad 3d ?? ?? | COMPLETES 30,000 ; ELEZRA | 7s ?? ?? ?? / Qh Jh ?? ?? | 20,000 TO CALL || POT: 54,000
+[0:24:16] ZINNO | Qd ?? ?? ?? / Ad 3d ?? | 30,000 TO CALL ; ELEZRA | 7s ?? ?? ?? / Qh Jh ?? | RAISE TO 60,000 || POT: 104,000
+[0:24:22] ZINNO | Qd ?? ?? ?? / Ad 3d ?? / | 30,000 TO CALL ; ELEZRA | 7s ?? ?? ?? / Qh Jh ?? | RAISE TO 60,000 || POT: 104,000
+[0:24:24] ZINNO | Ad 3d | 30,000 TO CALL ; ELEZRA | Qh Jh | RAISE TO 60,000 || POT: 104,000
+[0:24:30] ZINNO | Qd ?? ?? ?? / Ad 3d ?? | RE-RAISE TO 90,000 ; ELEZRA | 7s ?? ?? ?? / Qh Jh ?? | 30,000 TO CALL || POT: 164,000
+[0:24:32] ZINNO | Qd ?? ?? / Ad 3d ?? | RE-RAISE TO 90,000 ; ELEZRA | 7s ?? ?? / Qh Jh ?? | CALL 30,000 || POT: 194,000
+[0:24:34] ZINNO | Qd Ad 3d ?? ?? ?? | D | 1.4M ; ELEZRA | 7s ?? ?? Qh Jh ?? | | 1.3M || POT: 194,000
+[0:24:36] -
+[0:24:42] ZINNO | TOP ROW: Qd 9d ?? ?? ; Ad 3d ?? ?? | D | 1.4M ; ZINNO | TOP ROW: Qd 9d ?? ?? / BOTTOM ROW: Ad 3d ?? ?? | D | 1.4M ; ELEZRA | TOP ROW: 7s Qs ?? ?? / BOTTOM ROW: Qh Jh ?? ?? | | 1.3M || POT: 194,000
+[0:24:44] ZINNO | Qd 9d / Ad 3d | D | 1.4M ; ELEZRA | 7s Qs / Qh Jh | | 1.3M || POT: 194,000
+[0:24:46] ZINNO | Qd 9d / ?? ?? | BET 30,000 | 1.3M ; ELEZRA | 7s Qs / Qh Jh | 30,000 TO CALL | 1.3M || POT: 224,000
+[0:24:48] ZINNO | Ad 3d / ?? ?? | 30,000 TO CALL | 1.3M ; ELEZRA | 7s Qs / Qh Jh | RAISE TO 60,000 | 1.2M || POT: 284,000
+[0:24:50] ZINNO | Qd 9d / Ad 3d | 30,000 TO CALL | 1.3M ; ELEZRA | 7s Qs / Qh Jh | RAISE TO 60,000 | 1.2M || POT: 284,000
+[0:24:52] -
+[0:25:00] ZINNO | TOP ROW: Qd 9d 2s ?? / BOTTOM ROW: Ad 3d ?? | D | 1.3M ; ELEZRA | TOP ROW: 7s Qs 6c ?? / BOTTOM ROW: Qh Jh ?? | | 1.2M || POT: 314,000
+[0:25:02] ZINNO | TOP ROW: Qd 9d 2s ?? / BOTTOM ROW: Ad 3d ?? ?? | D | 1.3M ; ELEZRA | TOP ROW: 7s Qs 6c ?? / BOTTOM ROW: Qh Jh ?? ?? | | 1.2M || POT: 314,000
+[0:25:04] ZINNO | Qd 9d 2s ?? / Ad 3d ?? ?? | CHECK | 1.3M ; ELEZRA | 7s Qs 6c ?? / Qh Jh ?? ?? | | 1.2M || POT: 314,000
+[0:25:06] ZINNO | Qd 9d 2s ?? / Ad 3d ?? | CHECK | 1.3M ; ELEZRA | 7s Qs 6c ?? / Qh Jh ?? | | 1.2M || POT: 314,000
+[0:25:08] ZINNO | Ad 3d | 60,000 TO CALL | 1.3M ; ELEZRA | Qh Jh | BET 60,000 | 1.2M || POT: 374,000
+[0:25:16] ZINNO | TOP ROW: Qd 9d 2s ?? / BOTTOM ROW: Ad 3d ?? ?? | CA | 1.3M ; ELEZRA | TOP ROW: 7s Qs 6c ?? / BOTTOM ROW: Qh Jh ?? ?? | BET 60,000 | 1.2M || POT: 434,000
+[0:25:18] -
+[0:25:24] ZINNO | TOP ROW: Qd 9d 2s 8d / BOTTOM ROW: Ad 3d ?? || 1.3M ; ELEZRA | TOP ROW: 7s Qs 6s 3s / BOTTOM ROW: Qh Jh ?? || 1.2M || POT: 434,000
+[0:25:26] ZINNO | Qd 9d 2s 8d / Ad 3d ?? ?? | CHECK | 1.3M ; ELEZRA | 7s Qs 6c 3s / Qh Jh ?? ?? | | 1.2M || POT: 434,000
+[0:25:28] ZINNO | Ad 3d | CHECK | 1.3M ; ELEZRA | Qh Jh | | 1.2M || POT: 434,000
+[0:25:30] ZINNO | TOP ROW: Qd 9d 2s 8d / BOTTOM ROW: Ad 3d ?? ?? | CHECK | 1.3M ; ELEZRA | TOP ROW: 7s Qs 6c 3s / BOTTOM ROW: Qh Jh ?? ?? | | 1.2M || POT: 434,000
+[0:25:32] ZINNO | Ad 3d / Qd 9d 2s 8d | CHECK | 1.3M ; ELEZRA | Qh Jh / 7s Qs 6c 3s | | 1.2M || POT: 434,000
+[0:25:34] ZINNO | Ad 3d ?? ?? / Qd 9d 2s 8d | CHECK | 1.3M ; ELEZRA | Qh Jh ?? ?? / 7s Qs 6c 3s | | 1.2M || POT: 434,000
+[0:25:36] ZINNO | Qd 9d 2s 8d / Ad 3d ?? ?? | D | 1.3M ; ELEZRA | 7s Qs 6c 3s / Qh Jh ?? ?? | | 1.2M || POT: 434,000
+[0:25:38] ZINNO | Qd 9d 2s 8d / Ad 3d Tc | D | 1.3M ; ELEZRA | 7s Qs 6c 3s / Qh Jh Ac | | 1.2M || POT: 434,000
+[0:25:44] ZINNO | TOP ROW: Qd 9d 2s 8d / BOTTOM ROW: Ad 3d Tc | BET 60,000 | 1.2M ; ELEZRA | TOP ROW: 7s Qs 6c 3s / BOTTOM ROW: Qh Jh Ac | 60,000 TO CALL | 1.2M || POT: 494,000
+[0:25:54] ZINNO | Qd 9d 2s 8d / Ad 3d Tc ?? | BET 60,000 | 1.2M ; ELEZRA | 7s Qs 6c 3s / Qh Jh Ac | 60,000 TO CALL | 1.2M || POT: 494,000
+[0:25:56] ZINNO | Qd 9d 2s 8d / Ad 3d Tc | BET 60,000 | 1.2M ; ELEZRA | 7s Qs 6c 3s / Qh Jh Ac | 60,000 TO CALL | 1.2M || POT: 494,000
+[0:25:58] ZINNO | TOP ROW: Qd 9d 2s 8d / BOTTOM ROW: Ad 3d Tc | BET 60,000 | 1.2M ; ELEZRA | TOP ROW: 7s Qs 6c 3s / BOTTOM ROW: Qh Jh Ac | 60,000 TO CALL | 1.2M || POT: 494,000
+[0:26:16] ZINNO | Qd 9d 2s 8d / Ad 3d Tc ✓ | D B | 1.7M ; ELEZRA | 7s Qs 6c 3s / Qh Jh Ac | 6 | 1.2M || POT: 494,000
+[0:26:18] ZINNO | Ad 3d Tc | D | 1.7M ; ELEZRA | 7s Qs 6c 3s / Qh Jh Ac | FO | 1.2M || POT: 494,000
+[0:26:20] ZINNO | TOP ROW: Qd 9d 2s 8d / BOTTOM ROW: Ad 3d Tc | D | 1.7M ; ELEZRA | TOP ROW: 7s Qs 6c 3s / BOTTOM ROW: Qh Jh Ac | | 1.2M || POT: 494,000
+[0:26:22] -
+[0:26:42] TABLE: HEADER: LIMITS 30,000 / 60,000 | ANTE 7,000 ; ZINNO 1,622,000 ; ELEZRA 1,231,000 ||  $1,500 SEVEN-CARD STUD
+[0:26:42] ZINNO | Qc Qd / Jh Tc | D | 1.6M ; ELEZRA | 8c 8s / 9d 9c | | 1.2M || POT: 134,000
+[0:26:44] ZINNO | Qc Qd / Jh Tc || 1.5M ; ELEZRA | 8c 8s / 9d 9c || 1.2M || POT: 194,000
+[0:26:46] ZINNO | Qc Qd / Jh Tc | D | 1.5M ; ELEZRA | 8c 8s / 9d 9c | | 1M || POT: 314,000
+[0:26:48] ZINNO | Qc Qd / Jh Tc | 60,000 TO CALL | 1.5M ; ELEZRA | 8c 8s / 9d 9c | RAISE TO 120K | 1M || POT: 314,000
+[0:26:52] ZINNO | Qc Qd / Jh Tc | 60,000 TO CALL | 1.5M ; ELEZRA | 9d 9s / 8c 9s | RAISE TO 120K | 1M || POT: 314,000
+[0:26:54] ZINNO | Qc Qd / Jh Tc | 60,000 TO CALL | 1.5M ; ELEZRA | 8c 9s / 9d 9c | RAISE TO 120K | 1M || POT: 314,000
+[0:26:56] ZINNO | Jc Jh | 60,000 TO CALL | 1.5M ; ELEZRA | 9d 9s | RAISE TO 120K | 1M || POT: 314,000
+[0:26:58] ZINNO | Qc Qd ?? ?? / Jh Tc ?? ?? | | 1.4M ; ELEZRA | 8c 9s ?? ?? / 9d 9c ?? ?? | RAISE TO 120K | 1M || POT: 374,000
+[0:27:00] -
+[0:27:06] ZINNO | Qc Qd Kd / Jh Tc | D | 1.4M ; ELEZRA | 8c 9s 4h / 9d 9c || 1M || POT: 374,000
+[0:27:08] ZINNO | Qc Qd Kd / Jh Tc | D | 1.4M ; ELEZRA | 8c 9s 4h / 9d 9c | | 1M || POT: 374,000
+[0:27:10] ZINNO | Qc Qd Kd ??\nJh Tc ?? ?? | CHECK | 1.4M ; ELEZRA | 8c 9s 4h ?? / 9d 9c ?? ?? | | 1M || POT: 374,000
+[0:27:12] ZINNO | Jc Jh? ... ; ZINNO | TOP ROW: Qc Qd Kd ?? / BOTTOM ROW: Jh Tc ?? | 60,000 TO CALL | 1.4M ; ELEZRA | 8c 9s 4h ?? / 9d 9c ?? | BET 60,000 | 984K || POT: 434,000
+[0:27:14] ZINNO | Jc Jh | 60,000 TO CALL | 1.4M ; ELEZRA | 9d 9c | BET 60,000 | 984K || POT: 434,000
+[0:27:16] ZINNO | Qc Qd Kd / Jh Tc | 60,000 TO CALL | 1.4M ; ELEZRA | 8c 9s 4h / 9d 9c | BET 60,000 | 984K || POT: 434,000
+[0:27:18] ZINNO | QcQdKd / JhTc | 60,000 TO CALL | 1.4M ; ELEZRA | 8c9s4h / 9d9s | BET 60,000 | 984K || POT: 434,000
+[0:27:20] ZINNO | Jc Qc / Qd Kd ... ; ZINNO | Qc Qd Kd ?? / Jh Tc ?? | 60,000 TO CALL | 1.4M ; ELEZRA | 8c 9s 4h ?? / 9d 9c ?? | BET 60,000 | 984K || POT: 434,000
+[0:27:22] ZINNO | TOP ROW: Qc Qd Kd ??; BOTTOM ROW: Jh Tc ?? | 60,000 TO CALL | 1.4M ; ELEZRA | 9d 9c ?? | BET 60,000 | 984K ; ZINNO | TOP ROW: Qc Qd Kd ?? / BOTTOM ROW: Jh Tc ?? | 60,000 TO CALL | 1.4M ; ELEZRA | TOP ROW: 8c 9s 4h ?? / BOTTOM ROW: 9d 9c ?? | BET 60,000 | 984K || POT: 434,000
+[0:27:24] ZINNO | TOP ROW: Qc Qd Kd ?? / BOTTOM ROW: Jh Tc ?? ?? | 60,000 TO CALL | 1.4M ; ELEZRA | 9d 9c ?? ?? ?? ?? | BET 60,000 | 984K || POT: 434,000
+[0:27:26] ZINNO | Jc Tc?? ... ; ZINNO | Qc Qd Kd / Jh Tc | 60,000 TO CALL | 1.4M ; ELEZRA | 8c 9s 4h / 9d 9c | BET 60,000 | 984K || POT: 434,000
+[0:27:28] ZINNO | Jc Qh / Qd Kd ... ; ZINNO | Jh Tc | 60,000 TO CALL | 1.4M ; ELEZRA | 9d 9c | BET 60,000 | 984K || POT: 434,000
+[0:27:30] ZINNO | Jc Jh ?? ?? hmm — let me transcribe carefully. ; ZINNO | Js Th ?? ?? → corrected reading below ; ZINNO | Jh Tc | 60,000 TO CALL | 1.4M ; ELEZRA | 9d 9c | BET 60,000 | 984K || POT: 434,000
+[0:27:32] ZINNO | Jc Qd Kd ?? / Jh Tc ?? | 60,000 TO CALL | 1.4M ; ELEZRA | 8c 9s 4h ?? / 9d 9c ?? | BET 60,000 | 984K || POT: 434,000
+[0:27:34] ZINNO | Jh Tc ?? ?? | 60,000 TO CALL | 1.4M ; ELEZRA | 8c 9s 4h ?? ?? | BET 60,000 | 984K || POT: 434,000
+[0:27:36] ZINNO | Qc Qd Kd ?? ?? ?? ?? | ?? | 1.4M ; ZINNO | Qc Qd Kd / Jh Tc | 60,000 TO CALL | 1.4M ; ELEZRA | 8c 9s 4h / 9d 9c | BET 60,000 | 984K || POT: 434,000
+[0:27:38] ZINNO | Qc Qd Kd ?? / Jh Tc ?? | D 60,000 | 1.4M ; ELEZRA | 8c 9s 4h ?? / 9d 9c ?? | BET 60,000 | 984K || POT: $1,500
+[0:27:40] -
+[0:27:44] ZINNO | Qc Qd Kd 6s / Jh Tc ?? ?? | D | 1.4M ; ELEZRA | 8c 9s 4h Js / 9d 9c ?? ?? | | 984K || POT: 494,000
+[0:27:46] ZINNO | Qc Qd Kd 6s / Jh Tc ?? | D | 1.4M ; ELEZRA | 8c 9s 4h Js / 9d 9c ?? | | 984K || POT: 494,000
+[0:27:48] ZINNO | Jc Tc / ?? ?? | D | 1.4M ; ELEZRA | 8c 9s 4h Js / 9d 9c ?? ?? | | 984K ; ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc ?? | D | 1.4M ; ELEZRA | TOP ROW: 8c 9s 4h Js / BOTTOM ROW: 9d 9c ?? | | 984K || POT: 494,000
+[0:27:50] ZINNO | Qc Qd Kd 6s / Jh Tc ?? ?? | CHECK | 1.4M ; ELEZRA | 8c 9s 4h Js / 9d 9c ?? ?? | | 984K || POT: 494,000
+[0:27:52] ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc ?? | CHECK | 1.4M ; ELEZRA | TOP ROW: 8c 9s 4h Js / BOTTOM ROW: 9d 9c ?? | | 984K || POT: 494,000
+[0:27:54] ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc ?? | CHECK | 1.4M ; ELEZRA | TOP ROW: 8c 9s 4h Js / BOTTOM ROW: 9d 9c ?? | | 924K || POT: $1,500
+[0:27:56] ZINNO | Jc Qd ?? ... ; ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc ?? | 60,000 TO CALL | 1.4M ; ELEZRA | TOP ROW: 8c 9s 4h Js / BOTTOM ROW: 9d 9c ?? | BET 60,000 | 924K || POT: 554,000
+[0:27:58] ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc ?? | 60,000 TO CALL | 1.4M ; ELEZRA | 8c 9s 4h Js / 9d 9c ?? | BET 60,000 | 924K || POT: 554,000
+[0:28:00] ZINNO | Jc Qd Kd 6s / Jh Tc ?? | 60,000 TO CALL | 1.4M ; ELEZRA | 9d 9c 4h Js... ; ZINNO | Qc Qd Kd 6s / Jh Tc ?? | 60,000 TO CALL | 1.4M ; ELEZRA | 8c 9s 4h Js / 9d 9c ?? | BET 60,000 | 924K || POT: 554,000
+[0:28:02] ZINNO | Qc Qd Kd 6s / Jh Tc ?? ?? | 60,000 TO CALL | 1.4M ; ELEZRA | 8c 9s 4h Js / 9d 9c ?? ?? | BET 60,000 | 924K || POT: 554,000
+[0:28:04] ZINNO | Jh Tc ?? ?? | 60,000 TO CALL | 1.4M ; ELEZRA | 9d 9c ?? ?? | BET 60,000 | 924K || POT: 554,000
+[0:28:06] ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc ?? | 60,000 TO CALL | 1.4M ; ELEZRA | 8c 9s 4h Js / 9d 9c ?? | BET 60,000 | 924K || POT: 554,000
+[0:28:08] ZINNO | Qc Qd Kd 6s / Jh Tc ?? | 60,000 TO CALL | 1.4M ; ELEZRA | 9d 9c | BET 60,000 | 924K || POT: 554,000
+[0:28:10] ZINNO | Qc Qd Kd 6s / Jh Tc ?? | 60,000 TO CALL | 1.4M ; ELEZRA | 8c 9s 4h Js / 9d 9c ?? | BET 60,000 | 924K || POT: 554,000
+[0:28:12] ZINNO | Qc Qd Kd 6s / Jh Tc ?? ?? | CALL 60,000 | 1.3M ; ELEZRA | 8c 9s 4h Js / 9d 9c ?? ?? | BET 60,000 | 924K || POT: 614,000
+[0:28:14] ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc ?? | D | 1.3M ; ELEZRA | TOP ROW: 8c 9s 4h Js / BOTTOM ROW: 9d 9c ?? | | 924K || POT: 614,000
+[0:28:16] ZINNO | Qc Qd Kd 6s / Jh Tc ?? | D | 1.3M ; ELEZRA | 8c 9s 4h Js / 9d 9c ?? | | 924K || POT: 614,000
+[0:28:18] ZINNO | Qc Qd Kd 6s / Jh Tc ?? ?? | D | 1.3M ; ELEZRA | 8c 9s 4h Js / 9d 9c 5h | | 924K || POT: 614,000
+[0:28:20] ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc Kc || 1.3M ; ELEZRA | 8c 9s 4h Js / 9d 9c 5h || 924K || POT: 614,000
+[0:28:22] ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc Kc || 1.3M ; ELEZRA | TOP ROW: 8c 9s 4h Js / BOTTOM ROW: 9d 9c 5h || 924K || POT: 614,000
+[0:28:24] ZINNO | Qc Qd Kd 6s / Jh Tc Kc | CHECK | 1.3M ; ELEZRA | 8c 9s 4h Js / 9d 9c 5h | | 924K || POT: 614,000
+[0:28:28] ZINNO | Qc Qd Kd 6s / Jh Tc Kc || CHECK | 1.3M ; ELEZRA | 8c 9s 4h Js / 9d 9c 5h || | 924K || POT: 614,000
+[0:28:30] ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc Kc 0% | 60,000 TO CALL | 1.3M ; ELEZRA | TOP ROW: 8c 9s 4h Js / BOTTOM ROW: 9d 9c 5h 100% | BET 60,000 | 864K || POT: 674,000
+[0:28:34] ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc Kc | 60,000 TO CALL | 1.3M ; ELEZRA | TOP ROW: 8c 9s 4h Js / BOTTOM ROW: 9d 9c 5h | BET 60,000 | 864K || POT: 674,000
+[0:28:36] ZINNO | Qc Qd Kd 6s / Jh Tc Kc 0% | 60,000 TO CALL | 1.3M ; ELEZRA | 8c 9s 4h Js / 9d 9c 5h 100% | BET 60,000 | 864K || POT: 674,000
+[0:28:40] ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc Kc | 60,000 TO CALL | 1.3M ; ELEZRA | 8c 9s 4h Js / 9d 9c 5h | BET 60,000 | 864K || POT: 674,000
+[0:28:42] ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc Kc 0% | 60,000 TO CALL | 1.3M ; ELEZRA | 9d 9c 5h | BET 60,000 | 864K || POT: 674,000
+[0:28:44] ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc Kc | 60,000 TO CALL | 1.3M ; ELEZRA | TOP ROW: 8c 9s 4h Js / BOTTOM ROW: 9d 9c 5h | BET 60,000 | 864K || POT: 674,000
+[0:28:46] ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc Kc | 60,000 TO CALL | 1.3M ; ELEZRA | 8c 9s 4h Js / 9d 9c 5h | BET 60,000 | 864K || POT: 674,000
+[0:28:48] ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc Kc 0% | 60,000 TO CALL | 1.3M ; ELEZRA | TOP ROW: 8c 9s 4h Js / BOTTOM ROW: 9d 9c 5h 100% | BET 60,000 | 864K || POT: 674,000
+[0:28:50] ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc Kc 0% | 60,000 TO CALL | 1.3M ; ELEZRA | 8c 9s 4h Js / 9d 9c 5h 100% | BET 60,000 | 864K || POT: 674,000
+[0:28:52] ZINNO | Qc Qd Kd 6s / Jh Tc Kc 0% | 60,000 TO CALL | 1.3M ; ELEZRA | 8c 9s 4h Js / 9d 9c 5h | BET 60,000 | 864K || POT: 674,000
+[0:28:54] ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc Kc 0% | 60,000 TO CALL | 1.3M ; ELEZRA | TOP ROW: 8c 9s 4h Js / BOTTOM ROW: 9d 9c 5h 100% | BET 60,000 | 864K || POT: 674,000
+[0:28:56] ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc Kc | 60,000 TO CALL | 1.3M ; ELEZRA | 8c 9s 4h Js / 9d 9c 5h | BET 60,000 | 864K || POT: 674,000
+[0:29:02] ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc Kc 0% | 60,000 TO CALL | 1.3M ; ELEZRA | 8c 9s 4h Js / 9d 9c 5h 100% | BET 60,000 | 864K || POT: 674,000
+[0:29:04] ZINNO | Qc Qd Kd 6s / Jh Tc Kc 0% | 60,000 TO CALL | 1.3M ; ELEZRA | 8c 9s 4h Js / 9d 9c 5h | BET 60,000 | 864K || POT: 674,000
+[0:29:06] ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc Kc | 60,000 TO CALL | 1.3M ; ELEZRA | 8c 9s 4h Js / 9d 9c 5h | BET 60,000 | 864K || POT: 674,000
+[0:29:18] ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc Kc | 60,000 TO CALL | 1.3M ; ELEZRA | 9d 9c 5h | BET 60,000 | 864K || POT: 674,000
+[0:29:20] ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc Kc 0% | 60,000 TO CALL | 1.3M ; ELEZRA | 8c 9s 4h Js / 9d 9c 5h | BET 60,000 | 864K || POT: 674,000
+[0:29:22] ZINNO | Jc Qd Kd 6s / Jh Tc Kc 0% | 60,000 TO CALL | 1.3M ; ELEZRA | 8c 9s 4h Js / 9d 9c 5h 100% | BET 60,000 | 864K || POT: 674,000
+[0:29:24] ZINNO | TOP ROW: Qc Qd Kd 6s / BOTTOM ROW: Jh Tc Kc | 60,000 TO CALL | 1.3M ; ELEZRA | TOP ROW: 8c 9s 4h Js / BOTTOM ROW: 9d 9c 5h | BET 60,000 | 864K || POT: 674,000
+[0:29:26] ZINNO | Qc Qd Kd 6s / Jh Tc Kc ?? | FOLD | 1.3M ; ELEZRA | 8c 9s 4h Js / 9d 9c 5h ✓ | +307K | 1.5M || POT: 674,000
+[0:29:28] ZINNO | Qc Qd Kd 6s / Jh Tc Kc | D | 1.3M ; ELEZRA | 8c 9s 4h Js / 9d 9c 5h | | 1.5M || POT: 674,000
+[0:29:30] TABLE: HEADER: LIMITS 30,000 / 60,000 | ANTE 7,000 ; ZINNO 1 ; ELEZRA 1 ||  888poker
+[0:29:30] -
+[0:29:36] TABLE: HEADER: LIMITS 30,000 / 60,000 | ANTE 7,000 ; ZINNO 1,315,000 ; ELEZRA 1,538,000 ||  UNLIMITED HOLD'EM
+[0:30:00] TABLE: HEADER: LIMITS 40,000 / 80,000 | ANTE 10,000 ; ZINNO 1,375,000 ; ELEZRA 1,478,000 ||  888poker
+[0:30:06] ZINNO | TOP ROW: 9s ?? ?? ??; BOTTOM ROW: Qd Td ?? | BRINGS IN 10,000 || POT: 30,000
+[0:30:08] ELEZRA | Jc ?? ?? / Qh Ts ?? | COMPLETES 40,000 ; ZINNO | 9s ?? ?? / Qd Td ?? | 30,000 TO CALL || POT: 70,000
+[0:30:10] ELEZRA | Jc ?? ?? ?? / Qh Ts ?? ?? | COMPLETES 40,000 ; ZINNO | 9s ?? ?? ?? / Qd Td ?? ?? | CALL 30,000 || POT: 100,000
+[0:30:12] -
+[0:30:16] ZINNO | 9s Ah / Qd Td | D | 1.3M ; ELEZRA | Jc 4s / Qh Ts | | 1.4M ; ELEZRA | Jc 4s / Qh Ts | | 1.4M ; ZINNO | 9s Ah / Qd Td | D | 1.3M || POT: 100,000
+[0:30:18] Jc 4s ?? ?? | ELEZRA | | 1.4M ; Qh Ts ?? ?? | ZINNO | | 1.3M ; Qh Ts ?? ?? | ELEZRA | | 1.4M ; Qd Td ?? ?? | ZINNO | | 1.3M || POT: 100,000
+[0:30:20] Unnamed | Jc 4s / ?? ?? ; ELEZRA | Qh Ts / ?? ?? | | 1.4M ; ZINNO | 9s Ah / Qd Td | | 1.3M || POT: 100,000
+[0:30:22] ELEZRA | Jc 4s / Qh Ts | | 1.4M ; ZINNO | 9s Ah / Qd Td | | 1.3M || POT: 140,000
+[0:30:24] ELEZRA | Jc 4s / Qh Ts | CALL 40,000 | 1.4M ; ZINNO | 9s Ah / Qd Td | BET 40,000 | 1.3M || POT: 180,000
+[0:30:26] -
+[0:30:32] ELEZRA | Jc 4s 8c / Qh Ts ?? ?? | | 1.4M ; ZINNO | 9s Ah 8h / Qd Td ?? ?? | D | 1.3M ; ELEZRA | Jc 4s 8c ?? / Qh Ts ?? | | 1.4M ; ZINNO | 9s Ah 8h ?? / Qd Td ?? | D | 1.3M || POT: 180,000
+[0:30:34] ELEZRA | Qh Ts ?? ?? || 1.4M ; ZINNO | Qd Td ?? ?? || 1.3M || POT: 180,000
+[0:30:36] ELEZRA | Jc 4s 8c / Qh Ts ?? ?? | | 1.4M ; ZINNO | 9s Ah 8h ?? / Qd Td ?? ?? | 5 D | 1.2M || POT: $1,500
+[0:30:38] EZRA | Jc 4s 8c / Qh Ts ?? ?? | | 1.3M ; ZINNO | 9s Ah 8h / Qd Td ?? ?? | BET 80,000 | 1.2M || POT: 340,000
+[0:30:40] -
+[0:30:46] ELEZRA | Qh Ts ?? ?? | | 1.3M ; ZINNO | 9s Ah 8h 9h / Qd Td ?? ?? | D | 1.2M || POT: 340,000
+[0:30:48] ELEZRA | Qh Tc / ?? ?? | | 1.3M ; ZINNO | 9s Ah 8h 9h / Qd Td ?? ?? | D | 1.2M || POT: 340,000
+[0:30:50] ELEZRA | Qh Ts ?? ?? | | 1.3M ; ZINNO | Qd Ts ?? ?? | D | 1.2M || POT: 340,000
+[0:30:52] ELEZRA | Jc 4s 8c Qs / Qh Ts / ?? ?? || 1.3M ; ZINNO | 9s Ah 8h 9h / Qd Td / ?? ?? || 1.1M || POT: $1,500
+[0:30:54] ELEZRA | TOP ROW: Js 4s 8c Qs / BOTTOM ROW: Qh Ts ?? ?? | | 80,000 T ; ZINNO | TOP ROW: 9s Ah 8h 9h / BOTTOM ROW: Qd Td ?? ?? | BET 80,000 | 1.1M || POT: $1,500
+[0:30:56] ELEZRA | Jc 4s 8c Qs / Qh Ts ?? ?? | CALL 80,0 | 1.2M ; ZINNO | 9s Ah 8h 9h / Qd Td ?? ?? | BET 80,0 | 1.1M || POT: 500,000
+[0:30:58] ELEZRA | Jc 4s 8c Qs / Qh Ts / ?? ?? || 1.2M ; ZINNO | 9s Ah 8h 9h / Qd Td / ?? ?? || 1.1M || POT: 500,000
+[0:31:00] ELEZRA | Jc 4s 8c Qs / Qh Ts 3h || 1.2M ; ZINNO | 9s Ah 8h 9h / Qd Td 6h || 1.1M || POT: 500,000
+[0:31:02] ELEZRA | Qh Ts 3h Js 4s 8c Qs || 1.2M ; ZINNO | 9s Ah 8h 9h / Qd Td 6h || 1.1M || POT: 500,000
+[0:31:04] ELEZRA | Qh Ts 3h || 1.2M ; ZINNO | 9s Ah 8h 9h / Qd Td 6h || 1.1M || POT: 500,000
+[0:31:06] ELEZRA | Qh Ts 3h || 1.2M ; ZINNO | 9s Ah 8h 9h / Qd Td 6h | 0% D | 1.1M || POT: 500,000
+[0:31:08] ELEZRA | Jc 4s 8c Qs / Qh Ts 3h || 1.2M ; ZINNO | 9s Ah 8h 9h / Qd Td 6h || 1.1M || POT: 500,000
+[0:31:12] ELEZRA | Qh Ts 3h / Jc 4s 8c Qs | 80,000 TO CALL | 1.2M ; ZINNO | Qd Td 6h / 9s Ah 8h 9h | BET 80,000 | 1M || POT: 580,000
+[0:31:14] ELEZRA | Qh Th 3h | CALL 80,000 | 1.8M ; ZINNO | Qd Td 6h | BET 80,000 | 1M || POT: 660,000
+[0:31:16] ELEZRA | Qh Tc | | 1.8M +330K ; ZINNO | ?? ?? | D | 1M ; ELEZRA | Qh Ts | ✓ | 1.8M +330K ; ZINNO | Qs Th | D | 1M || POT: 660,000
+[0:31:18] ELEZRA | Qh Ts | +330K | 1.8M ; ZINNO | ?? ?? | D | 1M || POT: 660,000
+[0:31:22] ELEZRA | Qh Ts | ✓ | 1.8M +330K ; ZINNO | ?? ?? | D | 1M ; ZINNO | 9s Ah 8h 9h / Qs Th 6h | D | 1M || POT: 660,000
+[0:31:24] ELEZRA | Qh Ts | ✓ | 1.8M ; ZINNO | ?? ?? | D | 1M || POT: 660,000
+[0:31:26] ELEZRA | Qh Ts / Js 4s 8c Qs | ✓ | 1.8M ; ELEZRA | Jc 4s 8c Qs / Qh Ts 3h | ✓ | 1.8M ; ZINNO | 9s As 8h 9h / Qs Ts 6h | D | 1M || POT: 660,000
+[0:31:28]  || POT: 660,000
+[0:31:30] TABLE: HEADER: LIMITS 40,000 / 80,000 | ANTE 10,000 ; ZINNO 1,045,000 ; ELEZRA 1,808,000 ||  888poker
+[0:31:30] -
+[0:31:56] ELEZRA | TOP ROW: Ts ?? ?? ?? ; BOTTOM ROW: Js 9h ?? | BRINGS IN 10,000 ; ELEZRA | Ts ?? ?? ?? / Js 9h ?? | BRINGS IN 10,000 || POT: 30,000
+[0:31:58] ELEZRA | TOP ROW: Ts ?? ?? ?? / BOTTOM ROW: Js 9h ?? ?? | BRINGS IN 10,000 || POT: 30,000
+[0:32:00] ZINNO | Kh ?? ?? ?? / 8h 3h ?? ?? | COMPLETES 40,000 ; ELEZRA | Ts ?? ?? ?? / Js 9h ?? ?? | 30,000 TO CALL || POT: 70,000
+[0:32:02] ZINNO | Kh ?? ?? ?? / 8h 3h ?? | COMPLETES 40,000 ; ELEZRA | Ts ?? ?? ?? / Js 9h ?? | 30,000 TO CALL || POT: 70,000
+[0:32:04] ZINNO | Kh ?? ?? ?? / 8h 3h ?? | COMPLETES 40,000 ; ELEZRA | Ts ?? ?? ?? / Js 9h ?? | CALL 30,000 || POT: 100,000
+[0:32:06] -
+[0:32:12] ZINNO | Kh 8d / 8h 3h | D | 995K ; ELEZRA | Ts 8c / Js 9h | | 1.8M || POT: 100,000
+[0:32:14] ZINNO | Kh 8d ?? ?? / 8h 3h ?? ?? | D | 995K ; ELEZRA | Ts 8c ?? ?? / Js 9h ?? ?? | | 1.8M || POT: 100,000
+[0:32:16] ZINNO | Kh 8d / 8h 3h | BET 40,000 | 955K ; ELEZRA | Th 8c / Js 9d | 40,000 TO CALL | 1.8M || POT: 140,000
+[0:32:18] ZINNO | Kh 8d / 8h 3h | BET 40,000 | 955K ; ELEZRA | Ts 8c / Js 9h | 40,000 TO CALL | 1.8M || POT: 140,000
+[0:32:20] ZINNO | Kh 8d / 8h 3h | BET 40,000 | 955K ; ELEZRA | Ts 8c / Js 9h | CALL 40,000 | 1.7M || POT: 180,000
+[0:32:22] ZINNO | Kh 8d / 8h 3h | BET 40,000 | 955K ; ELEZRA | Ts 8c / Js 9h | | 1.8M || POT: 140,000
+[0:32:24] ZINNO | Kh 8d / 8h 3h | 40,000 TO CALL | 955K ; ELEZRA | Ts 8c / Js 9h | RAISE TO 80,000 | 1.7M || POT: 220,000
+[0:32:28] ZINNO | Kh 8d ?? ?? / 8h 3h ?? ?? | CALL 40,000 | 915K ; ELEZRA | Ts 8c ?? ?? / Js 9h ?? ?? | RAISE TO 80,000 | 1.7M || POT: 260,000
+[0:32:30] -
+[0:32:34] ZINNO | Kh 8d 3s ?? / 8h 3h ?? | D | 915K ; ELEZRA | Ts 8c 7h ?? / Js 9h ?? | | 1.7M || POT: 260,000
+[0:32:38] ZINNO | Kh 8d 3s ?? / 8h 3h ?? | CHEC | 915K ; ELEZRA | Ts 8c 7h ?? / Js 9h ?? | | 1.7M || POT: 260,000
+[0:32:40] ZINNO | Kh 8d 3s ?? / 8h 3h ?? | CHECK | 915K ; ELEZRA | Ts 8c 7h ?? / Js 9h ?? | | 1.7M || POT: 260,000
+[0:32:42] ZINNO | Kh 8d 3s ?? / 8h 3h ?? | CHECK | 915K ; ELEZRA | Js 9h ?? | | 1.7M || POT: 260,000
+[0:32:44] ZINNO | Kh 8d 3s ?? / 8h 3h ?? | 80,000 TO CALL | 915K ; ELEZRA | Ts 8c 7h ?? / Js 9h ?? | BET 80,000 | 1.6M || POT: 340,000
+[0:32:46] ZINNO | 8h 3h | 80,000 TO CALL | 915K ; ELEZRA | Ts 8c 7h / Js 9h | BET 80,000 | 1.6M || POT: 340,000
+[0:32:48] ZINNO | 8h 3h | 80,000 TO CALL | 915K ; ELEZRA | Js 9h | BET 80,000 | 1.6M || POT: 340,000
+[0:32:50] -
+[0:33:00] ZINNO | Kh 8d 3s Kc / 8h 3h ?? | D | 835K ; ELEZRA | Ts 8c 7h 7c / Js 9h ?? | | 1.6M || POT: 420,000
+[0:33:06] ZINNO | 8h 3h | D | 755K ; ELEZRA | Js 9h | 80, | 1.6M ; ZINNO | 8h 3h | BE | 755K ; ELEZRA | Js 9h | 80, | 1.6M || POT: 500,000
+[0:33:08] ZINNO | Kh 8d 3s Kc / 8h 3h ?? | BET 80,000 | 755K ; ELEZRA | Ts 8c 7h 7c / Js 9h ?? | 80,000 TO CALL | 1.6M || POT: 500,000
+[0:33:12] ZINNO | TOP ROW: Kh 8d 3s Kc / BOTTOM ROW: 8h 3h ?? | BET 80,000 | 755K ; ELEZRA | TOP ROW: Ts 8c 7h 7c / BOTTOM ROW: Js 9h ?? | 80,000 TO CALL | 1.6M || POT: 500,000
+[0:33:14] ZINNO | Kh 8d 3s Kc / 8h 3h ?? ?? | BET 80,000 | 755K ; ELEZRA | Ts 8c 7h 7c / Js 9h ?? ?? | 80,000 TO CALL | 1.6M || POT: 500,000
+[0:33:16] ZINNO | Kh 8d 3s Kc / 8h 3h ?? ?? | D | 755K ; ELEZRA | Ts 8c 7h 7s / Js 9h ?? ?? | RAISE | 1.4M || POT: 660,000
+[0:33:18] ZINNO | 8h 3h ?? — this needs correction below. ; ZINNO | TOP ROW: Kh 8d 3s Kc / BOTTOM ROW: 8h 3h ?? | 80,000 TO CALL | 755K ; ELEZRA | TOP ROW: Js 9h ?? / BOTTOM ROW: Ts 8c 7h 7s | RAISE TO 160K | 1.4M || POT: 660,000
+[0:33:20] ZINNO | Kh 8d 3s Kc / 8h 3h ?? ?? | 80,000 TO CALL | 755K ; ELEZRA | Ts 8c 7h 7c / Js 9h ?? ?? | RAISE TO 160K | 1.4M || POT: 660,000
+[0:33:22] ZINNO | Kh 8d 3s Kc / 8h 3h ?? | 80,000 TO CALL | 755K ; ELEZRA | Ts 8c 7h 7c / Js 9h ?? | RAISE TO 160K | 1.4M || POT: 660,000
+[0:33:24] ZINNO | Kh 8d 3s Kc / 8h 3h ?? ?? | CALL 80,000 | 675K ; ELEZRA | Ts 8c 7h 7c / Js 9h ?? ?? | RAISE TO 160K | 1.4M || POT: 740,000
+[0:33:26] ZINNO | Kh 8d 3s Kc / 8h 3h ?? | D | 675K ; ELEZRA | Ts 8c 7h 7c / Js 9h ?? | | 1.4M || POT: 740,000
+[0:33:28] ZINNO | Kh 8d 3s Ks / 8h 3h ?? ?? | D | 675K ; ELEZRA | Ts 8c 7h 7s / Js 9h ?? ?? | | 1.4M || POT: 740,000
+[0:33:30] ZINNO | Kh 8d 3s Kc / 8h 3h ?? | D | 675K ; ELEZRA | Ts 8c 7h 7c / Js 9h Tc || 1.4M || POT: 740,000
+[0:33:32] ZINNO | Kh 8d 3s Kc / 8h 3h 6d | 0% D | 675K ; ELEZRA | Ts 8c 7h 7c / Js 9h Tc || 1.4M || POT: 740,000
+[0:33:34] ZINNO | Kh 8d 3s Kc / 8h 3h 6d | CHECK | 675K ; ELEZRA | Ts 8c 7h 7c / Js 9h Tc | | 1.4M || POT: 740,000
+[0:33:36] ZINNO | Kh 8d 3s Kc / 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | Js 9h Tc Ts... ; ZINNO | Kh 8d 3s Kc / 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | Ts 8c 7h 7c / Js 9h Tc | BET 80,000 | 1.4M || POT: 820,000
+[0:33:38] ZINNO | Kh 8d 3s Kc / 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | Ts 8c 7h 7s / Js 9h Tc | BET 80,000 | 1.4M || POT: 820,000
+[0:33:40] ZINNO | Kh 8d 3s Kc / 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | Ts 8c 7h 7c / Js 9h Tc | BET 80,000 | 1.4M || POT: 820,000
+[0:34:08] ZINNO | Kh 8d 3s Kc / 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | Js 9h Tc 7h... ; ZINNO | Kh 8d 3s Kc / 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | Ts 8c 7h 7c / Js 9h Tc | BET 80,000 | 1.4M || POT: 820,000
+[0:34:10] ZINNO | Kh 8d 3s Kc / 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | Js 9h Tc | BET 80,000 | 1.4M || POT: 820,000
+[0:34:12] ZINNO | Kh 8d 3s Kc / 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | As 8c 7h 7c / Js 9h Tc | BET 80,000 | 1.4M || POT: 820,000
+[0:34:14] ZINNO | Kh 8d 3s Kc / 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | Ts 8c 7h 7c / Js 9h Tc | BET 80,000 | 1.4M || POT: 820,000
+[0:35:00] ZINNO | Kh 8d 3s Kc / 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | Js 9h Tc Ts 8c 7h 7c / ?? | BET 80,000 | 1.4M || POT: 820,000
+[0:35:02] ZINNO | Kh 8d 3s Kc / 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | Js 9h Tc Ts 8c 7h 7c | BET 80,000 | 1.4M || POT: 820,000
+[0:35:04] ZINNO | Kh 8d 3s Kc / 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | As 9h Tc 7h... ; ELEZRA | Td 8c 7h 7c / Js 9h Tc | BET 80,000 | 1.4M ; ZINNO | Kh 8d 3s Kc / 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | Ts 8c 7h 7c / Js 9h Tc | BET 80,000 | 1.4M || POT: 820,000
+[0:35:06] ZINNO | Kh 8d 3s Kc / 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | Js 9h Tc | BET 80,000 | 1.4M || POT: 820,000
+[0:35:08] ZINNO | Kh 8d 3s Kc / 8h 3h 6d ?? | 80,000 TO CALL | 675K ; ELEZRA | Ts 8c 7h 7c / Js 9h Tc ?? | BET 80,000 | 1.4M || POT: 820,000
+[0:35:10] ZINNO | Kh 8d 3s Kc / 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | Ts 8c 7h 7c / Js 9h Tc | BET 80,000 | 1.4M || POT: 820,000
+[0:35:24] ZINNO | Kh 8d 3s Kc / 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | Js 9h Tc / Ts 8c 7h 7c | BET 80,000 | 1.4M || POT: 820,000
+[0:35:26] ZINNO | Kh 8d 3s Kc / 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | Js 9h Tc | BET 80,000 | 1.4M || POT: 820,000
+[0:35:28] ZINNO | Kh 8d 3s Kc / 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | Ts 8c 7h 7c / Js 9h Tc | BET 80,000 | 1.4M || POT: 820,000
+[0:36:26] ZINNO | TOP ROW: Kh 8d 3s Kc / BOTTOM ROW: 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | Js 9h Tc | BET 80,000 | 1.4M || POT: 820,000
+[0:36:28] ZINNO | Kh 8d 3s Kc / 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | Js 9h Tc | BET 80,000 | 1.4M || POT: 820,000
+[0:36:30] ZINNO | Kh 8d 3s Kc / 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | Ts 8c 7h 7c / Js 9h Tc | BET 80,000 | 1.4M || POT: 820,000
+[0:36:32] ZINNO | 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | Js 9h Tc | BET 80,000 | 1.4M || POT: 820,000
+[0:36:34] ZINNO | TOP ROW: Kh 8d 3s Kc / BOTTOM ROW: 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | Ts 8c 7h 7c / Js 9h Tc | BET 80,000 | 1.4M || POT: 820,000
+[0:36:36] ZINNO | Kh 8d 3s Kc / 8h 3h 6d | 80,000 TO CALL | 675K ; ELEZRA | Ts 8c 7h 7c / Js 9h Tc | BET 80,000 | 1.4M || POT: 820,000
+[0:37:32] ZINNO | Kh 8d 3s Kc / 8h 3h 6d | D | 675K ; ELEZRA | Ts 8c 7h 7c / Js 9h Tc | BET 80, | 2.2M || POT: 820,000
+[0:37:34] ZINNO | Kh 8d 3s Kc / 8h 3h 6d | FOLD | 675K ; ELEZRA | Ts 8c 7h 7c / Js 9h Tc | +370K | 2.2M || POT: 820,000
+[0:37:36] ZINNO | TOP ROW: Kh 8d 3s Kc / BOTTOM ROW: 8h 3h 6d | D | 675K ; ELEZRA | TOP ROW: Ts 8c 7h 7c / BOTTOM ROW: Js 9h Tc | | 2.2M || POT: 820,000
+[0:37:38] -
+[0:37:42] TABLE: HEADER: LIMITS 40,000 / 80,000 | ANTE 10,000 ; ZINNO 675,000 ; ELEZRA 2,178,000 ||  888poker 888poker 888poker
+[0:38:30] TABLE: HEADER: LIMITS 50K / 100K | ANTE 10K ; ZINNO 430,000 ; ELEZRA 2,425,000 || 
+[0:38:46] ELEZRA | As 8s | BRINGS IN 15,000 || POT: 35,000
+[0:38:48] ELEZRA | 2d ?? ?? ?? / As 8s ?? | BRINGS IN 15,000 ; ELEZRA | TOP ROW: 2d ?? ?? ?? / BOTTOM ROW: As 8s ?? | BRINGS IN 15,000 || POT: 35,000
+[0:38:50] ZINNO | Js ?? ?? / Qh 6d ?? | COMPLETES 50,000 ; ELEZRA | 2d ?? ?? / As 8s ?? | 35,000 TO CALL || POT: 85,000
+[0:38:52] ZINNO | Js ?? ?? ?? ; Qh 6d ?? ?? | COMPLETES 50,000 ; ELEZRA | 2d ?? ?? ?? ; As 8s ?? | 35,000 TO CALL || POT: 85,000
+[0:38:54] ZINNO | Js ?? ?? ?? / Qh 6d ?? ?? | COMPLETES 50,000 ; ELEZRA | 2d ?? ?? ?? / As 8s ?? ?? | 35,000 TO CALL || POT: 85,000
+[0:38:56] ZINNO | Js ?? ?? / Qh 6d ?? | COMPLETES 50,000 ; ELEZRA | 2d ?? ?? / As 8s ?? | CALL 35,000 || POT: 120,000
+[0:38:58] ZINNO | Js ?? ?? ?? / Qh 6d ?? ?? || 370K ; ELEZRA | 2d ?? ?? ?? / As 8s ?? ?? || 2.4M || POT: 120,000
+[0:39:00] -
+[0:39:04] ZINNO | Jc Ts / Qh 6d | D | 370K ; ELEZRA | 2d Jh / As 8s | | 2.4M || POT: 120,000
+[0:39:06] ZINNO | TOP ROW: Js Ts ?? ?? / BOTTOM ROW: Qh 6d ?? ?? | BET 50,000 | 320K ; ELEZRA | TOP ROW: 2d Jh ?? ?? / BOTTOM ROW: As 8s ?? ?? | 50,000 TO CALL | 2.4M || POT: 170,000
+[0:39:08] ZINNO | Js Ts / Qh 6d | BET 50,000 | 320K ; ELEZRA | 2d Jh / As 8s | 50,000 TO CALL | 2.4M || POT: 170,000
+[0:39:12] ZINNO | Js Ts / Qh 6d | BET 50,000 | 320K ; ELEZRA | 2d Jh / As 8s | | 2.3M || POT: $1,500 SEVEN-CARD STUD
+[0:39:14] ZINNO | Js Ts / Qh 6d | D | 320K ; ELEZRA | 2d Jh / As 8s | C | 2.3M || POT: 220,000
+[0:39:16] -
+[0:39:22] ZINNO | Js Ts 4c / Qh 6d | D | 320K ; ELEZRA | 2d Jh Ac / As 8s | | 2.3M || POT: 220,000
+[0:39:24] ZINNO | Js Ts 4c / Qh 6d ?? | D | 320K ; ELEZRA | 2d Jh Ac / As 8s ?? | | 2.3M || POT: 220,000
+[0:39:26] ZINNO | Js Ts 4c ?? / Qh 6d ?? | D | 320K ; ELEZRA | 2d Jh Ac ?? / As 8s ?? | | 2.2M || 
+[0:39:28] ZINNO | Jc Th 4c / Qh 6d ?? | 100K TO CALL | 320K ; ELEZRA | 2d Jh Ac / As 8s ?? | BET 100K | 2.2M || POT: 320,000
+[0:39:30] ZINNO | Qh 6d | 100K TO CALL | 320K ; ELEZRA | As 8s | BET 100K | 2.2M || POT: 320,000
+[0:39:32] ZINNO | Js Ts 4c / Qh 6d ?? | D | 320K ; ELEZRA | 2d Jh Ac / As 8s ?? | BE | 2.5M || POT: 320,000
+[0:39:34] ZINNO | Js Ts 4c / Qh 6d ?? | FOLD | 320K ; ELEZRA | 2d Jh Ac / As 8s ?? | | 2.5M || POT: 320,000
+[0:39:36] ZINNO | Js Ts 4c / Qh 6d ?? | D | 320K ; ELEZRA | 2d Jh Ac / As 8s ?? | ✓ | 2.5M || POT: 320,000
+[0:39:38] ZINNO | Qh 6d | D | 320K ; ELEZRA | As 8s | ✓ | 2.5M || POT: 320,000
+[0:39:40] ZINNO | ?? ?? ; ELEZRA | ?? ?? || POT: 320,000
+[0:39:42] -
+[0:40:00] TABLE: HEADER: LIMITS 50K / 100K | ANTE 10K ; ZINNO 340,000 ; ELEZRA 2,515,000 || 
+[0:40:12]  || POT: ...
+[0:40:14] ELEZRA | 4h ??  ?? ?? / 6c 5c ?? | BRINGS IN 15,000 || POT: 35,000
+[0:40:16] ELEZRA | 4h ?? ?? ?? / 6c 5c ?? | BRINGS IN || POT: $1,500 SEVEN-CARD STUD
+[0:40:18] ZINNO | Ks Qs Td ?? | COMPLETES 50,000 ; ELEZRA | 4h 6c 5c ?? | 35,000 TO CALL || POT: 85,000
+[0:40:20] ZINNO | Ks ?? ?? ?? / Qs Td ?? ?? | COMPLETES 50,000 ; ELEZRA | 4h ?? ?? ?? / 6c 5c ?? ?? | CALL 35,000 || POT: 120,000
+[0:40:22] -
+[0:40:30] ZINNO | Ks Jh / Qs Td | D | 280K ; ELEZRA | 4h ?? ?? ?? / 6c 5c ?? | | 2.5M || POT: 120,000
+[0:40:32] ZINNO | TOP ROW: Ks Jh ?? ?? / BOTTOM ROW: Qs Td ?? | D | 280K ; ELEZRA | TOP ROW: 4h ?? ?? / BOTTOM ROW: 6c 5c ?? | | 2.5M || POT: 120,000
+[0:40:34] ZINNO | TOP ROW: Ks Jh ?? ?? / BOTTOM ROW: Qs Td ?? ?? | D | 230K ; ELEZRA | TOP ROW: 4h 3s ?? ?? / BOTTOM ROW: 6c 5c ?? ?? | | 2.5M || 
+[0:40:36] ZINNO | TOP ROW: Ks Jh ?? ?? / BOTTOM ROW: Qs Td ?? ?? | BET 50,000 | 230K ; ELEZRA | TOP ROW: 4h 3s ?? ?? / BOTTOM ROW: 6c 5c ?? ?? | 50,000 TO CALL | 2.5M || POT: 170,000
+[0:40:38] ZINNO | Ks Jh / Qs Td | BET 50,000 | 230K ; ELEZRA | 4h 3s / 6c 5c | 50,000 TO CALL | 2.5M || POT: 170,000
+[0:40:40] ZINNO | Ks Jh / Qs Td | 50,000 TO CALL | 230K ; ELEZRA | 4h 3s / 6c 5c | RAISE TO 100K | 2.4M || POT: 270,000
+[0:40:42] ZINNO | Kс Js / Qs Td | 50,000 TO CALL | 230K ; ELEZRA | 4h 3s / 6c 5c | RAISE TO 100K | 2.4M || POT: 270,000
+[0:40:44] ZINNO | Ks Jh ?? ?? / Qs Td ?? ?? | 50,000 TO CALL | 230K ; ELEZRA | 4h 3s ?? ?? / 6c 5c ?? ?? | RAISE TO 100K | 2.4M || POT: 270,000
+[0:40:46] ZINNO | Kâ™  Jâ™¥ / Qâ™  Tâ™¦ | D | 130K ; ELEZRA | 4â™¥ 3â™  / 6â™£ 5â™£ | RA | 2.4M || POT: $1,500
+[0:40:48] ZINNO | Ks Jh / Qs Td | RE-RAISE TO 1 | 130K ; ELEZRA | 4h 3s / 6c 5c | 50,000 TO CA | 2.3M || POT: $1,500
+[0:40:50] ZINNO | Ks Jh / Qs Td | D | 30K ; ELEZRA | 4h 3s / 6c 5c | RE-RAIS | 2.3M || POT: $1,500 SEVEN-CARD STUD
+[0:40:52] ZINNO | Ks Jh / Qs Td ?? ?? | 30,000 TO CALL ; ELEZRA | 4h 3s ?? ?? / 6c 5c ?? ?? | CAPPED 280K | 2.2M || POT: $1,500
+[0:40:54] ZINNO | Ks Jh / Qs Td | 30,000 TO CALL ; ELEZRA | 4h 3s / 6c 5c | CAPPED 280K | 2.2M || POT: 680,000
+[0:40:56] ZINNO | Ks Jh / Qs Td | ALL-IN ; ELEZRA | 4h 3s / 6c 5s | | 2.2M || POT: 680,000
+[0:40:58] ZINNO | Ks Jh / Qs Td | ALL-IN ; ELEZRA | 4h 3s / 6c 5c | | 2.2M || POT: 680,000
+[0:41:00] ZINNO | Kс Jh / Qs Td | ALL-IN ; ELEZRA | 4h 3s / 6c 5c | | 2.2M || POT: 680,000
+[0:41:02] ZINNO | Ks Jh / Qs Td | ALL-IN | - ; ELEZRA | 4h 3s / 6c 5c | | 2.2M || POT: 680,000
+[0:41:04] ZINNO | Ks Jh / Qs Td | ALL-IN ; ELEZRA | 4h 3s / 6c 5c | | 2.2M || POT: 680,000
+[0:41:14] ZINNO | Kс Js / Qs Td | ALL-IN ; ELEZRA | 4h 3s / 6c 5c | | 2.2M || POT: 680,000
+[0:41:16] ZINNO | KS JH ?? ?? | ALL-IN ; ZINNO | Ks Jh / ?? ?? | ALL-IN ; ZINNO | Qs Td / ?? ?? || ... ; ZINNO | Ks Jh / Qs Td | ALL-IN ; ELEZRA | 4h 3s / 6c 5c || 2.2M || POT: 680,000
+[0:41:18] ZINNO | Ks Jh / Qs Td | ALL-IN ; ELEZRA | 4h 3s / 6c 5c | | 2.2M || POT: 680,000
+[0:41:24] ZINNO | Kс Js / ?? ?? ... ; ZINNO | TOP ROW: Ks Jh ?? ?? / BOTTOM ROW: Qs Td ?? ?? | ALL-IN ; ELEZRA | TOP ROW: 4h 3s ?? ?? / BOTTOM ROW: 6c 5c ?? ?? | | 2.2M || POT: 680,000
+[0:41:26] -
+[0:41:32] ZINNO | Ks Jh 2c / Qs Td ?? | ALL-IN ; ELEZRA | 4h 3s 2d / 6c 5c ?? | | 2.2M || POT: 680,000
+[0:41:40] ZINNO | Ks Qs / Jh Td | ALL-IN ; ELEZRA | 4h 3s / 2d ?? ... ; ZINNO | Ks Jh 2c ?? / Qs Td ?? ?? | ALL-IN ; ELEZRA | 4h 3s 2d / 6c 5c ?? | | 2.2M || POT: 680,000
+[0:41:42] ZINNO | Ks Qs / Jh Td | ALL-IN ; ELEZRA | 4h 3s / 2d 6c / 5c ?? | | 2.2M || POT: 680,000
+[0:41:44] ZINNO | Ks Jh 2c / Qs Td ?? | ALL-IN ; ELEZRA | 4h 3s 2d / 6c 5c ?? | | 2.2M || POT: 680,000
+[0:41:48] -
+[0:41:52] ZINNO | Ks Jh 2c Qd / Qs Td ?? ?? | ALL-IN ; ELEZRA | 4h 3s 2d 4d / 6c 5c ?? ?? | | 2.2M || POT: 680,000
+[0:42:02] ZINNO | TOP ROW: Ks Jh 2c Qd / BOTTOM ROW: Qs Td ?? ?? | ALL-IN ; ELEZRA | TOP ROW: 4h 3s 2d 4d / BOTTOM ROW: 6c 5c ?? ?? | | 2.2M || POT: 680,000
+[0:42:04] ZINNO | Kh Jh 2c Qd / Qs Td ?? ?? | ALL-IN ; ELEZRA | 4h 3s 2d 4d / 6c 5c ?? ?? | | 2.2M || POT: 680,000
+[0:42:06] ZINNO | Kს Js 2c Qd / Qs Td ?? | ALL-IN ; ELEZRA | 4h 3s 2d 4d / 6c 5c ?? | | 2.2M || POT: 680,000
+[0:42:08] ZINNO | Qs Td / ?? ?? | ALL-IN ; ELEZRA | 4h 3s 2d 4d / 6c 5c ?? | | 2.2M || POT: 680,000
+[0:42:10] ZINNO | Kh Jd 2c Qd / Qs Td ?? ?? | ALL-IN ; ELEZRA | 4h 3s 2d 4d / 6c 5c ?? ?? | | 2.2M || POT: 680,000
+[0:42:12] ZINNO | Kâ™  Jâ™¥ 2â™£ Qâ™¦ / Qâ™  Tâ™¦ ?? | ALL-IN ; ELEZRA | 4â™¥ 3â™  2â™¦ 4â™¦ / 6â™£ 5â™£ ?? | | 2.2M || POT: 680,000
+[0:42:14] ZINNO | Qs Td ?? ?? | ALL-IN ; ELEZRA | 6c 5c ?? ?? | | 2.2M || POT: 680,000
+[0:42:16] ZINNO | Ks Jh 2c Qd / Qs Td ?? ?? | ALL-IN ; ELEZRA | 4h 3s 2d 4d / 6c 5c ?? ?? | | 2.2M || POT: 680,000
+[0:42:18] ZINNO | Kс Js 2c Qd / Qs Tc ?? ?? | ALL-IN ; ELEZRA | 4h 3s 2d 4d / 6c 5c ?? ?? | | 2.2M || POT: 680,000
+[0:42:20] ZINNO | Ks Jh 2c Qd / Qs Td ?? ?? | ALL-IN ; ELEZRA | 4h 3s 2d 4d / 6c 5c Ac | | 2.2M || POT: 680,000
+[0:42:22] ZINNO | Kâ™  Jâ™¥ 2â™£ Qâ™¦ / Qâ™  10â™¦ ?? | ALL-IN ; ELEZRA | 4â™¥ 3â™  2â™¦ 4â™¦ / 6â™£ 5â™  Aâ™£ | | 2.2M || POT: 680,000
+[0:42:24] ZINNO | Kâ™  Jâ™¥ 2â™£ Qâ™¦ / Qâ™  10â™¦ ?? | ALL-IN ; ELEZRA | 4â™¥ 3â™  2â™¦ 4â™¦ / 6â™£ 5â™£ Aâ™£ | | 2.2M || POT: 680,000
+[0:42:26] ZINNO | TOP ROW: Ks Jh 2c Qd / BOTTOM ROW: Qs Td 5s | ALL-IN ; ELEZRA | TOP ROW: 4h 3s 2d 4d / BOTTOM ROW: 6c 5s Ac | | 2.2M || POT: 680,000
+[0:42:28] ZINNO | TOP ROW: Ks Jh 2c Qd / BOTTOM ROW: Qs Tb 5s ?? | ALL-IN ; ELEZRA | TOP ROW: 4h 3s 2d 4d / BOTTOM ROW: 6c 5c As ?? | ✓ | 2.9M || POT: 680,000
+[0:42:30] -

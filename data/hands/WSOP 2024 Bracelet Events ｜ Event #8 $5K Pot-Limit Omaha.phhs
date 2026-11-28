@@ -1,0 +1,1043 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [14285000, 15195000, 3270000, 1595000, 2320000]
+actions = ['d dh p1 AdQs4s4d', 'd dh p2 Ks9h9c4c', 'd dh p3 ????????', 'd dh p4 Qh9d6d3h', 'd dh p5 Td8s5s5d', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 480000', 'p2 cc', 'd db 8hTcJc', 'p1 cbr 500000', 'p2 cbr 1440000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 1
+players = ['YOCKEY', 'JATTIN', 'SCHWARTZ', 'BERILGEN', 'SADHU']
+finishing_stacks = [13305000, 16175000, 3270000, 1595000, 2320000]
+_time = '0:01:48'
+
+[2]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [16175000, 3270000, 1595000, 2320000, 13305000]
+actions = ['d dh p1 ????????', 'd dh p2 ????????', 'd dh p3 ????????', 'd dh p4 JdTs8c7s', 'd dh p5 ????????', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 480000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 2
+players = ['JATTIN', 'SCHWARTZ', 'BERILGEN', 'SADHU', 'YOCKEY']
+finishing_stacks = [16495000, 2950000, 1595000, 2320000, 13305000]
+_time = '0:05:48'
+
+[3]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [2950000, 1595000, 2320000, 13305000, 16495000]
+actions = ['d dh p1 AhKc6c2d', 'd dh p2 Ts9s8d5d', 'd dh p3 ????????', 'd dh p4 ????????', 'd dh p5 ????????', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 480000', 'p2 cc', 'd db As7h5c', 'p1 cbr 325000', 'p2 cc', 'd db Qh', 'p1 cbr 630000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 3
+players = ['SCHWARTZ', 'BERILGEN', 'SADHU', 'YOCKEY', 'JATTIN']
+finishing_stacks = [3915000, 630000, 2320000, 13305000, 16495000]
+_time = '0:08:06'
+
+[4]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [630000, 2320000, 13305000, 16495000, 3915000]
+actions = ['d dh p1 Th7c2h2d', 'd dh p2 TsTc4c3c', 'd dh p3 Jd8h6c2s', 'd dh p4 AdQd9h3s', 'd dh p5 Td6h6d2c', 'p3 f', 'p4 cbr 500000', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 4
+players = ['BERILGEN', 'SADHU', 'YOCKEY', 'JATTIN', 'SCHWARTZ']
+finishing_stacks = [550000, 2000000, 13305000, 16895000, 3915000]
+_time = '0:13:24'
+
+[5]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0, 0]
+min_bet = 160000
+starting_stacks = [2000000, 13305000, 16895000, 3915000, 550000]
+actions = ['d dh p1 QhQdTd7s', 'd dh p2 8c6h6d4h', 'd dh p3 AcJd9d8s', 'd dh p4 Js9c7d3c', 'd dh p5 6c5h4c2h', 'p3 cbr 560000', 'p4 f', 'p5 cc', 'p1 f', 'p2 cc', 'd db TsThAh', 'p2 cc', 'p3 cbr 200000', 'p2 cc', 'd db 3d', 'p2 cc', 'p3 cbr 335000', 'p2 cc', 'd db As', 'p2 cbr 900000', 'p3 f', 'p2 sm 8c6h6d4h', 'p5 sm 6c5h4c2h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 5
+players = ['SADHU', 'YOCKEY', 'JATTIN', 'SCHWARTZ', 'BERILGEN']
+finishing_stacks = [1920000, 15030000, 15800000, 3915000, 0]
+_time = '0:14:30'
+
+[6]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0]
+min_bet = 160000
+starting_stacks = [15030000, 15800000, 3915000, 1920000]
+actions = ['d dh p1 Kd8h8d3d', 'd dh p2 QdTh7c4d', 'd dh p3 JhTc2h2d', 'd dh p4 AsJc7s7d', 'p3 f', 'p4 cbr 560000', 'p1 f', 'p2 cc', 'd db 2cAh8c', 'p2 cc', 'p4 cbr 1360000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 6
+players = ['YOCKEY', 'JATTIN', 'SCHWARTZ', 'SADHU']
+finishing_stacks = [14950000, 15080000, 3915000, 2720000]
+_time = '0:20:54'
+
+[7]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0]
+min_bet = 160000
+starting_stacks = [15080000, 3915000, 2720000, 14950000]
+actions = ['d dh p1 AdJs9d2s', 'd dh p2 AsAcTs7s', 'd dh p3 KcJcTd4s', 'd dh p4 KdQd8h3d', 'p3 f', 'p4 f', 'p1 cbr 480000', 'p2 cbr 1440000', 'p1 cc', 'd db 4c6s4h', 'p1 cc', 'p2 cbr 2315000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 7
+players = ['JATTIN', 'SCHWARTZ', 'SADHU', 'YOCKEY']
+finishing_stacks = [13640000, 5355000, 2720000, 14950000]
+_time = '0:23:42'
+
+[8]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0]
+min_bet = 160000
+starting_stacks = [5355000, 2720000, 14950000, 13640000]
+actions = ['d dh p1 ????????', 'd dh p2 KhJc9c2h', 'd dh p3 9s9d8s5h', 'd dh p4 ????????', 'p3 cbr 550000', 'p4 f', 'p1 f', 'p2 cc', 'd db 2c6d8d', 'p2 cc', 'p3 cbr 1340000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 8
+players = ['SCHWARTZ', 'SADHU', 'YOCKEY', 'JATTIN']
+finishing_stacks = [5275000, 2010000, 15740000, 13640000]
+_time = '0:28:18'
+
+[9]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 160000, 0, 0]
+blinds_or_straddles = [80000, 160000, 0, 0]
+min_bet = 160000
+starting_stacks = [2010000, 15740000, 13640000, 5275000]
+actions = ['d dh p1 ????????', 'd dh p2 Qh7d3s2c', 'd dh p3 AcQs8c2s', 'd dh p4 ????????', 'p3 cbr 375000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 9
+players = ['SADHU', 'YOCKEY', 'JATTIN', 'SCHWARTZ']
+finishing_stacks = [1930000, 15420000, 14040000, 5275000]
+_time = '0:31:18'
+
+[10]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [15425000, 14050000, 5275000, 1925000]
+actions = ['d dh p1 KsKc5d4c', 'd dh p2 Kh9d7c4h', 'd dh p3 Ad7h4s4d', 'd dh p4 9h8c5c2d', 'p3 f', 'p4 f', 'p1 cbr 600000', 'p2 cc', 'd db Js6h6c', 'p1 cc', 'p2 cbr 550000', 'p1 cc', 'd db Kd', 'p1 cc', 'p2 cbr 925000', 'p1 cc', 'd db 3h', 'p1 cc', 'p2 cc', 'p1 sm KsKc5d4c', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 10
+players = ['YOCKEY', 'JATTIN', 'SCHWARTZ', 'SADHU']
+finishing_stacks = [17700000, 11775000, 5275000, 1925000]
+_time = '0:36:12'
+
+[11]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [11775000, 5275000, 1925000, 17700000]
+actions = ['d dh p1 JdTs9d6s', 'd dh p2 Jc8h2d2c', 'd dh p3 ????????', 'd dh p4 AdAc9h7c', 'p3 f', 'p4 cbr 500000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 11
+players = ['JATTIN', 'SCHWARTZ', 'SADHU', 'YOCKEY']
+finishing_stacks = [11675000, 4875000, 1925000, 18200000]
+_time = '0:42:06'
+
+[12]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+min_bet = 200000
+starting_stacks = [4875000, 1925000, 18200000, 11675000]
+actions = ['d dh p1 KdJc8d5s', 'd dh p2 Td8h5h4h', 'd dh p3 AdJd9c6d', 'd dh p4 ????????', 'p3 cbr 500000', 'p4 f', 'p1 f', 'p2 cc', 'd db 4sQd3d', 'p2 cbr 1225000', 'p3 cc', 'p2 sm Td8h5h4h', 'p3 sm AdJd9c6d', 'd db 9s', 'd db 2c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 12
+players = ['SCHWARTZ', 'SADHU', 'YOCKEY', 'JATTIN']
+finishing_stacks = [4775000, 0, 20225000, 11675000]
+_time = '0:44:00'
+
+[13]
+variant = 'PO'
+ante_trimming_status = false
+antes = [200000, 0, 0]
+blinds_or_straddles = [200000, 0, 0]
+min_bet = 200000
+starting_stacks = [20225000, 11675000, 4775000]
+actions = ['d dh p1 AcQh8h3d', 'd dh p2 ????????', 'd dh p3 9c7d5d2c', 'p2 f', 'p3 cc', 'p1 cc', 'd db 2dTs4h', 'p1 cc', 'p3 cbr 300000', 'p1 cc', 'd db 5h', 'p1 cbr 600000', 'p3 cc', 'd db 9d', 'p1 cbr 1600000', 'p3 cc', 'p1 sm AcQh8h3d', 'p3 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 13
+players = ['YOCKEY', 'JATTIN', 'SCHWARTZ']
+finishing_stacks = [22925000, 11675000, 2075000]
+_time = '0:47:42'
+
+[14]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [22925000, 11675000, 2075000]
+actions = ['d dh p1 AcJsJd6c', 'd dh p2 ????????', 'd dh p3 QsQh9s5c', 'p3 cbr 700000', 'p1 cbr 1800000', 'p2 f', 'p3 cbr 2075000', 'p1 cc', 'p3 sm QsQh9s5c', 'p1 sm AcJsJd6c', 'd db 9hKc6d', 'd db Th', 'd db 7d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 14
+players = ['YOCKEY', 'JATTIN', 'SCHWARTZ']
+finishing_stacks = [20850000, 11275000, 4550000]
+_time = '0:51:42'
+
+[15]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [11275000, 4550000, 20850000]
+actions = ['d dh p1 9s8c6c3d', 'd dh p2 KhJh8h4d', 'd dh p3 Ad7c5c4s', 'p3 cbr 500000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 15
+players = ['JATTIN', 'SCHWARTZ', 'YOCKEY']
+finishing_stacks = [11175000, 4150000, 21350000]
+_time = '0:54:42'
+
+[16]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [4150000, 21350000, 11175000]
+actions = ['d dh p1 KsTh5s3s', 'd dh p2 KdQc9d5c', 'd dh p3 Ah8d8c6h', 'p3 cc', 'p1 f', 'p2 cbr 700000', 'p3 cc', 'd db 9cQdTd', 'p2 cbr 600000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 16
+players = ['SCHWARTZ', 'YOCKEY', 'JATTIN']
+finishing_stacks = [4050000, 22150000, 10475000]
+_time = '0:56:18'
+
+[17]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [22150000, 10475000, 4050000]
+actions = ['d dh p1 AcQhQd9d', 'd dh p2 AdKh6h3h', 'd dh p3 ????????', 'p3 f', 'p1 cbr 600000', 'p2 cc', 'd db Th2s8h', 'p1 cc', 'p2 cc', 'd db 4c', 'p1 cbr 800000', 'p2 cc', 'd db 7d', 'p1 cc', 'p2 cbr 925000', 'p1 cc', 'p2 sm AdKh6h3h', 'p1 sm AcQhQd9d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 17
+players = ['YOCKEY', 'JATTIN', 'SCHWARTZ']
+finishing_stacks = [24675000, 7950000, 4050000]
+_time = '0:59:36'
+
+[18]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [7950000, 4050000, 24675000]
+actions = ['d dh p1 ????????', 'd dh p2 QhJc7h4s', 'd dh p3 Ac6s3s3c', 'p3 cbr 500000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 18
+players = ['JATTIN', 'SCHWARTZ', 'YOCKEY']
+finishing_stacks = [7850000, 3650000, 25175000]
+_time = '1:05:06'
+
+[19]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [3650000, 25175000, 7850000]
+actions = ['d dh p1 AsAcQhTd', 'd dh p2 Ts6s5h4c', 'd dh p3 Tc8s8c3c', 'p3 f', 'p1 cc', 'p2 cc', 'd db 2d2s4h', 'p1 cc', 'p2 cbr 200000', 'p1 cc', 'd db Qc', 'p1 cc', 'p2 cc', 'd db Js', 'p1 cbr 450000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 19
+players = ['SCHWARTZ', 'YOCKEY', 'JATTIN']
+finishing_stacks = [4250000, 24575000, 7850000]
+_time = '1:06:12'
+
+[20]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [24575000, 7850000, 4250000]
+actions = ['d dh p1 AhQsTc5h', 'd dh p2 Ac7s6s3d', 'd dh p3 Ts8s7d6h', 'p3 cc', 'p1 cbr 800000', 'p2 f', 'p3 cc', 'd db 8d9s2h', 'p1 cc', 'p3 cbr 700000', 'p1 cc', 'd db 3h', 'p1 cbr 2750000', 'p3 cc', 'p1 sm AhQsTc5h', 'p3 sm Ts8s7d6h', 'd db 8h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 20
+players = ['YOCKEY', 'JATTIN', 'SCHWARTZ']
+finishing_stacks = [29225000, 7450000, 0]
+_time = '1:09:36'
+
+[21]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [29225000, 7450000]
+actions = ['d dh p1 KdJs6d2s', 'd dh p2 KhTc3s3d', 'p2 cc', 'p1 cc', 'd db 4sAs5c', 'p1 cc', 'p2 cbr 350000', 'p1 cbr 1200000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 21
+players = ['YOCKEY', 'JATTIN']
+finishing_stacks = [29775000, 6900000]
+_time = '1:17:42'
+
+[22]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [6900000, 29775000]
+actions = ['d dh p1 7s5s4d3d', 'd dh p2 AsQsJc3s', 'p2 cbr 600000', 'p1 cc', 'd db 5dJhKc', 'p1 cc', 'p2 cc', 'd db 7d', 'p1 cc', 'p2 cc', 'd db 8s', 'p1 cc', 'p2 cc', 'p1 sm 7s5s4d3d', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 22
+players = ['JATTIN', 'YOCKEY']
+finishing_stacks = [7500000, 29175000]
+_time = '1:19:30'
+
+[23]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [29175000, 7500000]
+actions = ['d dh p1 Jh9d8h2d', 'd dh p2 Qs6c3d2s', 'p2 cc', 'p1 cbr 600000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 23
+players = ['YOCKEY', 'JATTIN']
+finishing_stacks = [29375000, 7300000]
+_time = '1:22:54'
+
+[24]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [7300000, 29375000]
+actions = ['d dh p1 AhKc6c2c', 'd dh p2 AdQs7c5h', 'p2 cc', 'p1 cc', 'd db 9cJh4d', 'p1 cc', 'p2 cbr 300000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 24
+players = ['JATTIN', 'YOCKEY']
+finishing_stacks = [6900000, 29775000]
+_time = '1:24:30'
+
+[25]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [29775000, 6900000]
+actions = ['d dh p1 KcTh9s4d', 'd dh p2 AsKhJh7d', 'p2 cc', 'p1 cc', 'd db 5h6dQs', 'p1 cc', 'p2 cbr 325000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 25
+players = ['YOCKEY', 'JATTIN']
+finishing_stacks = [29375000, 7300000]
+_time = '1:26:06'
+
+[26]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [7300000, 29375000]
+actions = ['d dh p1 Jc8h8d2h', 'd dh p2 Kh8c4d3d', 'p2 cc', 'p1 cc', 'd db 9hQc9s', 'p1 cc', 'p2 cc', 'd db Kd', 'p1 cbr 200000', 'p2 cc', 'd db 2s', 'p1 cbr 1000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 26
+players = ['JATTIN', 'YOCKEY']
+finishing_stacks = [7700000, 28975000]
+_time = '1:27:54'
+
+[27]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [28975000, 7700000]
+actions = ['d dh p1 AsKc6d5s', 'd dh p2 TsTd8s4h', 'p2 cc', 'p1 cbr 600000', 'p2 cc', 'd db KdKsAc', 'p1 cbr 300000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 27
+players = ['YOCKEY', 'JATTIN']
+finishing_stacks = [29575000, 7100000]
+_time = '1:31:54'
+
+[28]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 200000]
+blinds_or_straddles = [100000, 200000]
+min_bet = 200000
+starting_stacks = [7100000, 29575000]
+actions = ['d dh p1 KhTd9s7c', 'd dh p2 Qd8s4s3c', 'p2 cc', 'p1 cc', 'd db 8hJd2c', 'p1 cc', 'p2 cc', 'd db 8d', 'p1 cbr 200000', 'p2 cbr 700000', 'p1 cbr 1925000', 'p2 cc', 'd db Kd', 'p1 cc', 'p2 cc', 'p1 sm KhTd9s7c', 'p2 sm Qd8s4s3c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 28
+players = ['JATTIN', 'YOCKEY']
+finishing_stacks = [4775000, 31900000]
+_time = '1:33:48'
+
+[29]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [31900000, 4775000]
+actions = ['d dh p1 Qs9d8s2c', 'd dh p2 Td9h7s3h', 'p2 cc', 'p1 cc', 'd db 6cQcAd', 'p1 cc', 'p2 cbr 350000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 29
+players = ['YOCKEY', 'JATTIN']
+finishing_stacks = [31400000, 5275000]
+_time = '1:41:36'
+
+[30]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [5275000, 31400000]
+actions = ['d dh p1 8d6d6c5c', 'd dh p2 KcQcTd9c', 'p2 cbr 750000', 'p1 cc', 'd db 8sKdAs', 'p1 cc', 'p2 cc', 'd db 5h', 'p1 cbr 1100000', 'p2 cc', 'd db 8h', 'p1 cbr 3175000', 'p2 cc', 'p1 sm 8d6d6c5c', 'p2 sm KcQcTd9c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 30
+players = ['JATTIN', 'YOCKEY']
+finishing_stacks = [10300000, 26375000]
+_time = '1:43:06'
+
+[31]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [26375000, 10300000]
+actions = ['d dh p1 Jd8h8c7c', 'd dh p2 Kc9s6c3c', 'p2 cc', 'p1 cc', 'd db 5hKdQh', 'p1 cc', 'p2 cbr 525000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 31
+players = ['YOCKEY', 'JATTIN']
+finishing_stacks = [25875000, 10800000]
+_time = '1:50:12'
+
+[32]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [10800000, 25875000]
+actions = ['d dh p1 AhTd8c3h', 'd dh p2 9h7h5s2h', 'p2 cc', 'p1 cbr 750000', 'p2 cc', 'd db 9c4cJd', 'p1 cc', 'p2 cc', 'd db Js', 'p1 cbr 1025000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 32
+players = ['JATTIN', 'YOCKEY']
+finishing_stacks = [11550000, 25125000]
+_time = '1:52:12'
+
+[33]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [25125000, 11550000]
+actions = ['d dh p1 Js9h4h2s', 'd dh p2 Qh8s8h5h', 'p2 cc', 'p1 cc', 'd db 5sAdKs', 'p1 cc', 'p2 cbr 325000', 'p1 cc', 'd db 6s', 'p1 cc', 'p2 cbr 1200000', 'p1 cc', 'd db Jh', 'p1 cc', 'p2 cc', 'p1 sm Js9h4h2s', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 33
+players = ['YOCKEY', 'JATTIN']
+finishing_stacks = [26900000, 9775000]
+_time = '1:55:06'
+
+[34]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [9775000, 26900000]
+actions = ['d dh p1 KdJsTh2s', 'd dh p2 KcTd8s7s', 'p2 cbr 750000', 'p1 cc', 'd db 4c4d8c', 'p1 cc', 'p2 cc', 'd db Ts', 'p1 cbr 600000', 'p2 cbr 1600000', 'p1 cbr 3600000', 'p2 cbr 8775000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 34
+players = ['JATTIN', 'YOCKEY']
+finishing_stacks = [5175000, 31500000]
+_time = '1:59:12'
+
+[35]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [31500000, 5175000]
+actions = ['d dh p1 AsTh8s5d', 'd dh p2 AhJs5s2h', 'p2 cc', 'p1 cbr 750000', 'p2 cbr 2250000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 35
+players = ['YOCKEY', 'JATTIN']
+finishing_stacks = [30500000, 6175000]
+_time = '2:03:36'
+
+[36]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [6175000, 30500000]
+actions = ['d dh p1 Jc7s4c2h', 'd dh p2 KcQhTc3d', 'p2 cc', 'p1 cc', 'd db 6sKsAc', 'p1 cc', 'p2 cc', 'd db Kh', 'p1 cbr 300000', 'p2 cbr 900000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 36
+players = ['JATTIN', 'YOCKEY']
+finishing_stacks = [5375000, 31300000]
+_time = '2:06:32'
+
+[37]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [31300000, 5375000]
+actions = ['d dh p1 9s9h7h5h', 'd dh p2 KsTd8s3s', 'p2 cc', 'p1 cc', 'd db Qh7d3d', 'p1 cc', 'p2 cbr 350000', 'p1 cc', 'd db 2c', 'p1 cc', 'p2 cc', 'd db 5s', 'p1 cc', 'p2 cbr 400000', 'p1 cc', 'p2 sm KsTd8s3s', 'p1 sm 9s9h7h5h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 37
+players = ['YOCKEY', 'JATTIN']
+finishing_stacks = [32300000, 4375000]
+_time = '2:08:18'
+
+[38]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [4375000, 32300000]
+actions = ['d dh p1 AcJhTh3d', 'd dh p2 Kc8s6s5s', 'p2 cc', 'p1 cbr 750000', 'p2 cc', 'd db 7c9h7h', 'p1 cbr 1750000', 'p2 cc', 'd db 8c', 'p1 cbr 1625000', 'p2 cc', 'p1 sm AcJhTh3d', 'p2 sm Kc8s6s5s', 'd db 9d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 38
+players = ['JATTIN', 'YOCKEY']
+finishing_stacks = [8500000, 28175000]
+_time = '2:11:48'
+
+[39]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [28175000, 8500000]
+actions = ['d dh p1 5d5c3d2s', 'd dh p2 Td5s2h2d', 'p2 cc', 'p1 cc', 'd db Jd9dAc', 'p1 cbr 250000', 'p2 cbr 950000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 39
+players = ['YOCKEY', 'JATTIN']
+finishing_stacks = [27425000, 9250000]
+_time = '2:15:00'
+
+[40]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [9250000, 27425000]
+actions = ['d dh p1 Td6s6h5h', 'd dh p2 AsKd8h4h', 'p2 cc', 'p1 cc', 'd db 4s3cJd', 'p1 cc', 'p2 cc', 'd db 7d', 'p1 cbr 575000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 40
+players = ['JATTIN', 'YOCKEY']
+finishing_stacks = [9500000, 27175000]
+_time = '2:17:18'
+
+[41]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [27175000, 9500000]
+actions = ['d dh p1 9d7d6s3c', 'd dh p2 AhTsTd8d', 'p2 cc', 'p1 cc', 'd db Jd2s5d', 'p1 cc', 'p2 cbr 350000', 'p1 cc', 'd db 2h', 'p1 cc', 'p2 cc', 'd db Ad', 'p1 cc', 'p2 cc', 'p1 sm 9d7d6s3c', 'p2 sm AhTsTd8d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 41
+players = ['YOCKEY', 'JATTIN']
+finishing_stacks = [26325000, 10350000]
+_time = '2:19:12'
+
+[42]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [10350000, 26325000]
+actions = ['d dh p1 Tc9c6d2s', 'd dh p2 As9h5h3s', 'p2 cbr 750000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 42
+players = ['JATTIN', 'YOCKEY']
+finishing_stacks = [9850000, 26825000]
+_time = '2:22:24'
+
+[43]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [26825000, 9850000]
+actions = ['d dh p1 KhTd8d4c', 'd dh p2 Th7d4h2d', 'p2 cc', 'p1 cc', 'd db AdJh6d', 'p1 cc', 'p2 cbr 425000', 'p1 cc', 'd db 3s', 'p1 cc', 'p2 cc', 'd db 5h', 'p1 cbr 500000', 'p2 cbr 2000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 43
+players = ['YOCKEY', 'JATTIN']
+finishing_stacks = [25400000, 11275000]
+_time = '2:23:30'
+
+[44]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [11275000, 25400000]
+actions = ['d dh p1 AdJc6c5c', 'd dh p2 QhTs3c2d', 'p2 cc', 'p1 cc', 'd db AcQdQc', 'p1 cc', 'p2 cc', 'd db 5s', 'p1 cc', 'p2 cbr 450000', 'p1 cc', 'd db Jh', 'p1 cc', 'p2 cbr 1600000', 'p1 cc', 'p2 sm QhTs3c2d', 'p1 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 44
+players = ['JATTIN', 'YOCKEY']
+finishing_stacks = [8725000, 27950000]
+_time = '2:28:00'
+
+[45]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [27950000, 8725000]
+actions = ['d dh p1 Ad6c5d3d', 'd dh p2 Ks7c3c2c', 'p2 cc', 'p1 cc', 'd db JdTc6h', 'p1 cc', 'p2 cbr 300000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 45
+players = ['YOCKEY', 'JATTIN']
+finishing_stacks = [27450000, 9225000]
+_time = '2:32:06'
+
+[46]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 250000]
+blinds_or_straddles = [125000, 250000]
+min_bet = 250000
+starting_stacks = [9225000, 27450000]
+actions = ['d dh p1 Ts7d3s2d', 'd dh p2 AsAcKh9c', 'p2 cbr 750000', 'p1 cc', 'd db 8h5s3d', 'p1 cc', 'p2 cc', 'd db Kc', 'p1 cbr 1100000', 'p2 cc', 'd db 6c', 'p1 cbr 3950000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 46
+players = ['JATTIN', 'YOCKEY']
+finishing_stacks = [11075000, 25600000]
+_time = '2:33:42'
+
+[47]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [25600000, 11075000]
+actions = ['d dh p1 Ts7c4c2s', 'd dh p2 JcTd9d7s', 'p2 cc', 'p1 cc', 'd db 4s5d4h', 'p1 cc', 'p2 cbr 400000', 'p1 cbr 1100000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 47
+players = ['YOCKEY', 'JATTIN']
+finishing_stacks = [26300000, 10375000]
+_time = '2:40:30'
+
+[48]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [10375000, 26300000]
+actions = ['d dh p1 JhTd6c2c', 'd dh p2 9d7s4h3c', 'p2 cc', 'p1 cc', 'd db 2hAh4s', 'p1 cc', 'p2 cbr 300000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 48
+players = ['JATTIN', 'YOCKEY']
+finishing_stacks = [9775000, 26900000]
+_time = '2:42:12'
+
+[49]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [26900000, 9775000]
+actions = ['d dh p1 KcQc8s7c', 'd dh p2 Jd6s3h3d', 'p2 cc', 'p1 cc', 'd db 7hKh4c', 'p1 cc', 'p2 cbr 300000', 'p1 cc', 'd db 2s', 'p1 cc', 'p2 cbr 1200000', 'p1 cbr 5100000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 49
+players = ['YOCKEY', 'JATTIN']
+finishing_stacks = [28700000, 7975000]
+_time = '2:43:48'
+
+[50]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [7975000, 28700000]
+actions = ['d dh p1 Ts8d4d2c', 'd dh p2 Jd9s7h5h', 'p2 cc', 'p1 cc', 'd db 5d3c3s', 'p1 cc', 'p2 cbr 300000', 'p1 cc', 'd db 8h', 'p1 cc', 'p2 cbr 1500000', 'p1 cc', 'd db Ah', 'p1 cc', 'p2 cc', 'p1 sm Ts8d4d2c', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 50
+players = ['JATTIN', 'YOCKEY']
+finishing_stacks = [10075000, 26600000]
+_time = '2:47:12'
+
+[51]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [26600000, 10075000]
+actions = ['d dh p1 Ts4h3s3c', 'd dh p2 Qd9s4d2d', 'p2 cc', 'p1 cc', 'd db 9d2h5d', 'p1 cc', 'p2 cc', 'd db 9h', 'p1 cbr 500000', 'p2 cbr 1000000', 'p1 cc', 'd db 8s', 'p1 cbr 1000000', 'p2 cbr 5000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 51
+players = ['YOCKEY', 'JATTIN']
+finishing_stacks = [24000000, 12675000]
+_time = '2:51:06'
+
+[52]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [12675000, 24000000]
+actions = ['d dh p1 8d6h3d2h', 'd dh p2 9c6c4h2c', 'p2 cc', 'p1 cc', 'd db 8hQdTs', 'p1 cc', 'p2 cbr 400000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 52
+players = ['JATTIN', 'YOCKEY']
+finishing_stacks = [12075000, 24600000]
+_time = '2:56:42'
+
+[53]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [24600000, 12075000]
+actions = ['d dh p1 Tc9c7h4h', 'd dh p2 AdTh5c4c', 'p2 cc', 'p1 cbr 900000', 'p2 cc', 'd db 3c5dKc', 'p1 cbr 1000000', 'p2 cc', 'd db 9d', 'p1 cc', 'p2 cc', 'd db 9s', 'p1 cbr 2500000', 'p2 cc', 'p1 sm Tc9c7h4h', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 53
+players = ['YOCKEY', 'JATTIN']
+finishing_stacks = [29000000, 7675000]
+_time = '2:58:00'
+
+[54]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [7675000, 29000000]
+actions = ['d dh p1 7s7c6c5h', 'd dh p2 Th9s8d2c', 'p2 cc', 'p1 cc', 'd db 3s5s8c', 'p1 cc', 'p2 cc', 'd db Qs', 'p1 cbr 350000', 'p2 cc', 'd db 8h', 'p1 cc', 'p2 cc', 'p1 sm 7s7c6c5h', 'p2 sm Th9s8d2c']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 54
+players = ['JATTIN', 'YOCKEY']
+finishing_stacks = [6725000, 29950000]
+_time = '3:04:06'
+
+[55]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [29950000, 6725000]
+actions = ['d dh p1 AdQh9h4h', 'd dh p2 Jc8h5d2c', 'p2 cc', 'p1 cc', 'd db Ts9sJh', 'p1 cc', 'p2 cbr 300000', 'p1 cc', 'd db Ah', 'p1 cc', 'p2 cbr 1000000', 'p1 cc', 'd db 3d', 'p1 cc', 'p2 cc', 'p1 sm AdQh9h4h', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 55
+players = ['YOCKEY', 'JATTIN']
+finishing_stacks = [31550000, 5125000]
+_time = '3:07:12'
+
+[56]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [5125000, 31550000]
+actions = ['d dh p1 Kh8h7s7h', 'd dh p2 Qd6h4h4c', 'p2 cc', 'p1 cc', 'd db 6c8dTh', 'p1 cc', 'p2 cbr 400000', 'p1 cbr 1175000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 56
+players = ['JATTIN', 'YOCKEY']
+finishing_stacks = [5825000, 30850000]
+_time = '3:10:18'
+
+[57]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [30850000, 5825000]
+actions = ['d dh p1 AhKc6c4s', 'd dh p2 9d8h6d3d', 'p2 cc', 'p1 cc', 'd db Kd5cQd', 'p1 cc', 'p2 cbr 350000', 'p1 cc', 'd db Ac', 'p1 cc', 'p2 cbr 1000000', 'p1 cc', 'd db 2c', 'p1 cc', 'p2 cbr 1200000', 'p1 cbr 4175000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 57
+players = ['YOCKEY', 'JATTIN']
+finishing_stacks = [33700000, 2975000]
+_time = '3:12:30'
+
+[58]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 300000]
+blinds_or_straddles = [150000, 300000]
+min_bet = 300000
+starting_stacks = [34300000, 2375000]
+actions = ['d dh p1 AcTh8c6s', 'd dh p2 QsTs4h3d', 'p2 cbr 900000', 'p1 cbr 2375000', 'p2 cc', 'p1 sm AcTh8c6s', 'p2 sm QsTs4h3d', 'd db 2d3c5s', 'd db 8d', 'd db Jd']
+event = 'WSOP 2024 Bracelet Events ｜ Event #8 $5K Pot-Limit Omaha'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 58
+players = ['YOCKEY', 'JATTIN']
+finishing_stacks = [36675000, 0]
+_time = '3:17:36'

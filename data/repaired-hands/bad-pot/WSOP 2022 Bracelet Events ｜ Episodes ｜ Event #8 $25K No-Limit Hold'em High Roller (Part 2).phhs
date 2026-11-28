@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [1675000, 4800000, 6575000, 4100000, 3125000, 17400000]
+actions = ['d dh p1 KsQd', 'd dh p2 AdJc', 'd dh p3 QcTh', 'd dh p4 Jh3d', 'd dh p5 6s2d', 'd dh p6 Kh8h', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 4550000', 'p1 cc', 'p2 cc', 'p6 sm Kh8h', 'p1 sm KsQd', 'p2 sm AdJc', 'd db 5sAh7h', 'd db 4s', 'd db 6d']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #8 $25K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['ALDEMIR', 'SCHUTTEN', 'BREWER', 'SCHINDLER', 'ARIEH', 'EVESLAGE']
+finishing_stacks = [0, 0, 6575000, 4100000, 3125000, 23875000]
+_time = '0:06:02'
+_note = '''Only the pot changed: the 6,725,000 shown before Schutten's CALL ALL-IN 4.3M (0:06:38) is not the largest pot; from 0:06:52 the graphic shows POT 5.3M / 5.8M (main and side pot), so pot is set to their sum, 11.1M, matching the 11,025,000 total and Eveslage's +6.48M win (0:08:30). The actions were already right.'''

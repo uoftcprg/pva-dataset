@@ -1,0 +1,37 @@
+[1]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0]
+small_bet = 100000
+big_bet = 200000
+starting_stacks = [250000, 2330000, 3165000, 2815000]
+actions = ['d dh p1 As6c4c3d', 'd dh p2 KdQh2h2c', 'd dh p3 ????????', 'd dh p4 ????????', 'p3 f', 'p4 f', 'p1 cbr 200000', 'p2 cbr 300000', 'p1 cc', 'p2 sm KdQh2h2c', 'p1 sm As6c4c3d', 'd db 9dQs3s', 'd db 8c', 'd db Jd']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #4 $1.5K Omaha Hi-Lo 8-or-Better'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['HALPERN', 'MCMASTER', 'BERILGEN', 'ESPOSITO']
+finishing_stacks = [0, 2580000, 3165000, 2815000]
+_time = '0:17:40'
+_note = '''McMaster's re-raise is shown as RE-RAISE TO 250K (0:18:02) because Halpern had only 50K left (CALL ALL-IN 50K); in limit it is a full raise to 300K, and PokerKit returns the uncalled 50K. Cards and board checked at 0:18:02 and 0:19:24; McMaster scoops (+250K at 0:19:26), Halpern is out of the 0:20:00 table.'''
+
+[2]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [60000, 120000]
+small_bet = 120000
+big_bet = 240000
+starting_stacks = [145000, 8390000]
+actions = ['d dh p1 8d8c4s4c', 'd dh p2 AsAcQd7h', 'p2 cbr 240000', 'p1 cc', 'p2 sm AsAcQd7h', 'p1 sm 8d8c4s4c', 'd db TdQh3c', 'd db 4d', 'd db Ad']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #4 $1.5K Omaha Hi-Lo 8-or-Better'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['BERILGEN', 'MCMASTER']
+finishing_stacks = [0, 8535000]
+_time = '0:40:02'
+_note = '''McMaster's raise is shown as RAISE TO 145K (0:40:06), Berilgen's all-in total, because Berilgen had only 25K behind his 120K big blind (CALL ALL-IN, 0:40:08); in limit it is a full raise to 240K, and PokerKit returns the uncalled 95K. Wrote the heads-up blinds in the SB-first convention; cards and board checked at 0:40:06 and 0:41:38 (McMaster As Ac, river Ad, +145K at 0:41:40).'''

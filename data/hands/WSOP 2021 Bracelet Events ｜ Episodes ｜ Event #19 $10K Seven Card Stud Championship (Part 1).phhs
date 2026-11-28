@@ -1,0 +1,132 @@
+[1]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000, 5000, 5000]
+bring_in = 5000
+small_bet = 20000
+big_bet = 40000
+starting_stacks = [205000, 841000, 326000, 457000, 541000, 660000, 690000]
+actions = ['d dh p1 ??????', 'd dh p2 AhTsKd', 'd dh p3 ??????', 'd dh p4 ??????', 'd dh p5 ??????', 'd dh p6 6h6d3d', 'd dh p7 ??????', 'p6 pb', 'p7 f', 'p1 f', 'p2 cbr 20000', 'p3 f', 'p4 f', 'p5 f', 'p6 cc', 'd dh p2 Kh', 'd dh p6 6c', 'p2 cbr 20000', 'p6 cc', 'd dh p2 2c', 'd dh p6 Jc', 'p2 cbr 40000', 'p6 cc', 'd dh p2 2s', 'd dh p6 Jd', 'p2 cbr 40000', 'p6 cc', 'd dh p2 4c', 'd dh p6 7d', 'p2 cc', 'p6 cbr 40000', 'p2 cc', 'p6 sm 6h6d3d6cJcJd7d', 'p2 sm']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #19 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 1
+players = ['MCCLELLAND', 'HELLMUTH', 'PAZ-GUTIERREZ', 'GOLA', 'CHIDWICK', 'ZINNO', 'CHEN']
+finishing_stacks = [200000, 676000, 321000, 452000, 536000, 850000, 685000]
+_time = '0:14:08'
+
+[2]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [180000, 730000, 504000, 117000, 566000, 890000, 733000]
+actions = ['d dh p1 ??????', 'd dh p2 ??????', 'd dh p3 ??????', 'd dh p4 9c3h3s', 'd dh p5 ??????', 'd dh p6 ??????', 'd dh p7 AhJsAc', 'p4 pb', 'p5 f', 'p6 f', 'p7 cbr 25000', 'p1 f', 'p2 f', 'p3 f', 'p4 cc', 'd dh p4 2s', 'd dh p7 7c', 'p7 cbr 25000', 'p4 cc', 'd dh p4 9h', 'd dh p7 Jh', 'p7 cbr 50000', 'p4 cbr 62000', 'p7 cc', 'p4 sm 9c3h3s2s9h', 'p7 sm AhJsAc7cJh', 'd dh p4 Qs', 'd dh p7 Ts', 'd dh p4 7d', 'd dh p7 2d', 'p4 sm 9c3h3s2s9hQs7d', 'p7 sm AhJsAc7cJhTs2d']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #19 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 2
+players = ['MCCLELLAND', 'HELLMUTH', 'PAZ-GUTIERREZ', 'GOLA', 'CHIDWICK', 'ZINNO', 'CHEN']
+finishing_stacks = [175000, 725000, 499000, 0, 561000, 885000, 875000]
+_time = '0:22:40'
+
+[3]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [365000, 535000, 466000, 668000, 1025000, 661000]
+actions = ['d dh p1 8d5c5d', 'd dh p2 ??????', 'd dh p3 ??????', 'd dh p4 Jd9dQd', 'd dh p5 AsAhAc', 'd dh p6 ??????', 'p1 pb', 'p2 f', 'p3 f', 'p4 cbr 25000', 'p5 cc', 'p6 f', 'p1 f', 'd dh p4 9c', 'd dh p5 7s', 'p5 cc', 'p4 cbr 25000', 'p5 cc', 'd dh p4 6h', 'd dh p5 7c', 'p5 cbr 50000', 'p4 cc', 'd dh p4 2h', 'd dh p5 8s', 'p5 cbr 50000', 'p4 cc', 'd dh p4 4s', 'd dh p5 Js', 'p5 cbr 50000', 'p4 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #19 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 3
+players = ['MCCLELLAND', 'HELLMUTH', 'PAZ-GUTIERREZ', 'CHIDWICK', 'ZINNO', 'CHEN']
+finishing_stacks = [353000, 530000, 461000, 513000, 1207000, 656000]
+_time = '0:26:26'
+
+[4]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [353000, 530000, 461000, 513000, 1207000, 656000]
+actions = ['d dh p1 ??????', 'd dh p2 Qd2s5d', 'd dh p3 ??????', 'd dh p4 4s4cAd', 'd dh p5 Th7d7s', 'd dh p6 ??????', 'p2 pb', 'p3 f', 'p4 cbr 25000', 'p5 cc', 'p6 f', 'p1 f', 'p2 f', 'd dh p4 4h', 'd dh p5 3c', 'p4 cbr 25000', 'p5 cc', 'd dh p4 8d', 'd dh p5 7c', 'p5 cbr 50000', 'p4 cc', 'd dh p4 As', 'd dh p5 Tc', 'p4 cbr 50000', 'p5 cc', 'd dh p4 9c', 'd dh p5 5s', 'p4 cbr 50000', 'p5 cbr 100000', 'p4 cc', 'p5 sm Th7d7s3c7cTc5s', 'p4 sm']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #19 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 4
+players = ['MCCLELLAND', 'HELLMUTH', 'PAZ-GUTIERREZ', 'CHIDWICK', 'ZINNO', 'CHEN']
+finishing_stacks = [348000, 518000, 456000, 258000, 1489000, 651000]
+_time = '0:30:12'
+
+[5]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [348000, 442000, 532000, 178000, 1482000, 738000]
+actions = ['d dh p1 ??????', 'd dh p2 Qh7sQs', 'd dh p3 ??????', 'd dh p4 ??????', 'd dh p5 AdTd6d', 'd dh p6 ??????', 'p5 pb', 'p6 f', 'p1 f', 'p2 cbr 25000', 'p3 f', 'p4 f', 'p5 cbr 50000', 'p2 cc', 'd dh p2 Jh', 'd dh p5 2s', 'p2 cbr 25000', 'p5 cc', 'd dh p2 5s', 'd dh p5 5d', 'p2 cbr 50000', 'p5 cbr 100000', 'p2 cc', 'd dh p2 9d', 'd dh p5 8h', 'p2 cc', 'p5 cc', 'd dh p2 Ac', 'd dh p5 Qd', 'p2 cc', 'p5 cbr 50000', 'p2 cc', 'p5 sm AdTd6d2s5d8hQd', 'p2 sm']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #19 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 5
+players = ['MCCLELLAND', 'HELLMUTH', 'PAZ-GUTIERREZ', 'CHIDWICK', 'ZINNO', 'CHEN']
+finishing_stacks = [343000, 212000, 527000, 173000, 1732000, 733000]
+_time = '0:33:24'
+
+[6]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [251000, 195000, 629000, 163000, 1722000, 760000]
+actions = ['d dh p1 ??????', 'd dh p2 ??????', 'd dh p3 7s7d3d', 'd dh p4 ??????', 'd dh p5 ??????', 'd dh p6 Tc9hQh', 'p3 pb', 'p4 f', 'p5 f', 'p6 cbr 25000', 'p1 f', 'p2 f', 'p3 cc', 'd dh p3 2d', 'd dh p6 9s', 'p6 cbr 25000', 'p3 cc', 'd dh p3 4c', 'd dh p6 Kc', 'p6 cbr 50000', 'p3 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #19 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 6
+players = ['MCCLELLAND', 'HELLMUTH', 'PAZ-GUTIERREZ', 'CHIDWICK', 'ZINNO', 'CHEN']
+finishing_stacks = [246000, 190000, 574000, 158000, 1717000, 835000]
+_time = '0:36:20'
+
+[7]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [229000, 180000, 564000, 148000, 1799000, 800000]
+actions = ['d dh p1 4s2c3h', 'd dh p2 ??????', 'd dh p3 ??????', 'd dh p4 QsQhKh', 'd dh p5 ??????', 'd dh p6 9s5h9d', 'p1 pb', 'p2 f', 'p3 f', 'p4 cbr 25000', 'p5 f', 'p6 cbr 50000', 'p1 f', 'p4 cbr 75000', 'p6 cc', 'd dh p4 4c', 'd dh p6 Qd', 'p4 cbr 25000', 'p6 cc', 'd dh p4 Ad', 'd dh p6 Kc', 'p4 cbr 43000', 'p6 cc', 'p4 sm QsQhKh4cAd', 'p6 sm 9s5h9dQdKc', 'd dh p4 Jc', 'd dh p6 6s', 'd dh p4 7d', 'd dh p6 Ks', 'p4 sm QsQhKh4cAdJc7d', 'p6 sm 9s5h9dQdKc6sKs']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #19 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 7
+players = ['MCCLELLAND', 'HELLMUTH', 'PAZ-GUTIERREZ', 'CHIDWICK', 'ZINNO', 'CHEN']
+finishing_stacks = [217000, 175000, 559000, 0, 1794000, 975000]
+_time = '0:39:06'

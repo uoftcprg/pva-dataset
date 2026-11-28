@@ -1,0 +1,507 @@
+[
+ {
+  "time": "0:02:42",
+  "variant": "PO",
+  "players": [
+   "HELLMUTH",
+   "NEGREANU",
+   "PETERSEN",
+   "BUJTAS",
+   "AUSMUS",
+   "BLEZNICK"
+  ],
+  "starting_stacks": [
+   4975000,
+   8740000,
+   3245000,
+   4795000,
+   2540000,
+   1110000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 As8h5d2h",
+   "d dh p2 KdQcJd6c",
+   "d dh p5 AcQsQd8c",
+   "d dh p6 KhJh6d5h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 420000",
+   "p6 f",
+   "p1 f",
+   "p2 cc",
+   "d db 7cJcTd",
+   "p2 cc",
+   "p5 cbr 300000",
+   "p2 cbr 1300000",
+   "p5 cbr 2120000",
+   "p2 cc",
+   "d db 7h",
+   "d db 3d"
+  ],
+  "pot": 5260000,
+  "error": null
+ },
+ {
+  "time": "0:08:52",
+  "variant": "PO",
+  "players": [
+   "NEGREANU",
+   "PETERSEN",
+   "BUJTAS",
+   "AUSMUS",
+   "BLEZNICK",
+   "HELLMUTH"
+  ],
+  "starting_stacks": [
+   7015000,
+   2790000,
+   3745000,
+   4900000,
+   810000,
+   6145000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 AhAcTd2s",
+   "d dh p2 Qd5d4h2h",
+   "d dh p3 QhJdTc6c",
+   "d dh p4 KsKdTsTh",
+   "d dh p5 Qs9d4d3s",
+   "d dh p6 Kc8h7h4c",
+   "p3 f",
+   "p4 cbr 400000",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 1320000",
+   "p2 f",
+   "p4 cc",
+   "d db 9c5s9s",
+   "p1 cc",
+   "p4 cbr 800000",
+   "p1 f"
+  ],
+  "pot": 3680000,
+  "error": null
+ },
+ {
+  "time": "0:12:36",
+  "variant": "PO",
+  "players": [
+   "BUJTAS",
+   "AUSMUS",
+   "BLEZNICK",
+   "HELLMUTH",
+   "NEGREANU",
+   "PETERSEN"
+  ],
+  "starting_stacks": [
+   3325000,
+   6460000,
+   810000,
+   6625000,
+   5695000,
+   2490000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Jh9d6h2c",
+   "d dh p2 AcTh5h3d",
+   "d dh p3 KsKh8c4s",
+   "d dh p5 KdQdJsTs",
+   "d dh p6 9c7c3s2s",
+   "p3 cbr 420000",
+   "p4 f",
+   "p5 cbr 1000000",
+   "p6 f",
+   "p1 f",
+   "p2 f",
+   "p3 cc",
+   "d db 2d7d8h",
+   "d db Jd",
+   "d db 8d"
+  ],
+  "pot": 1920000,
+  "error": null
+ },
+ {
+  "time": "0:16:06",
+  "variant": "PO",
+  "players": [
+   "HELLMUTH",
+   "NEGREANU",
+   "PETERSEN",
+   "BUJTAS",
+   "AUSMUS"
+  ],
+  "starting_stacks": [
+   6865000,
+   6805000,
+   2370000,
+   3265000,
+   6100000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 KsKd5d4h",
+   "d dh p2 JsTh4c3c",
+   "d dh p3 AhTd4s2h",
+   "d dh p4 AcQhJh7c",
+   "d dh p5 QsQc6c5h",
+   "p3 f",
+   "p4 cbr 275000",
+   "p5 f",
+   "p1 cbr 945000",
+   "p2 f",
+   "p4 cc",
+   "d db Ts9d8d",
+   "p1 cbr 2130000",
+   "p4 cbr 2320000",
+   "p1 cc",
+   "d db 7s",
+   "d db 8s"
+  ],
+  "pot": 6770000,
+  "error": null
+ },
+ {
+  "time": "0:20:02",
+  "variant": "PO",
+  "players": [
+   "HELLMUTH",
+   "NEGREANU",
+   "PETERSEN",
+   "BUJTAS",
+   "AUSMUS"
+  ],
+  "starting_stacks": [
+   4760000,
+   7145000,
+   1730000,
+   5830000,
+   5940000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Ks9s8h5c",
+   "d dh p2 Th9h7d3d",
+   "d dh p3 QhJh4d2c",
+   "d dh p4 KhKcQd2s",
+   "d dh p5 KdJc7c4h",
+   "p3 f",
+   "p4 cbr 400000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db Ac6dTd",
+   "p2 cc",
+   "p4 cc",
+   "d db 8d",
+   "p2 cc",
+   "p4 cc",
+   "d db 9d",
+   "p2 cbr 300000",
+   "p4 cbr 1550000",
+   "p2 cc"
+  ],
+  "pot": 4140000,
+  "error": null
+ },
+ {
+  "time": "0:24:52",
+  "variant": "PO",
+  "players": [
+   "HELLMUTH",
+   "NEGREANU",
+   "PETERSEN",
+   "AUSMUS"
+  ],
+  "starting_stacks": [
+   7300000,
+   10035000,
+   2670000,
+   5400000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 As8c5d3s",
+   "d dh p2 Kh9s9d8h",
+   "d dh p3 Jh8s6d5s",
+   "d dh p4 AhAdJd6s",
+   "p3 f",
+   "p4 cbr 700000",
+   "p1 f",
+   "p2 cc",
+   "d db 6h7c2s",
+   "p2 cbr 1200000",
+   "p4 cbr 4700000",
+   "p2 cc",
+   "d db 4s",
+   "d db 3h"
+  ],
+  "pot": 11100000,
+  "error": null
+ },
+ {
+  "time": "0:29:34",
+  "variant": "PO",
+  "players": [
+   "NEGREANU",
+   "PETERSEN",
+   "HELLMUTH",
+   "AUSMUS"
+  ],
+  "starting_stacks": [
+   4435000,
+   2670000,
+   7200000,
+   11100000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 8h5h4d4c",
+   "d dh p2 QhQd6h2s",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cbr 600000",
+   "p1 cc",
+   "d db 2dTd4h",
+   "p1 cc",
+   "p2 cc",
+   "d db 6d",
+   "p1 cbr 600000",
+   "p2 cc",
+   "d db Tc",
+   "p1 cbr 1270000",
+   "p2 cc"
+  ],
+  "pot": 5140000,
+  "error": null
+ },
+ {
+  "time": "0:33:42",
+  "variant": "PO",
+  "players": [
+   "NEGREANU",
+   "AUSMUS",
+   "HELLMUTH"
+  ],
+  "starting_stacks": [
+   7105000,
+   11100000,
+   7200000
+  ],
+  "antes": [
+   0,
+   200000,
+   0
+  ],
+  "blinds_or_straddles": [
+   0,
+   200000,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 8s7s6s2h",
+   "d dh p2 AsAd9c8c",
+   "d dh p3 KsKc8h5c",
+   "p3 cc",
+   "p1 f",
+   "p2 cbr 600000",
+   "p3 cc",
+   "d db 3cJhAh",
+   "p2 cbr 900000",
+   "p3 f"
+  ],
+  "pot": 2300000,
+  "error": null
+ },
+ {
+  "time": "0:35:44",
+  "variant": "PO",
+  "players": [
+   "AUSMUS",
+   "HELLMUTH",
+   "NEGREANU"
+  ],
+  "starting_stacks": [
+   11700000,
+   5900000,
+   7805000
+  ],
+  "antes": [
+   0,
+   200000,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 QdTc6h5d",
+   "d dh p2 Qs9d8h7s",
+   "d dh p3 Kd6s4s3d",
+   "p3 cbr 500000",
+   "p1 f",
+   "p2 cc",
+   "d db 6cAs2h",
+   "p2 cc",
+   "p3 cc",
+   "d db 5h",
+   "p2 cbr 700000",
+   "p3 cbr 2700000",
+   "p2 cc",
+   "d db 7d",
+   "p2 cbr 2500000",
+   "p3 f"
+  ],
+  "pot": 9200000,
+  "error": null
+ },
+ {
+  "time": "0:40:46",
+  "variant": "PO",
+  "players": [
+   "AUSMUS",
+   "HELLMUTH",
+   "NEGREANU"
+  ],
+  "starting_stacks": [
+   11670000,
+   9495000,
+   4335000
+  ],
+  "antes": [
+   0,
+   240000,
+   0
+  ],
+  "blinds_or_straddles": [
+   120000,
+   240000,
+   0
+  ],
+  "min_bet": 240000,
+  "actions": [
+   "d dh p1 AhKsQc8h",
+   "d dh p2 TsTd7s3h",
+   "d dh p3 QhJs8s7h",
+   "p3 cbr 600000",
+   "p1 cbr 2040000",
+   "p2 f",
+   "p3 cc",
+   "d db 9d7c4h",
+   "p1 cbr 2295000",
+   "p3 cc",
+   "d db 6s",
+   "d db Jc"
+  ],
+  "pot": 9150000,
+  "error": null
+ }
+]

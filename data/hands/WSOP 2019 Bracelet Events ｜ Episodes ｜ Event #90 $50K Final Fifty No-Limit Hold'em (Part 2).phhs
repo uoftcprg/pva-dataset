@@ -1,0 +1,179 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0]
+min_bet = 300000
+starting_stacks = [10150000, 11000000, 3575000, 12175000]
+actions = ['d dh p1 Qs4c', 'd dh p2 Kh9d', 'd dh p3 ????', 'd dh p4 9s6c', 'p3 f', 'p4 cbr 750000', 'p1 f', 'p2 cc', 'd db TcJs7s', 'p2 cc', 'p4 cbr 1300000', 'p2 cc', 'd db Qd', 'p2 cc', 'p4 cbr 3000000', 'p2 cc', 'd db 2h', 'p2 cc', 'p4 cc', 'p2 sm Kh9d', 'p4 sm']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #90 $50K Final Fifty No-Limit Hold'em (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 1
+players = ['ADDAMO', 'TANG', 'SOVEREL', 'ADAMS']
+finishing_stacks = [10000000, 16200000, 3575000, 7125000]
+_time = '0:01:08'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0]
+min_bet = 300000
+starting_stacks = [16650000, 3575000, 6075000, 10600000]
+actions = ['d dh p1 Jd6h', 'd dh p2 Ts9h', 'd dh p3 As4s', 'd dh p4 AcQs', 'p3 cbr 600000', 'p4 cc', 'p1 f', 'p2 cc', 'd db 9s9d3s', 'p2 cc', 'p3 cbr 1200000', 'p4 cc', 'p2 cbr 2675000', 'p3 cbr 5475000', 'p4 f', 'p3 sm As4s', 'p2 sm Ts9h', 'd db 8c', 'd db Jh']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #90 $50K Final Fifty No-Limit Hold'em (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 2
+players = ['TANG', 'SOVEREL', 'ADAMS', 'ADDAMO']
+finishing_stacks = [16500000, 8800000, 2800000, 8800000]
+_time = '0:06:54'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0]
+min_bet = 300000
+starting_stacks = [8800000, 2800000, 8800000, 16500000]
+actions = ['d dh p1 Qs4h', 'd dh p2 QhJd', 'd dh p3 4s3c', 'd dh p4 7c4d', 'p3 f', 'p4 f', 'p1 cbr 2500000', 'p2 cc', 'p1 sm Qs4h', 'p2 sm QhJd', 'd db 2h5dKd', 'd db 8d', 'd db 3s']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #90 $50K Final Fifty No-Limit Hold'em (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 3
+players = ['SOVEREL', 'ADAMS', 'ADDAMO', 'TANG']
+finishing_stacks = [6300000, 5300000, 8800000, 16500000]
+_time = '0:11:12'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0]
+min_bet = 300000
+starting_stacks = [5300000, 8800000, 16500000, 6300000]
+actions = ['d dh p1 Th5s', 'd dh p2 As9s', 'd dh p3 Jh4h', 'd dh p4 9d5h', 'p3 cbr 600000', 'p4 f', 'p1 f', 'p2 cc', 'd db 7cAdJc', 'p2 cc', 'p3 cbr 800000', 'p2 cc', 'd db Kc', 'p2 cc', 'p3 cc', 'd db 2h', 'p2 cbr 600000', 'p3 cbr 2400000', 'p2 f']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #90 $50K Final Fifty No-Limit Hold'em (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 4
+players = ['ADAMS', 'ADDAMO', 'TANG', 'SOVEREL']
+finishing_stacks = [5150000, 6500000, 18950000, 6300000]
+_time = '0:16:36'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [4350000, 6100000, 18300000, 8150000]
+actions = ['d dh p1 AdKd', 'd dh p2 JsJd', 'd dh p3 6d3h', 'd dh p4 Qs2d', 'p3 f', 'p4 f', 'p1 cbr 4350000', 'p2 cc', 'p1 sm AdKd', 'p2 sm JsJd', 'd db QdQhQc', 'd db Kh', 'd db 4d']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #90 $50K Final Fifty No-Limit Hold'em (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 5
+players = ['ADAMS', 'ADDAMO', 'TANG', 'SOVEREL']
+finishing_stacks = [9100000, 1350000, 18300000, 8150000]
+_time = '0:22:30'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0]
+min_bet = 500000
+starting_stacks = [1500000, 19600000, 5050000, 10750000]
+actions = ['d dh p1 Ac3c', 'd dh p2 9s6c', 'd dh p3 AdJd', 'd dh p4 Jh7s', 'p3 cbr 2400000', 'p4 f', 'p1 f', 'p2 f']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #90 $50K Final Fifty No-Limit Hold'em (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 6
+players = ['ADDAMO', 'TANG', 'SOVEREL', 'ADAMS']
+finishing_stacks = [1250000, 18600000, 6300000, 10750000]
+_time = '0:25:26'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0]
+blinds_or_straddles = [250000, 500000, 0, 0]
+min_bet = 500000
+starting_stacks = [5300000, 12000000, 1250000, 18350000]
+actions = ['d dh p1 AsQc', 'd dh p2 AcJc', 'd dh p3 9s4d', 'd dh p4 AhQd', 'p3 f', 'p4 cbr 11500000', 'p1 f', 'p2 cc', 'p4 sm AhQd', 'p2 sm AcJc', 'd db 6s4h7c', 'd db 9d', 'd db 6h']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #90 $50K Final Fifty No-Limit Hold'em (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 7
+players = ['SOVEREL', 'ADAMS', 'ADDAMO', 'TANG']
+finishing_stacks = [5050000, 0, 1250000, 30600000]
+_time = '0:27:24'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [7975000, 28925000]
+actions = ['d dh p1 AhTs', 'd dh p2 Qh3h', 'p2 cbr 7475000', 'p1 cc', 'p2 sm Qh3h', 'p1 sm AhTs', 'd db Ad6c2h', 'd db 7h', 'd db 8d']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #90 $50K Final Fifty No-Limit Hold'em (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 8
+players = ['SOVEREL', 'TANG']
+finishing_stacks = [15450000, 21450000]
+_time = '0:33:48'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [13450000, 23450000]
+actions = ['d dh p1 Kh8h', 'd dh p2 JdJc', 'p2 cc', 'p1 cc', 'd db Qc8s9h', 'p1 cc', 'p2 cc', 'd db Ah', 'p1 cc', 'p2 cc', 'd db 2d', 'p1 cc', 'p2 cbr 1050000', 'p1 cc', 'p2 sm JdJc', 'p1 sm']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #90 $50K Final Fifty No-Limit Hold'em (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 9
+players = ['SOVEREL', 'TANG']
+finishing_stacks = [11200000, 25700000]
+_time = '0:36:40'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000]
+blinds_or_straddles = [300000, 600000]
+min_bet = 600000
+starting_stacks = [25700000, 11200000]
+actions = ['d dh p1 AhJh', 'd dh p2 Ac3h', 'p2 cbr 11200000', 'p1 cc', 'p2 sm Ac3h', 'p1 sm AhJh', 'd db 5dTsTc', 'd db 3c', 'd db Ad']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #90 $50K Final Fifty No-Limit Hold'em (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 10
+players = ['TANG', 'SOVEREL']
+finishing_stacks = [36900000, 0]
+_time = '0:40:14'

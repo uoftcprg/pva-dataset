@@ -1,0 +1,35 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0, 0]
+min_bet = 400000
+starting_stacks = [11400000, 14000000, 9700000, 15375000, 8400000]
+actions = ['d dh p1 Kd5c', 'd dh p2 7h4s', 'd dh p3 AhAd', 'd dh p4 ????', 'd dh p5 AsKs', 'p3 cbr 900000', 'p4 f', 'p5 cbr 6000000', 'p1 f', 'p2 f', 'p3 cbr 9700000', 'p5 cc', 'p3 sm AhAd', 'p5 sm AsKs', 'd db Th5d7d', 'd db Ac', 'd db 4d']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #37： $2K No-Limit Hold'em (Part 2)`'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['JOSEPH', 'SPIRINS', 'LI', 'CAMARA', 'TRUONG']
+finishing_stacks = [11200000, 13200000, 19100000, 15375000, 0]
+_time = '0:13:52'
+_note = '''Li's 4-bet is shown as 4-BET TO 8.4M (0:14:18-0:14:20, 1.3M left), Truong's all-in total after his 3-bet to 6M; a full raise (to 11.1M) is more than Li's 9.7M, so it is written as Li's all-in to 9.7M and PokerKit returns the uncalled 1.3M. Truong's CALL ALL-IN 2.4M (0:14:20), board Th 5d 7d Ac 4d, and Li 19.1M (+9.4M) at 0:15:08 all match.'''
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [250000, 500000]
+min_bet = 500000
+starting_stacks = [25000, 58850000]
+actions = ['d dh p1 Ts9c', 'd dh p2 7c6h', 'p1 sm Ts9c', 'p2 sm 7c6h', 'd db JdJh4s', 'd db 6d', 'd db Qc']
+event = '''WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #37： $2K No-Limit Hold'em (Part 2)`'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['CAMARA', 'LI']
+finishing_stacks = [0, 58875000]
+_time = '0:41:30'
+_note = '''Camara (BB) had only 25,000 (0:41:30), and the pot drops from 275,000 to 50,000 after Li's CALL 250K (0:41:38), which shows his 25K played as a live big blind that Li matched; so his BB ante is set to 0. Li's call is dropped because PokerKit needs no action once Li's small blind covers Camara's all-in. Li wins on Jd Jh 4s 6d Qc, +25,000 to 58.9M (0:42:18).'''

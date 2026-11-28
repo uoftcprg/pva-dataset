@@ -1,0 +1,246 @@
+[1]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0]
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [780000, 5715000, 2490000, 1985000]
+actions = ['d dh p1 AcKcTc3d', 'd dh p2 ????????', 'd dh p3 ????????', 'd dh p4 Ts5c3h2d', 'p3 f', 'p4 cbr 160000', 'p1 cbr 240000', 'p2 f', 'p4 cc', 'd db 2c6s9s', 'p1 cbr 80000', 'p4 cc', 'd db Td', 'p1 cbr 160000', 'p4 cbr 320000', 'p1 cbr 460000', 'p4 cc', 'p1 sm AcKcTc3d', 'p4 sm Ts5c3h2d', 'd db Qc']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #18 $10K Omaha Hi-Lo 8-or-Better Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 1
+players = ['GUAGENTI', 'MIZRACHI', 'AHMED', '''O'DELL''']
+finishing_stacks = [0, 5635000, 2490000, 2845000]
+_time = '0:05:56'
+
+[2]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0]
+small_bet = 100000
+big_bet = 200000
+starting_stacks = [3945000, 4155000, 2870000]
+actions = ['d dh p1 AsAdKc2c', 'd dh p2 QhQc3c2d', 'd dh p3 QsJsThTd', 'p3 cbr 200000', 'p1 cbr 300000', 'p2 cc', 'p3 cc', 'd db 8h3h9c', 'p1 cbr 100000', 'p2 cc', 'p3 cc', 'd db Jc', 'p1 cbr 200000', 'p2 cc', 'p3 cc', 'd db Ts', 'p1 cc', 'p2 cc', 'p3 cbr 200000', 'p1 cc', 'p2 f', 'p3 sm QsJsThTd', 'p1 sm']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #18 $10K Omaha Hi-Lo 8-or-Better Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 2
+players = ['''O'DELL''', 'MIZRACHI', 'AHMED']
+finishing_stacks = [3145000, 3555000, 4270000]
+_time = '0:08:06'
+
+[3]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0]
+small_bet = 100000
+big_bet = 200000
+starting_stacks = [1745000, 3705000, 5520000]
+actions = ['d dh p1 KdQs9d6c', 'd dh p2 KsQd5c3s', 'd dh p3 Jh9h8h6h', 'p3 f', 'p1 cc', 'p2 cc', 'd db KhTc2d', 'p1 cc', 'p2 cbr 100000', 'p1 cc', 'd db Kc', 'p1 cc', 'p2 cbr 200000', 'p1 cbr 400000', 'p2 cc', 'd db 3h', 'p1 cbr 200000', 'p2 cbr 400000', 'p1 cc', 'p2 sm KsQd5c3s', 'p1 sm']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #18 $10K Omaha Hi-Lo 8-or-Better Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 3
+players = ['''O'DELL''', 'MIZRACHI', 'AHMED']
+finishing_stacks = [745000, 4705000, 5520000]
+_time = '0:11:06'
+
+[4]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0]
+small_bet = 100000
+big_bet = 200000
+starting_stacks = [5320000, 995000, 4655000]
+actions = ['d dh p1 AsQs6c3s', 'd dh p2 JhTd9s8s', 'd dh p3 ????????', 'p3 f', 'p1 cbr 200000', 'p2 cc', 'd db QhTsJs', 'p1 cbr 100000', 'p2 cc', 'd db 2c', 'p1 cc', 'p2 cbr 200000', 'p1 cc', 'd db 5s', 'p1 cc', 'p2 cbr 200000', 'p1 cbr 400000', 'p2 cc', 'p1 sm AsQs6c3s', 'p2 sm']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #18 $10K Omaha Hi-Lo 8-or-Better Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 4
+players = ['AHMED', '''O'DELL''', 'MIZRACHI']
+finishing_stacks = [6220000, 95000, 4655000]
+_time = '0:13:00'
+
+[5]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0]
+small_bet = 100000
+big_bet = 200000
+starting_stacks = [4710000, 6120000, 175000]
+actions = ['d dh p1 8s7d6h6d', 'd dh p2 Jh5c3d2s', 'd dh p3 JsTsTd5d', 'p3 cbr 175000', 'p1 cc', 'p2 cc', 'd db 9s4c4h', 'p1 cc', 'p2 cc', 'd db 7h', 'p1 cc', 'p2 cc', 'd db 2c', 'p1 cc', 'p2 cc', 'p1 sm 8s7d6h6d', 'p2 sm Jh5c3d2s', 'p3 sm JsTsTd5d']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #18 $10K Omaha Hi-Lo 8-or-Better Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 5
+players = ['MIZRACHI', 'AHMED', '''O'DELL''']
+finishing_stacks = [4535000, 6207500, 262500]
+_time = '0:14:54'
+
+[6]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0]
+small_bet = 100000
+big_bet = 200000
+starting_stacks = [1330000, 4195000, 5480000]
+actions = ['d dh p1 KsKh8d5h', 'd dh p2 KdTh8s4d', 'd dh p3 Qd5s3h3d', 'p3 f', 'p1 cc', 'p2 cc', 'd db 8hJh3c', 'p1 cc', 'p2 cc', 'd db Js', 'p1 cbr 200000', 'p2 cbr 400000', 'p1 cc', 'd db 2h', 'p1 cbr 200000', 'p2 cc', 'p1 sm KsKh8d5h', 'p2 sm']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #18 $10K Omaha Hi-Lo 8-or-Better Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 6
+players = ['''O'DELL''', 'MIZRACHI', 'AHMED']
+finishing_stacks = [2030000, 3495000, 5480000]
+_time = '0:20:14'
+
+[7]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0]
+small_bet = 120000
+big_bet = 240000
+starting_stacks = [2920000, 5925000, 2170000]
+actions = ['d dh p1 9h7h7d5h', 'd dh p2 8s6h4c3h', 'd dh p3 KhTsTd9s', 'p3 cbr 240000', 'p1 f', 'p2 cc', 'd db 3s6dKs', 'p2 cc', 'p3 cbr 120000', 'p2 cc', 'd db Jd', 'p2 cc', 'p3 cbr 240000', 'p2 cc', 'd db Tc', 'p2 cc', 'p3 cbr 240000', 'p2 f']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #18 $10K Omaha Hi-Lo 8-or-Better Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 7
+players = ['MIZRACHI', 'AHMED', '''O'DELL''']
+finishing_stacks = [2860000, 5325000, 2830000]
+_time = '0:21:36'
+
+[8]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0]
+small_bet = 120000
+big_bet = 240000
+starting_stacks = [4605000, 2950000, 3460000]
+actions = ['d dh p1 AcQh7d4h', 'd dh p2 Qc9s5c2s', 'd dh p3 Td7s4c3h', 'p3 f', 'p1 cbr 240000', 'p2 cc', 'd db Kh4s3c', 'p1 cc', 'p2 cbr 120000', 'p1 cc', 'd db Jd', 'p1 cc', 'p2 cc', 'd db Ah', 'p1 cc', 'p2 cbr 240000', 'p1 cc', 'p2 sm Qc9s5c2s', 'p1 sm']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #18 $10K Omaha Hi-Lo 8-or-Better Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 8
+players = ['AHMED', '''O'DELL''', 'MIZRACHI']
+finishing_stacks = [4005000, 3550000, 3460000]
+_time = '0:25:00'
+
+[9]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0]
+small_bet = 120000
+big_bet = 240000
+starting_stacks = [3705000, 3490000, 3820000]
+actions = ['d dh p1 KhKc6s4d', 'd dh p2 KsKd9s2s', 'd dh p3 Jd8h8c4h', 'p3 f', 'p1 cbr 240000', 'p2 cc', 'd db Qs4cTd', 'p1 cbr 120000', 'p2 cbr 240000', 'p1 cc', 'd db Jc', 'p1 cc', 'p2 cbr 240000', 'p1 cbr 480000', 'p2 cc', 'd db Ad', 'p1 cbr 240000', 'p2 cc', 'p1 sm KhKc6s4d', 'p2 sm KsKd9s2s']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #18 $10K Omaha Hi-Lo 8-or-Better Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 9
+players = ['AHMED', '''O'DELL''', 'MIZRACHI']
+finishing_stacks = [2505000, 4690000, 3820000]
+_time = '0:27:00'
+
+[10]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [75000, 150000, 0]
+small_bet = 150000
+big_bet = 300000
+starting_stacks = [2790000, 4870000, 3355000]
+actions = ['d dh p1 Ah6c5h4c', 'd dh p2 AsAd7h6d', 'd dh p3 KhKc9c3c', 'p3 cbr 300000', 'p1 cbr 450000', 'p2 cbr 600000', 'p3 cc', 'p1 cc', 'd db 8cJd3d', 'p1 cc', 'p2 cbr 150000', 'p3 cc', 'p1 cc', 'd db Js', 'p1 cc', 'p2 cbr 300000', 'p3 cc', 'p1 f', 'd db 2d', 'p2 cbr 300000', 'p3 f']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #18 $10K Omaha Hi-Lo 8-or-Better Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 10
+players = ['AHMED', '''O'DELL''', 'MIZRACHI']
+finishing_stacks = [2040000, 6670000, 2305000]
+_time = '0:30:18'
+
+[11]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [75000, 150000, 0]
+small_bet = 150000
+big_bet = 300000
+starting_stacks = [6670000, 2305000, 2040000]
+actions = ['d dh p1 As9s8h6h', 'd dh p2 Td7c5s5d', 'd dh p3 JdJcTh4c', 'p3 f', 'p1 cc', 'p2 cc', 'd db 2s2c4s', 'p1 cbr 150000', 'p2 cc', 'd db 3s', 'p1 cc', 'p2 cbr 300000', 'p1 cbr 600000', 'p2 cc', 'd db Ac', 'p1 cbr 300000', 'p2 cc', 'p1 sm As9s8h6h', 'p2 sm']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #18 $10K Omaha Hi-Lo 8-or-Better Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 11
+players = ['''O'DELL''', 'MIZRACHI', 'AHMED']
+finishing_stacks = [7870000, 1105000, 2040000]
+_time = '0:32:18'
+
+[12]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [75000, 150000, 0]
+small_bet = 150000
+big_bet = 300000
+starting_stacks = [8770000, 355000, 2040000]
+actions = ['d dh p1 Qc7h7c6h', 'd dh p2 QdJc3c2h', 'd dh p3 ????????', 'p3 f', 'p1 cbr 300000', 'p2 cbr 355000', 'p1 cc', 'p2 sm QdJc3c2h', 'p1 sm Qc7h7c6h', 'd db QhJd8c', 'd db 4h', 'd db Kh']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #18 $10K Omaha Hi-Lo 8-or-Better Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 12
+players = ['''O'DELL''', 'MIZRACHI', 'AHMED']
+finishing_stacks = [9125000, 0, 2040000]
+_time = '0:37:12'
+
+[13]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [75000, 150000]
+small_bet = 150000
+big_bet = 300000
+starting_stacks = [9500000, 1525000]
+actions = ['d dh p1 KdKc7d3c', 'd dh p2 QsQh9d8h', 'p2 cc', 'p1 cbr 300000', 'p2 cc', 'd db 4h4d9s', 'p1 cbr 150000', 'p2 cc', 'd db 8s', 'p1 cbr 300000', 'p2 cc', 'd db 5d', 'p1 cc', 'p2 cc', 'p1 sm KdKc7d3c', 'p2 sm']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #18 $10K Omaha Hi-Lo 8-or-Better Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 13
+players = ['''O'DELL''', 'AHMED']
+finishing_stacks = [10250000, 775000]
+_time = '0:39:52'

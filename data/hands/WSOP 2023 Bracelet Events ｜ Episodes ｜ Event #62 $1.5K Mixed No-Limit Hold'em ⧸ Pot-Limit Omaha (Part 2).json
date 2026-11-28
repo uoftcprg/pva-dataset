@@ -1,0 +1,394 @@
+[
+ {
+  "time": "0:01:18",
+  "variant": "NT",
+  "players": [
+   "PFENNING",
+   "PROCIAK",
+   "SIMON"
+  ],
+  "starting_stacks": [
+   10350000,
+   32450000,
+   9125000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 AdQs",
+   "d dh p2 JcTh",
+   "d dh p3 AsKc",
+   "p3 cbr 1050000",
+   "p1 cbr 3500000",
+   "p2 f",
+   "p3 cbr 9125000",
+   "p1 cc",
+   "d db Kh5d3d",
+   "d db 5h",
+   "d db 8d"
+  ],
+  "pot": 19250000,
+  "error": null
+ },
+ {
+  "time": "0:04:42",
+  "variant": "NT",
+  "players": [
+   "PROCIAK",
+   "SIMON",
+   "PFENNING"
+  ],
+  "starting_stacks": [
+   31450000,
+   19250000,
+   1225000
+  ],
+  "antes": [
+   0,
+   500000,
+   0
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000,
+   0
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 KdQd",
+   "d dh p2 Td3h",
+   "d dh p3 As6h",
+   "p3 cbr 1200000",
+   "p1 cbr 1225000",
+   "p2 f",
+   "p3 cc",
+   "d db QsKc5h",
+   "d db 2c",
+   "d db Th"
+  ],
+  "pot": 3450000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:09:06",
+  "variant": "NT",
+  "players": [
+   "PROCIAK",
+   "SIMON"
+  ],
+  "starting_stacks": [
+   33675000,
+   18250000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 Js7s",
+   "d dh p2 6s5d",
+   "p2 cbr 1500000",
+   "p1 cc",
+   "d db Kc8s9s",
+   "p1 cc",
+   "p2 cbr 2100000",
+   "p1 cbr 16800000",
+   "p2 f"
+  ],
+  "pot": 22350000,
+  "error": null
+ },
+ {
+  "time": "0:11:50",
+  "variant": "NT",
+  "players": [
+   "SIMON",
+   "PROCIAK"
+  ],
+  "starting_stacks": [
+   14650000,
+   37275000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 9d2s",
+   "d dh p2 5h4d",
+   "p2 cc",
+   "p1 cc",
+   "d db 2dTh4h",
+   "p1 cc",
+   "p2 cbr 500000",
+   "p1 cc",
+   "d db 2c",
+   "p1 cc",
+   "p2 cc",
+   "d db 9s",
+   "p1 cbr 3600000",
+   "p2 cc"
+  ],
+  "pot": 9700000,
+  "error": null
+ },
+ {
+  "time": "0:15:38",
+  "variant": "NT",
+  "players": [
+   "PROCIAK",
+   "SIMON"
+  ],
+  "starting_stacks": [
+   37275000,
+   14650000
+  ],
+  "antes": [
+   0,
+   500000
+  ],
+  "blinds_or_straddles": [
+   250000,
+   500000
+  ],
+  "min_bet": 500000,
+  "actions": [
+   "d dh p1 5s2s",
+   "d dh p2 5c4c",
+   "p2 cc",
+   "p1 cc",
+   "d db Qs4d6c",
+   "p1 cc",
+   "p2 cbr 600000",
+   "p1 cbr 2100000",
+   "p2 cc",
+   "d db 6d",
+   "p1 cbr 2700000",
+   "p2 cc",
+   "d db Ks",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 11100000,
+  "error": null
+ },
+ {
+  "time": "0:24:24",
+  "variant": "PO",
+  "players": [
+   "PROCIAK",
+   "SIMON"
+  ],
+  "starting_stacks": [
+   43125000,
+   8800000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 QsTsTd4s",
+   "d dh p2 KhQhTc7c",
+   "p2 cbr 1400000",
+   "p1 cc",
+   "d db 2h9cTh",
+   "p1 cc",
+   "p2 cbr 1500000",
+   "p1 cbr 7400000",
+   "p2 cc",
+   "d db 5c",
+   "d db Jh"
+  ],
+  "pot": 18200000,
+  "error": null
+ },
+ {
+  "time": "0:27:28",
+  "variant": "NT",
+  "players": [
+   "SIMON",
+   "PROCIAK"
+  ],
+  "starting_stacks": [
+   19300000,
+   32625000
+  ],
+  "antes": [
+   0,
+   600000
+  ],
+  "blinds_or_straddles": [
+   300000,
+   600000
+  ],
+  "min_bet": 600000,
+  "actions": [
+   "d dh p1 Kd2s",
+   "d dh p2 8d6d",
+   "p2 cbr 1400000",
+   "p1 cbr 3800000",
+   "p2 cc",
+   "d db Ac2c4h",
+   "p1 cbr 2500000",
+   "p2 f"
+  ],
+  "pot": 10700000,
+  "error": null
+ },
+ {
+  "time": "0:31:04",
+  "variant": "NT",
+  "players": [
+   "PROCIAK",
+   "SIMON"
+  ],
+  "starting_stacks": [
+   27300000,
+   24600000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 8h7c",
+   "d dh p2 AcTs",
+   "p2 cbr 1800000",
+   "p1 cbr 5800000",
+   "p2 cbr 24600000",
+   "p1 f"
+  ],
+  "pot": 31200000,
+  "error": null
+ },
+ {
+  "time": "0:33:22",
+  "variant": "NT",
+  "players": [
+   "SIMON",
+   "PROCIAK"
+  ],
+  "starting_stacks": [
+   31200000,
+   20700000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 9s6s",
+   "d dh p2 Kc4s",
+   "p2 cbr 1800000",
+   "p1 cc",
+   "d db 7d7h6c",
+   "p1 cc",
+   "p2 cbr 1400000",
+   "p1 cc",
+   "d db 2d",
+   "p1 cc",
+   "p2 cc",
+   "d db 2c",
+   "p1 cbr 3200000",
+   "p2 cc"
+  ],
+  "pot": 13600000,
+  "error": null
+ },
+ {
+  "time": "0:37:06",
+  "variant": "NT",
+  "players": [
+   "PROCIAK",
+   "SIMON"
+  ],
+  "starting_stacks": [
+   14300000,
+   37600000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 5d3s",
+   "d dh p2 JdTd",
+   "p2 cbr 13500000",
+   "p1 f"
+  ],
+  "pot": 15100000,
+  "error": null
+ },
+ {
+  "time": "0:39:48",
+  "variant": "PO",
+  "players": [
+   "SIMON",
+   "PROCIAK"
+  ],
+  "starting_stacks": [
+   48400000,
+   3500000
+  ],
+  "antes": [
+   0,
+   800000
+  ],
+  "blinds_or_straddles": [
+   400000,
+   800000
+  ],
+  "min_bet": 800000,
+  "actions": [
+   "d dh p1 QcJc6s4d",
+   "d dh p2 AhTh9d2c",
+   "p2 cbr 2400000",
+   "p1 cbr 3500000",
+   "p2 cc",
+   "d db 8s5h3h",
+   "d db Qd"
+  ],
+  "pot": 7800000,
+  "error": "ValueError('Unable to repair the hand history')"
+ }
+]

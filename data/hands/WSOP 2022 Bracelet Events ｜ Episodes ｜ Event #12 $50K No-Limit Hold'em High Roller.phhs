@@ -1,0 +1,161 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [3425000, 3650000, 1325000, 4650000, 10125000, 7150000]
+actions = ['d dh p1 9c3h', 'd dh p2 8d6c', 'd dh p3 5s3c', 'd dh p4 Ah4s', 'd dh p5 Tc8s', 'd dh p6 Td2c', 'p3 f', 'p4 f', 'p5 cbr 500000', 'p6 f', 'p1 f', 'p2 f']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #12 $50K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 1
+players = ['PETERS', 'SHORR', 'LICHTENBERGER', 'SCHINDLER', 'SCHUTTEN', 'PUNSRI']
+finishing_stacks = [3300000, 3150000, 1325000, 4650000, 10750000, 7150000]
+_time = '0:02:48'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [3150000, 1325000, 4650000, 10750000, 7150000, 3300000]
+actions = ['d dh p1 AcTc', 'd dh p2 Jd7s', 'd dh p3 9c7c', 'd dh p4 KcQh', 'd dh p5 6d5c', 'd dh p6 5d3c', 'p3 f', 'p4 cbr 500000', 'p5 f', 'p6 f', 'p1 cbr 3150000', 'p2 f', 'p4 cc', 'p1 sm AcTc', 'p4 sm KcQh', 'd db Qs2cAd', 'd db 9d', 'd db Jh']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #12 $50K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 2
+players = ['SHORR', 'LICHTENBERGER', 'SCHINDLER', 'SCHUTTEN', 'PUNSRI', 'PETERS']
+finishing_stacks = [6800000, 825000, 4650000, 7600000, 7150000, 3300000]
+_time = '0:04:30'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0]
+min_bet = 250000
+starting_stacks = [3650000, 7025000, 12050000, 7600000]
+actions = ['d dh p1 KdTd', 'd dh p2 8s2c', 'd dh p3 3h3d', 'd dh p4 ????', 'p3 cbr 500000', 'p4 f', 'p1 cbr 3650000', 'p2 f', 'p3 cc', 'p1 sm KdTd', 'p3 sm 3h3d', 'd db 4sThQc', 'd db Jd', 'd db 4c']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #12 $50K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 3
+players = ['SCHINDLER', 'SCHUTTEN', 'PUNSRI', 'SHORR']
+finishing_stacks = [7800000, 6525000, 8400000, 7600000]
+_time = '0:14:50'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0]
+min_bet = 300000
+starting_stacks = [3100000, 6500000, 13175000, 7550000]
+actions = ['d dh p1 6c2h', 'd dh p2 8d5c', 'd dh p3 Ac4h', 'd dh p4 AdQd', 'p3 cbr 600000', 'p4 cc', 'p1 f', 'p2 f', 'd db ThAh3c', 'p3 cc', 'p4 cbr 500000', 'p3 cc', 'd db 4c', 'p3 cc', 'p4 cbr 1800000', 'p3 cbr 6450000', 'p4 f']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #12 $50K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 4
+players = ['SCHUTTEN', 'PUNSRI', 'SHORR', 'SCHINDLER']
+finishing_stacks = [2950000, 5900000, 16825000, 4650000]
+_time = '0:18:18'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0]
+min_bet = 300000
+starting_stacks = [5200000, 6050000, 7600000, 11475000]
+actions = ['d dh p1 AcJs', 'd dh p2 Qh7d', 'd dh p3 ????', 'd dh p4 Qd8d', 'p3 f', 'p4 cbr 5750000', 'p1 cc', 'p2 f', 'p4 sm Qd8d', 'p1 sm AcJs', 'd db 6sKdJh', 'd db 6c', 'd db 7c']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #12 $50K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 5
+players = ['SCHINDLER', 'SCHUTTEN', 'PUNSRI', 'SHORR']
+finishing_stacks = [11000000, 5450000, 7600000, 6275000]
+_time = '0:23:28'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0]
+blinds_or_straddles = [150000, 300000, 0]
+min_bet = 300000
+starting_stacks = [18175000, 5300000, 6850000]
+actions = ['d dh p1 Qh9s', 'd dh p2 8c5s', 'd dh p3 Td3c', 'p3 f', 'p1 cbr 750000', 'p2 cc', 'd db JsKhJc', 'p1 cbr 400000', 'p2 cc', 'd db 5c', 'p1 cc', 'p2 cbr 3850000', 'p1 f']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #12 $50K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 6
+players = ['SCHINDLER', 'SCHUTTEN', 'PUNSRI']
+finishing_stacks = [17025000, 6450000, 6850000]
+_time = '0:29:30'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [6425000, 11425000, 12450000]
+actions = ['d dh p1 QsJc', 'd dh p2 9c5d', 'd dh p3 AcTs', 'p3 cbr 800000', 'p1 cbr 6425000', 'p2 f', 'p3 cc', 'p1 sm QsJc', 'p3 sm AcTs', 'd db 9s6s7h', 'd db Kc', 'd db 3c']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #12 $50K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 7
+players = ['PUNSRI', 'SCHINDLER', 'SCHUTTEN']
+finishing_stacks = [0, 10625000, 19675000]
+_time = '0:32:48'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [19075000, 11225000]
+actions = ['d dh p1 Qh5s', 'd dh p2 Kh4h', 'p2 cc', 'p1 cc', 'd db 2sKc6s', 'p1 cc', 'p2 cc', 'd db 3h', 'p1 cc', 'p2 cbr 800000', 'p1 cbr 2400000', 'p2 cc', 'd db 6c', 'p1 cbr 8425000', 'p2 cc', 'p1 sm Qh5s', 'p2 sm Kh4h']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #12 $50K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 8
+players = ['SCHUTTEN', 'SCHINDLER']
+finishing_stacks = [7450000, 22850000]
+_time = '0:35:54'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000]
+blinds_or_straddles = [200000, 400000]
+min_bet = 400000
+starting_stacks = [22850000, 7450000]
+actions = ['d dh p1 Ts2c', 'd dh p2 Tc5s', 'p2 f']
+event = '''WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #12 $50K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 9
+players = ['SCHINDLER', 'SCHUTTEN']
+finishing_stacks = [23050000, 7250000]
+_time = '0:40:22'

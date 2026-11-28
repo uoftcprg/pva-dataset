@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 3000000, 0, 0, 0, 0]
+blinds_or_straddles = [1500000, 3000000, 0, 0, 0, 0]
+min_bet = 3000000
+starting_stacks = [95500000, 52500000, 29000000, 61000000, 57500000, 35500000]
+actions = ['d dh p1 AhTh', 'd dh p2 5s3h', 'd dh p3 4d2d', 'd dh p4 Td8c', 'd dh p5 9d6s', 'd dh p6 Qh4h', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 35500000', 'p1 f', 'p2 f']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #69 $1K Mini Main Event'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['SADERNE', 'KORN', 'WIDMER', 'MA', 'TAKAGI', 'TAYLOR']
+finishing_stacks = [94000000, 46500000, 29000000, 61000000, 57500000, 43000000]
+_time = '0:05:42'
+_note = '''Saderne's hole cards are A♥10♥ (AhTh), not AhTd: the box at 0:06:24-0:06:26 shows a red heart on the ten, while Ma's Td8c is clear at 0:06:10. Finishing stacks match the next TABLE line at 0:07:12 (Korn 46.5M, Taylor 43M, Saderne 94M).'''

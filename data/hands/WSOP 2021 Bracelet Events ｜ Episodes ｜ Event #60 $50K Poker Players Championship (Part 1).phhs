@@ -1,0 +1,55 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 50000, 0, 0, 0]
+blinds_or_straddles = [25000, 50000, 0, 0, 0]
+min_bet = 50000
+starting_stacks = [4225000, 1625000, 3875000, 4360000, 4720000]
+actions = ['d dh p1 KcJsTh9h', 'd dh p2 AsAh3d2h', 'd dh p3 Ks7c5c4h', 'd dh p4 KhQdTs5h', 'd dh p5 Qc9d9c6c', 'p3 f', 'p4 f', 'p5 cc', 'p1 cc', 'p2 cbr 200000', 'p5 cc', 'p1 cc', 'd db 6s2c3s', 'p1 cc', 'p2 cc', 'p5 cc', 'd db 7d', 'p1 cc', 'p2 cc', 'p5 cc', 'd db 8s', 'p1 cbr 150000', 'p2 cbr 1100000', 'p5 f', 'p1 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #60 $50K Poker Players Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 1
+players = ['BREWER', 'LENG', 'CATES', 'VOLPE', 'ELEZRA']
+finishing_stacks = [3875000, 2175000, 3875000, 4360000, 4520000]
+_time = '0:04:24'
+
+[2]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+small_bet = 100000
+big_bet = 200000
+starting_stacks = [2175000, 3875000, 4360000, 4520000, 3875000]
+actions = ['d dh p1 JcTd', 'd dh p2 4s3h', 'd dh p3 6s2h', 'd dh p4 Kh5d', 'd dh p5 Ac7c', 'p3 f', 'p4 f', 'p5 cbr 200000', 'p1 cc', 'p2 f', 'd db 9c9sJh', 'p1 cc', 'p5 cc', 'd db 4h', 'p1 cbr 200000', 'p5 cc', 'd db Qh', 'p1 cc', 'p5 cc', 'p1 sm JcTd', 'p5 sm']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #60 $50K Poker Players Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 2
+players = ['LENG', 'CATES', 'VOLPE', 'ELEZRA', 'BREWER']
+finishing_stacks = [2675000, 3775000, 4360000, 4520000, 3475000]
+_time = '0:10:34'
+
+[3]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+small_bet = 100000
+big_bet = 200000
+starting_stacks = [3775000, 4360000, 4520000, 3475000, 2675000]
+actions = ['d dh p1 5d4h', 'd dh p2 4s3s', 'd dh p3 Ts7d', 'd dh p4 Js9d', 'd dh p5 9s3c', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 200000', 'p2 cc', 'd db 2d6hAd', 'p1 cbr 100000', 'p2 cc', 'd db Jc', 'p1 cc', 'p2 cbr 200000', 'p1 cbr 400000', 'p2 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #60 $50K Poker Players Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 3
+players = ['CATES', 'VOLPE', 'ELEZRA', 'BREWER', 'LENG']
+finishing_stacks = [4275000, 3860000, 4520000, 3475000, 2675000]
+_time = '0:12:00'

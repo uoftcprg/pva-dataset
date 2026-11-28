@@ -1,0 +1,959 @@
+[
+ {
+  "time": "0:02:24",
+  "variant": "NT",
+  "players": [
+   "ANDLER",
+   "LENG",
+   "FORTIER",
+   "HAZAN",
+   "DAWSON",
+   "NOORI",
+   "REIS"
+  ],
+  "starting_stacks": [
+   24100000,
+   33900000,
+   10700000,
+   35000000,
+   18700000,
+   13400000,
+   40200000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 9h2c",
+   "d dh p2 Jh5h",
+   "d dh p3 Th7c",
+   "d dh p4 QcJs",
+   "d dh p5 AdAc",
+   "d dh p6 8s4c",
+   "d dh p7 8d5c",
+   "p3 f",
+   "p4 cbr 2200000",
+   "p5 cbr 7300000",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 12000000,
+  "error": null
+ },
+ {
+  "time": "0:04:46",
+  "variant": "NT",
+  "players": [
+   "DAWSON",
+   "NOORI",
+   "REIS",
+   "ANDLER",
+   "LENG",
+   "FORTIER",
+   "HAZAN"
+  ],
+  "starting_stacks": [
+   23900000,
+   15900000,
+   40200000,
+   23600000,
+   31400000,
+   10700000,
+   30300000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 5s3h",
+   "d dh p2 Kh7d",
+   "d dh p5 8s6s",
+   "d dh p7 AcJc",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 2100000",
+   "p6 f",
+   "p7 cbr 5100000",
+   "p1 f",
+   "p2 f",
+   "p5 cc",
+   "d db JdTcKs",
+   "p5 cc",
+   "p7 cc",
+   "d db Jh",
+   "p5 cc",
+   "p7 cbr 4300000",
+   "p5 f"
+  ],
+  "pot": 17000000,
+  "error": null
+ },
+ {
+  "time": "0:07:54",
+  "variant": "NT",
+  "players": [
+   "NOORI",
+   "REIS",
+   "ANDLER",
+   "LENG",
+   "FORTIER",
+   "HAZAN",
+   "DAWSON"
+  ],
+  "starting_stacks": [
+   13900000,
+   40200000,
+   23600000,
+   26300000,
+   10700000,
+   37900000,
+   23400000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 3h2h",
+   "d dh p2 JsJd",
+   "d dh p6 Kc9s",
+   "d dh p7 JcTs",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 2200000",
+   "p7 f",
+   "p1 f",
+   "p2 cbr 6800000",
+   "p6 f"
+  ],
+  "pot": 10500000,
+  "error": null
+ },
+ {
+  "time": "0:09:42",
+  "variant": "NT",
+  "players": [
+   "REIS",
+   "ANDLER",
+   "LENG",
+   "FORTIER",
+   "HAZAN",
+   "DAWSON",
+   "NOORI"
+  ],
+  "starting_stacks": [
+   42900000,
+   23600000,
+   26300000,
+   10700000,
+   35700000,
+   23400000,
+   13400000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 9c7d",
+   "d dh p2 6d2s",
+   "d dh p4 As8d",
+   "d dh p5 Tc3c",
+   "d dh p6 4c3d",
+   "d dh p7 QdTs",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 2200000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 4700000,
+  "error": null
+ },
+ {
+  "time": "0:11:52",
+  "variant": "NT",
+  "players": [
+   "LENG",
+   "FORTIER",
+   "HAZAN",
+   "DAWSON",
+   "NOORI",
+   "REIS",
+   "ANDLER"
+  ],
+  "starting_stacks": [
+   26800000,
+   10700000,
+   35700000,
+   23400000,
+   15900000,
+   42400000,
+   21100000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 KsKh",
+   "d dh p2 7d5s",
+   "d dh p3 Ac9c",
+   "d dh p4 Tc8c",
+   "d dh p5 Ah2h",
+   "d dh p6 9d3d",
+   "d dh p7 4d2d",
+   "p3 cbr 2200000",
+   "p4 cbr 7200000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 26800000",
+   "p2 f",
+   "p3 f",
+   "p4 f"
+  ],
+  "pot": 38200000,
+  "error": null
+ },
+ {
+  "time": "0:13:38",
+  "variant": "NT",
+  "players": [
+   "FORTIER",
+   "HAZAN",
+   "DAWSON",
+   "NOORI",
+   "REIS",
+   "ANDLER",
+   "LENG"
+  ],
+  "starting_stacks": [
+   8700000,
+   33500000,
+   16200000,
+   15900000,
+   42400000,
+   21100000,
+   38200000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Qd8h",
+   "d dh p2 Qs5h",
+   "d dh p4 6h6c",
+   "d dh p5 KcQc",
+   "d dh p6 Th8c",
+   "d dh p7 Td5c",
+   "p3 f",
+   "p4 cbr 2200000",
+   "p5 cbr 5400000",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 10100000,
+  "error": null
+ },
+ {
+  "time": "0:15:12",
+  "variant": "NT",
+  "players": [
+   "HAZAN",
+   "DAWSON",
+   "NOORI",
+   "REIS",
+   "ANDLER",
+   "LENG",
+   "FORTIER"
+  ],
+  "starting_stacks": [
+   31500000,
+   16200000,
+   13700000,
+   47100000,
+   21100000,
+   38200000,
+   8200000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 QsTh",
+   "d dh p2 9s5s",
+   "d dh p3 Js7c",
+   "d dh p4 6c5c",
+   "d dh p5 9c3s",
+   "d dh p6 6s5h",
+   "d dh p7 Kc4s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 15200000",
+   "p2 f"
+  ],
+  "pot": 17200000,
+  "error": null
+ },
+ {
+  "time": "0:16:48",
+  "variant": "NT",
+  "players": [
+   "DAWSON",
+   "NOORI",
+   "REIS",
+   "ANDLER",
+   "LENG",
+   "FORTIER",
+   "HAZAN"
+  ],
+  "starting_stacks": [
+   14200000,
+   13700000,
+   47100000,
+   21100000,
+   38200000,
+   8200000,
+   33500000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Jc3c",
+   "d dh p2 4c2c",
+   "d dh p3 Qs7s",
+   "d dh p4 3s3h",
+   "d dh p5 5h4h",
+   "d dh p6 QcTc",
+   "d dh p7 KhKc",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 8200000",
+   "p7 cbr 14200000",
+   "p1 f",
+   "p2 f",
+   "d db 6d5s8h",
+   "d db Ks",
+   "d db Ts"
+  ],
+  "pot": 24900000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:20:22",
+  "variant": "NT",
+  "players": [
+   "LENG",
+   "HAZAN",
+   "DAWSON",
+   "NOORI",
+   "REIS",
+   "ANDLER"
+  ],
+  "starting_stacks": [
+   36200000,
+   44200000,
+   13700000,
+   16200000,
+   44600000,
+   21100000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Qs3s",
+   "d dh p2 8d5h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 7h6cAd",
+   "p1 cbr 1200000",
+   "p2 cc",
+   "d db 2c",
+   "p1 cc",
+   "p2 cc",
+   "d db Js",
+   "p1 cc",
+   "p2 cbr 3300000",
+   "p1 f"
+  ],
+  "pot": 8700000,
+  "error": null
+ },
+ {
+  "time": "0:23:14",
+  "variant": "NT",
+  "players": [
+   "DAWSON",
+   "NOORI",
+   "REIS",
+   "ANDLER",
+   "LENG",
+   "HAZAN"
+  ],
+  "starting_stacks": [
+   10500000,
+   21600000,
+   44600000,
+   21100000,
+   34000000,
+   44200000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Kd5s",
+   "d dh p2 7h7d",
+   "d dh p3 Qh4s",
+   "d dh p4 JsTc",
+   "d dh p5 5d4c",
+   "d dh p6 JhJc",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 2200000",
+   "p1 f",
+   "p2 cbr 20600000",
+   "p6 cc",
+   "d db 8d7c9c",
+   "d db 4d",
+   "d db 2d"
+  ],
+  "pot": 42700000,
+  "error": null
+ },
+ {
+  "time": "0:25:58",
+  "variant": "NT",
+  "players": [
+   "REIS",
+   "ANDLER",
+   "LENG",
+   "HAZAN",
+   "DAWSON",
+   "NOORI"
+  ],
+  "starting_stacks": [
+   42600000,
+   21100000,
+   34000000,
+   23600000,
+   12500000,
+   42200000
+  ],
+  "antes": [
+   0,
+   1000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   500000,
+   1000000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1000000,
+  "actions": [
+   "d dh p1 Kd9s",
+   "d dh p2 7c4c",
+   "d dh p3 AhKh",
+   "d dh p4 Ad2d",
+   "d dh p5 6h3h",
+   "d dh p6 Jd6s",
+   "p3 cc",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cc",
+   "p2 cc",
+   "d db JcTdQd",
+   "p1 cc",
+   "p2 cc",
+   "p3 cc",
+   "d db 8c",
+   "p1 cbr 2500000",
+   "p2 f",
+   "p3 cbr 8500000",
+   "p1 cc",
+   "d db 9h",
+   "p1 cc",
+   "p3 cbr 9200000",
+   "p1 cc"
+  ],
+  "pot": 39400000,
+  "error": null
+ },
+ {
+  "time": "0:30:06",
+  "variant": "NT",
+  "players": [
+   "NOORI",
+   "REIS",
+   "ANDLER",
+   "LENG",
+   "HAZAN",
+   "DAWSON"
+  ],
+  "starting_stacks": [
+   45700000,
+   23900000,
+   24100000,
+   55200000,
+   17600000,
+   9500000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 Jc6h",
+   "d dh p2 Jh3c",
+   "d dh p3 8d2d",
+   "d dh p4 KhKc",
+   "d dh p5 KsQs",
+   "d dh p6 9h8h",
+   "p3 f",
+   "p4 cc",
+   "p5 cbr 17600000",
+   "p6 f",
+   "p1 f",
+   "p2 f",
+   "p4 cc",
+   "d db 4s9c3h",
+   "d db 5c",
+   "d db Tc"
+  ],
+  "pot": 38200000,
+  "error": null
+ },
+ {
+  "time": "0:33:56",
+  "variant": "NT",
+  "players": [
+   "REIS",
+   "ANDLER",
+   "LENG",
+   "DAWSON",
+   "NOORI"
+  ],
+  "starting_stacks": [
+   21500000,
+   24100000,
+   75800000,
+   9500000,
+   45100000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 9s4s",
+   "d dh p2 5s3d",
+   "d dh p3 8d6s",
+   "d dh p4 Qh9h",
+   "d dh p5 QcJd",
+   "p3 f",
+   "p4 cbr 9500000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 12500000,
+  "error": null
+ },
+ {
+  "time": "0:35:02",
+  "variant": "NT",
+  "players": [
+   "ANDLER",
+   "LENG",
+   "DAWSON",
+   "NOORI",
+   "REIS"
+  ],
+  "starting_stacks": [
+   21700000,
+   75800000,
+   12500000,
+   45100000,
+   20900000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 Kc7s",
+   "d dh p2 As5s",
+   "d dh p5 AcQd",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 2500000",
+   "p1 f",
+   "p2 cbr 20900000",
+   "p5 f"
+  ],
+  "pot": 25200000,
+  "error": null
+ },
+ {
+  "time": "0:38:30",
+  "variant": "NT",
+  "players": [
+   "REIS",
+   "ANDLER",
+   "LENG",
+   "DAWSON",
+   "NOORI"
+  ],
+  "starting_stacks": [
+   16000000,
+   24100000,
+   84300000,
+   9500000,
+   42100000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 9h5d",
+   "d dh p2 Qh2s",
+   "d dh p3 Jc3d",
+   "d dh p4 Ad4s",
+   "d dh p5 Jd5s",
+   "p3 f",
+   "p4 cbr 9500000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 12500000,
+  "error": null
+ },
+ {
+  "time": "0:39:48",
+  "variant": "NT",
+  "players": [
+   "ANDLER",
+   "LENG",
+   "DAWSON",
+   "NOORI",
+   "REIS"
+  ],
+  "starting_stacks": [
+   21700000,
+   84300000,
+   12500000,
+   42100000,
+   15400000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 Ks9c",
+   "d dh p2 Ac5h",
+   "d dh p3 8h8c",
+   "d dh p4 4d3c",
+   "d dh p5 Jd4h",
+   "p3 cbr 12500000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 15500000,
+  "error": null
+ },
+ {
+  "time": "0:40:44",
+  "variant": "NT",
+  "players": [
+   "LENG",
+   "DAWSON",
+   "NOORI",
+   "REIS",
+   "ANDLER"
+  ],
+  "starting_stacks": [
+   81900000,
+   15500000,
+   42100000,
+   15400000,
+   21100000
+  ],
+  "antes": [
+   0,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   600000,
+   1200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 1200000,
+  "actions": [
+   "d dh p1 AsKs",
+   "d dh p2 8h8c",
+   "d dh p3 AcQh",
+   "d dh p4 QcJs",
+   "d dh p5 9c6s",
+   "p3 cbr 2400000",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 42100000",
+   "p2 cc",
+   "p3 f",
+   "d db 7cTh4h",
+   "d db Jc",
+   "d db Ad"
+  ],
+  "pot": 60000000,
+  "error": null
+ }
+]

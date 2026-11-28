@@ -1,0 +1,113 @@
+[1]
+variant = 'F7S/8'
+ante_trimming_status = false
+antes = [20000, 20000, 20000, 20000]
+bring_in = 30000
+small_bet = 100000
+big_bet = 200000
+starting_stacks = [750000, 6615000, 1845000, 1890000]
+actions = ['d dh p1 QdJd3d', 'd dh p2 Qh3sAc', 'd dh p3 KsJh2s', 'd dh p4 ??????', 'p3 pb', 'p4 f', 'p1 cbr 100000', 'p2 f', 'p3 cc', 'd dh p1 6d', 'd dh p3 4s', 'p1 cbr 100000', 'p3 cc', 'd dh p1 5h', 'd dh p3 As', 'p3 cbr 200000', 'p1 cc', 'd dh p1 6c', 'd dh p3 7h', 'p1 cbr 200000', 'p3 cc', 'd dh p1 Kd', 'd dh p3 Qc', 'p1 cbr 130000', 'p3 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #54 $10K H.O.R.S.E. Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 1
+players = ['RUBEN', 'GORODINSKY', 'YOON', 'LIVINGSTON']
+finishing_stacks = [1410000, 6595000, 1225000, 1870000]
+_time = '0:02:12'
+
+[2]
+variant = 'F7S/8'
+ante_trimming_status = false
+antes = [20000, 20000, 20000, 20000]
+bring_in = 30000
+small_bet = 100000
+big_bet = 200000
+starting_stacks = [1240000, 6925000, 935000, 2000000]
+actions = ['d dh p1 QhQdJd', 'd dh p2 As4hAd', 'd dh p3 Ts3hJc', 'd dh p4 Td6h6c', 'p4 pb', 'p1 cbr 100000', 'p2 cbr 200000', 'p3 f', 'p4 f', 'p1 cc', 'd dh p1 2s', 'd dh p2 8d', 'p2 cbr 100000', 'p1 cc', 'd dh p1 7h', 'd dh p2 Th', 'p2 cbr 200000', 'p1 cc', 'd dh p1 3d', 'd dh p2 5h', 'p2 cbr 200000', 'p1 cc', 'd dh p1 9h', 'd dh p2 5c', 'p2 cbr 200000', 'p1 cc', 'p2 sm As4hAd8dTh5h5c', 'p1 sm']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #54 $10K H.O.R.S.E. Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 2
+players = ['RUBEN', 'GORODINSKY', 'YOON', 'LIVINGSTON']
+finishing_stacks = [320000, 7915000, 915000, 1950000]
+_time = '0:06:16'
+
+[3]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0]
+small_bet = 100000
+big_bet = 200000
+starting_stacks = [895000, 1775000, 1090000, 7340000]
+actions = ['d dh p1 AdAc9c8c', 'd dh p2 Ts7d4h2h', 'd dh p3 AsTc8s5d', 'd dh p4 Ks9s6d3c', 'p3 cc', 'p4 f', 'p1 cbr 200000', 'p2 cc', 'p3 cc', 'd db JsQh5h', 'p1 cbr 100000', 'p2 f', 'p3 cc', 'd db Kh', 'p1 cc', 'p3 cc', 'd db 5s', 'p1 cbr 200000', 'p3 cc', 'p1 sm AdAc9c8c', 'p3 sm AsTc8s5d']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #54 $10K H.O.R.S.E. Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 3
+players = ['YOON', 'LIVINGSTON', 'RUBEN', 'GORODINSKY']
+finishing_stacks = [395000, 1575000, 1790000, 7340000]
+_time = '0:10:36'
+
+[4]
+variant = 'FR'
+ante_trimming_status = false
+antes = [20000, 20000, 20000, 20000]
+bring_in = 30000
+small_bet = 100000
+big_bet = 200000
+starting_stacks = [570000, 6785000, 1970000, 1775000]
+actions = ['d dh p1 KsThTd', 'd dh p2 Ah3s5d', 'd dh p3 5c3h2d', 'd dh p4 Jh4d7h', 'p1 pb', 'p2 cbr 100000', 'p3 cbr 200000', 'p4 f', 'p1 f', 'p2 cc', 'd dh p2 6c', 'd dh p3 Qd', 'p2 cbr 100000', 'p3 cc', 'd dh p2 4c', 'd dh p3 6s', 'p2 cbr 200000', 'p3 cc', 'd dh p2 7d', 'd dh p3 9h', 'p2 cbr 200000', 'p3 cc', 'd dh p2 Tc', 'd dh p3 9d', 'p2 cbr 200000', 'p3 cc', 'p2 sm Ah3s5d6c4c7dTc', 'p3 sm']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #54 $10K H.O.R.S.E. Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 4
+players = ['RUBEN', 'GORODINSKY', 'YOON', 'LIVINGSTON']
+finishing_stacks = [520000, 7775000, 1050000, 1755000]
+_time = '0:16:18'
+
+[5]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [30000, 30000]
+bring_in = 30000
+small_bet = 120000
+big_bet = 240000
+starting_stacks = [9945000, 1155000]
+actions = ['d dh p1 KdJsJd', 'd dh p2 As6s9h', 'p2 pb', 'p1 cbr 120000', 'p2 cc', 'd dh p1 Qh', 'd dh p2 7h', 'p1 cc', 'p2 cbr 120000', 'p1 cc', 'd dh p1 2d', 'd dh p2 Jh', 'p1 cc', 'p2 cbr 240000', 'p1 cc', 'd dh p1 6d', 'd dh p2 7d', 'p2 cc', 'p1 cbr 240000', 'p2 cc', 'd dh p1 Qs', 'd dh p2 2c', 'p2 cc', 'p1 cbr 240000', 'p2 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #54 $10K H.O.R.S.E. Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 5
+players = ['GORODINSKY', 'LIVINGSTON']
+finishing_stacks = [10695000, 405000]
+_time = '0:36:36'
+
+[6]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [30000, 30000]
+bring_in = 30000
+small_bet = 120000
+big_bet = 240000
+starting_stacks = [10665000, 435000]
+actions = ['d dh p1 JsJcQs', 'd dh p2 3c2s3s', 'p2 pb', 'p1 cbr 120000', 'p2 cbr 240000', 'p1 cbr 360000', 'p2 cbr 405000', 'p1 cc', 'p2 sm 3c2s3s', 'p1 sm JsJcQs', 'd dh p1 8h', 'd dh p2 Kc', 'd dh p1 As', 'd dh p2 Ah', 'd dh p1 8c', 'd dh p2 7h', 'd dh p1 6s', 'd dh p2 9d', 'p1 sm JsJcQs8hAs8c6s', 'p2 sm 3c2s3sKcAh7h9d']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #54 $10K H.O.R.S.E. Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 6
+players = ['GORODINSKY', 'LIVINGSTON']
+finishing_stacks = [11100000, 0]
+_time = '0:39:48'

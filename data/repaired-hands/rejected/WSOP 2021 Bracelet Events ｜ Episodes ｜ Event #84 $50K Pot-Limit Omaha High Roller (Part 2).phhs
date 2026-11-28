@@ -1,0 +1,17 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 500000, 0]
+blinds_or_straddles = [250000, 500000, 0]
+min_bet = 500000
+starting_stacks = [5375000, 15375000, 4750000]
+actions = ['d dh p1 Qd9c8d6s', 'd dh p2 AsAdKh6c', 'd dh p3 9s8c7h3c', 'p3 f', 'p1 cc', 'p2 cbr 1500000', 'p1 cc', 'd db 7dJc5s', 'p1 cbr 3500000', 'p2 cbr 7000000', 'p1 cc', 'p2 sm AsAdKh6c', 'p1 sm Qd9c8d6s', 'd db Js', 'd db 4h']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #84 $50K Pot-Limit Omaha High Roller (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['HELLMUTH', 'NEGREANU', 'AUSMUS']
+finishing_stacks = [11250000, 9500000, 4750000]
+_time = '0:20:10'
+_note = '''Negreanu's flop raise is shown as RAISE TO 3.88M (0:21:18), Hellmuth's all-in total after his 3.5M pot bet left him 375K (CALL ALL-IN 375K at 0:21:20); written as the minimum legal raise to 7M, with the uncalled part returned. Frames confirm the stacks (0:20:12), the preflop action, the board 7d Jc 5s Js 4h and Hellmuth winning 11.3M (0:22:10).'''

@@ -1,0 +1,417 @@
+[
+ {
+  "time": "0:03:18",
+  "variant": "FO/8",
+  "players": [
+   "YEH",
+   "HELLMUTH",
+   "BLUMENTHAL",
+   "ENGEL",
+   "MILCHMAN"
+  ],
+  "starting_stacks": [
+   1105000,
+   390000,
+   1405000,
+   3485000,
+   1660000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 60000,
+  "big_bet": 120000,
+  "actions": [
+   "d dh p1 KdKc9s6d",
+   "d dh p3 Qs9h9c5c",
+   "d dh p4 AsKhQc3s",
+   "d dh p5 8c7d4s2d",
+   "p2 f",
+   "p3 f",
+   "p4 cbr 120000",
+   "p5 f",
+   "p1 cc",
+   "d db 5h6h4c",
+   "p1 cc",
+   "p4 cbr 60000",
+   "p1 f"
+  ],
+  "pot": 300000,
+  "error": null
+ },
+ {
+  "time": "0:05:12",
+  "variant": "FO/8",
+  "players": [
+   "ENGEL",
+   "MILCHMAN",
+   "YEH",
+   "HELLMUTH",
+   "BLUMENTHAL"
+  ],
+  "starting_stacks": [
+   3845000,
+   1660000,
+   925000,
+   300000,
+   1315000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 60000,
+  "big_bet": 120000,
+  "actions": [
+   "d dh p1 9d8h7d3s",
+   "d dh p2 9s9c7h4c",
+   "d dh p3 AcKsQd4h",
+   "d dh p4 AsAdKd5h",
+   "d dh p5 Kh5d4s3h",
+   "p3 f",
+   "p4 cbr 120000",
+   "p5 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 210000,
+  "error": null
+ },
+ {
+  "time": "0:07:26",
+  "variant": "FO/8",
+  "players": [
+   "BLUMENTHAL",
+   "ENGEL",
+   "MILCHMAN",
+   "YEH",
+   "HELLMUTH"
+  ],
+  "starting_stacks": [
+   1405000,
+   4085000,
+   1480000,
+   865000,
+   210000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000,
+   0,
+   0,
+   0
+  ],
+  "small_bet": 60000,
+  "big_bet": 120000,
+  "actions": [
+   "d dh p1 AdJhTd5c",
+   "d dh p2 AsJs5h4c",
+   "d dh p3 7h7d5d3c",
+   "d dh p4 9s7c4s2d",
+   "d dh p5 Kh8d4h2h",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 120000",
+   "p1 cc",
+   "p2 cbr 180000",
+   "p5 cc",
+   "p1 cc",
+   "d db 8s6d7s",
+   "p1 cc",
+   "p2 cbr 60000",
+   "p5 cc",
+   "p1 cc",
+   "d db 9h",
+   "p1 cc",
+   "p2 cc",
+   "d db 6c",
+   "p1 cc",
+   "p2 cbr 120000",
+   "p1 cc"
+  ],
+  "pot": 930000,
+  "error": "ValueError('the pot is 810000, but 930000 is shown')"
+ },
+ {
+  "time": "0:11:22",
+  "variant": "FO/8",
+  "players": [
+   "MILCHMAN",
+   "YEH",
+   "BLUMENTHAL",
+   "ENGEL"
+  ],
+  "starting_stacks": [
+   1675000,
+   620000,
+   1030000,
+   4720000
+  ],
+  "antes": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000,
+   0,
+   0
+  ],
+  "small_bet": 60000,
+  "big_bet": 120000,
+  "actions": [
+   "d dh p1 Qd7c5h4c",
+   "d dh p2 AsJcTc4s",
+   "d dh p3 AdAc7h6c",
+   "d dh p4 9d9c7s5d",
+   "p3 cbr 120000",
+   "p4 f",
+   "p1 f",
+   "p2 cc",
+   "d db Kd9hTs",
+   "p2 cbr 60000",
+   "p3 cc",
+   "d db Qs",
+   "p2 cbr 120000",
+   "p3 cbr 240000",
+   "p2 cbr 360000",
+   "p3 f"
+  ],
+  "pot": 990000,
+  "error": null
+ },
+ {
+  "time": "0:15:32",
+  "variant": "FO/8",
+  "players": [
+   "MILCHMAN",
+   "YEH",
+   "ENGEL"
+  ],
+  "starting_stacks": [
+   1535000,
+   1130000,
+   5380000
+  ],
+  "antes": [
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0
+  ],
+  "small_bet": 80000,
+  "big_bet": 160000,
+  "actions": [
+   "d dh p1 Th9s8d6c",
+   "d dh p2 AsJd4d4c",
+   "d dh p3 8s6s3d2c",
+   "p3 cbr 160000",
+   "p1 f",
+   "p2 cc",
+   "d db 3h3sAc",
+   "p2 cc",
+   "p3 cc",
+   "d db 7c",
+   "p2 cbr 160000",
+   "p3 cc",
+   "d db Qd",
+   "p2 cbr 160000",
+   "p3 cc"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "0:17:48",
+  "variant": "FO/8",
+  "players": [
+   "ENGEL",
+   "MILCHMAN",
+   "YEH"
+  ],
+  "starting_stacks": [
+   6300000,
+   1495000,
+   250000
+  ],
+  "antes": [
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0
+  ],
+  "small_bet": 80000,
+  "big_bet": 160000,
+  "actions": [
+   "d dh p1 AhTd6s4h",
+   "d dh p2 Jh8d8c2c",
+   "d dh p3 AcKd9d6d",
+   "p3 cbr 160000",
+   "p1 cbr 240000",
+   "p2 f",
+   "p3 cbr 250000",
+   "p1 cc",
+   "d db Jc8hQs",
+   "d db 3h",
+   "d db 2h"
+  ],
+  "pot": 580000,
+  "error": null
+ },
+ {
+  "time": "0:21:14",
+  "variant": "FO/8",
+  "players": [
+   "ENGEL",
+   "MILCHMAN"
+  ],
+  "starting_stacks": [
+   4380000,
+   3665000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "small_bet": 120000,
+  "big_bet": 240000,
+  "actions": [
+   "d dh p1 AsTc9c4s",
+   "d dh p2 6d5c4d2h",
+   "p2 cbr 240000",
+   "p1 cc",
+   "d db TdKhKd",
+   "p1 cc",
+   "p2 cc",
+   "d db Qh",
+   "p1 cc",
+   "p2 cc",
+   "d db Jh",
+   "p1 cc",
+   "p2 cbr 240000",
+   "p1 f"
+  ],
+  "pot": 720000,
+  "error": null
+ },
+ {
+  "time": "0:30:40",
+  "variant": "FO/8",
+  "players": [
+   "ENGEL",
+   "MILCHMAN"
+  ],
+  "starting_stacks": [
+   7080000,
+   965000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000
+  ],
+  "small_bet": 120000,
+  "big_bet": 240000,
+  "actions": [
+   "d dh p1 AcKs7d4h",
+   "d dh p2 QdJh5s3d",
+   "p2 cc",
+   "p1 cbr 240000",
+   "p2 cc",
+   "d db QcKhTd",
+   "p1 cbr 120000",
+   "p2 cc",
+   "d db 6s",
+   "p1 cc",
+   "p2 cc",
+   "d db 8h",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 720000,
+  "error": null
+ },
+ {
+  "time": "0:33:00",
+  "variant": "FO/8",
+  "players": [
+   "MILCHMAN",
+   "ENGEL"
+  ],
+  "starting_stacks": [
+   605000,
+   7440000
+  ],
+  "antes": [
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   150000
+  ],
+  "small_bet": 150000,
+  "big_bet": 300000,
+  "actions": [
+   "d dh p1 8h8c4d2d",
+   "d dh p2 AsTs4s3h",
+   "p2 cbr 300000",
+   "p1 cc",
+   "d db TdJs6h",
+   "p1 cc",
+   "p2 cbr 150000",
+   "p1 cbr 300000",
+   "p2 cbr 305000",
+   "p1 cc",
+   "d db Qh",
+   "d db Qd"
+  ],
+  "pot": 1210000,
+  "error": "ValueError('Unable to repair the hand history')"
+ }
+]

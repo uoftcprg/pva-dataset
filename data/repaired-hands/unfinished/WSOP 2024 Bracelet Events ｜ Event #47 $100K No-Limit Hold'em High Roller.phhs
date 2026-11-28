@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 300000, 0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0, 0, 0]
+min_bet = 300000
+starting_stacks = [8825000, 4250000, 24475000, 24625000, 5025000]
+actions = ['d dh p1 7s3d', 'd dh p2 AcJd', 'd dh p3 QdTs', 'd dh p4 Kc5h', 'd dh p5 As9d', 'p3 f', 'p4 f', 'p5 cbr 3950000', 'p1 f', 'p2 cc', 'p5 sm As9d', 'p2 sm AcJd', 'd db 8sJhQs', 'd db 4d', 'd db 7c']
+event = '''WSOP 2024 Bracelet Events ｜ Event #47 $100K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['AUSMUS', 'KORNUTH', 'BLOM', 'HUNICHEN', 'PONAKOVS']
+finishing_stacks = [8675000, 8350000, 24475000, 24625000, 1075000]
+_time = '0:32:18'
+_note = 'Added the missing river 7c, shown on the full-screen board graphic at 0:34:02 and on the board 8s Jh Qs 4d 7c at 0:34:04 (Kornuth 100%, 8.4M). The ALL IN that flashes under Ponakovs at 0:32:56 is a transient graphic; 0:33:00 shows RAISE TO 3.95M with 1.1M behind and POT 4,700,000.'

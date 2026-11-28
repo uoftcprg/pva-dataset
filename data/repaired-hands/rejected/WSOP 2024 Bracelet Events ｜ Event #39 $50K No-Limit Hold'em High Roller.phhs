@@ -1,0 +1,35 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [6625000, 3775000, 20500000, 5700000, 16500000]
+actions = ['d dh p1 5d5c', 'd dh p2 KsKh', 'd dh p3 Tc5h', 'd dh p4 AdKc', 'd dh p5 Qs8s', 'p3 f', 'p4 cbr 450000', 'p5 f', 'p1 cbr 5700000', 'p2 cc', 'p4 f', 'p1 sm 5d5c', 'p2 sm KsKh', 'd db 2c9sTd', 'd db 4c', 'd db Jh']
+event = '''WSOP 2024 Bracelet Events ｜ Event #39 $50K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['LONIS', 'MATEOS', 'AIDO', 'KORNUTH', 'BLOM']
+finishing_stacks = [3050000, 7800000, 20500000, 5250000, 16500000]
+_time = '0:42:24'
+_note = '''Mateos's ALL IN 3.575M (0:43:42) is a call for less of Lonis's 3-bet to 5.7M, not a raise, so it is written as a call; Kornuth then folds (0:44:58) and Lonis gets back 2.125M. Mateos's KsKh holds on 2c 9s Td 4c Jh (0:46:06), and the next TABLE (0:46:12) shows Mateos 7.8M and Lonis 3.05M.'''
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [17825000, 3175000, 8450000, 19850000, 3800000]
+actions = ['d dh p1 JsTs', 'd dh p2 AcJc', 'd dh p3 9h4c', 'd dh p4 7s4d', 'd dh p5 Ah9c', 'p3 f', 'p4 f', 'p5 cbr 450000', 'p1 cbr 3800000', 'p2 cc', 'p5 f', 'p1 sm JsTs', 'p2 sm AcJc', 'd db 8h8s5s', 'd db Td', 'd db Tc']
+event = '''WSOP 2024 Bracelet Events ｜ Event #39 $50K No-Limit Hold'em High Roller'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['BLOM', 'LONIS', 'MATEOS', 'AIDO', 'KORNUTH']
+finishing_stacks = [21450000, 0, 8450000, 19850000, 3350000]
+_time = '1:13:18'
+_note = '''Lonis's ALL IN 2.975M (1:14:52) is a call for less of Blom's 3-bet to 3.8M, not a raise, so it is written as a call; Kornuth then folds (1:14:54, pot 7,425,000 drops to 6,600,000) and Blom gets back 825K. Blom's JsTs makes tens full on 8h 8s 5s Td Tc (1:15:56) and Lonis is ELIMINATED (1:15:52).'''

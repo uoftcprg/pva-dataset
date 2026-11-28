@@ -1,0 +1,360 @@
+[1]
+variant = 'POBP'
+ante_trimming_status = false
+starting_board_count = 2
+antes = [100000, 100000, 100000, 100000, 100000]
+min_bet = 100000
+starting_stacks = [5880000, 7525000, 2845000, 12215000, 4340000]
+actions = ['d dh p1 Jd9c8h5s', 'd dh p2 AsKsTd8d', 'd dh p3 Qs4s4d3s', 'd dh p4 KcJh8c2c', 'd dh p5 AhQdTs4h', 'd db 5cQh7s', 'd db 6dAd7d', 'p1 cc', 'p2 cc', 'p3 cc', 'p4 cc', 'p5 cc', 'd db 7c', 'd db 6h', 'p1 cbr 400000', 'p2 f', 'p3 f', 'p4 f', 'p5 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HACHEM', 'KOPP', 'ZHOU', 'LUO', 'FUNKHOUSER']
+finishing_stacks = [6280000, 7425000, 2745000, 12115000, 4240000]
+_time = '0:20:24'
+_note = '''The pipeline keeps this hand, but its version deals the boards in the other order; this is the hand as checked against the frames. Checked against the frames, nothing changed: D on Funkhouser and Hachem checks first (0:20:24-0:20:50), stacks from the 0:19:18 TABLE, 100K bombs (POT 500,000), all five hands and both boards zoomed in the 4-colour graphics (0:20:52-0:21:48; Kopp's As Ks are black spades), the five flop checks, Hachem's 400K turn bet and the four folds (0:22:10-0:22:42). Finishing stacks match the 0:22:48 TABLE. Boards are listed in the order dealt: the bottom board in the graphic first, as its cards appear first on screen.'''
+
+[2]
+variant = 'PO'
+ante_trimming_status = false
+pot_limit_overbetting_status = true
+antes = [0, 100000, 0, 0, 0]
+blinds_or_straddles = [50000, 100000, 0, 0, 0]
+min_bet = 100000
+starting_stacks = [6080000, 7375000, 1790000, 13570000, 3990000]
+actions = ['d dh p1 JsTd9c2s', 'd dh p2 AsAd9d6h', 'd dh p3 Qs9s8c5c', 'd dh p4 TsTh7h2d', 'd dh p5 5s3h3d3c', 'p3 cc', 'p4 cc', 'p5 f', 'p1 cc', 'p2 cbr 500000', 'p3 cc', 'p4 cc', 'p1 f', 'd db 6dQh4c', 'p2 cc', 'p3 cbr 1290000', 'p4 cbr 6775000', 'p2 f', 'p4 sm TsTh7h2d', 'p3 sm Qs9s8c5c', 'd db 2h', 'd db 7s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['Hachem', 'Kopp', 'Zhou', 'Luo', 'Funkhouser']
+finishing_stacks = [5980000, 6775000, 4280000, 11780000, 3990000]
+_time = '0:33:26'
+_note = '''The pipeline keeps this hand, but its version has 'p4 cc' where the checked hand has 'p4 cbr 6775000'; this is the hand as checked against the frames. Ordinary single-board PLO hand. Luo's flop raise over Zhou's 1.29M all-in is shown as RAISE TO 6.775M (0:35:30), exactly Kopp's remaining stack and 1.205M over the pot-limit maximum of 5.57M; it is kept as broadcast with pot_limit_overbetting_status (2023 WSOP Tournament Rules, Pot Limit d), as an over-bet that stood when Kopp folded (0:35:30), and the uncalled part goes back to Luo, which is why the POT shows 4,280,000 from 0:35:32 (Zhou's 'BET 170K' at 0:35:22 is withdrawn by the graphics at 0:35:24). Cards, preflop action and the board 6d Qh 4c 2h 7s checked in the frames (0:34:02-0:36:22); the finishing stacks match the TABLE at 0:36:54.'''
+
+[3]
+variant = 'POBP'
+ante_trimming_status = false
+starting_board_count = 2
+antes = [120000, 120000, 120000, 120000, 120000]
+min_bet = 120000
+starting_stacks = [1525000, 14180000, 3760000, 5715000, 7595000]
+actions = ['d dh p1 ????????', 'd dh p2 KcQh9s5h', 'd dh p3 KhThTc9c', 'd dh p4 Qd4d3s3d', 'd dh p5 Ts6s4h2c', 'd db 2s8cJs', 'd db 8h7h5d', 'p1 cc', 'p2 cc', 'p3 cc', 'p4 cc', 'p5 cbr 300000', 'p1 f', 'p2 f', 'p3 cc', 'p4 f', 'd db Ks', 'd db 7s', 'p3 cc', 'p5 cbr 600000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['ZHOU', 'LUO', 'FUNKHOUSER', 'HACHEM', 'KOPP']
+finishing_stacks = [1405000, 14060000, 3340000, 5595000, 8375000]
+_time = '1:11:18'
+_note = '''The pipeline keeps this hand, but its version deals the boards in the other order; this is the hand as checked against the frames. Checked against the frames, nothing changed: D on Kopp and Zhou acts first (1:12:44), stacks from the 1:11:18 TABLE, 120K bombs (POT 600,000), every shown hand and both boards zoomed (1:13:36, 1:15:38; Funkhouser has Th Tc, Zhou's cards are never shown), Kopp's 300K flop bet, Funkhouser's call and the folds (1:13:42-1:14:42), and Kopp's 600K turn bet (POT 1,800,000 at 1:15:38). Finishing stacks match the 1:16:36 TABLE. Boards are listed in the order dealt: the bottom board in the graphic first, as its cards appear first on screen.'''
+
+[4]
+variant = 'NTBP'
+ante_trimming_status = false
+starting_board_count = 2
+antes = [120000, 120000, 120000, 120000]
+min_bet = 120000
+starting_stacks = [15090000, 5085000, 5295000, 7305000]
+actions = ['d dh p1 9h4s', 'd dh p2 Jd5h', 'd dh p3 Kd6d', 'd dh p4 Qs8c', 'd db 4d3sQc', 'd db 3cAh7s', 'p1 cc', 'p2 cc', 'p3 cbr 375000', 'p4 cc', 'p1 f', 'p2 f', 'd db Qd', 'd db Jc', 'p3 cc', 'p4 cc', 'd db Th', 'd db 2d', 'p3 cc', 'p4 cbr 4800000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['LUO', 'FUNKHOUSER', 'HACHEM', 'KOPP']
+finishing_stacks = [14970000, 4965000, 4800000, 8040000]
+_time = '1:42:36'
+_note = '''The pipeline keeps this hand, but its version deals the boards in the other order; this is the hand as checked against the frames. Checked against the frames, nothing changed: no D is shown during this bomb pot, but Luo checks first (1:43:34) and Kopp acts after Hachem on the turn and river (1:44:56-1:45:54), so Kopp is last; stacks from the 1:42:36 TABLE, 120K bombs (POT 480,000), all hole cards and both boards zoomed in the 2-colour graphics (1:44:16, 1:45:10), Hachem's 375K flop bet, Kopp's call, the turn checks and Kopp's 4.8M river bet with Hachem's fold (1:45:54-1:45:56). Finishing stacks match the 1:46:06 TABLE. Boards are listed in the order dealt: the bottom board in the graphic first, as its cards appear first on screen.'''
+
+[5]
+variant = 'POBP'
+ante_trimming_status = false
+starting_board_count = 2
+antes = [160000, 160000, 160000, 160000]
+min_bet = 160000
+starting_stacks = [7060000, 3510000, 5255000, 16980000]
+actions = ['d dh p1 9h9c3h2s', 'd dh p2 AsAd6s4c', 'd dh p3 QdTsTh7h', 'd dh p4 8s8d8c5s', 'd db JhKcQh', 'd db 8h4hAh', 'p1 cc', 'p2 cc', 'p3 cc', 'p4 cc', 'd db 3s', 'd db 5h', 'p1 cc', 'p2 cc', 'p3 cbr 400000', 'p4 f', 'p1 cc', 'p2 f', 'd db 6c', 'd db 9s', 'p1 cc', 'p3 cbr 600000', 'p1 cc', 'p3 sm QdTsTh7h', 'p1 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['FUNKHOUSER', 'HACHEM', 'KOPP', 'LUO']
+finishing_stacks = [5900000, 3350000, 6735000, 16820000]
+_time = '2:03:48'
+_note = '''The pipeline keeps this hand, but its version deals the boards in the other order; this is the hand as checked against the frames. Checked against the frames, nothing changed: D on Luo (2:04:34), stacks from the 2:03:48 TABLE, 160K bombs (POT 640,000), every hole card and both boards zoomed (2:05:20, 2:08:36), the flop checks, Kopp's 400K turn bet, Luo's fold and Funkhouser's call (2:06:06-2:07:38), the 600K river bet and call, and Kopp scooping both boards (2:09:02, 1.48M profit). Finishing stacks match the 2:09:30 TABLE. Boards are listed in the order dealt: the bottom board in the graphic first, as its cards appear first on screen.'''
+
+[6]
+variant = 'NTBP'
+ante_trimming_status = false
+starting_board_count = 2
+antes = [160000, 160000, 160000, 160000]
+min_bet = 160000
+starting_stacks = [4810000, 6095000, 18595000, 3305000]
+actions = ['d dh p1 5c4c', 'd dh p2 As2s', 'd dh p3 3s3d', 'd dh p4 6d3c', 'd db Jd5s8s', 'd db 6s9c9d', 'p1 cc', 'p2 cbr 300000', 'p3 f', 'p4 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HACHEM', 'KOPP', 'LUO', 'FUNKHOUSER']
+finishing_stacks = [4650000, 6575000, 18435000, 3145000]
+_time = '2:35:48'
+_note = '''The pipeline keeps this hand, but its version deals the boards in the other order; this is the hand as checked against the frames. Checked against the frames, nothing changed: D on Funkhouser (2:36:58), stacks from the 2:35:48 TABLE, 160K bombs (POT 640,000), all hole cards and both boards zoomed in the 2-colour graphics (2:37:20; Hachem's 5c 4c and the 9c are clubs, Kopp's As 2s spades), Hachem's check, Kopp's 300K bet and the three folds (2:37:20-2:37:40). Finishing stacks match the 2:37:42 TABLE. Boards are listed in the order dealt: the bottom board in the graphic first, as its cards appear first on screen.'''
+
+[7]
+variant = 'POBP'
+ante_trimming_status = false
+starting_board_count = 2
+antes = [160000, 160000, 160000, 160000]
+min_bet = 160000
+starting_stacks = [6860000, 16785000, 3270000, 5890000]
+actions = ['d dh p1 KdQh7s5s', 'd dh p2 QcTc4h4c', 'd dh p3 9d8h7d6d', 'd dh p4 9s7c5d4s', 'd db 5c8dTh', 'd db Ks9c3d', 'p1 cc', 'p2 cc', 'p3 cbr 505000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['KOPP', 'LUO', 'FUNKHOUSER', 'HACHEM']
+finishing_stacks = [6700000, 16625000, 3750000, 5730000]
+_time = '2:59:06'
+_note = '''The pipeline keeps this hand, but its version deals the boards in the other order; this is the hand as checked against the frames. Checked against the frames, nothing changed: D on Hachem (3:00:08), stacks from the 2:59:06 TABLE, 160K bombs (POT 640,000), every hole card and both boards zoomed (3:01:46), the two checks, Funkhouser's 505K bet (POT 1,145,000) and the three folds (3:01:54-3:02:02). Finishing stacks match the 3:02:06 TABLE. Boards are listed in the order dealt: the bottom board in the graphic first, as its cards appear first on screen.'''
+
+[8]
+variant = 'POBP'
+ante_trimming_status = false
+starting_board_count = 2
+antes = [200000, 200000, 200000]
+min_bet = 200000
+starting_stacks = [6035000, 9775000, 17220000]
+actions = ['d dh p1 QsQcTc7c', 'd dh p2 Ad8s7s4s', 'd dh p3 Ks9d6s5h', 'd db 8c3h9c', 'd db 6c2hQd', 'p1 cc', 'p2 cc', 'p3 cbr 600000', 'p1 cbr 2400000', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HACHEM', 'KOPP', 'LUO']
+finishing_stacks = [7035000, 9575000, 16420000]
+_time = '3:49:48'
+_note = '''The pipeline keeps this hand, but its version deals the boards in the other order; this is the hand as checked against the frames. Checked against the frames, nothing changed: D on Luo (3:50:36), stacks from the 3:49:48 TABLE, 200K bombs (POT 600,000), every hole card and both boards zoomed (3:51:52; Hachem's 10 is Tc), the two checks, Luo's 600K bet, Hachem's pot raise to 2.4M and both folds (3:51:52-3:52:28). Finishing stacks match the 3:52:36 TABLE. Boards are listed in the order dealt: the bottom board in the graphic first, as its cards appear first on screen.'''
+
+[9]
+variant = 'NTBP'
+ante_trimming_status = false
+starting_board_count = 2
+antes = [250000, 250000, 250000]
+min_bet = 250000
+starting_stacks = [4900000, 20425000, 7475000]
+actions = ['d dh p1 Qh7s', 'd dh p2 AcTs', 'd dh p3 Kh8c', 'd db 9d8s3d', 'd db 4sKsTh', 'p1 cc', 'p2 cc', 'p3 cbr 2000000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['KOPP', 'LUO', 'HACHEM']
+finishing_stacks = [4650000, 20175000, 7975000]
+_time = '4:12:54'
+_note = '''The pipeline keeps this hand, but its version deals the boards in the other order; this is the hand as checked against the frames. Checked against the frames, nothing changed: D on Hachem (4:13:38), stacks from the 4:12:54 TABLE, 250K bombs (POT 750,000), all hole cards and both boards zoomed in the 2-colour graphics (4:14:10; Luo's Ac is a club, his Ts a spade), the two checks, Hachem's 2M bet and Kopp's fold (4:14:10). Luo's fold is not shown, but the 4:14:12 TABLE has him down only his bomb, and the finishing stacks match it. Boards are listed in the order dealt: the bottom board in the graphic first, as its cards appear first on screen.'''
+
+[10]
+variant = 'POBP'
+ante_trimming_status = false
+starting_board_count = 2
+antes = [250000, 250000, 250000]
+min_bet = 250000
+starting_stacks = [19750000, 8225000, 4875000]
+actions = ['d dh p1 Kc9h6h3c', 'd dh p2 AdJs4s2s', 'd dh p3 QsTc8s2d', 'd db 5h5c9c', 'd db QcAc4h', 'p1 cbr 475000', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['LUO', 'HACHEM', 'KOPP']
+finishing_stacks = [20250000, 7975000, 4625000]
+_time = '4:25:24'
+_note = '''The pipeline keeps this hand, but its version has other starting stacks; this is the hand as checked against the frames. Checked against the frames, nothing changed: D on Kopp (4:26:14), stacks from the 4:25:24 TABLE, 250K bombs (POT 750,000), every hole card and both boards zoomed (4:26:58-4:27:04; the Ac is green, a club), Luo's 475K bet and both folds (4:27:00, 4:27:04). Finishing stacks match the 4:27:06 TABLE. Boards are listed in the order dealt: the bottom board in the graphic first, as its cards appear first on screen.'''
+
+[11]
+variant = 'NTBP'
+ante_trimming_status = false
+starting_board_count = 2
+antes = [250000, 250000, 250000]
+min_bet = 250000
+starting_stacks = [8375000, 4725000, 19750000]
+actions = ['d dh p1 8c2s', 'd dh p2 8d4s', 'd dh p3 9d6h', 'd db 5s3s8s', 'd db TcJcKh', 'p1 cbr 700000', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HACHEM', 'KOPP', 'LUO']
+finishing_stacks = [8875000, 4475000, 19500000]
+_time = '4:45:30'
+_note = '''The pipeline keeps this hand, but its version deals the boards in the other order; this is the hand as checked against the frames. No changes. Checked against the frames: stacks and SB/BB/D (TABLE at 4:45:30 and the strip during the hand), 250K bombs (pot 750,000 at 4:46:22), hole cards 8c2s, 8d4s, 9d6h (4:46:46-4:46:50), boards Tc Jc Kh / 5s 3s 8s (4:46:32-4:46:52), HACHEM's 700K bet and both folds (4:46:44-4:46:48). Finishing stacks match the TABLE at 4:46:54. Boards are listed in the order dealt: the bottom board in the graphic first, as its cards appear first on screen.'''
+
+[12]
+variant = 'POBP'
+ante_trimming_status = false
+starting_board_count = 2
+antes = [300000, 300000, 300000]
+min_bet = 300000
+starting_stacks = [5100000, 18375000, 9375000]
+actions = ['d dh p1 KdTh5c2d', 'd dh p2 Qd4s2s2c', 'd dh p3 9c8d6d3h', 'd db Ah5h7c', 'd db 4h6s7d', 'p1 cc', 'p2 cc', 'p3 cc', 'd db 8h', 'd db Qs', 'p1 cc', 'p2 cbr 900000', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['KOPP', 'LUO', 'HACHEM']
+finishing_stacks = [4800000, 18975000, 9075000]
+_time = '5:04:00'
+_note = '''The pipeline keeps this hand, but its version deals the boards in the other order; this is the hand as checked against the frames. No changes. The log's TABLE at 5:03:12-5:04:00 has KOPP on the button, but the strip and boxes during the hand show HACHEM D, KOPP SB, LUO BB (5:04:12, 5:04:40), matching KOPP acting first; stacks, 300K bombs (pot 900,000), all hole cards (four-colour deck, 5:04:40), boards 4h 6s 7d Qs / Ah 5h 7c 8h (5:04:48), the flop checks, KOPP's turn check, LUO's 900K bet and both folds (5:05:40-5:06:12) all match. Finishing stacks match the TABLE at 5:06:18. Boards are listed in the order dealt: the bottom board in the graphic first, as its cards appear first on screen.'''
+
+[13]
+variant = 'NTBP'
+ante_trimming_status = false
+starting_board_count = 2
+antes = [300000, 300000, 300000]
+min_bet = 300000
+starting_stacks = [17525000, 8775000, 6550000]
+actions = ['d dh p1 AcTc', 'd dh p2 Td6d', 'd dh p3 Th2s', 'd db 9sKh3d', 'd db 5d2c6h', 'p1 cc', 'p2 cc', 'p3 cbr 300000', 'p1 f', 'p2 cbr 1250000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['LUO', 'HACHEM', 'KOPP']
+finishing_stacks = [17225000, 9675000, 5950000]
+_time = '5:25:48'
+_note = 'The pipeline keeps this hand, but its version deals the boards in the other order; this is the hand as checked against the frames. No changes. Checked against the frames: stacks and positions (5:26:40), 300K bombs (pot 900,000), hole cards AcTc, Td6d, Th2s and boards 5d 2c 6h / 9s Kh 3d (5:26:42-5:27:26), LUO and HACHEM check, KOPP bets 300K, LUO folds, HACHEM raises to 1.25M, KOPP folds (5:26:58-5:27:34). Finishing stacks match the TABLE at 5:27:42. Boards are listed in the order dealt: the bottom board in the graphic first, as its cards appear first on screen.'
+
+[14]
+variant = 'POBP'
+ante_trimming_status = false
+starting_board_count = 2
+antes = [300000, 300000]
+min_bet = 300000
+starting_stacks = [13600000, 19225000]
+actions = ['d dh p1 As9s7d4c', 'd dh p2 Ad9d5h5c', 'd db Jc7hQd', 'd db Th6h3s', 'p1 cc', 'p2 cc', 'd db Kc', 'd db 5s', 'p1 cbr 600000', 'p2 cc', 'd db Ts', 'd db Qh', 'p1 cc', 'p2 cc', 'p1 sm As9s7d4c', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HACHEM', 'LUO']
+finishing_stacks = [14500000, 18325000]
+_time = '5:47:00'
+_note = '''The pipeline keeps this hand, but its version deals the boards in the other order; this is the hand as checked against the frames. No changes. The strip and boxes during the hand show HACHEM BB, LUO D (5:47:52-5:48:04; the TABLE at 5:47:00 still had HACHEM D), and HACHEM acts first; stacks, 300K bombs, hole cards As9s7d4c / Ad9d5h5c, boards Th 6h 3s 5s Qh / Jc 7h Qd Kc Ts (5:48:38-5:49:44), the flop checks, HACHEM's 600K turn bet and LUO's call, the river checks and HACHEM scooping (5:50:10-5:50:16) all match. Finishing stacks match the TABLE at 5:51:00. Boards are listed in the order dealt: the bottom board in the graphic first, as its cards appear first on screen.'''
+
+[15]
+variant = 'NTBP'
+ante_trimming_status = false
+starting_board_count = 2
+antes = [400000, 400000]
+min_bet = 400000
+starting_stacks = [19925000, 12875000]
+actions = ['d dh p1 JdTs', 'd dh p2 9s6c', 'd db 8c3sAc', 'd db KsJs5h', 'p1 cc', 'p2 cbr 600000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['LUO', 'HACHEM']
+finishing_stacks = [19525000, 13275000]
+_time = '6:15:30'
+_note = '''The pipeline keeps this hand, but its version deals the boards in the other order; this is the hand as checked against the frames. No changes. Checked against the frames: stacks and positions (HACHEM D, LUO BB, 6:16:18), 400K bombs (pot 800,000), hole cards JdTs / 9s6c and boards Ks Js 5h / 8c 3s Ac (6:16:42), LUO's check, HACHEM's 600K bet and LUO's fold (6:17:10). Finishing stacks match the TABLE at 6:17:12. Boards are listed in the order dealt: the bottom board in the graphic first, as its cards appear first on screen.'''
+
+[16]
+variant = 'POBP'
+ante_trimming_status = false
+starting_board_count = 2
+antes = [400000, 400000]
+min_bet = 400000
+starting_stacks = [14175000, 18625000]
+actions = ['d dh p1 AhAdKd3s', 'd dh p2 AcTd9c4h', 'd db 8dQsJd', 'd db 5hQc6h', 'p1 cc', 'p2 cbr 800000', 'p1 cc', 'd db 4c', 'd db 2d', 'p1 cc', 'p2 cbr 2400000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HACHEM', 'LUO']
+finishing_stacks = [12975000, 19825000]
+_time = '6:40:54'
+_note = '''The pipeline keeps this hand, but its version deals the boards in the other order; this is the hand as checked against the frames. No changes. The strip and boxes during the hand show HACHEM BB, LUO D (6:41:36-6:41:50), and HACHEM acts first; stacks, 400K bombs, hole cards AhAdKd3s / AcTd9c4h (6:42:46), boards 5h Qc 6h 2d / 8d Qs Jd 4c (6:43:04), LUO's 800K flop bet and HACHEM's call, HACHEM's turn check, LUO's 2.4M bet and HACHEM's fold (6:42:26-6:45:08) all match. Finishing stacks match the TABLE at 6:45:12. Boards are listed in the order dealt: the bottom board in the graphic first, as its cards appear first on screen.'''
+
+[17]
+variant = 'NTBP'
+ante_trimming_status = false
+starting_board_count = 2
+antes = [500000, 500000]
+min_bet = 500000
+starting_stacks = [21275000, 11525000]
+actions = ['d dh p1 Qh5c', 'd dh p2 9h3c', 'd db 6sJhKh', 'd db Ac4dKc', 'p1 cc', 'p2 cbr 700000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['LUO', 'HACHEM']
+finishing_stacks = [20775000, 12025000]
+_time = '7:10:54'
+_note = '''The pipeline keeps this hand, but its version has 'd db As4dKc' where the checked hand has 'd db 6sJhKh'; this is the hand as checked against the frames. Changed board 1's ace from As to Ac: the frames at 7:12:20, 7:12:24, 7:12:32 and 7:12:38 all show Ac 4d Kc. Everything else matches the frames: stacks and positions (HACHEM D, LUO BB, 7:12:20), 500K bombs, hole cards Qh5c / 9h3c, board 2 6s Jh Kh, LUO's check, HACHEM's 700K bet and LUO's fold (7:12:24-7:12:40); finishing stacks match the TABLE at 7:12:42. Boards are listed in the order dealt: the bottom board in the graphic first, as its cards appear first on screen.'''
+
+[18]
+variant = 'POBP'
+ante_trimming_status = false
+starting_board_count = 2
+antes = [500000, 500000]
+min_bet = 500000
+starting_stacks = [10300000, 22500000]
+actions = ['d dh p1 Td9h6s3h', 'd dh p2 7d4h4d2d', 'd db 5s4cJd', 'd db Qs6c3s', 'p1 cc', 'p2 cbr 1000000', 'p1 cc', 'd db 7s', 'd db Jc', 'p1 cc', 'p2 cc', 'd db Js', 'd db 3d', 'p1 cbr 3000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HACHEM', 'LUO']
+finishing_stacks = [11800000, 21000000]
+_time = '7:42:12'
+_note = '''The pipeline keeps this hand, but its version deals the boards in the other order; this is the hand as checked against the frames. No changes. Checked against the frames: stacks and positions (HACHEM BB, LUO D, 7:42:36), 500K bombs, hole cards Td9h6s3h / 7d4h4d2d (7:43:18), boards Qs 6c 3s Jc 3d / 5s 4c Jd 7s Js (7:45:10), LUO's 1M flop bet and HACHEM's call (7:43:54), the turn checks (7:44:58), HACHEM's 3M river bet and LUO's fold (7:45:10, 7:49:20). Finishing stacks match the TABLE at 7:49:30. Boards are listed in the order dealt: the bottom board in the graphic first, as its cards appear first on screen.'''
+
+[19]
+variant = 'NTBP'
+ante_trimming_status = false
+starting_board_count = 2
+antes = [600000, 600000]
+min_bet = 600000
+starting_stacks = [21500000, 11300000]
+actions = ['d dh p1 JcTd', 'd dh p2 Kd6h', 'd db 6d2d7d', 'd db Qc7c2c', 'p1 cbr 825000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['LUO', 'HACHEM']
+finishing_stacks = [22100000, 10700000]
+_time = '8:17:06'
+_note = '''The pipeline keeps this hand, but its version deals the boards in the other order; this is the hand as checked against the frames. No changes. Checked against the frames: stacks and positions (HACHEM D, LUO BB, 8:17:48-8:18:08), 600K bombs (pot 1,200,000), hole cards JcTd / Kd6h and boards Qc 7c 2c / 6d 2d 7d (8:18:08-8:19:38), LUO's 825K bet and HACHEM's fold. Finishing stacks match the TABLE at 8:19:48. Boards are listed in the order dealt: the bottom board in the graphic first, as its cards appear first on screen.'''
+
+[20]
+variant = 'POBP'
+ante_trimming_status = false
+starting_board_count = 2
+antes = [600000, 600000]
+min_bet = 600000
+starting_stacks = [16550000, 16250000]
+actions = ['d dh p1 Qd8s4d3d', 'd dh p2 AhQs9s8c', 'd db Ad9d6d', 'd db 6cThAc', 'p1 cc', 'p2 cbr 1000000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['HACHEM', 'LUO']
+finishing_stacks = [15950000, 16850000]
+_time = '8:39:30'
+_note = '''The pipeline keeps this hand, but its version has other starting stacks; this is the hand as checked against the frames. Reordered the players to HACHEM (p1), LUO (p2) with their stacks and added HACHEM's flop check: the TABLE at 8:39:30 shows HACHEM D, but the strip and boxes during the hand show HACHEM BB, LUO D (8:40:56-8:42:08), and HACHEM checks (8:41:10) before LUO bets 1M (8:41:50) and HACHEM folds (8:42:08). Cards checked at 8:41:10 (Qd8s4d3d, AhQs9s8c, boards 6c Th Ac / Ad 9d 6d); finishing stacks match the TABLE at 8:42:18. Boards are listed in the order dealt: the bottom board in the graphic first, as its cards appear first on screen.'''

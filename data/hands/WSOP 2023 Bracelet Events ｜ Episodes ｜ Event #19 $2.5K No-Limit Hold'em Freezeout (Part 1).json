@@ -1,0 +1,683 @@
+[
+ {
+  "time": "0:02:12",
+  "variant": "NT",
+  "players": [
+   "REKNAR",
+   "KORN",
+   "KONAKCHIEV",
+   "COSTA",
+   "AHUJA",
+   "REARD"
+  ],
+  "starting_stacks": [
+   10475000,
+   9175000,
+   5750000,
+   3750000,
+   7225000,
+   3425000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 AcKc",
+   "d dh p2 As3c",
+   "d dh p3 Kh2c",
+   "d dh p4 Qs7s",
+   "d dh p5 8h4h",
+   "d dh p6 Td4c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cbr 400000",
+   "p2 cc",
+   "d db 8dKsTc",
+   "p1 cbr 500000",
+   "p2 f"
+  ],
+  "pot": 1500000,
+  "error": null
+ },
+ {
+  "time": "0:04:42",
+  "variant": "NT",
+  "players": [
+   "REARD",
+   "REKNAR",
+   "KORN",
+   "KONAKCHIEV",
+   "COSTA",
+   "AHUJA"
+  ],
+  "starting_stacks": [
+   3025000,
+   12075000,
+   8050000,
+   5250000,
+   4175000,
+   7225000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Kh8d",
+   "d dh p2 JhTh",
+   "d dh p3 6d6c",
+   "d dh p4 As9c",
+   "d dh p5 Qs5d",
+   "d dh p6 Qh4d",
+   "p3 cbr 425000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 cc",
+   "d db JcTs6h",
+   "p2 cc",
+   "p3 cbr 725000",
+   "p2 cc",
+   "d db 9h",
+   "p2 cc",
+   "p3 cbr 1275000",
+   "p2 cc",
+   "d db Kc",
+   "p2 cc",
+   "p3 cbr 1000000",
+   "p2 cc"
+  ],
+  "pot": 7150000,
+  "error": null
+ },
+ {
+  "time": "0:10:06",
+  "variant": "NT",
+  "players": [
+   "COSTA",
+   "AHUJA",
+   "REARD",
+   "REKNAR",
+   "KORN",
+   "KONAKCHIEV"
+  ],
+  "starting_stacks": [
+   3775000,
+   7725000,
+   3425000,
+   8850000,
+   11275000,
+   4750000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 7h5c",
+   "d dh p2 7c2d",
+   "d dh p6 AsAc",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 450000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 950000,
+  "error": null
+ },
+ {
+  "time": "0:10:42",
+  "variant": "NT",
+  "players": [
+   "AHUJA",
+   "REARD",
+   "REKNAR",
+   "KORN",
+   "KONAKCHIEV",
+   "COSTA"
+  ],
+  "starting_stacks": [
+   7325000,
+   3425000,
+   8850000,
+   11275000,
+   5250000,
+   3675000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 5h4s",
+   "d dh p2 TsTh",
+   "d dh p3 6h2c",
+   "d dh p4 6s6c",
+   "d dh p5 Qc8d",
+   "d dh p6 Qd9d",
+   "p3 f",
+   "p4 cbr 425000",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 cbr 3225000",
+   "p4 cc",
+   "d db Kc7dAs",
+   "d db Jd",
+   "d db 3c"
+  ],
+  "pot": 6750000,
+  "error": null
+ },
+ {
+  "time": "0:14:30",
+  "variant": "NT",
+  "players": [
+   "COSTA",
+   "AHUJA",
+   "REARD",
+   "REKNAR",
+   "KORN",
+   "KONAKCHIEV"
+  ],
+  "starting_stacks": [
+   3025000,
+   7025000,
+   7275000,
+   8350000,
+   8500000,
+   5625000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 9s6c",
+   "d dh p2 Jd7h",
+   "d dh p3 AhQh",
+   "d dh p4 5h4c",
+   "d dh p5 Kh7d",
+   "d dh p6 KcQd",
+   "p3 cbr 400000",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 950000",
+   "p1 f",
+   "p2 f",
+   "p3 cc",
+   "d db 3d9c2c",
+   "p3 cc",
+   "p6 cbr 600000",
+   "p3 cc",
+   "d db 8s",
+   "p3 cc",
+   "p6 cbr 1200000",
+   "p3 f"
+  ],
+  "pot": 4800000,
+  "error": null
+ },
+ {
+  "time": "0:18:48",
+  "variant": "NT",
+  "players": [
+   "AHUJA",
+   "REARD",
+   "REKNAR",
+   "KORN",
+   "KONAKCHIEV",
+   "COSTA"
+  ],
+  "starting_stacks": [
+   6625000,
+   5725000,
+   8350000,
+   8500000,
+   7675000,
+   2925000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p3 JhJd",
+   "d dh p4 QhJc",
+   "d dh p5 AhTh",
+   "d dh p6 AsAc",
+   "p3 cbr 500000",
+   "p4 f",
+   "p5 cc",
+   "p6 cbr 2725000",
+   "p1 f",
+   "p2 f",
+   "p3 f",
+   "p5 f"
+  ],
+  "pot": 4225000,
+  "error": null
+ },
+ {
+  "time": "0:23:00",
+  "variant": "NT",
+  "players": [
+   "KONAKCHIEV",
+   "COSTA",
+   "AHUJA",
+   "REARD",
+   "REKNAR",
+   "KORN"
+  ],
+  "starting_stacks": [
+   6775000,
+   4425000,
+   6525000,
+   6250000,
+   7850000,
+   7975000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Js2d",
+   "d dh p2 AdKd",
+   "d dh p3 As7h",
+   "d dh p4 KsJc",
+   "d dh p5 7s6c",
+   "d dh p6 AcJh",
+   "p3 cbr 450000",
+   "p4 cbr 950000",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 cbr 4225000",
+   "p3 f",
+   "p4 f"
+  ],
+  "pot": 5925000,
+  "error": null
+ },
+ {
+  "time": "0:25:06",
+  "variant": "NT",
+  "players": [
+   "KONAKCHIEV",
+   "COSTA",
+   "AHUJA",
+   "REARD",
+   "REKNAR",
+   "KORN"
+  ],
+  "starting_stacks": [
+   8225000,
+   4600000,
+   7000000,
+   4275000,
+   7225000,
+   8475000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 5d3s",
+   "d dh p2 9s7s",
+   "d dh p3 Kc6c",
+   "d dh p4 Qh8h",
+   "d dh p5 Jh2h",
+   "d dh p6 KdTd",
+   "p3 cbr 525000",
+   "p4 f",
+   "p5 f",
+   "p6 cc",
+   "p1 f",
+   "p2 cc",
+   "d db Th6dAd",
+   "p2 cc",
+   "p3 cc",
+   "p6 cbr 775000",
+   "p2 f",
+   "p3 cc",
+   "d db 8s",
+   "p3 cc",
+   "p6 cc",
+   "d db Ks",
+   "p3 cc",
+   "p6 cbr 1675000",
+   "p3 cc"
+  ],
+  "pot": 6850000,
+  "error": null
+ },
+ {
+  "time": "0:29:06",
+  "variant": "NT",
+  "players": [
+   "KONAKCHIEV",
+   "COSTA",
+   "AHUJA",
+   "REARD",
+   "REKNAR",
+   "KORN"
+  ],
+  "starting_stacks": [
+   6825000,
+   3700000,
+   4650000,
+   3650000,
+   6600000,
+   14375000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 5h3h",
+   "d dh p2 QdTd",
+   "d dh p3 Ad5d",
+   "d dh p4 Ac2s",
+   "d dh p5 6d5s",
+   "d dh p6 Qs8d",
+   "p3 cbr 500000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 cc",
+   "d db Ts5cTc",
+   "p2 cc",
+   "p3 cbr 450000",
+   "p2 cbr 1050000",
+   "p3 cbr 2950000",
+   "p2 cc",
+   "d db 8c",
+   "d db Qc"
+  ],
+  "pot": 7275000,
+  "error": null
+ },
+ {
+  "time": "0:33:54",
+  "variant": "NT",
+  "players": [
+   "REARD",
+   "REKNAR",
+   "KORN",
+   "KONAKCHIEV",
+   "COSTA",
+   "AHUJA"
+  ],
+  "starting_stacks": [
+   11650000,
+   2475000,
+   12975000,
+   5950000,
+   5225000,
+   1525000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Ah8s",
+   "d dh p2 As9h",
+   "d dh p6 Qc4s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 1525000",
+   "p1 cc",
+   "p2 f",
+   "d db 9s9d2s",
+   "d db Js",
+   "d db Th"
+  ],
+  "pot": 3650000,
+  "error": null
+ },
+ {
+  "time": "0:36:36",
+  "variant": "NT",
+  "players": [
+   "REKNAR",
+   "KORN",
+   "KONAKCHIEV",
+   "COSTA",
+   "REARD"
+  ],
+  "starting_stacks": [
+   1875000,
+   12975000,
+   5950000,
+   5225000,
+   13775000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 8s6d",
+   "d dh p2 QhJd",
+   "d dh p3 Ah9s",
+   "d dh p5 AdQs",
+   "p3 cbr 625000",
+   "p4 f",
+   "p5 cc",
+   "p1 f",
+   "p2 cc",
+   "d db 5s7cJs",
+   "p2 cc",
+   "p3 cc",
+   "p5 cbr 850000",
+   "p2 cbr 2375000",
+   "p3 f",
+   "p5 f"
+  ],
+  "pot": 5550000,
+  "error": null
+ },
+ {
+  "time": "0:40:12",
+  "variant": "NT",
+  "players": [
+   "COSTA",
+   "REARD",
+   "REKNAR",
+   "KORN",
+   "KONAKCHIEV"
+  ],
+  "starting_stacks": [
+   4625000,
+   11950000,
+   1375000,
+   16175000,
+   5675000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Qs9h",
+   "d dh p2 Jh9d",
+   "d dh p3 4h4d",
+   "d dh p4 7h7c",
+   "d dh p5 Kd6s",
+   "p3 cbr 1375000",
+   "p4 cbr 11650000",
+   "p5 f",
+   "p1 f",
+   "p2 f",
+   "d db Jd3s9c",
+   "d db 6c",
+   "d db 3c"
+  ],
+  "pot": 13775000,
+  "error": null
+ }
+]

@@ -1,0 +1,730 @@
+[
+ {
+  "time": "0:02:42",
+  "variant": "NT",
+  "players": [
+   "LOIACONO",
+   "RUTTLER",
+   "JAMES",
+   "QUACH",
+   "PELON",
+   "LASKOWITZ",
+   "SCOTT"
+  ],
+  "starting_stacks": [
+   56000000,
+   32000000,
+   132000000,
+   38500000,
+   68000000,
+   206500000,
+   13500000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 Tc5c",
+   "d dh p2 4s4h",
+   "d dh p3 KdJd",
+   "d dh p4 Ts9s",
+   "d dh p5 6h5h",
+   "d dh p6 8s3c",
+   "d dh p7 9h8c",
+   "p3 cbr 8000000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 18000000,
+  "error": null
+ },
+ {
+  "time": "0:04:12",
+  "variant": "NT",
+  "players": [
+   "RUTTLER",
+   "JAMES",
+   "QUACH",
+   "PELON",
+   "LASKOWITZ",
+   "SCOTT",
+   "LOIACONO"
+  ],
+  "starting_stacks": [
+   24000000,
+   142000000,
+   38500000,
+   68000000,
+   206500000,
+   13500000,
+   54000000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 8h5s",
+   "d dh p2 Td4d",
+   "d dh p4 3c2s",
+   "d dh p5 Js8d",
+   "d dh p6 As9s",
+   "d dh p7 7s7h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 13500000",
+   "p7 cc",
+   "p1 f",
+   "p2 f",
+   "d db QdAdKc",
+   "d db 3d",
+   "d db Jc"
+  ],
+  "pot": 37000000,
+  "error": null
+ },
+ {
+  "time": "0:07:18",
+  "variant": "NT",
+  "players": [
+   "JAMES",
+   "QUACH",
+   "PELON",
+   "LASKOWITZ",
+   "SCOTT",
+   "LOIACONO",
+   "RUTTLER"
+  ],
+  "starting_stacks": [
+   134000000,
+   38500000,
+   68000000,
+   206500000,
+   37000000,
+   40500000,
+   22000000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 8d3h",
+   "d dh p2 As4h",
+   "d dh p3 Ad2d",
+   "d dh p4 KsTh",
+   "d dh p5 Ts4d",
+   "d dh p6 7d5c",
+   "d dh p7 TdTc",
+   "p3 f",
+   "p4 cbr 8000000",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 22000000",
+   "p1 f",
+   "p2 f",
+   "p4 cc",
+   "d db 3c8s4s",
+   "d db 9s",
+   "d db 3d"
+  ],
+  "pot": 54000000,
+  "error": null
+ },
+ {
+  "time": "0:11:18",
+  "variant": "NT",
+  "players": [
+   "QUACH",
+   "PELON",
+   "LASKOWITZ",
+   "SCOTT",
+   "LOIACONO",
+   "RUTTLER",
+   "JAMES"
+  ],
+  "starting_stacks": [
+   30500000,
+   68000000,
+   184500000,
+   37000000,
+   40500000,
+   54000000,
+   132000000
+  ],
+  "antes": [
+   0,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2000000,
+   4000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 4000000,
+  "actions": [
+   "d dh p1 Ks7c",
+   "d dh p2 Jh8h",
+   "d dh p4 Ah9h",
+   "d dh p5 Qh4s",
+   "d dh p6 Qd2s",
+   "d dh p7 6s3h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f"
+  ],
+  "pot": 10000000,
+  "error": null
+ },
+ {
+  "time": "0:12:42",
+  "variant": "NT",
+  "players": [
+   "LASKOWITZ",
+   "SCOTT",
+   "LOIACONO",
+   "RUTTLER",
+   "JAMES",
+   "QUACH",
+   "PELON"
+  ],
+  "starting_stacks": [
+   184500000,
+   49500000,
+   30500000,
+   54000000,
+   144500000,
+   18000000,
+   65500000
+  ],
+  "antes": [
+   0,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 Ts3s",
+   "d dh p2 4h4d",
+   "d dh p3 6h2d",
+   "d dh p4 Qd9d",
+   "d dh p5 2s2c",
+   "d dh p6 Qc4s",
+   "d dh p7 Kd6s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 44500000",
+   "p2 cc",
+   "d db Ad8h3c",
+   "d db 6d",
+   "d db 9c"
+  ],
+  "pot": 94000000,
+  "error": null
+ },
+ {
+  "time": "0:17:24",
+  "variant": "NT",
+  "players": [
+   "PELON",
+   "LASKOWITZ",
+   "SCOTT",
+   "LOIACONO",
+   "RUTTLER",
+   "JAMES",
+   "QUACH"
+  ],
+  "starting_stacks": [
+   63000000,
+   140000000,
+   91500000,
+   30500000,
+   41500000,
+   157000000,
+   23000000
+  ],
+  "antes": [
+   0,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 Jd4h",
+   "d dh p2 Kc7s",
+   "d dh p6 KhQs",
+   "d dh p7 Kd2s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 10000000",
+   "p7 f",
+   "p1 f",
+   "p2 cbr 30000000",
+   "p6 f"
+  ],
+  "pot": 47500000,
+  "error": null
+ },
+ {
+  "time": "0:20:42",
+  "variant": "NT",
+  "players": [
+   "LOIACONO",
+   "RUTTLER",
+   "JAMES",
+   "QUACH",
+   "PELON",
+   "LASKOWITZ",
+   "SCOTT"
+  ],
+  "starting_stacks": [
+   20500000,
+   41500000,
+   147000000,
+   35500000,
+   60500000,
+   147500000,
+   94000000
+  ],
+  "antes": [
+   0,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   2500000,
+   5000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 5000000,
+  "actions": [
+   "d dh p1 Qs7s",
+   "d dh p2 TdTh",
+   "d dh p3 AdQc",
+   "d dh p4 Jh4s",
+   "d dh p5 Qd7c",
+   "d dh p6 AhJc",
+   "d dh p7 6h3h",
+   "p3 cbr 10000000",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 26500000",
+   "p7 f",
+   "p1 f",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 49000000,
+  "error": null
+ },
+ {
+  "time": "0:24:54",
+  "variant": "NT",
+  "players": [
+   "PELON",
+   "LASKOWITZ",
+   "SCOTT",
+   "LOIACONO",
+   "RUTTLER",
+   "JAMES",
+   "QUACH"
+  ],
+  "starting_stacks": [
+   63500000,
+   170000000,
+   94000000,
+   45500000,
+   29000000,
+   124000000,
+   20500000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 Ts8h",
+   "d dh p2 Qs6d",
+   "d dh p3 7d2d",
+   "d dh p4 3s2s",
+   "d dh p5 Jc3h",
+   "d dh p6 AsQc",
+   "d dh p7 5c4h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 12000000",
+   "p7 f",
+   "p1 f",
+   "p2 cc",
+   "d db 9h7h2h",
+   "p2 cc",
+   "p6 cc",
+   "d db 4d",
+   "p2 cc",
+   "p6 cc",
+   "d db 8d",
+   "p2 cbr 10000000",
+   "p6 f"
+  ],
+  "pot": 43000000,
+  "error": null
+ },
+ {
+  "time": "0:29:42",
+  "variant": "NT",
+  "players": [
+   "LASKOWITZ",
+   "SCOTT",
+   "LOIACONO",
+   "RUTTLER",
+   "JAMES",
+   "QUACH",
+   "PELON"
+  ],
+  "starting_stacks": [
+   185000000,
+   94000000,
+   45500000,
+   29000000,
+   112000000,
+   20500000,
+   60500000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 8s7s",
+   "d dh p2 8h2d",
+   "d dh p4 KdTh",
+   "d dh p5 Td3d",
+   "d dh p6 7h6s",
+   "d dh p7 Qh4c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 16000000",
+   "p2 f"
+  ],
+  "pot": 28000000,
+  "error": null
+ },
+ {
+  "time": "0:32:18",
+  "variant": "NT",
+  "players": [
+   "LOIACONO",
+   "RUTTLER",
+   "JAMES",
+   "QUACH",
+   "PELON",
+   "LASKOWITZ",
+   "SCOTT"
+  ],
+  "starting_stacks": [
+   33500000,
+   29000000,
+   112000000,
+   20500000,
+   75500000,
+   197000000,
+   79000000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 Ah2s",
+   "d dh p2 Jd6d",
+   "d dh p3 8c3d",
+   "d dh p4 Ad4h",
+   "d dh p5 Ac8h",
+   "d dh p6 AsKd",
+   "d dh p7 9h5s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 12000000",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 27000000,
+  "error": null
+ },
+ {
+  "time": "0:35:12",
+  "variant": "NT",
+  "players": [
+   "RUTTLER",
+   "JAMES",
+   "QUACH",
+   "PELON",
+   "LASKOWITZ",
+   "SCOTT",
+   "LOIACONO"
+  ],
+  "starting_stacks": [
+   17000000,
+   112000000,
+   20500000,
+   75500000,
+   212000000,
+   79000000,
+   30500000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 3s3d",
+   "d dh p2 Kc8h",
+   "d dh p3 QsQc",
+   "d dh p4 5h5d",
+   "d dh p5 3h3c",
+   "d dh p6 KdTd",
+   "d dh p7 9h7d",
+   "p3 cbr 20500000",
+   "p4 f",
+   "p5 cc",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f",
+   "d db Jd4d2s",
+   "d db 9d",
+   "d db 6c"
+  ],
+  "pot": 56000000,
+  "error": null
+ },
+ {
+  "time": "0:40:48",
+  "variant": "NT",
+  "players": [
+   "JAMES",
+   "QUACH",
+   "PELON",
+   "LASKOWITZ",
+   "SCOTT",
+   "LOIACONO",
+   "RUTTLER"
+  ],
+  "starting_stacks": [
+   100000000,
+   56000000,
+   75500000,
+   191500000,
+   79000000,
+   30500000,
+   14000000
+  ],
+  "antes": [
+   0,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   3000000,
+   6000000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 6000000,
+  "actions": [
+   "d dh p1 8s7s",
+   "d dh p2 QdQc",
+   "d dh p3 9s5s",
+   "d dh p4 Ac2h",
+   "d dh p5 Ks9d",
+   "d dh p6 8c2d",
+   "d dh p7 QsTd",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 14000000",
+   "p1 f",
+   "p2 cc",
+   "d db Jc8d2c",
+   "d db Kc",
+   "d db 7c"
+  ],
+  "pot": 37000000,
+  "error": null
+ }
+]

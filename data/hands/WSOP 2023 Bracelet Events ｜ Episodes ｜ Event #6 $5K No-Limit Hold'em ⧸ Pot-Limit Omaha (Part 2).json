@@ -1,0 +1,689 @@
+[
+ {
+  "time": "0:01:06",
+  "variant": "PO",
+  "players": [
+   "HABEGGER",
+   "MONCEK",
+   "LIVINGSTON",
+   "BANDUCCI"
+  ],
+  "starting_stacks": [
+   3735000,
+   9160000,
+   10420000,
+   5060000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Td8d5h2s",
+   "d dh p2 AsAdKh2h",
+   "d dh p3 Jd6s5d2c",
+   "d dh p4 KdQh9c7c",
+   "p3 f",
+   "p4 cbr 550000",
+   "p1 f",
+   "p2 cbr 1775000",
+   "p4 f"
+  ],
+  "pot": 2700000,
+  "error": null
+ },
+ {
+  "time": "0:02:44",
+  "variant": "PO",
+  "players": [
+   "LIVINGSTON",
+   "BANDUCCI",
+   "HABEGGER",
+   "MONCEK"
+  ],
+  "starting_stacks": [
+   10670000,
+   4510000,
+   3610000,
+   9585000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 AhJcTd9h",
+   "d dh p2 9s9c7s4s",
+   "d dh p3 8h6c5s5c",
+   "d dh p4 AcQhJs7d",
+   "p3 f",
+   "p4 cbr 750000",
+   "p1 cbr 2500000",
+   "p2 f",
+   "p4 cbr 7750000",
+   "p1 f"
+  ],
+  "pot": 10750000,
+  "error": null
+ },
+ {
+  "time": "0:05:10",
+  "variant": "NT",
+  "players": [
+   "BANDUCCI",
+   "HABEGGER",
+   "MONCEK",
+   "LIVINGSTON"
+  ],
+  "starting_stacks": [
+   4010000,
+   3610000,
+   12585000,
+   8170000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 JcTd",
+   "d dh p2 AdQs",
+   "d dh p3 Ah5d",
+   "d dh p4 AsTh",
+   "p3 f",
+   "p4 cbr 3360000",
+   "p1 f",
+   "p2 cc",
+   "d db QhQd7s",
+   "d db 5s",
+   "d db Tc"
+  ],
+  "pot": 7095000,
+  "error": null
+ },
+ {
+  "time": "0:07:14",
+  "variant": "NT",
+  "players": [
+   "HABEGGER",
+   "MONCEK",
+   "LIVINGSTON",
+   "BANDUCCI"
+  ],
+  "starting_stacks": [
+   7095000,
+   12585000,
+   4810000,
+   3885000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 6d5c",
+   "d dh p2 5s5d",
+   "d dh p3 7h4c",
+   "d dh p4 8d3d",
+   "p3 f",
+   "p4 cbr 500000",
+   "p1 f",
+   "p2 cbr 3885000",
+   "p4 f"
+  ],
+  "pot": 4760000,
+  "error": null
+ },
+ {
+  "time": "0:08:46",
+  "variant": "NT",
+  "players": [
+   "MONCEK",
+   "LIVINGSTON",
+   "BANDUCCI",
+   "HABEGGER"
+  ],
+  "starting_stacks": [
+   13210000,
+   4810000,
+   3385000,
+   6970000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 QsQc",
+   "d dh p2 9s6c",
+   "d dh p4 AsTs",
+   "p3 f",
+   "p4 cbr 550000",
+   "p1 cbr 1725000",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 2775000,
+  "error": null
+ },
+ {
+  "time": "0:10:10",
+  "variant": "NT",
+  "players": [
+   "LIVINGSTON",
+   "BANDUCCI",
+   "HABEGGER",
+   "MONCEK"
+  ],
+  "starting_stacks": [
+   4310000,
+   3385000,
+   6420000,
+   14260000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Tc4s",
+   "d dh p2 Td9h",
+   "d dh p3 Qs8d",
+   "d dh p4 Js3d",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 625000,
+  "error": null
+ },
+ {
+  "time": "0:10:50",
+  "variant": "NT",
+  "players": [
+   "BANDUCCI",
+   "HABEGGER",
+   "MONCEK",
+   "LIVINGSTON"
+  ],
+  "starting_stacks": [
+   3510000,
+   6420000,
+   14260000,
+   4185000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 AcKc",
+   "d dh p2 8s8c",
+   "d dh p3 6h2s",
+   "d dh p4 9d6c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 3510000",
+   "p2 cc",
+   "d db 5hJhQh",
+   "d db 5s",
+   "d db Qc"
+  ],
+  "pot": 7270000,
+  "error": null
+ },
+ {
+  "time": "0:13:12",
+  "variant": "NT",
+  "players": [
+   "HABEGGER",
+   "MONCEK",
+   "LIVINGSTON"
+  ],
+  "starting_stacks": [
+   9930000,
+   14260000,
+   4185000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 2h2c",
+   "d dh p2 KdQh",
+   "d dh p3 Jc4c",
+   "p3 f",
+   "p1 cc",
+   "p2 cbr 800000",
+   "p1 cc",
+   "d db 9c3h8h",
+   "p1 cc",
+   "p2 cbr 1100000",
+   "p1 f"
+  ],
+  "pot": 2950000,
+  "error": null
+ },
+ {
+  "time": "0:15:46",
+  "variant": "NT",
+  "players": [
+   "MONCEK",
+   "LIVINGSTON",
+   "HABEGGER"
+  ],
+  "starting_stacks": [
+   15050000,
+   4200000,
+   9125000
+  ],
+  "antes": [
+   0,
+   300000,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Qc7h",
+   "d dh p2 Ad4d",
+   "d dh p3 9d5h",
+   "p3 f",
+   "p1 cbr 3900000",
+   "p2 cc",
+   "d db 3dQh9s",
+   "d db Td",
+   "d db 6s"
+  ],
+  "pot": 8100000,
+  "error": null
+ },
+ {
+  "time": "0:18:44",
+  "variant": "NT",
+  "players": [
+   "HABEGGER",
+   "MONCEK"
+  ],
+  "starting_stacks": [
+   9125000,
+   19250000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Qd2d",
+   "d dh p2 Js4h",
+   "p2 cbr 750000",
+   "p1 cc",
+   "d db 9sQc2s",
+   "p1 cc",
+   "p2 cbr 950000",
+   "p1 cbr 2700000",
+   "p2 f"
+  ],
+  "pot": 5450000,
+  "error": null
+ },
+ {
+  "time": "0:21:30",
+  "variant": "PO",
+  "players": [
+   "MONCEK",
+   "HABEGGER"
+  ],
+  "starting_stacks": [
+   15750000,
+   12625000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 AsAhQs3d",
+   "d dh p2 KdJhJd5h",
+   "p2 cbr 900000",
+   "p1 cbr 2700000",
+   "p2 cc",
+   "d db 2dTsKh",
+   "p1 cbr 5700000",
+   "p2 f"
+  ],
+  "pot": 11400000,
+  "error": null
+ },
+ {
+  "time": "0:24:38",
+  "variant": "PO",
+  "players": [
+   "HABEGGER",
+   "MONCEK"
+  ],
+  "starting_stacks": [
+   9925000,
+   18450000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 AsJs8d2h",
+   "d dh p2 AhJh9d5h",
+   "p2 cc",
+   "p1 cc",
+   "d db 6d8h6h",
+   "p1 cc",
+   "p2 cc",
+   "d db Ks",
+   "p1 cc",
+   "p2 cc",
+   "d db 2s",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "0:25:10",
+  "variant": "NT",
+  "players": [
+   "MONCEK",
+   "HABEGGER"
+  ],
+  "starting_stacks": [
+   18150000,
+   10225000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 AsQs",
+   "d dh p2 Ks9s",
+   "p2 cbr 800000",
+   "p1 cbr 2800000",
+   "p2 cc",
+   "d db Ac2d4h",
+   "p1 cc",
+   "p2 cc",
+   "d db 4s",
+   "p1 cbr 1400000"
+  ],
+  "pot": 7300000,
+  "error": null
+ },
+ {
+  "time": "0:28:10",
+  "variant": "NT",
+  "players": [
+   "HABEGGER",
+   "MONCEK"
+  ],
+  "starting_stacks": [
+   8075000,
+   20300000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Ad6c",
+   "d dh p2 2h2d",
+   "p2 cbr 850000",
+   "p1 cbr 2800000",
+   "p2 cbr 7775000",
+   "p1 f"
+  ],
+  "pot": 10875000,
+  "error": null
+ },
+ {
+  "time": "0:30:12",
+  "variant": "PO",
+  "players": [
+   "MONCEK",
+   "HABEGGER"
+  ],
+  "starting_stacks": [
+   24775000,
+   3600000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 AcJdJc7c",
+   "d dh p2 AhKd8s7s",
+   "p2 cbr 1200000",
+   "p1 cbr 3600000",
+   "p2 cc",
+   "d db 4h5dAs",
+   "d db Qs",
+   "d db 5h"
+  ],
+  "pot": 7600000,
+  "error": null
+ },
+ {
+  "time": "0:32:36",
+  "variant": "PO",
+  "players": [
+   "HABEGGER",
+   "MONCEK"
+  ],
+  "starting_stacks": [
+   10000000,
+   18375000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Ks9s8h3c",
+   "d dh p2 7h7d6h4s",
+   "p2 cc",
+   "p1 cc",
+   "d db 9c5s8s",
+   "p1 cc",
+   "p2 cbr 1000000",
+   "p1 cc",
+   "d db 2h",
+   "p1 cc",
+   "p2 cbr 3200000",
+   "p1 f"
+  ],
+  "pot": 6400000,
+  "error": null
+ },
+ {
+  "time": "0:35:38",
+  "variant": "NT",
+  "players": [
+   "MONCEK",
+   "HABEGGER"
+  ],
+  "starting_stacks": [
+   20175000,
+   8200000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 QsTh",
+   "d dh p2 JhTs",
+   "p2 cbr 1000000",
+   "p1 cc",
+   "d db QhQcAd",
+   "p1 cc",
+   "p2 cbr 700000",
+   "p1 cc",
+   "d db As",
+   "p1 cc",
+   "p2 cc",
+   "d db 6c",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 3800000,
+  "error": null
+ },
+ {
+  "time": "0:39:06",
+  "variant": "PO",
+  "players": [
+   "HABEGGER",
+   "MONCEK"
+  ],
+  "starting_stacks": [
+   2900000,
+   25475000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Ac9h3d3c",
+   "d dh p2 KdJcTs4d",
+   "p2 cbr 1200000",
+   "p1 cbr 2500000",
+   "p2 cc",
+   "d db JsKc5s",
+   "d db Td",
+   "d db Kh"
+  ],
+  "pot": 5400000,
+  "error": null
+ }
+]

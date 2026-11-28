@@ -1,0 +1,637 @@
+[
+ {
+  "time": "0:02:36",
+  "variant": "PO",
+  "players": [
+   "MORRIS",
+   "PEARSON",
+   "SHAN",
+   "GARZA",
+   "HALATENKO"
+  ],
+  "starting_stacks": [
+   4875000,
+   8550000,
+   6800000,
+   3775000,
+   19750000
+  ],
+  "antes": [
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Ts9s8d4s",
+   "d dh p2 QhQd8s6s",
+   "d dh p3 Kc9h8h6d",
+   "d dh p4 9d5s4h2c",
+   "d dh p5 AsKd9c5c",
+   "p2 f",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 600000",
+   "p1 f"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "0:03:48",
+  "variant": "PO",
+  "players": [
+   "MORRIS",
+   "PEARSON",
+   "SHAN",
+   "GARZA",
+   "HALATENKO"
+  ],
+  "starting_stacks": [
+   3175000,
+   9850000,
+   8200000,
+   3575000,
+   18950000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 KhTs9c8s",
+   "d dh p2 Kd9d7s4c",
+   "d dh p4 AdQsJsJd",
+   "d dh p5 Ah7d4d3s",
+   "p3 f",
+   "p4 cbr 400000",
+   "p5 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 4s3c9s",
+   "p1 cc",
+   "p2 cbr 1400000",
+   "p4 f",
+   "p1 cbr 2775000",
+   "p2 cc",
+   "d db 8h",
+   "d db 5s"
+  ],
+  "pot": 6950000,
+  "error": null
+ },
+ {
+  "time": "0:09:20",
+  "variant": "PO",
+  "players": [
+   "HALATENKO",
+   "MORRIS",
+   "PEARSON",
+   "SHAN",
+   "GARZA"
+  ],
+  "starting_stacks": [
+   16900000,
+   6950000,
+   9175000,
+   7700000,
+   3025000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 KhKcQd3s",
+   "d dh p2 Ks9d4d2d",
+   "d dh p3 ThTd6c4s",
+   "d dh p4 Qc9h7h6s",
+   "d dh p5 AsAc5c2c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 700000",
+   "p1 cbr 2300000",
+   "p2 f",
+   "p5 cbr 3025000",
+   "p1 cc",
+   "d db 5sJsJh",
+   "d db 8h",
+   "d db 7d"
+  ],
+  "pot": 6450000,
+  "error": null
+ },
+ {
+  "time": "0:12:10",
+  "variant": "PO",
+  "players": [
+   "PEARSON",
+   "SHAN",
+   "GARZA",
+   "HALATENKO",
+   "MORRIS"
+  ],
+  "starting_stacks": [
+   8100000,
+   6875000,
+   7700000,
+   14825000,
+   6250000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Qc8h5h2d",
+   "d dh p2 AsKcJh3s",
+   "d dh p4 AdKhJs7c",
+   "p3 f",
+   "p4 cbr 875000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 9sKsAh",
+   "p2 cc",
+   "p4 cbr 800000",
+   "p2 cbr 4325000",
+   "p4 f"
+  ],
+  "pot": 7250000,
+  "error": null
+ },
+ {
+  "time": "0:14:42",
+  "variant": "PO",
+  "players": [
+   "HALATENKO",
+   "MORRIS",
+   "PEARSON",
+   "SHAN",
+   "GARZA"
+  ],
+  "starting_stacks": [
+   14950000,
+   5575000,
+   7350000,
+   7800000,
+   8075000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 KdJd6c2h",
+   "d dh p2 AsKh5s4d",
+   "d dh p4 QsJs9c8c",
+   "d dh p5 KcQc8d2s",
+   "p3 f",
+   "p4 cbr 600000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db Ts4s5h",
+   "p2 cc",
+   "p4 cc",
+   "d db Jh",
+   "p2 cc",
+   "p4 cbr 750000",
+   "p2 cbr 3825000",
+   "p4 cbr 4725000",
+   "p2 cc",
+   "d db 6s"
+  ],
+  "pot": 11025000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:18:28",
+  "variant": "PO",
+  "players": [
+   "SHAN",
+   "GARZA",
+   "HALATENKO",
+   "MORRIS",
+   "PEARSON"
+  ],
+  "starting_stacks": [
+   1975000,
+   8075000,
+   16075000,
+   10900000,
+   6725000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 KsJs9d8d",
+   "d dh p2 AdQs5s2h",
+   "d dh p5 AsTd4d2s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 600000",
+   "p1 cbr 1975000",
+   "p2 f",
+   "p5 cc",
+   "d db TcQd6s",
+   "d db 3h",
+   "d db 8s"
+  ],
+  "pot": 4450000,
+  "error": null
+ },
+ {
+  "time": "0:21:30",
+  "variant": "PO",
+  "players": [
+   "SHAN",
+   "GARZA",
+   "HALATENKO",
+   "MORRIS",
+   "PEARSON"
+  ],
+  "starting_stacks": [
+   3850000,
+   5400000,
+   19200000,
+   9100000,
+   6200000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p2 QsJhJd5h",
+   "d dh p3 AhTsTh5d",
+   "p3 cbr 750000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 6d2sQc",
+   "p2 cc",
+   "p3 cbr 600000",
+   "p2 cc",
+   "d db Kd",
+   "p2 cc",
+   "p3 cc",
+   "d db Qd",
+   "p2 cbr 800000",
+   "p3 cc"
+  ],
+  "pot": 4750000,
+  "error": null
+ },
+ {
+  "time": "0:24:30",
+  "variant": "PO",
+  "players": [
+   "MORRIS",
+   "PEARSON",
+   "SHAN",
+   "GARZA",
+   "HALATENKO"
+  ],
+  "starting_stacks": [
+   10600000,
+   5000000,
+   4150000,
+   5900000,
+   18100000
+  ],
+  "antes": [
+   0,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 QhTc7c6d",
+   "d dh p2 AsQs9c5h",
+   "d dh p3 AcQcJh2d",
+   "d dh p4 9s7h4c3s",
+   "d dh p5 KdKcJd9d",
+   "p3 cbr 1050000",
+   "p4 f",
+   "p5 cbr 3200000",
+   "p1 f",
+   "p2 f",
+   "p3 cbr 4150000",
+   "p5 cc",
+   "d db 3d8s4h",
+   "d db 6h",
+   "d db 8h"
+  ],
+  "pot": 9050000,
+  "error": null
+ },
+ {
+  "time": "0:27:42",
+  "variant": "PO",
+  "players": [
+   "PEARSON",
+   "GARZA",
+   "HALATENKO",
+   "MORRIS"
+  ],
+  "starting_stacks": [
+   5450000,
+   4650000,
+   25000000,
+   8650000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Tc8d4s3c",
+   "d dh p2 AcKsQhQc",
+   "d dh p3 AsJsJc4h",
+   "d dh p4 JdTs5s2c",
+   "p3 cbr 1000000",
+   "p4 f",
+   "p1 f",
+   "p2 cbr 3000000",
+   "p3 cbr 4250000",
+   "p2 cc",
+   "d db 6hAh6s",
+   "d db 6d",
+   "d db 6c"
+  ],
+  "pot": 9100000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:30:30",
+  "variant": "PO",
+  "players": [
+   "GARZA",
+   "HALATENKO",
+   "MORRIS",
+   "PEARSON"
+  ],
+  "starting_stacks": [
+   13450000,
+   21150000,
+   4900000,
+   4250000
+  ],
+  "antes": [
+   0,
+   400000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 AdKdQsQh",
+   "d dh p2 9d8d3s3d",
+   "d dh p3 JdJc5c2s",
+   "d dh p4 JsJhTc7c",
+   "p3 f",
+   "p4 cbr 1400000",
+   "p1 cbr 3200000",
+   "p2 f",
+   "p4 cbr 4250000",
+   "p1 cc",
+   "d db 8c5h6d",
+   "d db 6s",
+   "d db Qd"
+  ],
+  "pot": 9300000,
+  "error": null
+ },
+ {
+  "time": "0:33:54",
+  "variant": "PO",
+  "players": [
+   "HALATENKO",
+   "MORRIS",
+   "GARZA"
+  ],
+  "starting_stacks": [
+   25350000,
+   8600000,
+   9800000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 As7c6s4d",
+   "d dh p2 Kc8d5d3c",
+   "d dh p3 AhQsTd8h",
+   "p3 cbr 800000",
+   "p1 cbr 2800000",
+   "p2 f",
+   "p3 cc",
+   "d db JhTsJd",
+   "p1 cc",
+   "p3 cc",
+   "d db 8s",
+   "p1 cbr 2300000",
+   "p3 cc",
+   "d db Ad",
+   "p1 cc",
+   "p3 cc"
+  ],
+  "pot": 11000000,
+  "error": null
+ },
+ {
+  "time": "0:39:48",
+  "variant": "PO",
+  "players": [
+   "GARZA",
+   "HALATENKO",
+   "MORRIS"
+  ],
+  "starting_stacks": [
+   15800000,
+   20250000,
+   7700000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Kd8d5c4c",
+   "d dh p2 JdTc7c4s",
+   "d dh p3 AdKh9c2c",
+   "p3 cc",
+   "p1 cc",
+   "p2 cc",
+   "d db 2s2h7d",
+   "p1 cc",
+   "p2 cbr 400000",
+   "p3 cc",
+   "p1 f",
+   "d db 3c",
+   "p2 cbr 2000000",
+   "p3 cbr 6900000",
+   "p2 f"
+  ],
+  "pot": 11300000,
+  "error": null
+ },
+ {
+  "time": "0:41:12",
+  "variant": "PO",
+  "players": [
+   "HALATENKO",
+   "MORRIS",
+   "GARZA"
+  ],
+  "starting_stacks": [
+   17050000,
+   11300000,
+   15400000
+  ],
+  "antes": [
+   0,
+   400000,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000,
+   0
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Kh6s6h5c",
+   "d dh p2 Td7h5h3s",
+   "d dh p3 QdTs9s7d",
+   "p3 cbr 800000",
+   "p1 cc",
+   "p2 f",
+   "d db Ks3h8c",
+   "p1 cc",
+   "p3 cbr 1000000",
+   "p1 cbr 3200000",
+   "p3 f"
+  ],
+  "pot": 6600000,
+  "error": null
+ }
+]

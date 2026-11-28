@@ -1,0 +1,17 @@
+[1]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 400000, 0]
+blinds_or_straddles = [200000, 400000, 0]
+min_bet = 400000
+starting_stacks = [9750000, 31650000, 30050000]
+actions = ['d dh p1 AhJs9s9h', 'd dh p2 AdQh8h7s', 'd dh p3 AsAc8s2d', 'p3 cbr 1300000', 'p1 cbr 4300000', 'p2 f', 'p3 cbr 9750000', 'p1 cc', 'p3 sm AsAc8s2d', 'p1 sm AhJs9s9h', 'd db Jd9dTh', 'd db 6d', 'd db 4d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #73 $25K Pot-Limit Omaha High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['CAHN', 'RAST', 'ELDRIDGE']
+finishing_stacks = [20300000, 30850000, 20300000]
+_time = '1:53:30'
+_note = 'Added the board after the preflop all-in, dealt on the full-screen board graphic (flop 1:56:00, turn 6d 1:56:02, river 4d 1:56:12) and shown as Jd 9d Th 6d 4d at 1:56:14, where CAHN wins (✓ 10.55M). The finishing stacks match the next TABLE line (CAHN 20,300,000, RAST 30,850,000, ELDRIDGE 20,300,000 at 1:56:15).'

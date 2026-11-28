@@ -1,0 +1,5793 @@
+[
+ {
+  "time": "0:02:42",
+  "variant": "NT",
+  "players": [
+   "COLEMAN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER",
+   "DUKIC"
+  ],
+  "starting_stacks": [
+   2130000,
+   5430000,
+   3945000,
+   2135000,
+   2720000,
+   4245000,
+   4045000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 9s7c",
+   "d dh p2 Jh7s",
+   "d dh p3 3s3h",
+   "d dh p4 6d5c",
+   "d dh p5 6c2d",
+   "d dh p6 Js3c",
+   "d dh p7 Td9h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 260000",
+   "p1 f",
+   "p2 cc",
+   "d db 4hQsKd",
+   "p2 cc",
+   "p7 cbr 180000",
+   "p2 f"
+  ],
+  "pot": 880000,
+  "error": null
+ },
+ {
+  "time": "0:04:36",
+  "variant": "NT",
+  "players": [
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER",
+   "DUKIC",
+   "COLEMAN"
+  ],
+  "starting_stacks": [
+   5050000,
+   3945000,
+   2135000,
+   2720000,
+   4245000,
+   4485000,
+   2070000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Th9c",
+   "d dh p2 As7c",
+   "d dh p3 KcQd",
+   "d dh p4 Ac3c",
+   "d dh p5 8s8c",
+   "d dh p6 Kd2d",
+   "d dh p7 Jd8d",
+   "p3 cbr 250000",
+   "p4 cbr 480000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f",
+   "p3 f"
+  ],
+  "pot": 1030000,
+  "error": null
+ },
+ {
+  "time": "0:07:30",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER",
+   "DUKIC",
+   "COLEMAN",
+   "PASTORE"
+  ],
+  "starting_stacks": [
+   3705000,
+   1885000,
+   3270000,
+   4245000,
+   4485000,
+   2070000,
+   4990000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Kc2h",
+   "d dh p2 Qh3d",
+   "d dh p3 Ts6d",
+   "d dh p4 QsTc",
+   "d dh p5 7s4s",
+   "d dh p6 Jd9s",
+   "d dh p7 As8s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 275000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 575000,
+  "error": null
+ },
+ {
+  "time": "0:09:36",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER",
+   "DUKIC",
+   "COLEMAN",
+   "PASTORE",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   1645000,
+   3270000,
+   4245000,
+   4485000,
+   2070000,
+   5290000,
+   3645000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 9d8s",
+   "d dh p2 Jd9c",
+   "d dh p4 Kc4d",
+   "d dh p5 7s5d",
+   "d dh p6 Kd4s",
+   "d dh p7 9h2s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 250000",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 550000,
+  "error": null
+ },
+ {
+  "time": "0:11:30",
+  "variant": "NT",
+  "players": [
+   "YIN",
+   "FLEISCHER",
+   "DUKIC",
+   "COLEMAN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   3030000,
+   4245000,
+   4485000,
+   2070000,
+   5590000,
+   3645000,
+   1585000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Th6c",
+   "d dh p2 KsJs",
+   "d dh p3 8d7h",
+   "d dh p4 Jc4h",
+   "d dh p5 Qs6s",
+   "d dh p6 9c2h",
+   "d dh p7 Ac8h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 1585000",
+   "p1 f",
+   "p2 cc",
+   "d db Kh7dAs",
+   "d db 7c",
+   "d db 3d"
+  ],
+  "pot": 3350000,
+  "error": null
+ },
+ {
+  "time": "0:14:54",
+  "variant": "NT",
+  "players": [
+   "FLEISCHER",
+   "DUKIC",
+   "COLEMAN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN"
+  ],
+  "starting_stacks": [
+   2540000,
+   4485000,
+   2070000,
+   5590000,
+   3645000,
+   3350000,
+   2970000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Th2h",
+   "d dh p2 Kc2s",
+   "d dh p3 Js4d",
+   "d dh p4 Ac8s",
+   "d dh p5 5h3c",
+   "d dh p6 7d4s",
+   "d dh p7 Ah2d",
+   "p3 f",
+   "p4 cbr 250000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 550000,
+  "error": null
+ },
+ {
+  "time": "0:18:12",
+  "variant": "NT",
+  "players": [
+   "DUKIC",
+   "COLEMAN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER"
+  ],
+  "starting_stacks": [
+   4245000,
+   2070000,
+   5890000,
+   3645000,
+   3350000,
+   2970000,
+   2480000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Ad7c",
+   "d dh p2 3s3h",
+   "d dh p3 6s6c",
+   "d dh p4 8s2d",
+   "d dh p5 KsJs",
+   "d dh p6 ThTd",
+   "d dh p7 8d5d",
+   "p3 cbr 250000",
+   "p4 f",
+   "p5 cc",
+   "p6 cbr 1600000",
+   "p7 f",
+   "p1 f",
+   "p2 f",
+   "p3 f",
+   "p5 f"
+  ],
+  "pot": 2400000,
+  "error": null
+ },
+ {
+  "time": "0:21:36",
+  "variant": "NT",
+  "players": [
+   "COLEMAN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER",
+   "DUKIC"
+  ],
+  "starting_stacks": [
+   1830000,
+   5640000,
+   3645000,
+   3100000,
+   3770000,
+   2480000,
+   4185000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Ad6d",
+   "d dh p2 Js9h",
+   "d dh p3 AsKs",
+   "d dh p4 Qd5c",
+   "d dh p5 7s7h",
+   "d dh p6 KcQh",
+   "d dh p7 8c4d",
+   "p3 cbr 240000",
+   "p4 f",
+   "p5 f",
+   "p6 cc",
+   "p7 f",
+   "p1 f",
+   "p2 f",
+   "d db Jd6h4c",
+   "p3 cc",
+   "p6 cbr 400000",
+   "p3 f"
+  ],
+  "pot": 1180000,
+  "error": null
+ },
+ {
+  "time": "0:23:42",
+  "variant": "NT",
+  "players": [
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER",
+   "DUKIC",
+   "COLEMAN"
+  ],
+  "starting_stacks": [
+   5400000,
+   3405000,
+   3100000,
+   3770000,
+   3020000,
+   4185000,
+   1770000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Ah8s",
+   "d dh p2 Kd3c",
+   "d dh p3 5d3s",
+   "d dh p4 Ad3d",
+   "d dh p5 Qc4h",
+   "d dh p6 7d5s",
+   "d dh p7 8d7h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 400000",
+   "p2 f"
+  ],
+  "pot": 640000,
+  "error": null
+ },
+ {
+  "time": "0:25:42",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER",
+   "DUKIC",
+   "COLEMAN",
+   "PASTORE"
+  ],
+  "starting_stacks": [
+   3165000,
+   3100000,
+   3770000,
+   3020000,
+   4185000,
+   1770000,
+   5640000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Qc6h",
+   "d dh p2 9h3c",
+   "d dh p3 Ad8s",
+   "d dh p4 8d7c",
+   "d dh p5 Jc4c",
+   "d dh p6 6d4h",
+   "d dh p7 As7h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 275000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 575000,
+  "error": null
+ },
+ {
+  "time": "0:27:24",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER",
+   "DUKIC",
+   "COLEMAN",
+   "PASTORE",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   2860000,
+   3770000,
+   3020000,
+   4185000,
+   1770000,
+   5940000,
+   3105000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 6h4h",
+   "d dh p2 Tc5c",
+   "d dh p3 Js9c",
+   "d dh p4 AsJh",
+   "d dh p5 Qc9d",
+   "d dh p6 Ah2s",
+   "d dh p7 Kd5s",
+   "p3 f",
+   "p4 cbr 250000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 550000,
+  "error": null
+ },
+ {
+  "time": "0:30:00",
+  "variant": "NT",
+  "players": [
+   "YIN",
+   "FLEISCHER",
+   "DUKIC",
+   "COLEMAN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   3530000,
+   3020000,
+   4485000,
+   1770000,
+   5940000,
+   3105000,
+   2800000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Jh3c",
+   "d dh p2 Th5h",
+   "d dh p3 8h6s",
+   "d dh p4 7c2c",
+   "d dh p5 6c4s",
+   "d dh p6 AhTd",
+   "d dh p7 Qh6h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 240000",
+   "p7 f",
+   "p1 f",
+   "p2 cc",
+   "d db Jc3hAd",
+   "p2 cc",
+   "p6 cbr 150000",
+   "p2 f"
+  ],
+  "pot": 810000,
+  "error": null
+ },
+ {
+  "time": "0:31:36",
+  "variant": "NT",
+  "players": [
+   "FLEISCHER",
+   "DUKIC",
+   "COLEMAN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN"
+  ],
+  "starting_stacks": [
+   2660000,
+   4485000,
+   1770000,
+   5940000,
+   3525000,
+   2800000,
+   3470000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 6h3d",
+   "d dh p2 7c3s",
+   "d dh p3 Kd4d",
+   "d dh p4 Ad3h",
+   "d dh p5 Qd5s",
+   "d dh p6 As2d",
+   "d dh p7 Td5c",
+   "p3 f",
+   "p4 cbr 250000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 550000,
+  "error": null
+ },
+ {
+  "time": "0:33:00",
+  "variant": "NT",
+  "players": [
+   "DUKIC",
+   "COLEMAN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER"
+  ],
+  "starting_stacks": [
+   4245000,
+   1770000,
+   6240000,
+   3525000,
+   2800000,
+   3470000,
+   2600000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 As3s",
+   "d dh p2 Jh4d",
+   "d dh p3 9s7d",
+   "d dh p4 KdKc",
+   "d dh p5 Jc7c",
+   "d dh p6 9h5s",
+   "d dh p7 QdJd",
+   "p3 f",
+   "p4 cbr 240000",
+   "p5 f",
+   "p6 f",
+   "p7 cc",
+   "p1 cbr 850000",
+   "p2 f",
+   "p4 cbr 3525000",
+   "p7 f",
+   "p1 f"
+  ],
+  "pot": 4855000,
+  "error": null
+ },
+ {
+  "time": "0:36:18",
+  "variant": "NT",
+  "players": [
+   "COLEMAN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER",
+   "DUKIC"
+  ],
+  "starting_stacks": [
+   1530000,
+   6240000,
+   4855000,
+   2800000,
+   3470000,
+   2360000,
+   3395000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 6h4c",
+   "d dh p2 Tc9d",
+   "d dh p3 7d3c",
+   "d dh p4 8s2h",
+   "d dh p5 Ts4s",
+   "d dh p6 6c2c",
+   "d dh p7 9c8c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 cbr 260000",
+   "p1 f",
+   "p2 cc",
+   "d db Qs6sJc",
+   "p2 cc",
+   "p7 cbr 375000",
+   "p2 cc",
+   "d db 3d",
+   "p2 cc",
+   "p7 cbr 650000",
+   "p2 f"
+  ],
+  "pot": 2100000,
+  "error": null
+ },
+ {
+  "time": "0:40:18",
+  "variant": "NT",
+  "players": [
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER",
+   "DUKIC",
+   "COLEMAN"
+  ],
+  "starting_stacks": [
+   5485000,
+   4855000,
+   2800000,
+   3470000,
+   2360000,
+   4210000,
+   1470000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 AdTh",
+   "d dh p2 6s2s",
+   "d dh p3 4s2d",
+   "d dh p4 Kc6d",
+   "d dh p5 QhJc",
+   "d dh p6 9s5h",
+   "d dh p7 KhQc",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 350000",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 650000,
+  "error": null
+ },
+ {
+  "time": "0:42:06",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER",
+   "DUKIC",
+   "COLEMAN",
+   "PASTORE"
+  ],
+  "starting_stacks": [
+   4615000,
+   2800000,
+   3470000,
+   2660000,
+   4210000,
+   1470000,
+   5425000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Jh7h",
+   "d dh p2 6h2s",
+   "d dh p3 As3d",
+   "d dh p4 Jd4d",
+   "d dh p5 9h3c",
+   "d dh p6 Tc9d",
+   "d dh p7 Jc3s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cc",
+   "p2 cc",
+   "d db Ac5c7d",
+   "p1 cbr 120000",
+   "p2 f"
+  ],
+  "pot": 480000,
+  "error": null
+ },
+ {
+  "time": "0:44:36",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER",
+   "DUKIC",
+   "COLEMAN",
+   "PASTORE",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   2560000,
+   3470000,
+   2660000,
+   4210000,
+   1470000,
+   5425000,
+   4855000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 AcQd",
+   "d dh p2 AdQs",
+   "d dh p3 Ks2c",
+   "d dh p4 Ah8d",
+   "d dh p5 5h2s",
+   "d dh p6 Td5c",
+   "d dh p7 KdJh",
+   "p3 f",
+   "p4 cbr 250000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 2560000",
+   "p2 f",
+   "p4 f"
+  ],
+  "pot": 3050000,
+  "error": null
+ },
+ {
+  "time": "0:47:30",
+  "variant": "NT",
+  "players": [
+   "FLEISCHER",
+   "DUKIC",
+   "COLEMAN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN"
+  ],
+  "starting_stacks": [
+   2660000,
+   3960000,
+   1470000,
+   5425000,
+   4855000,
+   3050000,
+   3230000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 6d2s",
+   "d dh p2 QdTs",
+   "d dh p3 AsQs",
+   "d dh p4 4s2h",
+   "d dh p5 Kc2d",
+   "d dh p6 Qh3h",
+   "d dh p7 Jd3s",
+   "p3 cbr 240000",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 cc",
+   "d db 3cAdJh",
+   "p2 cc",
+   "p3 cbr 165000",
+   "p2 cc",
+   "d db 2c",
+   "p2 cc",
+   "p3 cbr 390000",
+   "p2 f"
+  ],
+  "pot": 1380000,
+  "error": null
+ },
+ {
+  "time": "0:51:54",
+  "variant": "NT",
+  "players": [
+   "DUKIC",
+   "COLEMAN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER"
+  ],
+  "starting_stacks": [
+   3435000,
+   2055000,
+   5425000,
+   4855000,
+   3050000,
+   3230000,
+   2600000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 As6d",
+   "d dh p2 9s7s",
+   "d dh p4 KsQd",
+   "d dh p5 Jh3s",
+   "d dh p6 QsTs",
+   "d dh p7 Jc5h",
+   "p3 f",
+   "p4 cbr 240000",
+   "p5 f",
+   "p6 cbr 600000",
+   "p7 f",
+   "p1 f",
+   "p2 f",
+   "p4 cbr 1125000",
+   "p6 f"
+  ],
+  "pot": 2025000,
+  "error": null
+ },
+ {
+  "time": "0:55:30",
+  "variant": "NT",
+  "players": [
+   "COLEMAN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER",
+   "DUKIC"
+  ],
+  "starting_stacks": [
+   1815000,
+   5425000,
+   5755000,
+   3050000,
+   2630000,
+   2600000,
+   3375000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Td3c",
+   "d dh p2 AsAh",
+   "d dh p4 Th5s",
+   "d dh p5 Kh7h",
+   "d dh p6 Qs6c",
+   "d dh p7 8s7d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f"
+  ],
+  "pot": 300000,
+  "error": null
+ },
+ {
+  "time": "0:56:54",
+  "variant": "NT",
+  "players": [
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER",
+   "DUKIC",
+   "COLEMAN"
+  ],
+  "starting_stacks": [
+   5485000,
+   5755000,
+   3050000,
+   2630000,
+   2600000,
+   3375000,
+   1755000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 KsTd",
+   "d dh p2 Js5d",
+   "d dh p3 Qc5h",
+   "d dh p4 4c3s",
+   "d dh p5 AdKh",
+   "d dh p6 6c4s",
+   "d dh p7 Tc6s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 300000",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 600000,
+  "error": null
+ },
+ {
+  "time": "0:58:36",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER",
+   "DUKIC",
+   "COLEMAN",
+   "PASTORE"
+  ],
+  "starting_stacks": [
+   5515000,
+   3050000,
+   2630000,
+   2900000,
+   3375000,
+   1755000,
+   5425000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Js4d",
+   "d dh p2 AsKs",
+   "d dh p5 QdQc",
+   "d dh p6 9h8h",
+   "d dh p7 QhJh",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 250000",
+   "p6 f",
+   "p7 cc",
+   "p1 f",
+   "p2 cbr 2930000",
+   "p5 cc",
+   "p7 f",
+   "d db 2cAhKc",
+   "d db 2h"
+  ],
+  "pot": 6290000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "1:02:12",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER",
+   "DUKIC",
+   "COLEMAN",
+   "PASTORE",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   6290000,
+   2630000,
+   2900000,
+   445000,
+   1755000,
+   5175000,
+   5455000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 8c3d",
+   "d dh p2 9d3h",
+   "d dh p5 Jh2s",
+   "d dh p6 As6c",
+   "d dh p7 7c4c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 cbr 500000",
+   "p2 f"
+  ],
+  "pot": 820000,
+  "error": null
+ },
+ {
+  "time": "1:05:06",
+  "variant": "NT",
+  "players": [
+   "YIN",
+   "FLEISCHER",
+   "DUKIC",
+   "COLEMAN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   2310000,
+   2900000,
+   445000,
+   1755000,
+   5175000,
+   5455000,
+   6610000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Qc3d",
+   "d dh p2 9s9c",
+   "d dh p3 KdJs",
+   "d dh p4 AdTd",
+   "d dh p5 9d8h",
+   "d dh p6 8c2c",
+   "d dh p7 9h3s",
+   "p3 cbr 325000",
+   "p4 cbr 600000",
+   "p5 f",
+   "p6 f",
+   "p7 f",
+   "p1 f",
+   "p2 cc",
+   "p3 cc",
+   "d db 7s6s5c",
+   "p2 cbr 1155000",
+   "p4 f",
+   "d db 8d",
+   "d db Ah"
+  ],
+  "pot": 3040000,
+  "error": null
+ },
+ {
+  "time": "1:10:30",
+  "variant": "NT",
+  "players": [
+   "FLEISCHER",
+   "COLEMAN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN"
+  ],
+  "starting_stacks": [
+   4025000,
+   1155000,
+   5175000,
+   5455000,
+   6610000,
+   2230000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 As2h",
+   "d dh p2 Th4c",
+   "d dh p3 8h6h",
+   "d dh p4 7c3d",
+   "d dh p5 7d5d",
+   "d dh p6 4s2d",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 320000",
+   "p6 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 720000,
+  "error": null
+ },
+ {
+  "time": "1:11:24",
+  "variant": "NT",
+  "players": [
+   "COLEMAN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER"
+  ],
+  "starting_stacks": [
+   835000,
+   5175000,
+   5455000,
+   7010000,
+   2230000,
+   3945000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Kh8s",
+   "d dh p2 KsJh",
+   "d dh p5 AsAd",
+   "d dh p6 5h3s",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 320000",
+   "p6 f",
+   "p1 f",
+   "p2 cc",
+   "d db 2s7hQc",
+   "p2 cc",
+   "p5 cbr 180000",
+   "p2 f"
+  ],
+  "pot": 1060000,
+  "error": null
+ },
+ {
+  "time": "1:13:54",
+  "variant": "NT",
+  "players": [
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER",
+   "COLEMAN"
+  ],
+  "starting_stacks": [
+   4695000,
+   5455000,
+   7010000,
+   2790000,
+   3945000,
+   755000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 4h3d",
+   "d dh p2 Jd6s",
+   "d dh p3 9c2s",
+   "d dh p4 8c5h",
+   "d dh p5 8h2c",
+   "d dh p6 Qs3c",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 f"
+  ],
+  "pot": 400000,
+  "error": null
+ },
+ {
+  "time": "1:15:06",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER",
+   "COLEMAN",
+   "PASTORE"
+  ],
+  "starting_stacks": [
+   5535000,
+   7010000,
+   2790000,
+   3945000,
+   755000,
+   4615000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 QhTs",
+   "d dh p2 QsTd",
+   "d dh p3 9d4h",
+   "d dh p4 7h4s",
+   "d dh p5 9s6s",
+   "d dh p6 Jc8s",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 7sAc6c",
+   "p1 cc",
+   "p2 cc",
+   "d db 2h",
+   "p1 cc",
+   "p2 cc",
+   "d db 8h",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 480000,
+  "error": null
+ },
+ {
+  "time": "1:17:48",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER",
+   "COLEMAN",
+   "PASTORE",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   6930000,
+   2790000,
+   3945000,
+   755000,
+   4615000,
+   5615000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 9d5c",
+   "d dh p2 7c2h",
+   "d dh p3 Ad6d",
+   "d dh p4 AsKs",
+   "d dh p5 Ts7h",
+   "d dh p6 Kd2c",
+   "p3 f",
+   "p4 cbr 755000",
+   "p5 f",
+   "p6 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1155000,
+  "error": null
+ },
+ {
+  "time": "1:19:36",
+  "variant": "NT",
+  "players": [
+   "YIN",
+   "FLEISCHER",
+   "COLEMAN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   2470000,
+   3945000,
+   1155000,
+   4615000,
+   5615000,
+   6850000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 6s4s",
+   "d dh p2 Th8h",
+   "d dh p3 As9h",
+   "d dh p4 4h4c",
+   "d dh p5 AhJh",
+   "d dh p6 Qs2h",
+   "p3 cbr 725000",
+   "p4 f",
+   "p5 cc",
+   "p6 f",
+   "p1 f",
+   "p2 f",
+   "d db 6h5d2d",
+   "p3 cc",
+   "p5 cbr 430000",
+   "p3 cc",
+   "d db Ac",
+   "d db Qd"
+  ],
+  "pot": 2710000,
+  "error": null
+ },
+ {
+  "time": "1:24:36",
+  "variant": "NT",
+  "players": [
+   "FLEISCHER",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN"
+  ],
+  "starting_stacks": [
+   3625000,
+   4615000,
+   7170000,
+   6850000,
+   2390000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 QcJs",
+   "d dh p2 QsTd",
+   "d dh p3 KcTs",
+   "d dh p5 9h2d",
+   "p3 cbr 320000",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 9d6d6s",
+   "p2 cc",
+   "p3 cbr 200000",
+   "p2 f"
+  ],
+  "pot": 1080000,
+  "error": null
+ },
+ {
+  "time": "1:27:36",
+  "variant": "NT",
+  "players": [
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER"
+  ],
+  "starting_stacks": [
+   4135000,
+   7730000,
+   6850000,
+   2390000,
+   3545000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 AdKd",
+   "d dh p2 AsTh",
+   "d dh p3 4h2s",
+   "d dh p4 6s5d",
+   "d dh p5 Qd9c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 400000",
+   "p1 cbr 1200000",
+   "p2 f",
+   "p5 f"
+  ],
+  "pot": 1920000,
+  "error": null
+ },
+ {
+  "time": "1:30:36",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "FLEISCHER",
+   "PASTORE"
+  ],
+  "starting_stacks": [
+   7410000,
+   6850000,
+   2390000,
+   3145000,
+   4855000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Ts4s",
+   "d dh p2 Kd5s",
+   "d dh p3 9h8d",
+   "d dh p4 Ad9s",
+   "d dh p5 9d4d",
+   "p3 f",
+   "p4 cbr 400000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 8hTc5c",
+   "p2 cc",
+   "p4 cc",
+   "d db 5d",
+   "p2 cbr 600000",
+   "p4 cbr 2745000",
+   "p2 cc",
+   "d db Kc"
+  ],
+  "pot": 6530000,
+  "error": null
+ },
+ {
+  "time": "1:34:30",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "YIN",
+   "PASTORE",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   10075000,
+   2390000,
+   4855000,
+   7330000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 5d3d",
+   "d dh p2 QdTd",
+   "d dh p3 Jh7h",
+   "d dh p4 2s2h",
+   "p3 f",
+   "p4 cbr 320000",
+   "p1 f",
+   "p2 cbr 2230000",
+   "p4 cc",
+   "d db 9hTcQc",
+   "d db 5s",
+   "d db 7c"
+  ],
+  "pot": 4700000,
+  "error": null
+ },
+ {
+  "time": "1:39:42",
+  "variant": "NT",
+  "players": [
+   "YIN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   4700000,
+   4855000,
+   5100000,
+   9995000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 7c4h",
+   "d dh p2 Qh5s",
+   "d dh p3 7d5c",
+   "d dh p4 As8d",
+   "p3 f",
+   "p4 cbr 320000",
+   "p1 f",
+   "p2 cbr 900000",
+   "p4 f"
+  ],
+  "pot": 1460000,
+  "error": null
+ },
+ {
+  "time": "1:42:48",
+  "variant": "NT",
+  "players": [
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN"
+  ],
+  "starting_stacks": [
+   5255000,
+   5100000,
+   9675000,
+   4620000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 8s3h",
+   "d dh p2 JcTc",
+   "d dh p3 Qc5c",
+   "d dh p4 Ts3c",
+   "p3 cbr 320000",
+   "p4 f",
+   "p1 f",
+   "p2 cc",
+   "d db AdQs9d",
+   "p2 cc",
+   "p3 cbr 480000",
+   "p2 cc",
+   "d db 5h",
+   "p2 cc",
+   "p3 cbr 4140000",
+   "p2 f"
+  ],
+  "pot": 5980000,
+  "error": null
+ },
+ {
+  "time": "1:46:42",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "PASTORE"
+  ],
+  "starting_stacks": [
+   4140000,
+   10715000,
+   4620000,
+   5175000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Ks3d",
+   "d dh p2 Ad9h",
+   "d dh p3 7s7c",
+   "d dh p4 Tc2h",
+   "p3 cbr 320000",
+   "p4 f",
+   "p1 f",
+   "p2 cc",
+   "d db 8cTdQd",
+   "p2 cc",
+   "p3 cc",
+   "d db 4h",
+   "p2 cbr 400000",
+   "p3 f"
+  ],
+  "pot": 1280000,
+  "error": null
+ },
+ {
+  "time": "1:49:54",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "YIN",
+   "PASTORE",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   11115000,
+   4300000,
+   5175000,
+   4060000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 AcTh",
+   "d dh p2 Qh2d",
+   "d dh p3 Ah9c",
+   "d dh p4 6s5h",
+   "p3 cbr 325000",
+   "p4 f",
+   "p1 cbr 900000",
+   "p2 f",
+   "p3 cbr 1500000",
+   "p1 f"
+  ],
+  "pot": 2720000,
+  "error": null
+ },
+ {
+  "time": "1:53:18",
+  "variant": "NT",
+  "players": [
+   "YIN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   3980000,
+   6395000,
+   4060000,
+   10215000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 6h2s",
+   "d dh p2 3h2d",
+   "d dh p4 Ts7d",
+   "p3 f",
+   "p4 cbr 320000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 720000,
+  "error": null
+ },
+ {
+  "time": "1:54:24",
+  "variant": "NT",
+  "players": [
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN"
+  ],
+  "starting_stacks": [
+   6075000,
+   4060000,
+   10615000,
+   3900000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Ts2h",
+   "d dh p2 AsAh",
+   "d dh p3 KdJc",
+   "d dh p4 Tc6d",
+   "p3 cbr 320000",
+   "p4 f",
+   "p1 f",
+   "p2 cbr 900000",
+   "p3 f"
+  ],
+  "pot": 1460000,
+  "error": null
+ },
+ {
+  "time": "1:57:12",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "PASTORE"
+  ],
+  "starting_stacks": [
+   4460000,
+   10295000,
+   3900000,
+   5995000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 7c3h",
+   "d dh p2 KsTc",
+   "d dh p3 As2s",
+   "d dh p4 Td6h",
+   "p3 cbr 320000",
+   "p4 f",
+   "p1 f",
+   "p2 cc",
+   "d db 9h8d6d",
+   "p2 cbr 400000",
+   "p3 f"
+  ],
+  "pot": 1280000,
+  "error": null
+ },
+ {
+  "time": "1:58:42",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "YIN",
+   "PASTORE",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   10695000,
+   3580000,
+   5995000,
+   4380000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 8h8d",
+   "d dh p2 Kh3d",
+   "d dh p3 7d5h",
+   "d dh p4 9c4c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 3420000",
+   "p2 f"
+  ],
+  "pot": 3740000,
+  "error": null
+ },
+ {
+  "time": "2:00:00",
+  "variant": "NT",
+  "players": [
+   "YIN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   3260000,
+   5995000,
+   4380000,
+   11015000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Jd9d",
+   "d dh p2 Js5d",
+   "d dh p3 Qd4s",
+   "d dh p4 AsJc",
+   "p3 f",
+   "p4 cbr 320000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 720000,
+  "error": null
+ },
+ {
+  "time": "2:04:48",
+  "variant": "NT",
+  "players": [
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN"
+  ],
+  "starting_stacks": [
+   5675000,
+   4375000,
+   11400000,
+   3200000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Qh4d",
+   "d dh p2 AsKh",
+   "d dh p3 Td3s",
+   "d dh p4 Kd2c",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 550000",
+   "p2 cbr 1175000",
+   "p1 f"
+  ],
+  "pot": 1925000,
+  "error": null
+ },
+ {
+  "time": "2:07:24",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "PASTORE"
+  ],
+  "starting_stacks": [
+   4925000,
+   11400000,
+   3200000,
+   5125000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Qs5s",
+   "d dh p2 6s2d",
+   "d dh p3 Ad3h",
+   "d dh p4 9c8h",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cbr 700000",
+   "p1 f"
+  ],
+  "pot": 1100000,
+  "error": null
+ },
+ {
+  "time": "2:09:06",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "YIN",
+   "PASTORE",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   11600000,
+   3200000,
+   5125000,
+   4725000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 QhJh",
+   "d dh p2 Ah6d",
+   "d dh p3 6h2h",
+   "d dh p4 3h3d",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 3000000",
+   "p2 f"
+  ],
+  "pot": 3400000,
+  "error": null
+ },
+ {
+  "time": "2:10:48",
+  "variant": "NT",
+  "players": [
+   "YIN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   2800000,
+   5125000,
+   4725000,
+   12000000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 8d4c",
+   "d dh p2 8s5s",
+   "d dh p3 As7c",
+   "d dh p4 Js7d",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 500000,
+  "error": null
+ },
+ {
+  "time": "2:12:00",
+  "variant": "NT",
+  "players": [
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN"
+  ],
+  "starting_stacks": [
+   5225000,
+   4725000,
+   12000000,
+   2700000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 5s4d",
+   "d dh p2 Ts3h",
+   "d dh p3 Ah8s",
+   "d dh p4 4c3d",
+   "p3 cbr 400000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "2:12:54",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "PASTORE"
+  ],
+  "starting_stacks": [
+   4325000,
+   12500000,
+   2700000,
+   5125000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 3s3d",
+   "d dh p2 KsJh",
+   "d dh p3 9c8h",
+   "d dh p4 Js7c",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cbr 4325000",
+   "p1 f"
+  ],
+  "pot": 4725000,
+  "error": null
+ },
+ {
+  "time": "2:14:30",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "YIN",
+   "PASTORE",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   12700000,
+   2700000,
+   5125000,
+   4125000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 3d2c",
+   "d dh p2 Ac6c",
+   "d dh p3 Kh3s",
+   "d dh p4 KdTs",
+   "p3 f",
+   "p4 cbr 400000",
+   "p1 f",
+   "p2 cc",
+   "d db JsTc7h",
+   "p2 cc",
+   "p4 cc",
+   "d db Qc",
+   "p2 cc",
+   "p4 cc",
+   "d db 7d",
+   "p2 cc",
+   "p4 cc"
+  ],
+  "pot": 1100000,
+  "error": null
+ },
+ {
+  "time": "2:17:48",
+  "variant": "NT",
+  "players": [
+   "YIN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   2100000,
+   5125000,
+   4825000,
+   12600000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Qh2c",
+   "d dh p2 AcJs",
+   "d dh p4 6c5h",
+   "p3 f",
+   "p4 cbr 400000",
+   "p1 f",
+   "p2 cbr 4925000",
+   "p4 f"
+  ],
+  "pot": 5625000,
+  "error": null
+ },
+ {
+  "time": "2:19:24",
+  "variant": "NT",
+  "players": [
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN"
+  ],
+  "starting_stacks": [
+   5625000,
+   4825000,
+   12200000,
+   2000000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 JcTc",
+   "d dh p2 Ah3s",
+   "d dh p3 Ks2d",
+   "d dh p4 7d2h",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 7c9h9c",
+   "p1 cc",
+   "p2 cc",
+   "d db 9s",
+   "p1 cc",
+   "p2 cc",
+   "d db Th",
+   "p1 cbr 400000",
+   "p2 cc"
+  ],
+  "pot": 1400000,
+  "error": null
+ },
+ {
+  "time": "2:23:24",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "PASTORE"
+  ],
+  "starting_stacks": [
+   4025000,
+   12200000,
+   2000000,
+   6425000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Qs5s",
+   "d dh p2 6d4d",
+   "d dh p3 Js9c",
+   "d dh p4 Qh3h",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db AhAcJh",
+   "p1 cc",
+   "p2 cc",
+   "d db 4h",
+   "p1 cc",
+   "p2 cc",
+   "d db 6h",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 600000,
+  "error": null
+ },
+ {
+  "time": "2:26:08",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "YIN",
+   "PASTORE",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   12400000,
+   2000000,
+   6425000,
+   3825000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 6s5h",
+   "d dh p2 3h2h",
+   "d dh p3 Ac2d",
+   "d dh p4 9c6c",
+   "p3 cbr 400000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "2:26:42",
+  "variant": "NT",
+  "players": [
+   "YIN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   1600000,
+   6925000,
+   3825000,
+   12300000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Qh5s",
+   "d dh p2 Jh7h",
+   "d dh p3 JcTs",
+   "d dh p4 Qc9s",
+   "p3 f",
+   "p4 cbr 400000",
+   "p1 f",
+   "p2 cc",
+   "d db 7dKs7c",
+   "p2 cc",
+   "p4 cbr 250000",
+   "p2 cbr 750000",
+   "p4 f"
+  ],
+  "pot": 2100000,
+  "error": null
+ },
+ {
+  "time": "2:29:00",
+  "variant": "NT",
+  "players": [
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN"
+  ],
+  "starting_stacks": [
+   7675000,
+   3825000,
+   11650000,
+   1500000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 As4s",
+   "d dh p2 6h3d",
+   "d dh p3 Kh9d",
+   "d dh p4 Qs9s",
+   "p3 cbr 400000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "2:30:24",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "PASTORE"
+  ],
+  "starting_stacks": [
+   3425000,
+   12150000,
+   1500000,
+   7575000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Ts8d",
+   "d dh p2 Tc5c",
+   "d dh p3 2d2c",
+   "d dh p4 Qd2h",
+   "p3 cbr 1000000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1500000,
+  "error": null
+ },
+ {
+  "time": "2:31:36",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "YIN",
+   "PASTORE",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   11750000,
+   2000000,
+   7575000,
+   3325000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 7s3h",
+   "d dh p2 Kc4d",
+   "d dh p3 QcTh",
+   "d dh p4 Jc6s",
+   "p3 cbr 400000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "2:32:36",
+  "variant": "NT",
+  "players": [
+   "YIN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   1600000,
+   8075000,
+   3325000,
+   11650000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Qh5h",
+   "d dh p2 Js3s",
+   "d dh p3 6c4h",
+   "d dh p4 AcQs",
+   "p3 f",
+   "p4 cbr 400000",
+   "p1 f",
+   "p2 cc",
+   "d db 6d3c6h",
+   "p2 cc",
+   "p4 cc",
+   "d db 8h",
+   "p2 cbr 300000",
+   "p4 cc",
+   "d db 4d",
+   "p2 cc",
+   "p4 cc"
+  ],
+  "pot": 1700000,
+  "error": null
+ },
+ {
+  "time": "2:36:06",
+  "variant": "NT",
+  "players": [
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN"
+  ],
+  "starting_stacks": [
+   8875000,
+   3325000,
+   10950000,
+   1500000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 9s9h",
+   "d dh p2 Qd9c",
+   "d dh p3 AhAd",
+   "p3 cbr 400000",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 4s7h5s",
+   "p1 cc",
+   "p2 cc",
+   "p3 cbr 500000",
+   "p1 cc",
+   "p2 f",
+   "d db 4h",
+   "p1 cc",
+   "p3 cbr 2000000",
+   "p1 cc",
+   "d db 6s",
+   "p1 cc",
+   "p3 cc"
+  ],
+  "pot": 6400000,
+  "error": null
+ },
+ {
+  "time": "2:40:18",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "PASTORE"
+  ],
+  "starting_stacks": [
+   2725000,
+   14450000,
+   1500000,
+   5975000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 8h4h",
+   "d dh p4 8d3c",
+   "p3 f",
+   "p4 f",
+   "p1 f"
+  ],
+  "pot": 500000,
+  "error": null
+ },
+ {
+  "time": "2:41:18",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "YIN",
+   "PASTORE",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   14550000,
+   1500000,
+   5975000,
+   2625000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Th4d",
+   "d dh p2 AcKh",
+   "d dh p3 Ts9d",
+   "d dh p4 2s2h",
+   "p3 f",
+   "p4 cbr 2625000",
+   "p1 f",
+   "p2 cc",
+   "d db Ad8s3d",
+   "d db 6d",
+   "d db 5c"
+  ],
+  "pot": 3125000,
+  "error": null
+ },
+ {
+  "time": "2:43:48",
+  "variant": "NT",
+  "players": [
+   "YIN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   2900000,
+   5975000,
+   1325000,
+   14450000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Ah2h",
+   "d dh p2 4d2s",
+   "d dh p3 7h5s",
+   "d dh p4 3s3h",
+   "p3 f",
+   "p4 cbr 5775000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 6275000,
+  "error": null
+ },
+ {
+  "time": "2:45:30",
+  "variant": "NT",
+  "players": [
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN"
+  ],
+  "starting_stacks": [
+   5575000,
+   1325000,
+   14950000,
+   2800000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 8s6h",
+   "d dh p2 JsJh",
+   "d dh p3 Jd4s",
+   "d dh p4 Jc6d",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 1125000",
+   "p2 cc",
+   "d db KsAcKd",
+   "d db 7c",
+   "d db 7s"
+  ],
+  "pot": 2450000,
+  "error": null
+ },
+ {
+  "time": "2:47:24",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "PASTORE"
+  ],
+  "starting_stacks": [
+   2450000,
+   14950000,
+   2800000,
+   4450000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 9c4d",
+   "d dh p2 8h2s",
+   "d dh p3 9s8s",
+   "d dh p4 Qh8d",
+   "p3 cbr 400000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 900000,
+  "error": null
+ },
+ {
+  "time": "2:48:48",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "YIN",
+   "PASTORE",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   14550000,
+   3300000,
+   4450000,
+   2350000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Ac7c",
+   "d dh p2 Jh7s",
+   "d dh p3 9h4h",
+   "d dh p4 Jd6h",
+   "p3 f",
+   "p4 f",
+   "p1 cbr 3100000",
+   "p2 f"
+  ],
+  "pot": 3500000,
+  "error": null
+ },
+ {
+  "time": "2:49:42",
+  "variant": "NT",
+  "players": [
+   "YIN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   2900000,
+   4450000,
+   2350000,
+   14950000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 AhKh",
+   "d dh p2 Kd2c",
+   "d dh p3 Qc9h",
+   "d dh p4 Jh5d",
+   "p3 f",
+   "p4 f",
+   "p1 cc",
+   "p2 cbr 450000",
+   "p1 cbr 700000",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "2:52:54",
+  "variant": "NT",
+  "players": [
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN"
+  ],
+  "starting_stacks": [
+   3800000,
+   2350000,
+   14950000,
+   3550000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Ts2s",
+   "d dh p2 Kd8c",
+   "d dh p3 Jh2h",
+   "d dh p4 KsTc",
+   "p3 f",
+   "p4 cbr 400000",
+   "p1 f",
+   "p2 cc",
+   "d db Ac8s5d",
+   "p2 cc",
+   "p4 cbr 200000",
+   "p2 cc",
+   "d db 3d",
+   "p2 cc",
+   "p4 cbr 350000",
+   "p2 cc",
+   "d db Ad",
+   "p2 cc",
+   "p4 cbr 1200000",
+   "p2 cc"
+  ],
+  "pot": 4600000,
+  "error": null
+ },
+ {
+  "time": "3:03:34",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "YIN",
+   "PASTORE",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   14950000,
+   1400000,
+   3700000,
+   9200000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Qh4d",
+   "d dh p2 Ts9s",
+   "d dh p3 7h2c",
+   "d dh p4 KcTd",
+   "p3 f",
+   "p4 cbr 500000",
+   "p1 f",
+   "p2 cc",
+   "d db 3hQdKd",
+   "p2 cc",
+   "p4 cbr 200000",
+   "p2 f"
+  ],
+  "pot": 1500000,
+  "error": null
+ },
+ {
+  "time": "3:05:18",
+  "variant": "NT",
+  "players": [
+   "YIN",
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   700000,
+   3700000,
+   10000000,
+   14850000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 8d3h",
+   "d dh p2 8s2c",
+   "d dh p3 Ad4h",
+   "d dh p4 TdTc",
+   "p3 f",
+   "p4 cbr 500000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 1125000,
+  "error": null
+ },
+ {
+  "time": "3:05:42",
+  "variant": "NT",
+  "players": [
+   "PASTORE",
+   "CONNIFF",
+   "TASYUREK",
+   "YIN"
+  ],
+  "starting_stacks": [
+   3200000,
+   10000000,
+   15475000,
+   575000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 9s4d",
+   "d dh p2 Jc9h",
+   "d dh p3 Ad2c",
+   "d dh p4 As5h",
+   "p3 cbr 9750000",
+   "p4 f",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 10375000,
+  "error": null
+ },
+ {
+  "time": "3:06:30",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK",
+   "YIN",
+   "PASTORE"
+  ],
+  "starting_stacks": [
+   9500000,
+   16100000,
+   575000,
+   3075000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 9d3s",
+   "d dh p2 Tc8d",
+   "d dh p3 Ah5c",
+   "d dh p4 QcTd",
+   "p3 cbr 500000",
+   "p4 f",
+   "p1 f",
+   "p2 cbr 575000",
+   "p3 cc",
+   "d db KdAd4s",
+   "d db Qh"
+  ],
+  "pot": 1525000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "3:09:36",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "YIN",
+   "PASTORE",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   15675000,
+   1525000,
+   3075000,
+   8975000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 QsJs",
+   "d dh p2 6c5h",
+   "d dh p3 4d4c",
+   "d dh p4 Th8c",
+   "p3 cbr 1500000",
+   "p4 f",
+   "p1 cbr 3075000",
+   "p2 f",
+   "p3 cc",
+   "d db 8sJh3d",
+   "d db 3h",
+   "d db 5c"
+  ],
+  "pot": 6650000,
+  "error": null
+ },
+ {
+  "time": "3:12:54",
+  "variant": "NT",
+  "players": [
+   "YIN",
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   1025000,
+   8975000,
+   19250000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 QsJd",
+   "d dh p2 QcTc",
+   "d dh p3 Js7h",
+   "p3 cbr 8725000",
+   "p1 cc",
+   "p2 f",
+   "d db 8cKcJc",
+   "d db 6d",
+   "d db 5h"
+  ],
+  "pot": 10250000,
+  "error": null
+ },
+ {
+  "time": "3:14:30",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK",
+   "YIN"
+  ],
+  "starting_stacks": [
+   8475000,
+   18225000,
+   2550000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 5h3h",
+   "d dh p2 Ah9c",
+   "d dh p3 Ac2h",
+   "p3 cbr 1500000",
+   "p1 f",
+   "p2 cbr 2550000",
+   "p3 cc",
+   "d db JsJc6c",
+   "d db 8s",
+   "d db 7c"
+  ],
+  "pot": 5475000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "3:19:46",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   20900000,
+   3750000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 4s4d",
+   "d dh p2 4c2h",
+   "p2 f"
+  ],
+  "pot": 625000,
+  "error": null
+ },
+ {
+  "time": "3:20:00",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   3625000,
+   21025000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 JhTs",
+   "d dh p2 Jc3s",
+   "p2 cc",
+   "p1 cc",
+   "d db 2c7c9d",
+   "p1 cc",
+   "p2 cbr 250000",
+   "p1 cc",
+   "d db 4c",
+   "p1 cc",
+   "p2 cc",
+   "d db As",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 1250000,
+  "error": null
+ },
+ {
+  "time": "3:22:54",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   20525000,
+   4125000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Ad3d",
+   "d dh p2 Qh7s",
+   "p2 cc",
+   "p1 cbr 4125000",
+   "p2 f"
+  ],
+  "pot": 4625000,
+  "error": null
+ },
+ {
+  "time": "3:23:54",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   3875000,
+   20775000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Jh9c",
+   "d dh p2 QhTc",
+   "p2 cbr 3625000",
+   "p1 f"
+  ],
+  "pot": 4125000,
+  "error": null
+ },
+ {
+  "time": "3:24:48",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   21275000,
+   3375000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Ac7s",
+   "d dh p2 Kc5s",
+   "p2 cbr 3375000",
+   "p1 cc",
+   "d db 4d2c5h",
+   "d db Qh"
+  ],
+  "pot": 7000000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "3:27:00",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   7000000,
+   17650000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 6h2c",
+   "d dh p2 6d5s",
+   "p2 cbr 500000",
+   "p1 f"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "3:28:36",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   18150000,
+   6500000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Kh3c",
+   "d dh p2 AhAc",
+   "p2 cbr 575000",
+   "p1 cc",
+   "d db 7sTh8h",
+   "p1 cc",
+   "p2 cbr 425000",
+   "p1 f"
+  ],
+  "pot": 1825000,
+  "error": null
+ },
+ {
+  "time": "3:30:30",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   7325000,
+   17325000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 8c3c",
+   "d dh p2 6s3h",
+   "p2 f"
+  ],
+  "pot": 625000,
+  "error": null
+ },
+ {
+  "time": "3:31:18",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   17200000,
+   7450000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 4d3c",
+   "d dh p2 5h4h",
+   "p2 cc",
+   "p1 cc",
+   "d db TsKhQc",
+   "p1 cc",
+   "p2 cbr 250000",
+   "p1 f"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "3:32:42",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   7950000,
+   16700000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 As6d",
+   "d dh p2 7c2d",
+   "p2 f"
+  ],
+  "pot": 625000,
+  "error": null
+ },
+ {
+  "time": "3:33:30",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   16575000,
+   8075000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 AdQs",
+   "d dh p2 KdTc",
+   "p2 cc",
+   "p1 cbr 750000",
+   "p2 cc",
+   "d db 4cTh3c",
+   "p1 cbr 350000",
+   "p2 cc",
+   "d db 2c",
+   "p1 cbr 1250000",
+   "p2 cc",
+   "d db Qd",
+   "p1 cbr 5725000",
+   "p2 f"
+  ],
+  "pot": 10675000,
+  "error": null
+ },
+ {
+  "time": "3:39:54",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   5725000,
+   18925000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Td6h",
+   "d dh p2 Jc8c",
+   "p2 cbr 575000",
+   "p1 cc",
+   "d db 8s8dKd",
+   "p1 cc",
+   "p2 cbr 350000",
+   "p1 f"
+  ],
+  "pot": 1750000,
+  "error": null
+ },
+ {
+  "time": "3:42:48",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   19750000,
+   4900000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 AsTs",
+   "d dh p2 KsTd",
+   "p2 cc",
+   "p1 cbr 4900000",
+   "p2 cc",
+   "d db Kh5h3d",
+   "d db 8c"
+  ],
+  "pot": 10050000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "3:46:02",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   10050000,
+   14600000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 6h3h",
+   "d dh p2 QsJs",
+   "p2 cbr 575000",
+   "p1 cc",
+   "d db 4c2s6s",
+   "p1 cc",
+   "p2 cbr 800000",
+   "p1 cc",
+   "d db 5c",
+   "p1 cc",
+   "p2 cc",
+   "d db 4d",
+   "p1 cbr 2400000",
+   "p2 f"
+  ],
+  "pot": 5400000,
+  "error": null
+ },
+ {
+  "time": "3:49:06",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   13225000,
+   11425000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Qs2s",
+   "d dh p2 Tc5c",
+   "p2 cc",
+   "p1 cc",
+   "d db Kh7hKs",
+   "p1 cc",
+   "p2 cbr 250000",
+   "p1 cc",
+   "d db 9s",
+   "p1 cc",
+   "p2 cc",
+   "d db 4c",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 1250000,
+  "error": null
+ },
+ {
+  "time": "3:51:00",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   10925000,
+   13725000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 AdKc",
+   "d dh p2 Ah7d",
+   "p2 cbr 575000",
+   "p1 cbr 1700000",
+   "p2 f"
+  ],
+  "pot": 2525000,
+  "error": null
+ },
+ {
+  "time": "3:52:36",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   13150000,
+   11500000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Qd5h",
+   "d dh p2 8d2h",
+   "p2 f"
+  ],
+  "pot": 625000,
+  "error": null
+ },
+ {
+  "time": "3:53:06",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   11375000,
+   13275000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Js4c",
+   "d dh p2 Td5d",
+   "p2 cc",
+   "p1 cc",
+   "d db AcQs5s",
+   "p1 cc",
+   "p2 cbr 250000",
+   "p1 cc",
+   "d db 8s",
+   "p1 cc",
+   "p2 cc",
+   "d db 7c",
+   "p1 cbr 1500000",
+   "p2 cc"
+  ],
+  "pot": 4250000,
+  "error": null
+ },
+ {
+  "time": "3:55:30",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   15525000,
+   9125000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 AcQs",
+   "d dh p2 As9c",
+   "p2 cc",
+   "p1 cbr 750000",
+   "p2 cc",
+   "d db KhKd7h",
+   "p1 cc",
+   "p2 cc",
+   "d db Ad",
+   "p1 cc",
+   "p2 cbr 550000",
+   "p1 cc",
+   "d db Ts",
+   "p1 cc",
+   "p2 cbr 1300000",
+   "p1 cc"
+  ],
+  "pot": 5450000,
+  "error": null
+ },
+ {
+  "time": "3:58:54",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   6525000,
+   18125000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 AhTs",
+   "d dh p2 3s2d",
+   "p2 cc",
+   "p1 cbr 550000",
+   "p2 f"
+  ],
+  "pot": 1050000,
+  "error": null
+ },
+ {
+  "time": "3:59:54",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   17875000,
+   6775000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 JhTs",
+   "d dh p2 Jc9c",
+   "p2 cc",
+   "p1 cc",
+   "d db 4dQsKd",
+   "p1 cc",
+   "p2 cbr 250000",
+   "p1 cc",
+   "d db 8d",
+   "p1 cc",
+   "p2 cbr 750000",
+   "p1 f"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "4:02:00",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   7525000,
+   17125000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Kh5h",
+   "d dh p2 Ad3d",
+   "p2 cc",
+   "p1 cc",
+   "d db 2dJc6c",
+   "p1 cc",
+   "p2 cbr 250000",
+   "p1 f"
+  ],
+  "pot": 1000000,
+  "error": null
+ },
+ {
+  "time": "4:03:06",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   17625000,
+   7025000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Jd2d",
+   "d dh p2 4c3c",
+   "p2 cbr 575000",
+   "p1 cc",
+   "d db Th9hAs",
+   "p1 cc",
+   "p2 cbr 400000",
+   "p1 f"
+  ],
+  "pot": 1800000,
+  "error": null
+ },
+ {
+  "time": "4:04:24",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   7850000,
+   16800000
+  ],
+  "antes": [
+   0,
+   250000
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 Ks6h",
+   "d dh p2 8c5h",
+   "p2 cc",
+   "p1 cc",
+   "d db Td7sAs",
+   "p1 cc",
+   "p2 cbr 250000",
+   "p1 cc",
+   "d db 7h",
+   "p1 cc",
+   "p2 cc",
+   "d db Ad",
+   "p1 cbr 375000",
+   "p2 f"
+  ],
+  "pot": 1625000,
+  "error": null
+ },
+ {
+  "time": "4:07:54",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   16400000,
+   8250000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 8s5c",
+   "d dh p2 Td6h",
+   "p2 cbr 700000",
+   "p1 f"
+  ],
+  "pot": 1300000,
+  "error": null
+ },
+ {
+  "time": "4:08:12",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   8850000,
+   15800000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Jc8s",
+   "d dh p2 AhQd",
+   "p2 cc",
+   "p1 cc",
+   "d db 2d3cTs",
+   "p1 cc",
+   "p2 cbr 300000",
+   "p1 f"
+  ],
+  "pot": 1200000,
+  "error": null
+ },
+ {
+  "time": "4:09:24",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   16400000,
+   8250000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 9d2s",
+   "d dh p2 Ad4h",
+   "p2 cc",
+   "p1 cc",
+   "d db Qs3sTd",
+   "p1 cc",
+   "p2 cbr 300000",
+   "p1 f"
+  ],
+  "pot": 1200000,
+  "error": null
+ },
+ {
+  "time": "4:10:36",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   8850000,
+   15800000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Qh7d",
+   "d dh p2 8d2s",
+   "p2 f"
+  ],
+  "pot": 750000,
+  "error": null
+ },
+ {
+  "time": "4:11:12",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   15650000,
+   9000000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 8h7d",
+   "d dh p2 Tc6h",
+   "p2 cc",
+   "p1 cc",
+   "d db 4h8d7h",
+   "p1 cc",
+   "p2 cbr 450000",
+   "p1 cbr 1500000",
+   "p2 cc",
+   "d db 3s",
+   "p1 cbr 1500000",
+   "p2 cc",
+   "d db Kc",
+   "p1 cbr 5700000",
+   "p2 f"
+  ],
+  "pot": 12600000,
+  "error": null
+ },
+ {
+  "time": "4:15:18",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   5700000,
+   18950000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 As6c",
+   "d dh p2 Th8h",
+   "p2 cc",
+   "p1 cbr 5400000",
+   "p2 f"
+  ],
+  "pot": 6000000,
+  "error": null
+ },
+ {
+  "time": "4:16:18",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   18650000,
+   6000000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 QdJc",
+   "d dh p2 7c4c",
+   "p2 cc",
+   "p1 cbr 6000000",
+   "p2 f"
+  ],
+  "pot": 6600000,
+  "error": null
+ },
+ {
+  "time": "4:17:24",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   5700000,
+   18950000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 3s2c",
+   "d dh p2 Tc6s",
+   "p2 cc",
+   "p1 cbr 750000",
+   "p2 f"
+  ],
+  "pot": 1350000,
+  "error": null
+ },
+ {
+  "time": "4:18:24",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   18650000,
+   6000000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Jd8c",
+   "d dh p2 Ac6c",
+   "p2 cc",
+   "p1 cc",
+   "d db AdKs4h",
+   "p1 cc",
+   "p2 cbr 300000",
+   "p1 f"
+  ],
+  "pot": 1200000,
+  "error": null
+ },
+ {
+  "time": "4:20:12",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   6600000,
+   18050000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p2 5h2s",
+   "p2 f"
+  ],
+  "pot": 750000,
+  "error": null
+ },
+ {
+  "time": "4:20:24",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   17900000,
+   6750000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 8d5h",
+   "d dh p2 Kh3c",
+   "p2 cc",
+   "p1 cc",
+   "d db Ts6dJh",
+   "p1 cc",
+   "p2 cbr 300000",
+   "p1 cbr 900000",
+   "p2 f"
+  ],
+  "pot": 2100000,
+  "error": null
+ },
+ {
+  "time": "4:22:18",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   6150000,
+   18500000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 8h3d",
+   "d dh p2 8c7d",
+   "p2 cc",
+   "p1 cc",
+   "d db Ad3cTc",
+   "p1 cc",
+   "p2 cbr 300000",
+   "p1 cc",
+   "d db Ts",
+   "p1 cc",
+   "p2 cc",
+   "d db Kd",
+   "p1 cc",
+   "p2 cbr 1000000",
+   "p1 cc"
+  ],
+  "pot": 3500000,
+  "error": null
+ },
+ {
+  "time": "4:26:00",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   16900000,
+   7750000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 As7s",
+   "d dh p2 KdKc",
+   "p2 cc",
+   "p1 cc",
+   "d db Qd7c9d",
+   "p1 cc",
+   "p2 cbr 600000",
+   "p1 cc",
+   "d db 2s",
+   "p1 cc",
+   "p2 cbr 1575000",
+   "p1 cc",
+   "d db 2d",
+   "p1 cc",
+   "p2 cbr 5275000",
+   "p1 f"
+  ],
+  "pot": 10525000,
+  "error": null
+ },
+ {
+  "time": "4:31:24",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   10525000,
+   14125000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Jh7h",
+   "d dh p2 Kh5c",
+   "p2 cbr 700000",
+   "p1 cc",
+   "d db 4d5dAs",
+   "p1 cc",
+   "p2 cbr 500000",
+   "p1 f"
+  ],
+  "pot": 2200000,
+  "error": null
+ },
+ {
+  "time": "4:33:12",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   15125000,
+   9525000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Th8d",
+   "d dh p2 Tc8s",
+   "p2 cc",
+   "p1 cc",
+   "d db 7s6h2c",
+   "p1 cc",
+   "p2 cbr 300000",
+   "p1 cc",
+   "d db Qc",
+   "p1 cc",
+   "p2 cbr 1500000",
+   "p1 f"
+  ],
+  "pot": 3000000,
+  "error": null
+ },
+ {
+  "time": "4:35:42",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   10425000,
+   14225000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 9d8c",
+   "d dh p2 5d4h",
+   "p2 cc",
+   "p1 cc",
+   "d db Ks3hKc",
+   "p1 cc",
+   "p2 cc",
+   "d db Ad",
+   "p1 cc",
+   "p2 cbr 300000",
+   "p1 f"
+  ],
+  "pot": 1200000,
+  "error": null
+ },
+ {
+  "time": "4:37:36",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   14825000,
+   9825000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 QdTh",
+   "d dh p2 6s4d",
+   "p2 cbr 700000",
+   "p1 cc",
+   "d db 8s7hJc",
+   "p1 cc",
+   "p2 cbr 425000",
+   "p1 cc",
+   "d db 3h",
+   "p1 cc",
+   "p2 cc",
+   "d db 7s",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 2550000,
+  "error": null
+ },
+ {
+  "time": "4:40:30",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   8700000,
+   15950000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Js9s",
+   "d dh p2 7s7c",
+   "p2 cc",
+   "p1 cc",
+   "d db 8s3cQh",
+   "p1 cc",
+   "p2 cc",
+   "d db Th",
+   "p1 cbr 600000",
+   "p2 f"
+  ],
+  "pot": 1500000,
+  "error": null
+ },
+ {
+  "time": "4:42:06",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   15650000,
+   9000000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Tc3h",
+   "d dh p2 Kc8s",
+   "p2 cc",
+   "p1 cc",
+   "d db Ad4hQh",
+   "p1 cc",
+   "p2 cbr 300000",
+   "p1 f"
+  ],
+  "pot": 1200000,
+  "error": null
+ },
+ {
+  "time": "4:43:30",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   9600000,
+   15050000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 3h2d",
+   "d dh p2 9s5d",
+   "p2 cc",
+   "p1 cc",
+   "d db 4c7d6h",
+   "p1 cc",
+   "p2 cbr 300000",
+   "p1 f"
+  ],
+  "pot": 1200000,
+  "error": null
+ },
+ {
+  "time": "4:44:54",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   15650000,
+   9000000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Qs8h",
+   "d dh p2 6d4h",
+   "p2 cc",
+   "p1 cc",
+   "d db Js3hAc",
+   "p1 cc",
+   "p2 cbr 300000",
+   "p1 f"
+  ],
+  "pot": 1200000,
+  "error": null
+ },
+ {
+  "time": "4:46:12",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   9600000,
+   15050000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 7c5s",
+   "d dh p2 5d2d",
+   "p2 cc",
+   "p1 cbr 1050000",
+   "p2 f"
+  ],
+  "pot": 1650000,
+  "error": null
+ },
+ {
+  "time": "4:47:12",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   14750000,
+   9900000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 AsKs",
+   "d dh p2 Qs2c",
+   "p2 cc",
+   "p1 cbr 1000000",
+   "p2 f"
+  ],
+  "pot": 1600000,
+  "error": null
+ },
+ {
+  "time": "4:48:24",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   9600000,
+   15050000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Qd7c",
+   "d dh p2 8h3d",
+   "p2 cc",
+   "p1 cc",
+   "d db Ad5c3s",
+   "p1 cc",
+   "p2 cbr 300000",
+   "p1 cc",
+   "d db Js",
+   "p1 cc",
+   "p2 cc",
+   "d db Qs",
+   "p1 cbr 750000",
+   "p2 f"
+  ],
+  "pot": 2250000,
+  "error": null
+ },
+ {
+  "time": "4:50:54",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   14450000,
+   10200000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 6s2s",
+   "d dh p2 5d5c",
+   "p2 cc",
+   "p1 cc",
+   "d db 8s4c3d",
+   "p1 cc",
+   "p2 cbr 300000",
+   "p1 cbr 900000",
+   "p2 cc",
+   "d db 3h",
+   "p1 cc",
+   "p2 cc",
+   "d db 9d",
+   "p1 cc",
+   "p2 cc"
+  ],
+  "pot": 2700000,
+  "error": null
+ },
+ {
+  "time": "4:54:18",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   11700000,
+   12950000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Th3d",
+   "d dh p2 Kc7c",
+   "p2 cc",
+   "p1 cc",
+   "d db 6cJc7d",
+   "p1 cc",
+   "p2 cbr 300000",
+   "p1 f"
+  ],
+  "pot": 1200000,
+  "error": null
+ },
+ {
+  "time": "4:55:30",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   13550000,
+   11100000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Qs7s",
+   "d dh p2 JcTs",
+   "p2 cc",
+   "p1 cc",
+   "d db 9h8h2h",
+   "p1 cc",
+   "p2 cbr 300000",
+   "p1 f"
+  ],
+  "pot": 1200000,
+  "error": null
+ },
+ {
+  "time": "4:56:48",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   11700000,
+   12950000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 AsJd",
+   "d dh p2 8s7s",
+   "p2 cc",
+   "p1 cbr 1050000",
+   "p2 cc",
+   "d db 2s5hTs",
+   "p1 cbr 600000",
+   "p2 cc",
+   "d db 6h",
+   "p1 cc",
+   "p2 cc",
+   "d db 3d",
+   "p1 cc",
+   "p2 cbr 1800000",
+   "p1 cc"
+  ],
+  "pot": 7200000,
+  "error": null
+ },
+ {
+  "time": "5:01:48",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   9500000,
+   15150000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Th9s",
+   "d dh p2 Ks9d",
+   "p2 cc",
+   "p1 cc",
+   "d db TdJd3d",
+   "p1 cc",
+   "p2 cbr 300000",
+   "p1 cc",
+   "d db Jc",
+   "p1 cc",
+   "p2 cc",
+   "d db 4d",
+   "p1 cc",
+   "p2 cbr 1000000",
+   "p1 cc"
+  ],
+  "pot": 3500000,
+  "error": null
+ },
+ {
+  "time": "5:04:42",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   17050000,
+   7600000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Ts8d",
+   "d dh p2 4d2d",
+   "p2 cc",
+   "p1 cc",
+   "d db Ad5h7c",
+   "p1 cc",
+   "p2 cbr 300000",
+   "p1 f"
+  ],
+  "pot": 1200000,
+  "error": null
+ },
+ {
+  "time": "5:05:54",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   8200000,
+   16450000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Jd5d",
+   "d dh p2 Tc8d",
+   "p2 cc",
+   "p1 cc",
+   "d db 4dTh4h",
+   "p1 cc",
+   "p2 cbr 300000",
+   "p1 f"
+  ],
+  "pot": 1200000,
+  "error": null
+ },
+ {
+  "time": "5:07:24",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   17050000,
+   7600000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 Jc7s",
+   "d dh p2 Ac6h",
+   "p2 cc",
+   "p1 cc",
+   "d db 7d7cQs",
+   "p1 cc",
+   "p2 cc",
+   "d db As",
+   "p1 cc",
+   "p2 cbr 300000",
+   "p1 cc",
+   "d db 9h",
+   "p1 cc",
+   "p2 cbr 1200000",
+   "p1 cbr 7000000",
+   "p2 f"
+  ],
+  "pot": 9700000,
+  "error": null
+ },
+ {
+  "time": "5:12:12",
+  "variant": "NT",
+  "players": [
+   "TASYUREK",
+   "CONNIFF"
+  ],
+  "starting_stacks": [
+   5800000,
+   18850000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 Qd2d",
+   "d dh p2 Qc5c",
+   "p2 cbr 5400000",
+   "p1 f"
+  ],
+  "pot": 6200000,
+  "error": null
+ },
+ {
+  "time": "5:13:06",
+  "variant": "NT",
+  "players": [
+   "CONNIFF",
+   "TASYUREK"
+  ],
+  "starting_stacks": [
+   19650000,
+   5000000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 ThTc",
+   "d dh p2 Jd9d",
+   "p2 cbr 5000000",
+   "p1 cc",
+   "d db 4cKs7s",
+   "d db 5d",
+   "d db 8c"
+  ],
+  "pot": 10400000,
+  "error": null
+ }
+]

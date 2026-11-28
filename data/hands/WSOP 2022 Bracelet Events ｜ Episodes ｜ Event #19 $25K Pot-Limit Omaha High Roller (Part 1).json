@@ -1,0 +1,691 @@
+[
+ {
+  "time": "0:02:20",
+  "variant": "PO",
+  "players": [
+   "BALL",
+   "LI",
+   "ARIEH",
+   "STEIN",
+   "BRANDES"
+  ],
+  "starting_stacks": [
+   5300000,
+   6350000,
+   8900000,
+   5875000,
+   13175000
+  ],
+  "antes": [
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   200000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 KhQdTs5h",
+   "d dh p2 JhTc8d3s",
+   "d dh p3 Qs7h7c4s",
+   "d dh p4 AsKsJs4h",
+   "d dh p5 9c8c5s3h",
+   "p2 f",
+   "p3 f",
+   "p4 cbr 450000",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 850000,
+  "error": null
+ },
+ {
+  "time": "0:04:26",
+  "variant": "PO",
+  "players": [
+   "BALL",
+   "LI",
+   "ARIEH",
+   "STEIN",
+   "BRANDES"
+  ],
+  "starting_stacks": [
+   4900000,
+   6350000,
+   8900000,
+   6275000,
+   13175000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p3 3s3c2h2d",
+   "d dh p5 AdQcJd2s",
+   "p3 cbr 525000",
+   "p4 f",
+   "p5 cc",
+   "p1 f",
+   "p2 f",
+   "d db Ac4d6h",
+   "p3 cbr 600000",
+   "p5 cc",
+   "d db 9d",
+   "p3 cc",
+   "p5 cbr 1600000",
+   "p3 f"
+  ],
+  "pot": 4350000,
+  "error": null
+ },
+ {
+  "time": "0:06:00",
+  "variant": "PO",
+  "players": [
+   "LI",
+   "ARIEH",
+   "STEIN",
+   "BRANDES",
+   "BALL"
+  ],
+  "starting_stacks": [
+   5950000,
+   7775000,
+   6275000,
+   14800000,
+   4800000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 6s6d6c2c",
+   "d dh p2 Qc9c5c4h",
+   "d dh p3 As7h5s3c",
+   "d dh p4 Qh9d7d3d",
+   "d dh p5 KsJh3s2d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 f"
+  ],
+  "pot": 500000,
+  "error": null
+ },
+ {
+  "time": "0:06:54",
+  "variant": "PO",
+  "players": [
+   "ARIEH",
+   "STEIN",
+   "BRANDES",
+   "BALL",
+   "LI"
+  ],
+  "starting_stacks": [
+   7875000,
+   6275000,
+   14800000,
+   4800000,
+   5850000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 Ah6d5s4d",
+   "d dh p2 AsKd8c7c",
+   "d dh p3 Qh6s5d4h",
+   "d dh p4 Jh9d4s3c",
+   "d dh p5 KhJd5h2h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 600000",
+   "p2 cc",
+   "d db 4c8hTd",
+   "p1 cbr 400000",
+   "p2 cc",
+   "d db 2d",
+   "p1 cbr 1800000",
+   "p2 f"
+  ],
+  "pot": 4000000,
+  "error": null
+ },
+ {
+  "time": "0:09:40",
+  "variant": "PO",
+  "players": [
+   "BALL",
+   "LI",
+   "ARIEH",
+   "STEIN",
+   "BRANDES"
+  ],
+  "starting_stacks": [
+   4400000,
+   5850000,
+   9575000,
+   4475000,
+   15300000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 5h5d4h2h",
+   "d dh p2 KsTs6c5s",
+   "d dh p3 Jh8d8c7s",
+   "d dh p4 AsAc7h4s",
+   "d dh p5 Jc9h6s6h",
+   "p3 f",
+   "p4 cbr 450000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db KhQcAd",
+   "p2 cc",
+   "p4 cc",
+   "d db Kc",
+   "p2 cc",
+   "p4 cc",
+   "d db 6d",
+   "p2 cc",
+   "p4 cbr 700000",
+   "p2 cbr 2000000",
+   "p4 cbr 4025000",
+   "p2 f"
+  ],
+  "pot": 7225000,
+  "error": null
+ },
+ {
+  "time": "0:13:58",
+  "variant": "PO",
+  "players": [
+   "LI",
+   "ARIEH",
+   "STEIN",
+   "BRANDES",
+   "BALL"
+  ],
+  "starting_stacks": [
+   3200000,
+   9575000,
+   7225000,
+   15300000,
+   4300000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 AsJhTc8s",
+   "d dh p2 9d5s4s3h",
+   "d dh p3 KcQh8d2d",
+   "d dh p4 KsTd5h3c",
+   "d dh p5 8h7s7h2h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 600000",
+   "p2 cc",
+   "d db Ts9c3s",
+   "p1 cbr 1400000",
+   "p2 cbr 2600000",
+   "p1 cc",
+   "d db Ac",
+   "d db Qd"
+  ],
+  "pot": 6600000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:17:08",
+  "variant": "PO",
+  "players": [
+   "LI",
+   "ARIEH",
+   "STEIN",
+   "BRANDES",
+   "BALL"
+  ],
+  "starting_stacks": [
+   6200000,
+   6075000,
+   9375000,
+   14400000,
+   3550000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 KcTh7h4d",
+   "d dh p2 Jc7c6c2h",
+   "d dh p3 KsQc3s3c",
+   "d dh p4 Tc9s8h8c",
+   "d dh p5 AhAcQs5h",
+   "p3 f",
+   "p4 cbr 500000",
+   "p5 cbr 1800000",
+   "p1 f",
+   "p2 f",
+   "p4 cc",
+   "d db QdTd7s",
+   "p4 cbr 1750000",
+   "p5 cc",
+   "d db 4s",
+   "d db 9h"
+  ],
+  "pot": 7600000,
+  "error": null
+ },
+ {
+  "time": "0:20:16",
+  "variant": "PO",
+  "players": [
+   "ARIEH",
+   "STEIN",
+   "BRANDES",
+   "LI"
+  ],
+  "starting_stacks": [
+   5675000,
+   9375000,
+   18450000,
+   6100000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 QdTdTc4s",
+   "d dh p2 AsAhJs2c",
+   "d dh p3 KcQs2s2h",
+   "d dh p4 KsQhJc6d",
+   "p3 f",
+   "p4 cbr 450000",
+   "p1 f",
+   "p2 cbr 1450000",
+   "p4 cc",
+   "d db 7d6h5s",
+   "p2 cbr 3200000",
+   "p4 f"
+  ],
+  "pot": 6400000,
+  "error": null
+ },
+ {
+  "time": "0:23:20",
+  "variant": "PO",
+  "players": [
+   "LI",
+   "ARIEH",
+   "STEIN",
+   "BRANDES"
+  ],
+  "starting_stacks": [
+   4250000,
+   5575000,
+   9475000,
+   20300000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p2 Qs6s6d5d",
+   "d dh p4 KhQh6c5s",
+   "p3 f",
+   "p4 cbr 500000",
+   "p1 f",
+   "p2 cc",
+   "d db 6h7hKc",
+   "p2 cc",
+   "p4 cbr 600000",
+   "p2 cbr 3100000",
+   "p4 cbr 4875000",
+   "p2 cc",
+   "d db 3c",
+   "d db Ad"
+  ],
+  "pot": 11050000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:25:58",
+  "variant": "PO",
+  "players": [
+   "ARIEH",
+   "STEIN",
+   "BRANDES",
+   "LI"
+  ],
+  "starting_stacks": [
+   11050000,
+   9475000,
+   14925000,
+   4150000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 KcQcJh5s",
+   "d dh p2 Jc7c6d2c",
+   "d dh p3 Tc5d5c3c",
+   "d dh p4 QhTs9c7s",
+   "p3 f",
+   "p4 cbr 450000",
+   "p1 cc",
+   "p2 f",
+   "d db 9sKsJs",
+   "p1 cbr 400000",
+   "p4 cbr 1300000",
+   "p1 cc",
+   "d db 2h",
+   "p1 cc",
+   "p4 cbr 2400000",
+   "p1 cc",
+   "d db 6h"
+  ],
+  "pot": 8700000,
+  "error": null
+ },
+ {
+  "time": "0:29:56",
+  "variant": "PO",
+  "players": [
+   "LI",
+   "ARIEH",
+   "STEIN",
+   "BRANDES"
+  ],
+  "starting_stacks": [
+   6100000,
+   15900000,
+   6950000,
+   10650000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p2 JsTs9s6c",
+   "d dh p3 KhKcJc4d",
+   "p3 cbr 550000",
+   "p4 f",
+   "p1 f",
+   "p2 cc",
+   "d db 4cThQs",
+   "p2 cc",
+   "p3 cbr 700000",
+   "p2 cc",
+   "d db 5d",
+   "p2 cc",
+   "p3 cc",
+   "d db 8d",
+   "p2 cbr 2000000",
+   "p3 f"
+  ],
+  "pot": 4875000,
+  "error": null
+ },
+ {
+  "time": "0:30:48",
+  "variant": "PO",
+  "players": [
+   "STEIN",
+   "BRANDES",
+   "LI",
+   "ARIEH"
+  ],
+  "starting_stacks": [
+   5200000,
+   10650000,
+   6600000,
+   17150000
+  ],
+  "antes": [
+   0,
+   250000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 KhKdQd8h",
+   "d dh p2 AcKc9s5c",
+   "d dh p3 QsQh6s4d",
+   "d dh p4 7s5h4s2h",
+   "p3 f",
+   "p4 cbr 600000",
+   "p1 cbr 2050000",
+   "p2 f",
+   "p4 cc",
+   "d db 2c7hTh",
+   "p1 cbr 3150000",
+   "p4 cc",
+   "d db 8c",
+   "d db 3d"
+  ],
+  "pot": 10900000,
+  "error": null
+ },
+ {
+  "time": "0:34:54",
+  "variant": "PO",
+  "players": [
+   "LI",
+   "ARIEH",
+   "BRANDES"
+  ],
+  "starting_stacks": [
+   6100000,
+   23475000,
+   10025000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 KhTd6c5h",
+   "d dh p2 AhQc6d4s",
+   "d dh p3 AdAcKc5d",
+   "p3 cc",
+   "p1 f",
+   "p2 cc",
+   "d db 7dQd6s",
+   "p2 cbr 500000",
+   "p3 cc",
+   "d db 4c",
+   "p2 cbr 1200000",
+   "p3 cc",
+   "d db As",
+   "p2 cbr 700000",
+   "p3 cbr 5000000",
+   "p2 cc"
+  ],
+  "pot": 14275000,
+  "error": null
+ },
+ {
+  "time": "0:40:56",
+  "variant": "PO",
+  "players": [
+   "BRANDES",
+   "LI",
+   "ARIEH"
+  ],
+  "starting_stacks": [
+   15975000,
+   5975000,
+   17650000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p2 AhAcTs6s",
+   "d dh p3 Th8s5c4h",
+   "p3 cbr 500000",
+   "p1 f",
+   "p2 cbr 1400000",
+   "p3 cc",
+   "d db Ks8dJh",
+   "p2 cc",
+   "p3 cc",
+   "d db 7h",
+   "p2 cc",
+   "p3 cbr 3175000",
+   "p2 cbr 4325000",
+   "p3 cc",
+   "d db Ad"
+  ],
+  "pot": 11825000,
+  "error": null
+ }
+]

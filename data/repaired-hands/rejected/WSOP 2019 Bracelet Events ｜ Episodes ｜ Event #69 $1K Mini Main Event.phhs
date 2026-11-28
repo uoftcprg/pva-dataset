@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 6000000, 0]
+blinds_or_straddles = [3000000, 6000000, 0]
+min_bet = 6000000
+starting_stacks = [193000000, 79500000, 58500000]
+actions = ['d dh p1 KcQc', 'd dh p2 Ac9c', 'd dh p3 Jd3d', 'p3 cbr 58500000', 'p1 cbr 111000000', 'p2 f', 'p1 sm KcQc', 'p3 sm Jd3d', 'd db As5dJs', 'd db 7h', 'd db 4c']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #69 $1K Mini Main Event'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['SADERNE', 'KORN', 'TAYLOR']
+finishing_stacks = [134500000, 67500000, 129000000]
+_time = '0:32:22'
+_note = '''Saderne's 3-BET TO 73.5M (0:33:08) is only Korn's all-in total (Korn shows 67.5M TO CALL, his whole stack) and is below the legal minimum re-raise over Taylor's 58.5M all-in, so it is written as the minimum raise to 111M; Korn folds and the uncalled part returns. Pot set to the 129M shown after Korn's fold (0:33:18-0:34:42); finishing stacks match the 0:34:48 TABLE line (Korn 67.5M, Taylor 129M, Saderne 134.5M).'''

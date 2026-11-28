@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [3395000, 15775000, 14840000]
+actions = ['d dh p1 QhJs', 'd dh p2 7d3h', 'd dh p3 KcJc', 'p3 cbr 435000', 'p1 cc', 'p2 f', 'd db Th8hKs', 'p1 cc', 'p3 cbr 2960000', 'p1 cc', 'p3 sm KcJc', 'p1 sm QhJs', 'd db 5d', 'd db 3s']
+event = 'WSOP 2024 Bracelet Events ｜ Event #65 $5K Seniors High Roller'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['VELA', 'KLIPER', 'CHECKWICZ']
+finishing_stacks = [0, 15375000, 18635000]
+_time = '3:21:18'
+_note = 'Added the missing river 3s, shown on the full-screen board graphic at 3:23:26 and in the board at 3:23:28, where VELA is marked ELIMINATED. The finishing stacks match the next TABLE line (CHECKWICZ 18,635,000, KLIPER 15,375,000 at 3:23:30).'

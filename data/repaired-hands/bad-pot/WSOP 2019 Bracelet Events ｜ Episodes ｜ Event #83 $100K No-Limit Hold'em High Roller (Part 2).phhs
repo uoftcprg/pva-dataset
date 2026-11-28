@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 800000, 0]
+blinds_or_straddles = [400000, 800000, 0]
+min_bet = 800000
+starting_stacks = [29675000, 2125000, 27600000]
+actions = ['d dh p1 Ad6h', 'd dh p2 8d5h', 'd dh p3 Kd7h', 'p3 cbr 1600000', 'p1 cc', 'p2 cc', 'd db TcTsKc', 'p1 cc', 'p3 cc', 'd db 9s', 'p1 cc', 'p3 cc', 'd db 6d', 'p1 cc', 'p3 cc', 'p1 sm Ad6h', 'p2 sm 8d5h', 'p3 sm Kd7h']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #83 $100K No-Limit Hold'em High Roller (Part 2)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['TILSTON', 'SCHULMAN', 'NEGREANU']
+finishing_stacks = [28075000, 0, 31325000]
+_time = '0:15:18'
+_note = '''Only the pot changed: 4,800,000 is the pot before Schulman's CALL ALL-IN 525K (0:17:52); from 0:18:02 to 0:19:12 the graphic shows POT 4.8M / 550K, a 4,775,000 main pot plus a 550,000 side pot, so the largest pot is 5,325,000. The actions check out against the frames, and the finishing stacks match the boxes at 0:19:12 (Tilston 28.1M, Negreanu 31.3M).'''

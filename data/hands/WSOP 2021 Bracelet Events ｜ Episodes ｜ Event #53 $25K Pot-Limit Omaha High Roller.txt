@@ -1,0 +1,352 @@
+[0:00:00] -
+[0:02:30] TABLE: HEADER: BLINDS 60K/120K | BB ANTE 120K ; KARAKITUKOV 2,745,000 ; COLEMAN 5,730,000 ; DEEB 3,640,000 D ; BEAUPREZ 8,925,000 SB ; LAU 10,770,000 BB ||  WSOP EVENT #53 - $25K PLO
+[0:02:30] KARAKITUKOV | Ks Kc 9s 7h | | 2.7M || POT: 300,000
+[0:02:48] COLEMAN | Ad Ac 7d 4d ; KARAKITUKOV | Ks Kc 9s 7h | RAISE TO 310K || POT: 610,000
+[0:02:50] COLEMAN | Ad Ac 7d 4d ; KARAKITUKOV | Ks Kc 9s 7h | RAISE TO 310K | 2.4M || POT: 610,000
+[0:02:52] COLEMAN | Ad Ac 7d 4d | | 5.7M ; KARAKITUKOV | Ks Kc 9s 7h | RAISE TO 310K | 2.4M || POT: 610,000
+[0:03:04] DEEB | As Ah Qh ; COLEMAN | Ad Ac 7d 4d | 3-BET TO 1.11M ; KARAKITUKOV | Ks Kc 9s 7h | RAISE TO 310K | 2.4M || POT: 1,720,000
+[0:03:06] DEEB | As Ah Qh 3s ; COLEMAN | Ad Ac 7d 4d | 3-BET TO 1.11M | 4.6M ; KARAKITUKOV | Ks Kc 9s 7h | RAISE TO 310K | 2.4M || POT: 1,720,000
+[0:03:08] DEEB | As Ah Qh 3s |  | 3.6M ; COLEMAN | As Ad 7d 4d |  | 4.6M ; KARAKITUKOV | Ks Kc 9s 7h |  | 2.4M ; DEEB | As Ah Qh 3s |  | 3.6M ; COLEMAN | Ad Ac 7d 4d | 3-BET TO 1.11M | 4.6M ; KARAKITUKOV | Ks Kc 9s 7h | RAISE TO 310K | 2.4M || POT: 1,720,000
+[0:03:10] DEEB | As Ah Qh 3s |  | 3.6M ; COLEMAN | Ad Ac 7d 4d | 3-BET TO 1.11M | 4.6M ; KARAKITUKOV | Ks Kc 9s 7h | RAISE TO 310K | 2.4M || POT: 1,720,000
+[0:03:12] DEEB | As Ah Qh 3s | | 3.6M ; COLEMAN | Ad Ac 7d 4d | 3-BET TO 1,11M | 4.6M ; KARAKITUKOV | Ks Kc 9s 7h | RAISE TO 310K | 2.4M || POT: 1,720,000
+[0:03:14] DEEB | As Ad Qh 3s | | 3.6M ; COLEMAN | Ad Ac 7d 4d | 3-BET TO 1.11M | 4.6M ; KARAKITUKOV | Ks Kc 9s 7h | RAISE TO 310K | 2.4M || POT: 1,720,000
+[0:03:16] DEEB | As Ah Qh 3s |  | 3.6M ; COLEMAN | Ad Ac 7d 4d | 3-BET TO 1.11M | 4.6M ; KARAKITUKOV | Ks Kc 9s 7h |  RAISE TO 310K | 2.4M || POT: 1,720,000
+[0:03:18] DEEB | As Ah Qh 3s |  | 3.6M ; COLEMAN | As Ad 7d 4d |  | 4.6M ; KARAKITUKOV | Ks Kc 9s 7h |  | 2.4M ; DEEB | As Ah Qh 3s |  | 3.6M ; COLEMAN | As Ad 7d 4d | 3-BET TO 1.11M | 4.6M ; KARAKITUKOV | Ks Kc 9s 7h | RAISE TO 310K | 2.4M || POT: 1,720,000
+[0:03:20] DEEB | As Ad Qh 3s | | 3.6M ; COLEMAN | Ad Ac 7d 4d | 3-BET TO 1.11M | 4.6M ; KARAKITUKOV | Ks Kc 9s 7h | RAISE TO 310K | 2.4M || POT: 1,720,000
+[0:03:22] DEEB | As Ah Qh 3s |  | 3.6M ; COLEMAN | Ad Ac 7d 4d |  3-BET TO 1.11M | 4.6M ; KARAKITUKOV | Ks Kc 9s 7h |  RAISE TO 310K | 2.4M || POT: 1,720,000
+[0:03:24] DEEB | As Ah Qh 3s | | 3.6M ; COLEMAN | Ad Ac 7d 4d | 3-BET TO 1.11M | 4.6M ; KARAKITUKOV | Ks Kc 9s 7h | RAISE TO 310K | 2.4M || POT: 1,720,000
+[0:03:38] BEAUPREZ | ?? ?? | ? ; DEEB | As Ah Qh 3s | RAISE ALL-IN 3.64M ; COLEMAN | Ad Ac 7d 4d | 3-BET TO 1.11M | 4.6M ; KARAKITUKOV | Ks Kc 9s 7h | RAISE TO 310K | 2.4M || POT: 5,360,000
+[0:03:40] BEAUPREZ | Th 8c 3h 3c ; DEEB | As Ad Qh 3s | RAISE ALL-IN 3.64M ; COLEMAN | Ad Ac 7d 4d | 3-BET TO 1.11M | 4.6M ; KARAKITUKOV | Ks Kc 9s 7h | RAISE TO 310K | 2.4M || POT: 5,360,000
+[0:03:42] BEAUPREZ | Th 8c 3h 3c | | 8.9M ; DEEB | As Ah Qh 3s | RAISE ALL-IN 3.64M ; COLEMAN | Ad Ac 7d 4d | 3-BET TO 1.11M | 4.6M ; KARAKITUKOV | Ks Kc 9s 7h | RAISE TO 310K | 2.4M || POT: 5,360,000
+[0:03:44] LAU | Jh 8s 6d 5d ; BEAUPREZ | | FOLD ; DEEB | As Ah Qh 3s | RAISE ALL-IN 3.64M ; COLEMAN | Ad Ac 7d 4d | 3-BET TO 1.11M | 4.6M ; KARAKITUKOV | Ks Kc 9s 7h | RAISE TO 310K | 2.4M || POT: 5,360,000
+[0:03:46] LAU | ?? ?? | FOLD ; DEEB | As Ah Qh 3s | RAISE ALL-IN 3.64M ; COLEMAN | Ad Ac 7d 4d | 3-BET TO 1.11M | 4.6M ; KARAKITUKOV | Ks Kc 9s 7h | RAISE TO 310K | 2.4M || POT: 5,360,000
+[0:03:48] DEEB | As Ah Qh 3s | RAISE ALL-IN 3.64M ; COLEMAN | Ad Ac 7d 4d | 3-BET TO 1.11M | 4.6M ; KARAKITUKOV | Ks Kc 9s 7h | RAISE TO 310K | 2.4M || POT: 5,360,000
+[0:03:54] DEEB | As sAh Ad Qh 3s | RAISE ALL-IN 3.64M ; COLEMAN | Ad Ac 7d 4d | 3-BET TO 1.11M | 4.6M ; KARAKITUKOV | Ks Kc 9s 7h | RAISE TO 310K | 2.4M || POT: 5,360,000
+[0:03:56] DEEB | As As Qh 3s | RAISE ALL-IN 3.64M ; COLEMAN | Ad Ac 7d 4d | 3-BET TO 1.11M | 4.6M ; KARAKITUKOV | Ks Kc 9s 7h | RAISE TO 310K | 2.4M || POT: 5,360,000
+[0:04:02] DEEB | As Ah Qh 3s | RAISE ALL-IN 3.64M ; COLEMAN | Ad Ac 7d 4d | 3-BET TO 1.11M | 4.6M ; KARAKITUKOV | Ks Kc 9s 7h | RAISE TO 310K | 2.4M || POT: 5,360,000
+[0:04:10] DEEB | As Ah Qh 3s | RAISE ALL-IN 3.64M ; COLEMAN | Ad Ac 7d 4d | 3-BET TO 1.11M | 4.6M || POT: 5,360,000
+[0:04:12] DEEB | As Ks Qh 3s | RAISE ALL-IN 3.64M ; COLEMAN | Ad Ac 7d 4d | 3-BET TO 1.11M | 4.6M || POT: 5,360,000
+[0:04:14] DEEB | As Qs Qh 3s | RAISE ALL-IN 3.64M ; COLEMAN | Ad Ac 7d 4d | CALL 2.53M | 2.1M || POT: 7,890,000
+[0:04:16] DEEB | As Ac Qh 3s | ALL-IN | - ; COLEMAN | Ad Ac 7d 4d | - | 2.1M || POT: 7,890,000
+[0:04:18] DEEB | As Ac Qh 3s | ALL-IN | - ; COLEMAN | Ad Ac 7d 4d | - | 2.1M ; DEEB | As Ah Qh 3s | ALL-IN | - ; COLEMAN | Ad Ac 7d 4d | | 2.1M || POT: 7,890,000
+[0:04:20] DEEB | As Ks Qh 3s | ALL-IN | - ; COLEMAN | Ad Ac 7d 4d | - | 2.1M || POT: 7,890,000
+[0:04:22] DEEB | As Ks? No — reading the cards: As Ah Qh 3s | ALL-IN | - ; COLEMAN | Ad Ac 7d 4d | | 2.1M ; DEEB | As Ah Qh 3s | ALL-IN ; COLEMAN | Ad Ac 7d 4d | | 2.1M || POT: 7,890,000
+[0:04:24] DEEB | As Ac Qh 3s | ALL-IN | - ; COLEMAN | Ad Ac 7d 4d | - | 2.1M || POT: 7,890,000
+[0:04:26] DEEB | As Ad Qh 3s | ALL-IN | - ; COLEMAN | Ad Ac 7d 4d | | 2.1M || POT: 7,890,000
+[0:04:28] DEEB | As Ah Qh 3s | ALL-IN | - ; COLEMAN | Ad Ac 7d 4d | - | 2.1M || POT: 7,890,000
+[0:04:32] DEEB | As ASpades Ah Qh 3s | ALL-IN | - ; COLEMAN | Ad Ac 7d 4d | | 2.1M || POT: 7,890,000
+[0:04:34] -
+[0:04:40] DEEB | As Ah Qh 3s | ALL-IN | - ; COLEMAN | Ad Ac 7d 4d | | 2.1M || BOARD: Td 2c Jd ; POT: 7,890,000
+[0:04:42] DEEB | As Qh Qh 3s | ALL-IN ; COLEMAN | Ad Ac 7d 4d | | 2.1M || BOARD: Td 2c Jd ; POT: 7,890,000
+[0:04:44] DEEB | As Ad Qh 3s | ALL-IN | - ; COLEMAN | Ad Ac 7d 4d | - | 2.1M || BOARD: Td 2c Jd ; POT: 7,890,000
+[0:04:46] DEEB | As Ks Qh 3s | ALL-IN | - ; COLEMAN | Ad Ac 7d 4d | | 2.1M || BOARD: Td 2c Jd ; POT: 7,890,000
+[0:04:48] DEEB | As Qs Qh 3s | ALL-IN | - ; COLEMAN | Ad Ac 7d 4d | - | 2.1M || BOARD: Td 2c Jd ; POT: 7,890,000
+[0:04:50] DEEB | As Ah Qh 3s | ALL-IN | - ; COLEMAN | Ad Ac 7d 4d | - | 2.1M || BOARD: Td 2c Jd ; POT: 7,890,000
+[0:04:52] DEEB | As As Qh 3s | ALL-IN | - ; COLEMAN | Ad Ac 7d 4d | - | 2.1M || BOARD: Td 2c Jd ; POT: 7,890,000
+[0:04:54] DEEB | As Ac Qh 3s | ALL-IN ; COLEMAN | Ad Ac 7d 4d | | 2.1M || BOARD: Td 2c Jd ; POT: 7,890,000
+[0:04:56] -
+[0:05:00] DEEB | As Ac Qh 3s | ALL-IN | - ; COLEMAN | Ad Ac 7d 4d | - | 2.1M || BOARD: Td 2c Jd 4c ; POT: 7,890,000
+[0:05:02] DEEB | As Ks... wait, correcting: DEEB | As Ah Qh 3s | ALL-IN | - ; COLEMAN | Ad Ac 7d 4d | | 2.1M || BOARD: Td 2c Jd 4c ; POT: 7,890,000
+[0:05:04] DEEB | As Ad... ; DEEB | As Qh Ah 3s | ALL-IN ; COLEMAN | Ad Ac 7d 4d | | 2.1M || BOARD: Td 2c Jd 4c ; POT: 7,890,000
+[0:05:06] DEEB | As Ks Qh 3s ... ; DEEB | As Ah Qh 3s | ALL-IN ; COLEMAN | Ad Ac 7d 4d | | 2.1M || BOARD: Td 2c Jd 4c ; POT: 7,890,000
+[0:05:08] DEEB | As Ah Qh 3s | ALL-IN | - ; COLEMAN | Ad Ac 7d 4d | - | 2.1M || BOARD: Td 2c Jd 4c ; POT: 7,890,000
+[0:05:10] DEEB | As Ks Qh 3s | ALL-IN | - ; COLEMAN | Ad Ac 7d 4d | | 2.1M || BOARD: Td 2c Jd 4c ; POT: 7,890,000
+[0:05:12] -
+[0:05:14] DEEB | As Ah Qh 3s | ALL-IN | - ; COLEMAN | Ad Ac 7d 4d | | 2.1M || BOARD: Td 2c Jd 4c 5c ; POT: 7,890,000
+[0:05:16] DEEB | As Qh Qs... ; DEEB | As Ah Qh 3s | | 7.9M ; COLEMAN | Ad Ac 7d 4d | | 2.1M || BOARD: Td 2c Jd 4c 5c ; POT: 7,890,000
+[0:05:18] DEEB | As Qh Qh 3s | +4.25M | 7.9M ; COLEMAN | Ad Ac 7d 4d | | 2.1M || BOARD: Td 2c Jd 4c 5c ; POT: 7,890,000
+[0:05:20] DEEB | As 3s?? | ... ; DEEB | As Ah Qh 3s | | 7.9M ; COLEMAN | Ad Ac 7d 4d | | 2.1M || BOARD: Td 2c Jd 4c 5c ; POT: 7,890,000
+[0:05:22] DEEB | As 1s Ah Qh 3s | +4.25M | 7.9M ; COLEMAN | Ad Ac 7d 4d | | 2.1M || BOARD: Td 2c Jd 4c 5c ; POT: 7,890,000
+[0:05:24] DEEB | As Qh Qh 3s | +4.25M | 7.9M ; COLEMAN | Ad Ac 7d 4d | | 2.1M || BOARD: Td 2c Jd 4c 5c ; POT: 7,890,000
+[0:05:26] DEEB | As 3s, Ah Qh 3s... ; DEEB | As Ah Qh 3s | | 7.9M ; COLEMAN | Ad Ac 7d 4d | | 2.1M || BOARD: Td 2c Jd 4c 5c ; POT: 7,890,000
+[0:05:28] -
+[0:05:30] TABLE: HEADER: BLINDS 60K / 120K | BB ANTE 120K ; KARAKITUKOV 2,435,000 BB ; COLEMAN 2,090,000 ; DEEB 7,890,000 ; BEAUPREZ 8,865,000 D ; LAU 10,530,000 SB ||  GGPOKER
+[0:06:34] DEEB | Ah Ad Jh 2h |  | 7.3M ; KARAKITUKOV | Kc Jc Ts 9d | CALL 320K | 2.2M ; LAU | As Js 9c 3c | RAISE TO 320K | 11.1M || POT: 940,000
+[0:06:36] TABLE: HEADER: BLINDS 60K / 120K | BB ANTE 120K ; KARAKITUKOV 2,510,000 D ; COLEMAN 1,550,000 SB ; DEEB 7,515,000 BB ; BEAUPREZ 8,865,000 ; LAU 11,370,000 ||  WSOP EVENT #53 - $25K PLO
+[0:06:40] DEEB | Ah Ad Jh 2h | | 7.3M ; KARAKITUKOV | Kc Jc Ts 9d | CALL 320K | 2.2M ; LAU | As Js 9c 3c | RAISE TO 320K | 11.1M || POT: 940,000
+[0:06:46] DEEB | Ah Ad Jh 2h |  | 7.3M ; KARAKITUKOV | Kc Jc Ts 9d | CALL 320K | 2.2M ; LAU | As Js 9c 3c | RAISE TO 320K | 11.1M || POT: 940,000
+[0:07:00] DEB | Ah Ad Jh 2h |  | 7.3M ; KARAKITUKOV | Kc Jc Ts 9d | CALL 320K | 2.2M ; LAU | As Js 9c 3c | RAISE TO 320K | 11.1M || POT: 940,000
+[0:07:02] DEB | Ah Ad Jh 2h | 3-BET TO 1.34M | 6.1M ; KARAKITUKOV | Kc Jc Ts 9d | CALL 320K | 2.2M ; LAU | As Js 9c 3c | RAISE TO 320K | 11.1M || POT: 2,160,000
+[0:07:04] DEEB | Ah Ad Jh 2h | 3-BET TO 1.34M | 6.1M ; KARAKITUKOV | Kc Jc Ts 9d | CALL 320K | 2.2M ; LAU | As Js 9c 3c | RAISE TO 320K | 11.1M || POT: 2,160,000
+[0:07:20] DEEB | Ah Ad Jh 2h | 3-BET TO 1.34M | 6.1M ; KARAKITUKOV | Kc Jc Ts 9d | CALL 320K | 2.2M ; LAU | As Js 9c 3c | FOLD | 11.1M || POT: 2,160,000
+[0:07:22] DEEB | Ah Ad Jh 2h | 3-BET TO 1.34M | 6.1M ; KARAKITUKOV | Kc Jc Ts 9d | CALL 320K | 2.2M || POT: 2,160,000
+[0:07:56] DEEB | Ah Ad Jh 2h | 3-BET TO 1.34M | 6.1M ; KARAKITUKOV | Kc Jc Ts 9d | CALL 1.02M | 1.2M || POT: 3,180,000
+[0:07:58] DEEB | Ah Ad Jh 2h | | 6.1M ; KARAKITUKOV | Kc Jc Ts 9d | | 1.2M || POT: 3,180,000
+[0:08:00] DEEB | Ah Ad Jh 2h || 6.1M ; KARAKITUKOV | Kc Jc Ts 9d || 1.2M || POT: 3,180,000
+[0:08:08] -
+[0:08:12] DEEB | Ah Ad Jh 2h | | 6.1M ; KARAKITUKOV | Kc Jc Ts 9d | | 1.2M || POT: 3,180,000
+[0:08:14] DEEB | Ah Ad Jh 2h | | 6.1M ; KARAKITUKOV | Kc Jc Ts 9d | | 1.2M || BOARD: 7c 5c 5d ; POT: 3,180,000
+[0:08:20] DEEB | Ah Ad Jh 2h || 6.1M ; KARAKITUKOV | Kc Jc Ts 9d || 1.2M || BOARD: 7c 5c 5d ; POT: 3,180,000
+[0:08:30] DEEB | Ah Ad Jh 2h | BET 1.17M | 4.9M ; KARAKITUKOV | Kc Jc Ts 9d | | 1.2M || BOARD: 7c 5c 5d ; POT: 4,350,000
+[0:08:38] DEEB | Ah Ad Jh 2h | BET 1,17M | 4.9M ; KARAKITUKOV | Kc Jc Ts 9d | | 1.2M || BOARD: 7c 5c 5d ; POT: 4,350,000
+[0:08:44] DEEB | Ah As Jh 2h | BET 1,17M | 4.9M ; KARAKITUKOV | Kc Jc Ts 9d | | 1.2M || BOARD: 7c 5c 5d ; POT: 4,350,000
+[0:08:50] DEEB | Ah Ad Jh 2h | BET 1,17M | 4.9M ; KARAKITUKOV | Kc Jc Ts 9d | | 1.2M || BOARD: 7c 5c 5d ; POT: 4,350,000
+[0:09:00] DEEB | Ah Ad Jh 2h | BET 1.17M | 4.9M ; KARAKITUKOV | Kc Jc Ts 9d | | 1.2M || BOARD: 7c 5c 5d ; POT: 4,350,000
+[0:09:02] DEEB | Ah Ad Jh 2h | BET 1.17M | 4.9M ; KARAKITUKOV | Kc Jc Ts 9d | CALL ALL-IN 1.17M || BOARD: 7c 5c 5d ; POT: 5,520,000
+[0:09:04] DEEB | Ah Ad Jh 2h || 4.9M ; KARAKITUKOV | Kc Jc Ts 9d || BOARD: 7c 5c 5d ; POT: 5,520,000
+[0:09:06] DEEB | Ah Ad Jh 2h | - | 4.9M ; KARAKITUKOV | Kc Jc Ts 9d | ALL-IN | - || BOARD: 7c 5c 5d ; POT: 5,520,000
+[0:09:08] DEEB | Ah Ad Jh 2h | - | 4.9M ; KARAKITUKOV | Kc Jc Ts 9d | ALL-IN || BOARD: 7c 5c 5d ; POT: 5,520,000
+[0:09:10] -
+[0:09:12] DEEB | Ah Ad Jh 2h || 4.9M ; KARAKITUKOV | Kc Jc Ts 9d || ALL-IN || BOARD: 7c 5c 5d 3d ; POT: 5,520,000
+[0:09:16] DEEB | Ah Ad Jh 2h | - | 4.9M ; KARAKITUKOV | Kc Jc Ts 9d | ALL-IN || BOARD: 7c 5c 5d 3d ; POT: 5,520,000
+[0:09:22] DEEB | Ah Ad Jh 2h | - | 4.9M ; KARAKITUKOV | Kc Jc Ts 9d | ALL-IN | - || BOARD: 7c 5c 5d 3d ; POT: 5,520,000
+[0:09:24] -
+[0:09:26] DEEB | Ah Ad Jh 2h | - | 4.9M ; KARAKITUKOV | Kc Jc Ts 9d | ALL-IN || BOARD: 7c 5c 5d 3d Kd ; POT: 5,520,000
+[0:09:28] DEEB | Ah Ad Jh 2h | ✓ | 10.4M ; KARAKITUKOV | Kc Jc Ts 9d | ALL-IN || BOARD: 7c 5c 5d 3d Kd ; POT: 5,520,000
+[0:09:30] DEEB | Ah Ad Jh 2h | - | 10.4M ; KARAKITUKOV | Kc Jc Ts 9d | ALL-IN || BOARD: 7c 5c 5d 3d Kd ; POT: 5,520,000
+[0:09:32] DEEB | Ah Ad Jh 2h | | 10.4M ; KARAKITUKOV | Kc Jc Ts 9d || BOARD: 7c 5c 5d 3d Kd ; POT: 5,520,000
+[0:09:34] -
+[0:10:42] TABLE: HEADER: BLINDS 60K/120K | BB ANTE 120K ; COLEMAN 1,370,000 BB ; DEEB 11,670,000 ; BEAUPREZ 8,385,000 D ; LAU 10,385,000 SB ||  WSOP EVENT #53 - $25K PLO
+[0:10:42] LAU | Js Jd Tд Tc | | 10.3M ; DEEB | Ah Ac 7s 5s | RAISE TO 375K | 11.3M || POT: 675,000
+[0:10:44] COLEMAN | As 6s 4s 3s ; LAU | Js Jd Td Tc | CALL 315K | 10M ; DEEB | Ah Ac 7s 5s | RAISE TO 375K | 11.3M || POT: 990,000
+[0:10:46] COLEMAN | As 6s 4s 3s | | 1.1M ; LAU | Js Jd Td Tc | CALL 315K | 10M ; DEEB | Ah Ac 7s 5s | RAISE TO 375K | 11.3M || POT: 990,000
+[0:10:58] COLEMAN | As 6s 4s 3s | | 1.1M ; LAU | Js Jd Th Tc | CALL 315K | 10M ; DEEB | Ah Ac 7s 5s | RAISE TO 375K | 11.3M || POT: 990,000
+[0:11:00] COLEMAN | As 6s 4s 3s | CALL 255K ; LAU | Js Jd Td Tc | CALL 315K | 10M ; DEEB | Ah Ac 7s 5s | RAISE TO 375K | 11.3M || POT: 1,245,000
+[0:11:02] LAU | Js Jd Td Tc | | 10M ; COLEMAN | As 6s 4s 3s | | 875K ; DEEB | Ah Ac 7s 5s | | 11.3M || POT: 1,245,000
+[0:11:06] LAU | Js Jd Th Tc | | 10M ; COLEMAN | As 6s 4s 3s | | 875K ; DEEB | Ah Ac 7s 5s | | 11.3M || POT: 1,245,000
+[0:11:08] -
+[0:11:10] LAU | Js Jd Td Tc | | 10M ; COLEMAN | As 6s 4s 3s | | 875K ; DEEB | Ah Ac 7s 5s | | 11.3M || POT: 1,245,000
+[0:11:12] LAU | Js Jd Th Tc | | 10M ; COLEMAN | As 6s 4s 3s | | 875K ; DEEB | Ah Ac 7s 5s | | 11.3M || BOARD: 9s Jh 8h ; POT: 1,245,000
+[0:11:14] LAU | Js Jd Tc Td | | 10M ; COLEMAN | As 6s 4s 3s | | 875K ; DEEB | Ah Ac 7s 5s | | 11.3M || BOARD: 9s Jh 8h ; POT: 1,245,000
+[0:11:16] LAU | Js Jd Th Tc | CHECK | 10M ; COLEMAN | As 6s 4s 3s | | 875K ; DEEB | Ah Ac 7s 5s | | 11.3M || BOARD: 9s Jh 8h ; POT: 1,245,000
+[0:11:18] LAU | Js Jd Td Tc | CHECK | 10M ; COLEMAN | As 6s 4s 3s | CHECK | 875K ; DEEB | Ah Ac 7s 5s | | 11.3M || BOARD: 9s Jh 8h ; POT: 1,245,000
+[0:11:28] -
+[0:11:32] LAU | Js Jd Tд Tc || 10M ; COLEMAN | As 6s 4s 3s || 875K ; DEEB | Ah Ac 7s 5s || 11.3M || BOARD: 9s Jh 8h 7h ; POT: 1,245,000
+[0:11:34] LAU | Js Jd Td Tc || 10M ; COLEMAN | As 6s 4s 3s || 875K ; DEEB | Ah Ac 7s 5s || 11.3M || BOARD: 9s Jh 8h 7h ; POT: 1,245,000
+[0:11:36] LAU | Js Jd Tc Td... ; LAU | Js Jd Td Tc || 10M ; COLEMAN | As 6s 4s 3s || 875K ; DEEB | Ah Ac 7s 5s || 11.3M || BOARD: 9s Jh 8h 7h ; POT: 1,245,000
+[0:11:38] LAU | Js Jd Td Tc | CHECK | 10M ; COLEMAN | As 6s 4s 3s | CHECK | 875K ; DEEB | Ah Ac 7s 5s | | 11.3M || BOARD: 9s Jh 8h 7h ; POT: 1,245,000
+[0:11:40] LAU | Js Jd Th Tc | CHECK | 10M ; COLEMAN | As 6s 4s 3s | CHECK | 875K ; DEEB | Ah Ac 7s 5s | | 11.3M || BOARD: 9s Jh 8h 7h ; POT: 1,245,000
+[0:11:42] -
+[0:11:52] LAU | Js Jd Td Tc | CHECK | 10M ; COLEMAN | As 6s 4s 3s | CHECK | 875K ; DEEB | Ah Ac 7s 5s | | 11.3M || BOARD: 9s Jh 8h 7h ; POT: 1,245,000
+[0:12:02] LAU | Js Jd Th Tc | CHECK | 10M ; COLEMAN | As 6s 4s 3s | CHECK | 875K ; DEEB | Ah Ac 7s 5s | BET 625K | 10.7M || BOARD: 9s Jh 8h 7h ; POT: 1,870,000
+[0:12:04] LAU | Js Jd Td Tc | CHECK | 10M ; COLEMAN | As 6s 4s 3s | CHECK | 875K ; DEEB | Ah Ac 7s 5s | BET 625K | 10.7M || BOARD: 9s Jh 8h 7h ; POT: 1,870,000
+[0:12:24] LAU | Js Jd Th Tc | CHECK | 10M ; COLEMAN | As 6s 4s 3s | CHECK | 875K ; DEEB | Ah Ac 7s 5s | BET 625K | 10.7M || BOARD: 9s Jh 8h 7h ; POT: 1,870,000
+[0:12:26] LAU | Js Jd Td Tc | CHE | 10M ; COLEMAN | As 6s 4s 3s | CHECK | 875K ; DEEB | Ah Ac 7s 5s | BET 625K | 10.7M || BOARD: 9s Jh 8h 7h ; POT: 1,870
+[0:12:28] LAU | Js Jd Td Tc | CALL 625K | 9.4M ; COLEMAN | As 6s 4s 3s | | 875K ; DEEB | Ah Ac 7s 5s | BET 625K | 10.7M || BOARD: 9s Jh 8h 7h ; POT: 2,495,000
+[0:12:30] LAU | Js Jd Td Tc | CALL 625K | 9.4M ; DEEB | Ah Ac 7s 5s | BET 625K | 10.7M || BOARD: 9s Jh 8h 7h ; POT: 2,495,000
+[0:12:32] LAU | Js Jd Th Tc || 9.4M ; DEEB | Ah Ac 7s 5s || 10.7M || BOARD: 9s Jh 8h 7h ; POT: 2,495,000
+[0:12:36] -
+[0:12:38] LAU | Js Jd Th Tc || 9.4M ; DEEB | Ah Ac 7s 5s || 10.7M || BOARD: 9s Jh 8h 7h Qh ; POT: 2,495,000
+[0:12:40] LAU | Js Jd Td Tc || 9.4M ; DEEB | Ah Ac 7s 5s || 10.7M || BOARD: 9s Jh 8h 7h Qh ; POT: 2,495,000
+[0:12:42] LAU | Js Jd Th Tc | CHECK | 9.4M ; DEEB | Ah Ac 7s 5s | | 10.7M || BOARD: 9s Jh 8h 7h Qh ; POT: 2,495,000
+[0:12:50] LAU | Js Jd Td Tc | CHECK | 9.4M ; DEEB | Ah Ac 7s 5s | | 10.7M || BOARD: 9s Jh 8h 7h Qh ; POT: 2,495,000
+[0:13:00] LAU | Js Jd Th Tc | CHECK | 9.4M ; DEEB | Ah Ac 7s 5s | | 10.7M || BOARD: 9s Jh 8h 7h Qh ; POT: 2,495,000
+[0:13:02] LAU | Js Jd Ts Tc | CHECK | 9.4M ; DEEB | Ah Ac 7s 5s | | 10.7M || BOARD: 9s Jh 8h 7h Qh ; POT: 2,495,000
+[0:13:04] LAU | Js Jd Td Tc | CHECK | 9.4M ; DEEB | Ah Ac 7s 5s | BET 1.55M | 9.1M || BOARD: 9s Jh 8h 7h Qh ; POT: 4,045,000
+[0:13:10] LAU | Js Jd Th Tc | CALL 1.55M | 7.8M ; DEEB | Ah Ac 7s 5s | BET 1.55M | 9.1M || BOARD: 9s Jh 8h 7h Qh ; POT: 5,595,000
+[0:13:12] LAU | Js Jd Th Tc | +3.05M | 13.4M ; DEEB | Ah Ac 7s 5s | | 9.1M || BOARD: 9s Jh 8h 7h Qh ; POT: 5,595,000
+[0:13:14] LAU | Js Jd Tc Th | +3.05M | 13.4M ; DEEB | Ah Ac 7s 5s | | 9.1M || BOARD: 9s Jh 8h 7h Qh ; POT: 5,595,000
+[0:13:16] LAU | Js Jd Ts Tc | +3.05M | 13.4M ; DEEB | Ah Ac 7s 5s | | 9.1M || BOARD: 9s Jh 8h 7h Qh ; POT: 5,595,000
+[0:13:18] LAU | Js Jd Tc Td | +3.05M | 13.4M ; DEEB | Ah Ac 7s 5s | | 9.1M || BOARD: 9s Jh 8h 7h Qh ; POT: 5,595,000
+[0:13:20] LAU | Js Jd Td Tc | +3.05M | 13.4M ; DEEB | Ah Ac 7s 5s | | 9.1M || BOARD: 9s Jh 8h 7h Qh ; POT: 5,595,000
+[0:13:22] -
+[0:13:24] TABLE: HEADER: BLINDS 60K/120K | BB ANTE 120K ; COLEMAN 875,000 SB ; DEEB 9,120,000 BB ; BEAUPREZ 8,385,000 ; LAU 13,430,000 D ||  G
+[0:13:42] TABLE: HEADER: BLINDS 80K / 160K | BB ANTE 160K ; COLEMAN 875,000 SB ; DEEB 9,120,000 BB ; BEAUPREZ 8,385,000 ; LAU 13,430,000 D ||  WSOP EVENT #53 - $25K PLO
+[0:13:42] LAU | Th 8d 6h 6c | | 13.4M || POT: 400,000
+[0:13:48] COLEMAN | Qd 9s 6d 3s ; LAU | Th 8d 6h 6c | FOLD | 13.4M || POT: 400,000
+[0:13:50] COLEMAN | Qd 9s 6d 3s | - | - || POT: 400,000
+[0:13:52] COLEMAN | Qd 9s 6d 3s | | 795K || POT: 400,000
+[0:13:58] DEEB | Ad Js Jc 8c ; COLEMAN | Qd 9s 6d 3s | RAISE TO 480K | 395K || POT: 800,000
+[0:14:00] DEEB | Ad Js Jc 8c | 3-BET TO 875K | 8 ; COLEMAN | Qd 9s 6d 3s | RAISE TO 480K | 395K || POT: 1,515,000
+[0:14:02] DEB | Ad Js Jc 8c | 3-BET TO 875K | 8.1M ; COLEMAN | Qd 9s 6d 3s | CALL ALL-IN 395K || POT: 1,910,000
+[0:14:04] DEEB | Ad Js Jc 8c | - | 8.1M ; COLEMAN | Qd 9s 6d 3s | ALL-IN || POT: 1,910,000
+[0:14:06] DEEB | Ad Js Jc 8c | | 8.1M ; COLEMAN | Qd 9s 6d 3s | ALL-IN || POT: 1,910,000
+[0:14:16] -
+[0:14:20] DEEB | Ad Js Jc 8c | - | 8.1M ; COLEMAN | Qd 9s 6d 3s | ALL-IN || BOARD: Tc 8s Kh ; POT: 1,910,000
+[0:14:22] DEEB | Ad Js Jc 8c | | 8.1M ; COLEMAN | Qd 9s 6d 3s | ALL-IN || BOARD: Tc 8s Kh ; POT: 1,910,000
+[0:14:24] DEEB | Ad Jc Js 8c | - | 8.1M ; COLEMAN | Qd 9s 6d 3s | ALL-IN || BOARD: Tc 8s Kh ; POT: 1,910,000
+[0:14:26] DEEB | Ad Js Jc 8c | - | 8.1M ; COLEMAN | Qd 9s 6d 3s | ALL-IN || BOARD: Tc 8s Kh ; POT: 1,910,000
+[0:14:30] -
+[0:14:32] DEEB | Ad Js Jc 8c || 8.1M ; COLEMAN | Qd 9s 6d 3s || ALL-IN || BOARD: Tc 8s Kh 3d ; POT: 1,910,000
+[0:14:34] DEEB | Ad Js Jc 8c | | 8.1M ; COLEMAN | Qd 9s 6d 3s | ALL-IN || BOARD: Tc 8s Kh 3d ; POT: 1,910,000
+[0:14:40] DEEB | Ad Jc Js 8c | - | 8.1M ; COLEMAN | Qd 9s 6d 3s | ALL-IN || BOARD: Tc 8s Kh 3d ; POT: 1,910,000
+[0:14:42] DEEB | Ad Js Jc 8c | - | 8.1M ; COLEMAN | Qd 9s 6d 3s | ALL-IN || BOARD: Tc 8s Kh 3d ; POT: 1,910,000
+[0:14:44] DEEB | Ad Js Jc 8c | - | 8.1M ; COLEMAN | Qd 9s 6d 3s | ALL-IN | - || BOARD: Tc 8s Kh 3d ; POT: 1,910,000
+[0:14:46] DEEB | Ad Js Jc 8c | | 8.1M ; COLEMAN | Qd 9s 6d 3s | ALL-IN || BOARD: Tc 8s Kh 3d ; POT: 1,910,000
+[0:14:48] -
+[0:14:50] DEEB | As Jd Jc 8c | | +875K ; COLEMAN | Qd 9s 6d 3s | ALL-IN | - || BOARD: Tc 8s Kh 3d 2c ; POT: 1,910,000
+[0:14:52] DEEB | Ad Js Jc 8c | | 10M ; COLEMAN | Qd 9s 6d 3s | ALL-IN | - || BOARD: Tc 8s Kh 3d 2c ; POT: 1,910,000
+[0:14:54] DEEB | Ad Js Jc 8c | ✓ | 10M +875K ; COLEMAN | Qd 9s 6d 3s | ALL-IN | - || BOARD: Tc 8s Kh 3d 2c ; POT: 1,910,000
+[0:14:56] DEEB | Ad Js Jc 8c | | 10M ; COLEMAN | 0d 9s 6d 3s | | - || BOARD: Tc 8s Kh 3d 2c ; POT: 1,910,000
+[0:14:58] -
+[0:15:48] TABLE: HEADER: BLINDS 80K/160K | BB ANTE 160K ; DEEB 9,590,000 BB ; BEAUPREZ 10,315,000 D ; LAU 11,905,000 SB ||  WSOP
+[0:15:48] DEEB | Js Tc 9c 8h | RAISE TO 480K | 9M ; LAU | Jh 7d 5h 4c | CALL 80,000 | 11.7M || 
+[0:15:50] DEEB | Js Tc 9c 8h | RAISE TO 480K | 9M ; LAU | Jh 7d 5h 4c | CALL 80,000 | 11.7M || POT: 800,000
+[0:16:04] LAU | Jh 7d 5h 4c | CALL 320K | 11.4M ; DEEB | Js Tc 9c 8h | RAISE TO 480K | 9M || POT: 1,120,000
+[0:16:06] LAU | Jh 7d 5h 4c || 11.4M ; DEEB | Js Tc 9c 8h || 9M || POT: 1,120,000
+[0:16:08] LAU | Jh 7d 5h 4c | | 11.4M ; DEEB | Js Tc 9c 8h | | 9M || POT: 1,120,000
+[0:16:12] -
+[0:16:16] LAU | Jh 7d 5h 4c || 11.4M ; DEEB | Js Tc 9c 8h || 9M || POT: 1,120,000
+[0:16:18] LAU | Jh 7d 5h 4c | — | 11.4M ; DEEB | Js Tc 9c 8h | — | 9M || BOARD: 6d 3s 7h ; POT: 1,120,000
+[0:16:20] LAU | Jh 7d 5h 4c | | 11.4M ; DEEB | Js Tc 9c 8h | | 9M || BOARD: 6d 3s 7h ; POT: 1,120,000
+[0:16:22] LAU | Jh 7d 5h 4c | CHECK | 11.4M ; DEEB | Js Tc 9c 8h | | 9M || BOARD: 6d 3s 7h ; POT: 1,120,000
+[0:16:46] LAU | Jh 7d 5h 4c | CHECK | 11.4M ; DEEB | Js Tc 9c 8h | BET 550K | 8.4M || BOARD: 6d 3s 7h ; POT: 1,670,000
+[0:16:58] LAU | Jh 7d 5h 4c | CALL 550K | 10.9M ; DEEB | Js Tc 9c 8h | BET 550K | 8.4M || BOARD: 6d 3s 7h ; POT: 2,220,000
+[0:17:00] LAU | Jh 7d 5h 4c | — | 10.9M ; DEEB | Js Tc 9c 8h | — | 8.4M || BOARD: 6d 3s 7h ; POT: 2,220,000
+[0:17:02] -
+[0:17:04] LAU | Jh 7d 5h 4c || 10.9M ; DEEB | Js Tc 9c 8h || 8.4M || BOARD: 6d 3s 7h 8c ; POT: 2,220,000
+[0:17:10] LAU | Jh 7d 5h 4c | CHECK | 10.9M ; DEEB | Js Tc 9c 8h | | 8.4M || BOARD: 6d 3s 7h 8c ; POT: 2,220,000
+[0:17:20] LAU | Jh 7d 5h 4c | CHECK | 10.9M ; DEEB | Js Tc 9c 8h || 8.4M || BOARD: 6d 3s 7h 8c ; POT: 2,220,000
+[0:17:24] LAU | Jh 7d 5h 4c | CHECK | 10.9M ; DEEB | Js Tc 9c 8h | | 8.4M || BOARD: 6d 3s 7h 8c ; POT: 2,220,000
+[0:17:36] -
+[0:18:08] LAU | Jh 7d 5h 4c | CHECK | 10.9M ; DEEB | Js Tc 9c 8h | BET 1.28M | 7.1M || BOARD: 6d 3s 7h 8c ; POT: 3,495,000
+[0:18:10] LAU | Jh 7d 5h 4c | CALL 1.28M | 9.6M ; DEEB | Js Tc 9c 8h | BET 1.28M | 7.1M || BOARD: 6d 3s 7h 8c ; POT: 4,770,000
+[0:18:12] LAU | Jh 7d 5h 4c || 9.6M ; DEEB | Js Tc 9c 8h || 7.1M || BOARD: 6d 3s 7h 8c ; POT: 4,770,000
+[0:18:20] LAU | Jh 7d 5h 4c || 9.6M ; DEEB | Js Tc 9c 8h || 7.1M || BOARD: 6d 3s 7h 8c 2c ; POT: 4,770,000
+[0:18:24] LAU | Jh 7d 5h 4c | CHECK | 9.6M ; DEEB | Js Tc 9c 8h | | 7.1M || BOARD: 6d 3s 7h 8c 2c ; POT: 4,770,000
+[0:18:30] LAU | Jh 7d 5h 4c | CHECK | 9.6M ; DEEB | Js Tc 9c 8h || 7.1M || BOARD: 6d 3s 7h 8c 2c ; POT: 4,770,000
+[0:19:08] LAU | Jh 7d 5h 4c | CHECK | 9.6M ; DEEB | Js Tc 9c 8h | BET 3.55M | 3.6M || BOARD: 6d 3s 7h 8c 2c ; POT: 8,320,000
+[0:20:10] LAU | Jh 7d 5h 4c | FOLD | 9.6M ; DEEB | Js Tc 9c 8h | +2.31M | 11.9M || BOARD: 6d 3s 7h 8c 2c ; POT: 8,320,000
+[0:20:12] LAU | Jh 7d 5h 4c |  | 9.6M ; DEEB | Js Tc 9c 8h | ✓ | 11.9M || BOARD: 6d 3s 7h 8c 2c ; POT: 8,320,000
+[0:20:14] -
+[0:20:52] LAU | Qh Th 8s 2s | | 7.2M || POT: 500,000
+[0:20:54] TABLE: HEADER: BLINDS 100K/200K | BB ANTE 200K ; DEEB 12,440,000 SB ; BEAUPREZ 12,165,000 BB ; LAU 7,210,000 D ||  WSOP EVENT #53 - $25K PLO
+[0:21:00] DEEB | 9h 5c 4d 3h ; LAU | Qh Th 8s 2s | RAISE TO 525K | 6.7M || POT: 1,025,000
+[0:21:02] BEAUPREZ | As 9c 6s 3c ; LAU | Qh Th 8s 2s | RAISE TO 525K | 6.7M || POT: 1,025,000
+[0:21:04] BEAUPREZ | As 9c 6s 3c | | 11.8M ; LAU | Qh Th 8s 2s | RAISE TO 525K | 6.7M || POT: 1,025,000
+[0:21:20] BEAUPREZ | As 9c 6s 3c | CALL 325K | 11. ; LAU | Qh Th 8s 2s | RAISE TO 525K | 6.7M || POT: 1,350,000
+[0:21:22] BEAUPREZ | As 9c 6s 3c | | 11.4M ; LAU | Qh Th 8s 2s | | 6.7M || POT: 1,350,000
+[0:21:26] -
+[0:21:28] BEAUPREZ | As 9c 6s 3c | | 11.4M ; LAU | Qh Th 8s 2s | | 6.7M || BOARD: 3d 7s Js ; POT: 1,350,000
+[0:21:30] BEAUPREZ | As 9c 6s 3c || 11.4M ; LAU | Qh Th 8s 2s || 6.7M || BOARD: 3d 7s Js ; POT: 1,350,000
+[0:21:34] BEAUPREZ | As 9c 6s 3c | | 11.4M ; LAU | Qh Th 8s 2s | | 6.7M || BOARD: 3d 7s Js ; POT: 1,350,000
+[0:21:36] BEAUPREZ | As 9c 6s 3c | CHECK | 11.4M ; LAU | Qh Th 8s 2s | | 6.7M || BOARD: 3d 7s Js ; POT: 1,350,000
+[0:21:52] -
+[0:21:54] BEAUPREZ | As 9c 6s 3c | | 11.4M ; LAU | Qh Th 8s 2s | | 6.7M || BOARD: 3d 7s Js 5s ; POT: 1,350,000
+[0:21:58] BEAUPREZ | As 9c 6s 3c || 11.4M ; LAU | Qh Th 8s 2s || 6.7M || BOARD: 3d 7s Js 5s ; POT: 1,350,000
+[0:22:02] BEAUPREZ | As 9c 6s 3c | BET 500K | 10.9M ; LAU | Qh Th 8s 2s | | 6.7M || BOARD: 3d 7s Js 5s ; POT: 1,850,000
+[0:22:18] BEAUPREZ | As 9c 6s 3c | BET 500K | 10.9M ; LAU | Qh Th 8s 2s | CALL 500K | 6.2M || BOARD: 3d 7s Js 5s ; POT: 2,350,000
+[0:22:20] -
+[0:22:22] BEAUPREZ | As 9c 6s 3c || 10.9M ; LAU | Qh Th 8s 2s || 6.2M || BOARD: 3d 7s Js 5s Ts ; POT: 2,350,000
+[0:22:54] BEAUPREZ | As 9c 6s 3c | BET 1.4M ; LAU | Qh Th 8s 2s | |6.2M || BOARD: 3d 7s Js 5s Ts ; POT: 3,750,000
+[0:22:56] BEAUPREZ | As 9c 6s 3c | BET 1.4M | 9.5M ; LAU | Qh Th 8s 2s | | 6.2M || BOARD: 3d 7s Js 5s Ts ; POT: 3,750,000
+[0:23:04] BEAUPREZ | As 9c 6s 3c | +2.53M ; LAU | Qh Th 8s 2s | CALL 1.4M | 4.8M || BOARD: 3d 7s Js 5s Ts ; POT: 5,150,000
+[0:23:06] BEAUPREZ | As 9c 6s 3c | ✓ | 14.7M ; LAU | Qh Th 8s 2s | | 4.8M || BOARD: 3d 7s Js 5s Ts ; POT: 5,150,000
+[0:23:08] BEAUPREZ | As 9c 6s 3c | +2.53M | 14.7M ; LAU | Qh Th 8s 2s | | 4.8M || BOARD: 3d 7s Js 5s Ts ; POT: 5,150,000
+[0:23:12] BEAUPREZ | As 9c 6s 3c | ✓ | 14.7M ; LAU | Qh Th 8s 2s | | 4.8M || BOARD: 3d 7s Js 5s Ts ; POT: 5,150,000
+[0:23:14] BEAUPREZ | As 9c 6s 3c | | 14.7M ; LAU | Qh Th 8s 2s | | 4.8M || BOARD: 3d 7s Js 5s Ts ; POT: 5,150,000
+[0:23:16] -
+[0:23:54] TABLE: HEADER: BLINDS 120K / 240K | BB ANTE 240K ; DEEB 11,365,000 BB ; BEAUPREZ 14,110,000 D ; LAU 6,340,000 SB ||  WSOP EVENT #53 - $25K PLO
+[0:23:54] DEEB | As Td 9h 7d | CHECK | 10.6M ; BEAUPREZ | Ah Kc Jd 9s | BET 500K | 13.1M || BOARD: Ts Ad 4h ; POT: 1,860,000
+[0:24:04] -
+[0:24:06] DEEB | As Td 9h 7d || 10.1M ; BEAUPREZ | Ah Kc Jd 9s || 13.1M || BOARD: Ts Ad 4h Js ; POT: 2,360,000
+[0:24:12] DEEB | As Td 9h 7d | | 10.1M ; BEAUPREZ | Ah Kc Jd 9s | | 13.1M || BOARD: Ts Ad 4h Js ; POT: 2,360,000
+[0:24:14] DEEB | As Td 9h 7d | CHECK | 10.1M ; BEAUPREZ | Ah Kc Jd 9s | | 13.1M || BOARD: Ts As 4h Js ; POT: 2,360,000
+[0:24:16] DEEB | As Td 9h 7d | CHECK | 10.1M ; BEAUPREZ | Ah Kc Jd 9s | | 13.1M || BOARD: Ts Ad 4h Js ; POT: 2,360,000
+[0:24:32] DEEB | As Td 9h 7d | CHECK | 10.1M ; BEAUPREZ | Ah Kc Jd 9s | BET 1M | 12.1M || BOARD: Ts Ad 4h Js ; POT: 3,360,000
+[0:24:52] DEEB | As Td 9h 7d | C | 10.1M ; BEAUPREZ | Ah Kc Jd 9s | BET 1M | 12.1M || BOARD: Ts Ad 4h Js ; POT: 3
+[0:24:54] -
+[0:24:58] DEEB | As Td 9h 7d || 9.1M ; BEAUPREZ | Ah Kc Jd 9s || 12.1M || BOARD: Ts Ad 4h Js 8s ; POT: 4,360,000
+[0:25:10] DEEB | As Td 9h 7d | CHECK | 9.1M ; BEAUPREZ | Ah Kc Jd 9s | | 12.1M || BOARD: Ts Ad 4h Js 8s ; POT: 4,360,000
+[0:25:12] DEEB | As Td 9h 7d | | 9.1M ; BEAUPREZ | Ah Kc Jd 9s | CHECK | 12.1M || BOARD: Ts Ad 4h Js 8s ; POT: 4,360,000
+[0:25:14] DEEB | As Td 9h 7d | +2.12M | 13.5M ; BEAUPREZ | Ah Kc Jd 9s | | 12.1M || BOARD: Ts Ad 4h Js 8s ; POT: 4,360,000
+[0:25:20] DEEB | As Td 9h 7d ✓ | +2.12M | 13.5M ; BEAUPREZ | Ah Kc Jd 9s | | 12.1M || BOARD: Ts Ad 4h Js 8s ; POT: 4,360,000
+[0:25:22] DEEB | As Td 9h 7d | ✓ | 13.5M ; BEAUPREZ | Ah Kc Jd 9s | | 12.1M || BOARD: Ts As 4h Js 8s ; POT: 4,360,000
+[0:25:24] DEEB | As Td 9h 7d ✓ | +2.12M | 13.5M ; BEAUPREZ | Ah Kc Jd 9s | | 12.1M || BOARD: Ts As 4h Js 8s ; POT: 4,360,000
+[0:25:26] DEEB | As Td 9h 7d | | 13.5M ; BEAUPREZ | Ah Kc Jd 9s | | 12.1M || BOARD: Ts Ad 4h Js 8s ; POT: 4,360,000
+[0:25:28] -
+[0:25:30] TABLE: HEADER: BLINDS 120K/240K | BB ANTE 240K ; DEEB 13,485,000 SB ; BEAUPREZ 12,110,000 BB ; LAU 6,220,000 D || 
+[0:26:32] LAU | 7s 7c 3d 2s || POT: 750,000
+[0:26:36] TABLE: HEADER: BLINDS 150K / 300K | BB ANTE 300K ; DEEB 20,325,000 SB ; BEAUPREZ 3,775,000 BB ; LAU 7,700,000 D ||  WSOP EVENT #53 - $25K PLO
+[0:26:36] LAU | 7s 7c 3d 2s | | 7.7M || POT: 750,000
+[0:26:38] LAU | 7s 7c 3d 2s | ?? | 7.7M || POT: 750,000
+[0:26:40]  || POT: 750,000
+[0:26:46] BEAUPREZ | As 9c | ... ; DEEB | 8h 6s 4c ?? | CALL 150K || POT: 900,000
+[0:26:48] BEAUPREZ | As 9c 4d 2h ; DEEB | 8h 6s 4c ?? | CALL 150K || POT: 900,000
+[0:26:50] BEAUPREZ | As 9c 4d 2h |  | 3.2M ; DEEB | 8h 6s 4c ?? | CALL 150K | 20M || POT: 900,000
+[0:26:52] DEEB | 8h 6s 4c ?? | CALL 150K | 20M ; BEAUPREZ | As 9c 4d 2h | CHECK | 3.2M || POT: 900,000
+[0:26:54] DEEB | 8h 6s 4c ?? | | 20M ; BEAUPREZ | As 9c 4d 2h | | 3.2M || POT: 900,000
+[0:27:00] DEEB | Ks 8h 6s 4c | | 20M ; BEAUPREZ | As 9c 4d 2h | | 3.2M || POT: 900,000
+[0:27:02] -
+[0:27:06] DEEB | Ks 8h 6s 4c | | 20M ; BEAUPREZ | As 9c 4d 2h | | 3.2M || POT: 900,000
+[0:27:08] DEEB | Ks 8h 6s 4c | | 20M ; BEAUPREZ | As 9c 4d 2h | | 3.2M || BOARD: Qc 7h Ad ; POT: 900,000
+[0:27:10] DEEB | Ks 8h 6s 4c | CHECK | 20M ; BEAUPREZ | As 9c 4d 2h | | 3.2M || BOARD: Qc 7h Ad ; POT: 900,000
+[0:27:16] -
+[0:27:18] DEEB | Ks 8h 6s 4c | | 20M ; BEAUPREZ | As 9c 4d 2h | | 3.2M || BOARD: Qc 7h Ad 5s ; POT: 900,000
+[0:27:26] DEEB | Ks 8h 6s 4c | 20 ; BEAUPREZ | As 9c 4d 2h | 3.2M || BOARD: Qc 7h Ad 5s
+[0:27:28] DEEB | Ks 8h 6s 4c | BET 500K | 19.5M ; BEAUPREZ | As 9c 4d 2h | | 3.2M || BOARD: Qc 7h Ad 5s ; POT: 1,400,000
+[0:27:38] -
+[0:27:46] DEEB | Ks 8h 6s 4c || 19.5M ; BEAUPREZ | As 9c 4d 2h || 2.7M || BOARD: Qc 7h Ad 5s 3s ; POT: 1,900,000
+[0:27:58] DEEB | Ks 8h 6s 4c | BET 300K | 19.2M ; BEAUPREZ | As 9c 4d 2h | | 2.7M || BOARD: Qc 7h Ad 5s 3s ; POT: 2,200,000
+[0:28:44] DEEB | Ks 8h 6s 4c | BET 300K | 19.2M ; BEAUPREZ | As 9c 4d 2h | RAISE ALL-IN 2.68M || BOARD: Qc 7h Ad 5s 3s ; POT: 4,875,000
+[0:28:46] DEEB | Ks 8h 6s 4c | CALL 2.38M | 16.9M ; BEAUPREZ | As 9c 4d 2h | RAISE ALL-IN 2.68M || BOARD: Qc 7h Ad 5s 3s ; POT: 7,250,000
+[0:28:48] DEEB | Ks 8h 6s 4c || 16.9M ; BEAUPREZ | As 9c 4d 2h | 0% ALL-IN || BOARD: Qc 7h Ad 5s 3s ; POT: 7,250,000
+[0:28:50] DEEB | Ks 8h 6s 4c | ✓ | 24.1M ; BEAUPREZ | As 9c 4d 2h | ALL-IN | - || BOARD: Tc 7h Ad 5s 3s ; POT: 7,250,000
+[0:28:52] DEEB | Ks 8h 6s 4c | +3.78M | 24.1M ; BEAUPREZ | As 9c 4d 2h | ALL-IN || BOARD: 0c 7h Ad 5s 3s ; POT: 7,250,000
+[0:28:54] DEEB | Ks 8h 6s 4c | ✓ | 24.1M ; BEAUPREZ | As 9c 4d 2h | ALL-IN | - || BOARD: Oc 7h Ad 5s 3s ; POT: 7,250,000
+[0:28:56] DEEB | Ks 8h 6s 4c | +3.78M | 24.1M ; BEAUPREZ | As 9c 4d 2h | ALL-IN || BOARD: Oc 7h Ad 5s 3s ; POT: 7,250,000
+[0:28:58] DEEB | Ks 8h 6s 4c | +3.78M | 24.1M ; BEAUPREZ | As 9c 4d 2h | ALL-IN || BOARD: 9c 7h Ad 5s 3s ; POT: 7,250,000
+[0:29:00] DEEB | Ks 8h 6s 4c | | 24.1M ; BEAUPREZ | As 9c 4d 2h | | - || BOARD: Tc 7h Ad 5s 3s ; POT: 7,250,000
+[0:29:02] -
+[0:30:28] DEEB | Ks 9s 7h 4s || POT: 750,000
+[0:30:30] TABLE: HEADER: BLINDS 150K / 300K | BB ANTE 300K ; DEEB 22,900,000 D ; LAU 8,900,000 BB ||  WSOP EVENT #53 - $25K PLO
+[0:30:30] DEEB | Ks 9s 7h 4s | | 22.8M || POT: 750,000
+[0:30:40] LAU | As Jc 8d 3s ; DEEB | Ks 9s 7h 4s | RAISE TO 900K | 22M || POT: 1,500,000
+[0:30:42] LAU | As Jc 8d 3s | | 8.3M ; DEEB | Ks 9s 7h 4s | RAISE TO 900K | 22M || POT: 1,500,000
+[0:30:48] LAU | As Jc 8d 3s | CALL 600K | 7.7M ; DEEB | Ks 9s 7h 4s | RAISE TO 900K | 22M || POT: 2,100,000
+[0:30:50] LAU | As Jc 8d 3s | - | 7.7M ; DEEB | Ks 9s 7h 4s | - | 22M || POT: 2,100,000
+[0:30:52] LAU | As Jc 8d 3s | | 7.7M ; DEEB | Ks 9s 7h 4s | | 22M || POT: 2,100,000
+[0:30:54] -
+[0:30:58] LAU | As Jc 8d 3s | | 7.7M ; DEEB | Ks 9s 7h 4s | | 22M || BOARD: 5h 4d Ah ; POT: 2,100,000
+[0:31:00] LAU | As Jc 8d 3s | CHECK | 7.7M ; DEEB | Ks 9s 7h 4s | | 22M || BOARD: 5h 4d Ah ; POT: 2,100,000
+[0:31:12] LAU | As Jc 8d 3s | CHECK | 7.7M ; DEEB | Ks 9s 7h 4s | BET 1M | 21M || BOARD: 5h 4d Ah ; POT: 3,100,000
+[0:31:20] -
+[0:31:26] LAU | As Jc 8d 3s || 6.7M ; DEEB | Ks 9s 7h 4s || 21M || BOARD: 5h 4d Ah 6h ; POT: 4,100,000
+[0:31:28] LAU | As Jc 8d 3s | CHECK | 6.7M ; DEEB | Ks 9s 7h 4s | | 21M || BOARD: 5h 4d Ah 6h ; POT: 4,100,000
+[0:31:42] -
+[0:31:44] LAU | As Jc 8d 3s || 6.7M ; DEEB | Ks 9s 7h 4s || 21M || BOARD: 5h 4d Ah 6h Tc ; POT: 4,100,000
+[0:31:48] LAU | As Jc 8d 3s | CHECK | 6.7M ; DEEB | Ks 9s 7h 4s | | 21M || BOARD: 5h 4d Ah 6h Tc ; POT: 4,100,000
+[0:31:58] LAU | As Js 8d 3s | CHECK | 6.7M ; DEEB | Ks 9s 7h 4s | | 21M || BOARD: 5h 4d Ah 6h Tc ; POT: 4,100,000
+[0:32:00] LAU | As Jc 8d 3s | CHECK | 6.7M ; DEEB | Ks 9s 7h 4s | BET 1.5M | 19.5M || BOARD: 5h 4d Ah 6h Tc ; POT: 5,600,000
+[0:33:08] LAU | As Jc 8d 3s | CALL 1.5M | 5.2M ; DEEB | Ks 9s 7h 4s | BET 1.5M | 19.5M || BOARD: 5h 4d Ah 6h Tc ; POT: 7,100,000
+[0:33:10] LAU | As Jc 8d 3s | +3.4M | 12.3M ; DEEB | Ks 9s 7h 4s | | 19.5M || BOARD: 5h 4d Ah 6h Tc ; POT: 7,100,000
+[0:33:18] -
+[0:34:06] TABLE: HEADER: BLINDS 150K / 300K | BB ANTE 300K ; DEEB 19,300,000 D ; LAU 12,500,000 BB ||  WSOP EVENT #53 - $25K PLO
+[0:34:06] DEEB | Kc Qd Qc Jh || POT: 750,000
+[0:34:08] DEEB | Kc Qd Qc Jh | | 19.2M || POT: 750,000
+[0:34:16] LAU | ?? ?? ; DEEB | Kc Qd Qc Jh | RA | 1 || POT: 1
+[0:34:18] LAU | Ks Kh Td 3h ; DEEB | Kc Qd Qc Jh | RAISE TO 900K | 18.4M || POT: 1,500,000
+[0:34:20] LAU | Ks Kh Td 3h | | 11.9M ; DEEB | Kc Qd Qc Jh | RAISE TO 900K | 18.4M || POT: 1,500,000
+[0:34:24] LAU | Ks Kh Td 3h |  | 11.9M ; DEEB | Kc Qd Qc Jh |  | 18.4M || POT: 1,500,000
+[0:34:28] LAU | Ks Kh Td 3h |  | 11.9M ; DEEB | Kc Qd Qc Jh |  RAISE TO 900K | 18.4M || POT: 1,500,000
+[0:34:32] LAU | Ks Kh Td 3h |  | 11.9M ; DEEB | Kc Qd Qc Jh |  | 18.4M || POT: 1,500,000
+[0:34:34] LAU | Ks Kh Td 3h | | 11.9M ; DEEB | Kc Qd Qc Jh | RAISE TO 900K | 18.4M || POT: 1,500,000
+[0:34:36] LAU | Ks Kh Td 3h | | 11.9M ; DEEB | Kc Qd Qc Jh | RAISE TO 900K | 18.4M || POT:
+[0:34:38] LAU | Ks Kh Td 3h | 3-BET TO 2.7M | 9.5M ; DEEB | Kc Qd Qc Jh | RAISE TO 900K | 18.4M || POT: 3,900,000
+[0:35:12] LAU | Ks Kh Td 3h | 3-BET TO 2.7M | 9.5M ; DEEB | Kc Qd Qc Jh | 4-BET TO 8.1M | 11.2M || POT: 11,100,000
+[0:36:10] LAU | Ks Kh Td 3h | FOLD | 9.5M ; DEEB | Kc Qd Qc Jh | +3M | 22.3 || POT: 11,100,000
+[0:36:12] LAU | Ks Kh Td 3h |  | 9.5M ; DEEB | Kc Qd Qc Jh |  | 22.3M || POT: 11,100,000
+[0:36:16] -
+[0:36:52] DEEB | Ac 7d 6h 5s || POT: 750,000
+[0:36:54] TABLE: HEADER: BLINDS 150K / 300K | BB ANTE 300K ; DEEB 21,700,000 D ; LAU 10,100,000 BB ||  WSOP EVENT #53 - $25K PLO
+[0:36:54] DEEB | Ac 7d 6h 5s | | 21.6M || POT: 750,000
+[0:37:00] LAU | Ah Kd Kc 8d ; DEEB | Ac 7d 6h 5s | CALL 150K | 21.4M || POT: 900,000
+[0:37:02] LAU | Ah Kd / Kc 8d | | 9.5M ; DEEB | Ac 7d 6h 5s | CALL 150K | 21.4M || POT: 900,000
+[0:37:04] LAU | Ah Kd Kc 8d | | 9.5M ; DEEB | Ac 7d 6h 5s | CALL 150K | 21.4M || POT: 900,000
+[0:37:12] LAU | Ah Kd Kc 8d | RAISE TO 900K | 8.9M ; DEEB | Ac 7d 6h 5s | CALL 150K | 21.4M || POT: 1,500,000
+[0:37:16] LAU | Ah Kd Kc 8d | RAISE TO 900K | 8.9M ; DEEB | Ac 7d 6h 5s | CALL 600K | 20.8M || POT: 2,100,000
+[0:37:18] LAU | Ah Kd Kc 8d || 8.9M ; DEEB | Ac 7d 6h 5s || 20.8M || POT: 2,100,000
+[0:37:24] LAU | Ah Kd Kc 8d | | 8.9M ; DEEB | Ac 7d 6h 5s | | 20.8M || BOARD: 6c 8s 8c ; POT: 2,100,000
+[0:37:26] LAU | Ah Kd Kc 8d || 8.9M ; DEEB | Ac 7d 6h 5s || 20.8M || BOARD: 6c 8s 8c ; POT: 2,100,000
+[0:37:40] LAU | Ah Kd Kc 8d | | 8.9M ; DEEB | Ac 7d 6h 5s | | 20.8M || BOARD: 6c 8s 8c ; POT: 2,100,000
+[0:37:44] LAU | Ah Kd Kc 8d || 8.9M ; DEEB | Ac 7d 6h 5s || 20.8M || BOARD: 6c 8s 8c ; POT: 2,100,000
+[0:37:54] LAU | Ah Kd Kc 8d | BET 700K | 8.2M ; DEEB | Ac 7d 6h 5s | | 20.8M || BOARD: 6c 8s 8c ; POT: 2,800,000
+[0:38:10] LAU | Ah Kd Kc 8d | BET 700K | 8.2M ; DEEB | Ac 7d 6h 5s | CALL 700K || BOARD: 6c 8s 8c ; POT: 3,500,000
+[0:38:12] -
+[0:38:16] LAU | Ah Kd Kc 8d || 8.2M ; DEEB | Ac 7d 6h 5s || 20.1M || BOARD: 6c 8s 8c 5d ; POT: 3,500,000
+[0:38:26] LAU | Ah Kd Kc 8d | CHECK | 8.2M ; DEEB | Ac 7d 6h 5s | | 20.1M || BOARD: 6c 8s 8c 5d ; POT: 3,500,000
+[0:38:50] LAU | Ah Kd Kc 8d | CHECK | 8.2M ; DEEB | Ac 7d 6h 5s | BET 2M || BOARD: 6c 8s 8c 5d ; POT: 5,500,000
+[0:38:52] LAU | Ah Kd Kc 8d | CHECK | 8.2M ; DEEB | Ac 7d 6h 5s | BET 2M | 18.1M || BOARD: 6c 8s 8c 5d ; POT: 5,500,000
+[0:39:06] LAU | Ah Kd Kc 8d | CALL 2M ; DEEB | Ac 7d 6h 5s | BET 2M | 18.1M || BOARD: 6c 8s 8c 5d ; POT: 7,500,000
+[0:39:08] -
+[0:39:12] LAU | Ah Kd Kc 8d || 6.2M ; DEEB | Ac 7d 6h 5s || 18.1M || BOARD: 6c 8s 8c 5d 5c ; POT: 7,500,000
+[0:39:22] LAU | Ah Kd Kc 8d | CHECK | 6.2M ; DEEB | Ac 7d 6h 5s || 18.1M || BOARD: 6c 8s 8c 5d 5c ; POT: 7,500,000
+[0:39:28] LAU | Ah Kd Kc 8d | CHECK | 6.2M ; DEEB | Ac 7d 6h 5s | | 18.1M || BOARD: 6c 8s 8c 5d 5c ; POT: 7,500,000
+[0:39:48] LAU | Ah Kd Kc 8d | CHECK | 6.2M ; DEEB | Ac 7d 6h 5s | BET 6.2M | 11.9M || BOARD: 6c 8s 8c 5d 5c ; POT: 13,700,000
+[0:40:12] TABLE: HEADER: BLINDS 150K / 300K | BB ANTE 300K ; DEEB 21,700,000 ; LAU 10,100,000 ||  WSOP EVENT #53 - $25K PLO
+[0:40:18] TABLE: HEADER: BLINDS 150K / 300K | BB ANTE 300K ; DEEB 21,700,000 D ; LAU 10,100,000 BB ||  WSOP EVENT #53 - $25K PLO
+[0:40:58] LAU | Ah Kd Kc 8d | CALL ALL-IN 6.2M ; DEEB | Ac 7d 6h 5s | BET 6.2M | 11.9M || BOARD: 6c 8s 8c 5d 5c ; POT: 19,900,000
+[0:41:00] LAU | Ah Kd Kc 8d | ALL-IN | - ; DEEB | Ac 7d 6h 5s | ✓ | 31.8M || BOARD: 6c 8s 8c 5d 5c ; POT: 19,900,000
+[0:41:06] LAU | Ah Kd / Kc 8d | ALL-IN ; DEEB | Ac 7d / 6h 5s | ✓ | 31.8M || BOARD: 6c 8s 8c 5d 5c ; POT: 19,900,000
+[0:41:08] LAU | Ah Kd | - ; DEEB | Ac 7d 6h 5s | - | 31.8M || BOARD: 6c 8s 8c 5d 5c ; POT: 19,900,000
+[0:41:10] -

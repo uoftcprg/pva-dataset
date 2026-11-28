@@ -1,0 +1,551 @@
+[
+ {
+  "time": "0:02:24",
+  "variant": "PO",
+  "players": [
+   "DEAK",
+   "YANOVSKI",
+   "MORRISON",
+   "BRANDES",
+   "WINTER",
+   "DERKOWSKI"
+  ],
+  "starting_stacks": [
+   3110000,
+   8700000,
+   2435000,
+   6560000,
+   4275000,
+   3685000
+  ],
+  "antes": [
+   0,
+   60000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   30000,
+   60000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 60000,
+  "actions": [
+   "d dh p1 Kh6d4h3s",
+   "d dh p2 KdKc9d4s",
+   "d dh p3 QsJd8s3d",
+   "d dh p4 AsJs4c2h",
+   "d dh p5 QhTh9s8h",
+   "d dh p6 QcTc7d5s",
+   "p3 f",
+   "p4 f",
+   "p5 cc",
+   "p6 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 2c2d2s",
+   "p1 cc",
+   "p2 cc",
+   "p5 cbr 150000",
+   "p1 f",
+   "p2 cc",
+   "d db Ah",
+   "p2 cc",
+   "p5 cbr 540000",
+   "p2 cc",
+   "d db 5h",
+   "p2 cc",
+   "p5 cbr 1300000",
+   "p2 cc"
+  ],
+  "pot": 4220000,
+  "error": null
+ },
+ {
+  "time": "0:07:10",
+  "variant": "PO",
+  "players": [
+   "MORRISON",
+   "BRANDES",
+   "WINTER",
+   "DERKOWSKI",
+   "DEAK",
+   "YANOVSKI"
+  ],
+  "starting_stacks": [
+   1415000,
+   5125000,
+   3045000,
+   3130000,
+   3460000,
+   12590000
+  ],
+  "antes": [
+   0,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   40000,
+   80000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 80000,
+  "actions": [
+   "d dh p1 9h6d3h2d",
+   "d dh p2 JdTh9s6s",
+   "d dh p3 Ac9c7h2s",
+   "d dh p4 Tc7c5c4c",
+   "d dh p5 QcTd4d2c",
+   "d dh p6 AdKsKd2h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 160000",
+   "p1 f",
+   "p2 cc",
+   "d db 9dAs4s",
+   "p2 cc",
+   "p6 cbr 220000",
+   "p2 cc",
+   "d db Kh",
+   "p2 cc",
+   "p6 cbr 500000",
+   "p2 cc",
+   "d db Qd",
+   "p2 cc",
+   "p6 cbr 1500000",
+   "p2 cbr 4165000",
+   "p6 f"
+  ],
+  "pot": 7545000,
+  "error": null
+ },
+ {
+  "time": "0:12:14",
+  "variant": "PO",
+  "players": [
+   "WINTER",
+   "DERKOWSKI",
+   "DEAK",
+   "YANOVSKI",
+   "MORRISON",
+   "BRANDES"
+  ],
+  "starting_stacks": [
+   1035000,
+   2980000,
+   2470000,
+   5395000,
+   2370000,
+   14515000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p2 KhKcQd4c",
+   "d dh p6 AsQhTd9h",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p6 cbr 250000",
+   "p1 f",
+   "p2 cc",
+   "d db 4sQc6h",
+   "p2 cc",
+   "p6 cc",
+   "d db Ts",
+   "p2 cc",
+   "p6 cbr 450000",
+   "p2 cbr 2030000",
+   "p6 cbr 2610000",
+   "p2 cc"
+  ],
+  "pot": 5900000,
+  "error": "ValueError('Unable to repair the hand history')"
+ },
+ {
+  "time": "0:15:02",
+  "variant": "PO",
+  "players": [
+   "WINTER",
+   "DEAK",
+   "YANOVSKI",
+   "MORRISON",
+   "BRANDES"
+  ],
+  "starting_stacks": [
+   1375000,
+   825000,
+   6700000,
+   4050000,
+   15825000
+  ],
+  "antes": [
+   0,
+   150000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   150000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 JhJd4d3h",
+   "d dh p2 Kh7s7c3c",
+   "d dh p3 Qh8c7h6s",
+   "d dh p4 QsTh5c4c",
+   "d dh p5 Kc5h4h3d",
+   "p3 f",
+   "p4 f",
+   "p5 f",
+   "p1 cbr 450000",
+   "p2 cbr 675000",
+   "p1 cc",
+   "d db 5s8d6c",
+   "d db Ah"
+  ],
+  "pot": 1500000,
+  "error": "ValueError('the hand is unfinished')"
+ },
+ {
+  "time": "0:17:54",
+  "variant": "PO",
+  "players": [
+   "BRANDES",
+   "WINTER",
+   "YANOVSKI",
+   "MORRISON"
+  ],
+  "starting_stacks": [
+   12825000,
+   3350000,
+   9650000,
+   2950000
+  ],
+  "antes": [
+   0,
+   150000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   150000,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 JdJc4h2c",
+   "d dh p2 AhQd9h8d",
+   "d dh p3 9c8h7c6s",
+   "d dh p4 Tc9s7h7d",
+   "p3 cbr 300000",
+   "p4 cc",
+   "p1 f",
+   "p2 cbr 1300000",
+   "p3 f",
+   "p4 cbr 2950000",
+   "p2 cc",
+   "d db 7s4d8c",
+   "d db 2s",
+   "d db As"
+  ],
+  "pot": 6450000,
+  "error": null
+ },
+ {
+  "time": "0:21:58",
+  "variant": "PO",
+  "players": [
+   "WINTER",
+   "YANOVSKI",
+   "MORRISON",
+   "BRANDES"
+  ],
+  "starting_stacks": [
+   100000,
+   9350000,
+   6600000,
+   12725000
+  ],
+  "antes": [
+   0,
+   150000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   150000,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 Ks9c6h5s",
+   "d dh p2 QsJsTd9d",
+   "d dh p3 AdKhTs4d",
+   "d dh p4 7s7h5d4c",
+   "p3 f",
+   "p4 cc",
+   "p2 cc",
+   "d db 4h6s6c",
+   "p2 cc",
+   "p4 cc",
+   "d db 9h",
+   "p2 cc",
+   "p4 cc",
+   "d db 2s",
+   "p2 cc",
+   "p4 cc"
+  ],
+  "pot": 550000,
+  "error": null
+ },
+ {
+  "time": "0:24:18",
+  "variant": "PO",
+  "players": [
+   "MORRISON",
+   "BRANDES",
+   "WINTER",
+   "YANOVSKI"
+  ],
+  "starting_stacks": [
+   6300000,
+   12975000,
+   450000,
+   9050000
+  ],
+  "antes": [
+   0,
+   150000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   150000,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 AsTsTh3s",
+   "d dh p2 Jc7h4c2c",
+   "d dh p3 Ad6s6c3c",
+   "d dh p4 Js8d5h4d",
+   "p3 cc",
+   "p4 f",
+   "p1 cc",
+   "p2 cc",
+   "d db 6dKd2s",
+   "p1 cc",
+   "p2 cc",
+   "p3 cbr 150000",
+   "p1 f",
+   "p2 cc",
+   "d db 8s",
+   "p2 cbr 150000",
+   "p3 cc",
+   "d db 3h"
+  ],
+  "pot": 1200000,
+  "error": null
+ },
+ {
+  "time": "0:27:16",
+  "variant": "PO",
+  "players": [
+   "YANOVSKI",
+   "MORRISON",
+   "BRANDES",
+   "WINTER"
+  ],
+  "starting_stacks": [
+   8550000,
+   5000000,
+   13725000,
+   1500000
+  ],
+  "antes": [
+   0,
+   200000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   100000,
+   200000,
+   0,
+   0
+  ],
+  "min_bet": 200000,
+  "actions": [
+   "d dh p1 8h6s4d2s",
+   "d dh p2 KsKc7s5c",
+   "d dh p3 8d6d3d3c",
+   "d dh p4 AdAcKdTh",
+   "p3 f",
+   "p4 cbr 700000",
+   "p1 f",
+   "p2 cbr 1500000",
+   "p4 cc",
+   "d db Td4c9s",
+   "d db Kh",
+   "d db As"
+  ],
+  "pot": 3300000,
+  "error": null
+ },
+ {
+  "time": "0:30:06",
+  "variant": "PO",
+  "players": [
+   "WINTER",
+   "YANOVSKI",
+   "BRANDES"
+  ],
+  "starting_stacks": [
+   5050000,
+   16200000,
+   7525000
+  ],
+  "antes": [
+   0,
+   250000,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "min_bet": 250000,
+  "actions": [
+   "d dh p1 QhQdJd9h",
+   "d dh p2 Ac5s5d2c",
+   "d dh p3 Tc8s8h7d",
+   "p3 cc",
+   "p1 cbr 1000000",
+   "p2 f",
+   "p3 cc",
+   "d db Ts4s8c",
+   "p1 cc",
+   "p3 cbr 2500000",
+   "p1 cbr 4050000",
+   "p3 cc",
+   "d db Jc",
+   "d db Th"
+  ],
+  "pot": 10600000,
+  "error": null
+ },
+ {
+  "time": "0:34:48",
+  "variant": "PO",
+  "players": [
+   "YANOVSKI",
+   "BRANDES"
+  ],
+  "starting_stacks": [
+   16150000,
+   12625000
+  ],
+  "antes": [
+   0,
+   300000
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000
+  ],
+  "min_bet": 300000,
+  "actions": [
+   "d dh p1 QhQdJh7h",
+   "d dh p2 8d8c4d3s",
+   "p2 cc",
+   "p1 cbr 900000",
+   "p2 cc",
+   "d db 2h8h3c",
+   "p1 cc",
+   "p2 cbr 1300000",
+   "p1 cbr 6000000",
+   "p2 cbr 11725000",
+   "p1 cc",
+   "d db Kc",
+   "d db 6d"
+  ],
+  "pot": 25550000,
+  "error": null
+ },
+ {
+  "time": "0:39:42",
+  "variant": "PO",
+  "players": [
+   "YANOVSKI",
+   "BRANDES"
+  ],
+  "starting_stacks": [
+   10975000,
+   17800000
+  ],
+  "antes": [
+   0,
+   400000
+  ],
+  "blinds_or_straddles": [
+   200000,
+   400000
+  ],
+  "min_bet": 400000,
+  "actions": [
+   "d dh p1 AcKh9d8d",
+   "d dh p2 KcQsJc7d",
+   "p2 cbr 1200000",
+   "p1 cbr 3600000",
+   "p2 cc",
+   "d db 4sKd9s",
+   "p1 cbr 6975000",
+   "p2 cc",
+   "d db Th",
+   "d db Td"
+  ],
+  "pot": 21550000,
+  "error": null
+ }
+]

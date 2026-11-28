@@ -1,4 +1,5 @@
-flake8~=7.1.1
-moviepy~=2.1.1
-tqdm~=4.67.1
+anthropic~=2.14.0
+flake8~=7.5.0
+pillow~=13.0.0
+pokerkit~=0.7.9.dev1
 yt-dlp~=2024.12.23

@@ -1,0 +1,669 @@
+[
+ {
+  "time": "0:02:18",
+  "variant": "NT",
+  "players": [
+   "MINNIS",
+   "EYER",
+   "RAMOS",
+   "HALCOMB",
+   "SHIMIZU",
+   "HONG"
+  ],
+  "starting_stacks": [
+   1935000,
+   11520000,
+   14545000,
+   1115000,
+   2205000,
+   5540000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 6s4s",
+   "d dh p2 8c2c",
+   "d dh p3 Ah6c",
+   "d dh p4 AcQs",
+   "d dh p5 As9d",
+   "d dh p6 9s9c",
+   "p3 f",
+   "p4 cbr 1115000",
+   "p5 f",
+   "p6 cc",
+   "p1 f",
+   "p2 f",
+   "d db 6dTsJd",
+   "d db 4h",
+   "d db 7c"
+  ],
+  "pot": 2530000,
+  "error": null
+ },
+ {
+  "time": "0:05:24",
+  "variant": "NT",
+  "players": [
+   "EYER",
+   "RAMOS",
+   "SHIMIZU",
+   "HONG",
+   "MINNIS"
+  ],
+  "starting_stacks": [
+   11280000,
+   14545000,
+   2205000,
+   6955000,
+   1875000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 7d5s",
+   "d dh p2 KdJs",
+   "d dh p3 5d4c",
+   "d dh p4 8d4s",
+   "d dh p5 Ah9c",
+   "p3 f",
+   "p4 f",
+   "p5 cbr 365000",
+   "p1 f",
+   "p2 cc",
+   "d db 5hTd6c",
+   "p2 cc",
+   "p5 cc",
+   "d db 7c",
+   "p2 cbr 275000",
+   "p5 cc",
+   "d db Qd",
+   "p2 cbr 1235000",
+   "p5 f"
+  ],
+  "pot": 2695000,
+  "error": null
+ },
+ {
+  "time": "0:09:06",
+  "variant": "NT",
+  "players": [
+   "RAMOS",
+   "SHIMIZU",
+   "HONG",
+   "MINNIS",
+   "EYER"
+  ],
+  "starting_stacks": [
+   15245000,
+   2205000,
+   6955000,
+   1235000,
+   11220000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 7h4d",
+   "d dh p2 8h2s",
+   "d dh p3 AdTc",
+   "d dh p4 KsQh",
+   "p3 cbr 240000",
+   "p4 cc",
+   "p5 f",
+   "p1 f",
+   "p2 f",
+   "d db 5s4c6d",
+   "p3 cc",
+   "p4 cbr 995000",
+   "p3 f"
+  ],
+  "pot": 1775000,
+  "error": null
+ },
+ {
+  "time": "0:11:18",
+  "variant": "NT",
+  "players": [
+   "SHIMIZU",
+   "HONG",
+   "MINNIS",
+   "EYER",
+   "RAMOS"
+  ],
+  "starting_stacks": [
+   1965000,
+   6715000,
+   1775000,
+   11220000,
+   15185000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 AdQh",
+   "d dh p2 7h5c",
+   "d dh p3 Kc4d",
+   "d dh p4 9s8h",
+   "d dh p5 AsTs",
+   "p3 f",
+   "p4 cbr 240000",
+   "p5 cbr 705000",
+   "p1 cbr 1965000",
+   "p2 f",
+   "p4 f",
+   "p5 cc",
+   "d db Js6d6s",
+   "d db 4h",
+   "d db 3c"
+  ],
+  "pot": 4410000,
+  "error": null
+ },
+ {
+  "time": "0:14:34",
+  "variant": "NT",
+  "players": [
+   "RAMOS",
+   "SHIMIZU",
+   "HONG",
+   "MINNIS",
+   "EYER"
+  ],
+  "starting_stacks": [
+   13830000,
+   4160000,
+   6415000,
+   1475000,
+   10980000
+  ],
+  "antes": [
+   0,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   60000,
+   120000,
+   0,
+   0,
+   0
+  ],
+  "min_bet": 120000,
+  "actions": [
+   "d dh p1 Ks6d",
+   "d dh p2 AhTc",
+   "d dh p4 Ad2d",
+   "d dh p5 Kc5s",
+   "p3 f",
+   "p4 cbr 1475000",
+   "p5 f",
+   "p1 f",
+   "p2 cc",
+   "d db 7dTs8s",
+   "d db Qs",
+   "d db 5d"
+  ],
+  "pot": 3130000,
+  "error": null
+ },
+ {
+  "time": "0:16:58",
+  "variant": "NT",
+  "players": [
+   "HONG",
+   "EYER",
+   "RAMOS",
+   "SHIMIZU"
+  ],
+  "starting_stacks": [
+   6045000,
+   11410000,
+   13770000,
+   5635000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 AsKd",
+   "d dh p2 5s3c",
+   "d dh p4 Ts9s",
+   "p3 f",
+   "p4 cbr 325000",
+   "p1 cbr 1250000",
+   "p2 f",
+   "p4 cbr 5635000",
+   "p1 cc",
+   "d db QhQs8h",
+   "d db Td",
+   "d db 4s"
+  ],
+  "pot": 11590000,
+  "error": null
+ },
+ {
+  "time": "0:22:00",
+  "variant": "NT",
+  "players": [
+   "EYER",
+   "RAMOS",
+   "SHIMIZU",
+   "HONG"
+  ],
+  "starting_stacks": [
+   11090000,
+   13770000,
+   11590000,
+   410000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 8c3d",
+   "d dh p2 Ah3s",
+   "d dh p3 Ts5s",
+   "d dh p4 9h8h",
+   "p3 f",
+   "p4 cbr 410000",
+   "p1 f",
+   "p2 cc",
+   "d db 9c8s7h",
+   "d db 6s",
+   "d db Tc"
+  ],
+  "pot": 1060000,
+  "error": null
+ },
+ {
+  "time": "0:24:18",
+  "variant": "NT",
+  "players": [
+   "RAMOS",
+   "SHIMIZU",
+   "HONG",
+   "EYER"
+  ],
+  "starting_stacks": [
+   13730000,
+   11590000,
+   530000,
+   11010000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 9h3d",
+   "d dh p2 5c3h",
+   "d dh p3 Ks4s",
+   "d dh p4 Kd3s",
+   "p3 cbr 530000",
+   "p4 f",
+   "p1 f",
+   "p2 cc",
+   "d db 6s8dKh",
+   "d db Td",
+   "d db 8s"
+  ],
+  "pot": 1300000,
+  "error": null
+ },
+ {
+  "time": "0:27:06",
+  "variant": "NT",
+  "players": [
+   "HONG",
+   "EYER",
+   "RAMOS",
+   "SHIMIZU"
+  ],
+  "starting_stacks": [
+   1395000,
+   11010000,
+   13905000,
+   10550000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Jc2d",
+   "d dh p2 AdTh",
+   "d dh p3 7d3h",
+   "d dh p4 Qc5c",
+   "p3 f",
+   "p4 cbr 350000",
+   "p1 f",
+   "p2 cc",
+   "d db Js9s4c",
+   "p2 cc",
+   "p4 cc",
+   "d db 7c",
+   "p2 cc",
+   "p4 cbr 350000",
+   "p2 cc",
+   "d db Qs",
+   "p2 cc",
+   "p4 cbr 500000",
+   "p2 f"
+  ],
+  "pot": 2140000,
+  "error": null
+ },
+ {
+  "time": "0:29:30",
+  "variant": "NT",
+  "players": [
+   "EYER",
+   "RAMOS",
+   "SHIMIZU",
+   "HONG"
+  ],
+  "starting_stacks": [
+   10150000,
+   13905000,
+   11490000,
+   1315000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 8d2s",
+   "d dh p2 Ad4h",
+   "d dh p3 Ks3h",
+   "d dh p4 As8h",
+   "p3 f",
+   "p4 cbr 1315000",
+   "p1 f",
+   "p2 cc",
+   "d db 6dKh3s",
+   "d db Ts",
+   "d db 7h"
+  ],
+  "pot": 2870000,
+  "error": null
+ },
+ {
+  "time": "0:32:36",
+  "variant": "NT",
+  "players": [
+   "RAMOS",
+   "SHIMIZU",
+   "HONG",
+   "EYER"
+  ],
+  "starting_stacks": [
+   12235000,
+   13680000,
+   1500000,
+   9480000
+  ],
+  "antes": [
+   0,
+   160000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 Ks3c",
+   "d dh p2 Qd5c",
+   "d dh p3 QsTh",
+   "d dh p4 8s8c",
+   "p3 cbr 1500000",
+   "p4 cc",
+   "p1 f",
+   "p2 f",
+   "d db 8dQh5d",
+   "d db 6h",
+   "d db 4c"
+  ],
+  "pot": 3400000,
+  "error": null
+ },
+ {
+  "time": "0:34:46",
+  "variant": "NT",
+  "players": [
+   "EYER",
+   "RAMOS",
+   "SHIMIZU"
+  ],
+  "starting_stacks": [
+   11715000,
+   12190000,
+   12935000
+  ],
+  "antes": [
+   0,
+   160000,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 7h7c",
+   "d dh p2 Kc5c",
+   "d dh p3 8c5h",
+   "p3 f",
+   "p1 cbr 500000",
+   "p2 cc",
+   "d db TcKdKs",
+   "p1 cc",
+   "p2 cc",
+   "d db Th",
+   "p1 cbr 300000",
+   "p2 cc",
+   "d db Ad",
+   "p1 cbr 1400000",
+   "p2 cc"
+  ],
+  "pot": 4560000,
+  "error": null
+ },
+ {
+  "time": "0:38:22",
+  "variant": "NT",
+  "players": [
+   "RAMOS",
+   "SHIMIZU",
+   "EYER"
+  ],
+  "starting_stacks": [
+   13585000,
+   12615000,
+   10640000
+  ],
+  "antes": [
+   0,
+   160000,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p2 Qd4h",
+   "d dh p3 Ah7c",
+   "p3 cbr 325000",
+   "p1 f",
+   "p2 cc",
+   "d db JdAsQc",
+   "p2 cc",
+   "p3 cbr 250000",
+   "p2 cc",
+   "d db Ac",
+   "p2 cc",
+   "p3 cbr 850000",
+   "p2 cc",
+   "d db 6s",
+   "p2 cc",
+   "p3 cbr 2500000",
+   "p2 cc"
+  ],
+  "pot": 8090000,
+  "error": null
+ },
+ {
+  "time": "0:41:14",
+  "variant": "NT",
+  "players": [
+   "RAMOS",
+   "SHIMIZU",
+   "EYER"
+  ],
+  "starting_stacks": [
+   11880000,
+   10635000,
+   14325000
+  ],
+  "antes": [
+   0,
+   160000,
+   0
+  ],
+  "blinds_or_straddles": [
+   80000,
+   160000,
+   0
+  ],
+  "min_bet": 160000,
+  "actions": [
+   "d dh p1 8d5h",
+   "d dh p2 8c4h",
+   "d dh p3 Th3c",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db Qs4s7d",
+   "p1 cbr 170000",
+   "p2 cc",
+   "d db 2s",
+   "p1 cbr 425000",
+   "p2 f"
+  ],
+  "pot": 1245000,
+  "error": null
+ }
+]

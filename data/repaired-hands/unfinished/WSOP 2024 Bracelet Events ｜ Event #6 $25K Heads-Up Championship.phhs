@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 0]
+blinds_or_straddles = [10000, 25000]
+min_bet = 25000
+starting_stacks = [3100000, 1710000]
+actions = ['d dh p1 Ad3s', 'd dh p2 Qd7d', 'p2 cbr 60000', 'p1 cc', 'd db 3c9h2h', 'p1 cc', 'p2 cbr 65000', 'p1 cc', 'd db Kd', 'p1 cc', 'p2 cbr 225000', 'p1 cc', 'd db 6s', 'p1 cc', 'p2 cc', 'p1 sm Ad3s', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #6 $25K Heads-Up Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['MARTIROSIAN', 'SAMUAL']
+finishing_stacks = [3450000, 1360000]
+_time = '1:10:18'
+_note = '''Added the river, which the draft left out: the board shows 6s at 1:13:06, Martirosian checks (1:13:10) and Samual checks behind (CHECK, 1:13:38); Martirosian's pair of threes wins the POT 700,000 (+350K, 3.5M at 1:13:40), and the finishing stacks match the TABLE at 1:13:48 (3,450,000 / 1,360,000).'''

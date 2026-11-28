@@ -1,0 +1,227 @@
+[1]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000, 5000, 5000]
+bring_in = 5000
+small_bet = 20000
+big_bet = 40000
+starting_stacks = [388000, 1502000, 1070000, 542000, 682000, 919000, 183000]
+actions = ['d dh p1 ??????', 'd dh p2 AcKsJc', 'd dh p3 8d3d2h', 'd dh p4 ??????', 'd dh p5 ??????', 'd dh p6 ??????', 'd dh p7 Kh6h6c', 'p3 pb', 'p4 f', 'p5 f', 'p6 f', 'p7 cbr 20000', 'p1 f', 'p2 cc', 'p3 f', 'd dh p2 8c', 'd dh p7 9s', 'p2 cc', 'p7 cc', 'd dh p2 6d', 'd dh p7 Qc', 'p7 cc', 'p2 cc', 'd dh p2 9d', 'd dh p7 Td', 'p7 cc', 'p2 cbr 40000', 'p7 cc', 'd dh p2 6s', 'd dh p7 8s', 'p7 cc', 'p2 cc', 'p7 sm Kh6h6c9sQcTd8s', 'p2 sm AcKsJc8c6d9d6s']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #41 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 1
+players = ['SINGER', 'NEGREANU', 'BAKER', 'TRYBA', 'HENNIGAN', 'KASSELA', 'SEMIN']
+finishing_stacks = [383000, 1597000, 1060000, 537000, 677000, 914000, 118000]
+_time = '0:02:10'
+
+[2]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000, 5000, 5000]
+bring_in = 5000
+small_bet = 20000
+big_bet = 40000
+starting_stacks = [388000, 1257000, 1225000, 697000, 682000, 904000, 133000]
+actions = ['d dh p1 ??????', 'd dh p2 7s5c6s', 'd dh p3 ??????', 'd dh p4 Kh8hJh', 'd dh p5 ??????', 'd dh p6 4d3s5h', 'd dh p7 ??????', 'p6 pb', 'p7 f', 'p1 f', 'p2 cc', 'p3 f', 'p4 cbr 20000', 'p5 f', 'p6 f', 'p2 cc', 'd dh p2 Qd', 'd dh p4 Ad', 'p4 cbr 20000', 'p2 cc', 'd dh p2 6c', 'd dh p4 7h', 'p2 cbr 40000', 'p4 cc', 'd dh p2 5s', 'd dh p4 2h', 'p2 cbr 40000', 'p4 cbr 80000', 'p2 cc', 'd dh p2 4c', 'd dh p4 As', 'p2 cc', 'p4 cbr 40000', 'p2 f']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #41 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 2
+players = ['SINGER', 'NEGREANU', 'BAKER', 'TRYBA', 'HENNIGAN', 'KASSELA', 'SEMIN']
+finishing_stacks = [383000, 1092000, 1220000, 892000, 677000, 894000, 128000]
+_time = '0:05:46'
+
+[3]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000, 5000, 5000]
+bring_in = 5000
+small_bet = 20000
+big_bet = 40000
+starting_stacks = [528000, 1172000, 1385000, 1017000, 542000, 374000, 268000]
+actions = ['d dh p1 ??????', 'd dh p2 Qs3cQd', 'd dh p3 Ks2sJs', 'd dh p4 Qc8c2h', 'd dh p5 ??????', 'd dh p6 ??????', 'd dh p7 ??????', 'p4 pb', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 cbr 20000', 'p3 cbr 40000', 'p4 f', 'p2 cbr 60000', 'p3 cc', 'd dh p2 9s', 'd dh p3 9d', 'p2 cbr 20000', 'p3 cc', 'd dh p2 As', 'd dh p3 Ts', 'p2 cbr 40000', 'p3 cc', 'd dh p2 9c', 'd dh p3 Ah', 'p2 cbr 40000', 'p3 cc', 'd dh p2 7d', 'd dh p3 Kh', 'p2 cc', 'p3 cc', 'p2 sm Qs3cQd9sAs9c7d', 'p3 sm']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #41 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 3
+players = ['SINGER', 'NEGREANU', 'BAKER', 'TRYBA', 'HENNIGAN', 'KASSELA', 'SEMIN']
+finishing_stacks = [523000, 1367000, 1220000, 1007000, 537000, 369000, 263000]
+_time = '0:09:28'
+
+[4]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000, 5000, 5000]
+bring_in = 5000
+small_bet = 20000
+big_bet = 40000
+starting_stacks = [588000, 1457000, 1025000, 1267000, 642000, 54000, 253000]
+actions = ['d dh p1 ??????', 'd dh p2 AsTsKd', 'd dh p3 Ad8d2d', 'd dh p4 Th8hAh', 'd dh p5 ??????', 'd dh p6 ??????', 'd dh p7 ??????', 'p3 pb', 'p4 cbr 20000', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 cc', 'p3 cc', 'd dh p2 5s', 'd dh p3 3d', 'd dh p4 8s', 'p4 cbr 20000', 'p2 cc', 'p3 cc', 'd dh p2 Ks', 'd dh p3 6c', 'd dh p4 3h', 'p2 cbr 40000', 'p3 cc', 'p4 cc', 'd dh p2 9s', 'd dh p3 Td', 'd dh p4 2s', 'p2 cbr 40000', 'p3 cc', 'p4 cc', 'd dh p2 8c', 'd dh p3 5c', 'd dh p4 6d', 'p2 cbr 40000', 'p3 cc', 'p4 f', 'p2 sm AsTsKd5sKs9s8c', 'p3 sm']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #41 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 4
+players = ['SINGER', 'NEGREANU', 'BAKER', 'TRYBA', 'HENNIGAN', 'KASSELA', 'SEMIN']
+finishing_stacks = [583000, 1767000, 860000, 1142000, 637000, 49000, 248000]
+_time = '0:12:14'
+
+[5]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [539000, 1737000, 962000, 1137000, 700000, 211000]
+actions = ['d dh p1 ??????', 'd dh p2 8d7sTc', 'd dh p3 ??????', 'd dh p4 ??????', 'd dh p5 8h4h3h', 'd dh p6 ??????', 'p5 pb', 'p6 f', 'p1 f', 'p2 cbr 25000', 'p3 f', 'p4 f', 'p5 cc', 'd dh p2 5c', 'd dh p5 8s', 'p2 cbr 25000', 'p5 cbr 50000', 'p2 cc', 'd dh p2 7c', 'd dh p5 9h', 'p2 cc', 'p5 cbr 50000', 'p2 cc', 'd dh p2 Qc', 'd dh p5 6h', 'p2 cc', 'p5 cbr 50000', 'p2 cc', 'd dh p2 6s', 'd dh p5 Js', 'p2 cc', 'p5 cc', 'p2 sm 8d7sTc5c7cQc6s', 'p5 sm 8h4h3h8s9h6hJs']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #41 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 5
+players = ['SINGER', 'NEGREANU', 'BAKER', 'TRYBA', 'HENNIGAN', 'SEMIN']
+finishing_stacks = [534000, 1557000, 957000, 1132000, 900000, 206000]
+_time = '0:18:10'
+
+[6]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [529000, 1552000, 945000, 1127000, 932000, 201000]
+actions = ['d dh p1 9s8hJc', 'd dh p2 ??????', 'd dh p3 Ad3cAs', 'd dh p4 ??????', 'd dh p5 KhKc7c', 'd dh p6 4h3h3d', 'p6 pb', 'p1 cbr 25000', 'p2 f', 'p3 cbr 50000', 'p4 f', 'p5 cc', 'p6 f', 'p1 f', 'd dh p3 Th', 'd dh p5 4c', 'p3 cc', 'p5 cbr 25000', 'p3 cc', 'd dh p3 6d', 'd dh p5 Kd', 'p3 cc', 'p5 cbr 50000', 'p3 cc', 'd dh p3 6c', 'd dh p5 7d', 'p5 cc', 'p3 cbr 50000', 'p5 cbr 100000', 'p3 cc', 'd dh p3 Jh', 'd dh p5 8s', 'p5 cbr 50000', 'p3 cc', 'p5 sm KhKc7c4cKd7d8s', 'p3 sm']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #41 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 6
+players = ['SINGER', 'NEGREANU', 'BAKER', 'TRYBA', 'HENNIGAN', 'SEMIN']
+finishing_stacks = [499000, 1547000, 665000, 1122000, 1264000, 189000]
+_time = '0:21:04'
+
+[7]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [432000, 1526000, 854000, 910000, 1208000, 356000]
+actions = ['d dh p1 ??????', 'd dh p2 Jh8c3d', 'd dh p3 ??????', 'd dh p4 ??????', 'd dh p5 Td9hJc', 'd dh p6 ??????', 'p2 pb', 'p3 f', 'p4 f', 'p5 cbr 25000', 'p6 f', 'p1 f', 'p2 f']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #41 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 7
+players = ['SINGER', 'NEGREANU', 'BAKER', 'TRYBA', 'HENNIGAN', 'SEMIN']
+finishing_stacks = [427000, 1514000, 849000, 905000, 1240000, 351000]
+_time = '0:24:02'
+
+[8]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [427000, 1514000, 849000, 905000, 1240000, 351000]
+actions = ['d dh p1 ??????', 'd dh p2 Kd3d7d', 'd dh p3 AhKc8s', 'd dh p4 Ts7cTc', 'd dh p5 ??????', 'd dh p6 QhTd5c', 'p6 pb', 'p1 f', 'p2 cc', 'p3 cbr 25000', 'p4 cbr 50000', 'p5 f', 'p6 f', 'p2 cc', 'p3 cc', 'd dh p2 5d', 'd dh p3 4h', 'd dh p4 3s', 'p4 cc', 'p2 cbr 25000', 'p3 f', 'p4 cc', 'd dh p2 6c', 'd dh p4 Ad', 'p4 cc', 'p2 cbr 50000', 'p4 cc', 'd dh p2 4c', 'd dh p4 8h', 'p4 cc', 'p2 cbr 50000', 'p4 cc', 'd dh p2 5s', 'd dh p4 Jc', 'p4 cc', 'p2 cbr 50000', 'p4 cc', 'p2 sm Kd3d7d5d6c4c5s', 'p4 sm']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #41 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 8
+players = ['SINGER', 'NEGREANU', 'BAKER', 'TRYBA', 'HENNIGAN', 'SEMIN']
+finishing_stacks = [422000, 1821000, 794000, 675000, 1235000, 339000]
+_time = '0:24:50'
+
+[9]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [113000, 1791000, 1445000, 435000, 911000, 591000]
+actions = ['d dh p1 ??????', 'd dh p2 Kd3hQs', 'd dh p3 ??????', 'd dh p4 7h3s2s', 'd dh p5 ??????', 'd dh p6 ??????', 'p4 pb', 'p5 f', 'p6 f', 'p1 f', 'p2 cbr 25000', 'p3 f', 'p4 f']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #41 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 9
+players = ['SINGER', 'NEGREANU', 'BAKER', 'TRYBA', 'HENNIGAN', 'SEMIN']
+finishing_stacks = [108000, 1823000, 1440000, 423000, 906000, 586000]
+_time = '0:26:58'
+
+[10]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [108000, 1823000, 1440000, 423000, 906000, 586000]
+actions = ['d dh p1 ??????', 'd dh p2 AhJhJc', 'd dh p3 9d8sTs', 'd dh p4 ??????', 'd dh p5 Qh4h4c', 'd dh p6 QsTcQc', 'p5 pb', 'p6 cbr 25000', 'p1 f', 'p2 cc', 'p3 cc', 'p4 f', 'p5 f', 'd dh p2 2h', 'd dh p3 8c', 'd dh p6 Ad', 'p6 cbr 25000', 'p2 cc', 'p3 cc', 'd dh p2 3d', 'd dh p3 5d', 'd dh p6 8d', 'p6 cbr 50000', 'p2 cc', 'p3 cc', 'd dh p2 4s', 'd dh p3 7h', 'd dh p6 5s', 'p6 cc', 'p2 cbr 50000', 'p3 cc', 'p6 cc', 'd dh p2 3h', 'd dh p3 2d', 'd dh p6 6s', 'p6 cc', 'p2 cbr 50000', 'p3 f', 'p6 f']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #41 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 10
+players = ['SINGER', 'NEGREANU', 'BAKER', 'TRYBA', 'HENNIGAN', 'SEMIN']
+finishing_stacks = [103000, 2155000, 1285000, 418000, 894000, 431000]
+_time = '0:27:42'
+
+[11]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [140000, 2038000, 1322000, 257000, 879000, 650000]
+actions = ['d dh p1 ??????', 'd dh p2 8s5c7s', 'd dh p3 ??????', 'd dh p4 Jd9cTh', 'd dh p5 Ad2h3s', 'd dh p6 ??????', 'p5 pb', 'p6 f', 'p1 f', 'p2 cbr 25000', 'p3 f', 'p4 cbr 50000', 'p5 f', 'p2 cc', 'd dh p2 2s', 'd dh p4 8d', 'p4 cbr 25000', 'p2 cc', 'd dh p2 4s', 'd dh p4 Qc', 'p4 cc', 'p2 cc', 'd dh p2 As', 'd dh p4 Qh', 'p4 cc', 'p2 cbr 50000', 'p4 cc', 'd dh p2 3h', 'd dh p4 7h', 'p4 cc', 'p2 cbr 50000', 'p4 cc', 'p2 sm 8s5c7s2s4sAs3h', 'p4 sm']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #41 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 11
+players = ['SINGER', 'NEGREANU', 'BAKER', 'TRYBA', 'HENNIGAN', 'SEMIN']
+finishing_stacks = [135000, 2245000, 1317000, 77000, 867000, 645000]
+_time = '0:31:44'
+
+[12]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [135000, 2245000, 1317000, 77000, 867000, 645000]
+actions = ['d dh p1 8h4d3d', 'd dh p2 Kc8cKd', 'd dh p3 KsTdKh', 'd dh p4 ??????', 'd dh p5 ??????', 'd dh p6 ??????', 'p1 pb', 'p2 cbr 25000', 'p3 cbr 50000', 'p4 f', 'p5 f', 'p6 f', 'p1 f', 'p2 cbr 75000', 'p3 cc', 'd dh p2 Jh', 'd dh p3 Qc', 'p3 cc', 'p2 cbr 25000', 'p3 cc', 'd dh p2 Ah', 'd dh p3 Qd', 'p3 cc', 'p2 cbr 50000', 'p3 cc', 'd dh p2 9h', 'd dh p3 2s', 'p3 cc', 'p2 cbr 50000', 'p3 cc', 'd dh p2 Ac', 'd dh p3 7h', 'p3 cc', 'p2 cbr 50000', 'p3 cc', 'p2 sm Kc8cKdJhAh9hAc', 'p3 sm']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #41 $10K Seven Card Stud Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 12
+players = ['SINGER', 'NEGREANU', 'BAKER', 'TRYBA', 'HENNIGAN', 'SEMIN']
+finishing_stacks = [123000, 2527000, 1062000, 72000, 862000, 640000]
+_time = '0:34:30'

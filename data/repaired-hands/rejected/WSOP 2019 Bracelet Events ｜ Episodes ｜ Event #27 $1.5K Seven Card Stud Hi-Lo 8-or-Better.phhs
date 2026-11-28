@@ -1,0 +1,37 @@
+[1]
+variant = 'F7S/8'
+ante_trimming_status = false
+antes = [10000, 10000, 10000, 10000, 10000]
+bring_in = 10000
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [365000, 470000, 1405000, 1130000, 1235000]
+actions = ['d dh p1 Kd2d6d', 'd dh p2 ??????', 'd dh p3 Kc2c3h', 'd dh p4 ??????', 'd dh p5 8d4c4h', 'p3 pb', 'p4 f', 'p5 cbr 40000', 'p1 cc', 'p2 f', 'p3 f', 'd dh p1 Jd', 'd dh p5 8s', 'p1 cc', 'p5 cbr 40000', 'p1 cc', 'd dh p1 5s', 'd dh p5 Tc', 'p1 cc', 'p5 cbr 80000', 'p1 cc', 'd dh p1 Td', 'd dh p5 3d', 'p1 cbr 80000', 'p5 cc', 'd dh p1 6s', 'd dh p5 8c', 'p1 cbr 80000', 'p5 cbr 160000', 'p1 cc', 'p5 sm 8d4c4h8sTc3d8c', 'p1 sm Kd2d6dJd5sTd6s']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #27 $1.5K Seven Card Stud Hi-Lo 8-or-Better'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['STEIN', 'HOURANI', 'MIZRACHI', 'SOPKO', 'GRAY']
+finishing_stacks = [0, 460000, 1385000, 1120000, 1640000]
+_time = '0:09:48'
+_note = '''Gray's seventh-street raise is shown as RAISE TO 115K (0:11:22), Stein's all-in total after his 80K bet left him 35K; in limit it is a full raise to 160K, Stein calls all-in and the uncalled 45K is returned (pot 770,000). Hourani and Sopko fold on third street without their up cards ever being shown, so they are dealt as unknown and PokerKit picks Mizrachi's 3h for the bring-in, as shown (0:09:50); the stacks after the hand (0:11:43: Hourani 460K, Mizrachi 1,385K, Gray 1,64xK) match.'''
+
+[2]
+variant = 'F7S/8'
+ante_trimming_status = false
+antes = [10000, 10000, 10000, 10000]
+bring_in = 20000
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [325000, 955000, 1380000, 1945000]
+actions = ['d dh p1 5c3h6s', 'd dh p2 ??????', 'd dh p3 Ks4d2d', 'd dh p4 As4c5d', 'p3 pb', 'p4 cbr 50000', 'p1 cc', 'p2 f', 'p3 f', 'd dh p1 4h', 'd dh p4 7c', 'p4 cc', 'p1 cbr 50000', 'p4 cc', 'd dh p1 Qd', 'd dh p4 Kc', 'p4 cbr 100000', 'p1 cbr 200000', 'p4 cbr 300000', 'p1 cc', 'p4 sm As4c5d7cKc', 'p1 sm 5c3h6s4hQd', 'd dh p1 4s', 'd dh p4 8d', 'd dh p1 Ts', 'd dh p4 8h', 'p1 sm 5c3h6s4hQd4sTs', 'p4 sm As4c5d7cKc8d8h']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #27 $1.5K Seven Card Stud Hi-Lo 8-or-Better'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+players = ['HOURANI', 'MIZRACHI', 'SOPKO', 'GRAY']
+finishing_stacks = [0, 945000, 1350000, 2310000]
+_time = '0:15:40'
+_note = '''Gray's fifth-street re-raise is shown as RE-RAISE TO 215K (0:16:44), Hourani's all-in total after his raise to 200K left him 15K (0:16:18); in limit it is a full raise to 300K, Hourani calls all-in and the uncalled 85K is returned (pot 690,000). Mizrachi folds on third street without his up card being shown, so he is dealt unknown cards and PokerKit picks Sopko's 2d for the bring-in, as shown (0:15:40); Hourani's seventh-street card is Ts (0:17:30) and Gray scoops +365K, matching the next TABLE (0:17:42).'''

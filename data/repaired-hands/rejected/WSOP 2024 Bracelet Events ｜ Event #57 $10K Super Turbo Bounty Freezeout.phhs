@@ -1,0 +1,71 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0, 0, 0, 0, 0]
+min_bet = 200000
+starting_stacks = [3605000, 6260000, 4980000, 2270000, 3260000, 1250000, 3625000, 3725000]
+actions = ['d dh p1 Td9h', 'd dh p2 KhQs', 'd dh p3 Js8d', 'd dh p4 9d4h', 'd dh p5 Ac2c', 'd dh p6 Ah4d', 'd dh p7 ????', 'd dh p8 6d3d', 'p3 f', 'p4 f', 'p5 f', 'p6 cbr 1050000', 'p7 f', 'p8 f', 'p1 f', 'p2 cbr 1900000', 'p6 cc', 'p2 sm KhQs', 'p6 sm Ah4d', 'd db 6cKd8h', 'd db Th', 'd db 5d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['SAOUT', 'BOIKA', 'WEIS', 'FUNARO', 'NAKANISHI', 'GEILICH', 'ROCCO', 'BUELL']
+finishing_stacks = [3505000, 7610000, 4980000, 2270000, 3260000, 0, 3625000, 3725000]
+_time = '0:23:18'
+_note = '''Boika's 3-bet is shown as 3-BET TO 1.25M (0:24:58), Geilich's all-in total, and Geilich calls ALL IN 1.25M (0:25:00); it is written as the minimum legal re-raise to 1.9M, and PokerKit returns the uncalled part. Board 6c Kd 8h Th 5d with Boika +1.35M to 7.6M and Geilich ELIMINATED at 0:25:52.'''
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 250000, 0, 0, 0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0, 0, 0, 0, 0]
+min_bet = 250000
+starting_stacks = [6630000, 3725000, 70000, 5365000, 5580000, 3915000, 3760000]
+actions = ['d dh p1 Ks4d', 'd dh p2 AhAd', 'd dh p3 Tc5d', 'd dh p4 KhJd', 'd dh p5 Jh5c', 'd dh p6 ????', 'd dh p7 Th7c', 'p3 cc', 'p4 cbr 500000', 'p5 f', 'p6 f', 'p7 f', 'p1 f', 'p2 cc', 'd db 3s2h5s', 'p2 cc', 'p4 cc', 'd db 9c', 'p2 cbr 350000', 'p4 f', 'p2 sm AhAd', 'p3 sm Tc5d', 'd db 2d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['ROCCO', 'BUELL', 'SAOUT', 'BOIKA', 'WEIS', 'FUNARO', 'NAKANISHI']
+finishing_stacks = [6505000, 4420000, 0, 4865000, 5580000, 3915000, 3760000]
+_time = '0:38:48'
+_note = '''Saout's ALL IN 70K (0:39:42) is less than the 250K big blind, so it is a call for less (cc), not a raise. The rest is as drafted: Boika RAISE TO 500K (0:39:58), Buell CALL 250K (0:40:46), flop checks (0:41:58), Buell BET 350K and Boika FOLD on the turn (0:42:26-0:42:44), river 2d with Saout ELIMINATED (0:43:08); finishing stacks match the TABLE at 0:43:18.'''
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 400000, 0, 0]
+blinds_or_straddles = [200000, 400000, 0, 0]
+min_bet = 400000
+starting_stacks = [2565000, 3735000, 10445000, 12300000]
+actions = ['d dh p1 KhJs', 'd dh p2 Jc7d', 'd dh p3 9d6s', 'd dh p4 QhJd', 'p3 f', 'p4 cbr 3335000', 'p1 cc', 'p2 f', 'p4 sm QhJd', 'p1 sm KhJs', 'd db Ts5s7c', 'd db 8s', 'd db Qs']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['FUNARO', 'NAKANISHI', 'ROCCO', 'WEIS']
+finishing_stacks = [5930000, 2935000, 10445000, 9735000]
+_time = '1:15:24'
+_note = '''Funaro's ALL IN 2.565M (1:16:44) is less than Weis's RAISE TO 3.335M (1:16:20), so it is a call for less (cc), not a raise; after Nakanishi folds the graphic shows Weis RAISE TO 2.565M with 9.7M and POT 5,930,000 (1:16:46), i.e. the uncalled 770K returned. Board Ts 5s 7c 8s Qs with Funaro +3.365M to 5.9M at 1:17:56.'''
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 600000, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0]
+min_bet = 600000
+starting_stacks = [15850000, 5125000, 1600000, 6600000]
+actions = ['d dh p1 Kd9c', 'd dh p2 4s4d', 'd dh p3 7h7c', 'd dh p4 Ac6d', 'p3 cbr 1350000', 'p4 f', 'p1 f', 'p2 cbr 2100000', 'p3 cc', 'p2 sm 4s4d', 'p3 sm 7h7c', 'd db AhJhQs', 'd db 5d', 'd db 9h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #57 $10K Super Turbo Bounty Freezeout'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['NAKANISHI', 'ROCCO', 'WEIS', 'FUNARO']
+finishing_stacks = [15550000, 2925000, 4100000, 6600000]
+_time = '1:52:30'
+_note = '''Rocco's 3-bet is shown as 3-BET TO 1.6M (1:53:48), Weis's all-in total, and Weis calls ALL IN 1.6M; it is written as the minimum legal re-raise to 2.1M, and PokerKit returns the uncalled part. Blinds are 300K/600K-600K from the header at 1:52:56 (POT 1,500,000); board Ah Jh Qs 5d 9h with Weis +2.5M to 4.1M at 1:54:48.'''

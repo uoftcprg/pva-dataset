@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 500000, 0, 0, 0]
+blinds_or_straddles = [300000, 600000, 0, 0, 0]
+min_bet = 600000
+starting_stacks = [11150000, 1100000, 10600000, 6700000, 20125000]
+actions = ['d dh p1 Qh9d', 'd dh p2 7s6c', 'd dh p3 9s2h', 'd dh p4 8h4s', 'd dh p5 8s2d', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p1 sm Qh9d', 'p2 sm 7s6c', 'd db 6h5c8d', 'd db 3h', 'd db Tc']
+event = '''WSOP 2024 Bracelet Events ｜ Event #31 $3K No-Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['COLEMAN', 'HOLSKYI', 'MAEDA', 'ANGELOU', 'SEWARD']
+finishing_stacks = [10550000, 1700000, 10600000, 6700000, 20125000]
+_time = '1:37:06'
+_note = '''Holskyi's 1.1M in the big blind covers the full 600K big blind and only 500K of the 600K BB ante (blind before ante): Coleman completes with CALL 300K and the pot is 1,700,000 (1:38:18), and Holskyi has 1.7M after the hand (1:39:24, TABLE at 1:39:30). So Holskyi's ante is now 500K; nothing else changed.'''

@@ -1,0 +1,2480 @@
+[0:00:00] -
+[0:01:36] TABLE: HEADER: BLINDS 6K / 12K ; MAMUT 2,400,000 D ; JAKA 2,400,000 BB || 
+[0:01:44] MAMUT | 9c 7d || POT: 18,000
+[0:01:46] MAMUT | 9c 7d | | 2.4M || POT: 18,000
+[0:02:00] JAKA | Ks 2h ; MAMUT | 9c 7d | RAISE TO 30K | 2.4M || POT: 42,000
+[0:02:02] JAKA | Ks 2h | | 2.4M ; MAMUT | 9c 7d | RAISE TO 30K | 2.4M || POT: 42,000
+[0:02:04] JAKA | Ks 2h | CALL 18 | 2.4M ; MAMUT | 9c 7d | RAISE TO 30K | 2.4M || POT: 60,000
+[0:02:06] JAKA | Ks 2h | CALL 18K | 2.4M ; MAMUT | 9c 7d | RAISE TO 30K | 2.4M || POT: 60,000
+[0:02:10] -
+[0:02:14] JAKA | Ks 2h || 2.4M ; MAMUT | 9c 7d || 2.4M || BOARD: Kh 9s Jc ; POT: 60,000
+[0:02:26] JAKA | Ks 2h | CHECK | 2.4M ; MAMUT | 9c 7d | | 2.4M || BOARD: Kh 9s Jc ; POT: 60,000
+[0:02:28] -
+[0:02:30] JAKA | Ks 2h || 2.4M ; MAMUT | 9c 7d || 2.4M || BOARD: Kh 9s Jc 7h ; POT: 60,000
+[0:02:42] JAKA | Ks 2h | BET 30K | 2.3M ; MAMUT | 9c 7d | | 2.4M || BOARD: Kh 9s Jc 7h ; POT: 90,000
+[0:03:04] JAKA | Ks 2h | BET 30K | 2.3M ; MAMUT | 9c 7d | RAISE | 2.2M || BOARD: Kh 9s Jc 7h ; POT: 240,0
+[0:03:06] JAKA | Ks 2h | BET 30K | 2.3M ; MAMUT | 9c 7d | RAISE TO 150K | 2.2M || BOARD: Kh 9s Jc 7h ; POT: 240,000
+[0:03:26] JAKA | Ks 2h | CALL 120K | 2.2M ; MAMUT | 9c 7d | RAISE TO 150K | 2.2M || BOARD: Kh 9s Jc 7h ; POT: 360,000
+[0:03:32] -
+[0:03:36] JAKA | Ks 2h | BB | 2.2M ; MAMUT | 9c 7d || 2.2M || BOARD: Kh 9s Jc 7h 4d ; POT: 360,000
+[0:03:38] JAKA | Ks 2h | CHECK | 2.2M ; MAMUT | 9c 7d || 2.2M || BOARD: Kh 9s Jc 7h 4d ; POT: 360,000
+[0:03:44] JAKA | Ks 2h | CHECK | 2.2M ; MAMUT | 9c 7d | | 2.2M || BOARD: Kh 9s Jc 7h 4d ; POT: 360,000
+[0:03:54] JAKA | Ks 2h | CHECK | 2.2M ; MAMUT | 9c 7d || 2.2M || BOARD: Kh 9s Jc 7h 4d ; POT: 360,000
+[0:04:02] JAKA | Ks 2h | CHECK | 2.2M ; MAMUT | 9c 7d | | 2.2M || BOARD: Kh 9s Jc 7h 4d ; POT: 360,000
+[0:04:06] JAKA | Ks 2h | CHECK | 2.2M ; MAMUT | 9c 7d || 2.2M || BOARD: Kh 9s Jc 7h 4d ; POT: 360,000
+[0:04:12] JAKA | Ks 2h | CHECK | 2.2M ; MAMUT | 9c 7d | BET 360K | 1.9M || BOARD: Kh 9s Jc 7h 4d ; POT: 720,000
+[0:04:22] JAKA | Ks 2h | FOLD | 2.2M ; MAMUT | 9c 7d | ✓ 180K | 2.6M || BOARD: Kh 9s Jc 7h 4d ; POT: 720,000
+[0:04:26] -
+[0:04:30] TABLE: HEADER: BLINDS 6K / 12K ; MAMUT 2,580,000 BB ; JAKA 2,220,000 D || 
+[0:04:48] JAKA | Ks 2s | | 2.2M || POT: 18,000
+[0:05:00] MAMUT | ?? ?? ; JAKA | Ks 2s | RAISE TO 37 | 2.2M || POT: 49,000
+[0:05:02] MAMUT | 9h 7s || BB ; JAKA | Ks 2s | 57%, RAISE TO 37K | 2.2M || POT: 49,000
+[0:05:04] MAMUT | 9h 7s | | 2.6M ; JAKA | Ks 2s | RAISE TO 37K | 2.2M || POT: 49,000
+[0:05:10] MAMUT | 9h 7s | BB | 2.6M ; JAKA | Ks 2s | RAISE TO 37K | 2.2M || POT: 49,000
+[0:05:14] MAMUT | 9h 7s | CALL 25K | 2.5M ; JAKA | Ks 2s | RAISE TO 37K | 2.2M || POT: 74,000
+[0:05:22] -
+[0:05:24] MAMUT | 9h 7s || 2.5M ; JAKA | Ks 2s || 2.2M || BOARD: 3d 5d 5c ; POT: 74,000
+[0:05:28] MAMUT | 9h 7s | CHECK | 2.5M ; JAKA | Ks 2s | | 2.2M || BOARD: 3d 5d 5c ; POT: 74,000
+[0:05:34] MAMUT | 9h 7s | CHECK | 2.5M ; JAKA | Ks 2s | CHECK | 2.2M || BOARD: 3d 5d 5c ; POT: 74,000
+[0:05:36] MAMUT | 9h 7s || 2.5M ; JAKA | Ks 2s || 2.2M || BOARD: 3d 5d 5c 7h ; POT: 74,000
+[0:05:38] -
+[0:05:44] MAMUT | 9h 7s | | 2.5M ; JAKA | Ks 2s | | 2.2M || BOARD: 3d 5d 5c 7h ; POT: 74,000
+[0:05:46] MAMUT | 9h 7s || 2.5M ; JAKA | Ks 2s || 2.2M || BOARD: 3d 5d 5c 7h ; POT: 74,000
+[0:06:00] MAMUT | 9h 7s | BE | 2.4M ; JAKA | Ks 2s | | 2.2M || BOARD: 3d 5d 5c 7h ; POT: 174
+[0:06:02] MAMUT | 9h 7s | ✓ 37K | 2.6M ; JAKA | Ks 2s | FOLD | 2.2M || BOARD: 3d 5d 5c 7h ; POT: 174,000
+[0:06:04] MAMUT | 9h 7s | 37K | 2.6M ; JAKA | Ks 2s | FOLD | 2.2M || BOARD: 3d 5d 5c 7h ; POT: 174,000
+[0:06:06] TABLE: HEADER: BLINDS 6K / 12K ; MAMUT D 2,617,000 ; JAKA BB 2,183,000 ||  OCTOPI POKER
+[0:06:06] -
+[0:06:28] MAMUT | 7s 6s | ? | ? || POT: 18,000
+[0:06:30] MAMUT | 7s 6c | | 2.6M || POT: 18,000
+[0:06:38] MAMUT | 7s 6c |  | 2.6M || POT: 18,000
+[0:06:40] JAKA | ?? ?? ; MAMUT | 7s 6c | RAISE TO 25K | 2.6M || POT: 37,000
+[0:06:42] JAKA | Jd 6s ; MAMUT | 7s 6c | RAISE TO 25K | 2.6M || POT: 37,000
+[0:06:44] JAKA | Jd 6s | | 2.2M ; MAMUT | 7s 6c | RAISE TO 25K | 2.6M || POT: 37,000
+[0:06:46] JAKA | Jd 6s | CALL 13K | 2.2M ; MAMUT | 7s 6c | RAISE TO 25K | 2.6M || POT: 50,000
+[0:06:52] -
+[0:06:54] JAKA | Jd 6s || 2.2M ; MAMUT | 7s 6c || 2.6M || BOARD: 2c Qd 7h ; POT: 50,000
+[0:06:56] JAKA | Jd 6s | CHECK | 2.2M ; MAMUT | 7s 6c | | 2.6M || BOARD: 2c Qd 7h ; POT: 50,000
+[0:07:06] JAKA | Jd 6s | CHECK | 2.2M ; MAMUT | 7s 6c | BET 15K | 2.6M || BOARD: 2c Qd 7h ; POT: 65,000
+[0:07:08] JAKA | Jd 6s | FOLD | 2.2M ; MAMUT | 7s 6c | ✓ 25K | 2.6M || BOARD: 2c Qd 7h ; POT: 65,000
+[0:07:10] -
+[0:07:12] TABLE: HEADER: BLINDS 6K / 12K ; MAMUT 2,642,000 BB ; JAKA 2,158,000 D ||  Monkey Ill
+[0:07:34] JAKA | Td 6d || POT: 18,000
+[0:07:36] JAKA | Td 6d | | 2.2M || POT: 18,000
+[0:07:48] MAMUT | As Qh || BB ; JAKA | Td 6d | RAISE TO 32K | 2.1M || POT: 44,000
+[0:07:50] MAMUT | As Qh | | 2.6M ; JAKA | Td 6d | RAISE TO 32K | 2.1M || POT: 44,000
+[0:08:02] MAMUT | As Qh | BB | 2.6M ; JAKA | Td 6d | RAISE TO 32K | 2.1M || POT: 44,000
+[0:08:04] MAMUT | As Qh | 3-BET TO 120K | 2.5M ; JAKA | Td 6d | RAISE TO 32K | 2.1M || POT: 152,000
+[0:08:20] MAMUT | As Qh | 3-BET TO 120K | 2.5M ; JAKA | Td 6d | CALL 88K | 2M || POT: 240,000
+[0:08:26] -
+[0:08:30] MAMUT | As Qh | | 2.5M ; JAKA | Td 6d | | 2M || BOARD: 9s Kd 9c ; POT: 240,000
+[0:08:40] MAMUT | As Qh || 2.5M ; JAKA | Td 6d || 2M || BOARD: 9s Kd 9c ; POT: 240,000
+[0:08:48] MAMUT | As Qh | BET 60K | 2.5M ; JAKA | Td 6d | | 2M || BOARD: 9s Kd 9c ; POT: 300,000
+[0:09:04] MAMUT | As Qh | BET 60K | 2.5M ; JAKA | Td 6d | CALL 60K | 2M || BOARD: 9s Kd 9c ; POT: 360,000
+[0:09:10] -
+[0:09:14] MAMUT | As Qh | BB | 2.5M ; JAKA | Td 6d | | 2M || BOARD: 9s Kd 9c 5s ; POT: 360,000
+[0:09:16] MAMUT | As Qh || 2.5M ; JAKA | Td 6d || 2M || BOARD: 9s Kd 9c 5s ; POT: 360,000
+[0:09:34] MAMUT | As Qh | CH | 2.5M ; JAKA | Td 6d | | 2M || BOARD: 9s Kd 9c 5s ; POT: 360,000
+[0:09:36] MAMUT | As Qh | CHECK | 2.5M ; JAKA | Td 6d | | 2M || BOARD: 9s Kd 9c 5s ; POT: 360,000
+[0:10:02] MAMUT | As Qh | CHECK | 2.5M ; JAKA | Td 6d | BET 250K | 1.7M || BOARD: 9s Kd 9c 5s ; POT: 610,000
+[0:10:24] MAMUT | As Qh | CALL 250K | 2.2M ; JAKA | Td 6d | BET 250K | 1.7M || BOARD: 9s Kd 9c 5s ; POT: 860,000
+[0:10:30] MAMUT | As Qh || 2.2M ; JAKA | Td 6d | | 1.7M || BOARD: 9s Kd 9c 5s ; POT: 860,000
+[0:10:32] -
+[0:10:34] MAMUT | As Qh || 2.2M ; JAKA | Td 6d | | 1.7M || BOARD: 9s Kd 9c 5s Ah ; POT: 860,000
+[0:10:38] -
+[0:10:50] MAMUT | As Qh || 2.2M ; JAKA | Td 6d | | 1.7M || BOARD: 9s Kd 9c 5s Ah ; POT: 860,000
+[0:10:58] MAMUT | As Qh || 2.2M ; JAKA | Td 6d | D | 1.7M || BOARD: 9s Kd 9c 5s Ah ; POT: 860,000
+[0:11:00] MAMUT | As Qh | 100% BB | 2.2M ; JAKA | Td 6d | D | 1.7M || BOARD: 9s Kd 9c 5s Ah ; POT: 860,000
+[0:11:02] MAMUT | As Qh || 2.2M ; JAKA | Td 6d | | 1.7M || BOARD: 9s Kd 9c 5s Ah ; POT: 860,000
+[0:11:06] MAMUT | As Qh | 100% BB | 2.2M ; JAKA | Td 6d | | 1.7M || BOARD: 9s Kd 9c 5s Ah ; POT: 860,000
+[0:11:10] MAMUT | As Qh | 100% BB | 2.2M ; JAKA | Td 6d | D | 1.7M || BOARD: 9s Kd 9c 5s Ah ; POT: 860,000
+[0:11:12] MAMUT | As Qh | BET 12K | 2.2M ; JAKA | Td 6d | | 1.7M || BOARD: 9s Kd 9c 5s Ah ; POT: 872,000
+[0:11:38] MAMUT | As Qh | ✓ 430K | 3.1M ; JAKA | Td 6d | FOLD | 1.7M || BOARD: 9s Kd 9c 5s Ah ; POT: 872,000
+[0:11:40] MAMUT | As Qh | 430K | 3.1M ; JAKA | Td 6d | FOLD | 1.7M || POT: 872,000
+[0:11:42] TABLE: HEADER: BLINDS 6K / 12K ; MAMUT D 3,072,000 ; JAKA BB 1,728,000 ||  OCTOPI POKER
+[0:11:42] -
+[0:12:06] MAMUT | ?? ?? || POT: 18,000
+[0:12:08] MAMUT | Ad 7h | | 3.1M || POT: 18,000
+[0:12:22] JAKA | Kd 9d | BB ; MAMUT | Ad 7h | RAISE TO 25K | 3M || POT: 37,000
+[0:12:24] JAKA | Kd 9d | CALL 13K | 1.7M ; MAMUT | Ad 7h | RAISE TO 25K | 3M || POT: 50,000
+[0:12:28] -
+[0:12:32] JAKA | Kd 9d | BB | 1.7M ; MAMUT | Ad 7h | D | 3M || BOARD: 2c 3d 8s ; POT: 50,000
+[0:12:34] JAKA | Kd 9d | CHECK | 1.7M ; MAMUT | Ad 7h | | 3M || BOARD: 2c 3d 8s ; POT: 50,000
+[0:12:54] JAKA | Kd 9d | CHECK | 1.7M ; MAMUT | Ad 7h | BET 25K | 3M || BOARD: 2c 3d 8s ; POT: 75,000
+[0:12:58] JAKA | Kd 9d | CALL 25K | 1.7M ; MAMUT | Ad 7h | BET 25K | 3M || BOARD: 2c 3d 8s ; POT: 100,000
+[0:13:00] -
+[0:13:02] JAKA | Kd 9d | | 1.7M ; MAMUT | Ad 7h | | 3M || BOARD: 2c 3d 8s 9s ; POT: 100,000
+[0:13:06] JAKA | Kd 9d | CHECK | 1.7M ; MAMUT | Ad 7h | | 3M || BOARD: 2c 3d 8s 9s ; POT: 100,000
+[0:13:18] JAKA | Kd 9d | CHECK | 1.7M ; MAMUT | Ad 7h | CHECK | 3M || BOARD: 2c 3d 8s 9s ; POT: 100,000
+[0:13:20] -
+[0:13:22] JAKA | Kd 9d | BB | 1.7M ; MAMUT | Ad 7h | | 3M || BOARD: 2c 3d 8s 9s 7s ; POT: 100,000
+[0:13:24] JAKA | Kd 9d | 100% BB | 1.7M ; MAMUT | Ad 7h | | 3M || BOARD: 2c 3d 8s 9s 7s ; POT: 100,000
+[0:13:36] JAKA | Kd 9d | BB | 1.7M ; MAMUT | Ad 7h | D | 3M || BOARD: 2c 3d 8s 9s 7s ; POT: 100,000
+[0:13:38] JAKA | Kd 9d | BET 60K | 1.6M ; MAMUT | Ad 7h | | 3M || BOARD: 2c 3d 8s 9s 7s ; POT: 160,000
+[0:13:52] JAKA | Kd 9d | ✓ 110K | 1.8M ; MAMUT | Ad 7h | CALL 60K | 3M || BOARD: 2c 3d 8s 9s 7s ; POT: 220,000
+[0:14:00] TABLE: HEADER: BLINDS 6K / 12K ; MAMUT 2,962,000 BB ; JAKA 1,838,000 D ||  Mother's Ale
+[0:14:00] JAKA | Kc 9c | ✓ 110K | 1.8M ; MAMUT | ?? ?? | CALL 60K | 3M || 
+[0:14:02] -
+[0:15:02] MAMUT | Js Th || 2.9M ; JAKA | Ad 8h || 1.8M || BOARD: 4d 6s 5d ; POT: 64,000
+[0:15:04] MAMUT | Js Th | CHECK | 2.9M ; JAKA | Ad 8h | | 1.8M || BOARD: 4d 6s 5d ; POT: 64,000
+[0:15:14] MAMUT | Js Th | CHECK | 2.9M ; JAKA | Ad 8h | BET 35K | 1.8M || BOARD: 4d 6s 5d ; POT: 99,000
+[0:15:16] MAMUT | Js Th | FOLD | 2.9M ; JAKA | Ad 8h | ✓ 32K | 1.9M || BOARD: 4d 6s 5d ; POT: 99,000
+[0:15:18] MAMUT | Js Th | FOLD | 2.9M ; JAKA | Ad 8h | 32K | 1.9M || BOARD: 4d 6s 5d ; POT: 99,000
+[0:15:20] -
+[0:15:24] TABLE: HEADER: BLINDS 6K / 12K ; MAMUT 2,930,000 D ; JAKA 1,870,000 BB ||  OCTOPI POKER
+[0:15:44] MAMUT | ?? ?? || POT: 18,000
+[0:15:46] MAMUT | ?? ?? | | 2.9M || POT: 18,000
+[0:15:48] MAMUT | Ks 6s | | 2.9M || POT: 18,000
+[0:16:06] JAKA | Kh 7c ; MAMUT | Ks 6s | RAISE TO 40K | 2.9M || POT: 52,000
+[0:16:08] JAKA | Kh 7c | | 1.9M ; MAMUT | Ks 6s | RAISE TO 40K | 2.9M || POT: 52,000
+[0:16:10] JAKA | Kh 7c | CALL 28K | 1.8M ; MAMUT | Ks 6s | RAISE TO 40K | 2.9M || POT: 80,000
+[0:16:18] -
+[0:16:22] JAKA | Kh 7c | BB | 1.8M ; MAMUT | Ks 6s | D | 2.9M || BOARD: Ac Ad 6d ; POT: 80,000
+[0:16:24] JAKA | Kh 7c | CHECK | 1.8M ; MAMUT | Ks 6s | | 2.9M || BOARD: Ac Ad 6d ; POT: 80,000
+[0:16:36] JAKA | Kh 7c | CHECK | 1.8M ; MAMUT | Ks 6s | BET 20K | 2.9M || BOARD: Ac Ad 6d ; POT: 100,000
+[0:16:46] JAKA | Kh 7c | CALL 20K | 1.8M ; MAMUT | Ks 6s | BET 20K | 2.9M || BOARD: Ac Ad 6d ; POT: 120,000
+[0:16:50] -
+[0:16:52] JAKA | Kh 7c || 1.8M ; MAMUT | Ks 6s || 2.9M || BOARD: Ac Ad 6d 4d ; POT: 120,000
+[0:16:56] JAKA | Kh 7c | CHECK | 1.8M ; MAMUT | Ks 6s | | 2.9M || BOARD: Ac Ad 6d 4d ; POT: 120,000
+[0:17:12] JAKA | Kh 7c | CHECK | 1.8M ; MAMUT | Ks 6s | CHECK | 2.9M || BOARD: Ac Ad 6d 4d ; POT: 120,000
+[0:17:14] -
+[0:17:16] JAKA | Kh 7c | BB | 1.8M ; MAMUT | Ks 6s | D | 2.9M || BOARD: Ac Ad 6d 4d Jd ; POT: 120,000
+[0:17:18] JAKA | Kh 7c |  | 1.8M ; MAMUT | Ks 6s |  | 2.9M || BOARD: Ac Ad 6d 4d Jd ; POT: 120,000
+[0:17:20] JAKA | Kh 7c | | 1.8M ; MAMUT | Ks 6s | | 2.9M || BOARD: Ac Ad 6d 4d Jd ; POT: 120,000
+[0:17:24] JAKA | Kh 7c | CHECK | 1.8M ; MAMUT | Ks 6s | | 2.9M || BOARD: Ac Ad 6d 4d Jd ; POT: 120,000
+[0:17:26] JAKA | Kh 7c | CHECK | 1.8M ; MAMUT | Ks 6s || 2.9M || BOARD: Ac Ad 6d 4d Jd ; POT: 120,000
+[0:17:48] JAKA | Kh 7c | CHECK | 1.8M ; MAMUT | Ks 6s | ✓ 60K | 3M || BOARD: Ac Ad 6d 4d Jd ; POT: 120,000
+[0:17:50] JAKA | Kh 7c | CHECK | 1.8M ; MAMUT | Ks 6s | ✓ 60K | 3M || 
+[0:17:52] -
+[0:17:54] TABLE: HEADER: BLINDS 6K / 12K ; MAMUT 2,990,000 BB ; JAKA 1,810,000 D ||  Monkey Fall / Monkey Coin Fall Sports
+[0:18:18] JAKA | 9s 3c || POT: 18,000
+[0:18:20] JAKA | 9s 3c | | 1.8M || POT: 18,000
+[0:18:22] JAKA | 9s 3c |  | 1.8M || POT: 18,000
+[0:18:24] MAMUT | Kh 8d | ✓ 6K ; JAKA | 9s 3c | FOLD | 1.8M || POT: 18,000
+[0:18:26] -
+[0:18:30] TABLE: HEADER: BLINDS 6K / 12K ; MAMUT 2,996,000 D ; JAKA 1,804,000 BB ||  OCTOPI POKER
+[0:19:00] MAMUT | Jc 7d || POT: 18,000
+[0:19:02] MAMUT | Jc 7d | | 3M || POT: 18,000
+[0:19:04] MAMUT | Jc 7d ; 3M |  |  | 3M || POT: 18,000
+[0:19:06] MAMUT | Jc 7d || POT: 18,000
+[0:19:08] MAMUT | Jc 7d | | 3M || POT: 18,000
+[0:19:18] JAKA | Kd 3d || BB ; MAMUT | Jc 7d | RAISE TO 36K | 3M || POT: 48,000
+[0:19:20] JAKA | Kd 3d | | 1.8M ; MAMUT | Jc 7d | RAISE TO 36K | 3M || POT: 48,000
+[0:19:28] JAKA | Kd 3d | ✓ 36K | 1.8M ; MAMUT | Jc 7d | FOLD | 3M || POT: 156,000
+[0:19:32] -
+[0:19:36] TABLE: HEADER: BLINDS 6K / 12K ; MAMUT 2,960,000 BB ; JAKA 1,840,000 D ||  Monkey's Fist
+[0:19:58] JAKA | ?? ?? || 
+[0:20:00] JAKA | ?? ?? || POT: 18,000
+[0:20:02] JAKA | 7s 6h | | 1.8M || POT: 18,000
+[0:20:14] MAMUT | ?? ?? ; JAKA | 7s 6h | RAISE TO 32K | 1.8M || POT: 44,000
+[0:20:16] MAMUT | Ks Qs | BB ; JAKA | 7s 6h | RAISE TO 32K | 1.8M || POT: 44,000
+[0:20:18] MAMUT | Ks Qs || 2.9M ; JAKA | 7s 6h | RAISE TO 32K | 1.8M || POT: 44,000
+[0:20:22] MAMUT | Ks Qs | | 2.9M ; JAKA | 7s 6h | RAISE TO 32K | 1.8M || POT: 44,000
+[0:20:24] MAMUT | Ks Qs | BB | 2.9M ; JAKA | 7s 6h | RAISE TO 32K | 1.8M || POT: 44,000
+[0:20:32] MAMUT | Ks Qs ; JAKA | 7s 6h | | 1.8M || POT: 152,000
+[0:20:34] MAMUT | Ks Qs | 32K | 3M ; JAKA | 7s 6h | FOLD | 1.8M || POT: 152,000
+[0:20:36] TABLE: HEADER: BLINDS 6K / 12K ; MAMUT D 2,992 ; JAKA BB 1,808 ||  2024 WSOP - $25K HEADS-UP
+[0:20:36] MAMUT | Ks Qs | ✓ 32K | 3M ; JAKA | 7s 6h | FOLD | 1.8M || POT: 152,000
+[0:20:38] -
+[0:20:42] TABLE: HEADER: BLINDS 6K / 12K ; MAMUT D 2,992,000 ; JAKA BB 1,808,000 ||  Mouton...
+[0:21:02] MAMUT | ?? ?? || POT: 18,000
+[0:21:04] MAMUT | 7c 2s || POT: 18,000
+[0:21:06] MAMUT | 7c 2s | | 3M || POT: 18,000
+[0:21:10] JAKA | 4h 3s | | 6K ; MAMUT | 7c 2s | FOLD | 3M || POT: 18,000
+[0:21:12] JAKA | 4h 3s | ✓ 6K | 1.8M ; MAMUT | 7c 2s | FOLD | 3M || POT: 18,000
+[0:21:14] -
+[0:21:18] TABLE: HEADER: BLINDS 6K / 12K ; MAMUT 2,986,000 BB ; JAKA 1,814,000 D ||  OCTOPI POKER
+[0:21:38] JAKA | ?? ?? || 
+[0:21:40] JAKA | ?? ?? || POT: 18,000
+[0:21:42] JAKA | ?? ?? | | 1.8M || POT: 18,000
+[0:21:46] -
+[0:22:06] TABLE: HEADER: BLINDS 8K / 16K ; MAMUT 2,986,000 BB ; JAKA 1,814,000 D ||  Card Player, THE POKER AUTHORITY
+[0:22:12] TABLE: HEADER: BLINDS 6K / 12K ; MAMUT 2,986,000 BB ; JAKA 1,814,000 D || 
+[0:22:14] JAKA | Th 7c || POT: 18,000
+[0:22:16] JAKA | Th 7c |  | 1.8M || POT: 18,000
+[0:22:22] JAKA | Th 7c | | 1.8M || POT: 18,000
+[0:22:28] MAMUT | Kh 2s ; JAKA | Th 7c | RAISE TO 32K | 1.8M || POT: 44,000
+[0:22:30] MAMUT | Kh 2s | | 3M ; JAKA | Th 7c | RAISE TO 32K | 1.8M || POT: 44,000
+[0:22:40] MAMUT | Kh 2s | CALL 20K | 3M ; JAKA | Th 7c | RAISE TO 32K | 1.8M || POT: 64,000
+[0:22:46] -
+[0:22:50] MAMUT | Kh 2s || 3M ; JAKA | Th 7c || 1.8M || BOARD: Td 3c 6c ; POT: 64,000
+[0:22:52] MAMUT | Kh 2s | CHECK | 3M ; JAKA | Th 7c | | 1.8M || BOARD: Td 3c 6c ; POT: 64,000
+[0:23:06] MAMUT | Kh 2s | CHECK | 3M ; JAKA | Th 7c | BET 22K | 1.8M || BOARD: Td 3c 6c ; POT: 86,000
+[0:23:08] MAMUT | Kh 2s | FOLD | 3M ; JAKA | Th 7c | ✓ 32K | 1.8M || BOARD: Td 3c 6c ; POT: 86,000
+[0:23:10] -
+[0:23:12] TABLE: HEADER: BLINDS 6K / 12K ; MAMUT 2,954,000 D ; JAKA 1,846,000 BB ||  MoneyGate Daily Fantasy Sports
+[0:23:36] TABLE: HEADER: BLINDS 8K / 16K ; MAMUT 2,954,000 D ; JAKA 1,846,000 BB ||  2024 WSOP - $25K HEADS-UP
+[0:23:36] MAMUT | Ah Ts || POT: 24,000
+[0:23:38] MAMUT | Ah Td | | 2.9M || POT: 24,000
+[0:23:52] MAMUT | Ah Th | | 2.9M || POT: 24,000
+[0:23:56] JAKA | Ks 5h || BB ; MAMUT | Ah Td | 66% RAISE TO 48K | 2.9M || POT: 64,000
+[0:23:58] JAKA | Ks 5h || 1.8M ; MAMUT | Ah Th | 66% RAISE TO 48K | 2.9M || POT: 64,000
+[0:24:00] JAKA | Ks 5h | CALL 32K | 1.8M ; MAMUT | Ah Td | RAISE TO 48K | 2.9M || POT: 96,000
+[0:24:02] JAKA | Ks 5h | CALL 32K | 1.8M ; MAMUT | Ah Th | RAISE TO 48K | 2.9M || POT: 96,000
+[0:24:06] -
+[0:24:14] JAKA | Ks 5h || 1.8M ; MAMUT | Ah Td || 2.9M || BOARD: 9h Td 6h ; POT: 96,000
+[0:24:16] JAKA | Ks 5h | CHECK | 1.8M ; MAMUT | Ah Th | | 2.9M || BOARD: 9h Td 6h ; POT: 96,000
+[0:24:36] JAKA | Ks 5h | CHECK | 1.8M ; MAMUT | Ah Th | | 2.9M || BOARD: 9h Th 6h ; POT: 96,000
+[0:24:38] JAKA | Ks 5h | FOLD | 1.8M ; MAMUT | Ah Th | ✓ 48K | 3M || BOARD: 9h Td 6h ; POT: 160,000
+[0:24:42] TABLE: HEADER: BLINDS 8K / 16K ; MAMUT 3,002,000 BB ; JAKA 1,798,000 D ||  Mother's Cruise Poker Series
+[0:24:42] -
+[0:25:32] MAMUT | As 2d | CALL 26K | 3M ; JAKA | Qc 7h | RAISE TO 42K | 1.8M || POT: 84,000
+[0:25:36] -
+[0:25:38] MAMUT | As 2d || 3M ; JAKA | Qc 7h || 1.8M || BOARD: Jc 3d 2h ; POT: 84,000
+[0:25:40] MAMUT | As 2d | CHECK | 3M ; JAKA | Qc 7h | | 1.8M || BOARD: Jc 3d 2h ; POT: 84,000
+[0:25:54] MAMUT | As 2d | CHECK | 3M ; JAKA | Qc 7h | BET 24K | 1.7M || BOARD: Jc 3d 2h ; POT: 108,000
+[0:26:18] MAMUT | As 2d | RAISE | 2.9M ; JAKA | Qc 7h | BET 24K | 1.7M || BOARD: Jc 3d 2h ; POT: 203,0
+[0:26:20] MAMUT | As 2d | RAISE TO 95K | 2.9M ; JAKA | Qc 7h | BET 24K | 1.7M || BOARD: Jc 3d 2h ; POT: 203,000
+[0:26:30] MAMUT | As 2d | 66K | 3.1M ; JAKA | Qc 7h | FOLD | 1.7M || BOARD: Jc 3d 2h ; POT: 203,000
+[0:26:32] MAMUT | As 2d | ✓ 66K | 3.1M ; JAKA | Qc 7h | FOLD | 1.7M || BOARD: Jc 3d 2h ; POT: 203,000
+[0:26:34] -
+[0:26:36] TABLE: HEADER: BLINDS 8K / 16K ; MAMUT D 3,068,000 ; JAKA BB 1,732,000 ||  OCTOPI POKER
+[0:27:02] MAMUT | ?? ?? || 
+[0:27:04] MAMUT | Kc 3c || POT: 24,000
+[0:27:06] MAMUT | Kc 3c | | 3.1M || POT: 24,000
+[0:27:18] JAKA | ?? ?? ; MAMUT | Kc 3c | RAISE TO 32K | 3M || POT: 48,000
+[0:27:20] JAKA | 2s 2h ; MAMUT | Kc 3c | RAISE TO 32K | 3M || POT: 48,000
+[0:27:22] JAKA | 2s 2h | BB | 1.7M ; MAMUT | Kc 3c | RAISE TO 32K | 3M || POT: 48,000
+[0:27:24] JAKA | 2s 2h | CALL 16K | 1.7M ; MAMUT | Kc 3c | RAISE TO 32K | 3M || POT: 64,000
+[0:27:32] -
+[0:27:34] JAKA | 2s 2h | | 1.7M ; MAMUT | Kc 3c | | 3M || BOARD: 6c 4s 8h ; POT: 64,000
+[0:27:36] JAKA | 2s 2h | CHECK | 1.7M ; MAMUT | Kc 3c | | 3M || BOARD: 6c 4s 8h ; POT: 64,000
+[0:27:46] JAKA | 2s 2h | CHECK | 1.7M ; MAMUT | Kc 3c | CHECK | 3M || BOARD: 6c 4s 8h ; POT: 64,000
+[0:27:48] JAKA | 2s 2h | BB | 1.7M ; MAMUT | Kc 3c | D | 3M || BOARD: 6c 4s 8h Ah ; POT: 64,000
+[0:27:50] JAKA | 2s 2h || 1.7M ; MAMUT | Kc 3c || 3M || BOARD: 6c 4s 8h Ah ; POT: 64,000
+[0:27:56] JAKA | 2s 2h | CHECK | 1.7M ; MAMUT | Kc 3c | | 3M || BOARD: 6c 4s 8h Ah ; POT: 64,000
+[0:28:08] JAKA | 2s 2h | CHECK | 1.7M ; MAMUT | Kc 3c | CHECK | 3M || BOARD: 6c 4s 8h Ah ; POT: 64,000
+[0:28:10] -
+[0:28:12] JAKA | 2s 2h || 1.7M ; MAMUT | Kc 3c | | 3M || BOARD: 6c 4s 8h Ah Qc ; POT: 64,000
+[0:28:16] JAKA | 2s 2h || 1.7M ; MAMUT | Kc 3c | D | 3M || BOARD: 6c 4s 8h Ah Qc ; POT: 64,000
+[0:28:18] JAKA | 2s 2h | CHECK | 1.7M ; MAMUT | Kc 3c | | 3M || BOARD: 6c 4s 8h Ah Qc ; POT: 64,000
+[0:28:20] JAKA | 2s 2h | 32K | 1.8M ; MAMUT | Kc 3c | CHECK | 3M || BOARD: 6c 4s 8h Ah Qc ; POT: 64,000
+[0:28:26] JAKA | 2s 2h | ✓ 32K | 1.8M ; MAMUT | Kc 3c | CHECK | 3M || BOARD: 6c 4s 8h Ah Qc ; POT: 64,000
+[0:28:28] -
+[0:28:30] TABLE: HEADER: BLINDS 8K / 16K ; MAMUT 3,036,000 BB ; JAKA 1,764,000 D ||  OCTOPI POKER
+[0:30:20] MAMUT | 8h 6c | S | 3M ; JAKA | 9d 8d | S | 1.7M || BOARD: 3c Jc 3h 8s Qs ; POT: 86,000
+[0:30:32] MAMUT | 8h 6c | BET 28K | 3M ; JAKA | 9d 8d | | 1.7M || BOARD: 3c Jc 3h 8s Qs ; POT: 114,000
+[0:30:34] MAMUT | 8h 6c | BET 28K | 3M ; JAKA | 9d 8d | CALL 28K | 1.8M || BOARD: 3c Jc 3h 8s Qs ; POT: 142,000
+[0:30:50] -
+[0:31:16] MAMUT | Td ?? || POT: 24,000
+[0:31:18] Mamut | Td 7d || POT: 24,000
+[0:31:20] MAMUT | Td 7d || POT: 24,000
+[0:31:26] MAMUT | Td 7d |  | 3M || POT: 24,000
+[0:31:32] MAMUT | Td 7d || POT: 24,000
+[0:31:34] JAKA | 5h 3c ; MAMUT | Td 7d | RAISE TO 48K | 3M || POT: 64,000
+[0:31:36] JAKA | 5h 3c | FOLD | 1.7M ; MAMUT | Td 7d | ✓ 16K | 3.1M || POT: 64,000
+[0:31:40] -
+[0:31:42] TABLE: HEADER: BLINDS 8K/16K ; MAMUT 3,052,000 BB ; JAKA 1,748,000 D ||  OCTOPI POKER
+[0:32:02] JAKA | Qh 3s || POT: 24,000
+[0:32:04] JAKA | Qh 3s | | 1.7M || POT: 24,000
+[0:32:16] MAMUT | ?? ?? ; JAKA | Qh 3s | RAISE TO 38K | 1.7M || POT: 54,000
+[0:32:18] MAMUT | 9h 8h | BB ; JAKA | Qh 3s | RAISE TO 38K | 1.7M || POT: 54,000
+[0:32:20] MAMUT | 9h 8h | BB | 3M ; JAKA | Qh 3s | RAISE TO 38K | 1.7M || POT: 54,000
+[0:32:22] MAMUT | 9h 8h | | 3M ; JAKA | Qh 3s | RAISE TO 38K | 1.7M || POT: 54,000
+[0:32:38] MAMUT | 9h 8h | 3-BET TO 145K | 2.9M ; JAKA | Qh 3s | RAISE TO 38K | 1.7M || POT: 183,000
+[0:32:40] MAMUT | 9h 8h | ✓ 38K | 3.1M ; JAKA | Qh 3s | FOLD | 1.7M || POT: 183,000
+[0:32:42] TABLE: HEADER: BLINDS 8K/16K ; MAMUT 3,090,000 D ; JAKA 1,710,000 BB ||  Mother's Fill / Money's Fill
+[0:32:42] -
+[0:33:16] MAMUT | Ks 6d | | 3.1M || POT: 24,000
+[0:33:26] JAKA | ?? ?? ; MAMUT | Ks 6d | RAISE TO 35K | 3.1M || POT: 51,000
+[0:33:28] JAKA | 9d 4s | FOLD ; MAMUT | Ks 6d | ✓ 16K | 3.1M || POT: 51,000
+[0:33:30] JAKA | 9d 4s | FOLD | 1.7M ; MAMUT | Ks 6d | ✓ 16K | 3.1M || POT: 51,000
+[0:34:00] TABLE: HEADER: BLINDS 8K / 16K ; MAMUT 3,106,000 BB ; JAKA 1,694,000 D ||  Monkey Fist Poker
+[0:34:00] -
+[0:34:08] JAKA | ?? | ? || POT: 24,000
+[0:34:10] JAKA | 9d 6d |  | 1.7M || POT: 24,000
+[0:34:12] JAKA | 9d 6d | | 1.7M || POT: 24,000
+[0:34:20] JAKA | 9d 6d |  | 1.7M || POT: 24,000
+[0:34:24] JAKA | 9d 6d | | 1.7M || POT: 24,000
+[0:34:26] JAKA | 9d 6d | RAISE TO | 1.7M || POT: 54,000
+[0:34:28] MAMUT | Kd Qd || BB ; JAKA | 9d 6d | RAISE TO 38K | 1.7M || POT: 54,000
+[0:34:30] MAMUT | Kd Qd | | 3.1M ; JAKA | 9d 6d | RAISE TO 38K | 1.7M || POT: 54,000
+[0:34:34] MAMUT | Kd Qd || 3.1M ; JAKA | 9d 6d | RAISE TO 38K | 1.7M || POT: 54,000
+[0:34:36] MAMUT | Kd Qd | BB | 3.1M ; JAKA | 9d 6d | RAISE TO 38K | 1.7M || POT: 54,000
+[0:34:42] MAMUT | Kd Qd | | 3.1M ; JAKA | 9d 6d | RAISE TO 38K | 1.7M || POT: 54,000
+[0:34:46] MAMUT | Kd Qd | 3-BET TO | 3M ; JAKA | 9d 6d | RAISE TO 38K | 1.7M || POT: 183,000
+[0:34:48] MAMUT | Kd Qd | 3-BET TO 145K | 3M ; JAKA | 9d 6d | RAISE TO 38K | 1.7M || POT: 183,000
+[0:34:52] MAMUT | Kd Qd | ✓ | 3.1 ; JAKA | 9d 6d | | 1.7M || POT: 183,000
+[0:34:54] MAMUT | Kd Qd | 38K | 3.1M ; JAKA | 9d 6d | FOLD | 1.7M || POT: 183,000
+[0:34:56] -
+[0:35:00] TABLE: HEADER: BLINDS 8K/16K ; MAMUT 3,144,000 D ; JAKA 1,656,000 BB ||  OCTOPI POKER
+[0:35:38] MAMUT | Jc 3c || POT: 24,000
+[0:35:40] MAMUT | Jc 3c | | 3.1M || POT: 24,000
+[0:35:50] MAMUT | Jc 3c | | 3.1M || POT: 51,
+[0:35:52] JAKA | Ks 9h | BB ; MAMUT | Jc 3c | RAISE TO 35K | 3.1M || POT: 51,000
+[0:35:54] JAKA | Ks 9h | | 1.6M ; MAMUT | Jc 3c | RAISE TO 35K | 3.1M || POT: 51,000
+[0:35:56] JAKA | Ks 9h | CALL 19K | 1.6M ; MAMUT | Jc 3c | RAISE TO 35K | 3.1M || POT: 70,000
+[0:36:02] -
+[0:36:08] JAKA | Ks 9h | CHECK | 1.6M ; MAMUT | Jc 3c | | 3.1M || BOARD: Td 7c Qd ; POT: 70,000
+[0:36:22] JAKA | Ks 9h | CHECK | 1.6M ; MAMUT | Jc 3c | BET 28K | 3.1M || BOARD: Td 7c Qd ; POT: 98,000
+[0:36:32] JAKA | Ks 9h | CALL 28K | 1.6M ; MAMUT | Jc 3c | BET 28K | 3.1M || BOARD: Td 7c Qd ; POT: 126,000
+[0:36:38] -
+[0:36:42] JAKA | Ks 9h || 1.6M ; MAMUT | Jc 3c || 3.1M || BOARD: Td 7c Qd 7d ; POT: 126,000
+[0:36:44] JAKA | Ks 9h | CHECK | 1.6M ; MAMUT | Jc 3c | | 3.1M || BOARD: Td 7c Qd 7d ; POT: 126,000
+[0:36:58] -
+[0:37:02] JAKA | Ks 9h | | 1.6M ; MAMUT | Jc 3c | | 3.1M || BOARD: Td 7c Qd 7d Js ; POT: 126,000
+[0:37:10] JAKA | Ks 9h || 1.6M ; MAMUT | Jc 3c | | 3.1M || BOARD: Th 7c Qd 7d Js ; POT: 126,000
+[0:37:12] JAKA | Ks 9h | BB | 1.6M ; MAMUT | Jc 3c | D | 3.1M || BOARD: Td 7c Qd 7d Js ; POT: 126,000
+[0:37:14] JAKA | Ks 9h | 100% BB | 1.6M ; MAMUT | Jc 3c | D | 3.1M || BOARD: Td 7c Qd 7d Js ; POT: 126,000
+[0:37:16] JAKA | Ks 9h | | 1.6M ; MAMUT | Jc 3c | | 3.1M || BOARD: Td 7c Qd 7d Js ; POT: 126,000
+[0:37:18] JAKA | Ks 9h | 100% BB | 1.6M ; MAMUT | Jc 3c | | 3.1M || BOARD: Td 7c Qd 7d Js ; POT: 126,000
+[0:37:20] JAKA | Ks 9h || 1.6M ; MAMUT | Jc 3c | D | 3.1M || BOARD: Td 7c Qd 7d Js ; POT: 126,000
+[0:37:22] JAKA | Ks 9h | BET 90K | 1.5M ; MAMUT | Jc 3c | | 3.1M || BOARD: Td 7c Qd 7d Js ; POT: 216,000
+[0:37:50] JAKA | Ks 9h | 153K | 1.8M ; MAMUT | Jc 3c | CALL 90K | 3M || BOARD: Td 7c Qd 7d Js ; POT: 306,000
+[0:37:58] -
+[0:38:00] TABLE: HEADER: BLINDS 8K/16K ; MAMUT 2,991,000 BB ; JAKA 1,809,000 D || 
+[0:38:30] JAKA | ?? ?? || POT: 24,000
+[0:38:32] JAKA | ?? ?? | | 1.8M || POT: 24,000
+[0:38:34] JAKA | 6s 5c | | 1.8M || POT: 24,000
+[0:38:48] MAMUT | ?? ?? | BB ; JAKA | 6s 5c | RAISE TO 43K | 1.8M || POT: 59,000
+[0:38:50] MAMUT | Js 5s | BB ; JAKA | 6s 5c | RAISE TO 43K | 1.8M || POT: 59,000
+[0:38:52] MAMUT | Js 5s | BB | 3M ; JAKA | 6s 5c | RAISE TO 43K | 1.8M || POT: 59,000
+[0:39:00] MAMUT | Js 5s ; JAKA | 6s 5c | RAISE TO 43K | 1.8M || POT: 8
+[0:39:02] MAMUT | Js 5s | CALL 27K | 2.9M ; JAKA | 6s 5c | RAISE TO 43K | 1.8M || POT: 86,000
+[0:39:10] -
+[0:39:12] MAMUT | Js 5s | BB | 2.9M ; JAKA | 6s 5c | | 1.8M || BOARD: Qs 3h 2s ; POT: 86,000
+[0:39:14] MAMUT | Js 5s | CHECK | 2.9M ; JAKA | 6s 5c | | 1.8M || BOARD: Qs 3h 2s ; POT: 86,000
+[0:39:26] MAMUT | Js 5s | CHECK | 2.9M ; JAKA | 6s 5c | BET 24K | 1.7M || BOARD: Qs 3h 2s ; POT: 110,000
+[0:39:50] MAMUT | Js 5s | RAISE TO 90K | 2.9M ; JAKA | 6s 5c | BET 24K | 1.7M || BOARD: Qs 3h 2s ; POT: 200,000
+[0:40:28] MAMUT | Js 5s | RAISE TO 90K | 2.9M ; JAKA | 6s 5c | 3-BET TO 223K | 1.5M || BOARD: Qs 3h 2s ; POT: 399,000
+[0:40:48] MAMUT | Js 5s | CALL 133K | 2.7M ; JAKA | 6s 5c | 3-BET TO 223K | 1.5M || BOARD: Qs 3h 2s ; POT: 532,000
+[0:40:58] -
+[0:41:02] MAMUT | Js 5s | CHECK | 2.7M ; JAKA | 6s 5c | | 1.5M || BOARD: Qs 3h 2s Ks ; POT: 532,000
+[0:41:24] MAMUT | Js 5s | CHECK | 2.7M ; JAKA | 6s 5c | CHE | 1.5M || BOARD: Qs 3h 2s Ks ; POT: 532,000
+[0:41:26] MAMUT | Js 5s | CHECK | 2.7M ; JAKA | 6s 5c | CHECK | 1.5M || BOARD: Qs 3h 2s Ks ; POT: 532,000
+[0:41:28] -
+[0:41:30] MAMUT | Js 5s || 2.7M ; JAKA | 6s 5c | | 1.5M || BOARD: Qs 3h 2s Ks Kd ; POT: 532,000
+[0:41:32] MAMUT | Js 5s | 100% BB | 2.7M ; JAKA | 6s 5c | D | 1.5M || BOARD: Qs 3h 2s Ks Kd ; POT: 532,000
+[0:41:34] MAMUT | Js 5s || 2.7M ; JAKA | 6s 5c | | 1.5M || BOARD: Qs 3h 2s Kd Ks ; POT: 532,000
+[0:41:36] MAMUT | Js 5s | 100% BB | 2.7M ; JAKA | 6s 5c | D | 1.5M || BOARD: Qs 3h 2s Kd Ks ; POT: 532,000
+[0:41:38] MAMUT | Js 5s || 2.7M ; JAKA | 6s 5c | | 1.5M || BOARD: Qs 3h 2s Ks Kd ; POT: 532,000
+[0:41:42] MAMUT | Js 5s || 2.7M ; JAKA | 6s 5c | D | 1.5M || BOARD: Qs 3h 2s Kd Ks ; POT: 532,000
+[0:41:44] MAMUT | Js 5s || 2.7M ; JAKA | 6s 5c | D | 1.5M || BOARD: Qs 3h 2s Ks Kd ; POT: 532,000
+[0:41:46] MAMUT | Js 5s || 2.7M ; JAKA | 6s 5c | | 1.5M || BOARD: Qs 3h 2s Ks Kd ; POT: 532,000
+[0:41:56] MAMUT | Js 5s || 2.7M ; JAKA | 6s 5c | D | 1.5M || BOARD: Qs 3h 2s Ks Kd ; POT: 532,000
+[0:41:58] MAMUT | Js 5s | 100% BB | 2.7M ; JAKA | 6s 5c | D | 1.5M || BOARD: Qs 3h 2s Ks Kd ; POT: 532,000
+[0:42:06] MAMUT | Js 5s || 2.7M ; JAKA | 6s 5c | | 1.5M || BOARD: Qs 3h 2s Kd Ks ; POT: 532,000
+[0:42:08] MAMUT | Js 5s || 2.7M ; JAKA | 6s 5c | | 1.5M || BOARD: Qs 3h 2s Ks Kd ; POT: 532,000
+[0:42:10] MAMUT | Js 5s | 100% BB | 2.7M ; JAKA | 6s 5c | D | 1.5M || BOARD: Qs 3h 2s Ks Kd ; POT: 532,000
+[0:42:14] MAMUT | Js 5s | BB | 2.7M ; JAKA | 6s 5c | D | 1.5M || BOARD: Qs 3h 2s Ks Kd ; POT: 532,000
+[0:42:16] MAMUT | Js 5s | 100% BB | 2.7M ; JAKA | 6s 5c | | 1.5M || BOARD: Qs 3h 2s Ks Kd ; POT: 532,000
+[0:42:18] MAMUT | Js 5s || 2.7M ; JAKA | 6s 5c | D | 1.5M || BOARD: Qs 3h 2s Ks Kd ; POT: 532,000
+[0:42:20] MAMUT | Js 5s || 2.7M ; JAKA | 6s 5c | | 1.5M || BOARD: Qs 3h 2s Ks Kd ; POT: 532,000
+[0:42:24] MAMUT | Js 5s | BET 1.543M | 1.2M ; JAKA | 6s 5c | | 1.5M || BOARD: Qs 3h 2s Ks Kd ; POT: 2,075,000
+[0:42:28] MAMUT | Js 5s | 266K | 3.3M ; JAKA | 6s 5c | FOLD | 1.5M || BOARD: Qs 3h 2s Kd Kd ; POT: 2,075,000
+[0:42:30] TABLE: HEADER: BLINDS 8K / 16K ; MAMUT 3,257,000 D ; JAKA 1,543,000 BB || 
+[0:42:30] MAMUT | Js 5s | 266K | 3.3M ; JAKA | 6s 5c | FOLD | 1.5M || 
+[0:42:32] -
+[0:43:24] TABLE: HEADER: BLINDS 10K / 20K ; MAMUT 3,257,000 D ; JAKA 1,543,000 BB ||  2024 WSOP - $25K HEADS-UP
+[0:43:24] MAMUT | Jd Ts | | 3.2M || POT: 30,000
+[0:43:26] JAKA | Qs 5s | BB ; MAMUT | Jd Ts | RAISE TO 45K | 3.2M || POT: 65,000
+[0:43:28] MAMUT | Jd Ts |  | 3.2M || POT: 30,000
+[0:43:30] MAMUT | Jd Ts | RAISE TO 4 | 3.2M || POT: 60,000
+[0:43:32] JAKA | Qs 5s ; MAMUT | Jd Ts | RAISE TO 40K | 3.2M || POT: 60,000
+[0:43:34] JAKA | Qs 5s | | 1.5M ; MAMUT | Jd Ts | RAISE TO 40K | 3.2M || POT: 60,000
+[0:43:36] JAKA | Qs 5s || 1.5M ; MAMUT | Jd Ts | RAISE TO 40K | 3.2M || POT: 60,000
+[0:43:38] JAKA | Qs 5s | BB | 1.5M ; MAMUT | Jd Ts | RAISE TO 40K | 3.2M || POT: 60,000
+[0:43:40] JAKA | Qs 5s | | 1.5M ; MAMUT | Jd Ts | RAISE TO 40K | 3.2M || POT: 60,000
+[0:43:44] JAKA | Qs 5s | BB | 1.5M ; MAMUT | Jd Ts | RAISE TO 40K | 3.2M || POT: 60,000
+[0:43:48] JAKA | Qs 5s | 3-BET TO | 1.4M ; MAMUT | Jd Ts | RAISE TO 40K | 3.2M || POT: 190,000
+[0:43:50] JAKA | Qs 5s | 3-BET TO 150K | 1.4M ; MAMUT | Jd Ts | RAISE TO 40K | 3.2M || POT: 190,000
+[0:44:08] JAKA | Qs 5s | 3-BET TO 150K | 1.4M ; MAMUT | Jd Ts | CALL 110K | 3.1M || POT: 300,000
+[0:44:12] -
+[0:44:16] JAKA | Qs 5s || 1.4M ; MAMUT | Jd Ts || 3.1M || BOARD: 5c Qd 3s ; POT: 300,000
+[0:44:32] JAKA | Qs 5s | BE | 1.3M ; MAMUT | Jd Ts | | 3.1M || BOARD: 5c Qd 3s ; POT: 37
+[0:44:34] JAKA | Qs 5s | BET 75K | 1.3M ; MAMUT | Jd Ts | | 3.1M || BOARD: 5c Qd 3s ; POT: 375,000
+[0:45:00] JAKA | Qs 5s | ✓ 150K | 1.7M ; MAMUT | Jd Ts | FOLD | 3.1M || BOARD: 5c Qd 3s ; POT: 375,000
+[0:45:02] JAKA | Qs 5s | ✓ 150K | 1.7M ; MAMUT | Jd Ts | FOLD | 3.1M || 
+[0:45:04] -
+[0:45:06] TABLE: HEADER: BLINDS 10K/20K ; MAMUT 3,107,000 BB ; JAKA 1,693,000 D ||  Pokerstars Sports
+[0:45:32] JAKA | 9d 7d || POT: 30,000
+[0:45:34] JAKA | 9d 7d | | 1.7M || POT: 30,000
+[0:45:46] MAMUT | 6c 4d ; JAKA | 9d 7d | RAISE TO 45K | 1.6M || POT: 65,000
+[0:45:48] MAMUT | 6c 4d | — | 3.1M ; JAKA | 9d 7d | RAISE TO 45K | 1.6M || POT: 65,000
+[0:45:52] MAMUT | 6c 4d || 3.1M ; JAKA | 9d 7d | RAISE TO 45K | 1.6M || POT: 65,000
+[0:45:58] MAMUT | 6c 4d || 3.1M ; JAKA | 9d 7d | 65% RAISE TO 45K | 1.6M || POT: 9
+[0:46:00] MAMUT | 6c 4d | CALL 25K | 3.1M ; JAKA | 9d 7d | RAISE TO 45K | 1.6M || POT: 90,000
+[0:46:06] -
+[0:46:08] MAMUT | 6c 4d | BB | 3.1M ; JAKA | 9d 7d | D | 1.6M || BOARD: 7h 8s Ah ; POT: 90,000
+[0:46:20] MAMUT | 6c 4d || 3.1M ; JAKA | 9d 7d || 1.6M || BOARD: 7h 8s Ah ; POT: 90,000
+[0:46:22] MAMUT | 6c 4d | CHECK | 3.1M ; JAKA | 9d 7d | | 1.6M || BOARD: 7h 8s Ah ; POT: 90,000
+[0:46:24] MAMUT | 6c 4d | CHECK | 3.1M ; JAKA | 9d 7d | BET 50K | 1.6M || BOARD: 7h 8s Ah ; POT: 140,000
+[0:46:38] MAMUT | 6c 4d | CALL 50K | 3M ; JAKA | 9d 7d | BET 50K | 1.6M || BOARD: 7h 8s Ah ; POT: 190,000
+[0:46:40] -
+[0:46:46] MAMUT | 6c 4d || 3M ; JAKA | 9d 7d || 1.6M || BOARD: 7h 8s Ah 8d ; POT: 190,000
+[0:47:10] MAMUT | 6c 4d | BB | 3M ; JAKA | 9d 7d | D | 1.6M || BOARD: 7h 8s Ah 8d ; POT: 190,000
+[0:47:12] MAMUT | 6c 4d | BET 120K | 2.9M ; JAKA | 9d 7d | | 1.6M || BOARD: 7h 8s Ah 8d ; POT: 310,000
+[0:47:22] MAMUT | 6c 4d | ✓ 95K | 3.2M ; JAKA | 9d 7d | FOLD | 1.6M || BOARD: 7h 8s Ah 8d ; POT: 310,000
+[0:47:24] MAMUT | 6c 4d | 95K | 3.2M ; JAKA | 9d 7d | FOLD | 1.6M || BOARD: 7h 8s Ah 8d ; POT: 310,000
+[0:47:26] -
+[0:47:30] TABLE: HEADER: BLINDS 10K / 20K ; MAMUT 3,202,000 D ; JAKA 1,598,000 BB ||  GG POKER
+[0:47:50] MAMUT | Js 4s || POT: 30,000
+[0:47:52] MAMUT | Js 4s | | 3.2M || POT: 30,000
+[0:48:06] JAKA | 9c ?? ; MAMUT | Js 4s | RAISE TO 45K | 3.2M || POT: 65,000
+[0:48:08] JAKA | 9c 4d | FOLD | 1.6M ; MAMUT | Js 4s | ✓ 20K | 3.2M || POT: 65,000
+[0:48:10] -
+[0:48:12] TABLE: HEADER: BLINDS 10K/20K ; MAMUT 3,222,000 BB ; JAKA 1,578,000 D ||  OCTOPI POKER
+[0:48:34] JAKA | 4c 2c || POT: 30,000
+[0:48:36] JAKA | 4c 2c | | 1.6M || POT: 30,000
+[0:48:44] MAMUT | Kc Jd | BB ; JAKA | 4c 2c | RAISE TO 45K | 1.5M || POT: 65,000
+[0:48:46] MAMUT | Kc Jd | | 3.2M ; JAKA | 4c 2c | RAISE TO 45K | 1.5M || POT: 65,000
+[0:48:54] MAMUT | Kc Jd | CALL 25K | 3.2M ; JAKA | 4c 2c | RAISE TO 45K | 1.5M || POT: 90,000
+[0:49:02] -
+[0:49:06] MAMUT | Kc Jd || 3.2M ; JAKA | 4c 2c || 1.5M || BOARD: 5s 8s 4d ; POT: 90,000
+[0:49:12] MAMUT | Kc Jd | CHECK | 3.2M ; JAKA | 4c 2c | CHECK | 1.5M || BOARD: 5s 8s 4d ; POT: 90,000
+[0:49:14] MAMUT | Kc Jd || 3.2M ; JAKA | 4c 2c || 1.5M || BOARD: 5s 8s 4d Td ; POT: 90,000
+[0:49:28] MAMUT | Kc Jd | CHECK | 3.2M ; JAKA | 4c 2c | | 1.5M || BOARD: 5s 8s 4d Td ; POT: 90,000
+[0:49:34] MAMUT | Kc Jd | BB | 3.2M ; JAKA | 4c 2c || 1.5M || BOARD: 5s 8s 4d Td ; POT: 90,000
+[0:49:36] -
+[0:49:40] MAMUT | Kc Jd | | 3.2M ; JAKA | 4c 2c || 1.5M || BOARD: 5s 8s 4d Td 6c ; POT: 90,000
+[0:49:46] MAMUT | Kc Jd | | 3.2M ; JAKA | 4c 2c | | 1.5M || BOARD: 5s 8s 4d Td 6c ; POT: 90,000
+[0:49:48] MAMUT | Kc Jd | BB | 3.2M ; JAKA | 4c 2c || 1.5M || BOARD: 5s 8s 4d Td 6c ; POT: 90,000
+[0:49:50] MAMUT | Kc Jd | CHECK | 3.2M ; JAKA | 4c 2c | | 1.5M || BOARD: 5s 8s 4d Td 6c ; POT: 90,000
+[0:49:52] MAMUT | Kc Jd | CHECK | 3.2M ; JAKA | 4c 2c | ✓ 45K | 1.6M || BOARD: 5s 8s 4d Td 6c ; POT: 90,000
+[0:50:04] -
+[0:50:06] TABLE: HEADER: BLINDS 10K/20K ; MAMUT 3,177,000 D ; JAKA 1,623,000 BB ||  OCTOPI POKER
+[0:50:24] MAMUT | Jc 2s || POT: 30,000
+[0:50:26] MAMUT | Jc 2s | | 3.2M || POT: 30,000
+[0:50:40] JAKA | Qs ?? || BB ; MAMUT | Jc 2s | RAISE TO 50K | 3.1M || POT: 70,000
+[0:50:42] JAKA | Qs 3c | | 1.6M ; MAMUT | Jc 2s | RAISE TO 50K | 3.1M || POT: 70,000
+[0:50:50] JAKA | Qs 3c | CALL 30K | 1.6M ; MAMUT | Jc 2s | RAISE TO 50K | 3.1M || POT: 100,000
+[0:50:58] -
+[0:51:00] JAKA | Qs 3c | 76% BB | 1.6M ; MAMUT | Jc 2s | 22% D | 3.1M || BOARD: 6h 5c 9d ; POT: 100,000
+[0:51:02] JAKA | Qs 3c | CHECK | 1.6M ; MAMUT | Jc 2s | | 3.1M || BOARD: 6h 5c 9d ; POT: 100,000
+[0:51:18] JAKA | Qs 3c | CHECK | 1.6M ; MAMUT | Jc 2s | BET 75K | 3.1M || BOARD: 6h 5c 9d ; POT: 175,000
+[0:51:20] JAKA | Qs 3c | FOLD | 1.6M ; MAMUT | Jc 2s | ✓ 50K | 3.2M || BOARD: 6h 5c 9d ; POT: 175,000
+[0:51:22] JAKA | Qs 3c | FOLD | 1.6M ; MAMUT | Jc 2s | 50K | 3.2M || BOARD: 6h 5c 9d ; POT: 175,000
+[0:51:24] TABLE: HEADER: BLINDS 10K / 20K ; MAMUT 3,227,000 BB ; JAKA 1,573,000 D ||  OCTOPI POKER
+[0:51:24] -
+[0:51:50] JAKA | Ad ?? || POT: 30,000
+[0:51:52] JAKA | Ad Kh | | 1.6M || POT: 30,000
+[0:52:06] MAMUT | 9h 8d | - | - ; JAKA | Ad Kh | RAISE TO 50K | 1.5M || POT: 70,000
+[0:52:08] MAMUT | 9h 8d | | 3.2M ; JAKA | Ad Kh | RAISE TO 50K | 1.5M || POT: 70,000
+[0:52:14] MAMUT | 9h 8d | CALL 30K | 3.2M ; JAKA | Ad Kh | RAISE TO 50K | 1.5M || POT: 100,000
+[0:52:22] -
+[0:52:26] MAMUT | 9h 8d | CH | 3.2M ; JAKA | Ad Kh || 1.5M || BOARD: Ts 6c 8s ; POT: 100,000
+[0:52:28] MAMUT | 9h 8d | CHECK | 3.2M ; JAKA | Ad Kh | | 1.5M || BOARD: Ts 6c 8s ; POT: 100,000
+[0:52:30] MAMUT | 9h 8d | CHECK | 3.2M ; JAKA | Ad Kh | CHECK | 1.5M || BOARD: Ts 6c 8s ; POT: 100,000
+[0:52:32] MAMUT | 9h 8d | BB | 3.2M ; JAKA | Ad Kh | | 1.5M || BOARD: Ts 6c 8s Jh ; POT: 100,000
+[0:52:34] MAMUT | 9h 8d || 3.2M ; JAKA | Ad Kh || 1.5M || BOARD: Ts 6c 8s Jh ; POT: 100,000
+[0:52:48] MAMUT | 9h 8d | CHECK | 3.2M ; JAKA | Ad Kh | | 1.5M || BOARD: Ts 6c 8s Jh ; POT: 100,000
+[0:52:52] -
+[0:52:56] MAMUT | 9h 8d | | 3.2M ; JAKA | Ad Kh | | 1.5M || BOARD: Ts 6c 8s Jh Ac ; POT: 100,000
+[0:52:58] MAMUT | 9h 8d | BB | 3.2M ; JAKA | Ad Kh || 1.5M || BOARD: Ts 6c 8s Jh Ac ; POT: 100,000
+[0:53:02] MAMUT | 9h 8d |  | 3.2M ; JAKA | Ad Kh |  | 1.5M || BOARD: Ts 6c 8s Jh Ac ; POT: 100,000
+[0:53:04] MAMUT | 9h 8d |  | 3.2M ; JAKA | Ad Kh || 1.5M || BOARD: Ts 6c 8s Jh Ac ; POT: 100,000
+[0:53:06] MAMUT | 9h 8d | | 3.2M ; JAKA | Ad Kh | | 1.5M || BOARD: Ts 6c 8s Jh Ac ; POT: 100,000
+[0:53:12] MAMUT | 9h 8d | BB | 3.2M ; JAKA | Ad Kh || 1.5M || BOARD: Ts 6c 8s Jh Ac ; POT: 100,000
+[0:53:14] MAMUT | 9h 8d | BET 25K | 3.2M ; JAKA | Ad Kh || 1.5M || BOARD: Ts 6c 8s Jh Ac ; POT: 125,000
+[0:53:34] MAMUT | 9h 8d | BET 25K | 3.2M ; JAKA | Ad Kh | RAISE TO 100K | 1.4M || BOARD: Ts 6c 8s Jh Ac ; POT: 225,000
+[0:54:02] MAMUT | 9h 8d | 3-BET TO 400K | 2.8M ; JAKA | Ad Kh | RAISE TO 100K | 1.4M || BOARD: Ts 6c 8s Jh Ac ; POT: 600,000
+[0:55:46] MAMUT | 9h 8d | 3-BET TO 400K | 2.8M ; JAKA | Ad Kh | ✓ 450K | 2M || BOARD: Ts 6c 8s Jh Ac ; POT: 900,000
+[0:55:56] -
+[0:56:00] TABLE: HEADER: BLINDS 10K / 20K ; MAMUT 2,777,000 D ; JAKA 2,023,000 BB ||  Monkey Fill Daily Fantasy Sports
+[0:56:40] MAMUT | Ad ?? || POT: 30,000
+[0:56:42] MAMUT | Ac 7c | | 2.8M || POT: 30,000
+[0:56:54] JAKA | 8d 6d | — ; MAMUT | Ac 7c | RAISE TO 50K | 2.7M || POT: 70,000
+[0:56:56] JAKA | 8d 6d | | 2M ; MAMUT | Ac 7c | RAISE TO 50K | 2.7M || POT: 70,000
+[0:56:58] JAKA | 8d 6d | CALL 30K | 2M ; MAMUT | Ac 7c | RAISE TO 50K | 2.7M || POT: 100,000
+[0:57:04] -
+[0:57:08] JAKA | 8d 6d | BB | 2M ; MAMUT | Ac 7c | D | 2.7M || BOARD: 2s 3s Kd ; POT: 100,000
+[0:57:10] JAKA | 8d 6d | CHECK | 2M ; MAMUT | Ac 7c | | 2.7M || BOARD: 2s 3s Kd ; POT: 100,000
+[0:57:20] JAKA | 8d 6d | CHECK | 2M ; MAMUT | Ac 7c | BET 30K | 2.7M || BOARD: 2s 3s Kd ; POT: 130,000
+[0:57:30] JAKA | 8d 6d | CALL 30K | 1.9M ; MAMUT | Ac 7c | BET 30K | 2.7M || BOARD: 2s 3s Kd ; POT: 160,000
+[0:57:34] JAKA | 8d 6d || 1.9M ; MAMUT | Ac 7c || 2.7M || BOARD: 2s 3s Kd ; POT: 160,000
+[0:57:36] -
+[0:57:38] JAKA | 8d 6d | CHECK | 1.9M ; MAMUT | Ac 7c | | 2.7M || BOARD: 2s 3s Kd Jd ; POT: 160,000
+[0:57:52] JAKA | 8d 6d | BB | 1.9M ; MAMUT | Ac 7c || 2.7M || BOARD: 2s 3s Kd Jd 5c ; POT: 160,000
+[0:57:54] JAKA | 8d 6d | BB | 1.9M ; MAMUT | Ac 7c | D | 2.7M || BOARD: 2s 3s Kd Jd 5c ; POT: 160,000
+[0:58:08] JAKA | 8d 6d | BB | 1.9M ; MAMUT | Ac 7c || 2.7M || BOARD: 2s 3s Kd Jd 5c ; POT: 160,000
+[0:58:10] JAKA | 8d 6d | | 1.9M ; MAMUT | Ac 7c || 2.7M || BOARD: 2s 3s Kd Jd 5c ; POT: 160,000
+[0:58:12] JAKA | 8d 6d | | 1.9M ; MAMUT | Ac 7c | | 2.7M || BOARD: 2s 3s Kd Jd 5c ; POT: 160,000
+[0:58:20] JAKA | 8d 6d | BET 20K | 1.9M ; MAMUT | Ac 7c || 2.7M || BOARD: 2s 3s Kd Jd 5c ; POT: 180,000
+[0:58:22] JAKA | 8d 6d | CHECK 80K | 2.1M ; MAMUT | Ac 7c | FOLD | 2.7M || BOARD: 2s 3s Kd Jd 5c ; POT: 180,000
+[0:58:24] JAKA | 8d 6d | ✓ 80K | 2.1M ; MAMUT | Ac 7c | FOLD | 2.7M || BOARD: 2s 3s Kd Jd 5c ; POT: 180,000
+[0:58:26] -
+[0:58:30] TABLE: HEADER: BLINDS 10K / 20K ; MAMUT 2,697,000 BB ; JAKA 2,103,000 D ||  GG POKER
+[0:58:54] JAKA | Qs 4s || POT: 30,000
+[0:58:56] JAKA | Qs 4s | | 2.1M || POT: 30,000
+[0:59:06] MAMUT | ?? ?? ; JAKA | Qs 4s | RAISE TO 45K | 2.1M || POT: 65,000
+[0:59:08] MAMUT | Ks 7s || BB ; JAKA | Qs 4s | RAISE TO 45K | 2.1M || POT: 65,000
+[0:59:10] MAMUT | Ks 7s | BB | 2.7M ; JAKA | Qs 4s | RAISE TO 45K | 2.1M || POT: 65,000
+[0:59:12] MAMUT | Ks 7s || 2.7M ; JAKA | Qs 4s | RAISE TO 45K | 2.1M || POT: 65,000
+[0:59:16] MAMUT | Ks 7s | | 2.7M ; JAKA | Qs 4s | RAISE TO 45K | 2.1M || POT: 65,000
+[0:59:18] MAMUT | Ks 7s | CAL | 2.7M ; JAKA | Qs 4s | RAISE TO 45K | 2.1M || POT: 90,
+[0:59:20] MAMUT | Ks 7s | CALL 25K | 2.7M ; JAKA | Qs 4s | RAISE TO 45K | 2.1M || POT: 90,000
+[0:59:26] -
+[0:59:30] MAMUT | Ks 7s || 2.7M ; JAKA | Qs 4s || 2.1M || BOARD: Qc 3d 2c ; POT: 90,000
+[0:59:40] MAMUT | Ks 7s | CHECK | 2.7M ; JAKA | Qs 4s | | 2.1M || BOARD: Qc 3d 2c ; POT: 90,000
+[0:59:42] MAMUT | Ks 7s | CHECK | 2.7M ; JAKA | Qs 4s | BET 3 | 2M || BOARD: Qc 3d 2c ; POT: 120,0
+[0:59:44] MAMUT | Ks 7s | CHECK | 2.7M ; JAKA | Qs 4s | BET 30K | 2M || BOARD: Qc 3d 2c ; POT: 120,000
+[0:59:52] MAMUT | Ks 7s | CAL | 2.6M ; JAKA | Qs 4s | BET 30K | 2M || BOARD: Qc 3d 2c ; POT: 150
+[0:59:54] MAMUT | Ks 7s | CALL 30K | 2.6M ; JAKA | Qs 4s | BET 30K | 2M || BOARD: Qc 3d 2c ; POT: 150,000
+[0:59:58] -
+[1:00:00] MAMUT | Ks 7s ||  | 2.6M ; JAKA | Qs 4s ||  | 2M || BOARD: Qc 3d 2c 3c ; POT: 150,000
+[1:00:02] MAMUT | Ks 7s || 2.6M ; JAKA | Qs 4s || 2M || BOARD: Qc 3d 2c 3c ; POT: 150,000
+[1:00:08] MAMUT | Ks 7s | BB | 2.6M ; JAKA | Qs 4s | D | 2M || BOARD: Qc 3d 2c 3c ; POT: 150,000
+[1:00:10] MAMUT | Ks 7s | CHECK | 2.6M ; JAKA | Qs 4s | | 2M || BOARD: Qc 3d 2c 3c ; POT: 150,000
+[1:00:18] MAMUT | Ks 7s | CHECK | 2.6M ; JAKA | Qs 4s | CH | 2M || BOARD: Qc 3d 2c 3c ; POT: 150,000
+[1:00:20] -
+[1:00:22] MAMUT | Ks 7s | BB | 2.6M ; JAKA | Qs 4s || 2M || BOARD: Qc 3d 2c 3c 7h ; POT: 150,000
+[1:00:24] MAMUT | Ks 7s | | 2.6M ; JAKA | Qs 4s | | 2M || BOARD: Qc 3d 2c 3c 7h ; POT: 150,000
+[1:00:26] MAMUT | Ks 7s | BB | 2.6M ; JAKA | Qs 4s | D | 2M || BOARD: Qc 3d 2c 3c 7h ; POT: 150,000
+[1:00:34] MAMUT | Ks 7s | | 2.6M ; JAKA | Qs 4s || 2M || BOARD: Qc 3d 2c 3c 7h ; POT: 150,000
+[1:00:40] MAMUT | Ks 7s | BB | 2.6M ; JAKA | Qs 4s | D 100% | 2M || BOARD: Qc 3d 2c 3c 7h ; POT: 150,000
+[1:00:42] MAMUT | Ks 7s | BB | 2.6M ; JAKA | Qs 4s | D | 2M || BOARD: Qc 3d 2c 3c 7h ; POT: 150,000
+[1:00:48] MAMUT | Ks 7s | BB | 2.6M ; JAKA | Qs 4s || 2M || BOARD: Qc 3d 2c 3c 7h ; POT: 150,000
+[1:00:50] MAMUT | Ks 7s | | 2.6M ; JAKA | Qs 4s | | 2M || BOARD: Qc 3d 2c 3c 7h ; POT: 150,000
+[1:00:52] MAMUT | Ks 7s | BET 50K | 2.6M ; JAKA | Qs 4s | ✓ 125K | 2.2M || BOARD: Qc 3d 2c 3c 7h ; POT: 250,000
+[1:00:58] MAMUT | Ks 7s | BET 50K | 2.6M ; JAKA | Qs 4s | ✓ 125K | 2.2M || POT: 250,000
+[1:01:00] TABLE: HEADER: BLINDS 10K / 20K ; MAMUT 2,572,000 D ; JAKA 2,228,000 BB ||  OCTOPI POKER
+[1:01:00] -
+[1:01:30] MAMUT | 6s 5s | | 2.6M || POT: 30,000
+[1:01:44] MAMUT | 6s 5s | RAISE TO 7 | 2.5M || POT: 95,000
+[1:01:46] JAKA | 3d 2c | FOLD ; MAMUT | 6s 5s | 20K | 2.6M || POT: 95,000
+[1:01:48] TABLE: HEADER: BLINDS 10K / 20K ; MAMUT 2,592,000 BB ; JAKA 2,208,000 D ||  2024 WSOP - $25K HEADS-UP
+[1:01:48] JAKA | 3d 2c | FOLD | 2.2M ; MAMUT | 6s 5s | ✓ 20K | 2.6M || POT: 95,000
+[1:01:50] -
+[1:04:10] MATIROSIAN | ?? ?? || 
+[1:04:12] TABLE: HEADER: BLINDS 10K / 25K ; MATIROSIAN 3,260,000 D ; SAMUAL 1,550,000 BB ||  2024 WSOP - $25K HEADS-UP
+[1:04:12] MATIROSIAN | 8s 7s || POT: 35,000
+[1:04:14] MATIROSIAN | 8s 7s | | 3.3M || POT: 35,000
+[1:04:20] MATIROSIAN | 8s 7s | ? | 3.3M || POT: 35,000
+[1:04:22] SAMUAL | ?? ?? ; MATIROSIAN | 8s 7s | RAISE TO 60K | 3.2M || POT: 85,000
+[1:04:26] SAMUAL | ?? ?? | BB | 1.5M ; MATIROSIAN | 8s 7s | RAISE TO 60K | 3.2M || POT: 85,000
+[1:04:28] SAMUAL | ?? ?? | | 1.5M ; MATIROSIAN | 8s 7s | RAISE TO 60K | 3.2M || POT: 85,000
+[1:04:36] SAMUAL | ?? ?? | CALL 35K | 1.5M ; MATIROSIAN | 8s 7s | RAISE TO 60K | 3.2M || POT: 120,000
+[1:04:38] -
+[1:04:42] SAMUAL | ?? ?? | | 1.5M ; MATIROSIAN | 8s 7s | | 3.2M || BOARD: 3c 4d 2s ; POT: 120,000
+[1:04:50] SAMUAL | ?? ?? | CHECK | 1.5M ; MATIROSIAN | 8s 7s | | 3.2M || BOARD: 3c 4d 2s ; POT: 120,000
+[1:05:02] SAMUAL | ?? ?? | CHECK | 1.5M ; MATIROSIAN | 8s 7s | BET 40K | 3.2M || BOARD: 3c 4d 2s ; POT: 160,000
+[1:05:42] SAMUAL | Tc 7d | RAISE TO 150K | 1.3M ; MATIROSIAN | 8s 7s | BET 40K | 3.2M || BOARD: 3c 4d 2s ; POT: 310,000
+[1:05:44] SAMUAL | Tc 7d | 100K | 1.7M ; MATIROSIAN | 8s 7s | FOLD | 3.2M || BOARD: 3c 4d 2s ; POT: 310,000
+[1:05:46] -
+[1:05:48] TABLE: HEADER: BLINDS 10K / 25K ; MATIROSIAN 3,160,000 BB ; SAMUAL 1,650,000 D || 
+[1:06:28] SAMUAL | ?? ?? | | 1.6M || POT: 35,000
+[1:06:30] MATIROSIAN | ?? ?? ; SAMUAL | ?? ?? | RAISE TO 60K | 1.6M || POT: 85,000
+[1:06:32] MATIROSIAN | Qs 2c | | BB ; SAMUAL | ?? ?? | RAISE TO 60K | 1.6M || POT: 85,000
+[1:06:34] MATIROSIAN | Qs 2c |  | 3.1M ; SAMUAL |  | RAISE TO 60K | 1.6M || POT: 85,000
+[1:06:36] MATIROSIAN | Qs 2c | | 3.1M ; SAMUAL | ?? ?? | RAISE TO 60K | 1.6M || POT: 85,000
+[1:06:40] MATIROSIAN | Qs 2c | CALL 35K | 3.1M ; SAMUAL | ?? ?? | RAISE TO 60K | 1.6M || POT: 120,000
+[1:06:44] -
+[1:06:48] MATIROSIAN | Qs 2c | CHECK | 3.1M ; SAMUAL | ?? ?? | | 1.6M || BOARD: Qd Ac Kc ; POT: 120,000
+[1:07:10] MATIROSIAN | Qs 2c | CHECK | 3.1M ; SAMUAL | ?? ?? | BET 60K | 1.5M || BOARD: Qd Ac Kc ; POT: 180,000
+[1:07:22] MATIROSIAN | Qs 2c | CALL 60K | 3M ; SAMUAL | ?? ?? | BET 60K | 1.5M || BOARD: Qd Ac Kc ; POT: 240,000
+[1:07:32] MATIROSIAN | Qs 2c | CALL 60K | 3M ; SAMUAL | Ah 7d | BET 60K | 1.5M || BOARD: Qd Ac Kc ; POT: 240,000
+[1:07:34] -
+[1:07:38] MATIROSIAN | Qs 2c || 3M ; SAMUAL | Ah 7d || 1.5M || BOARD: Qd Ac Kc 3d ; POT: 240,000
+[1:07:40] MATIROSIAN | Qs 2c | CHECK | 3M ; SAMUAL | Ah 7d | | 1.5M || BOARD: Qd Ac Kc 3d ; POT: 240,000
+[1:08:16] -
+[1:08:58] MARTIROSIAN | Jd 9c || POT: 35,000
+[1:09:00] TABLE: HEADER: BLINDS 10K/25K ; MARTIROSIAN 3,040,000 D ; SAMUAL 1,770,000 BB ||  2024 WSOP - $25K HEADS-UP
+[1:09:02] MARTIROSIAN | Jd 9c | | 3M || POT: 35,000
+[1:09:14] SAMUAL | ?? ?? ; MARTIROSIAN | Jd 9c | RAISE TO 60K | 3M || POT: 85,000
+[1:09:16] SAMUAL | ?? ?? | BB | 1.7M ; MARTIROSIAN | Jd 9c | RAISE TO 60K | 3M || POT: 85,000
+[1:09:18] SAMUAL | ?? ?? | CALL 35K | 1.7M ; MARTIROSIAN | Jd 9c | RAISE TO 60K | 3M || POT: 120,000
+[1:09:22] -
+[1:09:24] SAMUAL | ?? ?? | | 1.7M ; MARTIROSIAN | Jd 9c | | 3M || BOARD: Td 8s 7s ; POT: 120,000
+[1:09:28] SAMUAL | ?? ?? | BB | 1.7M ; MARTIROSIAN | Jd 9c | | 3M || BOARD: Td 8s 7s ; POT: 120,000
+[1:09:34] SAMUAL | ?? ?? | BB | 1.7M ; MARTIROSIAN | Jd 9c | D | 3M || BOARD: Td 8s 7s ; POT: 120,000
+[1:09:36] SAMUAL | ?? ?? | CHECK | 1.7M ; MARTIROSIAN | Jd 9c | | 3M || BOARD: Td 8s 7s ; POT: 120,000
+[1:09:50] SAMUAL | ?? ?? | CHECK | 1.7M ; MARTIROSIAN | Jd 9c | BET 75K | 2.9M || BOARD: Td 8s 7s ; POT: 195,000
+[1:09:52] SAMUAL | 4s 4d | CHECK | 1.7M ; MARTIROSIAN | Jd 9c | BET 75K | 2.9M || BOARD: Td 8s 7s ; POT: 195,000
+[1:09:58] SAMUAL | 4s 4d | FOLD | 1.7M ; MARTIROSIAN | Jd 9c | ✓ 60K | 3.1M || BOARD: Td 8s 7s ; POT: 195,000
+[1:10:18] TABLE: HEADER: BLINDS 10K / 25K ; MARTIROSIAN 3,100,000 BB ; SAMUAL 1,710,000 D ||  Mothey's Gill Poultry Sports
+[1:10:18] -
+[1:10:34] SAMUAL | ?? ?? || 
+[1:10:36] SAMUAL | ?? ?? || POT: 35,000
+[1:10:38] SAMUAL | Qd ?? ?? | | 1.7M || POT: 35,000
+[1:10:40] SAMUAL | Qd 7d | | 1.7M || POT: 35,000
+[1:10:52] SAMUAL | Qd 7d | NONE | 1.7M || POT: 35,000
+[1:10:54] MARTIROSIAN | Ad 3s ; SAMUAL | Qd 7d | RAISE TO 60K | 1.7M || POT: 85,000
+[1:10:56] MARTIROSIAN | Ad 3s | | 3.1M ; SAMUAL | Qd 7d | RAISE TO 60K | 1.7M || POT: 85,000
+[1:11:02] MARTIROSIAN | Ad 3s | CALL 35K | 3M ; SAMUAL | Qd 7d | RAISE TO 60K | 1.7M || POT: 120,000
+[1:11:10] -
+[1:11:14] MARTIROSIAN | Ad 3s | CHECK | 3M ; SAMUAL | Qd 7d | | 1.7M || BOARD: 3c 9h 2h ; POT: 120,000
+[1:11:42] MARTIROSIAN | Ad 3s | CHECK | 3M ; SAMUAL | Qd 7d | BET 65K | 1.6M || BOARD: 3c 9h 2h ; POT: 185,000
+[1:11:54] MARTIROSIAN | Ad 3s | CALL 65K | 3M ; SAMUAL | Qd 7d | BET 65K | 1.6M || BOARD: 3c 9h 2h ; POT: 250,000
+[1:12:02] -
+[1:12:04] MARTIROSIAN | Ad 3s || 3M ; SAMUAL | Qd 7d || 1.6M || BOARD: 3c 9h 2h Kd ; POT: 250,000
+[1:12:10] MARTIROSIAN | Ad 3s | | 3M ; SAMUAL | Qd 7d | | 1.6M || BOARD: 3c 9h 2h Kd ; POT: 250,000
+[1:12:12] MARTIROSIAN | Ad 3s | CHECK | 3M ; SAMUAL | Qd 7d | | 1.6M || BOARD: 3c 9h 2h Kd ; POT: 250,000
+[1:12:34] MARTIROSIAN | Ad 3s | CHECK | 3M ; SAMUAL | Qd 7d | BET 225K | 1.4M || BOARD: 3c 9h 2h Kd ; POT: 475,000
+[1:12:58] MARTIROSIAN | Ad 3s | CALL 225K | 2.8M ; SAMUAL | Qd 7d | BET 225K | 1.4M || BOARD: 3c 9h 2h Kd ; POT: 700,000
+[1:13:02] -
+[1:13:06] TABLE: HEADER: BLINDS 10K / 25K ; MARTIROSIAN 3,100,000 D ; SAMUAL 1,710,000 ||  2024 WSOP - $25K HEADS-UP
+[1:13:06] MARTIROSIAN | Ad 3s || 2.8M ; SAMUAL | Qd 7d | | 1.4M || BOARD: 3c 9h 2h Kd 6s ; POT: 700,000
+[1:13:08] MARTIROSIAN | Ad 3s | | 2.8M ; SAMUAL | Qd 7d | | 1.4M || BOARD: 3c 9h 2h Kd 6s ; POT: 700,000
+[1:13:10] MARTIROSIAN | Ad 3s | CHECK | 2.8M ; SAMUAL | Qd 7d | | 1.4M || BOARD: 3c 9h 2h Kd 6s ; POT: 700,000
+[1:13:12] TABLE: HEADER: BLINDS 10K / 25K ; MARTIROSIAN 3,100,000 BB ; SAMUAL 1,710,000 D ||  2024 WSOP - $25K HEADS-UP
+[1:13:38] MARTIROSIAN | Ad 3s | 350K | 3.5M ; SAMUAL | Qd 7d | CHECK | 1.4M || BOARD: 3c 9h 2h Kd 6s ; POT: 700,000
+[1:13:40] MARTIROSIAN | Ad 3s | ✓ 350K | 3.5M ; SAMUAL | Qd 7d | CHECK | 1.4M || BOARD: 3c 9h 2h Kd 6s ; POT: 700,000
+[1:13:42] TABLE: HEADER: BLINDS 10K / 25K ; MARTIROSIAN 3,45 D ; SAMUAL 1,36 BB ||  2024 WSOP - $25K HEADS-UP
+[1:13:42] MARTIROSIAN | Ad 3s | ✓ 350K | 3.5M ; SAMUAL | Qd 7d | CHECK | 1.4M || POT: 700,000
+[1:13:44] -
+[1:13:48] TABLE: HEADER: BLINDS 10K / 25K ; MARTIROSIAN 3,450,000 D ; SAMUAL 1,360,000 BB ||  Monkey Fill Daily Fantasy Sports
+[1:14:20] MARTIROSIAN | 9h 7h | | 3.4M || POT: 35,000
+[1:14:22] MARTIROSIAN | 9h 7h |  | 3.4M || POT: 35,000
+[1:14:26] SAMUAL | 9d 6d ; MARTIROSIAN | 9h 7h | RAISE TO 60K | 3.4M || POT: 85,000
+[1:14:28] SAMUAL | 9d 6d | | 1.3M ; MARTIROSIAN | 9h 7h | RAISE TO 60K | 3.4M || POT: 85,000
+[1:14:34] SAMUAL | 9d 6d | BB | 1.3M ; MARTIROSIAN | 9h 7h | RAISE TO 60K | 3.4M || POT: 85,000
+[1:14:36] SAMUAL | 9d 6d | CALL 35K | 1.3M ; MARTIROSIAN | 9h 7h | RAISE TO 60K | 3.4M || POT: 120,000
+[1:14:42] -
+[1:14:46] SAMUAL | 9d 6d || 1.3M ; MARTIROSIAN | 9h 7h || 3.4M || BOARD: Qd Jd 4h ; POT: 120,000
+[1:14:58] SAMUAL | 9d 6d | CHECK | 1.3M ; MARTIROSIAN | 9h 7h | | 3.4M || BOARD: Qd Jd 4h ; POT: 120,000
+[1:15:14] SAMUAL | 9d 6d | CHECK | 1.3M ; MARTIROSIAN | 9h 7h | BET 160 | 3.2M || BOARD: Qd Jd 4h ; POT: 280,0
+[1:15:16] SAMUAL | 9d 6d | CHECK | 1.3M ; MARTIROSIAN | 9h 7h | BET 160K | 3.2M || BOARD: Qd Jd 4h ; POT: 280,000
+[1:15:26] SAMUAL | 9d 6d | CHECK | 1.3M ; MARTIROSIAN | 9h 7h | | 3.4M || BOARD: Qd Jd 4h ; POT: 120,000
+[1:15:30] SAMUAL | 9d 6d | CHECK | 1.3M ; MARTIROSIAN | 9h 7h | BET 60K | 3.3M || BOARD: Qd Jd 4h ; POT: 180,000
+[1:15:34] SAMUAL | 9d 6d | CALL 60K | 1.2M ; MARTIROSIAN | 9h 7h | BET 60K | 3.3M || BOARD: Qd Jd 4h ; POT: 240,000
+[1:15:38] -
+[1:15:40] SAMUAL | 9d 6d || 1.2M ; MARTIROSIAN | 9h 7h || 3.3M || BOARD: Qd Jd 4h 6h ; POT: 240,000
+[1:15:52] SAMUAL | 9d 6d | | 1.2M ; MARTIROSIAN | 9h 7h | | 3.3M || BOARD: Qd Jd 4h 6h ; POT: 240,000
+[1:15:56] SAMUAL | 9d 6d | CHECK | 1.2M ; MARTIROSIAN | 9h 7h | | 3.3M || BOARD: Qd Jd 4h 6h ; POT: 240,000
+[1:16:24] SAMUAL | 9d 6d | CHECK | 1.2M ; MARTIROSIAN | 9h 7h | BET 180K | 3.2M || BOARD: Qd Jd 4h 6h ; POT: 420,000
+[1:17:12] SAMUAL | 9d 6d | ALL IN ; MARTIROSIAN | 9h 7h | BET 180K | 3.2M || BOARD: Qd Jd 4h 6h ; POT: 1,66
+[1:17:14] SAMUAL | 9d 6d | ALL IN 1.24M ; MARTIROSIAN | 9h 7h | BET 180K | 3.2M || BOARD: Qd Jd 4h 6h ; POT: 1,660,000
+[1:17:16] SAMUAL | 9d 6d | 300K | 1.7M ; MARTIROSIAN | 9h 7h | FOLD | 3.2M || BOARD: Qd Jd 4h 6h ; POT: 1,660,000
+[1:17:20] -
+[1:17:24] TABLE: HEADER: BLINDS 10K / 25K ; MARTIROSIAN 3,150,000 BB ; SAMUAL 1,660,000 D || 
+[1:17:54] SAMUAL | Jd 2s || POT: 35,000
+[1:17:56] SAMUAL | Jd 2s | | 1.7M || POT: 35,000
+[1:18:00] MARTIROSIAN | ?? ?? | 10K ; SAMUAL | Jd 2s | FOLD | 1.7M || POT: 35,000
+[1:18:02] -
+[1:18:06] TABLE: HEADER: BLINDS 10K / 25K ; MARTIROSIAN 3,160,000 D ; SAMUAL 1,650,000 BB ||  OCTOPI POKER
+[1:18:34] MARTIROSIAN | Ad 9s || POT: 35,000
+[1:18:36] MARTIROSIAN | Ad 9s | NONE | 3.2M || POT: 35,000
+[1:18:38] Martirosian | Ad 9s | | 3.2M || POT: 35,000
+[1:18:40] MARTIROSIAN | Ad 9s | | 3.2M || POT: 35,000
+[1:18:44] SAMUAL | ?? ?? || BB ; MARTIROSIAN | Ad 9s | RAISE TO 60K | 3.1M || POT: 85,000
+[1:18:46] SAMUAL | As 5h ; MARTIROSIAN | Ad 9s | RAISE TO 60K | 3.1M || POT: 85,000
+[1:18:48] SAMUAL | As 5h | | 1.6M ; MARTIROSIAN | Ad 9s | RAISE TO 60K | 3.1M || POT: 85,000
+[1:18:50] SAMUAL | As 5h || 1.6M ; MARTIROSIAN | Ad 9s | RAISE TO 60K | 3.1M || POT: 85,000
+[1:19:04] SAMUAL | As 5h | 3-BET TO 225K | 1.4M ; MARTIROSIAN | Ad 9s | RAISE TO 60K | 3.1M || POT: 285,000
+[1:19:24] SAMUAL | As 5h | 3-BET TO 225K | 1.4M ; MARTIROSIAN | Ad 9s | CALL 165K | 2.9M || POT: 450,000
+[1:19:32] -
+[1:19:36] SAMUAL | As 5h || 1.4M ; MARTIROSIAN | Ad 9s || 2.9M || BOARD: Td 4s Jd ; POT: 450,000
+[1:20:08] SAMUAL | As 5h | BET 13 | 1.3M ; MARTIROSIAN | Ad 9s | | 2.9M || BOARD: Td 4s Jd ; POT: 585,0
+[1:20:10] SAMUAL | As 5h | BET 135K | 1.3M ; MARTIROSIAN | Ad 9s | | 2.9M || BOARD: Td 4s Jd ; POT: 585,000
+[1:20:26] SAMUAL | As 5h | BET 135K | 1.3M ; MARTIROSIAN | Ad 9s | CALL 135K | 2.8M || BOARD: Td 4s Jd ; POT: 720,000
+[1:20:36] -
+[1:20:38] SAMUAL | As 5h || 1.3M ; MARTIROSIAN | Ad 9s || 2.8M || BOARD: Td 4s Jd Kd ; POT: 720,000
+[1:20:56] SAMUAL | As 5h | | 1.3M ; MARTIROSIAN | Ad 9s | | 2.8M || BOARD: Td 4s Jd Kd ; POT: 720,000
+[1:21:00] SAMUAL | As 5h || 1.3M ; MARTIROSIAN | Ad 9s || 2.8M || BOARD: Td 4s Jd Kd ; POT: 720,000
+[1:21:06] SAMUAL | As 5h | CHECK | 1.3M ; MARTIROSIAN | Ad 9s | | 2.8M || BOARD: Td 4s Jd Kd ; POT: 720,000
+[1:21:28] SAMUAL | As 5h | CHECK | 1.3M ; MARTIROSIAN | Ad 9s | CHECK | 2.8M || BOARD: Td 4s Jd Kd ; POT: 720,000
+[1:21:30] -
+[1:21:32] SAMUAL | As 5h | BB | 1.3M ; MARTIROSIAN | As 9s | D | 2.8M ; MARTIROSIAN | Ad 9s | D | 2.8M || BOARD: Td 4s Jd Kd 6h ; POT: 720,000
+[1:21:34] SAMUAL | As 5h | BB | 1.3M ; MARTIROSIAN | Ad 9s || 2.8M || BOARD: Td 4s Jd Kd 6h ; POT: 720,000
+[1:21:36] SAMUAL | As 5h | | 1.3M ; MARTIROSIAN | Ad 9s || 2.8M || BOARD: Td 4s Jd Kd 6h ; POT: 720,000
+[1:21:38] SAMUAL | As 5h | BB | 1.3M ; MARTIROSIAN | Ad 9s | D | 2.8M || BOARD: Td 4s Jd Kd 6h ; POT: 720,000
+[1:21:42] SAMUAL | As 5h | BB | 1.3M ; MARTIROSIAN | As 9d | D | 2.8M || BOARD: Td 4s Jd Kd 6h ; POT: 720,000
+[1:21:44] SAMUAL | As 5h | | 1.3M ; MARTIROSIAN | Ad 9s || 2.8M || BOARD: Td 4s Jd Kd 6h ; POT: 720,000
+[1:21:46] SAMUAL | As 5h | BB | 1.3M ; MARTIROSIAN | Ad 9s | D | 2.8M || BOARD: Td 4s Jd Kd 6h ; POT: 720,000
+[1:21:54] SAMUAL | As 5h | | 1.3M ; MARTIROSIAN | As 9s || 2.8M || BOARD: Td 4s Jd Kd 6h ; POT: 720,000
+[1:21:56] SAMUAL | As 5h | | 1.3M ; MARTIROSIAN | Ad 9s || 2.8M || BOARD: Td 4s Jd Kd 6h ; POT: 720,000
+[1:22:00] SAMUAL | As 5h | CH | 1.3M ; MARTIROSIAN | Ad 9s || 2.8M || BOARD: Td 4s Jd Kd 6h ; POT: 720,000
+[1:22:02] SAMUAL | As 5h | CHECK | 1.3M ; MARTIROSIAN | Ad 9s | | 2.8M || BOARD: Td 4s Jd Kd 6h ; POT: 720,000
+[1:22:12] SAMUAL | As 5h | CHECK | 1.3M ; MARTIROSIAN | Ad 9s || 2.8M || BOARD: Td 4s Jd Kd 6h ; POT: 720,000
+[1:22:26] SAMUAL | As 5h | CHECK | 1.3M ; MARTIROSIAN | Ad 9s | BET 1.29M | 1.5M || BOARD: Td 4s Jd Kd 6h ; POT: 2,010,0
+[1:22:28] SAMUAL | As 5h | CHECK | 1.3M ; MARTIROSIAN | Ad 9s | BET 1.29M | 1.5M || BOARD: Td 4s Jd Kd 6h ; POT: 2,010,000
+[1:22:46] SAMUAL | As 5h | FOLD | 1.3M ; MARTIROSIAN | Ad 9s | ✓ 360K | 3.5M || BOARD: Td 4s Jd Kd 6h ; POT: 2,010,000
+[1:22:52] -
+[1:22:54] TABLE: HEADER: BLINDS 10K / 25K ; MARTIROSIAN 3,520,000 BB ; SAMUAL 1,290,000 D ||  OCTOPI POKER
+[1:24:24] TABLE: HEADER: BLINDS 10K / 25K ; MARTIROSIAN 3,530,000 D ; SAMUAL 1,280,000 BB ||  2024 WSOP - $25K HEADS-UP
+[1:24:24] SAMUAL | Jc Td | | 1.3M ; MARTIROSIAN | 4s 3c | RAISE TO 60K | 3.5M || POT: 85,000
+[1:24:34] SAMUAL | Jc Td | ✓ 60K | 1.3M ; MARTIROSIAN | 4s 3c | FOLD | 3.5M || POT: 260,000
+[1:24:38] SAMUAL | ?? ?? | ✓ 60K ; MARTIROSIAN | ?? ?? | FOLD | 3.5M || 
+[1:24:40] -
+[1:24:42] TABLE: HEADER: BLINDS 10K / 25K ; MARTIROSIAN 3,470,000 BB ; SAMUAL 1,340,000 D ||  G3 Poker
+[1:25:00] TABLE: HEADER: BLINDS 15K / 30K ; MARTIROSIAN 3,470,000 BB ; SAMUAL 1,340,000 D ||  WSOP
+[1:25:02] SAMUAL | ?? ?? || POT: 45,000
+[1:25:04] SAMUAL | ?? ?? | | 1.3M || POT: 45,000
+[1:25:08] SAMUAL | Jc 2s | | 1.3M || POT: 45,000
+[1:25:22] MARTIROSIAN | 9d 3s ; SAMUAL | Jc 2s | CALL 15K | 1.3M || POT: 60,000
+[1:25:24] MARTIROSIAN | 9d 3s | | 3.4M ; SAMUAL | Jc 2s | CALL 15K | 1.3M || POT: 60,000
+[1:25:26] MARTIROSIAN | 9d 3s | CHECK | 3.4M ; SAMUAL | Jc 2s | CALL 15K | 1.3M || POT: 60,000
+[1:25:32] -
+[1:25:34] MARTIROSIAN | 9d 3s || 3.4M ; SAMUAL | Jc 2s || 1.3M || BOARD: 8c Ac 2h ; POT: 60,000
+[1:25:36] MARTIROSIAN | 9d 3s | CHECK | 3.4M ; SAMUAL | Jc 2s | | 1.3M || BOARD: 8c Ac 2h ; POT: 60,000
+[1:25:56] MARTIROSIAN | 9d 3s | CHECK | 3.4M ; SAMUAL | Jc 2s | BET 30K | 1.3M || BOARD: 8c Ac 2h ; POT: 90,000
+[1:25:58] MARTIROSIAN | 9d 3s | FOLD | 3.4M ; SAMUAL | Jc 2s | ✓ 30K | 1.4M || BOARD: 8c Ac 2h ; POT: 90,000
+[1:26:02] -
+[1:26:06] TABLE: HEADER: BLINDS 15K / 30K ; MARTIROSIAN 3,440,000 D ; SAMUAL 1,370,000 BB ||  OCTOPI POKER
+[1:26:22] MARTIROSIAN | ?? ?? || POT: 45,000
+[1:26:24] MARTIROSIAN | 9h 5d || POT: 45,000
+[1:26:26] MARTIROSIAN | 9h 5d | | 3.4M || POT: 45,000
+[1:26:38] SAMUAL | Ks 6h || BB ; MARTIROSIAN | 9h 5d | RAISE TO 70K | 3.4M || POT: 100,000
+[1:26:40] SAMUAL | Ks 6h || 1.3M ; MARTIROSIAN | 9h 5d | RAISE TO 70K | 3.4M || POT: 100,000
+[1:26:42] SAMUAL | Ks 6h | | 1.3M ; MARTIROSIAN | 9h 5d | RAISE TO 70K | 3.4M || POT: 100,000
+[1:26:48] SAMUAL | Ks 6h | BB | 1.3M ; MARTIROSIAN | 9h 5d | RAISE TO 70K | 3.4M || POT: 100,000
+[1:26:52] SAMUAL | Ks 6h | CALL 40K | 1.3M ; MARTIROSIAN | 9h 5d | RAISE TO 70K | 3.4M || POT: 140,000
+[1:27:00] -
+[1:27:04] SAMUAL | Ks 6h || 1.3M ; MARTIROSIAN | 9h 5d || 3.4M || BOARD: 9d 4h 8s ; POT: 140,000
+[1:27:08] SAMUAL | Ks 6h | CHEC | 1.3M ; MARTIROSIAN | 9h 5d | | 3.4M || BOARD: 9d 4h 8s ; POT: 140,000
+[1:27:10] SAMUAL | Ks 6h | CHECK | 1.3M ; MARTIROSIAN | 9h 5d | | 3.4M || BOARD: 9d 4h 8s ; POT: 140,000
+[1:27:16] -
+[1:27:18] SAMUAL | Ks 6h || 1.3M ; MARTIROSIAN | 9h 5d || 3.4M || BOARD: 9d 4h 8s Ad ; POT: 140,000
+[1:27:28] SAMUAL | Ks 6h | CHECK | 1.3M ; MARTIROSIAN | 9h 5d | | 3.4M || BOARD: 9d 4h 8s Ad ; POT: 140,000
+[1:27:30] SAMUAL | Ks 6h | CHECK | 1.3M ; MARTIROSIAN | 9h 5d | CHECK | 3.4M || BOARD: 9d 4h 8s Ad ; POT: 140,000
+[1:27:32] -
+[1:27:34] SAMUAL | Ks 6h | | 1.3M ; MARTIROSIAN | 9h 5d | | 3.4M || BOARD: 9d 4h 8s Ad 8h ; POT: 140,000
+[1:27:40] SAMUAL | Ks 6h | BB | 1.3M ; MARTIROSIAN | 9h 5d | D | 3.4M || BOARD: 9d 4h 8s Ad 8h ; POT: 140,000
+[1:27:42] SAMUAL | Ks 6h | CHECK | 1.3M ; MARTIROSIAN | 9h 5d | | 3.4M || BOARD: 9d 4h 8s Ad 8h ; POT: 140,000
+[1:27:44] SAMUAL | Kс 6h | CHECK | 1.3M ; MARTIROSIAN | 9h 5d | | 3.4M || BOARD: 9d 4h 8s Ad 8h ; POT: 140,000
+[1:27:46] SAMUAL | Ks 6h | CHECK | 1.3M ; MARTIROSIAN | 9h 5d || 3.4M || BOARD: 9d 4h 8s Ad 8h ; POT: 140,000
+[1:27:48] SAMUAL | Ks 6h | CHECK | 1.3M ; MARTIROSIAN | 9h 5d | | 3.4M || BOARD: 9d 4h 8s Ad 8h ; POT: 140,000
+[1:28:00] SAMUAL | Ks 6h | CHECK | 1.3M ; MARTIROSIAN | 9h 5d | BET 90K | 3.3M || BOARD: 9d 4h 8s Ad 8h ; POT: 230,000
+[1:28:16] SAMUAL | Kс 6h | CHECK | 1.3M ; MARTIROSIAN | 9h 5d | BET 90K | 3.3M ; SAMUAL | Ks 6h | CHECK | 1.3M ; MARTIROSIAN | 9h 5d | BET 90K | 3.3M || BOARD: 9d 4h 8s Ad 8h ; POT: 230,000
+[1:28:18] SAMUAL | Ks 6h | FOLD | 1.3M ; MARTIROSIAN | 9h 5d | ✓ 70K | 3.5M || BOARD: 9d 4h 8s Ad 8h ; POT: 230,000
+[1:28:22] -
+[1:30:38] SAMUAL | Qs 7s | CALL 40K | 1.2M ; MARTIROSIAN | Kh Td | RAISE TO 70K | 3.5M || POT: 140,000
+[1:30:42] TABLE: HEADER: BLINDS 15K / 30K ; MARTIROSIAN 3,540,000 D ; SAMUAL 1,270,000 BB ||  2024 WSOP - $25K HEADS-UP
+[1:30:44] -
+[1:30:48] SAMUAL | Qs 7s | | 1.2M ; MARTIROSIAN | Kh Td | | 3.5M || BOARD: 9d Jh 7h ; POT: 140,000
+[1:30:52] SAMUAL | Qs 7s || 1.2M ; MARTIROSIAN | Kh Td || 3.5M || BOARD: 9d Jh 7h ; POT: 140,000
+[1:30:54] SAMUAL | Qs 7s | CHECK | 1.2M ; MARTIROSIAN | Kh Td | | 3.5M || BOARD: 9d Jh 7h ; POT: 140,000
+[1:31:10] SAMUAL | Qs 7s | CHECK | 1.2M ; MARTIROSIAN | Kh Td | BET 55K | 3.4M || BOARD: 9d Jh 7h ; POT: 195,000
+[1:31:34] SAMUAL | Qs 7s | CALL 55K | 1.1M ; MARTIROSIAN | Kh Td | BET 55K | 3.4M || BOARD: 9d Jh 7h ; POT: 250,000
+[1:31:40] SAMUAL | Qs 7s | | 1.1M ; MARTIROSIAN | Kh Td | | 3.4M || BOARD: 9d Jh 7h ; POT: 250,000
+[1:31:42] SAMUAL | Qs 7s || 1.1M ; MARTIROSIAN | Kh Td || 3.4M || BOARD: 9d Jh 7h Th ; POT: 250,000
+[1:32:04] SAMUAL | Qs 7s | CHECK | 1.1M ; MARTIROSIAN | Kh Td | | 3.4M || BOARD: 9d Jh 7h Th ; POT: 250,000
+[1:32:06] SAMUAL | Qs 7s | CHECK | 1.1M ; MARTIROSIAN | Kh Td | C | 3.4M || BOARD: 9d Jh 7h Th ; POT: 250,000
+[1:32:08] -
+[1:32:10] SAMUAL | Qs 7s |  | 1.1M ; MARTIROSIAN | Kh Td || 3.4M || BOARD: 9d Jh 7h Th 9s ; POT: 250,000
+[1:32:12] SAMUAL | Qs 7s | | 1.1M ; MARTIROSIAN | Kh Td | | 3.4M || BOARD: 9d Jh 7h Th 9s ; POT: 250,000
+[1:32:28] SAMUAL | Qs 7s | BB | 1.1M ; MARTIROSIAN | Kh Td | D | 3.4M || BOARD: 9d Jh 7h Th 9s ; POT: 250,000
+[1:32:30] SAMUAL | Qs 7s | | 1.1M ; MARTIROSIAN | Kh Td || 3.4M || BOARD: 9d Jh 7h Th 9s ; POT: 250,000
+[1:32:32] SAMUAL | Qs 7s | | 1.1M ; MARTIROSIAN | Kh Td | | 3.4M || BOARD: 9d Jh 7h Th 9s ; POT: 250,000
+[1:32:40] SAMUAL | Qs 7s | BB | 92C ; MARTIROSIAN | Kh Td || 3.4M || BOARD: 9d Jh 7h Th 9s ; POT: 47
+[1:32:42] SAMUAL | Qs 7s | BET 225K | 920K ; MARTIROSIAN | Kh Td || 3.4M || BOARD: 9d Jh 7h Th 9s ; POT: 475,000
+[1:33:06] SAMUAL | Qs 7s | BET 225K | 920K ; MARTIROSIAN | Kh Td | | 3.4M || BOARD: 9d Jh 7h Th 9s ; POT: 475,000
+[1:33:08] SAMUAL | Qs 7s | ✓ 125K | 1.4M ; MARTIROSIAN | Kh Td | FOLD | 3.4M || BOARD: 9d Jh 7h Th 9s ; POT: 475,000
+[1:33:10] SAMUAL | Qs 7s | 125K | 1.4M ; MARTIROSIAN | Kh Td | FOLD | 3.4M || POT: 475,000
+[1:33:12] TABLE: HEADER: BLINDS 15K / 30K ; MARTIROSIAN 3,415,000 BB ; SAMUAL 1,395,000 D ||  OCTO POKER
+[1:33:12] -
+[1:33:38] Samual | 8h 6s || POT: 45,000
+[1:33:40] SAMUAL | 8h 6s | | 1.4M || POT: 45,000
+[1:33:52] MARTIROSIAN | Kh 8c ; SAMUAL | 8h 6s | CALL 15K | 1.4M || POT: 60,000
+[1:33:54] MARTIROSIAN | Kh 8c | | 3.4M ; SAMUAL | 8h 6s | CALL 15K | 1.4M || POT: 60,000
+[1:33:58] MARTIROSIAN | Kh 8c | CHECK | 3.4M ; SAMUAL | 8h 6s | CALL 15K | 1.4M || POT: 60,000
+[1:34:00] TABLE: HEADER: NONE || 
+[1:34:00] -
+[1:34:04] MARTIROSIAN | Kh 8c || 3.4M ; SAMUAL | 8h 6s || 1.4M || BOARD: Jd 8d 9c ; POT: 60,000
+[1:34:06] TABLE: HEADER: BLINDS 15K / 30K ; MARTIROSIAN 3,415,000 BB ; SAMUAL 1,395,000 D ||  2024 WSOP - $25K HEADS-UP
+[1:34:06] MARTIROSIAN | Kh 8c | CHECK | 3.4M ; SAMUAL | 8h 6s | | 1.4M || BOARD: Jd 8d 9c ; POT: 60,000
+[1:34:20] MARTIROSIAN | Kh 8c | CHECK | 3.4M ; SAMUAL | 8h 6s | CHECK | 1.4M || BOARD: Jd 8d 9c ; POT: 60,000
+[1:34:22] -
+[1:34:24] MARTIROSIAN | Kh 8c || 3.4M ; SAMUAL | 8h 6s || 1.4M || BOARD: Jd 8d 9c 7c ; POT: 60,000
+[1:34:30] MARTIROSIAN | Kh 8c | CHECK | 3.4M ; SAMUAL | 8h 6s | | 1.4M || BOARD: Jd 8d 9c 7c ; POT: 60,000
+[1:34:46] MARTIROSIAN | Kh 8c | CHECK | 3.4M ; SAMUAL | 8h 6s | CHECK | 1.4M || BOARD: Jd 8d 9c 7c ; POT: 60,000
+[1:34:48] MARTIROSIAN | Kh 8c | | 3.4M ; SAMUAL | 8h 6s | | 1.4M || BOARD: Jd 8d 9c 7c 7d ; POT: 60,000
+[1:34:50] MARTIROSIAN | Kh 8c || 3.4M ; SAMUAL | 8h 6s | D | 1.4M || BOARD: Jd 8d 9c 7c 7d ; POT: 60,000
+[1:34:52] MARTIROSIAN | Kh 8c || 3.4M ; SAMUAL | 8h 6s | | 1.4M || BOARD: Jd 8d 9c 7c 7d ; POT: 60,000
+[1:35:12] MARTIROSIAN | Kh 8c | BET 30K | 3.4M ; SAMUAL | 8h 6s | | 1.4M || BOARD: Jd 8d 9c 7c 7d ; POT: 90,000
+[1:35:26] MARTIROSIAN | Kh 8c | 30K | 3.4M ; SAMUAL | 8h 6s | FOLD | 1.4M || BOARD: Jd 8d 9c 7c 7d ; POT: 90,000
+[1:35:28] -
+[1:35:30] TABLE: HEADER: BLINDS 15K / 30K ; MARTIROSIAN 3,445,000 D ; SAMUAL 1,365,000 BB ||  Mosheh Fill
+[1:36:38] SAMUAL | Ac 6h || 1.3M ; MARTIROSIAN | As 4s || 3.4M || BOARD: Jc 3h Jd ; POT: 140,000
+[1:36:46] SAMUAL | Ac 6h | CHECK | 1.3M ; MARTIROSIAN | As 4s | | 3.4M || BOARD: Jc 3h Jd ; POT: 140,000
+[1:36:54] SAMUAL | Ac 6h | CHECK | 1.3M ; MARTIROSIAN | As 4s | BE | 3.3 || BOARD: Jc 3h Jd ; POT: 18
+[1:36:56] SAMUAL | Ac 6h | CHECK | 1.3M ; MARTIROSIAN | As 4s | BET 40K | 3.3M || BOARD: Jc 3h Jd ; POT: 180,000
+[1:37:18] SAMUAL | Ac 6h | CALL 40K | 1.3M ; MARTIROSIAN | As 4s | BET 40K | 3.3M || BOARD: Jc 3h Jd ; POT: 220,000
+[1:37:22] -
+[1:37:26] SAMUAL | Ac 6h || 1.3M ; MARTIROSIAN | As 4s || 3.3M || BOARD: Jc 3h Jd 9h ; POT: 220,000
+[1:37:36] SAMUAL | Ac 6h | | 1.3M ; MARTIROSIAN | As 4s | | 3.3M || BOARD: Jc 3h Jd 9h ; POT: 220,000
+[1:37:38] SAMUAL | Ac 6h | CHECK | 1.3M ; MARTIROSIAN | As 4s | | 3.3M || BOARD: Jc 3h Jd 9h ; POT: 220,000
+[1:37:48] -
+[1:37:52] SAMUAL | Ac 6h | 100% BB | 1.3M ; MARTIROSIAN | As 4s | D | 3.3M || BOARD: Jc 3h Jd 9h 2h ; POT: 220,000
+[1:37:56] SAMUAL | Ac 6h || 1.3M ; MARTIROSIAN | As 4s | D | 3.3M || BOARD: Jc 3h Jd 9h 2h ; POT: 220,000
+[1:37:58] SAMUAL | Ac 6h | 100% BB | 1.3M ; MARTIROSIAN | As 4s | | 3.3M || BOARD: Jc 3h Jd 9h 2h ; POT: 220,000
+[1:38:02] SAMUAL | Ac 6h | 100% BB | 1.3M ; MARTIROSIAN | As 4s | D | 3.3M || BOARD: Jc 3h Jd 9h 2h ; POT: 220,000
+[1:38:12] SAMUAL | Ac 6h || 1.3M ; MARTIROSIAN | As 4s | | 3.3M || BOARD: Jc 3h Jd 9h 2h ; POT: 220,000
+[1:38:14] SAMUAL | Ac 6h | 100% BB | 1.3M ; MARTIROSIAN | As 4s | | 3.3M || BOARD: Jc 3h Jd 9h 2h ; POT: 220,000
+[1:38:16] SAMUAL | Ac 6h | CHECK | 1.3M ; MARTIROSIAN | As 4s | | 3.3M || BOARD: Jc 3h Jd 9h 2h ; POT: 220,000
+[1:38:18] SAMUAL | Ac 6h | 110K | 1.5M ; MARTIROSIAN | As 4s | CHECK | 3.3M || BOARD: Jc 3h Jd 9h 2h ; POT: 220,000
+[1:38:30] TABLE: HEADER: BLINDS 15K / 30K ; MARTIROSIAN 3,335,000 BB ; SAMUAL 1,475,000 D ||  G3POKER G3POKER
+[1:38:30] -
+[1:39:24] SAMUAL | Qd Jh | | 1.5M || POT: 45,000
+[1:39:26] MARTIROSIAN | Ac Jd ; SAMUAL | Qd Jh | RAISE TO 70K | 1.4M || POT: 100,000
+[1:39:28] MARTIROSIAN | Ac Jd || 3.3M ; SAMUAL | Qd Jh || RAISE TO 70K | 1.4M || POT: 100,000
+[1:39:30] MARTIROSIAN | Ac Jd | | 3.3M ; SAMUAL | Qd Jh | RAISE TO 70K | 1.4M || POT: 100,000
+[1:39:42] MARTIROSIAN | Ac Jd | 3-BET TO 250K | 3.1M ; SAMUAL | Qd Jh | RAISE TO 70K | 1.4M || POT: 320,000
+[1:40:08] MARTIROSIAN | Ac Jd | 3-BET TO 250K | 3.1M ; SAMUAL | Qd Jh | CALL 180K | 1.2M || POT: 500,000
+[1:40:18] -
+[1:40:22] MARTIROSIAN | Ac Jd || 3.1M ; SAMUAL | Qd Jh || 1.2M || BOARD: Qh Kd 4c ; POT: 500,000
+[1:40:36] MARTIROSIAN | Ac Jd | | 3.1M ; SAMUAL | Qd Jh | | 1.2M || BOARD: Qh Kd 4c ; POT: 500,000
+[1:40:40] MARTIROSIAN | Ac Jd | BET 1 | 3M ; SAMUAL | Qd Jh | | 1.2M || BOARD: Qh Kd 4c ; POT: 625,0
+[1:40:42] MARTIROSIAN | Ac Jd | BET 125K | 3M ; SAMUAL | Qd Jh | | 1.2M || BOARD: Qh Kd 4c ; POT: 625,000
+[1:41:06] MARTIROSIAN | Ac Jd | BET 125K | 3M ; SAMUAL | Qd Jh | CALL 125K | 1.1M || BOARD: Qh Kd 4c ; POT: 750,000
+[1:41:12] -
+[1:41:14] MARTIROSIAN | Ac Jd | | 3M ; SAMUAL | Qd Jh | | 1.1M || BOARD: Qh Kd 4c Kc ; POT: 750,000
+[1:41:16] MARTIROSIAN | Ac Jd || 3M ; SAMUAL | Qd Jh || 1.1M || BOARD: Qh Kd 4c Kc ; POT: 750,000
+[1:41:32] MARTIROSIAN | Ac Jd | BB | 3M ; SAMUAL | Qd Jh | D | 1.1M || BOARD: Qh Kd 4c Kc ; POT: 750,000
+[1:41:34] MARTIROSIAN | Ac Jd | | 3M ; SAMUAL | Qd Jh | | 1.1M || BOARD: Qh Kd 4c Kc ; POT: 750,000
+[1:41:36] MARTIROSIAN | Ac Jd || 3M ; SAMUAL | Qd Jh || 1.1M || BOARD: Qh Kd 4c Kc ; POT: 750,000
+[1:41:46] MARTIROSIAN | Ac Jd | BET 275K | 2.7M ; SAMUAL | Qd Jh | | 1.1M || BOARD: Qh Kd 4c Kc ; POT: 1,025,000
+[1:42:10] MARTIROSIAN | Ac Jd | BET 275K | 2.7M ; SAMUAL | Qd Jh | ALL IN 1.1M || BOARD: Qh Kd 4c Kc ; POT: 2,125,000
+[1:42:12] MARTIROSIAN | Ac Jd | FOLD | 2.7M ; SAMUAL | Qd Jh | ✓ 650K | 2.1M || BOARD: Qh Kd 4c Kc ; POT: 2,125,000
+[1:42:16] -
+[1:42:18] TABLE: HEADER: BLINDS 15K / 30K ; MARTIROSIAN 2,685,000 D ; SAMUAL 2,125,000 BB ||  Monkey's Fist
+[1:43:18] SAMUAL | Ks Kh | | 2.1M ; MARTIROSIAN | Tc 2d | RAISE TO 70K | 2.6M || POT: 100,000
+[1:43:20] Samual | Ks Kh | - | 2.1M ; Martirosian | Tc 2d | RAISE TO 70K | 2.6M || POT: 100,000
+[1:43:22] SAMUAL | Kс Kh | | 2.1M ; MARTIROSIAN | Tc 2d | RAISE TO 70K | 2.6M || POT: 100,000
+[1:43:24] SAMUAL | Ks Kh | | 2.1M ; MARTIROSIAN | Tc 2d | RAISE TO 70K | 2.6M || POT: 100,000
+[1:43:28] SAMUAL | Ks Kh | 3-BET TO 225K | 1.9M ; MARTIROSIAN | Tc 2d | RAISE TO 70K | 2.6M || POT: 295,000
+[1:43:30] SAMUAL | Ks Kh | ✓ 70K | 2.2M ; MARTIROSIAN | Tc 2d | FOLD | 2.6M || POT: 295,000
+[1:43:32] -
+[1:43:36] TABLE: HEADER: BLINDS 15K / 30K ; MARTIROSIAN 2,615,000 BB ; SAMUAL 2,195,000 D ||  OCTOPI POKER
+[1:43:56] SAMUAL | ?? ?? || 
+[1:43:58] SAMUAL | 7c 3s || POT: 45,000
+[1:44:00] SAMUAL | 7c 3s |  | 2.2M || POT: 45,000
+[1:44:02] SAMUAL | 7c 3s | | 2.2M || POT: 45,000
+[1:44:04] MARTIROSIAN | A?? ?? ; SAMUAL | 7c 3s | CALL 15K | 2.2M || POT: 60,000
+[1:44:06] MARTIROSIAN | Ad 9s | | 2.6M ; SAMUAL | 7c 3s | CALL 15K | 2.2M || POT: 60,000
+[1:44:10] SAMUAL | 7c 3s |  | 2.2M || POT: 45,000
+[1:44:12] SAMUAL | 7c 3s | | 2.2M || POT: 45,000
+[1:44:14] MARTIROSIAN | ?? ?? | BB ; SAMUAL | 7c 3s | RAISE TO 70K | 2.1M || POT: 100,000
+[1:44:16] -
+[1:44:18] TABLE: HEADER: BLINDS 15K / 30K ; MARTIROSIAN 2,585,000 D ; SAMUAL 2,225,000 BB ||  Monkey's Fist Poker Series
+[1:44:30] TABLE: HEADER: BLINDS 20K/40K ; MARTIROSIAN 2,585,000 D ; SAMUAL 2,225,000 BB || 
+[1:44:40] MARTIROSIAN | ?? ?? || 
+[1:44:42] MARTIROSIAN | 5c 4h || POT: 60,000
+[1:44:44] MARTIROSIAN | 5c 4h | RAIS | 2.5M || POT: 130,
+[1:44:46] SAMUAL | 7s 5s ; MARTIROSIAN | 5c 4h | RAISE TO 90K | 2.5M || POT: 130,000
+[1:44:48] SAMUAL | 7s 5s || 2.2M ; MARTIROSIAN | 5c 4h | 24% RAISE TO 90K | 2.5M || POT: 130,000
+[1:44:50] SAMUAL | 7s 5s | BB | 2.2M ; MARTIROSIAN | 5c 4h | RAISE TO 90K | 2.5M || POT: 130,000
+[1:44:52] SAMUAL | 7s 5s | | 2.2M ; MARTIROSIAN | 5c 4h | RAISE TO 90K | 2.5M || POT: 130,000
+[1:44:56] SAMUAL | 7s 5s | CAL | 2.1M ; MARTIROSIAN | 5c 4h | RAISE TO 90K | 2.5M || POT: 180
+[1:44:58] SAMUAL | 7s 5s | CALL 50K | 2.1M ; MARTIROSIAN | 5c 4h | RAISE TO 90K | 2.5M || POT: 180,000
+[1:45:06] -
+[1:45:10] SAMUAL | 7s 5s || 2.1M ; MARTIROSIAN | 5c 4h || 2.5M || BOARD: Kh Kc Tc ; POT: 180,000
+[1:45:20] SAMUAL | 7s 5s | CHECK | 2.1M ; MARTIROSIAN | 5c 4h | | 2.5M || BOARD: Kh Kc Tc ; POT: 180,000
+[1:45:30] SAMUAL | 7s 5s | CHECK | 2.1M ; MARTIROSIAN | 5c 4h | BET 55K | 2.4M || BOARD: Kh Kc Tc ; POT: 235,000
+[1:45:54] SAMUAL | 7s 5s | CALL 55K | 2.1M ; MARTIROSIAN | 5c 4h | BET 55K | 2.4M || BOARD: Kh Kc Tc ; POT: 290,000
+[1:45:58] -
+[1:46:02] SAMUAL | 7s 5s || 2.1M ; MARTIROSIAN | 5c 4h || 2.4M || BOARD: Kh Kc Tc 5h ; POT: 290,000
+[1:46:14] SAMUAL | 7s 5s | | 2.1M ; MARTIROSIAN | 5c 4h | | 2.4M || BOARD: Kh Kc Tc 5h ; POT: 290,000
+[1:46:16] SAMUAL | 7s 5s | CHECK | 2.1M ; MARTIROSIAN | 5c 4h | | 2.4M || BOARD: Kh Kc Tc 5h ; POT: 290,000
+[1:46:48] SAMUAL | 7s 5s | CHECK | 2.1M ; MARTIROSIAN | 5c 4h | BET 145K | 2.3M || BOARD: Kh Kc Tc 5h ; POT: 435,000
+[1:47:08] SAMUAL | 7s 5s | FOLD | 2.1M ; MARTIROSIAN | 5c 4h | ✓ 145K | 2.7M || BOARD: Kh Kc Tc 5h ; POT: 435,000
+[1:47:12] TABLE: HEADER: BLINDS 20K/40K ; MARTIROSIAN 2,730,000 BB ; SAMUAL 2,080,000 D ||  OPI POKER
+[1:47:12] SAMUAL | 7s 5s | FOLD | 2.1M ; MARTIROSIAN | 5c 4h | ✓ 145K | 2.7M || 
+[1:47:14] -
+[1:47:42] SAMUAL | Qd 6h || POT: 60,000
+[1:47:44] SAMUAL | Qd 6h | | 2.1M || POT: 60,000
+[1:47:58] MARTIROSIAN | 8c 7s | BB ; SAMUAL | Qd 6h | CALL 20K | 2M || POT: 80,000
+[1:48:00] MARTIROSIAN | 8c 7s | CHECK | 2.7M ; SAMUAL | Qd 6h | CALL 20K | 2M || POT: 80,000
+[1:48:04] -
+[1:48:10] MARTIROSIAN | 8c 7s || 2.7M ; SAMUAL | Qd 6h || 2M || BOARD: 4s 7c 2c ; POT: 80,000
+[1:48:20] MARTIROSIAN | 8c 7s | BET 40K | 2.7M ; SAMUAL | Qd 6h | | 2M || BOARD: 4s 7c 2c ; POT: 120,000
+[1:48:44] MARTIROSIAN | 8c 7s | 40K | 2.8M ; SAMUAL | Qd 6h | FOLD | 2M || BOARD: 4s 7c 2c ; POT: 120,000
+[1:48:46] MARTIROSIAN | 8c 7s | 40K | 2.8M ; SAMUAL | Qd 6h | FOLD | 2M || 
+[1:48:48] TABLE: HEADER: BLINDS 20K/40K ; MARTIROSIAN 2,770,000 D ; SAMUAL 2,040,000 BB ||  OCTOPI POKER
+[1:48:48] -
+[1:49:16] MARTIROSIAN | Qs Tc || POT: 60,000
+[1:49:18] MARTIROSIAN | Qs Tc | | 2.8M || POT: 60,000
+[1:49:26] SAMUAL | ?? ?? ; MARTIROSIAN | Qs Tc | RAISE TO 90K | 2.7M || POT: 130,000
+[1:49:28] SAMUAL | As 6c ; MARTIROSIAN | Qs Tc | RAISE TO 90K | 2.7M || POT: 130,000
+[1:49:30] SAMUAL | As 6c | | 2M ; MARTIROSIAN | Qs Tc | RAISE TO 90K | 2.7M || POT: 130,000
+[1:49:42] SAMUAL | As 6c | CALL 50K | 2M ; MARTIROSIAN | Qs Tc | RAISE TO 90K | 2.7M || POT: 180,000
+[1:49:48] -
+[1:49:52] SAMUAL | As 6c || 2M ; MARTIROSIAN | Qs Tc || 2.7M || BOARD: Ac Ts 6h ; POT: 180,000
+[1:50:06] SAMUAL | As 6c | CHECK | 2M ; MARTIROSIAN | Qs Tc | | 2.7M || BOARD: Ac Ts 6h ; POT: 180,000
+[1:50:20] SAMUAL | As 6c | CHECK | 2M ; MARTIROSIAN | Qs Tc | BET 55K | 2.6M || BOARD: Ac Ts 6h ; POT: 235,000
+[1:50:38] SAMUAL | As 6c | CALL 55K | 1.9M ; MARTIROSIAN | Qs Tc | BET 55K | 2.6M || BOARD: Ac Ts 6h ; POT: 290,000
+[1:50:44] -
+[1:50:48] SAMUAL | As 6c || 1.9M ; MARTIROSIAN | Qs Tc || 2.6M || BOARD: Ac Ts 6h 6s ; POT: 290,000
+[1:50:50] SAMUAL | As 6c || 1.9M ; MARTIROSIAN | Qs Tc || 2.6M || BOARD: Ac Th 6h 6s ; POT: 290,000
+[1:50:52] SAMUAL | As 6c ||  | 1.9M ; MARTIROSIAN | Qs Tc ||  | 2.6M || BOARD: Ac Ts 6h 6s ; POT: 290,000
+[1:50:54] SAMUAL | As 6c || 1.9M ; MARTIROSIAN | Qs Tc || 2.6M || BOARD: Ac Ts 6h 6s ; POT: 290,000
+[1:51:02] SAMUAL | As 6c | CHECK | 1.9M ; MARTIROSIAN | Qs Tc | | 2.6M || BOARD: Ac Ts 6h 6s ; POT: 290,000
+[1:51:12] -
+[1:51:16] SAMUAL | As 6c | 100% BB | 1.9M ; MARTIROSIAN | Qs Tc | D | 2.6M || BOARD: Ac Ts 6h 6s 7s ; POT: 290,000
+[1:51:18] SAMUAL | As 6c || 1.9M ; MARTIROSIAN | Qs Tc | | 2.6M || BOARD: Ac Ts 6h 6s 7s ; POT: 290,000
+[1:51:24] SAMUAL | As 6c || 1.9M ; MARTIROSIAN | Qs Tc | D | 2.6M || BOARD: Ac Ts 6h 6s 7s ; POT: 290,000
+[1:51:28] SAMUAL | As 6c || 1.9M ; MARTIROSIAN | Qs Tc | | 2.6M || BOARD: Ac Ts 6h 6s 7s ; POT: 290,000
+[1:51:30] SAMUAL | As 6c ||  1.9M ; MARTIROSIAN | Qs Tc | D | 2.6M || BOARD: Ac Ts 6h 6s 7s ; POT: 290,000
+[1:51:32] SAMUAL | As 6c | 100% BB | 1.9M ; MARTIROSIAN | Qs Tc | | 2.6M || BOARD: Ac Ts 6h 6s 7s ; POT: 290,000
+[1:51:44] SAMUAL | As 6c | BET 75K | 1.8M ; MARTIROSIAN | Qs Tc | | 2.6M || BOARD: Ac Ts 6h 6s 7s ; POT: 365,00
+[1:51:46] SAMUAL | As 6c | ✓ 220K | 2.3M ; MARTIROSIAN | Qs Tc | CALL 75K | 2.6M || BOARD: Ac Ts 6h 6s 7s ; POT: 440,000
+[1:51:48] SAMUAL | As 6c | 220K | 2.3M ; MARTIROSIAN | Qs Tc | CALL 75K | 2.6M || BOARD: Ac Ts 6h 6s 7s ; POT: 440,000
+[1:51:56] -
+[1:52:00] TABLE: HEADER: BLINDS 20K/40K ; MARTIROSIAN 2,550,000 BB ; SAMUAL 2,260,000 D ||  OCTOPI POKER
+[1:56:08] MARTIROSIAN | 9s 3d | S | 2.5M ; SAMUAL | 5d 5c | S | 2.3M || BOARD: 9h 7s 8d 6s Tc ; POT: 80,000
+[1:56:12] TABLE: HEADER: BLINDS 20K/40K ; MARTIROSIAN 2,500,000 BB ; SAMUAL 2,310,000 D ||  2024 WSOP - $25K HEADS-UP
+[1:56:14] MARTIROSIAN | 9s 3d | CHECK | 2.5M ; SAMUAL | 5d 5c | ? | 2.3M || BOARD: 9h 7s 8d 6s Tc ; POT: 80,000
+[1:56:16] MARTIROSIAN | 9s 3d | CHECK | 2.5M ; SAMUAL | 5d 5c | | 2.3M || BOARD: 9h 7s 8d 6s Tc ; POT: 80,000
+[1:56:26] MARTIROSIAN | 9s 3d | CHECK | 2.5M ; SAMUAL | 5d 5c | ?? | 2.3M || BOARD: 9h 7s 8d 6s Tc ; POT: 80,000
+[1:56:28] MARTIROSIAN | 9s 3d | CHECK | 2.5M ; SAMUAL | 5d 5c | CHECK | 2.3M || BOARD: 9h 7s 8d 6s Tc ; POT: 80,000
+[1:56:36] -
+[1:57:24] MARTIROSIAN | ?? ?? || 
+[1:57:26] MARTIROSIAN | Jd 8c || POT: 60,000
+[1:57:28] MARTIROSIAN | Jd 8c | | 2.5M || POT: 60,000
+[1:57:34] MARTIROSIAN | Jd 8c | ?? | 2.5M || POT: 60,000
+[1:57:36] SAMUAL | Ad 5s ; MARTIROSIAN | Jd 8c | RAISE TO 90K | 2.4M || POT: 130,000
+[1:57:38] SAMUAL | Ad 5s | | 2.3M ; MARTIROSIAN | Jd 8c | RAISE TO 90K | 2.4M || POT: 130,000
+[1:57:54] SAMUAL | Ad 5s | CALL 50K | 2.2M ; MARTIROSIAN | Jd 8c | RAISE TO 90K | 2.4M || POT: 180,000
+[1:58:00] -
+[1:58:04] SAMUAL | Ad 5s || 2.2M ; MARTIROSIAN | Jd 8c || 2.4M || BOARD: 7c Js Ks Kc ; POT: 180,000
+[1:58:06] SAMUAL | Ad 5s || 2.2M ; MARTIROSIAN | Jd 8c || 2.4M || BOARD: 7c Js Kc ; POT: 180,000
+[1:58:08] SAMUAL | Ad 5s || 2.2M ; MARTIROSIAN | Jd 8c || 2.4M || BOARD: 7c Js Ks ; POT: 180,000
+[1:58:10] SAMUAL | Ad 5s || 2.2M ; MARTIROSIAN | Jd 8c || 2.4M || BOARD: 7c Js Ks Kc ; POT: 180,000
+[1:58:12] SAMUAL | Ad 5s | CHECK | 2.2M ; MARTIROSIAN | Jd 8c | | 2.4M || BOARD: 7c Js Kc ; POT: 180,000
+[1:58:14] SAMUAL | Ad 5s | CHECK | 2.2M ; MARTIROSIAN | Jd 8c | | 2.4M || BOARD: 7c Js Ks Kc ; POT: 180,000
+[1:58:18] SAMUAL | Ad 5s | CHECK | 2.2M ; MARTIROSIAN | Jd 8c | CHECK | 2.4M || BOARD: 7c Js As Kc ; POT: 180,000
+[1:58:20] -
+[1:58:22] SAMUAL | Ad 5s | BB | 2.2M ; MARTIROSIAN | Jd 8c | | 2.4M || BOARD: 7c Js Kc 3h ; POT: 180,000
+[1:58:24] SAMUAL | Ad 5s | | 2.2M ; MARTIROSIAN | Jd 8c | | 2.4M || BOARD: 7c Js As Kc 3h ; POT: 180,000
+[1:58:26] SAMUAL | Ad 5s || 2.2M ; MARTIROSIAN | Jd 8c || 2.4M || BOARD: 7c Js Kc 3h ; POT: 180,000
+[1:58:32] SAMUAL | Ad 5s || 2.2M ; MARTIROSIAN | Jd 8c || 2.4M || BOARD: 7c Js As Kc 3h ; POT: 180,000
+[1:58:34] SAMUAL | Ad 5s | CHECK | 2.2M ; MARTIROSIAN | Jd 8c | | 2.4M || BOARD: 7c Js As Kc 3h ; POT: 180,000
+[1:58:40] SAMUAL | Ad 5s | CHECK | 2.2M ; MARTIROSIAN | Jd 8c | | 2.4M || BOARD: 7c Js Kc 3h ; POT: 180,000
+[1:58:46] SAMUAL | Ad 5s | CHECK | 2.2M ; MARTIROSIAN | Jd 8c | | 2.4M || BOARD: 7c Js As Kc 3h ; POT: 180,000
+[1:59:00] SAMUAL | Ad 5s | CHECK | 2.2M ; MARTIROSIAN | Jd 8c | B | 2.3 || BOARD: 7c Js Kc 3h ; POT: 25
+[1:59:02] SAMUAL | Ad 5s | CHECK | 2.2M ; MARTIROSIAN | Jd 8c | BET 70K | 2.3M || BOARD: 7c Js As Kc 3h ; POT: 250,000
+[1:59:06] SAMUAL | Ad 5s | CHECK | 2.2M ; MARTIROSIAN | Jd 8c | BET 70K | 2.3M || BOARD: 7c Js Kc 3h ; POT: 250,000
+[1:59:08] SAMUAL | Ad 5s | CHECK | 2.2M ; MARTIROSIAN | Jd 8c | BET 70K | 2.3M || BOARD: 7c Js As Kc 3h ; BOARD: 7c Js Kc 3h ; POT: 250,000
+[1:59:10] SAMUAL | Ad 5s | CHECK | 2.2M ; MARTIROSIAN | Jd 8c | BET 70K | 2.3M || BOARD: 7c Js As Kc 3h ; POT: 250,000
+[1:59:12] SAMUAL | Ad 5s | FOLD | 2.2M ; MARTIROSIAN | Jd 8c | ✓ 90K | 2.6M || BOARD: 7c Js Kc 3h ; POT: 250,000
+[1:59:18] TABLE: HEADER: BLINDS 20K/40K ; MARTIROSIAN 2,590,000 BB ; SAMUAL 2,220,000 D ||  OCTOPI POKER
+[1:59:18] -
+[1:59:38] SAMUAL | 9s 3s || POT: 60,000
+[1:59:40] SAMUAL | 9s 3s | | 2.2M || POT: 60,000
+[1:59:54] SAMUAL | 9s 3s | CALL 2 | 2.2M || POT: 80,000
+[1:59:56] MARTIROSIAN | Kd Ts ; SAMUAL | 9s 3s | CALL 20K | 2.2M || POT: 80,000
+[1:59:58] MARTIROSIAN | Kd Ts | | 2.6M ; SAMUAL | 9s 3s | CALL 20K | 2.2M || POT: 80,000
+[2:00:12] MARTIROSIAN | Kd Ts | RAISE TO 160K | 2.4M ; SAMUAL | 9s 3s | CALL 20K | 2.2M || POT: 200,000
+[2:00:28] MARTIROSIAN | Kd Ts | ✓ 40K | 2.6M ; SAMUAL | 9s 3s | FOLD | 2.2M || POT: 200,000
+[2:00:30] TABLE: HEADER: BLINDS 20K/40K ; MARTIROSIAN 2,630,000 D ; SAMUAL 2,180,000 BB ||  OCTOPI POKER
+[2:00:30] -
+[2:00:56] MARTIROSIAN | Ts 2d || POT: 60,000
+[2:00:58] MARTIROSIAN | Ts 2d | | 2.6M || POT: 60,000
+[2:01:12] SAMUAL | 7h 6s | BB ; MARTIROSIAN | Ts 2d | RAISE TO 90K | 2.5M || POT: 130,000
+[2:01:14] SAMUAL | 7h 6s | | 2.1M ; MARTIROSIAN | Ts 2d | RAISE TO 90K | 2.5M || POT: 130,000
+[2:01:18] SAMUAL | 7h 6s || 2.1M ; MARTIROSIAN | Ts 2d | RAISE TO 90K | 2.5M || POT: 130,000
+[2:01:20] SAMUAL | 7h 6s | BB | 2.1M ; MARTIROSIAN | Ts 2d | RAISE TO 90K | 2.5M || POT: 130,000
+[2:01:24] SAMUAL | 7h 6s | | 2.1M ; MARTIROSIAN | Ts 2d | RAISE TO 90K | 2.5M || POT: 1
+[2:01:26] SAMUAL | 7h 6s | CALL 50K | 2.1M ; MARTIROSIAN | Ts 2d | RAISE TO 90K | 2.5M || POT: 180,000
+[2:01:30] -
+[2:01:34] SAMUAL | 7h 6s || 2.1M ; MARTIROSIAN | Ts 2d || 2.5M || BOARD: 5d Qs 9d ; POT: 180,000
+[2:01:46] SAMUAL | 7h 6s | CHECK | 2.1M ; MARTIROSIAN | Ts 2d | | 2.5M || BOARD: 5d Qs 9d ; POT: 180,000
+[2:02:00] SAMUAL | 7h 6s | CHECK | 2.1M ; MARTIROSIAN | Ts 2d | BET 55K | 2.5M || BOARD: 5d Qs 9d ; POT: 235,000
+[2:02:14] SAMUAL | 7h 6s | FOLD | 2.1M ; MARTIROSIAN | Ts 2d | ✓ 90K | 2.7M || BOARD: 5d Qs 9d ; POT: 235,000
+[2:02:18] TABLE: HEADER: BLINDS 20K / 40K ; MARTIROSIAN 2,720,000 BB ; SAMUAL 2,090,000 D ||  Monkey Tilt Daily Fantasy Sports
+[2:02:18] -
+[2:03:08] MARTIROSIAN | Ah 7c | | 2.7M ; SAMUAL | Kd 6d | RAISE TO 90K | 2M || POT: 130,000
+[2:03:12] MARTIROSIAN | Ah 7c | CALL 50K | 2.6M ; SAMUAL | Kd 6d | RAISE TO 90K | 2M || POT: 180,000
+[2:03:18] -
+[2:03:22] MARTIROSIAN | Ah 7c | CHECK | 2.6M ; SAMUAL | Kd 6d | | 2M || BOARD: 9d 8h 4d ; POT: 180,000
+[2:03:44] MARTIROSIAN | Ah 7c || 2.6M ; SAMUAL | Kd 6d || 2M || BOARD: 9d 8h 4d As ; POT: 180,000
+[2:03:50] MARTIROSIAN | Ah 7c | CHECK | 2.6M ; SAMUAL | Kd 6d | | 2M || BOARD: 9d 8h 4d As ; POT: 180,000
+[2:04:06] MARTIROSIAN | Ah 7c | CHECK | 2.6M ; SAMUAL | Kd 6d | CHECK | 2M || BOARD: 9d 8h 4d As ; POT: 180,000
+[2:04:08] -
+[2:04:10] MARTIROSIAN | Ah 7c || 2.6M ; SAMUAL | Kd 6d | | 2M || BOARD: 9d 8h 4d As 3h ; POT: 180,000
+[2:04:20] MARTIROSIAN | Ah 7c | 100% BB | 2.6M ; SAMUAL | Kd 6d | | 2M || BOARD: 9d 8h 4d As 3h ; POT: 180,000
+[2:04:28] MARTIROSIAN | Ah 7c | | 2.6M ; SAMUAL | Kd 6d | | 2M || BOARD: 9d 8h 4d As 3h ; POT: 180,000
+[2:04:30] MARTIROSIAN | Ah 7c || 2.6M ; SAMUAL | Kd 6d | | 2M || BOARD: 9d 8h 4d As 3h ; POT: 180,000
+[2:04:32] MARTIROSIAN | Ah 7c | BET 180K | 2.5M ; SAMUAL | Kd 6d | | 2M || BOARD: 9d 8h 4d As 3h ; POT: 360,000
+[2:04:44] MARTIROSIAN | Ah 7c | 90K | 2.8M ; SAMUAL | Kd 6d | FOLD | 2M || BOARD: 9d 8h 4d As 3h ; POT: 360,000
+[2:04:46] -
+[2:04:48] TABLE: HEADER: BLINDS 20K / 40K ; MARTIROSIAN 2,810,000 D ; SAMUAL 2,000,000 BB ||  OCTOPI POKER
+[2:05:54] TABLE: HEADER: BLINDS 25K/50K ; MAMUT 860,000 BB ; JAKA 3,940,000 D ||  2024 WSOP - $25K HEADS-UP
+[2:05:54] JAKA | Qs 7c | | 3.9M || POT: 75,000
+[2:06:06] MAMUT | ?? ?? ; JAKA | Qs 7c | CALL 25K | 3.9M || POT: 100,000
+[2:06:08] MAMUT | Js 7s || BB ; JAKA | Qs 7c | CALL 25K | 3.9M || POT: 100,000
+[2:06:10] MAMUT | Js 7s | | 810K ; JAKA | Qs 7c | CALL 25K | 3.9M || POT: 100,000
+[2:06:18] MAMUT | Js 7s | BB | 810K ; JAKA | Qs 7c | CALL 25K | 3.9M || POT: 100,000
+[2:06:20] MAMUT | Js 7s | CHECK | 810K ; JAKA | Qs 7c | CALL 25K | 3.9M || POT: 100,000
+[2:06:26] -
+[2:06:30] MAMUT | Js 7s | 16% BB | 810K ; JAKA | Qs 7c | 67% D | 3.9M || BOARD: Ac 5s 7h ; POT: 100,000
+[2:06:32] MAMUT | Js 7s || 810K ; JAKA | Qs 7c || 3.9M || BOARD: Ac 5s 7h ; POT: 100,000
+[2:06:42] MAMUT | Js 7s | BB | 810K ; JAKA | Qs 7c | | 3.9M || BOARD: Ac 5s 7h ; POT: 100,000
+[2:06:44] MAMUT | Js 7s | BET 75K | 735K ; JAKA | Qs 7c | | 3.9M || BOARD: Ac 5s 7h ; POT: 175,000
+[2:06:48] MAMUT | Js 7s | CHECK | 810K ; JAKA | Qs 7c | | 3.9M || BOARD: Ac 5s 7h ; POT: 100,000
+[2:06:52] MAMUT | Js 7s | CHECK | 810K ; JAKA | Qs 7c | BET 75K | 3.8M || BOARD: Ac 5s 7h ; POT: 175,000
+[2:07:00] MAMUT | Js 7s | CALL 75K | 735K ; JAKA | Qs 7c | BET 75K | 3.8M || BOARD: Ac 5s 7h ; POT: 250,000
+[2:07:06] -
+[2:07:08] MAMUT | Js 7s || 735K ; JAKA | Qs 7c || 3.8M || BOARD: Ac 5s 7h 2s ; POT: 250,000
+[2:07:10] MAMUT | Js 7s | CHECK | 735K ; JAKA | Qs 7c | | 3.8M || BOARD: Ac 5s 7h 2s ; POT: 250,000
+[2:07:28] MAMUT | Js 7s | CHECK | 735K ; JAKA | Qs 7c | BET 160K | 3.7M || BOARD: Ac 5s 7h 2s ; POT: 410,000
+[2:07:56] MAMUT | Js 7s | CALL 160K | 575K ; JAKA | Qs 7c | BET 160K | 3.7M || BOARD: Ac 5s 7h 2s ; POT: 570,000
+[2:08:04] -
+[2:08:08] MAMUT | Js 7s || 575K ; JAKA | Qs 7c | | 3.7M || BOARD: Ac 5s 7h 2s Jd ; POT: 570,000
+[2:08:10] MAMUT | Js 7s | CHECK | 575K ; JAKA | Qs 7c | | 3.7M || BOARD: Ac 5s 7h 2s Jd ; POT: 570,000
+[2:08:20] MAMUT | Js 7s | CHECK | 575K ; JAKA | Qs 7c | BET 575K | 3.1M || BOARD: Ac 5s 7h 2s Jd ; POT: 1,145,000
+[2:08:22] MAMUT | Js 7s | ✓ 860K | 1.7M ; JAKA | Qs 7c | BET 575K | 3.1M || BOARD: Ac 5s 7h 2s Jd ; POT: 1,720,000
+[2:08:24] MAMUT | Js 7s | 860K | 1.7M ; JAKA | Qs 7c | BET 575K | 3.1M || BOARD: Ac 5s 7h 2s Jd ; POT: 1,720,000
+[2:08:28] MAMUT | Js 7s | ✓ 860K | 1.7M ; JAKA | Qs 7c | BET 575K | 3.1M || BOARD: Ac 5s 7h 2s Jd ; POT: 1,720,000
+[2:08:36] MAMUT | Js 7s | 860K | 1.7M ; JAKA | Qs 7c | BET 575K | 3.1M || BOARD: Ac 5s 7h 2s Jd ; POT: 1,720,000
+[2:08:40] -
+[2:08:42] TABLE: HEADER: BLINDS 25K/50K ; MAMUT 1,720,000 D ; JAKA 3,080,000 BB || 
+[2:09:32] MAMUT | Ts 6h | — | — || POT: 75,000
+[2:09:34] MAMUT | Ts 6h | | 1.7M || POT: 75,000
+[2:09:50] JAKA | ?? ?? ; MAMUT | Ts 6h | CALL 25K | 1.7M || POT: 100,000
+[2:09:52] JAKA | Ah 3s ; MAMUT | Ts 6h | CALL 25K | 1.7M || POT: 100,000
+[2:09:54] JAKA | Ah 3s | | 3M ; MAMUT | Ts 6h | CALL 25K | 1.7M || POT: 100,000
+[2:09:56] JAKA | Ah 3s | CHECK | 3M ; MAMUT | Ts 6h | CALL 25K | 1.7M || POT: 100,000
+[2:10:04] -
+[2:10:06] JAKA | Ah 3s || 3M ; MAMUT | Ts 6h || 1.7M || BOARD: 7d Js Jd ; POT: 100,000
+[2:10:08] JAKA | Ah 3s | CHECK | 3M ; MAMUT | Ts 6h | | 1.7M || BOARD: 7d Js Jd ; POT: 100,000
+[2:10:20] JAKA | Ah 3s | CHECK | 3M ; MAMUT | Ts 6h | BET 50K | 1.6M || BOARD: 7d Js Jd ; POT: 150,000
+[2:10:30] JAKA | Ah 3s | CALL 50K | 3M ; MAMUT | Ts 6h | BET 50K | 1.6M || BOARD: 7d Jd Js ; POT: 200,000
+[2:10:32] JAKA | Ah 3s | CALL 50K | 3M ; MAMUT | Ts 6h | BET 50K | 1.6M || BOARD: 7d Js Jd ; POT: 200,000
+[2:10:34] -
+[2:10:36] JAKA | Ah 3s || 3M ; MAMUT | Ts 6h || 1.6M || BOARD: 7d Js Jd 4s ; POT: 200,000
+[2:10:38] JAKA | Ah 3s | CHECK | 3M ; MAMUT | Ts 6h | | 1.6M || BOARD: 7d Js Jd 4s ; POT: 200,000
+[2:11:00] JAKA | Ah 3s | CHECK | 3M ; MAMUT | Ts 6h | BET 140K | 1.5M || BOARD: 7d Js Jd 4s ; POT: 340,000
+[2:11:10] JAKA | Ah 3s | FOLD | 3M ; MAMUT | Ts 6h | ✓ 100K | 1.8M || BOARD: 7d Js Jd 4s ; POT: 340,000
+[2:11:12] TABLE: HEADER: BLINDS 25K/50K ; MAMUT 1,820,000 BB ; JAKA 2,980,000 D ||  Monkey Fit
+[2:11:12] -
+[2:11:38] JAKA | 9c 3d || POT: 75,000
+[2:11:40] JAKA | 9c 3d | | 3M || POT: 75,000
+[2:11:44] MAMUT | Qd Ts | 25K | 25K ; JAKA | 9c 3d | FOLD | 3M || POT: 75,000
+[2:11:46] -
+[2:11:48] TABLE: HEADER: BLINDS 25K/50K ; MAMUT 1,845,000 D ; JAKA 2,955,000 BB || 
+[2:12:12] MAMUT | 7d 5s | - | - || POT: 75,000
+[2:12:14] MAMUT | 7d 5s | | 1.8M || POT: 75,000
+[2:12:26] JAKA | Ks 9c ; MAMUT | 7d 5s | RAISE TO 100K | 1.7M || POT: 150,000
+[2:12:28] JAKA | Ks 9c | | 2.9M ; MAMUT | 7d 5s | RAISE TO 100K | 1.7M || POT: 150,000
+[2:12:30] JAKA | Ks 9c | CALL 50K | 2.9M ; MAMUT | 7d 5s | RAISE TO 100K | 1.7M || POT: 200,000
+[2:12:34] -
+[2:12:38] JAKA | Ks 9c || 2.9M ; MAMUT | 7d 5s || 1.7M || BOARD: Kd As 6h ; POT: 200,000
+[2:12:40] JAKA | Ks 9c | CHECK | 2.9M ; MAMUT | 7d 5s | | 1.7M || BOARD: Kd Ah 6h ; POT: 200,000
+[2:12:46] JAKA | Ks 9c | CHECK | 2.9M ; MAMUT | 7d 5s | | 1.7M || BOARD: Kd As 6h ; POT: 200,000
+[2:12:50] JAKA | Ks 9c | CHECK | 2.9M ; MAMUT | 7d 5s | BET 50K | 1.7M || BOARD: Kd As 6h ; POT: 250,000
+[2:13:00] JAKA | Ks 9c | CALL 50K | 2.8M ; MAMUT | 7d 5s | BET 50K | 1.7M || BOARD: Kd As 6h ; POT: 300,000
+[2:13:02] JAKA | Ks 9c | CALL 50K | 2.8M ; MAMUT | 7d 5s | BET 50K | 1.7M || BOARD: Kd Ah 6h ; POT: 300,000
+[2:13:04] -
+[2:13:08] JAKA | Ks 9c || 2.8M ; MAMUT | 7d 5s | | 1.7M || BOARD: Kd As 6h Jd ; POT: 300,000
+[2:13:12] JAKA | Ks 9c | BB | 2.8M ; MAMUT | 7d 5s | D | 1.7M || BOARD: Kd As 6h Jd ; POT: 300,000
+[2:13:14] JAKA | Ks 9c | CHECK | 2.8M ; MAMUT | 7d 5s | | 1.7M || BOARD: Kd Ad 6h Jd ; POT: 300,000
+[2:13:16] JAKA | Ks 9c | CHECK | 2.8M ; MAMUT | 7d 5s | | 1.7M || BOARD: Kd As 6h Jd ; POT: 300,000
+[2:13:38] JAKA | Ks 9c | CHECK | 2.8M ; MAMUT | 7d 5s | BET 230K | 1.5M || BOARD: Kd Ah 6h Jd ; POT: 530,000
+[2:13:44] JAKA | Ks 9c | CHECK | 2.8M ; MAMUT | 7d 5s | BET 230K | 1.5M || BOARD: Kd As 6h Jd ; POT: 530,000
+[2:13:56] JAKA | Ks 9c | CHECK | 2.8M ; MAMUT | 7d 5s | BET 230K | 1.5M || BOARD: Kd Ah 6h Jd ; POT: 530,000
+[2:13:58] JAKA | Ks 9c | CALL 230K | 2.6M ; MAMUT | 7d 5s | BET 230K | 1.5M || BOARD: Kd Ad 6h Jd ; POT: 760,000
+[2:14:00] JAKA | Ks 9c | CALL 230K | 2.6M ; MAMUT | 7d 5s | BET 230K | 1.5M || BOARD: Kd As 6h Jd ; POT: 760,000
+[2:14:02] -
+[2:14:06] JAKA | Ks 9c | 100% BB | 2.6M ; MAMUT | 7d 5s | | 1.5M || BOARD: Kd As 6h Jd 7c ; POT: 760,000
+[2:14:08] JAKA | Ks 9c | | 2.6M ; MAMUT | 7d 5s | | 1.5M || BOARD: Kd Ad 6h Jd 7c ; POT: 760,000
+[2:14:10] JAKA | Ks 9c | CHECK | 2.6M ; MAMUT | 7d 5s | | 1.5M || BOARD: Kd Ad 6h Jd 7c ; POT: 760,000
+[2:14:12] JAKA | Ks 9c | CHECK | 2.6M ; MAMUT | 7d 5s | | 1.5M || BOARD: Kd Ah 6h Jd 7c ; POT: 760,000
+[2:14:14] JAKA | Ks 9c | CHECK | 2.6M ; MAMUT | 7d 5s | | 1.5M || BOARD: Kd As 6h Jd 7c ; POT: 760,000
+[2:14:18] JAKA | Ks 9c | ✓ 380K | 3.3M ; MAMUT | 7d 5s | CHECK | 1.5M || BOARD: Kd As 6h Jd 7c ; POT: 760,000
+[2:14:20] JAKA | Ks 9c | 380K | 3.3M ; MAMUT | 7d 5s | CHECK | 1.5M || BOARD: Kd As 6h Jd 7c ; POT: 760,000
+[2:14:22] JAKA | Ks 9c | ✓ 380K | 3.3M ; MAMUT | 7d 5s | CHECK | 1.5M || BOARD: Kd Ah 6h Jd 7c ; POT: 760,000
+[2:14:24] JAKA | Ks 9c | 380K | 3.3M ; MAMUT | 7d 5s | CHECK | 1.5M || BOARD: Kd Ad 6h Jd 7c ; POT: 760,000
+[2:14:26] JAKA | Ks 9c | ✓ 380K | 3.3M ; MAMUT | 7d 5s | CHECK | 1.5M || BOARD: Kd As 6h Jd 7c ; POT: 760,000
+[2:14:28] -
+[2:14:30] TABLE: HEADER: BLINDS 25K/50K ; MAMUT 1,465,000 BB ; JAKA 3,335,000 D || 
+[2:15:12] JAKA | Jd 4s | | 3.3M || POT: 75,000
+[2:15:20] MAMUT | Qd 3s ; JAKA | Jd 4s | RAISE TO 100K | 3.2M || POT: 150,000
+[2:15:22] MAMUT | Qd 3s | | 1.4M ; JAKA | Jd 4s | RAISE TO 100K | 3.2M || POT: 150,000
+[2:15:32] MAMUT | Qd 3s | CALL 50K | 1.4M ; JAKA | Jd 4s | RAISE TO 100K | 3.2M || POT: 200,000
+[2:15:36] -
+[2:15:42] MAMUT | Qd 3s | BB | 1.4M ; JAKA | Jd 4s | D | 3.2M || BOARD: 3d 8c Ts ; POT: 200,000
+[2:15:44] MAMUT | Qd 3s | CHECK | 1.4M ; JAKA | Jd 4s | | 3.2M || BOARD: 3d 8c Ts ; POT: 200,000
+[2:15:58] MAMUT | Qd 3s | CHECK | 1.4M ; JAKA | Jd 4s | BET 100K | 3.1M || BOARD: 3d 8c Ts ; POT: 300,000
+[2:16:12] MAMUT | Qd 3s | CALL 100I | 1.3M ; JAKA | Jd 4s | BET 100K | 3.1M || BOARD: 3d 8c Ts ; POT: 400,000
+[2:16:14] MAMUT | Qd 3s | CALL 100K | 1.3M ; JAKA | Jd 4s | BET 100K | 3.1M || BOARD: 3d 8c Ts ; POT: 400,000
+[2:16:16] -
+[2:16:18] MAMUT | Qd 3s || 1.3M ; JAKA | Jd 4s || 3.1M || BOARD: 3d 8c Ts 5c ; POT: 400,000
+[2:16:20] MAMUT | Qd 3s | CHECK | 1.3M ; JAKA | Jd 4s | | 3.1M || BOARD: 3d 8c Ts 5c ; POT: 400,000
+[2:16:40] MAMUT | Qd 3s | CHECK | 1.3M ; JAKA | Jd 4s | BET 325K | 2.8M || BOARD: 3d 8c Ts 5c ; POT: 725,000
+[2:17:04] MAMUT | Qd 3s | FOLD | 1.3M ; JAKA | Jd 4s | 20 | 3.5M || BOARD: 3d 8c Ts 5c ; POT: 725,000
+[2:17:06] MAMUT | Qd 3s | FOLD | 1.3M ; JAKA | Jd 4s | ✓ 200K | 3.5M || BOARD: 3d 8c Ts 5c ; POT: 725,000
+[2:17:08] MAMUT | Qd 3s | FOLD | 1.3M ; JAKA | Jd 4s | 200K | 3.5M || BOARD: 3d 8c Ts 5c ; POT: 725,000
+[2:17:10] -
+[2:17:12] TABLE: HEADER: BLINDS 25K/50K ; MAMUT 1,265,000 D ; JAKA 3,535,000 BB ||  Monte Carlo
+[2:17:38] MAMUT | 9c 4s | | 1.2M || POT: 75,000
+[2:17:46] JAKA | 8s 5d ; MAMUT | 9c 4s | CALL 25K | 1.2M || POT: 100,000
+[2:17:48] JAKA | 8s 5d | | 3.5M ; MAMUT | 9c 4s | CALL 25K | 1.2M || POT: 100,000
+[2:17:54] JAKA | 8s 5d | CHECK | 3.5M ; MAMUT | 9c 4s | CALL 25K | 1.2M || POT: 100,000
+[2:17:58] -
+[2:18:02] JAKA | 8s 5d || 3.5M ; MAMUT | 9c 4s || 1.2M || BOARD: 2h 9h Kc ; POT: 100,000
+[2:18:04] JAKA | 8s 5d | CHECK | 3.5M ; MAMUT | 9c 4s | | 1.2M || BOARD: 2h 9h Kc ; POT: 100,000
+[2:18:16] JAKA | 8s 5d | FOLD | 3.5M ; MAMUT | 9c 4s | 50K | 1.3M || BOARD: 2h 9h Kc ; POT: 150,000
+[2:18:18] TABLE: HEADER: BLINDS 25K/50K ; MAMUT 1,315,000 BB ; JAKA 3,485,000 D ||  OCTOPI
+[2:18:18] JAKA | 8s 5d | FOLD | 3.5M ; MAMUT | 9c 4s | 50K | 1.3M || 
+[2:18:20] -
+[2:18:42] JAKA | ?? ?? || POT: 75,000
+[2:18:44] JAKA | ?? ?? | | 3.5M || POT: 75,000
+[2:18:52] JAKA | ?? ?? | | 3.4M || POT: 150K
+[2:18:54] MAMUT | Ks 2d ; JAKA | Kh 8s | RAISE TO 100K | 3.4M || POT: 150,000
+[2:18:56] MAMUT | Ks 2d | | 1.3M ; JAKA | Kh 8s | RAISE TO 100K | 3.4M || POT: 150,000
+[2:19:10] MAMUT | Ks 2d | CALL 50K | 1.2M ; JAKA | Kh 8s | RAISE TO 100K | 3.4M || POT: 200,000
+[2:19:16] -
+[2:19:20] MAMUT | Ks 2d | CHECK | 1.2M ; JAKA | Kh 8s | | 3.4M || BOARD: 9d 9c Jc ; POT: 200,000
+[2:19:26] MAMUT | Ks 2d | CHECK | 1.2M ; JAKA | Kh 8s | CHECK | 3.4M || BOARD: 9d 9c Jc ; POT: 200,000
+[2:19:28] MAMUT | Ks 2d | | 1.2M ; JAKA | Kh 8s | | 3.4M || BOARD: 9d 9c Jc Qd ; POT: 200,000
+[2:19:40] MAMUT | Ks 2d | BB | 1.2M ; JAKA | Kh 8s | | 3.4M || BOARD: 9d 9c Jc Qd ; POT: 200,000
+[2:19:42] MAMUT | Ks 2d | BB | 1.2M ; JAKA | Kh 8s | D | 3.4M || BOARD: 9d 9c Jc Qd ; POT: 200,000
+[2:19:44] MAMUT | Ks 2d | BB | 1.2M ; JAKA | Kh 8s | 3.4M || BOARD: 9d 9c Jc Qd ; POT: 200,000
+[2:19:46] MAMUT | Ks 2d | | 1.2M ; JAKA | Kh 8s | | 3.4M || BOARD: 9d 9c Jc Qd ; POT: 200,000
+[2:19:48] MAMUT | Ks 2d | BB | 1.2M ; JAKA | Kh 8s | | 3.4M || BOARD: 9d 9c Jc Qd ; POT: 200,000
+[2:19:52] MAMUT | Ks 2d | CHECK | 1.2M ; JAKA | Kh 8s | | 3.4M || BOARD: 9d 9c Jc Qd ; POT: 200,000
+[2:19:58] MAMUT | Ks 2d | CHECK | 1.2M ; JAKA | Kh 8s | CHECK | 3.4M || BOARD: 9d 9c Jc Qd ; POT: 200,000
+[2:20:00] MAMUT | Ks 2d | S | 1.2M ; JAKA | Kh 8s | S | 3.4M || BOARD: 9d 9c Jc Qd ; POT: 200,000
+[2:20:02] MAMUT | Ks 2d | S | 1.2M ; JAKA | Kh 8s | S | 3.4M || BOARD: 9d 9c Jc Qd 3h ; POT: 200,000
+[2:20:04] MAMUT | Ks 2d | BB | 1.2M ; JAKA | Kh 8s | S | 3.4M || BOARD: 9d 9c Jc Qd 3h ; POT: 200,000
+[2:20:14] MAMUT | Ks 2d | S | 1.2M ; JAKA | Kh 8s | S | 3.4M || BOARD: 9d 9c Jc Qd 3h ; POT: 200,000
+[2:20:16] MAMUT | Ks 2d | CHECK | 1.2M ; JAKA | Kh 8s | | 3.4M || BOARD: 9d 9c Jc Qd 3h ; POT: 200,000
+[2:20:18] MAMUT | Ks 2d | CHECK | 1.3M ; JAKA | Kh 8s | CHECK | 3.5M || BOARD: 9d 9c Jc Qd 3h ; POT: 200,000
+[2:20:32] -
+[2:21:00] MAMUT | 8c 3h || POT: 75,000
+[2:21:02] MAMUT | 8c 3h | | 1.3M || POT: 75,000
+[2:21:12] JAKA | ?? ?? ; MAMUT | 8c 3h | CALL 25K | 1.3M || POT: 100,000
+[2:21:14] JAKA | 7c 3c | ?? | ?? ; MAMUT | 8c 3h | CALL 25K | 1.3M || POT: 100,000
+[2:21:16] JAKA | 7c 3c | | 3.4M ; MAMUT | 8c 3h | CALL 25K | 1.3M || POT: 100,000
+[2:21:26] JAKA | 7c 3c | BB | 3.4M ; MAMUT | 8c 3h | CALL 25K | 1.3M || POT: 100,000
+[2:21:28] JAKA | 7c 3c | RAISE TO 175K | 3.3M ; MAMUT | 8c 3h | CALL 25K | 1.3M || POT: 225,000
+[2:21:30] JAKA | 7c 3c | ✓ 50K | 3.5M ; MAMUT | 8c 3h | FOLD | 1.3M || POT: 225,000
+[2:21:34] -
+[2:21:36] TABLE: HEADER: BLINDS 25K / 50K ; MAMUT 1,265,000 BB ; JAKA 3,535,000 D ||  Mothership Poker / Daily Fantasy Sports
+[2:22:00] JAKA | ?? ?? || POT: 75,000
+[2:22:02] JAKA | Kc 3d | | 3.5M || POT: 75,000
+[2:22:16] MAMUT | Ad Js ; JAKA | Kc 3d | CALL 25K | 3.5M || POT: 100,000
+[2:22:18] MAMUT | Ad Js | | 1.2M ; JAKA | Kc 3d | CALL 25K | 3.5M || POT: 100,000
+[2:22:32] MAMUT | Ad Jс | | 1.2M ; JAKA | Kc 3d | CALL 25K | 3.5M || POT: 100,000
+[2:22:36] MAMUT | Ad Js | ALL IN 1.265M ; JAKA | Kc 3d | CALL 25K | 3.5M || POT: 1,315,000
+[2:22:38] MAMUT | Ad Js | ✓ 50K | 1.3M ; JAKA | Kc 3d | FOLD | 3.5M || POT: 1,315,000
+[2:22:40] -
+[2:22:42] TABLE: HEADER: BLINDS 25K/50K ; MAMUT 1,315,000 D ; JAKA 3,485,000 BB ||  OCTOPI POKER
+[2:23:54] TABLE: HEADER: ANTE 12,000 | SMALL BLIND 6,000 | BIG BLIND 12,000 || 
+[2:25:34] MAMUT | 3d 2d | CHECK | 1.2M ; JAKA | Tc 7c | BET 175K | 3.3M || BOARD: 2h 9s Jd ; POT: 375,000
+[2:25:36] TABLE: HEADER: BLINDS 25K/50K ; MAMUT 1,265,000 BB ; JAKA 3,535,000 D ||  2024 WSOP - $25K HEADS-UP
+[2:25:42] MAMUT | 3d 2d || 990K ; JAKA | Tc 7c || 3.3M || BOARD: 2h 9s Jd Td ; POT: 550,000
+[2:25:56] -
+[2:25:58] MAMUT | 3d 2d | | 990K ; JAKA | Tc 7c | | 3.3M || BOARD: 2h 9s Jd Td ; POT: 550,000
+[2:26:00] MAMUT | 3d 2d || 990K ; JAKA | Tc 7c || 3.3M || BOARD: 2h 9s Jd Td ; POT: 550,000
+[2:26:12] MAMUT | 3d 2d | CHECK | 990K ; JAKA | Tc 7c | | 3.3M || BOARD: 2h 9s Jd Td ; POT: 550,000
+[2:26:18] MAMUT | 3d 2d | CHECK | 990K ; JAKA | Tc 7c || BOARD: 2h 9s Jd Td ; POT:
+[2:26:20] MAMUT | 3d 2d | CHECK | 990K ; JAKA | Tc 7c | BET 175K | 3.1M || BOARD: 2h 9s Jd Td ; POT: 725,000
+[2:26:22] MAMUT | 3d 2d | ALL IN 81? ; JAKA | Tc 7c | | 3.1M || BOARD: 2h 9s Jd Td Ts ; POT: 1,715,00
+[2:26:24] MAMUT | 3d 2d | ALL IN 815K ; JAKA | Tc 7c | | 3.1M || BOARD: 2h 9s Jd Td Ts ; POT: 1,715,000
+[2:26:26] MAMUT | 3d 2d | BB | 815K ; JAKA | Tc 7c || 3.1M || BOARD: 2h 9s Jd Td Ts ; POT: 900,000
+[2:26:30] MAMUT | 3d 2d | CHECK | 815K ; JAKA | Tc 7c | BET 815K | 2.3M || BOARD: 2h 9s Jd Td Ts ; POT: 1,715,00
+[2:26:32] MAMUT | 3d 2d | CHECK | 815K ; JAKA | Tc 7c | BET 815K | 2.3M || BOARD: 2h 9s Jd Td Ts ; POT: 1,715,000
+[2:27:30] MAMUT | 3d 2d | FOLD | 815K ; JAKA | Tc 7c | 450K | 4M || BOARD: 2h 9s Jd Td Ts ; POT: 1,715,000
+[2:27:32] MAMUT | 3d 2d | FOLD | 815K ; JAKA | Tc 7c | ✓ 450K | 4M || BOARD: 2h 9s Jd Td Ts ; POT: 1,715,000
+[2:27:34] -
+[2:27:36] TABLE: HEADER: BLINDS 25K / 50K ; MAMUT 815,000 D ; JAKA 3,985,000 BB ||  Hold'em Poker
+[2:28:06] TABLE: HEADER: BLINDS 30K/60K ; MAMUT 815,000 D ; JAKA 3,985,000 BB ||  GG POKER
+[2:28:18] MAMUT | ?? ?? || 
+[2:28:20] MAMUT | Kc Qs || POT: 90,000
+[2:28:22] MAMUT | Kc Qs | ALL IN | 8 || POT: 875,000
+[2:28:24] JAKA | As Jh ; MAMUT | Kc Qs | ALL IN 815K || POT: 875,000
+[2:28:26] JAKA | As Jh | CALL 755K | 3.2M ; MAMUT | Kc Qs | ALL IN 815K || POT: 1,630,000
+[2:29:08] -
+[2:29:12] JAKA | As Jh | — | 3.2M ; MAMUT | Kc Qs | ALL IN 815K | — || BOARD: Th 8s 5c ; POT: 1,630,000
+[2:29:14] JAKA | As Jh || 3.2M ; MAMUT | Kc Qs | 23% ALL IN 815K || BOARD: Th 8s 5c ; POT: 1,630,000
+[2:29:16] JAKA | As Jh | | 3.2M ; MAMUT | Kc Qs | ALL IN 815K || BOARD: Th 8s 5c ; POT: 1,630,000
+[2:29:18] JAKA | As Jh || 3.2M ; MAMUT | Kc Qs | ALL IN 815K || BOARD: Th 8s 5c ; POT: 1,630,000
+[2:29:24] -
+[2:29:28] JAKA | As Jh | | 3.2M ; MAMUT | Kc Qs | ALL IN 815K || BOARD: Th 8s 5c 2c ; POT: 1,630,000
+[2:29:34] JAKA | As Jh || 3.2M ; MAMUT | Kc Qs | ALL IN 815K || BOARD: Th 8s 5c 2c ; POT: 1,630,000
+[2:29:44] JAKA | As Jh | | 3.2M ; MAMUT | Kc Qs | ALL IN 815K || BOARD: Th 8s 5c 2c ; POT: 1,630,000
+[2:29:46] -
+[2:29:48] JAKA | As Jh || 815K ; MAMUT | Kc Qs | ELIMINATED || BOARD: Th 8s 5c 2c 3c ; POT: 1,630,000
+[2:29:50] JAKA | As Jh | 100% ✓ 815K | 4.8M ; MAMUT | Kc Qs | ELIMINATED || BOARD: Th 8s 5c 2c 3c ; POT: 1,630,000
+[2:29:52] JAKA | As Jh || 4.8M ; MAMUT | Kc Qs | ELIMINATED || BOARD: Th 8s 5c 2c 3c ; POT: 1,630,000
+[2:29:56] JAKA | As Js || 4.8M ; MAMUT | Kc Qs | ELIMINATED || BOARD: Th 8s 5c 2c 3c ; POT: 1,630,000
+[2:29:58] -
+[2:32:56] JAKA | Kh 9h | — | 4.8M || POT: 30,000
+[2:32:58] JAKA | Kh 9h | | 4.8M || POT: 30,000
+[2:33:00] TABLE: HEADER: BLINDS 10K / 20K ; SAMUAL 4,800,000 BB ; JAKA 4,800,000 D ||  2024 WSOP - $25K HEADS-UP
+[2:33:12] SAMUAL | 5d 2s ; JAKA | Kh 9h | RAISE TO 55K | 4.7M || POT: 75,000
+[2:33:14] SAMUAL | 5d 2s | FOLD | 4.8M ; JAKA | Kh 9h | 20K | 4.8M || POT: 75,000
+[2:33:16] -
+[2:33:18] TABLE: HEADER: BLINDS 10K / 20K ; SAMUAL 4,780,000 D ; JAKA 4,820,000 BB ||  OCTOPI POKER
+[2:33:42] SAMUAL | ?? ?? | FOL || POT: 30,000
+[2:33:44] JAKA | As 8s | 10K ; SAMUAL | ?? ?? | FOLD | 4.8M || POT: 30,000
+[2:33:46] -
+[2:33:48] TABLE: HEADER: BLINDS 10K / 20K ; SAMUAL 4,770,000 BB ; JAKA 4,830,000 D ||  MonkeyKnife Daily Fantasy Sports
+[2:34:12] JAKA | ?? ?? || 
+[2:34:14] JAKA | 6s 5h || POT: 30,000
+[2:34:16] JAKA | 6s 5h | | 4.8M || POT: 30,000
+[2:34:28] SAMUAL | Qs 2s ; JAKA | 6s 5h | RAISE TO 55K | 4.8M || POT: 75,000
+[2:34:30] SAMUAL | Qs 2s | | 4.8M ; JAKA | 6s 5h | RAISE TO 55K | 4.8M || POT: 75,000
+[2:34:32] SAMUAL | Qs 2s || 4.8M ; JAKA | 6s 5h | RAISE TO 55K | 4.8M || POT: 75,000
+[2:34:34] SAMUAL | Qs 2s || 4.8M ; JAKA | 6s 5h || 4.8M || POT: 75,000
+[2:34:36] SAMUAL | Qs 2s | | 4.8M ; JAKA | 6s 5h | RAISE TO 55K | 4.8M || POT: 75,000
+[2:34:38] SAMUAL | Qs 2s | CALL 3 | 4.7M ; JAKA | 6s 5h | RAISE TO 55K | 4.8M || POT: 110,00
+[2:34:40] SAMUAL | Qs 2s | CALL 35K | 4.7M ; JAKA | 6s 5h | RAISE TO 55K | 4.8M || POT: 110,000
+[2:34:46] -
+[2:34:48] SAMUAL | Qs 2s || 4.7M ; JAKA | 6s 5h || 4.8M || BOARD: 9s 8d 9h ; POT: 110,000
+[2:34:56] SAMUAL | Qs 2s | CHECK | 4.7M ; JAKA | 6s 5h | | 4.8M || BOARD: 9s 8d 9h ; POT: 110,000
+[2:34:58] -
+[2:35:02] SAMUAL | Qs 2s || 4.7M ; JAKA | 6s 5h || 4.8M || BOARD: 9s 8d 9h 5c ; POT: 110,000
+[2:35:10] SAMUAL | Qs 2s | CHECK | 4.7M ; JAKA | 6s 5h | | 4.8M || BOARD: 9s 8d 9h 5c ; POT: 110,000
+[2:35:20] SAMUAL | Qs 2s | CHECK | 4.7M ; JAKA | 6s 5h | BET 55K | 4.7M || BOARD: 9s 8d 9h 5c ; POT: 165,000
+[2:35:38] SAMUAL | Qs 2s | FOLD | 4.7M ; JAKA | 6s 5h | ✓ 55K | 4.9M || BOARD: 9s 8d 9h 5c ; POT: 165,000
+[2:35:40] SAMUAL | Qs 2s | FOLD | 4.7M ; JAKA | 6s 5h | ✓ 55K | 4.9M || POT: 165,000
+[2:35:42] TABLE: HEADER: BLINDS 10K / 20K ; SAMUAL 4,715,000 D ; JAKA 4,885,000 BB ||  OCTOPI POKER
+[2:35:42] -
+[2:36:06] SAMUAL | ?? ?? || POT: 30,000
+[2:36:08] Samual | ?? ?? | | 4.7M || POT: 30,000
+[2:36:10] Samual | Td 9d | | 4.7M || POT: 30,000
+[2:36:12] SAMUAL | Td 9d | | 4.7M || POT: 30,000
+[2:36:26] JAKA | 4d 3c | FOLD ; SAMUAL | Td 9d | ✓ 20K | 4.7M || POT: 70,000
+[2:36:28] -
+[2:36:30] TABLE: HEADER: BLINDS 10K / 20K ; SAMUAL 4,735,000 BB ; JAKA 4,865,000 D ||  OCTOPI POKER
+[2:36:50] JAKA | Kc 3s || POT: 30,000
+[2:36:52] JAKA | Kc 3s | | 4.9M || POT: 30,000
+[2:37:00] SAMUAL | Js 7s ; JAKA | Kc 3s | RAISE TO 55K | 4.8M || POT: 75,000
+[2:37:02] SAMUAL | Js 7s | | 4.7M ; JAKA | Kc 3s | RAISE TO 55K | 4.8M || POT: 75,000
+[2:37:12] SAMUAL | Js 7s | CALL 35K | 4.7M ; JAKA | Kc 3s | RAISE TO 55K | 4.8M || POT: 110,000
+[2:37:20] -
+[2:37:22] SAMUAL | Js 7s || 4.7M ; JAKA | Kc 3s || 4.8M || BOARD: Qc 6s 8s ; POT: 110,000
+[2:37:32] SAMUAL | Js 7s | CHECK | 4.7M ; JAKA | Kc 3s | | 4.8M || BOARD: Qc 6s 8s ; POT: 110,000
+[2:37:34] -
+[2:37:36] SAMUAL | Js 7s | | 4.7M ; JAKA | Kc 3s | | 4.8M || BOARD: Qc 6s 8s Ks ; POT: 110,000
+[2:37:38] SAMUAL | Js 7s || 4.7M ; JAKA | Kc 3s | | 4.8M || BOARD: Qc 6s 8s Ks ; POT: 110,000
+[2:37:50] SAMUAL | Js 7s | CHECK | 4.7M ; JAKA | Kc 3s | | 4.8M || BOARD: Qc 6s 8s Ks ; POT: 110,000
+[2:38:02] SAMUAL | Js 7s | CHECK | 4.7M ; JAKA | Kc 3s | BET 55K | 4.8M || BOARD: Qc 6s 8s Ks ; POT: 165,000
+[2:38:26] SAMUAL | Js 7s | CALL 55K | 4.6M ; JAKA | Kc 3s | BET 55K | 4.8M || BOARD: Qc 6s 8s Ks ; POT: 220,000
+[2:38:32] -
+[2:38:34] SAMUAL | Js 7s || 4.6M ; JAKA | Kc 3s | | 4.8M || BOARD: Qc 6s 8s Ks Jh ; POT: 220,000
+[2:38:42] SAMUAL | Js 7s | CHECK | 4.6M ; JAKA | Kc 3s | | 4.8M || BOARD: Qc 6s 8s Ks Jh ; POT: 220,000
+[2:38:58] SAMUAL | Js 7s | CHECK | 4.6M ; JAKA | Kc 3s | BET 150K | 4.6M || BOARD: Qc 6s 8s Ks Jh ; POT: 370,000
+[2:39:42] SAMUAL | Js 7s | RAISE | 4.1M ; JAKA | Kc 3s | BET 150K | 4.6M || BOARD: Qc 6s 8s Ks Jh ; POT: 870,0
+[2:39:44] SAMUAL | Js 7s | RAISE TO 500K | 4.1M ; JAKA | Kc 3s | BET 150K | 4.6M || BOARD: Qc 6s 8s Ks Jh ; POT: 870,000
+[2:40:06] SAMUAL | Js 7s | RAISE TO 500K | 4.1M ; JAKA | Ks 3s | BET 150K | 4.6M ; JAKA | Kc 3s | BET 150K | 4.6M || BOARD: Qc 6s 8s Ks Jh ; POT: 870,000
+[2:40:08] SAMUAL | Js 7s | 610K | 5.3M ; JAKA | Kc 3s | CALL 350K | 4.3M || BOARD: Qc 6s 8s Ks Jh ; POT: 1,220,000
+[2:40:14] SAMUAL | Js 7s | ✓ 610K | 5.3M ; JAKA | Kc 3s | CALL 350K | 4.3M || BOARD: Qc 6s 8s Ks Jh ; POT: 1,220,000
+[2:40:16] SAMUAL | 7s | ✓ 610K | 5.3M ; JAKA | ?? ?? | CALL 350K | 4.3M || 
+[2:40:18] TABLE: HEADER: BLINDS 10K / 20K ; SAMUAL 5,345,000 D ; JAKA 4,255,000 BB ||  Monkey's Fist Daily Fantasy Sports
+[2:40:18] -
+[2:41:00] SAMUAL | ?? ?? | | 5.3M || POT: 30,000
+[2:41:04] JAKA | As Qd | ✓ 10K ; SAMUAL | ?? ?? | FOLD | 5.3M || POT: 30,000
+[2:41:06] TABLE: HEADER: BLINDS 10K / 20K ; SAMUAL 5,335,000 BB ; JAKA 4,265,000 D || 
+[2:41:06] -
+[2:41:34] JAKA | Qs 5s || POT: 30,000
+[2:41:36] JAKA | Qs 5s | | 4.3M || POT: 30,000
+[2:41:44] SAMUAL | Jd Td ; JAKA | Qs 5s | RAISE TO 55K | 4.2M || POT: 75,000
+[2:41:46] SAMUAL | Jd Td | | 5.3M ; JAKA | Qs 5s | RAISE TO 55K | 4.2M || POT: 75,000
+[2:41:52] SAMUAL | Jd Td | BB | 5.3M ; JAKA | Qs 5s | RAISE TO 55K | 4.2M || POT: 75,000
+[2:41:54] SAMUAL | Jd Td || 5.3M ; JAKA | Qs 5s | RAISE TO 55K | 4.2M || POT: 75,000
+[2:41:56] SAMUAL | Jd Th | | 5.3M ; JAKA | Qs 5s | RAISE TO 55K | 4.2M || POT: 75,000
+[2:41:58] SAMUAL | Jd Td | | 5.3M ; JAKA | Qs 5s | RAISE TO 55K | 4.2M || POT: 75,000
+[2:42:06] SAMUAL | Jd Td | 3-BET TO 175K | 5.2M ; JAKA | Qs 5s | RAISE TO 55K | 4.2M || POT: 230,000
+[2:42:26] SAMUAL | Jd Td | 3-BET TO 175K | 5.2M ; JAKA | Qs 5s | CALL 120K | 4.1M || POT: 350,000
+[2:42:38] -
+[2:42:46] SAMUAL | Jd Td | BB | 5.2M ; JAKA | Qs 5s | D | 4.1M || BOARD: 7h Js 9h ; POT: 350,000
+[2:42:48] SAMUAL | Jd Td || 5.2M ; JAKA | Qs 5s || 4.1M || BOARD: 7h Js 9h ; POT: 350,000
+[2:43:08] SAMUAL | Jd Td | CHECK | 5.2M ; JAKA | 0s 5s | | 4.1M || BOARD: 7h Jh 9h ; POT: 350,000
+[2:43:10] SAMUAL | Jd Td | CHECK | 5.2M ; JAKA | Qs 5s | | 4.1M || BOARD: 7h Js 9h ; POT: 350,000
+[2:43:22] SAMUAL | Jd Td | CHECK | 5.2M ; JAKA | Qs 5s | CHECK | 4.1M || BOARD: 7h Js 9h ; POT: 350,000
+[2:43:24] -
+[2:43:26] SAMUAL | Jd Td || 5.2M ; JAKA | Qs 5s || 4.1M || BOARD: 7h Jс 9h Kh ; POT: 350,000
+[2:43:28] SAMUAL | Jd Td || 5.2M ; JAKA | Qs 5s || 4.1M || BOARD: 7h Js 9h Kh ; POT: 350,000
+[2:43:46] SAMUAL | Jd Td | BB | 5.2M ; JAKA | Qs 5s || 4.1M || BOARD: 7h Jс 9h Kh ; BOARD: 7h Js 9h Kh ; POT: 350,000
+[2:43:48] SAMUAL | Jd Td | CHECK | 5.2M ; JAKA | Qs 5s | | 4.1M || BOARD: 7h Js 9h Kh ; POT: 350,000
+[2:44:10] SAMUAL | Jd Td | CHECK | 5.2M ; JAKA | Qs 5s | BET 130K | 4M || BOARD: 7h Js 9h Kh ; POT: 480,000
+[2:44:32] SAMUAL | Jd Td | CHECK | 5.2M ; JAKA | Qs 5s | BET 130K | 4M || BOARD: 7h Jd... ; BOARD: 7h Js 9h Kh ; POT: 480,000
+[2:44:34] SAMUAL | Jd Td | CALL 130K | 5M ; JAKA | Qs 5s | BET 130K | 4M || BOARD: 7h Js 9h Kh ; POT: 610,000
+[2:44:40] -
+[2:44:42] SAMUAL | Jd Td | BB | 5M ; JAKA | Qs 5s || 4M || BOARD: 7h Js 9h Kh Tc ; POT: 610,000
+[2:44:46] SAMUAL | Jd Td | | 5M ; JAKA | Qs 5s || 4M || BOARD: 7h Js 9h Kh Tc ; POT: 610,000
+[2:44:48] SAMUAL | Js Td | BB | 5M ; JAKA | Qs 5s || 4M || BOARD: 7h Js 9h Kh Tc ; POT: 610,000
+[2:44:50] SAMUAL | Jd Th | | 5M ; JAKA | Qs 5s | | 4M || BOARD: 7h Js 9h Kh Tc ; POT: 610,000
+[2:44:52] SAMUAL | Jd Td | | 5M ; JAKA | Qs 5s || 4M || BOARD: 7h Js 9h Kh Tc ; POT: 610,000
+[2:44:56] SAMUAL | Jd Ts | BB | 5M ; JAKA | Qs 5s || 4M || BOARD: 7h Js 9h Kh Tc ; POT: 610,000
+[2:44:58] SAMUAL | Jd Td | | 5M ; JAKA | Qs 5s | | 4M || BOARD: 7h Js 9h Kh Tc ; POT: 610,000
+[2:45:02] SAMUAL | Jd Td | | 5M ; JAKA | Qs 5s || 4M || BOARD: 7h Js 9h Kh Tc ; POT: 610,000
+[2:45:04] SAMUAL | Jd Ts | | 5M ; JAKA | Qs 5s || 4M || BOARD: 7h Js 9h Kh Tc ; POT: 610,000
+[2:45:06] SAMUAL | Jd Td | BB | 5M ; JAKA | Qs 5s | D | 4M || BOARD: 7h Js 9h Kh Tc ; POT: 610,000
+[2:45:08] SAMUAL | Jd Td | CHECK | 5M ; JAKA | Qs 5s || 4M || BOARD: 7h Js 9h Kh Tc ; POT: 610,000
+[2:45:30] SAMUAL | Jd Td | CHECK | 5M ; JAKA | Qs 5s | | 4M || BOARD: 7h Js 9h Kh Tc ; POT: 610,000
+[2:45:32] SAMUAL | Jd Td | CHECK | 5M ; JAKA | Qs 5s | BET 450K | 3.5M || BOARD: 7h Js 9h Kh Tc ; POT: 1,060,000
+[2:45:58] SAMUAL | Jd Td | FOLD | 5M ; JAKA | Qs 5s | ✓ 305K | 4.6M || BOARD: 7h Js 9h Kh Tc ; POT: 1,060,000
+[2:46:02] SAMUAL | Jd Td | FOLD | 5M ; JAKA | Qs 5s | 305K | 4.6M || BOARD: 7h Js 9h Kh Tc ; POT: 1,060,000
+[2:46:04] -
+[2:46:10] Faraz Jak... | ?? || 
+[2:46:12] Faraz Jaka | ?? ?? || 
+[2:46:14] -
+[2:46:20] FARAZ JAK... | POKER PRO FROM SAN JO... | FOUNDER OF JAKA COAC... | 1 WSOP BRACELET || 
+[2:46:22] FARAZ JAK... | ?? | ... || 
+[2:46:24] -
+[2:46:34] SAMUAL | Jc 5c | | 5M || POT: 30,000
+[2:46:36] TABLE: HEADER: BLINDS 10K / 20K ; SAMUAL 5,030,000 D ; JAKA 4,570,000 BB ||  2024 WSOP - $25K HEADS-UP
+[2:46:46] JAKA | Ks 6s ; SAMUAL | Jc 5c | RAISE TO 50K | 5M || POT: 70,000
+[2:46:48] JAKA | Ks 6s | | 4.6M ; SAMUAL | Jc 5c | RAISE TO 50K | 5M || POT: 70,000
+[2:46:52] JAKA | Ks 6s | CALL 30K | 4.5M ; SAMUAL | Jc 5c | RAISE TO 50K | 5M || POT: 100,000
+[2:47:00] -
+[2:47:04] JAKA | Ks 6s || 4.5M ; SAMUAL | Jc 5c || 5M || BOARD: 9h Ah Qs ; POT: 100,000
+[2:47:06] JAKA | Ks 6s | CHECK | 4.5M ; SAMUAL | Jc 5c | | 5M || BOARD: 9h Ah Qs ; POT: 100,000
+[2:47:28] JAKA | Ks 6s | CHECK | 4.5M ; SAMUAL | Jc 5c | BET 35K | 4.9M || BOARD: 9h Ah Qs ; POT: 135,000
+[2:47:38] JAKA | Ks 6s | CALL 35K | 4.5M ; SAMUAL | Jc 5c | BET 35K | 4.9M || BOARD: 9h Ah Qs ; POT: 170,000
+[2:47:44] -
+[2:47:46] JAKA | Ks 6s || 4.5M ; SAMUAL | Jc 5c || 4.9M || BOARD: 9h Ah Qs Qh ; POT: 170,000
+[2:47:52] JAKA | Ks 6s | CHECK | 4.5M ; SAMUAL | Jc 5c | | 4.9M || BOARD: 9h Ah Qs Qh ; POT: 170,000
+[2:48:06] JAKA | Ks 6s | CHECK | 4.5M ; SAMUAL | Jc 5c | CHECK | 4.9M || BOARD: 9h Ah Qs Qh ; POT: 170,000
+[2:48:08] JAKA | Ks 6s || 4.5M ; SAMUAL | Jc 5c | D | 4.9M || BOARD: 9h Ah Qs Qh 3s ; POT: 170,000
+[2:48:10] JAKA | Ks 6s | 100% BB | 4.5M ; SAMUAL | Jc 5c | D | 4.9M || BOARD: 9h Ah Qs Qh 3s ; POT: 170,000
+[2:48:12] JAKA | Ks 6s || 4.5M ; SAMUAL | Jc 5c | | 4.9M || BOARD: 9h Ah Qs Qh 3s ; POT: 170,000
+[2:48:14] JAKA | Ks 6s | BB | 4.5M ; SAMUAL | Jc 5c | D | 4.9M || BOARD: 9h Ah Qs Qh 3s ; POT: 170,000
+[2:48:16] JAKA | Ks 6s || 4.5M ; SAMUAL | Jc 5c | D | 4.9M || BOARD: 9h Ah Qs Qh 3s ; POT: 170,000
+[2:48:18] JAKA | Ks 6s | CHECK | 4.5M ; SAMUAL | Jc 5c | | 4.9M || BOARD: 9h Ah Qs Qh 3s ; POT: 170,000
+[2:48:40] JAKA | Ks 6s | ✓ 85K | 4.7M ; SAMUAL | Jc 5c | CHECK | 4.9M || BOARD: 9h Ah Qs Qh 3s ; POT: 170,000
+[2:48:46] JAKA | Ks 6s | 85K | 4.7M ; SAMUAL | Jc 5c | CHECK | 4.9M || BOARD: 9h Ah Qs Qh 3s ; POT: 170,000
+[2:49:02] JAKA | Ks 6s | ✓ 85K | 4.7M ; SAMUAL | Jc 5c | CHECK | 4.9M || BOARD: 9h Ah Qs Qh 3s ; POT: 170,000
+[2:49:04] JAKA | Ks 6s | 85K | 4.7M ; SAMUAL | Jc 5c | CHECK | 4.9M || POT: 170,000
+[2:49:06] TABLE: HEADER: BLINDS 10K / 20K ; SAMUAL 4,945,000 BB ; JAKA 4,655,000 D ||  Monkey Tilt Daily Fantasy Sports
+[2:49:06] -
+[2:49:14] JAKA | ?? ?? || 
+[2:49:16] JAKA | Kd 7d || POT: 30,000
+[2:49:18] JAKA | Kd 7d | | 4.6M || POT: 30,000
+[2:49:26] SAMUAL | Ks 6h ; JAKA | Kd 7d || RAISE TO 55K | 4.6M || POT: 75,000
+[2:49:28] SAMUAL | Ks 6h | | 4.9M ; JAKA | Kd 7d | RAISE TO 55K | 4.6M || POT: 75,000
+[2:49:32] SAMUAL | Ks 6h || 4.9M ; JAKA | Kd 7d | RAISE TO 55K | 4.6M || POT: 75,000
+[2:49:38] SAMUAL | Ks 6h | CALL 35K | 4.9M ; JAKA | Kd 7d | RAISE TO 55K | 4.6M || POT: 110,000
+[2:49:44] -
+[2:49:48] SAMUAL | Ks 6h || 4.9M ; JAKA | Kd 7d || 4.6M || BOARD: 9c 4c 6s ; POT: 110,000
+[2:49:56] SAMUAL | Ks 6h | CHECK | 4.9M ; JAKA | Kd 7d | | 4.6M || BOARD: 9c 4c 6s ; POT: 110,000
+[2:49:58] SAMUAL | Ks 6h | CHECK | 4.9M ; JAKA | Kd 7d | CHECK | 4.6M || BOARD: 9c 4c 6s ; POT: 110,000
+[2:50:00] -
+[2:50:04] SAMUAL | Ks 6h || 4.9M ; JAKA | Kd 7d || 4.6M || BOARD: 9c 4c 6s 2d ; POT: 110,000
+[2:50:26] SAMUAL | Ks 6h | BET 75K | 4.8M ; JAKA | Kd 7d | | 4.6M || BOARD: 9c 4c 6s 2d ; POT: 185,000
+[2:50:42] SAMUAL | Ks 6h | BET 75K | 4.8M ; JAKA | Kd 7d | CALL 75K | 4.5M || BOARD: 9c 4c 6s 2d ; POT: 260,000
+[2:50:46] -
+[2:50:50] SAMUAL | Ks 6h || 4.8M ; JAKA | Kd 7d | | 4.5M || BOARD: 9c 4c 6s 2d 4h ; POT: 260,000
+[2:50:56] SAMUAL | Ks 6h | 100% BB | 4.8M ; JAKA | Kd 7d | | 4.5M || BOARD: 9c 4c 6s 2d 4h ; POT: 260,000
+[2:50:58] SAMUAL | Ks 6h | | 4.8M ; JAKA | Kd 7d | | 4.5M || BOARD: 9c 4c 6s 2d 4h ; POT: 260,000
+[2:51:06] SAMUAL | Ks 6h || 4.8M ; JAKA | Kd 7d | D | 4.5M || BOARD: 9c 4c 6s 2d 4h ; POT: 260,000
+[2:51:08] SAMUAL | Ks 6h | 100% BB | 4.8M ; JAKA | Kd 7d | | 4.5M || BOARD: 9c 4c 6s 2d 4h ; POT: 260,000
+[2:51:10] SAMUAL | Ks 6h | | 4.8M ; JAKA | Kd 7d | | 4.5M || BOARD: 9c 4c 6s 2d 4h ; POT: 260,000
+[2:51:12] SAMUAL | Ks 6h | 100% BB |  | 4.8M ; JAKA | Kd 7d | D |  | 4.5M || BOARD: 9c 4c 6s 2d 4h ; POT: 260,000
+[2:51:14] SAMUAL | Ks 6h | 100% BB | 4.8M ; JAKA | Kd 7d | D | 4.5M || BOARD: 9c 4c 6s 2d 4h ; POT: 260,000
+[2:51:16] SAMUAL | Ks 6h || 4.8M ; JAKA | Kd 7d | | 4.5M || BOARD: 9c 4c 6s 2d 4h ; POT: 260,000
+[2:51:18] SAMUAL | Ks 6h || 4.8M ; JAKA | Kd 7d | D | 4.5M || BOARD: 9c 4c 6s 2d 4h ; POT: 260,000
+[2:51:22] SAMUAL | Ks 6h || 4.8M ; JAKA | Kd 7d | | 4.5M || BOARD: 9c 4c 6s 2d 4h ; POT: 260,000
+[2:51:24] SAMUAL | Ks 6h | BET 200K | 4.6M ; JAKA | Kd 7d | | 4.5M || BOARD: 9c 4c 6s 2d 4h ; POT: 460,000
+[2:52:02] SAMUAL | Ks 6h | ✓ 330K | 5.3M ; JAKA | Kd 7d | CALL 200K | 4.3M || BOARD: 9c 4c 6s 2d 4h ; POT: 660,000
+[2:52:12] TABLE: HEADER: BLINDS 10K / 20K ; SAMUAL 5,275,000 D ; JAKA 4,325,000 BB || 
+[2:52:12] -
+[2:53:36] JAKA | Kd 6d || 4.3M ; SAMUAL | Ac 8s || 5.2M || BOARD: 4h 3h 6c 9d ; POT: 100,000
+[2:53:50] JAKA | Kd 6d | BET 30K | 4.2M ; SAMUAL | Ac 8s | | 5.2M || BOARD: 4h 3h 6c 9d ; POT: 130,000
+[2:54:12] JAKA | Kd 6d | BET 30K | 4.2M ; SAMUAL | Ac 8s | CALL 30K | 5.2M || BOARD: 4h 3h 6c 9d ; POT: 160,000
+[2:54:18] -
+[2:54:20] JAKA | Kd 6d | | 4.2M ; SAMUAL | Ac 8s || 5.2M || BOARD: 4h 3h 6c 9d 8d ; POT: 160,000
+[2:54:22] JAKA | Kd 6d | | 4.2M ; SAMUAL | Ac 8s | | 5.2M || BOARD: 4h 3h 6c 9d 8d ; POT: 160,000
+[2:54:24] JAKA | Kd 6d | BB | 4.2M ; SAMUAL | Ac 8s || 5.2M || BOARD: 4h 3h 6c 9d 8d ; POT: 160,000
+[2:54:26] JAKA | Kd 6d | | 4.2M ; SAMUAL | Ac 8s || 5.2M || BOARD: 4h 3h 6c 9d 8d ; POT: 160,000
+[2:54:30] JAKA | Kd 6d | BB | 4.2M ; SAMUAL | Ac 8s || 5.2M || BOARD: 4h 3h 6c 9d 8d ; POT: 160,000
+[2:54:42] JAKA | Kd 6d | BET 65K | 4.2M ; SAMUAL | Ac 8s || 5.2M || BOARD: 4h 3h 6c 9d 8d ; POT: 225,000
+[2:54:48] JAKA | Kd 6d | BET 65K | 4.2M ; SAMUAL | Ac 8s | | 5.2M || BOARD: 4h 3h 6c 9d 8d ; POT: 225,000
+[2:55:02] JAKA | Kd 6d | BET 65K | 4.2M ; SAMUAL | Ac 8s | ✓ | 5.4 || BOARD: 4h 3h 6c 9d 8d ; POT: 29
+[2:55:04] JAKA | Kd 6d | BET 65K | 4.2M ; SAMUAL | Ac 8s | ✓ 145K | 5.4M || BOARD: 4h 3h 6c 9d 8d ; POT: 290,000
+[2:55:06] JAKA | Kd 6d | BET 65K | 4.2M ; SAMUAL | Ac 8s | ✓ 145K | 5.4M || BOARD: 6c 9d 8d ; POT: 290,000
+[2:55:08] -
+[2:55:12] TABLE: HEADER: BLINDS 10K / 20K ; SAMUAL 5,420,000 BB ; JAKA 4,180,000 D ||  OCTOPI POKER
+[2:55:40] 1ST | | | $50... ; 2ND | | | $30... ; N. MAMUT | | | $18... ; A. MARTIROSIAN | | | $18... ; J. SMITH | | | $8... ; M. GRUJIC | | | $8... ; O. MESSERE | | | $8... ; P. KENNEDY | | | $8... || 
+[2:55:44] -
+[2:56:04] JAKA | Jd Ts | | 4.2M || POT: 35,000
+[2:56:06] TABLE: HEADER: BLINDS 10K/25K ; SAMUAL 5,420,000 BB ; JAKA 4,180,000 D ||  2024 WSOP - $25K HEADS-UP
+[2:56:12] SAMUAL | Qs 7c ; JAKA | Jd Ts | RAISE TO 55K | 4.1M || POT: 80,000
+[2:56:14] SAMUAL | Qs 7c || 5.4M ; JAKA | Jd Ts | RAISE TO 55K | 4.1M || POT: 80,000
+[2:56:16] SAMUAL | Qs 7c | | 5.4M ; JAKA | Jd Ts | RAISE TO 55K | 4.1M || POT: 80,000
+[2:56:18] SAMUAL | Qs 7c || 5.4M ; JAKA | Jd Ts || RAISE TO 55K | 4.1M || POT: 80,000
+[2:56:20] SAMUAL | Qs 7c | 5.4M ; JAKA | Jd Ts | RAISE TO 55K | 4.1M || POT: 80,000
+[2:56:22] SAMUAL | Qs 7c || 5.4M ; JAKA | Jd Ts | 44% RAISE TO 55K | 4.1M || POT: 80,000
+[2:56:24] SAMUAL | Qs 7c || 5.4M ; JAKA | Jd Ts | RAISE TO 55K | 4.1M || POT: 80,000
+[2:56:26] SAMUAL | Qs 7c | CALL 30K | 5.4M ; JAKA | Jd Ts | RAISE TO 55K | 4.1M || POT: 110,000
+[2:56:34] -
+[2:56:38] SAMUAL | Qs 7c || 5.4M ; JAKA | Jd Ts || 4.1M || BOARD: 8s Qc Qh ; POT: 110,000
+[2:56:50] SAMUAL | Qs 7c | CHECK | 5.4M ; JAKA | Jd Ts | | 4.1M || BOARD: 8s Qc Qh ; POT: 110,000
+[2:56:52] SAMUAL | Qs 7c | CHECK | 5.4M ; JAKA | Jd Ts | CHECK | 4.1M || BOARD: 8s Qc Qh ; POT: 110,000
+[2:56:54] -
+[2:56:56] SAMUAL | Qs 7c || 5.4M ; JAKA | Jd Ts || 4.1M || BOARD: 8s Qc Qh 5c ; POT: 110,000
+[2:57:24] SAMUAL | Qs 7c | BET 75K | 5.3M ; JAKA | Jd Ts | | 4.1M || BOARD: 8s Qc Qh 5c ; POT: 185,000
+[2:57:38] SAMUAL | Qs 7c | BET 75K | 5.3M ; JAKA | Jd Ts | CALL 75K | 4.1M || BOARD: 8s Qc Qh 5c ; POT: 260,000
+[2:57:46] -
+[2:57:50] SAMUAL | Qs 7c | 100% BB | 5.3M ; JAKA | Jd Ts | | 4.1M || BOARD: 8s Qc Qh 5c 7h ; POT: 260,000
+[2:57:52] SAMUAL | Qs 7c || 5.3M ; JAKA | Jd Ts | | 4.1M || BOARD: 8s Qc Qh 5c 7h ; POT: 260,000
+[2:58:20] SAMUAL | Qs 7c | 100% BB | 5.3M ; JAKA | Jd Ts | D | 4.1M || BOARD: 8s Qc Qh 5c 7h ; POT: 260,000
+[2:58:22] SAMUAL | Qs 7c | BET 210K | 5.1M ; JAKA | Jd Ts | | 4.1M || BOARD: 8s Qc Qh 5c 7h ; POT: 470,000
+[2:58:24] SAMUAL | Qs 7c | 130K | 5.6M ; JAKA | Jd Ts | FOLD | 4.1M || BOARD: 8s Qc Qh 5c 7h ; POT: 470,000
+[2:58:26] -
+[2:58:30] TABLE: HEADER: BLINDS 10K / 25K ; SAMUAL 5,550,000 D ; JAKA 4,050,000 BB ||  OCTOPI POKER
+[2:59:24] TABLE: HEADER: BLINDS 10K/25K ; SAMUAL 5,540,000 BB ; JAKA 4,060,000 D ||  2024 WSOP - $25K HEADS-UP
+[2:59:24] JAKA | 7c 3d || POT: 35,000
+[2:59:26] JAKA | 7c 3d | | 4.1M || POT: 35,000
+[2:59:30] SAMUAL | ?? ?? | 10K ; JAKA | 7c 3d | FOLD | 4.1M || POT: 35,000
+[2:59:32] -
+[2:59:36] TABLE: HEADER: BLINDS 10K / 25K ; SAMUAL 5,550,000 D ; JAKA 4,050,000 BB || 
+[2:59:54] SAMUAL | Kс 4s ; Note: the visible box reads "Ks 4s", so in the requested format: SAMUAL | Ks 4s || POT: 35,000
+[2:59:56] SAMUAL | Ks 4s | | 5.5M || POT: 35,000
+[3:00:10] JAKA | ?? ?? ; SAMUAL | Ks 4s | RAISE TO 55K | 5.5M || POT: 80,000
+[3:00:12] JAKA | 6d 6c || BB ; SAMUAL | Ks 4s || RAISE TO 55K | 5.5M || POT: 80,000
+[3:00:14] JAKA | 6d 6c | | 4M ; SAMUAL | Ks 4s | RAISE TO 55K | 5.5M || POT: 80,000
+[3:00:20] JAKA | 6d 6c | BB | 4M ; SAMUAL | Ks 4s | RAISE TO 55K | 5.5M || POT: 80,000
+[3:00:22] JAKA | 6d 6c || 4M ; SAMUAL | Ks 4s | RAISE TO 55K | 5.5M || POT: 80,000
+[3:00:26] JAKA | 6d 6c | 3-BET TO 175K | 3.9M ; SAMUAL | Ks 4s | RAISE TO 55K | 5.5M || POT: 230,000
+[3:00:52] JAKA | 6d 6c | 3-BET TO 175K | 3.9M ; SAMUAL | Ks 4s | CALL 120K | 5.4M || POT: 350,000
+[3:01:02] -
+[3:01:06] JAKA | 6d 6c || 3.9M ; SAMUAL | Ks 4s || 5.4M || BOARD: 8c Kd Qs ; POT: 350,000
+[3:01:14] JAKA | 6d 6c | CHECK | 3.9M ; SAMUAL | Ks 4s | | 5.4M || BOARD: 8c Kd Qs ; POT: 350,000
+[3:01:34] JAKA | 6d 6c | CHECK | 3.9M ; SAMUAL | Ks 4s | CHECK | 5.4M || BOARD: 8c Kd Qs ; POT: 350,000
+[3:01:38] -
+[3:01:40] JAKA | 6d 6c || 3.9M ; SAMUAL | Ks 4s || 5.4M || BOARD: 8c Kd Qs 3s ; POT: 350,000
+[3:02:16] JAKA | 6d 6c | CHECK | 3.9M ; SAMUAL | Ks 4s | | 5.4M || BOARD: 8c Kd Qs 3s ; POT: 350,000
+[3:02:22] JAKA | 6d 6c | CHECK | 3.9M ; SAMUAL | Ks 4s | BET 250K | 5.1M || BOARD: 8c Kd Qs 3s ; POT: 600,000
+[3:02:26] JAKA | 6d 6c | FOLD | 3.9M ; SAMUAL | Ks 4s | 175K | 5.7M || BOARD: 8c Kd Qs 3s ; POT: 600,000
+[3:02:32] -
+[3:02:36] TABLE: HEADER: BLINDS 10K / 25K ; SAMUAL 5,725,000 BB ; JAKA 3,875,000 D ||  Monkey's Fist
+[3:02:56] JAKA | 8c 2h || POT: 35,000
+[3:02:58] JAKA | 8c 2h | | 3.9M || POT: 35,000
+[3:03:04] SAMUAL | Ts 6s | ✓ 10K ; JAKA | 8c 2h | FOLD | 3.9M || POT: 35,000
+[3:03:06] TABLE: HEADER: BLINDS 10K / 25K ; SAMUAL 5,735,000 D ; JAKA 3,865,000 BB ||  Monkey's Fist
+[3:03:06] -
+[3:03:36] JAKA | ?? ?? | 10K ; SAMUAL | 9s 6d | FOLD | 5.7M || POT: 35,000
+[3:03:38] JAKA | 6s 5d | 10K ; SAMUAL | 9s 6d | FOLD | 5.7M || POT: 35,000
+[3:03:40] -
+[3:03:42] TABLE: HEADER: BLINDS 10K / 25K ; SAMUAL 5,725,000 BB ; JAKA 3,875,000 D ||  WSOP
+[3:04:00] JAKA | ?? ?? || 
+[3:04:02] JAKA | 8h 7d || POT: 35,000
+[3:04:04] JAKA | 8h 7d | | 3.9M || POT: 35,000
+[3:04:12] SAMUAL | Qc 4s ; JAKA | 8h 7d | RAISE TO 55K | 3.8M || POT: 80,000
+[3:04:14] SAMUAL | Qc 4s | | 5.7M ; JAKA | 8h 7d | RAISE TO 55K | 3.8M || POT: 80,000
+[3:04:24] SAMUAL | Qc 4s || 5.7M ; JAKA | 8h 7d | RAISE TO 55K | 3.8M || POT: 80,000
+[3:04:26] SAMUAL | Qc 4s | CALL 30K | 5.7M ; JAKA | 8h 7d | RAISE TO 55K | 3.8M || POT: 110,000
+[3:04:34] -
+[3:04:40] SAMUAL | Qc 4s || 5.7M ; JAKA | 8h 7d || 3.8M || BOARD: Ah Qs Td ; POT: 110,000
+[3:04:50] SAMUAL | Qc 4s | CHECK | 5.7M ; JAKA | 8h 7d | | 3.8M || BOARD: Ah Qs Td ; POT: 110,000
+[3:04:52] SAMUAL | Qc 4s | CHECK | 5.7M ; JAKA | 8h 7d | CHECK | 3.8M || BOARD: Ah Qs Td ; POT: 110,000
+[3:04:54] SAMUAL | Qc 4s || 5.7M ; JAKA | 8h 7d || 3.8M || BOARD: As Qh Qs Td 9s ; BOARD: Ah Qs Td 9s ; POT: 110,000
+[3:04:56] -
+[3:04:58] SAMUAL | Qc 4s || 5.7M ; JAKA | 8h 7d || 3.8M || BOARD: Ah Qs Td 9s ; POT: 110,000
+[3:05:08] SAMUAL | Qc 4s || 5.7M ; JAKA | 8h 7d || 3.8M || BOARD: As Qs Td 9s ; POT: 110,000
+[3:05:14] SAMUAL | Qc 4s || 5.7M ; JAKA | 8h 7d || 3.8M || BOARD: Ah Qs Td 9s ; POT: 110,000
+[3:05:22] SAMUAL | Qc 4s | BET 75K | 5.6M ; JAKA | 8h 7d | | 3.8M || BOARD: Ah Qs Td 9s ; POT: 185,000
+[3:05:28] SAMUAL | Qc 4s | BET 75K | 5.6M ; JAKA | 8h 7d | | 3.8M || BOARD: As Qs Td 9s ; POT: 185,000
+[3:05:42] SAMUAL | Qc 4s | BET 75K | 5.6M ; JAKA | 8h 7d | | 3.8M || BOARD: Ah Qs Td 9s ; POT: 185,000
+[3:05:44] SAMUAL | Qc 4s | ✓ 55K | 5.8M ; JAKA | 8h 7d | FOLD | 3.8M || BOARD: Ah Qs Td 9s ; POT: 185,000
+[3:05:46] SAMUAL | Qc 4s | ✓ 55K | 5.8M ; JAKA | 8h 7d | FOLD | 3.8M || POT: 185,000
+[3:05:48] TABLE: HEADER: BLINDS 10K / 25K ; SAMUAL 5,780,000 D ; JAKA 3,820,000 BB ||  Monkey Fu
+[3:05:48] -
+[3:06:14] SAMUAL | ?? ?? || POT: 35,000
+[3:06:16] SAMUAL | 8h 5d | | 5.8M || POT: 35,000
+[3:06:18] JAKA | Kh ?? | 10K ; SAMUAL | 8h 5d | FOLD | 5.8M || POT: 35,000
+[3:06:20] JAKA | Kh 2s | 10K | 3.8M ; SAMUAL | 8h 5d | FOLD | 5.8M || POT: 35,000
+[3:06:22] -
+[3:06:24] TABLE: HEADER: BLINDS 10K / 25K ; SAMUAL 5,770,000 BB ; JAKA 3,830,000 D ||  OCTOPI POKER
+[3:06:44] JAKA | ?? ?? || POT: 35,000
+[3:06:46] JAKA | Ts 4d || POT: 35,000
+[3:06:48] JAKA | Ts 4d | | 3.8M || POT: 35,000
+[3:06:58] SAMUAL | ?? ?? ; JAKA | Ts 4d | RAISE TO 55K | 3.8M || POT: 80,000
+[3:07:00] SAMUAL | 3h 2d ; JAKA | Ts 4d | RAISE TO 55K | 3.8M || POT: 80,000
+[3:07:02] SAMUAL | 3h 2d | | 5.7M ; JAKA | Ts 4d | RAISE TO 55K | 3.8M || POT: 80,000
+[3:07:04] SAMUAL | 3h 2d || 5.7M ; JAKA | Ts 4d | RAISE TO 55K | 3.8M || POT: 80,000
+[3:07:10] SAMUAL | 3h 2d | FOLD | 5.7M ; JAKA | Ts 4d | ✓ 25K | 3.9M || POT: 80,000
+[3:07:12] TABLE: HEADER: BLINDS 10K / 25K ; SAMUAL 5, ; JAKA BB 3, ||  2024 WSOP - $25K HEADS-UP
+[3:07:12] SAMUAL | 3h 2d | FOLD | 5.7M ; JAKA | Ts 4d | 25K | 3.9M || POT: 80,000
+[3:07:14] -
+[3:07:18] TABLE: HEADER: BLINDS 10K / 25K ; SAMUAL 5,745,000 D ; JAKA 3,855,000 BB ||  OCTOPI POKER
+[3:07:38] SAMUAL | ?? ?? || POT: 35,000
+[3:07:40] SAMUAL | ?? ?? | | 5.7M || POT: 35,000
+[3:07:42] SAMUAL | Js 6c | | 5.7M || POT: 35,000
+[3:07:44] JAKA | Ks Jc | 10K ; SAMUAL | Js 6c | FOLD | 5.7M || POT: 35,000
+[3:07:46] -
+[3:07:48] TABLE: HEADER: BLINDS 10K / 25K ; SAMUAL 5,735,000 BB ; JAKA 3,865,000 D ||  N
+[3:08:10] JAKA | ?? ?? || POT: 35,000
+[3:08:12] JAKA | 4h 2c || POT: 35,000
+[3:08:14] JAKA | 4h 2c | | 3.9M || POT: 35,000
+[3:08:20] JAKA | 4h 2c |  | 3.9M || POT: 35,000
+[3:08:22] SAMUAL | 4c 2h ; JAKA | 4h 2c | RAISE TO 55K | 3.8M || POT: 80,000
+[3:08:24] SAMUAL | 4c 2h | FOLD | 5.7M ; JAKA | 4h 2c | ✓ 25 | 3.9M || POT: 80,000
+[3:08:26] SAMUAL | 4c 2h | FOLD | 5.7M ; JAKA | 4h 2c | ✓ 25K | 3.9M || POT: 80,000
+[3:08:28] -
+[3:08:30] TABLE: HEADER: BLINDS 10K / 25K ; SAMUAL 5,710,000 D ; JAKA 3,890,000 BB ||  OCTOPI POKER
+[3:08:52] SAMUAL | 5s 5c | - | - || POT: 35,000
+[3:08:54] SAMUAL | 5s 5c | | 5.7M || POT: 35,000
+[3:09:08] JAKA | 8d 4s | FOLD ; SAMUAL | 5s 5c | ✓ 25K | 5.7M || POT: 80,000
+[3:09:10] JAKA | 8d 4s | FOLD | 3.9M ; SAMUAL | 5s 5c | ✓ 25K | 5.7M || POT: 80,000
+[3:09:12] TABLE: HEADER: BLINDS 10K / 25K ; SAMUAL 5,735,000 BB ; JAKA 3,865,000 D ||  OSTOPI POKER
+[3:09:12] -
+[3:09:34] JAKA | Ad 4d || POT: 35,000
+[3:09:36] JAKA | Ah 4d | | 3.9M || POT: 35,000
+[3:09:40] JAKA | Ad 4d | | 3.9M || POT: 35,000
+[3:09:44] SAMUAL | 8s 6h | BB ; JAKA | Ad 4d | RAISE TO 55K | 3.8M || POT: 80,000
+[3:09:46] SAMUAL | 8s 6h | | 5.7M ; JAKA | Ad 4d | RAISE TO 55K | 3.8M || POT: 80,000
+[3:09:48] SAMUAL | 8s 6h | BB | 5.7M ; JAKA | Ad 4d | RAISE TO 55K | 3.8M || POT: 80,000
+[3:09:50] SAMUAL | 8s 6h || 5.7M ; JAKA | Ad 4d | RAISE TO 55K | 3.8M || POT: 80,000
+[3:09:52] SAMUAL | 8s 6h | | 5.7M ; JAKA | Ad 4d | RAISE TO 55K | 3.8M || POT: 80,000
+[3:09:56] SAMUAL | 8s 6h | - | 5.7M ; JAKA | Ad 4d | RAISE TO 55K | 3.8M || POT: 80,000
+[3:09:58] SAMUAL | 8s 6h | CALL 30K | 5.7M ; JAKA | Ad 4d | RAISE TO 55K | 3.8M || POT: 110,000
+[3:10:08] -
+[3:10:14] SAMUAL | 8s 6h || 5.7M ; JAKA | Ad 4d || 3.8M || BOARD: 6c 3h Ts ; POT: 110,000
+[3:10:24] SAMUAL | 8s 6h | CHECK | 5.7M ; JAKA | Ad 4d | | 3.8M || BOARD: 6c 3h Ts ; POT: 110,000
+[3:10:36] SAMUAL | 8s 6h | CHECK | 5.7M ; JAKA | Ad 4d | CHECK | 3.8M || BOARD: 6c 3h Ts ; POT: 110,000
+[3:10:38] -
+[3:10:40] SAMUAL | 8s 6h || 5.7M ; JAKA | Ad 4d || 3.8M || BOARD: 6c 3h Ts Ks ; POT: 110,000
+[3:10:46] SAMUAL | 8s 6h | | 5.7M ; JAKA | Ad 4d | | 3.8M || BOARD: 6c 3h Ts Ks ; POT: 110,000
+[3:10:56] SAMUAL | 8s 6h || 5.7M ; JAKA | Ad 4d || 3.8M || BOARD: 6c 3h Ts Ks ; POT: 110,000
+[3:10:58] SAMUAL | 8s 6h | CHECK | 5.7M ; JAKA | Ad 4d | | 3.8M || BOARD: 6c 3h Ts Ks ; POT: 110,000
+[3:11:06] SAMUAL | 8s 6h | CHECK | 5.7M ; JAKA | Ad 4d | CHECK | 3.8M || BOARD: 6c 3h Ts Ks ; POT: 110,000
+[3:11:08] -
+[3:11:12] SAMUAL | 8s 6h || 5.7M ; JAKA | Ad 4d | | 3.8M || BOARD: 6c 3h Ts Ks 9c ; POT: 110,000
+[3:11:14] SAMUAL | 8s 6h | BB | 5.7M ; JAKA | Ad 4d | D | 3.8M || BOARD: 6c 3h Ts Ks 9c ; POT: 110,000
+[3:11:16] SAMUAL | 8s 6h | | 5.7M ; JAKA | Ad 4d | | 3.8M || BOARD: 6c 3h Ts Ks 9c ; POT: 110,000
+[3:11:18] SAMUAL | 8s 6h || 5.7M ; JAKA | Ad 4d | | 3.8M || BOARD: 6c 3h Ts Ks 9c ; POT: 110,000
+[3:11:36] SAMUAL | 8s 6h || 5.7M ; JAKA | Ad 4d | D | 3.8M || BOARD: 6c 3h Ts Ks 9c ; POT: 110,000
+[3:11:38] SAMUAL | 8s 6h | | 5.7M ; JAKA | Ad 4d | | 3.8M || BOARD: 6c 3h Ts Ks 9c ; POT: 110,000
+[3:11:40] SAMUAL | 8s 6h | BET 75K | 5.6M ; JAKA | Ad 4d | | 3.8M || BOARD: 6c 3h Ts Ks 9c ; POT: 185,000
+[3:11:52] SAMUAL | 8s 6h | 130K | 5.9M ; JAKA | Ad 4d | CALL 75K | 3.7M || BOARD: 6c 3h Ts Ks 9c ; POT: 260,000
+[3:12:02] -
+[3:12:34] SAMUAL | Jc 4s || POT: 35,000
+[3:12:36] SAMUAL | Jc 4s | - | 5.9M || POT: 35,000
+[3:12:38] SAMUAL | Jc 4s | | 5.9M || POT: 35,000
+[3:12:42] JAKA | ?? ?? | 10K ; SAMUAL | Jc 4s | FOLD | 5.9M || POT: 35,000
+[3:12:44] -
+[3:12:48] TABLE: HEADER: BLINDS 10K/25K ; SAMUAL 5,855,000 BB ; JAKA 3,745,000 D ||  OCTOPI POKER
+[3:13:08] JAKA | Ah Qs || POT: 45,000
+[3:13:10] JAKA | Ad Qs | | 3.7M || POT: 45,000
+[3:13:12] TABLE: HEADER: BLINDS 15K / 30K ; SAMUAL 5,855,000 BB ; JAKA 3,745,000 D ||  2024 WSOP - $25K HEADS-UP
+[3:13:20] SAMUAL | Kc Tc ; JAKA | Ad Qs | RAISE TO 75K | 3.7M || POT: 105,000
+[3:13:22] SAMUAL | Kc Tc | | 5.8M ; JAKA | Ad Qs | RAISE TO 75K | 3.7M || POT: 105,000
+[3:13:38] SAMUAL | Kc Tc | CALL 45K | 5.8M ; JAKA | Ad Qs | RAISE TO 75K | 3.7M || POT: 150,000
+[3:13:50] -
+[3:13:54] SAMUAL | Kc Tc || 5.8M ; JAKA | Ad Qs || 3.7M || BOARD: 6h 5c Kd ; POT: 150,000
+[3:14:08] SAMUAL | Kc Tc | CHECK | 5.8M ; JAKA | Ad Qs | | 3.7M || BOARD: 6h 5c Kd ; POT: 150,000
+[3:14:18] SAMUAL | Kc Tc | CHECK | 5.8M ; JAKA | Ad Qs | BET 50K | 3.6M || BOARD: 6h 5c Kd ; POT: 200,000
+[3:14:48] SAMUAL | Kc Tc | RAISE TO 125K | 5.7M ; JAKA | Ad Qs | BET 50K | 3.6M || BOARD: 6h 5c Kd ; POT: 325,000
+[3:15:04] SAMUAL | Kc Tc | RAISE TO 125K | 5.7M ; JAKA | Ad Qs | CALL 75K | 3.5M || BOARD: 6h 5c Kd ; POT: 400,000
+[3:15:10] -
+[3:15:14] SAMUAL | Kc Tc || 5.7M ; JAKA | Ad Qs || 3.5M || BOARD: 6h 5c Kd 2s ; POT: 400,000
+[3:15:24] SAMUAL | Kc Tc | | 5.7M ; JAKA | Ad Qs | | 3.5M || BOARD: 6h 5c Kd 2s ; POT: 400,000
+[3:15:28] SAMUAL | Kc Tc || 5.7M ; JAKA | Ad Qs || 3.5M || BOARD: 6h 5c Kd 2s ; POT: 400,000
+[3:15:46] SAMUAL | Kc Tc | BET 175K | 5.5M ; JAKA | Ad Qs | | 3.5M || BOARD: 6h 5c Kd 2s ; POT: 575,000
+[3:15:50] SAMUAL | Kc Tc | 200K | 6.1M ; JAKA | Ad Qs | FOLD | 3.5M || BOARD: 6h 5c Kd 2s ; POT: 575,000
+[3:15:54] TABLE: HEADER: BLINDS 15K / 30K ; SAMUAL 6,055,000 D ; JAKA 3,545,000 BB ||  Mother's Day Tournament of Champions — text reads "Mother's
+[3:15:54] -
+[3:16:22] SAMUAL | ?? ?? || 
+[3:16:24] SAMUAL | Kd 3h || POT: 45,000
+[3:16:26] SAMUAL | Kd 3h | | 6M || POT: 45,000
+[3:16:42] JAKA | Ah 5d | 65% BB ; SAMUAL | Kd 3h | 34% RAISE TO 75K | 6M || POT: 105,000
+[3:16:44] JAKA | Ah 5d | | 3.5M ; SAMUAL | Kd 3h | RAISE TO 75K | 6M || POT: 105,000
+[3:16:48] JAKA | Ah 5d || 3.5M ; SAMUAL | Kd 3h | RAISE TO 75K | 6M || POT: 105,000
+[3:16:50] JAKA | Ah 5d | BB | 3.5M ; SAMUAL | Kd 3h | RAISE TO 75K | 6M || POT: 105,000
+[3:16:54] JAKA | Ah 5d || 3.5M ; SAMUAL | Kd 3h || 6M | RAISE TO 75K || POT: 105,000
+[3:16:56] JAKA | Ah 5d | 3-BETT | 3.3M ; SAMUAL | Kd 3h | RAISE TO 75K | 6M || POT: 325,0
+[3:16:58] JAKA | Ah 5d | 3-BET TO 250K | 3.3M ; SAMUAL | Kd 3h | RAISE TO 75K | 6M || POT: 325,000
+[3:17:22] JAKA | Ah 5d | 75K | 3.6M ; SAMUAL | Kd 3h | FOLD | 6M || POT: 325,000
+[3:17:24] JAKA | Ah 5d | ✓ 75K | 3.6M ; SAMUAL | Kd 3h | FOLD | 6M || POT: 325,000
+[3:17:28] -
+[3:17:30] TABLE: HEADER: BLINDS 15K / 30K ; SAMUAL 5,980,000 BB ; JAKA 3,620,000 D ||  PUFF-CRISPY™, MonkeyKnife Daily Fantasy Sports
+[3:17:50] JAKA | ?? ?? || 
+[3:17:52] JAKA | Qs 3d || POT: 45,000
+[3:17:54] JAKA | Qs 3d | | 3.6M || POT: 45,000
+[3:18:00] SAMUAL | Ks 3c ; JAKA | Qs 3d | RAISE TO 75K | 3.5M || POT: 105,000
+[3:18:02] SAMUAL | Ks 3c | | 6M ; JAKA | Qs 3d | RAISE TO 75K | 3.5M || POT: 105,000
+[3:18:18] SAMUAL | Ks 3c | CALL 45K | 5.9M ; JAKA | Qs 3d | RAISE TO 75K | 3.5M || POT: 150,000
+[3:18:28] -
+[3:18:32] SAMUAL | Ks 3c || 5.9M ; JAKA | Qs 3d || 3.5M || BOARD: As Kd 5s ; POT: 150,000
+[3:18:34] SAMUAL | Ks 3c || 5.9M ; JAKA | Qs 3d || 3.5M || BOARD: Ad Kd 5s ; POT: 150,000
+[3:18:38] SAMUAL | Ks 3c | 92% BB | 5.9M ; JAKA | Qs 3d || 3.5M || BOARD: Ad Kd 5s ; POT: 150,000
+[3:18:40] SAMUAL | Ks 3c | | 5.9M ; JAKA | Qs 3d | | 3.5M || BOARD: Ad Kd 5s ; POT: 150,000
+[3:18:46] SAMUAL | Ks 3c || 5.9M ; JAKA | Qs 3d || 3.5M || BOARD: Ad Kd 5s ; POT: 150,000
+[3:18:48] SAMUAL | Ks 3c || 5.9M ; JAKA | Qs 3d || 3.5M || BOARD: As Kd 5s ; POT: 150,000
+[3:18:50] SAMUAL | Ks 3c | CHECK | 5.9M ; JAKA | Qs 3d | | 3.5M || BOARD: Ad Kd 5s ; POT: 150,000
+[3:18:52] SAMUAL | Ks 3c | CHECK | 5.9M ; JAKA | Qs 3d | BET 50K | 3.5M || BOARD: Ad Kd 5s ; POT: 200,000
+[3:19:12] SAMUAL | Ks 3c | CALL 50K | 5.9M ; JAKA | Qs 3d | BET 50K | 3.5M || BOARD: As Kd 5s ; POT: 250,000
+[3:19:14] SAMUAL | Ks 3c | CALL 50K | 5.9M ; JAKA | Qs 3d | BET 50K | 3.5M || BOARD: Ad Kd 5s ; POT: 250,000
+[3:19:18] -
+[3:19:22] SAMUAL | Ks 3c || 5.9M ; JAKA | Qs 3d | | 3.5M || BOARD: Ad Kd 5s 6h ; POT: 250,000
+[3:19:28] SAMUAL | Ks 3c | 100% BB | 5.9M ; JAKA | Qs 3d | | 3.5M || BOARD: Ad Kd 5s 6h ; POT: 250,000
+[3:19:32] SAMUAL | Ks 3c | CHECK | 5.9M ; JAKA | Qs 3d | | 3.5M || BOARD: Ad Kd 5s 6h ; POT: 250,000
+[3:19:42] SAMUAL | Ks 3c | CHECK | 5.9M ; JAKA | Qs 3d | CHECK | 3.5M || BOARD: Ad Kd 5s 6h ; POT: 250,000
+[3:19:44] -
+[3:19:48] SAMUAL | Ks 3c || 5.9M ; JAKA | Qs 3d | | 3.5M || BOARD: As Kd 5s 6h Tc ; POT: 250,000
+[3:19:50] SAMUAL | Ks 3c || 5.9M ; JAKA | Qs 3d | | 3.5M || BOARD: Ad Kd 5s 6h Tc ; POT: 250,000
+[3:19:54] SAMUAL | Ks 3c || 5.9M ; JAKA | Qs 3d | | 3.5M || BOARD: As Kd 5s 6h Tc ; POT: 250,000
+[3:20:04] SAMUAL | Ks 3c || 5.9M ; JAKA | Qs 3d | | 3.5M || BOARD: Ad Kd 5s 6h Tc ; POT: 250,000
+[3:20:12] SAMUAL | Ks 3c | BB | 5.9M ; JAKA | Qs 3d | D | 3.5M || BOARD: As Kd 5s 6h Tc ; POT: 250,000
+[3:20:14] SAMUAL | Ks 3c | | 5.9M ; JAKA | Qs 3d | | 3.5M || BOARD: Ad Kd 5s 6h Tc ; POT: 250,000
+[3:20:16] SAMUAL | Ks 3c | BET 50K | 5.8M ; JAKA | Qs 3d | | 3.5M || BOARD: Ad Kd 5s 6h Tc ; POT: 300,000
+[3:20:26] SAMUAL | Ks 3c | BET 50K | 5.8M ; JAKA | Qs 3d | | 3.5M || BOARD: As Kd 5s 6h Tc ; POT: 300,000
+[3:20:28] SAMUAL | Ks 3c | ✓ 125K | 6.1M ; JAKA | Qs 3d | FOLD | 3.5M || BOARD: Ad Kd 5s 6h Tc ; POT: 300,000
+[3:20:32] SAMUAL | Ks 3c | 125K | 6.1M ; JAKA | Qs 3d | FOLD | 3.5M || POT: 500,000
+[3:20:34] -
+[3:20:36] TABLE: HEADER: BLINDS 15K / 30K ; SAMUAL 6,105,000 D ; JAKA 3,495,000 BB || 
+[3:21:00] SAMUAL | ?? ?? || POT: 45,000
+[3:21:04] SAMUAL | Js 6s | | 6.1M || POT: 45,000
+[3:21:18] JAKA | ?? ?? ; SAMUAL | Js 6s | RAISE TO 75K | 6M || POT: 105,000
+[3:21:20] JAKA | Qh 9c ; SAMUAL | Js 6s | RAISE TO 75K | 6M || POT: 105,000
+[3:21:22] JAKA | Qh 9c | | 3.5M ; SAMUAL | Js 6s | RAISE TO 75K | 6M || POT: 105,000
+[3:21:32] JAKA | Qh 9c | 3-BET TO 250K | 3.2M ; SAMUAL | Js 6s | RAISE TO 75K | 6M || POT: 325,000
+[3:21:58] JAKA | Qh 9c | 3-BET TO 250K | 3.2M ; SAMUAL | Js 6s | CALL 175K | 5.9M || POT: 500,000
+[3:22:02] -
+[3:22:14] JAKA | Qh 9c | BB | 3.2M ; SAMUAL | Js 6s | D | 5.9M || BOARD: Ks 2d 4d ; POT: 500,000
+[3:22:16] JAKA | Qh 9c || 3.2M ; SAMUAL | Js 6s || 5.9M || BOARD: Ks 2d 4d ; POT: 500,000
+[3:22:32] JAKA | Qh 9c | BET 75K | 3.2M ; SAMUAL | Js 6s | | 5.9M || BOARD: Ks 2d 4d ; POT: 575,000
+[3:22:58] JAKA | Qh 9c | BET 75K | 3.2M ; SAMUAL | Js 6s | CALL 75K | 5.8M || BOARD: Ks 2d 4d ; POT: 650,000
+[3:23:06] -
+[3:23:10] JAKA | Qh 9c || 3.2M ; SAMUAL | Js 6s || 5.8M || BOARD: Ks 2d 4d 7s ; POT: 650,000
+[3:23:48] JAKA | Qh 9c | CHECK | 3.2M ; SAMUAL | Js 6s | | 5.8M || BOARD: Ks 2d 4d 7s ; POT: 650,000
+[3:23:50] JAKA | Qh 9c || 3.2M ; SAMUAL | Js 6s | D | 5.8M || BOARD: Ks 2d 4d 7s ; POT: 650,000
+[3:23:52] JAKA | Qh 9c | | 3.2M ; SAMUAL | Js 6s | | 5.8M || BOARD: Ks 2d 4d 7s 4c ; POT: 650,000
+[3:23:56] JAKA | Qh 9c | 100% BB | 3.2M ; SAMUAL | Js 6s | D | 5.8M || BOARD: Ks 2d 4d 7s 4c ; POT: 650,000
+[3:23:58] JAKA | Qh 9c || 3.2M ; SAMUAL | Js 6s | D | 5.8M || BOARD: Ks 2d 4d 7s 4c ; POT: 650,000
+[3:24:04] JAKA | Qh 9c | 100% BB | 3.2M ; SAMUAL | Js 6s | D | 5.8M || BOARD: Ks 2d 4d 7s 4c ; POT: 650,000
+[3:24:14] JAKA | Qh 9c | BET 175K | 3M ; SAMUAL | Js 6s | | 5.8M || BOARD: Ks 2d 4d 7s 4c ; POT: 825,000
+[3:24:40] JAKA | Qh 9c | ✓ 325K | 3.8M ; SAMUAL | Js 6s | FOLD | 5.8M || BOARD: Ks 2d 4d 7s 4c ; POT: 825,000
+[3:24:46] -
+[3:24:48] TABLE: HEADER: BLINDS 15K / 30K ; SAMUAL 5,780,000 BB ; JAKA 3,820,000 D || 
+[3:25:18] JAKA | 5s 3d || POT: 45,000
+[3:25:20] JAKA | 5s 3d | | 3.8M || POT: 45,000
+[3:25:28] SAMUAL | Js 6h ; JAKA | 5s 3d | RAISE TO 75K | 3.7M || POT: 105,000
+[3:25:30] SAMUAL | Js 6h | | 5.8M ; JAKA | 5s 3d | RAISE TO 75K | 3.7M || POT: 105,000
+[3:25:40] SAMUAL | Js 6h | FOLD | 5.8M ; JAKA | 5s 3d | ✓ 30 | 3.9M || POT: 105,000
+[3:25:42] TABLE: HEADER: BLINDS 15K / 30K ; SAMUAL 5,750,000 D ; JAKA 3,850,000 BB ||  OCTOPI
+[3:25:42] -
+[3:26:02] SAMUAL | Ts 3d || POT: 45,000
+[3:26:04] SAMUAL | Ts 3d | | 5.7M || POT: 45,000
+[3:26:14] JAKA | ?? ?? | ✓ | 15K ; SAMUAL | Ts 3d | FOLD | 5.7M || POT: 45,000
+[3:26:16] JAKA | Qc 8d | 15K ; SAMUAL | Ts 3d | FOLD | 5.7M || POT: 45,000
+[3:26:18] TABLE: HEADER: BLINDS 15K/30K ; SAMUAL 5,735,000 BB ; JAKA 3,865,000 D || 
+[3:26:18] -
+[3:26:40] JAKA | Ad 8h || POT: 45,000
+[3:26:42] JAKA | Ad 8h | | 3.9M || POT: 45,000
+[3:26:54] SAMUAL | ?? ?? ; JAKA | Ad 8h | RAISE TO 75K | 3.8M || POT: 105,000
+[3:26:56] SAMUAL | ?? ?? | | 5.7M ; JAKA | Ad 8h | RAISE TO 75K | 3.8M || POT: 105,000
+[3:26:58] SAMUAL | Ac 7d | | 5.7M ; JAKA | Ad 8h | RAISE TO 75K | 3.8M || POT: 105,000
+[3:27:10] SAMUAL | Ac 7d | CALL 45K | 5.7M ; JAKA | Ad 8h | RAISE TO 75K | 3.8M || POT: 150,000
+[3:27:24] -
+[3:27:28] SAMUAL | Ac 7d || 5.7M ; JAKA | Ad 8h || 3.8M || BOARD: 2d Th Qd ; POT: 150,000
+[3:27:36] SAMUAL | Ac 7d | CHECK | 5.7M ; JAKA | Ad 8h | | 3.8M || BOARD: 2d Th Qd ; POT: 150,000
+[3:27:44] SAMUAL | Ac 7d | CHECK | 5.7M ; JAKA | Ad 8h | BET 50K | 3.7M || BOARD: 2d Th Qd ; POT: 200,000
+[3:28:04] SAMUAL | Ac 7d | CALL 50K | 5.6M ; JAKA | Ad 8h | BET 50K | 3.7M || BOARD: 2d Th Qd ; POT: 250,000
+[3:28:12] -
+[3:28:16] SAMUAL | Ac 7d |  | 5.6M ; JAKA | Ad 8h |  | 3.7M || BOARD: 2d Th Qd Ks ; POT: 250,000
+[3:28:18] SAMUAL | Ac 7d | | 5.6M ; JAKA | Ad 8h | | 3.7M || BOARD: 2d Th Qd Ks ; POT: 250,000
+[3:28:26] SAMUAL | Ac 7d | CHECK | 5.6M ; JAKA | Ad 8h | | 3.7M || BOARD: 2d Th Qd Ks ; POT: 250,000
+[3:28:34] SAMUAL | Ac 7d | CHECK | 5.6M ; JAKA | Ad 8h | CHECK | 3.7M || BOARD: 2d Th Qd Ks ; POT: 250,000
+[3:28:36] -
+[3:28:38] SAMUAL | Ac 7d | S | 5.6M ; JAKA | Ad 8h | S | 3.7M || BOARD: 2d Th Qd Ks 9c ; POT: 250,000
+[3:29:04] SAMUAL | Ac 7d | CHEC | 5.6M ; JAKA | Ad 8h | | 3.7M || BOARD: 2d Th Qd Ks 9c ; POT: 250,000
+[3:29:06] SAMUAL | Ac 7d | CHECK | 5.6M ; JAKA | Ad 8h | | 3.7M || BOARD: 2d Th Qd Ks 9c ; POT: 250,000
+[3:29:34] SAMUAL | Ac 7d | CHECK | 5.6M ; JAKA | Ad 8h | BET 350 | 3.4M || BOARD: 2d Th Qd Ks 9c ; POT: 600,0
+[3:29:36] SAMUAL | Ac 7d | CHECK | 5.6M ; JAKA | Ad 8h | BET 350K | 3.4M || BOARD: 2d Th Qd Ks 9c ; POT: 600,000
+[3:30:00] SAMUAL | Ac 7d | FOLD | 5.6M ; JAKA | Ad 8h | ✓ 125K | 4M || BOARD: 2d Th Qd Ks 9c ; POT: 600,000
+[3:30:04] SAMUAL | Ac 7d | FOLD | 5.6M ; JAKA | Ad 8h | ✓ 125K | 4M || POT: 600,000
+[3:30:06] TABLE: HEADER: BLINDS 15K / 30K ; SAMUAL 5,610,000 D ; JAKA 3,990,000 BB ||  OCTOPI POKER
+[3:30:06] -
+[3:30:56] SAMUAL | As 2s | | 5.6M || POT: 45,000
+[3:31:00] JAKA | ?? ?? ; SAMUAL | As 2s | RAISE TO 75K | 5.5M || POT: 105,000
+[3:31:02] JAKA | Kd Jh ; SAMUAL | As 2s | RAISE TO 75K | 5.5M || POT: 105,000
+[3:31:04] JAKA | Kd Jh | CALL 45K | 3.9M ; SAMUAL | As 2s | RAISE TO 75K | 5.5M || POT: 150,000
+[3:31:14] -
+[3:31:18] JAKA | Kd Jh || 3.9M ; SAMUAL | As 2s || 5.5M || BOARD: 5d Tc Qs ; POT: 150,000
+[3:31:20] JAKA | Kd Jh | CHECK | 3.9M ; SAMUAL | As 2s | | 5.5M || BOARD: 5d Tc Qs ; POT: 150,000
+[3:31:36] JAKA | Kd Jh | CHECK | 3.9M ; SAMUAL | As 2s | CHECK | 5.5M || BOARD: 5d Tc Qs ; POT: 150,000
+[3:31:38] -
+[3:31:40] JAKA | Kd Jh | 3.9M ; SAMUAL | As 2s | 5.5M || BOARD: 5d Tc Qs Td ; POT: 150,000
+[3:31:42] JAKA | Kd Jh || 3.9M ; SAMUAL | As 2s || 5.5M || BOARD: 5d Tc Qs Td ; POT: 150,000
+[3:31:48] JAKA | Kd Jh | CHECK | 3.9M ; SAMUAL | As 2s | | 5.5M || BOARD: 5d Tc Qs Td ; POT: 150,000
+[3:32:08] JAKA | Kd Jh | CHECK | 3.9M ; SAMUAL | As 2s | CHECK | 5.5M || BOARD: 5d Tc Qs Td ; POT: 150,000
+[3:32:10] -
+[3:32:12] JAKA | Kd Jh | BB | 3.9M ; SAMUAL | As 2s || 5.5M || BOARD: 5d Tc Qs Td 5h ; POT: 150,000
+[3:32:20] JAKA | Kd Jh | | 3.9M ; SAMUAL | As 2s | | 5.5M || BOARD: 5d Tc Qs Td 5h ; POT: 150,000
+[3:32:22] JAKA | Kd Jh | CHECK | 3.9M ; SAMUAL | As 2s || 5.5M || BOARD: 5d Tc Qs Td 5h ; POT: 150,000
+[3:32:44] JAKA | Kd Jh | CHECK | 3.9M ; SAMUAL | As 2s | ✓ 75K | 5.7M || BOARD: 5d Tc 9s Td 5h ; POT: 150,000
+[3:32:46] JAKA | Kd Jh | CHECK | 3.9M ; SAMUAL | As 2s | ✓ 75K | 5.7M || BOARD: 5d Tc 0s Td 5h ; POT: 150,000
+[3:32:50] JAKA | Kd Jh | CHECK | 3.9M ; SAMUAL | As 2s | 75K | 5.7M || BOARD: 5d Tc 9s Td 5h ; POT: 150,000
+[3:32:52] JAKA | Kd Jh | CHECK | 3.9M ; SAMUAL | As 2s | 75K | 5.7M || BOARD: 5d Tc 0s Td 5h ; POT: 150,000
+[3:32:54] TABLE: HEADER: BLINDS 15K / 30K ; SAMUAL 5,685,000 BB ; JAKA 3,915,000 D ||  OCTOPUS
+[3:32:54] -
+[3:33:24] TABLE: HEADER: BLINDS 20K/40K ; SAMUAL 5,685,000 BB ; JAKA 3,915,000 D ||  2024 WSOP - $25K HEADS-UP
+[3:33:24] JAKA | 9h 4h |  | 3.9M || POT: 60,000
+[3:33:30] JAKA | 9h 4h | | 3.9M || POT: 60,000
+[3:33:32] SAMUAL | ?? ?? ; JAKA | 9h 4h | RAISE TO 100K | 3.8M || POT: 140,000
+[3:33:34] SAMUAL | ?? ?? | BB | 5.6M ; JAKA | 9h 4h | RAISE TO 100K | 3.8M || POT: 140,000
+[3:33:36] SAMUAL | As Ad | | 5.6M ; JAKA | 9h 4h | RAISE TO 100K | 3.8M || POT: 140,000
+[3:33:54] SAMUAL | As Ad | 3-BET TO 325K | 5.4M ; JAKA | 9h 4h | RAISE TO 100K | 3.8M || POT: 425,000
+[3:33:56] SAMUAL | As Ad | ✓ 100K | 5.8M ; JAKA | 9h 4h | FOLD | 3.8M || POT: 425,000
+[3:34:02] -
+[3:34:06] TABLE: HEADER: BLINDS 20K / 40K ; SAMUAL 5,785,000 D ; JAKA 3,815,000 BB ||  OCTOPI POKER
+[3:34:32] SAMUAL | Qs 4s | - | - || POT: 60,000
+[3:34:34] SAMUAL | Qs 4s | | 5.8M || POT: 60,000
+[3:34:46] JAKA | ?? ?? ; SAMUAL | Qs 4s | RAISE TO 90K | 5.7M || POT: 130,000
+[3:34:48] JAKA | 8c 7h ; SAMUAL | Qs 4s | RAISE TO 90K | 5.7M || POT: 130,000
+[3:34:50] JAKA | 8c 7h | BB | 3.8M ; SAMUAL | Qs 4s | RAISE TO 90K | 5.7M || POT: 130,000
+[3:34:52] JAKA | 8c 7h | CALL 50K | 3.7M ; SAMUAL | Qs 4s | RAISE TO 90K | 5.7M || POT: 180,000
+[3:35:02] -
+[3:35:08] JAKA | 8c 7h || 3.7M ; SAMUAL | Qs 4s || 5.7M || BOARD: 8h Jh 8s ; POT: 180,000
+[3:35:10] JAKA | 8c 7h | CHECK | 3.7M ; SAMUAL | Qs 4s | | 5.7M || BOARD: 8h Jh 8s ; POT: 180,000
+[3:35:28] JAKA | 8c 7h | CHECK | 3.7M ; SAMUAL | Qs 4s | CHECK | 5.7M || BOARD: 8h Jh 8s ; POT: 180,000
+[3:35:30] -
+[3:35:32] JAKA | 8c 7h || 3.7M ; SAMUAL | Qs 4s | | 5.7M || BOARD: 8h Jh 8s 2d ; POT: 180,000
+[3:35:42] JAKA | 8c 7h | 100% BB | 3.7M ; SAMUAL | Qs 4s | D | 5.7M || BOARD: 8h Jh 8s 2d ; POT: 180,000
+[3:35:44] JAKA | 8c 7h || 3.7M ; SAMUAL | Qs 4s | D | 5.7M || BOARD: 8h Jh 8s 2d ; POT: 180,000
+[3:35:46] JAKA | 8c 7h || 3.7M ; SAMUAL | Qs 4s | | 5.7M || BOARD: 8h Jh 8s 2d ; POT: 180,000
+[3:35:54] JAKA | 8c 7h | BET 275K | 3.5M ; SAMUAL | Qs 4s | | 5.7M || BOARD: 8h Jh 8s 2d ; POT: 455,000
+[3:36:20] JAKA | 8c 7h | 90K | 3.9M ; SAMUAL | Qs 4s | FOLD | 5.7M || BOARD: 8h Jh 8s 2d ; POT: 455,000
+[3:36:22] JAKA | 8c 7h | ✓ 90K | 3.9M ; SAMUAL | Qs 4s | FOLD | 5.7M || BOARD: 8h Jh 8s 2d ; POT: 455,000
+[3:36:24] TABLE: HEADER: BLINDS 20K/40K ; SAMUAL 5,695,000 BB ; JAKA 3,905,000 D ||  Monkey Tilt Daily Dough Poker...
+[3:36:24] -
+[3:36:52] JAKA | Kc 7s || POT: 60,000
+[3:36:54] JAKA | Kc 7s | | 3.9M || POT: 60,000
+[3:37:02] SAMUAL | ?? ?? | BB ; JAKA | Kc 7s | RAISE TO 100K | 3.8M || POT: 140,000
+[3:37:04] SAMUAL | ?? ?? | | 5.7M ; JAKA | Kc 7s | RAISE TO 100K | 3.8M || POT: 140,000
+[3:37:06] SAMUAL | Jd Td | | 5.7M ; JAKA | Kc 7s | RAISE TO 100K | 3.8M || POT: 140,000
+[3:37:24] SAMUAL | Jd Td | 3-BET TO 325K | 5.4M ; JAKA | Kc 7s | RAISE TO 100K | 3.8M || POT: 425,000
+[3:37:28] SAMUAL | Jd Td | ✓ 10 | 5.8M ; JAKA | Kc 7s | FOLD | 3.8M || POT: 425,000
+[3:37:30] SAMUAL | Jd Td | ✓ 100K | 5.8M ; JAKA | Kc 7s | FOLD | 3.8M || POT: 425,000
+[3:37:34] -
+[3:37:36] TABLE: HEADER: BLINDS 20K/40K ; SAMUAL 5,795,000 D ; JAKA 3,805,000 BB ||  Mouleyé...
+[3:37:58] SAMUAL | ?? ?? || POT: 60,000
+[3:38:00] SAMUAL | 9c 7d | | 5.8M || POT: 60,000
+[3:38:20] JAKA | 4s 3s ; SAMUAL | 9c 7d | RAISE TO 90K | 5.7M || POT: 130,000
+[3:38:22] JAKA | 4s 3s | | 3.8M ; SAMUAL | 9c 7d | RAISE TO 90K | 5.7M || POT: 130,000
+[3:38:42] JAKA | 4s 3s | 3-BET TO 395K | 3.4M ; SAMUAL | 9c 7d | RAISE TO 90K | 5.7M || POT: 485,000
+[3:39:02] JAKA | 4s 3s | 90K | 3.9M ; SAMUAL | 9c 7d | FOLD | 5.7M || POT: 485,000
+[3:39:04] JAKA | 4s 3s | ✓ 90K | 3.9M ; SAMUAL | 9c 7d | FOLD | 5.7M || POT: 485,000
+[3:39:06] TABLE: HEADER: BLINDS 20K / 40K ; SAMUAL 5,705,000 BB ; JAKA 3,895,000 D ||  Monkey's Fist
+[3:39:06] -
+[3:39:34] JAKA | ?? ?? || 
+[3:39:36] JAKA | Tc 2d || POT: 60,000
+[3:39:38] JAKA | Tc 2d | | 3.9M || POT: 60,000
+[3:39:44] SAMUAL | 9c 5s | 20K ; JAKA | Tc 2d | FOLD | 3.9M || POT: 60,000
+[3:39:46] SAMUAL | 9c 5s | 20K | 5.7M ; JAKA | Tc 2d | FOLD | 3.9M || POT: 60,000
+[3:39:48] TABLE: HEADER: BLINDS 20K / 40K ; SAMUAL 5,725,000 D ; JAKA 3,875,000 BB ||  OCTOPI POKER
+[3:39:48] -
+[3:40:16] SAMUAL | ?? ?? || 
+[3:40:18] SAMUAL | 9c 5s || POT: 60,000
+[3:40:20] SAMUAL | 9c 5s | | 5.7M || POT: 60,000
+[3:40:26] Samual | 9c 5s | FOLD | 5.7M || POT: 60,000
+[3:40:28] JAKA | Qc 4c | 20K ; SAMUAL | 9c 5s | FOLD | 5.7M || POT: 60,000
+[3:40:30] JAKA | Qc 4c | ✓ 20K | 3.9M ; SAMUAL | 9c 5s | FOLD | 5.7M || POT: 60,000
+[3:40:32] -
+[3:40:36] TABLE: HEADER: BLINDS 20K / 40K ; SAMUAL 5,705,000 BB ; JAKA 3,895,000 D ||  OCTOPI POKER
+[3:40:58] JAKA | 9d 7c | D || POT: 60,000
+[3:41:00] JAKA | 9d 7c | | 3.9M || POT: 60,000
+[3:41:02] JAKA | 9d 7c |  | 3.9M || POT: 60,000
+[3:41:06] JAKA | 9d 7c | | 3.9M || POT: 60,000
+[3:41:08] SAMUAL | Qh 5d | - | - ; JAKA | 9d 7c | RAISE TO 100K | 3.8M || POT: 140,000
+[3:41:10] SAMUAL | Qh 5d |  | 5.7M ; JAKA | 9d 7c | RAISE TO 100K | 3.8M || POT: 140,000
+[3:41:12] SAMUAL | Qh 5d || 5.7M ; JAKA | 9d 7c | RAISE TO 100K | 3.8M || POT: 140,000
+[3:41:16] SAMUAL | Qh 5d | | 5.7M ; JAKA | 9d 7c | RAISE TO 100K | 3.8M || POT: 140,000
+[3:41:24] SAMUAL | Qh 5d | CALL 60K | 5.6M ; JAKA | 9d 7c | RAISE TO 100K | 3.8M || POT: 200,000
+[3:41:32] -
+[3:41:38] SAMUAL | Qh 5d || 5.6M ; JAKA | 9d 7c || 3.8M || BOARD: 6c 3c 3s ; POT: 200,000
+[3:41:48] SAMUAL | Qh 5d | CHECK | 5.6M ; JAKA | 9d 7c | | 3.8M || BOARD: 6c 3c 3s ; POT: 200,000
+[3:42:06] SAMUAL | Qh 5d | CHECK | 5.6M ; JAKA | 9d 7c | BET 150K | 3.6M || BOARD: 6c 3c 3s ; POT: 350,000
+[3:42:24] SAMUAL | Qh 5d | FOLD | 5.6M ; JAKA | 9d 7c | ✓ 100K | 4M || BOARD: 6c 3c 3s ; POT: 350,000
+[3:42:26] SAMUAL | Qh 5d | FOLD | 5.6M ; JAKA | 9d 7c | ✓ 100K | 4M || POT: 350,000
+[3:42:28] -
+[3:42:30] TABLE: HEADER: BLINDS 20K / 40K ; SAMUAL 5,605,000 D ; JAKA 3,995,000 BB ||  OCTOPI POKER
+[3:42:54] SAMUAL | ?? ?? || POT: 60,000
+[3:42:56] Samual | ?? ?? | | 5.6M || POT: 60,000
+[3:42:58] SAMUAL | ?? ?? | | 5.6M || POT: 60,000
+[3:43:06] SAMUAL | Qd 9d | | 5.6M || POT: 60,000
+[3:43:20] JAKA | Kd ; SAMUAL | Qd 9d | RAISE TO 90K | 5.5M || POT: 130,000
+[3:43:22] JAKA | Kd 5s | CALL 50K | 3.9M ; SAMUAL | Qd 9d | RAISE TO 90K | 5.5M || POT: 180,000
+[3:43:32] -
+[3:43:34] JAKA | Kd 5s || 3.9M ; SAMUAL | Qd 9d || 5.5M || BOARD: 9c Ad Jd ; POT: 180,000
+[3:43:36] JAKA | Kd 5s | CHECK | 3.9M ; SAMUAL | Qd 9d | | 5.5M || BOARD: 9c Ad Jd ; POT: 180,000
+[3:43:58] JAKA | Kd 5s | CHECK | 3.9M ; SAMUAL | Qd 9d |  | 5.5M || BOARD: 9c Ad Jd ; POT: 180,000
+[3:44:00] JAKA | Kd 5s | CHECK | 3.9M ; SAMUAL | Qd 9d | BET 55K | 5.5M || BOARD: 9c Ad Jd ; POT: 235,000
+[3:44:12] JAKA | Kd 5s | CALL 55K | 3.9M ; SAMUAL | Qd 9d | BET 55K | 5.5M || BOARD: 9c Ad Jd ; POT: 290,000
+[3:44:16] -
+[3:44:20] JAKA | Kd 5s | | 3.9M ; SAMUAL | Qd 9d | | 5.5M || BOARD: 9c Ad Jd Ts ; POT: 290,000
+[3:44:22] JAKA | Kd 5s | BB | 3.9M ; SAMUAL | Qd 9d | D | 5.5M || BOARD: 9c Ad Jd Ts ; POT: 290,000
+[3:44:24] JAKA | Kd 5s | CHECK | 3.9M ; SAMUAL | Qd 9d | | 5.5M || BOARD: 9c Ad Jd Ts ; POT: 290,000
+[3:44:52] JAKA | Kd 5s | CHECK | 3.9M ; SAMUAL | Qd 9d | BET 150K | 5.3M || BOARD: 9c Ad Jd Ts ; POT: 440,000
+[3:44:58] JAKA | Kd 5s | CHECK | 3.9M ; SAMUAL | Qd 9d | | 5.5M || BOARD: 9c Ad Jd Ts ; POT: 290,000
+[3:45:00] JAKA | Kd 5s | CHECK | 3.9M ; SAMUAL | Qd 9d | BET 175K | 5.3M || BOARD: 9c Ad Jd Ts ; POT: 465,000
+[3:45:02] JAKA | Kd 5s | FOLD | 3.9M ; SAMUAL | Qd 9d | 145K | 5.8M || BOARD: 9c Ad Jd Ts ; POT: 465,000
+[3:45:04] -
+[3:45:06] TABLE: HEADER: BLINDS 20K / 40K ; SAMUAL 5,750,000 BB ; JAKA 3,850,000 D || 
+[3:45:38] JAKA | 9s 4s | | 3.8M || POT: 60,000
+[3:45:40] JAKA | 9s 4s |  | 3.8M || POT: 60,000
+[3:45:42] SAMUAL | Ks 6c ; JAKA | 9s 4s | RAISE TO 100K | 3.8M || POT: 140,000
+[3:45:44] SAMUAL | Ks 6c | | 5.7M ; JAKA | 9s 4s | RAISE TO 100K | 3.8M || POT: 140,000
+[3:45:58] SAMUAL | Ks 6c | CALL 60K | 5.7M ; JAKA | 9s 4s | RAISE TO 100K | 3.8M || POT: 200,000
+[3:46:04] -
+[3:46:08] SAMUAL | Ks 6c || 5.7M ; JAKA | 9s 4s || 3.8M || BOARD: 5s Kc As ; POT: 200,000
+[3:46:18] SAMUAL | Ks 6c | CHECK | 5.7M ; JAKA | 9s 4s | | 3.8M || BOARD: 5s Kc As ; POT: 200,000
+[3:46:30] SAMUAL | Kâ™  6c | CHECK | 5.7M ; JAKA | 9s 4s | BET 50K | 3.7M || BOARD: 5s Kc As ; POT: 250,000
+[3:46:32] SAMUAL | Ks 6c | CHECK | 5.7M ; JAKA | 9s 4s | BET 50K | 3.7M || BOARD: 5s Kc As ; POT: 250,000
+[3:46:52] SAMUAL | Ks 6c | CALL 50K | 5.6M ; JAKA | 9s 4s | BET 50K | 3.7M || BOARD: 5s Kc As ; POT: 300,000
+[3:46:58] -
+[3:47:02] SAMUAL | Ks 6c || 5.6M ; JAKA | 9s 4s || 3.7M || BOARD: 5s Kc As Jd ; POT: 300,000
+[3:47:14] SAMUAL | Ks 6c | CHECK | 5.6M ; JAKA | 9s 4s | | 3.7M || BOARD: 5s Kc As Jd ; POT: 300,000
+[3:47:24] SAMUAL | Ks 6c | CHECK | 5.6M ; JAKA | 9s 4s | CHECK | 3.7M || BOARD: 5s Kc As Jd ; POT: 300,000
+[3:47:26] -
+[3:47:30] SAMUAL | Ks 6c | 100% BB | 5.6M ; JAKA | 9s 4s | D | 3.7M || BOARD: 5s Kc As Jd Ad ; POT: 300,000
+[3:47:34] SAMUAL | Ks 6c || 5.6M ; JAKA | 9s 4s | | 3.7M || BOARD: 5s Kc As Jd Ad ; POT: 300,000
+[3:47:40] SAMUAL | Ks 6c | 100% BB | 5.6M ; JAKA | 9s 4s | D | 3.7M || BOARD: 5s Kc As Jd Ad ; POT: 300,000
+[3:47:42] SAMUAL | Ks 6c | 100% BB | 5.6M ; JAKA | 9s 4s | | 3.7M || BOARD: 5s Kc As Jd Ad ; POT: 300,000
+[3:47:44] SAMUAL | Ks 6c || 5.6M ; JAKA | 9s 4s | | 3.7M || BOARD: 5s Kc As Jd Ad ; POT: 300,000
+[3:47:46] -
+[3:47:54] SAMUAL | Ks 6c | 100% BB | 5.6M ; JAKA | 9s 4s | D | 3.7M || BOARD: 5s Kc As Jd Ad ; POT: 300,000
+[3:47:56] SAMUAL | Ks 6c || 5.6M ; JAKA | 9s 4s | D | 3.7M || BOARD: 5s Kc As Jd Ad ; POT: 300,000
+[3:47:58] SAMUAL | Ks 6c | BET 75K | 5.5M ; JAKA | 9s 4s | | 3.7M || BOARD: 5s Kc As Jd Ad ; POT: 375,000
+[3:48:00] SAMUAL | Ks 6c | ✓ 150K | 5.9M ; JAKA | 9s 4s | FOLD | 3.7M || BOARD: 5s Kc As Jd Ad ; POT: 375,000
+[3:48:02] -
+[3:48:06] TABLE: HEADER: BLINDS 20K/40K ; SAMUAL 5,900,000 D ; JAKA 3,700,000 BB || 
+[3:48:30] SAMUAL | ?? ?? || 
+[3:48:32] SAMUAL | ?? ?? || POT: 60,000
+[3:48:34] SAMUAL | Jd 4s | | 5.9M || POT: 60,000
+[3:48:40] JAKA | 4d 2h | 20K ; SAMUAL | Jd 4s | FOLD | 5.9M || POT: 60,000
+[3:48:42] TABLE: HEADER: BLINDS 20K/40K ; SAMUAL 5,880 BB ; JAKA 3,720 D ||  2024 WSOP - $25K HEADS-UP
+[3:48:42] JAKA | 4d 2h | 20K | 3.7M ; SAMUAL | Jd 4s | FOLD | 5.9M || POT: 60,000
+[3:48:44] -
+[3:48:48] TABLE: HEADER: BLINDS 20K/40K ; SAMUAL 5,880,000 BB ; JAKA 3,720,000 D ||  Monkey Fill Daily Fantasy Sports
+[3:49:10] JAKA | ?? ?? || 
+[3:49:12] JAKA | 8d 4c | - | - || POT: 60,000
+[3:49:14] JAKA | 8d 4c | | 3.7M || POT: 60,000
+[3:49:22] SAMUAL | ?? ?? | BB ; JAKA | 8d 4c | RAISE TO 100K | 3.6M || POT: 140,000
+[3:49:24] SAMUAL | Jh Td ; JAKA | 8d 4c | RAISE TO 100K | 3.6M || POT: 140,000
+[3:49:26] SAMUAL | Jh Td | | 5.8M ; JAKA | 8d 4c | RAISE TO 100K | 3.6M || POT: 140,000
+[3:49:40] SAMUAL | Jh Td | CALL 60K | 5.8M ; JAKA | 8d 4c | RAISE TO 100K | 3.6M || POT: 200,000
+[3:49:46] -
+[3:49:50] SAMUAL | Jh Td | | 5.8M ; JAKA | 8d 4c | | 3.6M || BOARD: Qs 3c 4d ; POT: 200,000
+[3:49:52] SAMUAL | Jh Th || 5.8M ; JAKA | 8d 4c || 3.6M || BOARD: Qs 3c 4d ; POT: 200,000
+[3:49:56] SAMUAL | Jh Td | BB | 5.8M ; JAKA | 8d 4c | | 3.6M || BOARD: Qs 3c 4d ; POT: 200,000
+[3:49:58] SAMUAL | Jh Td || 5.8M ; JAKA | 8d 4c || 3.6M || BOARD: Qs 3c 4d ; POT: 200,000
+[3:50:02] SAMUAL | Jh Td | CHECK | 5.8M ; JAKA | 8d 4c | | 3.6M || BOARD: Qs 3c 4d ; POT: 200,000
+[3:50:06] SAMUAL | Jh Th | CHECK | 5.8M ; JAKA | 8d 4c | | 3.6M || BOARD: Qs 3c 4d ; POT: 200,000
+[3:50:08] SAMUAL | Jh Td | CHECK | 5.8M ; JAKA | 8d 4c | BET 50 | 3.6M || BOARD: Qs 3c 4d ; POT: 250,000
+[3:50:10] SAMUAL | Jh Td | CHECK | 5.8M ; JAKA | 8d 4c | BET 50K | 3.6M || BOARD: Qs 3c 4d ; POT: 250,000
+[3:50:30] SAMUAL | Jh Td | CALL 50K | 5.7M ; JAKA | 8d 4c | BET 50K | 3.6M || BOARD: Qs 3c 4d ; POT: 300,000
+[3:50:36] -
+[3:50:40] SAMUAL | Jh Td || 5.7M ; JAKA | 8d 4c || 3.6M || BOARD: Qs 3c 4d Tc ; POT: 300,000
+[3:50:50] SAMUAL | Jh Td | | 5.7M ; JAKA | 8d 4c | | 3.6M || BOARD: Qs 3c 4d Tc ; POT: 300,000
+[3:50:52] SAMUAL | Jh Td | CHECK | 5.7M ; JAKA | 8d 4c | | 3.6M || BOARD: Qs 3c 4d Tc ; POT: 300,000
+[3:51:08] SAMUAL | Jh Td | CHECK | 5.7M ; JAKA | 8d 4c | BET 200K | 3.4M || BOARD: Qs 3c 4d Tc ; POT: 500,000
+[3:51:34] SAMUAL | Jh Td | CALL 200K | 5.5M ; JAKA | 8d 4c | BET 200K | 3.4M || BOARD: Qs 3c 4d Tc ; POT: 700,000
+[3:51:42] -
+[3:51:44] SAMUAL | Jh Td || 5.5M ; JAKA | 8d 4c | D | 3.4M || BOARD: Qs 3c 4d Tc 3s ; POT: 700,000
+[3:51:50] SAMUAL | Jh Td || 5.5M ; JAKA | 8d 4c | | 3.4M || BOARD: Qs 3c 4d Tc 3s ; POT: 700,000
+[3:51:52] SAMUAL | Jh Td | | 5.5M ; JAKA | 8d 4c | | 3.4M || BOARD: Qs 3c 4d Tc 3s ; POT: 700,000
+[3:51:54] SAMUAL | Jh Td || 5.5M ; JAKA | 8d 4c | D | 3.4M || BOARD: Qs 3c 4d Tc 3s ; POT: 700,000
+[3:51:56] SAMUAL | Jh Td || 5.5M ; JAKA | 8d 4c | | 3.4M || BOARD: Qs 3c 4d Tc 3s ; POT: 700,000
+[3:52:00] SAMUAL | Jh Td | CHECK | 5.5M ; JAKA | 8d 4c | | 3.4M || BOARD: Qs 3c 4d Tc 3s ; POT: 700,000
+[3:52:02] SAMUAL | Jh Ts | 350K | 6.2M ; JAKA | 8d 4c | CHECK | 3.4M || BOARD: Qs 3c 4d Tc 3s ; POT: 700,000
+[3:52:04] SAMUAL | Jh Td | 350K | 6.2M ; JAKA | 8d 4c | CHECK | 3.4M || BOARD: Qs 3c 4d Tc 3s ; POT: 700,000
+[3:52:08] SAMUAL | Jh Td | ✓ 350K | 6.2M ; JAKA | 8d 4c | CHECK | 3.4M || BOARD: Qs 3c 4d Tc 3s ; POT: 700,000
+[3:52:16] -
+[3:52:18] TABLE: HEADER: BLINDS 20K / 40K ; SAMUAL 6,230,000 D ; JAKA 3,370,000 BB ||  Poker Night
+[3:52:38] SAMUAL | ?? ?? || POT: 60,000
+[3:52:40] SAMUAL | ?? ?? | | 6.2M || POT: 60,000
+[3:52:48] SAMUAL | As Td | | 6.2M || POT: 60,000
+[3:52:56] Samual | As Td | | 6.2M || POT: 60,000
+[3:52:58] SAMUAL | As Ts | | 6.2M || POT: 60,000
+[3:53:00] JAKA | ?? ?? | 36% BB ; SAMUAL | As Td | RAISE TO 90K | 6.1M || POT: 130,000
+[3:53:02] JAKA | Js 7h | CALL 50K ; SAMUAL | As Td | RAISE TO 90K | 6.1M || POT: 180,000
+[3:53:04] JAKA | Js 7h | CALL 50K | 3.3M ; SAMUAL | As Td | RAISE TO 90K | 6.1M || POT: 180,000
+[3:53:10] -
+[3:53:12] JAKA | Js 7h || 3.3M ; SAMUAL | As Td || 6.1M || BOARD: 3h Ts 2d ; POT: 180,000
+[3:53:18] JAKA | Js 7h | CHECK | 3.3M ; SAMUAL | As Td | | 6.1M || BOARD: 3h Ts 2d ; POT: 180,000
+[3:53:36] JAKA | Js 7h | CHECK | 3.3M ; SAMUAL | As Td | | 6.1M || BOARD: 3h Th 2d ; POT: 180,000
+[3:53:40] JAKA | Js 7h | CHECK | 3.3M ; SAMUAL | As Td | BET 55K | 6.1M || BOARD: 3h Td 2d ; POT: 235,000
+[3:53:42] JAKA | Js 7h | FOLD | 3.3M ; SAMUAL | As Td | ✓ 90K | 6.3M || BOARD: 3h Ts 2d ; POT: 235,000
+[3:53:46] -
+[3:55:22] JAKA | 8h 2h | | 3.3M || POT: 90,000
+[3:55:24] TABLE: HEADER: BLINDS 30K/60K ; SAMUAL 6,320,000 BB ; JAKA 3,280,000 D ||  2024 WSOP - $25K HEADS-UP
+[3:55:34] SAMUAL | ?? ?? | BB ; JAKA | 8h 2h | RAISE TO 140K | 3.1M || POT: 200,000
+[3:55:36] SAMUAL | ?? ?? ; JAKA | 8h 2h | RAISE TO 140K | 3.1M || POT: 200,000
+[3:55:38] SAMUAL | ?? ?? | | 6.3M ; JAKA | 8h 2h | RAISE TO 140K | 3.1M || POT: 200,000
+[3:55:44] SAMUAL | Jd 4h | | 6.3M ; JAKA | 8h 2h | RAISE TO 140K | 3.1M || POT: 200,000
+[3:55:52] SAMUAL | Jd 4h | FOLD | 6.3M ; JAKA | 8h 2h | 60K | 3.3M || POT: 200,000
+[3:55:54] TABLE: HEADER: BLINDS 30K/60K ; SAMUAL 6,260,000 D ; JAKA 3,340,000 BB ||  Mother Vegas / Poker-style logo
+[3:55:54] -
+[3:56:16] SAMUAL | As 5s || POT: 90,000
+[3:56:18] SAMUAL | As 5s | | 6.2M || POT: 90,000
+[3:56:38] JAKA | Th 2s ; SAMUAL | As 5s | CALL 30K | 6.2M || POT: 120,000
+[3:56:40] JAKA | Th 2s | CHECK | 3.3M ; SAMUAL | As 5s | CALL 30K | 6.2M || POT: 120,000
+[3:56:52] -
+[3:56:58] JAKA | Th 2s | BB | 3.3M ; SAMUAL | As 5s | D | 6.2M || BOARD: 6h 6d Ks ; POT: 120,000
+[3:57:00] JAKA | Th 2s || 3.3M ; SAMUAL | As 5s || 6.2M || BOARD: 6h 6d Ks ; POT: 120,000
+[3:57:06] JAKA | Th 2s | BB | 3.3M ; SAMUAL | As 5s | D | 6.2M || BOARD: 6h 6d Ks ; POT: 120,000
+[3:57:10] JAKA | Th 2s || 3.3M ; SAMUAL | As 5s || 6.2M || BOARD: 6h 6d Ks ; POT: 120,000
+[3:57:14] -
+[3:57:16] JAKA | Th 2s | BB | 3.3M ; SAMUAL | As 5s | | 6.2M || BOARD: 6h 6d Ks ; POT: 120,000
+[3:57:18] JAKA | Td 2s || 3.3M ; SAMUAL | As 5s || 6.2M || BOARD: 6h 6d Ks Qc ; POT: 120,000
+[3:57:20] JAKA | Th 2s |  | 3.3M ; SAMUAL | As 5s |  | 6.2M || BOARD: 6h 6d Ks Qc ; POT: 120,000
+[3:57:22] JAKA | Th 2s || 3.3M ; SAMUAL | As 5s || 6.2M || BOARD: 6h 6d Ks Qc ; POT: 120,000
+[3:57:24] JAKA | Th 2s | CHECK | 3.3M ; SAMUAL | As 5s | | 6.2M || BOARD: 6h 6d Ks Qc ; POT: 120,000
+[3:57:40] -
+[3:57:44] JAKA | Th 2s | | 3.3M ; SAMUAL | As 5s | | 6.2M || BOARD: 6h 6d Ks Qc Qh ; POT: 120,000
+[3:57:50] JAKA | Th 2s | CHECK | 3.3M ; SAMUAL | As 5s | | 6.2M || BOARD: 6h 6d Ks Qc Qh ; POT: 120,000
+[3:57:52] JAKA | Th 2s | CHECK | 3.3M ; SAMUAL | As 5s || 6.2M || BOARD: 6h 6d Ks Qc Qh ; POT: 120,000
+[3:58:08] JAKA | Th 2s | CHECK | 3.3M ; SAMUAL | As 5s | BET 60K | 6.1M || BOARD: 6h 6d Ks Qc Qh ; POT: 180,000
+[3:58:14] JAKA | Th 2s | FOLD | 3.3M ; SAMUAL | As 5s | ✓ 60K | 6.3M || BOARD: 6h 6d Ks Qc Qh ; POT: 180,000
+[3:58:16] JAKA | Th 2s | FOLD | 3.3M ; SAMUAL | As 5s | 60K | 6.3M || BOARD: 6h 6d Ks Qc Qh ; POT: 180,000
+[3:58:18] TABLE: HEADER: BLINDS 30K/60K ; SAMUAL 6,320,0 ; JAKA 3,280,0 ||  2024 WSOP - $25K HEADS-UP
+[3:58:18] JAKA | Th 2s | FOLD | 3.3M ; SAMUAL | As 5s | 60K | 6.3M || POT: 180,000
+[3:58:20] -
+[3:58:24] TABLE: HEADER: BLINDS 30K/60K ; SAMUAL 6,320,000 BB ; JAKA 3,280,000 D || 
+[3:59:14] JAKA | ?? ?? || 
+[3:59:16] JAKA | 4s 4d || POT: 90,000
+[3:59:18] JAKA | 4s 4d | | 3.3M || POT: 90,000
+[3:59:30] SAMUAL | Kc 7h ; JAKA | 4s 4d | RAISE TO 140K | 3.1M || POT: 200,000
+[3:59:32] SAMUAL | Kc 7h || 6.3M ; JAKA | 4s 4d || RAISE TO 140K | 3.1M || POT: 200,000
+[3:59:34] SAMUAL | Kc 7h | | 6.3M ; JAKA | 4s 4d | RAISE TO 140K | 3.1M || POT: 200,000
+[3:59:48] SAMUAL | Kc 7h || 6.3M ; JAKA | 4s 4d | RAISE TO 140K | 3.1M || POT: 200,000
+[3:59:50] SAMUAL | Kc 7h | CALL 80K | 6.2M ; JAKA | 4s 4d | RAISE TO 140K | 3.1M || POT: 280,000
+[4:00:04] -
+[4:00:08] SAMUAL | Kc 7h || 6.2M ; JAKA | 4s 4d || 3.1M || BOARD: 2h 3c Td ; POT: 280,000
+[4:00:16] SAMUAL | Kc 7h | | 6.2M ; JAKA | 4s 4d | | 3.1M || BOARD: 2h 3c Td ; POT: 280,000
+[4:00:20] SAMUAL | Kc 7h | CHECK | 6.2M ; JAKA | 4s 4d | | 3.1M || BOARD: 2h 3c Td ; POT: 280,000
+[4:00:34] SAMUAL | Kc 7h | CHECK | 6.2M ; JAKA | 4s 4d | BET 140K | 3M || BOARD: 2h 3c Td ; POT: 420,000
+[4:01:00] SAMUAL | Kc 7h | FOLD | 6.2M ; JAKA | 4s 4d | ✓ 140K | 3.4M || BOARD: 2h 3c Td ; POT: 420,000
+[4:01:04] SAMUAL | Kc 7h | FOLD | 6.2M ; JAKA | 4s 4d | 140K | 3.4M || BOARD: 2h 3c Td ; POT: 420,000
+[4:01:06] TABLE: HEADER: BLINDS 30K/60K ; SAMUAL 6,180,000 D ; JAKA 3,420,000 BB || 
+[4:01:06] -
+[4:02:14] JAKA | 7h 6s || 3.4M ; SAMUAL | 8d 3d || 6.1M || BOARD: Jd 7d 7c ; POT: 120,000
+[4:02:22] JAKA | 7h 6s | | 3.4M ; SAMUAL | 8d 3d | | 6.1M || BOARD: Jd 7d 7c ; POT: 120,000
+[4:02:24] -
+[4:02:28] JAKA | 7h 6s || 3.4M ; SAMUAL | 8d 3d || 6.1M || BOARD: Jd 7d 7c 3s ; POT: 120,000
+[4:02:40] JAKA | 7h 6s | BB | 3.4M ; SAMUAL | 8d 3d | D | 6.1M || BOARD: Jd 7d 7c 3s ; POT: 120,000
+[4:02:46] JAKA | 7h 6s || 3.4M ; SAMUAL | 8d 3d || 6.1M || BOARD: Jd 7d 7c 3s ; POT: 120,000
+[4:02:50] JAKA | 7h 6s | BET 160K | 3.2M ; SAMUAL | 8d 3d | — | 6.1M || BOARD: Jd 7d 7c 3s ; POT: 280,000
+[4:02:52] JAKA | 7h 6s | BET 160K | 3.2M ; SAMUAL | 8d 3d | | 6.1M || BOARD: Jd 7d 7c 3s ; POT: 280,000
+[4:03:20] JAKA | 7h 6s | BET 160K | 3.2M ; SAMUAL | 8d 3d | CALL 160K | 6M || BOARD: Jd 7d 7c 3s ; POT: 440,000
+[4:03:30] -
+[4:03:34] JAKA | 7h 6s || 3.2M ; SAMUAL | 8d 3d | | 6M || BOARD: Jd 7d 7c 3s Tc ; POT: 440,000
+[4:03:36] JAKA | 7h 6s || 3.2M ; SAMUAL | 8d 3d | D | 6M || BOARD: Jd 7d 7c 3s Tc ; POT: 440,000
+[4:03:38] JAKA | 7h 6s | | 3.2M ; SAMUAL | 8d 3d | | 6M || BOARD: Jd 7d 7c 3s Tc ; POT: 440,000
+[4:03:40] JAKA | 7h 6s | BB | 3.2M ; SAMUAL | 8d 3d | D | 6M || BOARD: Jd 7d 7c 3s Tc ; POT: 440,000
+[4:03:46] JAKA | 7h 6s || 3.2M ; SAMUAL | 8d 3d | | 6M || BOARD: Jd 7d 7c 3s Tc ; POT: 440,000
+[4:03:54] JAKA | 7h 6s | BB | 3.2M ; SAMUAL | 8d 3d | D | 6M || BOARD: Jd 7d 7c 3s Tc ; POT: 440,000
+[4:03:56] JAKA | 7h 6s | 100% BB | 3.2M ; SAMUAL | 8d 3d | D | 6M || BOARD: Jd 7d 7c 3s Tc ; POT: 440,000
+[4:03:58] JAKA | 7h 6s || 3.2M ; SAMUAL | 8d 3d | | 6M || BOARD: Jd 7d 7c 3s Tc ; POT: 440,000
+[4:04:00] JAKA | 7h 6s | BB | 3.2M ; SAMUAL | 8d 3d | D | 6M || BOARD: Jd 7d 7c 3s Tc ; POT: 440,000
+[4:04:02] JAKA | 7h 6s | | 3.2M ; SAMUAL | 8d 3d | | 6M || BOARD: Jd 7d 7c 3s Tc ; POT: 440,000
+[4:04:04] JAKA | 7h 6s | BET 350K | 2.9M ; SAMUAL | 8d 3d | | 6M || BOARD: Jd 7d 7c 3s Tc ; POT: 790,000
+[4:04:34] JAKA | 7h 6s | ✓ 220K | 3.6M ; SAMUAL | 8d 3d | FOLD | 6M || BOARD: Jd 7d 7c 3s Tc ; POT: 790,000
+[4:04:38] -
+[4:04:42] TABLE: HEADER: BLINDS 30K/60K ; SAMUAL 5,960,000 BB ; JAKA 3,640,000 D || 
+[4:05:06] JAKA | ?? ?? || POT: 90,000
+[4:05:08] JAKA | 4h 2c | | 3.6M || POT: 90,000
+[4:05:14] JAKA | 4h 2c | F | 3.6M || POT: 90,000
+[4:05:16] SAMUAL | Jh 5s | 30K ; JAKA | 4h 2c | FOLD | 3.6M || POT: 90,000
+[4:05:18] TABLE: HEADER: BLINDS 30K/60K ; SAMUAL 5,990,000 D ; JAKA 3,610,000 BB ||  OCTOPI POKER
+[4:05:18] -
+[4:05:42] SAMUAL | ?? ?? || 
+[4:05:44] SAMUAL | Jh 5s || POT: 90,000
+[4:05:46] SAMUAL | Jh 5s | - | 6M || POT: 90,000
+[4:05:48] SAMUAL | Jh 5s | | 6M || POT: 90,000
+[4:05:52] JAKA | Kd Th | ✓ 30K | 30K ; SAMUAL | Jh 5s | FOLD | 6M || POT: 90,000
+[4:05:54] JAKA | Kd Th | ✓ 30K | 3.6M ; SAMUAL | Jh 5s | FOLD | 6M || POT: 90,000
+[4:05:56] -
+[4:06:00] TABLE: HEADER: BLINDS 30K / 60K ; SAMUAL 5,960,000 BB ; JAKA 3,640,000 D ||  Monkey Bet Sticky Facts
+[4:06:20] JAKA | ?? ?? || POT: 90,000
+[4:06:22] JAKA | Qs 7s | - | - || POT: 90,000
+[4:06:24] JAKA | Qs 7s | | 3.6M || POT: 90,000
+[4:06:34] SAMUAL | 3h 2s ; JAKA | Qs 7s | RAISE TO 140K | 3.5M || POT: 200,000
+[4:06:36] SAMUAL | 3h 2s || 5.9M ; JAKA | Qs 7s | RAISE TO 140K | 3.5M || POT: 200,000
+[4:06:38] SAMUAL | 3h 2s | | 5.9M ; JAKA | Qs 7s | RAISE TO 140K | 3.5M || POT: 200,000
+[4:06:42] SAMUAL | 3h 2s | FOLD | 5.9M ; JAKA | Qs 7s | ✓ 60K | 3.7M || POT: 200,000
+[4:06:46] -
+[4:06:48] TABLE: HEADER: BLINDS 30K/60K ; SAMUAL 5,900,000 D ; JAKA 3,700,000 BB ||  GGPOKER
+[4:07:08] SAMUAL | Qs 6s || POT: 90,000
+[4:07:10] SAMUAL | Qs 6s | | 5.9M || POT: 90,000
+[4:07:26] SAMUAL | Qs 6s |  | 5.9M || POT: 90,000
+[4:07:28] SAMUAL | Qs 6s | — | 5.9M || POT: 90,000
+[4:07:30] JAKA | 7c 4c | — ; SAMUAL | Qs 6s | RAISE TO 130K | 5.8M || POT: 190,000
+[4:07:32] JAKA | 7c 4c | | 3.6M ; SAMUAL | Qs 6s | RAISE TO 130K | 5.8M || POT: 190,000
+[4:07:46] JAKA | 7c 4c | 3-BET | 3.3M ; SAMUAL | Qs 6s | RAISE TO 130K | 5.8M || POT: 530
+[4:07:48] JAKA | 7c 4c | 3-BET TO 400K | 3.3M ; SAMUAL | Qs 6s | RAISE TO 130K | 5.8M || POT: 530,000
+[4:08:04] JAKA | 7c 4c | 3-BET TO 400K | 3.3M ; SAMUAL | 0s 6s | RAISE TO 130K | 5.8M || POT: 530,000
+[4:08:08] JAKA | 7c 4c | 3-BET TO 400K | 3.3M ; SAMUAL | Qs 6s | RAISE TO 130K | 5.8M || POT: 530,000
+[4:08:12] JAKA | 7c 4c | 3-BET TO 400K | 3.3M ; SAMUAL | 0s 6s | RAISE TO 130K | 5.8M || POT: 530,000
+[4:08:22] JAKA | 7c 4c | 3-BET TO 400K | 3.3M ; SAMUAL | Qs 6s | RAISE TO 130K | 5.8M || POT: 530,000
+[4:08:28] JAKA | 7c 4c | 3-BET TO 400K | 3.3M ; SAMUAL | 0s 6s | RAISE TO 130K | 5.8M || POT: 530,000
+[4:08:32] JAKA | 7c 4c | 3-BET TO 400K | 3.3M ; SAMUAL | Qs 6s | RAISE TO 130K | 5.8M || POT: 530,000
+[4:08:42] JAKA | 7c 4c | 3-BET TO 400K | 3.3M ; SAMUAL | 0s 6s | RAISE TO 130K | 5.8M || POT: 530,000
+[4:08:44] JAKA | 7c 4c | 3-BET TO 400K | 3.3M ; SAMUAL | Qs 6s | 4-BET TO 1.1M | 4.8M || POT: 1,500,000
+[4:09:10] JAKA | 7c 4c | FOLD | 3.3M ; SAMUAL | Qs 6s | ✓ 400K | 6.3M || POT: 1,500,000
+[4:09:18] TABLE: HEADER: BLINDS 30K/60K ; SAMUAL 6,300,000 BB ; JAKA 3,300,000 D ||  OCTOPI POKER
+[4:09:18] -
+[4:10:18] SAMUAL | As 6c ; JAKA | 5s 4s | RAISE TO 140K | 3.2M || POT: 200,000
+[4:10:20] SAMUAL | As 6c | | 6.2M ; JAKA | 5s 4s | RAISE TO 140K | 3.2M || POT: 200,000
+[4:10:36] SAMUAL | As 6c | CALL 80K | 6.2M ; JAKA | 5s 4s | RAISE TO 140K | 3.2M || POT: 280,000
+[4:10:44] -
+[4:10:48] SAMUAL | As 6c | | 6.2M ; JAKA | 5s 4s | | 3.2M || BOARD: 7c 4c Ah ; POT: 280,000
+[4:10:50] SAMUAL | As 6c || 6.2M ; JAKA | 5s 4s || 3.2M || BOARD: 7c 4c Ah ; POT: 280,000
+[4:10:58] SAMUAL | As 6c | CHECK | 6.2M ; JAKA | 5s 4s | | 3.2M || BOARD: 7c 4c Ah ; POT: 280,000
+[4:11:28] SAMUAL | As 6c | CHECK | 6.2M ; JAKA | 5s 4s | BET 140K | 3M || BOARD: 7c 4c Ah ; POT: 420,000
+[4:11:48] SAMUAL | As 6c | CALL 140K | 6M ; JAKA | 5s 4s | BET 140K | 3M || BOARD: 7c 4c Ah ; POT: 560,000
+[4:11:58] -
+[4:12:00] SAMUAL | As 6c | | 6M ; JAKA | 5s 4s | | 3M || BOARD: 7c 4c Ah 7d ; POT: 560,000
+[4:12:02] SAMUAL | As 6c || 6M ; JAKA | 5s 4s || 3M || BOARD: 7c 4c Ah 7d ; POT: 560,000
+[4:12:08] SAMUAL | As 6c | | 6M ; JAKA | 5s 4s | | 3M || BOARD: 7c 4c Ah 7d ; POT: 560,000
+[4:12:16] SAMUAL | As 6c | CHECK | 6M ; JAKA | 5s 4s | | 3M || BOARD: 7c 4c Ah 7d ; POT: 560,000
+[4:12:24] SAMUAL | As 6c | CHECK | 6M ; JAKA | 5s 4s | CHECK | 3M || BOARD: 7c 4c Ah 7d ; POT: 560,000
+[4:12:26] -
+[4:12:28] SAMUAL | As 6c || 6M ; JAKA | 5s 4s | | 3M || BOARD: 7c 4c Ah 7d Th ; POT: 560,000
+[4:12:50] SAMUAL | As 6c | | 6M ; JAKA | 5s 4s | | 3M || BOARD: 7c 4c Ah 7d Th ; POT: 560,000
+[4:12:52] SAMUAL | As 6c | 100% BB | 6M ; JAKA | 5s 4s | D | 3M || BOARD: 7c 4c Ah 7d Th ; POT: 560,000
+[4:12:54] SAMUAL | As 6c ||  6M ; JAKA | 5s 4s |  | 3M || BOARD: 7c 4c Ah 7d Th ; POT: 560,000
+[4:12:56] SAMUAL | As 6c || 6M ; JAKA | 5s 4s | | 3M || BOARD: 7c 4c Ah 7d Th ; POT: 560,000
+[4:12:58] SAMUAL | As 6c | BET 225K | 5.8M ; JAKA | 5s 4s | | 3M || BOARD: 7c 4c Ah 7d Th ; POT: 785,000
+[4:13:24] SAMUAL | As 6c | ✓ 505K | 6.8M ; JAKA | 5s 4s | CALL 225K | 2.8M || BOARD: 7c 4c Ah 7d Th ; POT: 1,010,000
+[4:13:34] -
+[4:13:36] TABLE: HEADER: BLINDS 30K/60K ; SAMUAL 6,805,000 D ; JAKA 2,795,000 BB ||  Monitor's Gift Multi-Fashion Agency
+[4:14:10] SAMUAL | ?? ?? || POT: 90,000
+[4:14:12] SAMUAL | 9h 8s | - | - || POT: 90,000
+[4:14:14] SAMUAL | 9h 8s | | 6.8M || POT: 90,000
+[4:14:30] JAKA | ?? ?? | BB ; SAMUAL | 9h 8s | RAISE TO 130K | 6.7M || POT: 190,000
+[4:14:32] JAKA | Ac Ks ; SAMUAL | 9h 8s | RAISE TO 130K | 6.7M || POT: 190,000
+[4:14:34] JAKA | Ac Ks | | 2.7M ; SAMUAL | 9h 8s | RAISE TO 130K | 6.7M || POT: 190,000
+[4:14:48] JAKA | Ac Ks | 3-BET TO 450K | 2.3M ; SAMUAL | 9h 8s | RAISE TO 130K | 6.7M || POT: 580,000
+[4:15:08] JAKA | Ac Ks | ✓ 130K | 2.9M ; SAMUAL | 9h 8s | FOLD | 6.7M || POT: 580,000
+[4:15:12] JAKA | Ac Ks | 130K | 2.9M ; SAMUAL | 9h 8s | FOLD | 6.7M || POT: 580,000
+[4:15:14] -
+[4:15:18] TABLE: HEADER: BLINDS 30K/60K ; SAMUAL 6,675,000 BB ; JAKA 2,925,000 D ||  TRUE CI
+[4:15:40] JAKA | ?? ?? || 
+[4:15:42] TABLE: HEADER: BLINDS 40K/80K ; SAMUAL 6,675,000 BB ; JAKA 2,925,000 D ||  2024 WSOP - $25K HEADS-UP
+[4:15:42] JAKA | 5s 5d || POT: 120,000
+[4:15:44] JAKA | 5s 5d | | 2.9M || POT: 120,000
+[4:16:00] SAMUAL | ?? ?? ; JAKA | 5s 5d | RAISE TO 175K | 2.8M || POT: 255,000
+[4:16:02] SAMUAL | 5c 3d ; JAKA | 5s 5d | RAISE TO 175K | 2.8M || POT: 255,000
+[4:16:04] SAMUAL | 5c 3d | | 6.6M ; JAKA | 5s 5d | RAISE TO 175K | 2.8M || POT: 255,000
+[4:16:06] SAMUAL | 5c 3d | FOLD | 6.6M ; JAKA | 5s 5d | ✓ 80K | 3M || POT: 255,000
+[4:16:10] SAMUAL | 5c 3d | FOLD | 6.6M ; JAKA | 5s 5d | 80K | 3M || POT: 255,000
+[4:16:12] TABLE: HEADER: BLINDS 40K / 80K ; SAMUAL 6,595,000 D ; JAKA 3,005,000 BB ||  OCTOPUS POKER
+[4:16:12] -
+[4:16:38] SAMUAL | ?? ?? || 
+[4:16:40] SAMUAL | 7s 4h || POT: 120,000
+[4:16:42] SAMUAL | 7s 4h | — | 6.6M || POT: 120,000
+[4:16:44] SAMUAL | 7s 4h | | 6.6M || POT: 120,000
+[4:16:52] SAMUAL | 7s 4h | ? | 6.6M || POT: 120,000
+[4:16:54] Samual | 7s 4h | | 6.6M || POT: 120,000
+[4:16:56] SAMUAL | 7s 4h | | 6.6M || POT: 120,000
+[4:16:58] JAKA | 6s 3s | - | - ; SAMUAL | 7s 4h | CALL 40K | 6.5M || POT: 160,000
+[4:17:00] JAKA | 6s 3s | | 2.9M ; SAMUAL | 7s 4h | CALL 40K | 6.5M || POT: 160,000
+[4:17:04] JAKA | 6s 3s | CHECK | 2.9M ; SAMUAL | 7s 4h | CALL 40K | 6.5M || POT: 160,000
+[4:17:10] -
+[4:17:14] JAKA | 6s 3s || 2.9M ; SAMUAL | 7s 4h || 6.5M || BOARD: 3h 4s Qd ; POT: 160,000
+[4:17:16] JAKA | 6s 3s | BB | 2.9M ; SAMUAL | 7s 4h | D | 6.5M || BOARD: 3h 4s Qd ; POT: 160,000
+[4:17:18] JAKA | 6s 3s | CHECK | 2.9M ; SAMUAL | 7s 4h | | 6.5M || BOARD: 3h 4s Qd ; POT: 160,000
+[4:17:38] JAKA | 6s 3s | CHECK | 2.9M ; SAMUAL | 7s 4h | BET 80K | 6.4M || BOARD: 3h 4s Qd ; POT: 240,000
+[4:17:50] JAKA | 6s 3s | CALL 80K | 2.8M ; SAMUAL | 7s 4h | BET 80K | 6.4M || BOARD: 3h 4s Qd ; POT: 320,000
+[4:17:58] -
+[4:18:00] JAKA | 6s 3s || 2.8M ; SAMUAL | 7s 4h || 6.4M || BOARD: 3h 4s Qd 7d ; POT: 320,000
+[4:18:06] JAKA | 6s 3s | CHECK | 2.8M ; SAMUAL | 7s 4h | | 6.4M || BOARD: 3h 4s Qd 7d ; POT: 320,000
+[4:18:38] JAKA | 6s 3s | CHECK | 2.8M ; SAMUAL | 7s 4h | BET 250K | 6.2M || BOARD: 3h 4s Qd 7d ; POT: 570,000
+[4:19:08] JAKA | 6s 3s | RAISE TO 750K | 2.1M ; SAMUAL | 7s 4h | BET 250K | 6.2M || BOARD: 3h 4s Qd 7d ; POT: 1,320,000
+[4:20:06] JAKA | 6s 3s | RAISE TO 750K | 2.1M ; SAMUAL | 7s 4h | 3-BET TO 2.845M | 3.6M || BOARD: 3h 4s Qd 7d ; POT: 3,915,000
+[4:20:38] JAKA | 6s 3s | FOLD | 2.1M ; SAMUAL | 7s 4h | ✓ 910K | 7.5M || BOARD: 3h 4s Qd 7d ; POT: 3,915,000
+[4:20:48] TABLE: HEADER: BLINDS 40K/80K ; SAMUAL 7,505,000 BB ; JAKA 2,095,000 D ||  Mother's Cellar / Mother's Cellar Super Hi-Lo...
+[4:20:48] -
+[4:21:22] JAKA | ?? ?? || POT: 120,000
+[4:21:24] JAKA | ?? ?? | | 2.1M || POT: 120,000
+[4:21:26] JAKA | Qs 3d | | 2.1M || POT: 120,000
+[4:21:44] SAMUAL | ?? ?? ; JAKA | Qs 3d | RAISE TO 160K | 1.9M || POT: 240,000
+[4:21:46] SAMUAL | Ts 7c ; JAKA | Qs 3d | RAISE TO 160K | 1.9M || POT: 240,000
+[4:21:48] SAMUAL | Ts 7c | | 7.4M ; JAKA | Qs 3d | RAISE TO 160K | 1.9M || POT: 240,000
+[4:22:12] SAMUAL | Ts 7c | 3-BET TO 420K | 7.1M ; JAKA | Qs 3d | RAISE TO 160K | 1.9M || POT: 580,000
+[4:22:16] SAMUAL | Ts 7c | ✓ 160K | 7.7M ; JAKA | Qs 3d | FOLD | 1.9M || POT: 580,000
+[4:22:20] SAMUA | Js 7c | ✓ 100K | 7.7M ; JAKA | Js 3d | FOLD | 1.9M || 
+[4:22:22] -
+[4:22:24] TABLE: HEADER: BLINDS 40K/80K ; SAMUAL 7,665,000 D ; JAKA 1,935,000 BB ||  Mortimer & Fitt
+[4:22:44] SAMUAL | ?? ?? | - | - || 
+[4:22:46] SAMUAL | 9s 4d | - | - || POT: 120,000
+[4:22:48] SAMUAL | 9s 4d | | 7.6M || POT: 120,000
+[4:22:54] SAMUAL | 9s 4d | NONE | 7.6M || POT: 120,000
+[4:22:56] JAKA | ?? ?? | CHECK | 40K ; SAMUAL | 9s 4d | FOLD | 7.6M || POT: 120,000
+[4:22:58] JAKA | Td 3s | 40K ; SAMUAL | 9s 4d | FOLD | 7.6M || POT: 120,000
+[4:23:00] TABLE: HEADER: BLINDS 40K/80K ; SAMUAL 7,625,000 BB ; JAKA 1,975,000 D ||  "ECLIPSE POKER"
+[4:23:00] -
+[4:23:52] JAKA | Qs 8s | RAISE TO | 1.8M || POT: 240,000
+[4:23:54] SAMUAL | Kd 5s ; JAKA | Qs 8s || RAISE TO 160K | 1.8M || POT: 240,000
+[4:23:56] SAMUAL | Kd 5s || 7.5M ; JAKA | Qs 8s || 1.8M | RAISE TO 160K || POT: 240,000
+[4:24:02] SAMUAL | Kd 5s | | 7.5M ; JAKA | Qs 8s | RAISE TO 160K | 1.8M || POT: 240,000
+[4:24:08] SAMUAL | Kd 5s || 7.5M ; JAKA | Qs 8s || 1.8M | RAISE TO 160K || POT: 240,000
+[4:24:10] SAMUAL | Kd 5s | CALL 80K | 7.5M ; JAKA | Qs 8s | RAISE TO 160K | 1.8M || POT: 320,000
+[4:24:18] -
+[4:24:22] SAMUAL | Kd 5s || 7.5M ; JAKA | Qs 8s || 1.8M || BOARD: 3d Qd 3s ; POT: 320,000
+[4:24:34] SAMUAL | Kd 5s | CHECK | 7.5M ; JAKA | Qs 8s | | 1.8M || BOARD: 3d Qd 3s ; POT: 320,000
+[4:24:40] SAMUAL | Kd 5s | CHECK | 7.5M ; JAKA | Qs 8s | CHECK | 1.8M || BOARD: 3d Qd 3s ; POT: 320,000
+[4:24:42] -
+[4:24:44] SAMUAL | Kd 5s || 7.5M ; JAKA | Qs 8s || 1.8M || BOARD: 3d Qd 3s As ; POT: 320,000
+[4:25:02] SAMUAL | Kd 5s | CHECK | 7.5M ; JAKA | 0s 8s | | 1.8M || BOARD: 3d Qd 3s As ; POT: 320,000
+[4:25:04] SAMUAL | Kd 5s | CHECK | 7.5M ; JAKA | Qs 8s | | 1.8M || BOARD: 3d Qd 3s As ; POT: 320,000
+[4:25:12] SAMUAL | Kd 5s | CHECK | 7.5M ; JAKA | Qs 8s | CHECK | 1.8M || BOARD: 3d Qd 3s As ; POT: 320,000
+[4:25:14] -
+[4:25:16] SAMUAL | Kd 5s | | 7.5M ; JAKA | Qs 8s | | 1.8M || BOARD: 3d Qd 3s As Ts ; POT: 320,000
+[4:25:18] SAMUAL | Kd 5s | BB | 7.5M ; JAKA | Qs 8s || 1.8M || BOARD: 3d Qd 3s As Ts ; POT: 320,000
+[4:25:20] SAMUAL | Kd 5s | BB | 7.5M ; JAKA | Qs 8s | D | 1.8M || BOARD: 3d Qd 3s As Ts ; POT: 320,000
+[4:25:24] SAMUAL | Kd 5s | | 7.5M ; JAKA | Qs 8s || 1.8M || BOARD: 3d Qd 3s As Ts ; POT: 320,000
+[4:25:26] SAMUAL | Kd 5s | BB | 7.5M ; JAKA | Qs 8s || 1.8M || BOARD: 3d Qd 3s As Ts ; POT: 320,000
+[4:25:32] SAMUAL | Kd 5s | BB | 7.5M ; JAKA | Qs 8s | D | 1.8M || BOARD: 3d Qd 3s As Ts ; POT: 320,000
+[4:25:34] SAMUAL | Kd 5s | | 7.5M ; JAKA | Qs 8s || 1.8M || BOARD: 3d Qd 3s As Ts ; POT: 320,000
+[4:25:36] SAMUAL | Kd 5s | CHECK | 7.5M ; JAKA | 0s 8s || 1.8M || BOARD: 3d Qd 3s As Ts ; POT: 320,000
+[4:25:40] SAMUAL | Kd 5s | CHECK | 7.5M ; JAKA | Qs 8s || 1.8M || BOARD: 3d Qd 3s As Ts ; POT: 320,000
+[4:25:44] SAMUAL | Kd 5s | CHECK | 7.5M ; JAKA | 0s 8s || 1.8M || BOARD: 3d Qd 3s As Ts ; POT: 320,000
+[4:25:46] SAMUAL | Kd 5s | CHECK | 7.5M ; JAKA | Qs 8s | | 1.8M || BOARD: 3d Qd 3s As Ts ; POT: 320,000
+[4:25:50] SAMUAL | Kd 5s | CHECK | 7.5M ; JAKA | Qs 8s || 1.8M || BOARD: 3d Qd 3s As Ts ; POT: 320,000
+[4:25:52] SAMUAL | Kd 5s | CHECK | 7.5M ; JAKA | Qs 8s | BET 200K | 1.6M || BOARD: 3d Qd 3s As Ts ; POT: 520,000
+[4:26:24] SAMUAL | Kd 5s | FOLD | 7.5M ; JAKA | Qs 8s | ✓ 160K | 2.1M || BOARD: 3d Qd 3s As Ts ; POT: 520,000
+[4:26:28] SAMUAL | Kd 5s | FOLD | 7.5M ; JAKA | Qs 8s | 160K | 2.1M || BOARD: 3d Qd 3s As Ts ; POT: 520,000
+[4:26:30] TABLE: HEADER: BLINDS 40K/80K ; SAMUAL 7,465,000 D ; JAKA 2,135,000 BB ||  OSTOP POKER
+[4:26:30] -
+[4:26:56] SAMUAL | Jc 5c | D || POT: 120,000
+[4:26:58] SAMUAL | Jc 5c | | 7.4M || POT: 120,000
+[4:27:04] Samual | Jc 5c | | 7.4M || POT: 120,000
+[4:27:08] SAMUAL | Jc 5c | | 7.4M || POT: 120,000
+[4:27:12] SAMUAL | Jc 5c | C | 7.4M || POT: 16
+[4:27:14] JAKA | Jd 7s ; SAMUAL | Jc 5c | CALL 40K | 7.4M || POT: 160,000
+[4:27:16] JAKA | Jd 7s | | 2.1M ; SAMUAL | Jc 5c | CALL 40K | 7.4M || POT: 160,000
+[4:27:32] JAKA | Jd 7s | RAISE TO 240K | 1.9M ; SAMUAL | Jc 5c | CALL 40K | 7.4M || POT: 320,000
+[4:27:52] JAKA | Jd 7s | ✓ 80K | 2.2M ; SAMUAL | Jc 5c | FOLD | 7.4M || POT: 320,000
+[4:27:56] JAKA | Jd 7s | 80K | 2.2M ; SAMUAL | Jc 5c | FOLD | 7.4M || POT: 320,000
+[4:27:58] -
+[4:28:00] TABLE: HEADER: BLINDS 40K / 80K ; SAMUAL 7,385,000 BB ; JAKA 2,215,000 D || 
+[4:28:22] JAKA | ?? ?? || 
+[4:28:24] JAKA | 5d 3c || POT: 120,000
+[4:28:26] JAKA | 5d 3c | | 2.2M || POT: 120,000
+[4:28:38] SAMUAL | ?? ?? | BB ; JAKA | 5d 3c | CALL 40K | 2.1M || POT: 160,000
+[4:28:40] SAMUAL | 8s 2s | BB ; JAKA | 5d 3c | CALL 40K | 2.1M || POT: 160,000
+[4:28:42] SAMUAL | 8s 2s | | 7.3M ; JAKA | 5d 3c | CALL 40K | 2.1M || POT: 160,000
+[4:28:46] SAMUAL | 8s 2s || 7.3M ; JAKA | 5d 3c | CALL 40K | 2.1M || POT: 160,000
+[4:28:48] SAMUAL | 8s 2s | BB | 7.3M ; JAKA | 5d 3c | CALL 40K | 2.1M || POT: 160,000
+[4:28:50] SAMUAL | 8s 2s | ... | 7.3M ; JAKA | 5d 3c | CALL 40K | 2.1M || POT: 160,000
+[4:28:52] SAMUAL | 8s 2s || 7.3M ; JAKA | 5d 3c | CALL 40K | 2.1M || POT: 160,000
+[4:28:54] SAMUAL | 8s 2s | CHECK | 7.3M ; JAKA | 5d 3c | CALL 40K | 2.1M || POT: 160,000
+[4:29:04] -
+[4:29:08] SAMUAL | 8s 2s || 7.3M ; JAKA | 5d 3c || 2.1M || BOARD: Js 3h 4d ; POT: 160,000
+[4:29:14] SAMUAL | 8s 2s | CHECK | 7.3M ; JAKA | 5d 3c | | 2.1M || BOARD: Js 3h 4d ; POT: 160,000
+[4:29:26] SAMUAL | 8s 2s | CHECK | 7.3M ; JAKA | 5d 3c | BET 80K | 2.1M || BOARD: Js 3h 4d ; POT: 240,000
+[4:29:40] SAMUAL | 8s 2s | FOLD | 7.3M ; JAKA | 5d 3c | ✓ 80K | 2.3M || BOARD: Js 3h 4d ; POT: 240,000
+[4:29:42] TABLE: HEADER: BLINDS 40K/80K ; SAMUAL 7,305,000 D ; JAKA 2,295,000 BB ||  2024 WSOP - $25K HEADS-UP
+[4:29:42] SAMUAL | 8s 2s | FOLD | 7.3M ; JAKA | 5d 3c | ✓ 80K | 2.3M || POT: 240,000
+[4:29:44] -
+[4:30:10] SAMUAL | ?? ?? || 
+[4:30:12] SAMUAL | Qh Qc | - | - || POT: 120,000
+[4:30:14] SAMUAL | Qh Qc | | 7.3M || POT: 120,000
+[4:30:32] JAKA | ?? ?? ; SAMUAL | Qh Qc | RAISE TO 175K | 7.1M || POT: 255,000
+[4:30:34] JAKA | As Kh | 43% equity, BB marker ; SAMUAL | Qh Qc | RAISE TO 175K | 7.1M || POT: 255,000
+[4:30:36] JAKA | As Kh | | 2.2M ; SAMUAL | Qh Qc | RAISE TO 175K | 7.1M || POT: 255,000
+[4:30:56] JAKA | As Kh | 3-BET TO 525K | 1.8M ; SAMUAL | Qh Qc | RAISE TO 175K | 7.1M || POT: 700,000
+[4:31:42] JAKA | As Kh | 3-BET TO 525K | 1.8M ; SAMUAL | Qh Qc | 4-BET TO 2.295M | 5M || POT: 2,820,000
+[4:31:44] JAKA | As Kh | ALL IN 2.295M ; SAMUAL | Qh Qc | 4-BET TO 2.295M | 5M || POT: 4,590,000
+[4:32:20] JAKA | As Kh | ALL IN 2.295M | BB ; SAMUAL | Qh Qc | 4-BET TO 2.295M | 5M || POT: 4,590,000
+[4:32:22] JAKA | As Kh | ALL IN 2.295M | 5M ; SAMUAL | Qh Qc | 4-BET TO 2.295M | 5M || POT: 4,590,000
+[4:32:24] JAKA | As Kh | ALL IN 2.295M ; SAMUAL | Qh Qc | 4-BET TO 2.295M | 5M || POT: 4,590,000
+[4:32:26] -
+[4:32:32] JAKA | As Kh | ALL IN 2.295M ; SAMUAL | Qh Qc | | 5M || BOARD: Ah 5h Ks ; POT: 4,590,000
+[4:32:34] SAMUAL | Qh Qc | ... | 5M ; JAKA | As Kh | ALL IN 2.295M ; SAMUAL | Qh Qc | | 5M || BOARD: Ah 5h Ks ; POT: 4,590,000
+[4:32:36] SAMUAL | ?? ?? ; JAKA | As Kh | ALL IN 2.295M ; SAMUAL | Qh Qc | | 5M || BOARD: Ah 5h Ks ; POT: 4,590,000
+[4:32:38] SAMUAL | Qs Qd | 2 OUTS ; JAKA | As Kh | ALL IN 2.295M ; SAMUAL | Qh Qc | | 5M || BOARD: Ah 5h Kh ; POT: 4,590,000
+[4:32:40] SAMUAL | Qs Qd | 2 OUTS ; JAKA | As Kh | ALL IN 2.295M | 5M ; SAMUAL | Qh Qc || BOARD: Ah 5h Kс ; POT: 4,590,000
+[4:32:42] JAKA | As Kh | ALL IN 2.295M ; SAMUAL | Qh Qc | | 5M || BOARD: Ah 5h Kс ; BOARD: Ah 5h Ks ; POT: 4,590,000
+[4:32:44] -
+[4:32:46] SAMUAL | Qs Qd | 2 OUTS ; JAKA | As Kh | ALL IN 2.295M ; SAMUAL | Qh Qc || 5M || BOARD: Ah 5h Kh 4s ; POT: 4,590,000
+[4:32:48] SAMUAL | Qs Qd | 2 OUTS ; JAKA | As Kh | ALL IN 2.295M ; SAMUAL | Qh Qc || 5M || BOARD: Ah 5h Ks 4s ; POT: 4,590,000
+[4:32:50] SAMUAL | Qh Qc | | 5M ; JAKA | As Kh | ALL IN 2.295M || BOARD: Ah 5h Kd 4s ; POT: 4,590,000
+[4:32:52] SAMUAL | Qs Qd | 2 OUTS ; JAKA | As Kh | ALL IN 2.295M ; SAMUAL | Qh Qc | | 5M || BOARD: Ah 5h Ks 4s ; POT: 4,590,000
+[4:32:56] SAMUAL | Qs Qd | 2 OUTS ; JAKA | As Kh | ALL IN 2.295M ; SAMUAL | Qh Qc | | 5M || BOARD: Ah 5h Kc 4s ; POT: 4,590,000
+[4:32:58] SAMUAL | Qs Qd | 2 OUTS ; JAKA | As Kh | ALL IN 2.295M ; SAMUAL | Qh Qc | | 5M || BOARD: As 5h Kc 4s ; POT: 4,590,000
+[4:33:00] SAMUAL | Qs Qd | 2 OUTS ; JAKA | As Kh | ALL IN 2.295M | 5M ; SAMUAL | Qh Qc | | 5M || BOARD: Ah 5h Ks 4s ; POT: 4,590,000
+[4:33:02] JAKA | As Kh | ALL IN 2.295M ; Samual | Qh Qc | | 5M || BOARD: Ah 5h Ks 4s ; POT: 4,590,000
+[4:33:04] -
+[4:33:06] JAKA | As Kh | 2.295M | 4.6M ; SAMUAL | Qh Qc | | 5M || BOARD: Ah 5h Ks 4s 6c ; POT: 4,590,000
+[4:33:08] JAKA | As Kh | ✓ 2.295M | 2.295M ; SAMUA | ?? ?? | | 5M || 
+[4:33:10] -
+[4:33:12] TABLE: HEADER: BLINDS 40K/80K ; SAMUAL 5,010,000 BB ; JAKA 4,590,000 D || 
+[4:35:32] SAMUAL | 8h 5h | ​ | 4.9M ; JAKA | As 4s | RAISE TO 165K | 4.4M || POT: 245,000
+[4:35:34] SAMUAL | 8h 5h | | 4.9M ; JAKA | As 4s | RAISE TO 165K | 4.4M || POT: 245,000
+[4:35:38] JAKA | As 4s | | 4 || POT: 120,000
+[4:35:40] JAKA | As 4s | | 4.6M || POT: 120,000
+[4:35:42] SAMUAL | 8h 5h ; JAKA | As 4s | RAISE TO 170K | 4.4M || POT: 250,000
+[4:35:44] SAMUAL | 8h 5h | | 4.9M ; JAKA | As 4s | RAISE TO 170K | 4.4M || POT: 250,000
+[4:35:46] SAMUAL | 8h 5h | CALL 90K | 4.8M ; JAKA | As 4s | RAISE TO 170K | 4.4M || POT: 340,000
+[4:35:50] -
+[4:35:54] SAMUAL | 8h 5h || 4.8M ; JAKA | As 4s || 4.4M || BOARD: Jc 4d Jh ; POT: 340,000
+[4:36:06] SAMUAL | 8h 5h | CHECK | 4.8M ; JAKA | As 4s | | 4.4M || BOARD: Jc 4d Jh ; POT: 340,000
+[4:36:24] SAMUAL | 8h 5h | CHECK | 4.8M ; JAKA | As 4s | BET 85K | 4.3M || BOARD: Jc 4d Jh ; POT: 425,000
+[4:36:38] SAMUAL | 8h 5h | FOLD | 4.8M ; JAKA | As 4s | ✓ 170K | 4.8M || BOARD: Jc 4d Jh ; POT: 425,000
+[4:36:40] SAMUAL | 8h 5h | FOLD | 4.8M ; JAKA | As 4s | 170K | 4.8M || BOARD: Jc 4d Jh ; POT: 425,000
+[4:36:42] TABLE: HEADER: BLINDS 40K/80K ; SAMUAL 4,840,000 D ; JAKA 4,760,000 BB || 
+[4:36:42] -
+[4:37:24] TABLE: HEADER: BLINDS 50K/100K ; SAMUAL 4,840,000 D ; JAKA 4,760,000 BB || 
+[4:37:26] SAMUAL | Ad 3d || POT: 150,000
+[4:37:28] SAMUAL | Ad 3d | | 4.8M || POT: 150,000
+[4:37:44] JAKA | ?? ?? ; SAMUAL | Ad 3d | RAISE TO 200K | 4.6M || POT: 300,000
+[4:37:46] JAKA | Qs Js | BB ; SAMUAL | Ad 3d | RAISE TO 200K | 4.6M || POT: 300,000
+[4:37:48] JAKA | Qs Js | | 4.7M ; SAMUAL | Ad 3d | RAISE TO 200K | 4.6M || POT: 300,000
+[4:37:50] JAKA | Qs Js || 4.7M ; SAMUAL | Ad 3d | RAISE TO 200K | 4.6M || POT: 300,000
+[4:37:52] JAKA | Qs Js | BB | 4.7M ; SAMUAL | Ad 3d | RAISE TO 200K | 4.6M || POT: 300,000
+[4:37:58] JAKA | Qs Js | | 4.7M ; SAMUAL | Ad 3d | RAISE TO 200K | 4.6M || POT: 300,000
+[4:38:00] JAKA | Qs Js | 3-BET TO | 4.1M ; SAMUAL | Ad 3d | RAISE TO 200K | 4.6M || POT: 900,00
+[4:38:02] JAKA | Qs Js | 3-BET TO 700K | 4.1M ; SAMUAL | Ad 3d | RAISE TO 200K | 4.6M || POT: 900,000
+[4:38:52] JAKA | Qs Js | 3-BET TO 700K | 4.1M ; SAMUAL | Ad 3d | 4-BET TO 4.76M | 80K || POT: 5,460,000
+[4:39:00] JAKA | Qs Js | FOLD | 4.1M ; SAMUAL | Ad 3d | ✓ 700K | 5.5M || POT: 5,460,000
+[4:39:08] -
+[4:39:12] TABLE: HEADER: BLINDS 50K/100K ; SAMUAL 5,540,000 BB ; JAKA 4,060,000 D ||  Monkey's Fist Poker / Monkey's Fist Sports
+[4:39:36] JAKA | ?? ?? || POT: 150,000
+[4:39:38] JAKA | ?? ?? | | 4M || POT: 150,000
+[4:39:50] SAMUAL | Ad 9d | | BB ; JAKA | ?? ?? | RAISE TO 200K | 3.9M || POT: 300,000
+[4:39:52] SAMUAL | Ad 9d | | 5.4M ; JAKA | ?? ?? | RAISE TO 200K | 3.9M || POT: 300,000
+[4:40:06] SAMUAL | Ad 9d | CALL 100K | 5.3M ; JAKA | ?? ?? | RAISE TO 200K | 3.9M || POT: 400,000
+[4:40:16] SAMUAL | Ad 9d | CALL 100K | 5.3M ; JAKA | Jd 2s | RAISE TO 200K | 3.9M || POT: 400,000
+[4:40:18] SAMUAL | Ad 9d || 5.3M ; JAKA | Jd 2s || 3.9M || BOARD: Jh 7c 4h ; POT: 400,000
+[4:40:20] -
+[4:40:22] SAMUAL | Ad 9d | | 5.3M ; JAKA | Jd 2s | | 3.9M || BOARD: Jh 7c 4h ; POT: 400,000
+[4:40:34] SAMUAL | Ad 9d | CHECK | 5.3M ; JAKA | Jd 2s | | 3.9M || BOARD: Jh 7c 4h ; POT: 400,000
+[4:40:56] SAMUAL | Ad 9d | CHECK | 5.3M ; JAKA | Jd 2s | BET 250K | 3.6M || BOARD: Jh 7c 4h ; POT: 650,000
+[4:41:16] SAMUAL | Ad 9d | FOLD | 5.3M ; JAKA | Jd 2s | ✓ 200K | 4.3M || BOARD: Jh 7c 4h ; POT: 650,000
+[4:41:20] -
+[4:41:24] TABLE: HEADER: BLINDS 50K / 100K ; SAMUAL 5,340,000 D ; JAKA 4,260,000 BB ||  Octopi Poker
+[4:41:42] SAMUAL | ?? ?? || 
+[4:41:44] SAMUAL | Qc Th || POT: 150,000
+[4:41:46] SAMUAL | Qc Th | | 5.3M || POT: 150,000
+[4:42:00] JAKA | Kd Kc | | BB ; SAMUAL | Qc Th | RAISE TO 200K | 5.1M || POT: 300,000
+[4:42:02] JAKA | Kd Kc || 4.2M ; SAMUAL | Qc Th | RAISE TO 200K | 5.1M || POT: 300,000
+[4:42:04] JAKA | Kd Kc | | 4.2M ; SAMUAL | Qc Th | RAISE TO 200K | 5.1M || POT: 300,000
+[4:42:08] JAKA | Kd Kc || 4.2M ; SAMUAL | Qc Th | RAISE TO 200K | 5.1M || POT: 300,000
+[4:42:12] JAKA | Kd Kc | | 4.2M ; SAMUAL | Qc Th | RAISE TO 200K | 5.1M || POT: 300,000
+[4:42:14] JAKA | Kd Kc | 3-BET TO 700K | 3.6M ; SAMUAL | Qc Th | RAISE TO 200K | 5.1M || POT: 900,000
+[4:42:32] JAKA | Kd Kc | ✓ 200K | 4.5M ; SAMUAL | Qc Th | FOLD | 5.1M || POT: 900,000
+[4:42:34] -
+[4:42:36] TABLE: HEADER: BLINDS 50K / 100K ; SAMUAL 5,140,000 BB ; JAKA 4,460,000 D ||  ...CTOPI / ...KER
+[4:43:04] JAKA | 8h 2d || POT: 150,000
+[4:43:06] JAKA | 8h 2d | | 4.4M || POT: 150,000
+[4:43:10] JAKA | 8h 2d | FOLD | 4.4M || POT: 150,000
+[4:43:12] SAMUAL | Jd 8d | ✓ 50K ; JAKA | 8h 2d | FOLD | 4.4M || POT: 150,000
+[4:43:14] SAMUAL | Jd 8d | ✓ 50K | 5.2M ; JAKA | 8h 2d | FOLD | 4.4M || POT: 150,000
+[4:43:16] -
+[4:43:18] TABLE: HEADER: BLINDS 50K / 100K ; SAMUAL 5,190,000 D ; JAKA 4,410,000 BB ||  OCTOPI POKER
+[4:43:36] SAMUAL | 8h 3s || POT: 150,000
+[4:43:38] SAMUAL | 8h 3s | | 5.1M || POT: 150,000
+[4:43:44] JAKA | Ah 9s | 50K ; SAMUAL | 8h 3s | FOLD | 5.1M || POT: 150,000
+[4:43:46] JAKA | Ah 9c | 50K | 4.5M ; SAMUAL | 8h 3s | FOLD | 5.1M || POT: 150,000
+[4:43:48] TABLE: HEADER: BLINDS 50K / 100K ; SAMUAL 5,140,000 BB ; JAKA 4,460,000 D ||  OCTOPI POKER
+[4:43:48] -
+[4:44:18] JAKA | Ac 5d | | 4.4M || POT: 150,000
+[4:44:26] SAMUAL | ?? ?? ; JAKA | Ac 5d | RAISE TO 200K | 4.3M || POT: 300,000
+[4:44:28] SAMUAL | Ks 6s ; JAKA | Ac 5d | RAISE TO 200K | 4.3M || POT: 300,000
+[4:44:30] SAMUAL | Ks 6s | | 5M ; JAKA | Ac 5d | RAISE TO 200K | 4.3M || POT: 300,000
+[4:44:46] SAMUAL | Ks 6s | CALL 100K | 4.9M ; JAKA | Ac 5d | RAISE TO 200K | 4.3M || POT: 400,000
+[4:44:52] -
+[4:44:58] SAMUAL | Ks 6s || 4.9M ; JAKA | Ac 5d || 4.3M || BOARD: 9c Ts Qd ; POT: 400,000
+[4:45:00] SAMUAL | Ks 6s | BB | 4.9M ; JAKA | Ac 5d | | 4.3M || BOARD: 9c Ts Qd ; POT: 400,000
+[4:45:02] SAMUAL | Ks 6s | 42% BB | 4.9M ; JAKA | Ac 5d | 58% D | 4.3M || BOARD: 9c Ts Qd ; POT: 400,000
+[4:45:04] SAMUAL | Ks 6s || 4.9M ; JAKA | Ac 5d || 4.3M || BOARD: 9c Ts Qd ; POT: 400,000
+[4:45:10] SAMUAL | Ks 6s | | 4.9M ; JAKA | Ac 5d | | 4.3M || BOARD: 9c Ts Qd ; POT: 400,000
+[4:45:12] SAMUAL | Ks 6s | BB | 4.9M ; JAKA | Ac 5d | D | 4.3M || BOARD: 9c Ts Qd ; POT: 400,000
+[4:45:16] SAMUAL | Ks 6s || 4.9M ; JAKA | Ac 5d || 4.3M || BOARD: 9c Ts Qd ; POT: 400,000
+[4:45:18] SAMUAL | Ks 6s | CHECK | 4.9M ; JAKA | Ac 5d | | 4.3M || BOARD: 9c Ts Qd ; POT: 400,000
+[4:45:20] -
+[4:45:24] SAMUAL | Ks 6s || 4.9M ; JAKA | Ac 5d || 4.3M || BOARD: 9c Ts Qd 3h ; POT: 400,000
+[4:45:28] SAMUAL | Ks 6s | | 4.9M ; JAKA | Ac 5d | | 4.3M || BOARD: 9c Ts Qd 3h ; POT: 400,000
+[4:45:36] SAMUAL | Ks 6s || 4.9M ; JAKA | Ac 5d || 4.3M || BOARD: 9c Ts Qd 3h ; POT: 400,000
+[4:45:40] SAMUAL | Ks 6s | | 4.9M ; JAKA | Ac 5d | | 4.3M || BOARD: 9c Ts Qd 3h ; POT: 400,000
+[4:45:42] SAMUAL | Ks 6s | CHECK | 4.9M ; JAKA | Ac 5d | | 4.3M || BOARD: 9c Ts Qd 3h ; POT: 400,000
+[4:45:46] SAMUAL | Ks 6s | CHECK | 4.9M ; JAKA | Ac 5d | CHECK | 4.3M || BOARD: 9c Ts Qd 3h ; POT: 400,000
+[4:45:50] -
+[4:45:52] SAMUAL | Ks 6s | | 4.9M ; JAKA | Ac 5d || 4.3M || BOARD: 9c Ts Qd 3h 9s ; POT: 400,000
+[4:45:56] SAMUAL | Ks 6s | BB | 4.9M ; JAKA | Ac 5d || 4.3M || BOARD: 9c Ts Qd 3h 9s ; POT: 400,000
+[4:46:04] SAMUAL | Ks 6s | | 4.9M ; JAKA | Ac 5d || 4.3M || BOARD: 9c Ts Qd 3h 9s ; POT: 400,000
+[4:46:06] SAMUAL | Ks 6s | BB | 4.9M ; JAKA | Ac 5d | D | 4.3M || BOARD: 9c Ts Qd 3h 9s ; POT: 400,000
+[4:46:08] SAMUAL | Ks 6s | | 4.9M ; JAKA | Ac 5d | | 4.3M || BOARD: 9c Ts Qd 3h 9s ; POT: 400,000
+[4:46:10] SAMUAL | Ks 6s | CHECK | 4.9M ; JAKA | Ac 5d || 4.3M || BOARD: 9c Ts Qd 3h 9s ; POT: 400,000
+[4:46:12] SAMUAL | Kс 6s | CHECK | 4.9M ; JAKA | As 5d | ✓ 200K | 4.7M ; JAKA | Ac 5d | ✓ 200K | 4.7M ; SAMUAL | Kс 6s | CHECK | 4.9M || BOARD: 9c Ts Qd 3h 9s ; POT: 400,000
+[4:46:14] SAMUAL | Ks 6s | CHECK | 4.9M ; JAKA | Ac 5d | ✓ 200K | 4.7M || BOARD: 9c Ts Qd 3h 9s ; POT: 400,000
+[4:46:18] SAMUAL | Ks 6s | CHECK | 4.9M ; JAKA | Ac 5d | 200K | 4.7M || BOARD: 9c Ts Qd 3h 9s ; POT: 400,000
+[4:46:20] -
+[4:46:24] TABLE: HEADER: BLINDS 50K/100K ; SAMUAL 4,940,000 D ; JAKA 4,660,000 BB ||  poker, Mothership Poker logos
+[4:46:58] SAMUAL | Qs 7h | | 4.9M || POT: 150,000
+[4:47:02] JAKA | ?? ?? ; SAMUAL | Qs 7h | RAISE TO 200K | 4.7M || POT: 300,000
+[4:47:04] JAKA | Ks Qd ; SAMUAL | Qs 7h | RAISE TO 200K | 4.7M || POT: 300,000
+[4:47:06] JAKA | Ks Qd | | 4.6M ; SAMUAL | Qs 7h | RAISE TO 200K | 4.7M || POT: 300,000
+[4:47:08] JAKA | Ks Qd | CALL 100 | 4.5M ; SAMUAL | Qs 7h | RAISE TO 200K | 4.7M || POT: 400,000
+[4:47:10] JAKA | Ks Qd | CALL 100K | 4.5M ; SAMUAL | Qs 7h | RAISE TO 200K | 4.7M || POT: 400,000
+[4:47:16] -
+[4:47:20] JAKA | Ks Qd || 4.5M ; SAMUAL | Qs 7h || 4.7M || BOARD: Ts 6s 4d ; POT: 400,000
+[4:47:38] JAKA | Ks Qd | CHECK | 4.5M ; SAMUAL | Qs 7h | | 4.7M || BOARD: Ts 6s 4d ; POT: 400,000
+[4:47:44] JAKA | Ks Qd | CHECK | 4.5M ; SAMUAL | Qs 7h | BET 125K | 4.6M || BOARD: Ts 6s 4d ; POT: 525,000
+[4:47:56] JAKA | Ks Qd | CALL 125K | 4.3M ; SAMUAL | Qs 7h | BET 125K | 4.6M || BOARD: Ts 6s 4d ; POT: 650,000
+[4:48:02] JAKA | Ks Qd | CALL 125K | 4.3M ; SAMUAL | Qs 7h | BET 125K | 4.6M || BOARD: Th 6s 4d ; POT: 650,000
+[4:48:04] -
+[4:48:08] JAKA | Ks Qd || 4.3M ; SAMUAL | Qs 7h || 4.6M || BOARD: Ts 6s 4d Th ; POT: 650,000
+[4:48:18] JAKA | Ks Qd | | 4.3M ; SAMUAL | Qs 7h | | 4.6M || BOARD: Ts 6s 4d Th ; POT: 650,000
+[4:48:32] JAKA | Ks Qd || 4.3M ; SAMUAL | Qs 7h || 4.6M || BOARD: Ts 6s 4d Th ; POT: 650,000
+[4:48:36] JAKA | Ks Qd | CHEC | 4.3M ; SAMUAL | Qs 7h | | 4.6M || BOARD: Ts 6s 4d Th ; POT: 650,000
+[4:48:38] JAKA | Ks Qd | CHECK | 4.3M ; SAMUAL | Qs 7h | | 4.6M || BOARD: Ts 6s 4d Th ; POT: 650,000
+[4:48:48] JAKA | Ks Qd | CHECK | 4.3M ; SAMUAL | Qs 7h | BET 450K | 4.2M || BOARD: Ts 6s 4d Th ; POT: 1,100,000
+[4:49:06] JAKA | Ks Qd | CALL 450K | 3.9M ; SAMUAL | Qs 7h | BET 450K | 4.2M || BOARD: Ts 6s 4d Th ; POT: 1,550,000
+[4:49:14] -
+[4:49:18] field | value ; ---|--- ; CARDS | 4d ?? || 
+[4:49:20] JAKA | Ks Qd | 100% BB | 3.9M ; SAMUAL | Qs 7h | D | 4.2M || BOARD: Ts 6s 4d Th 5d ; POT: 1,550,000
+[4:49:22] JAKA | Ks Qd || 3.9M ; SAMUAL | Qs 7h | D | 4.2M || BOARD: Ts 6s 4d Th 5d ; POT: 1,550,000
+[4:49:24] JAKA | Ks Qd | CHECK | 3.9M ; SAMUAL | Qs 7h | | 4.2M || BOARD: Ts 6s 4d Th 5d ; POT: 1,550,000
+[4:50:18] JAKA | Ks Qd | CHECK | 3.9M ; SAMUAL | Qs 7h | BET 3.885M | 280K || BOARD: Ts 6s 4d Th 5d ; POT: 5,435,000
+[4:50:24] JAKA | Ks Qd | FOLD | 3.9M ; SAMUAL | Qs 7h | ✓ 775K | 5.7M || BOARD: Ts 6s 4d Th 5d ; POT: 5,435,000
+[4:50:28] -
+[4:50:30] TABLE: HEADER: BLINDS 50K / 100K ; SAMUAL 5,715,000 BB ; JAKA 3,885,000 D || 
+[4:51:00] JAKA | 5h 2c | | 3.8M || POT: 150,000
+[4:51:04] SAMUAL | 8c 4c | 50K | 50K ; JAKA | 5h 2c | FOLD | 3.8M || POT: 150,000
+[4:51:06] SAMUAL | 8c 4c | 50K | 5.8M ; JAKA | 5h 2c | FOLD | 3.8M || POT: 150,000
+[4:51:08] -
+[4:51:12] TABLE: HEADER: BLINDS 50K / 100K ; SAMUAL 5,765,000 D ; JAKA 3,835,000 BB ||  WSO
+[4:51:34] SAMUAL | Tc 6d || POT: 150,000
+[4:51:36] SAMUAL | Tc 6d | | 5.7M || POT: 150,000
+[4:51:54] JAKA | Th 4h ; SAMUAL | Tc 6d | CALL 50K | 5.7M || POT: 200,000
+[4:51:56] JAKA | Th 4h | CHECK | 3.7M ; SAMUAL | Tc 6d | CALL 50K | 5.7M || POT: 200,000
+[4:52:04] -
+[4:52:10] JAKA | Th 4h || 3.7M ; SAMUAL | Tc 6d || 5.7M || BOARD: 8s 5h 9s ; POT: 200,000
+[4:52:12] JAKA | Th 4h | | 3.7M ; SAMUAL | Tc 6d | | 5.7M || BOARD: 8s 5h 9s ; POT: 200,000
+[4:52:14] JAKA | Th 4h | CHECK | 3.7M ; SAMUAL | Tc 6d | | 5.7M || BOARD: 8s 5h 9s ; POT: 200,000
+[4:52:28] JAKA | Th 4h | CHECK | 3.7M ; SAMUAL | Tc 6d | CHECK | 5.7M || BOARD: 8s 5h 9s ; POT: 200,000
+[4:52:30] -
+[4:52:34] JAKA | Th 4h || 3.7M ; SAMUAL | Tc 6d || 5.7M || BOARD: 8s 5h 9s 9c ; POT: 200,000
+[4:52:46] JAKA | Th 4h | CHECK | 3.7M ; SAMUAL | Tc 6d | | 5.7M || BOARD: 8s 5h 9s 9c ; POT: 200,000
+[4:53:14] JAKA | Th 4h | FOLD | 3.7M ; SAMUAL | Tc 6d | ✓ 100K | 5.9M || BOARD: 8s 5h 9s 9c ; POT: 300,000
+[4:53:16] JAKA | Th 4h | FOLD | 3.7M ; SAMUA | Tc 6d | ✓ 100K | 5.9M || 
+[4:53:18] TABLE: HEADER: BLINDS 50K/100K ; SAMUAL 5,865,000 BB ; JAKA 3,735,000 D ||  OSTOPI POKER
+[4:53:18] -
+[4:53:44] JAKA | ?? ?? || 
+[4:53:46] JAKA | Jc 8d || POT: 150,000
+[4:53:48] JAKA | Jc 8d | | 3.7M || POT: 150,000
+[4:54:00] JAKA | Jc 8d | | 3. || POT: 3
+[4:54:02] SAMUAL | As 5h ; JAKA | Jc 8d | RAISE TO 200K | 3.5M || POT: 300,000
+[4:54:04] SAMUAL | As 5h | | 5.8M ; JAKA | Jc 8d | RAISE TO 200K | 3.5M || POT: 300,000
+[4:54:14] SAMUAL | As 5h || 5.8M ; JAKA | Jc 8d | RAISE TO 200K | 3.5M || POT: 300,000
+[4:54:18] SAMUAL | As 5h | CALL 100K | 5.7M ; JAKA | Jc 8d | RAISE TO 200K | 3.5M || POT: 400,000
+[4:54:28] -
+[4:54:32] SAMUAL | As 5h || 5.7M ; JAKA | Jc 8d || 3.5M || BOARD: 6d 2c 5c ; POT: 400,000
+[4:54:46] SAMUAL | As 5h | CHECK | 5.7M ; JAKA | Jc 8d | | 3.5M || BOARD: 6d 2c 5c ; POT: 400,000
+[4:55:00] SAMUAL | As 5h | CHECK | 5.7M ; JAKA | Jc 8d | CHECK | 3.5M || BOARD: 6d 2c 5c ; POT: 400,000
+[4:55:02] -
+[4:55:06] SAMUAL | As 5h || 5.7M ; JAKA | Jc 8d || 3.5M || BOARD: 6d 2c 5c 7s ; POT: 400,000
+[4:55:34] SAMUAL | As 5h | BET 150K | 5.5M ; JAKA | Jc 8d | | 3.5M || BOARD: 6d 2c 5c 7s ; POT: 550,000
+[4:56:04] SAMUAL | As 5h | BET 150K | 5.5M ; JAKA | Jc 8d | RAISE TO 600K | 2.9M || BOARD: 6d 2c 5c 7s ; POT: 1,150,000
+[4:56:32] SAMUAL | As 5h | FOLD | 5.5M ; JAKA | Jc 8d | ✓ 350K | 4.1M || BOARD: 6d 2c 5c 7s ; POT: 1,150,000
+[4:56:38] -
+[4:56:42] TABLE: HEADER: BLINDS 50K/100K ; SAMUAL 5,515,000 D ; JAKA 4,085,000 BB ||  Mother Hen
+[4:57:52] JAKA | Ks 5d || 4M ; SAMUAL | 8d 7c || 5.4M || BOARD: 4d 6h 5s ; POT: 240,000
+[4:57:54] TABLE: HEADER: BLINDS 60K/120K ; SAMUAL 5,515,000 D ; JAKA 4,085,000 BB ||  2024 WSOP - $25K HEADS-UP
+[4:57:54] JAKA | Ks 5d | BB | 4M ; SAMUAL | 8d 7c | D | 5.4M || BOARD: 4d 6h 5s ; POT: 240,000
+[4:57:58] JAKA | Ks 5d || 4M ; SAMUAL | 8d 7c || 5.4M || BOARD: 4d 6h 5s ; POT: 240,000
+[4:58:04] JAKA | Ks 5d | CHECK | 4M ; SAMUAL | 8d 7c | | 5.4M || BOARD: 4d 6h 5s ; POT: 240,000
+[4:58:22] JAKA | Ks 5d | CHECK | 4M ; SAMUAL | 8d 7c | | 5 || BOARD: 4d 6h 5s ; POT: 3
+[4:58:24] JAKA | Ks 5d | CHECK | 4M ; SAMUAL | 8d 7c | BET 125K | 5.3M || BOARD: 4d 6h 5s ; POT: 365,000
+[4:58:34] JAKA | Ks 5d | CALL 125K | 3.8M ; SAMUAL | 8d 7c | BET 125K | 5.3M || BOARD: 4d 6h 5s ; POT: 490,000
+[4:58:42] -
+[4:58:46] JAKA | Ks 5d || BB | 3.8M ; SAMUAL | 8d 7c || D | 5.3M || BOARD: 4d 6h 5s 4h ; POT: 490,000
+[4:58:48] JAKA | Ks 5d || 3.8M ; SAMUAL | 8d 7c || 5.3M || BOARD: 4d 6h 5s 4h ; POT: 490,000
+[4:58:52] JAKA | Ks 5d | 9%, BB | 3.8M ; SAMUAL | 8d 7c || 5.3M || BOARD: 4d 6h 5s 4h ; POT: 490,000
+[4:58:54] JAKA | Ks 5d | BB | 3.8M ; SAMUAL | 8d 7c | D | 5.3M || BOARD: 4d 6h 5s 4h ; POT: 490,000
+[4:58:56] JAKA | Ks 5d | BB | 3.8M ; SAMUAL | 8d 7c | | 5.3M || BOARD: 4d 6h 5s 4h ; POT: 490,000
+[4:58:58] JAKA | Ks 5d || 3.8M ; SAMUAL | 8d 7c || 5.3M || BOARD: 4d 6h 5s 4h ; POT: 490,000
+[4:59:00] JAKA | Ks 5d | BB | 3.8M ; SAMUAL | 8d 7c | D | 5.3M || BOARD: 4d 6h 5s 4h ; POT: 490,000
+[4:59:02] JAKA | Ks 5d | BB | 3.8M ; SAMUAL | 8d 7c | | 5.3M || BOARD: 4d 6h 5s 4h ; POT: 490,000
+[4:59:04] JAKA | Ks 5d || 3.8M ; SAMUAL | 8d 7c || 5.3M || BOARD: 4d 6h 5s 4h ; POT: 490,000
+[4:59:08] JAKA | Ks 5d | BB | 3.8M ; SAMUAL | 8d 7c | D | 5.3M || BOARD: 4d 6h 5s 4h ; POT: 490,000
+[4:59:10] JAKA | Ks 5d | BET 150K | 3.7M ; SAMUAL | 8d 7c | | 5.3M || BOARD: 4d 6h 5s 4h ; POT: 640,000
+[4:59:40] JAKA | Ks 5d | BET 150K | 3.7M ; SAMUAL | 8d 7c | CALL 150K | 5.1M || BOARD: 4d 6h 5s 4h ; POT: 790,000
+[4:59:46] -
+[4:59:52] JAKA | Ks 5d | | 3.7M ; SAMUAL | 8d 7c || 5.1M || BOARD: 4d 6h 5s 4h 7h ; POT: 790,000
+[4:59:54] JAKA | Ks 5d | BB | 3.7M ; SAMUAL | 8d 7c || 5.1M || BOARD: 4d 6h 5s 4h 7h ; POT: 790,000
+[5:00:00] JAKA | Ks 5d |  | 3.7M ; SAMUAL | 8d 7c |  | 5.1M || BOARD: 4d 6h 5s 4h 7h ; POT: 790,000
+[5:00:02] JAKA | Ks 5d | BB | 3.7M ; SAMUAL | 8d 7c | D | 5.1M || BOARD: 4d 6h 5s 4h 7h ; POT: 790,000
+[5:00:04] JAKA | Ks 5d | BB | 3.7M ; SAMUAL | 8d 7c || 5.1M || BOARD: 4d 6h 5s 4h 7h ; POT: 790,000
+[5:00:06] JAKA | Ks 5d | BB | 3.7M ; SAMUAL | 8d 7c | | 5.1M || BOARD: 4d 6h 5s 4h 7h ; POT: 790,000
+[5:00:08] JAKA | Ks 5d | | 3.7M ; SAMUAL | 8d 7c | | 5.1M || BOARD: 4d 6h 5s 4h 7h ; POT: 790,000
+[5:00:10] JAKA | Ks 5d | BB | 3.7M ; SAMUAL | 8d 7c | 100% D | 5.1M || BOARD: 4d 6h 5s 4h 7h ; POT: 790,000
+[5:00:12] JAKA | Ks 5d | BB | 3.7M ; SAMUAL | 8d 7c || 5.1M || BOARD: 4d 6h 5s 4h 7h ; POT: 790,000
+[5:00:16] JAKA | Ks 5d | | 3.7M ; SAMUAL | 8d 7c | | 5.1M || BOARD: 4d 6h 5s 4h 7h ; POT: 790,000
+[5:00:18] JAKA | Ks 5d | CHECK | 3.7M ; SAMUAL | 8d 7c || 5.1M || BOARD: 4d 6h 5s 4h 7h ; POT: 790,000
+[5:00:20] JAKA | Ks 5d | CHECK | 3.7M ; SAMUAL | 8d 7c | | 5.1M || BOARD: 4d 6h 5s 4h 7h ; POT: 790,000
+[5:00:36] JAKA | Ks 5d | CHECK | 3.7M ; SAMUAL | 8d 7c || 5.1M || BOARD: 4d 6h 5s 4h 7h ; POT: 790,000
+[5:00:40] JAKA | Ks 5d | CHECK | 3.7M ; SAMUAL | 8d 7c | | 5.1M || BOARD: 4d 6h 5s 4h 7h ; POT: 790,000
+[5:00:44] JAKA | Ks 5d | CHECK | 3.7M ; SAMUAL | 8d 7c || 5.1M || BOARD: 4d 6h 5s 4h 7h ; POT: 790,000
+[5:00:46] JAKA | Ks 5d | CHECK | 3.7M ; SAMUAL | 8d 7c | ✓ 395K | 5.9M || BOARD: 4d 6h 5s 4h 7h ; POT: 790,000
+[5:00:54] JAKA | Ks 5d | CHECK | 3.7M ; SAMUAL | 8d 7c | 395K | 5.9M || BOARD: 4d 6h 5s 4h 7h ; POT: 790,000
+[5:00:58] JAKA | Ks 5d | CHECK | 3.7M ; SAMUAL | 8d 7c | 395K | 5.9M || 
+[5:01:00] TABLE: HEADER: BLINDS 60K / 120K ; SAMUAL 5,910,000 BB ; JAKA 3,690,000 D ||  OCTOPI POKER
+[5:01:00] -
+[5:01:38] JAKA | Js 4d | | 3.6M || POT: 180,000
+[5:01:50] SAMUAL | Qs ?? ; JAKA | Js 4d | 34% CALL 60K | 3.6M || POT: 240,000
+[5:01:52] SAMUAL | Qs 5s | | 5.8M ; JAKA | Js 4d | CALL 60K | 3.6M || POT: 240,000
+[5:02:02] SAMUAL | Qs 5s || 5.8M ; JAKA | Js 4d | CALL 60K | 3.6M || POT: 240,000
+[5:02:04] SAMUAL | Qs 5s | - | 5.8M ; JAKA | Js 4d | CALL 60K | 3.6M || POT: 240,000
+[5:02:06] SAMUAL | Qs 5s | | 5.8M ; JAKA | Js 4d | CALL 60K | 3.6M || POT: 240,000
+[5:02:10] SAMUAL | Qs 5s | RAISE TO 3.69M | 2.2M ; JAKA | Js 4d | CALL 60K | 3.6M || POT: 3,810,000
+[5:02:16] -
+[5:02:22] SAMUAL | Qs 5s || 5.8M ; JAKA | Js 4d || 3.6M || BOARD: 5c Qc As ; POT: 240,000
+[5:02:48] SAMUAL | Qs 5s | CHECK | 5.8M ; JAKA | Js 4d | | 3.6M || BOARD: 5c Qc As ; POT: 240,000
+[5:02:54] SAMUAL | Qs 5s | CHECK | 5.8M ; JAKA | Js 4d | BET 120K | 3.5M || BOARD: 5c Qc As ; POT: 360,000
+[5:03:22] SAMUAL | Qs 5s | RAISE TO 300K | 5.5M ; JAKA | Js 4d | BET 120K | 3.5M || BOARD: 5c Qc As ; POT: 660,000
+[5:03:42] SAMUAL | Qs 5s | ✓ 240 | 6.2M ; JAKA | Js 4d | FOLD | 3.5M || BOARD: 5c Qc As ; POT: 660,000
+[5:03:44] SAMUAL | Qs 5s | 240K | 6.2M ; JAKA | Js 4d | FOLD | 3.5M || BOARD: 5c Qc As ; POT: 660,000
+[5:03:48] TABLE: HEADER: BLINDS 60K / 120K ; SAMUAL 6,150,000 D ; JAKA 3,450,000 BB ||  OCTOPI POKER
+[5:03:48] -
+[5:04:20] SAMUAL | Ts 5d || POT: 180,000
+[5:04:22] SAMUAL | Ts 5d | | 6.1M || POT: 180,000
+[5:04:30] JAKA | Kd 9d | 60K ; SAMUAL | Ts 5d | FOLD | 6.1M || POT: 180,000
+[5:04:32] JAKA | ?? ?? || 
+[5:04:34] JAKA | ?? ?? || POT: 180,000
+[5:04:36] TABLE: HEADER: BLINDS 60K / 120K ; SAMUAL 6,090,000 BB ; JAKA 3,510,000 D ||  2024 WSOP - $25K HEADS-UP
+[5:04:36] JAKA | ?? ?? | | 3.5M || POT: 180,000
+[5:05:00] SAMUAL | 3s ?? ; JAKA | Js 6d | CALL 60K | 3.4M || POT: 240,000
+[5:05:02] SAMUAL | 3s 3h | | 6M ; JAKA | Js 6d | CALL 60K | 3.4M || POT: 240,000
+[5:05:08] JAKA | Js 6d | | 3.5M || POT: 180,000
+[5:05:34] SAMUAL | 3s 3h ; JAKA | Js 6d | RAISE TO 240K | 3.3M || POT: 360,000
+[5:05:36] SAMUAL | 3s 3h | | 6M ; JAKA | Js 6d | RAISE TO 240K | 3.3M || POT: 360,000
+[5:05:52] SAMUAL | 3s 3h | CALL 120K | 5.9M ; JAKA | Js 6d | RAISE TO 240K | 3.3M || POT: 480,000
+[5:06:02] -
+[5:06:08] SAMUAL | 3s 3h || 5.9M ; JAKA | Js 6d || 3.3M || BOARD: 4c 7s 8s ; POT: 480,000
+[5:06:10] SAMUAL | 3s 3h | | 5.9M ; JAKA | Js 6d | | 3.3M || BOARD: 4c 7s 8s ; POT: 480,000
+[5:06:18] SAMUAL | 3s 3h | CHECK | 5.9M ; JAKA | Js 6d | | 3.3M || BOARD: 4c 7s 8s ; POT: 480,000
+[5:06:46] SAMUAL | 3s 3h | CHECK | 5.9M ; JAKA | Js 6d | BET 250K | 3M || BOARD: 4c 7s 8s ; POT: 730,000
+[5:07:02] SAMUAL | 3s 3h | FOLD | 5.9M ; JAKA | Js 6d | ✓ 240K | 3.8M || BOARD: 4c 7s 8s ; POT: 730,000
+[5:07:08] -
+[5:07:12] TABLE: HEADER: BLINDS 60K / 120K ; SAMUAL 5,850,000 D ; JAKA 3,750,000 BB || 
+[5:07:36] SAMUAL | Kd 3s || POT: 180,000
+[5:07:38] SAMUAL | Kd 3s | | 5.8M || POT: 180,000
+[5:08:02] JAKA | Ah 2c ; SAMUAL | Kd 3s | CALL 60K | 5.7M || POT: 240,000
+[5:08:04] JAKA | Ah 2c | CHECK | 3.6M ; SAMUAL | Kd 3s | CALL 60K | 5.7M || POT: 240,000
+[5:08:14] -
+[5:08:18] JAKA | Ah 2c | BB | 3.6M ; SAMUAL | Kd 3s | | 5.7M || BOARD: 7h 4h Jd ; POT: 240,000
+[5:08:20] JAKA | Ah 2c | CHECK | 3.6M ; SAMUAL | Kd 3s | | 5.7M || BOARD: 7h 4h Jd ; POT: 240,000
+[5:08:36] JAKA | Ah 2c | CHECK | 3.6M ; SAMUAL | Kd 3s | CHECK | 5.7M || BOARD: 7h 4h Jd ; POT: 240,000
+[5:08:40] -
+[5:08:42] JAKA | Ah 2c | BB | 3.6M ; SAMUAL | Kd 3s | D | 5.7M || BOARD: 7h 4h Jd 6s ; POT: 240,000
+[5:08:44] JAKA | Ah 2c | | 3.6M ; SAMUAL | Kd 3s | | 5.7M || BOARD: 7h 4h Jd 6s ; POT: 240,000
+[5:08:46] JAKA | Ah 2c || 3.6M ; SAMUAL | Kd 3s || 5.7M || BOARD: 7h 4h Jd 6s ; POT: 240,000
+[5:08:50] JAKA | Ah 2c | CHECK | 3.6M ; SAMUAL | Kd 3s | | 5.7M || BOARD: 7h 4h Jd 6s ; POT: 240,000
+[5:09:00] TABLE: HEADER: BLINDS 60K / 120K ; Samual 5,850,000 D ; Jaka 3,750,000 BB ||  2024 WSOP - $25K HEADS-UP
+[5:09:06] TABLE: HEADER: BLINDS 60K / 120K ; SAMUAL 5,850,000 D ; JAKA 3,750,000 BB ||  2024 WSOP - $25K HEADS-UP
+[5:09:12] -
+[5:09:14] JAKA | Ah 2c || 3.6M ; SAMUAL | Kd 3s | | 5.7M || BOARD: 7h 4h Jd 6s 9s ; POT: 240,000
+[5:09:16] JAKA | Ah 2c | BB | 3.6M ; SAMUAL | Kd 3s | D | 5.7M || BOARD: 7h 4h Jd 6s 9s ; POT: 240,000
+[5:09:18] JAKA | Ah 2c | 100% BB | 3.6M ; SAMUAL | Kd 3s | D | 5.7M || BOARD: 7h 4h Jd 6s 9s ; POT: 240,000
+[5:09:20] JAKA | Ah 2c | CHECK | 3.6M ; SAMUAL | Kd 3s | | 5.7M || BOARD: 7h 4h Jd 6s 9s ; POT: 240,000
+[5:09:48] JAKA | Ah 2c | CHECK | 3.6M ; SAMUAL | Kd 3s | BET 175 | 5.6M || BOARD: 7h 4h Jd 6s 9s ; POT: 415,00
+[5:09:50] JAKA | Ah 2c | CHECK | 3.6M ; SAMUAL | Kd 3s | BET 175K | 5.6M || BOARD: 7h 4h Jd 6s 9s ; POT: 415,000
+[5:09:52] JAKA | Ah 2c | FOLD | 3.6M ; SAMUAL | Kd 3s | 120K | 6M || BOARD: 7h 4h Jd 6s 9s ; POT: 415,000
+[5:09:54] JAKA | Ah 2c | FOLD | 3.6M ; SAMUAL | Kd 3s | ✓ 120K | 6M || BOARD: 7h 4h Jd 6s 9s ; POT: 415,000
+[5:09:56] -
+[5:10:00] TABLE: HEADER: BLINDS 60K/120K ; SAMUAL 5,970,000 BB ; JAKA 3,630,000 D ||  Monkey Fit
+[5:10:24] TABLE: HEADER: BLINDS 60K / 120K ; SAMUEL 7,500,000? ; JAKE 3,430,000 ||  Poker
+[5:11:32] SAMUAL | Kd Qc | 3-BET TO 3.63M | 2.3M ; JAKA | As 6s | RAISE TO 240K | 3.4M || POT: 3,870,000
+[5:11:36] TABLE: HEADER: BLINDS 60K / 120K ; SAMUAL 5,970,000 BB ; JAKA 3,630,000 D ||  2024 WSOP - $25K HEADS-UP
+[5:12:18] SAMUAL | Kd Qc | 3-BET TO 3.63M | 2.3M ; JAKA | As 6s | ALL IN 3.63M || POT: 7,260,000
+[5:12:48] -
+[5:12:54] SAMUAL | Kd Qc | | 2.3M ; JAKA | As 6s | ALL IN 3.63M || BOARD: Kc Ac Qh ; POT: 7,260,000
+[5:13:00] SAMUAL | Kd Qc | BB | 2.3M ; JAKA | As 6s | ALL IN 3.63M || BOARD: Kc Ac Qh ; POT: 7,260,000
+[5:13:04] SAMUAL | Kd Qc | | 2.3M ; JAKA | As 6s | ALL IN | 3.63M || BOARD: Kc Ac Qh ; POT: 7,260,000
+[5:13:06] SAMUAL | Kd Qc | BB | 2.3M ; JAKA | As 6s | ALL IN 3.63M | 3.63M || BOARD: Kc Ac Qh ; POT: 7,260,000
+[5:13:08] SAMUAL | Kd Qc || 2.3M ; JAKA | As 6s | 25% ALL IN | 3.63M || BOARD: Kc Ac Qh ; POT: 7,260,000
+[5:13:10] -
+[5:13:26] SAMUAL | Kd Qc || 2.3M ; JAKA | As 6s | ALL IN 3.63M || BOARD: Kc Ac Qh 7c ; POT: 7,260,000
+[5:13:28] SAMUAL | Kd Qc || 2.3M ; JAKA | As 6s | 16% ALL IN 3.63M | 3.63M || BOARD: Kc Ac Qh 7c ; POT: 7,260,000
+[5:13:30] SAMUAL | Kd Qc | — | 2.3M ; JAKA | As 6s | ALL IN 3.63M | — || BOARD: Kc Ac Qh 7c ; POT: 7,260,000
+[5:13:32] SAMUAL | Kd Qc | ?? | 2.3M ; JAKA | As 6s | ALL IN 3.63M | ?? || BOARD: Kc Ac Qh 7c ; POT: 7,260,000
+[5:13:34] SAMUAL | Kd Qc | BB | 2.3M ; JAKA | As 6s | ALL IN 3.63M || BOARD: Kc Ac Qh 7c ; POT: 7,260,000
+[5:13:36] SAMUAL | Kd Qc | ? | 2.3M ; JAKA | As 6s | ALL IN 3.63M | ? || BOARD: Kc Ac Qh 7c ; POT: 7,260,000
+[5:13:38] -
+[5:13:42] SAMUAL | Kd Qc | 3.63M | 9.6M ; JAKA | As 6s | ELIMINATED || BOARD: Kc Ac Qh 7c 3h ; POT: 7,260,000
+[5:13:44] SAMUAL | Kd Qc || 9.6M ; JAKA | As 6s | ELIMINATED || BOARD: Kc Ac Qh 7c 3h ; POT: 7,260,000
+[5:13:50] -

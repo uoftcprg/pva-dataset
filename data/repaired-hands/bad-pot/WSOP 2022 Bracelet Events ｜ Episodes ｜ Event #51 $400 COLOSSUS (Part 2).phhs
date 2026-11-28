@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 8000000, 0, 0, 0]
+blinds_or_straddles = [4000000, 8000000, 0, 0, 0]
+min_bet = 8000000
+starting_stacks = [14000000, 78500000, 294500000, 95500000, 61000000]
+actions = ['d dh p1 Tc7c', 'd dh p2 8s2d', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 ????', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 14000000', 'p2 cc', 'p1 sm Tc7c', 'p2 sm 8s2d', 'd db 3d8d5c', 'd db Ac', 'd db Ks']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #51 $400 COLOSSUS (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+players = ['QUACH', 'PELON', 'LASKOWITZ', 'SCOTT', 'JAMES']
+finishing_stacks = [0, 92500000, 294500000, 95500000, 61000000]
+_time = '0:13:26'
+_note = '''Pelon's call of Quach's all-in and the runout 3d8d5c Ac Ks are shown only on the overhead table shot (0:13:34-0:13:42), before Quach's 5th-place graphic (0:13:43). The pot after the call (36,000,000) is never shown; the graphic shows 30,000,000 before it (0:13:28).'''

@@ -1,0 +1,246 @@
+[1]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [30000, 60000, 0, 0, 0]
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [2400000, 1445000, 1840000, 2720000, 540000]
+actions = ['d dh p1 7c3h', 'd dh p2 QdQc', 'd dh p3 8c4c', 'd dh p4 7h6s', 'd dh p5 Jh9c', 'p3 f', 'p4 f', 'p5 f', 'p1 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #40 $10K H.O.R.S.E. Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 1
+players = ['BLUMENTHAL', 'YOCKEY', 'JOHNSON', 'GERHART', 'SHACK-HARRIS']
+finishing_stacks = [2370000, 1475000, 1840000, 2720000, 540000]
+_time = '0:02:24'
+
+[2]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [30000, 60000, 0, 0, 0]
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [2750000, 630000, 2370000, 1445000, 1750000]
+actions = ['d dh p1 JhTh9s7s', 'd dh p2 Qs7d6c3d', 'd dh p3 Kc9c3c2h', 'd dh p4 TsTd6d2c', 'd dh p5 QhQd8c2d', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 120000', 'p2 cc', 'd db Tc9hJd', 'p1 cbr 60000', 'p2 cbr 120000', 'p1 cc', 'd db 2s', 'p1 cc', 'p2 cbr 120000', 'p1 cc', 'd db 5h', 'p1 cc', 'p2 cc', 'p1 sm JhTh9s7s', 'p2 sm']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #40 $10K H.O.R.S.E. Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 2
+players = ['GERHART', 'SHACK-HARRIS', 'BLUMENTHAL', 'YOCKEY', 'JOHNSON']
+finishing_stacks = [3110000, 270000, 2370000, 1445000, 1750000]
+_time = '0:03:40'
+
+[3]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [30000, 60000, 0, 0, 0]
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [270000, 2370000, 1445000, 1750000, 3110000]
+actions = ['d dh p1 JhJc6h2h', 'd dh p2 QcTs6c2c', 'd dh p3 ????????', 'd dh p4 AdKc5d4c', 'd dh p5 AsKdQsTc', 'p3 f', 'p4 cbr 120000', 'p5 cc', 'p1 f', 'p2 cc', 'd db 3c6d3d', 'p2 cc', 'p4 cbr 60000', 'p5 f', 'p2 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #40 $10K H.O.R.S.E. Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 3
+players = ['SHACK-HARRIS', 'BLUMENTHAL', 'YOCKEY', 'JOHNSON', 'GERHART']
+finishing_stacks = [240000, 2250000, 1445000, 2020000, 2990000]
+_time = '0:07:36'
+
+[4]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [30000, 60000, 0, 0, 0]
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [2250000, 1445000, 2020000, 2990000, 240000]
+actions = ['d dh p1 AsJs6h2h', 'd dh p2 QdJh8c3d', 'd dh p3 KdJcTc5d', 'd dh p4 Ah5h4c3s', 'd dh p5 AdAcKsKc', 'p3 f', 'p4 cbr 120000', 'p5 cbr 180000', 'p1 cc', 'p2 f', 'p4 cc', 'd db 4d7hQs', 'p1 cc', 'p4 cbr 60000', 'p5 cc', 'p1 cc', 'd db 8d', 'p1 cc', 'p4 cc', 'd db Td', 'p1 cc', 'p4 cc', 'p1 sm AsJs6h2h', 'p4 sm Ah5h4c3s', 'p5 sm AdAcKsKc']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #40 $10K H.O.R.S.E. Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 4
+players = ['BLUMENTHAL', 'YOCKEY', 'JOHNSON', 'GERHART', 'SHACK-HARRIS']
+finishing_stacks = [2400000, 1385000, 2020000, 2750000, 390000]
+_time = '0:10:04'
+
+[5]
+variant = 'FR'
+ante_trimming_status = false
+antes = [15000, 15000, 15000, 15000, 15000]
+bring_in = 20000
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [420000, 2400000, 1715000, 1930000, 2480000]
+actions = ['d dh p1 ??????', 'd dh p2 8d8cKc', 'd dh p3 Ad4d3s', 'd dh p4 ??????', 'd dh p5 ??????', 'p2 pb', 'p3 cbr 60000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #40 $10K H.O.R.S.E. Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 5
+players = ['SHACK-HARRIS', 'BLUMENTHAL', 'YOCKEY', 'JOHNSON', 'GERHART']
+finishing_stacks = [405000, 2365000, 1795000, 1915000, 2465000]
+_time = '0:13:24'
+
+[6]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [20000, 20000, 20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [2270000, 1900000, 1755000, 3020000]
+actions = ['d dh p1 QsJh3c', 'd dh p2 As3hQd', 'd dh p3 6d2dAd', 'd dh p4 ??????', 'p1 pb', 'p2 cbr 80000', 'p3 cbr 160000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #40 $10K H.O.R.S.E. Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 6
+players = ['BLUMENTHAL', 'YOCKEY', 'JOHNSON', 'GERHART']
+finishing_stacks = [2230000, 1800000, 1915000, 3000000]
+_time = '0:17:58'
+
+[7]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [20000, 20000, 20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [2230000, 1800000, 1915000, 3000000]
+actions = ['d dh p1 Qh6h3c', 'd dh p2 AdKdAh', 'd dh p3 ??????', 'd dh p4 7h7c8c', 'p1 pb', 'p2 cbr 80000', 'p3 f', 'p4 cbr 160000', 'p1 f', 'p2 cc', 'd dh p2 9d', 'd dh p4 Td', 'p2 cc', 'p4 cbr 80000', 'p2 cc', 'd dh p2 Qd', 'd dh p4 4d', 'p2 cbr 160000', 'p4 cc', 'd dh p2 2s', 'd dh p4 Jd', 'p2 cc', 'p4 cc', 'd dh p2 As', 'd dh p4 9c', 'p2 cbr 160000', 'p4 cbr 320000', 'p2 cc', 'p4 sm 7h7c8cTd4dJd9c', 'p2 sm']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #40 $10K H.O.R.S.E. Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 7
+players = ['BLUMENTHAL', 'YOCKEY', 'JOHNSON', 'GERHART']
+finishing_stacks = [2190000, 1060000, 1895000, 3800000]
+_time = '0:19:14'
+
+[8]
+variant = 'F7S/8'
+ante_trimming_status = false
+antes = [20000, 20000, 20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [2140000, 970000, 1945000, 3890000]
+actions = ['d dh p1 ??????', 'd dh p2 7s7cTs', 'd dh p3 JhJd3h', 'd dh p4 ??????', 'p3 pb', 'p4 f', 'p1 f', 'p2 cbr 80000', 'p3 cbr 160000', 'p2 cc', 'd dh p2 Th', 'd dh p3 9s', 'p2 cbr 80000', 'p3 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #40 $10K H.O.R.S.E. Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 8
+players = ['BLUMENTHAL', 'YOCKEY', 'JOHNSON', 'GERHART']
+finishing_stacks = [2120000, 1190000, 1765000, 3870000]
+_time = '0:23:24'
+
+[9]
+variant = 'F7S/8'
+ante_trimming_status = false
+antes = [20000, 20000, 20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [2070000, 1160000, 1605000, 4110000]
+actions = ['d dh p1 7d6c3s', 'd dh p2 ??????', 'd dh p3 Qs6d3c', 'd dh p4 Qc2dAc', 'p3 pb', 'p4 cbr 80000', 'p1 cc', 'p2 f', 'p3 f', 'd dh p1 8h', 'd dh p4 3h', 'p4 cbr 80000', 'p1 cc', 'd dh p1 9d', 'd dh p4 Js', 'p4 cbr 160000', 'p1 cc', 'd dh p1 9h', 'd dh p4 Td', 'p1 cbr 160000', 'p4 cc', 'd dh p1 7h', 'd dh p4 5s', 'p1 cc', 'p4 cc', 'p1 sm 7d6c3s8h9d9h7h', 'p4 sm']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #40 $10K H.O.R.S.E. Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 9
+players = ['BLUMENTHAL', 'YOCKEY', 'JOHNSON', 'GERHART']
+finishing_stacks = [2630000, 1140000, 1565000, 3610000]
+_time = '0:25:30'
+
+[10]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0]
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [3770000, 2710000, 1380000, 1085000]
+actions = ['d dh p1 Kh5h', 'd dh p2 Td8c', 'd dh p3 Ac2c', 'd dh p4 5c3s', 'p3 cbr 160000', 'p4 f', 'p1 f', 'p2 cc', 'd db 4dJs5d', 'p2 cc', 'p3 cc', 'd db 9d', 'p2 cbr 160000', 'p3 cc', 'd db Qd', 'p2 cc', 'p3 cbr 160000', 'p2 cc', 'p3 sm Ac2c', 'p2 sm Td8c']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #40 $10K H.O.R.S.E. Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 10
+players = ['GERHART', 'BLUMENTHAL', 'YOCKEY', 'JOHNSON']
+finishing_stacks = [3730000, 3230000, 900000, 1085000]
+_time = '0:28:58'
+
+[11]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0]
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [3230000, 780000, 1365000, 3570000]
+actions = ['d dh p1 Jd7c6s3d', 'd dh p2 Js5c2s2c', 'd dh p3 Qs8c4s3s', 'd dh p4 Qh9s9h6c', 'p3 f', 'p4 f', 'p1 cbr 160000', 'p2 cc', 'd db 2hThQd', 'p1 cbr 80000', 'p2 cbr 160000', 'p1 cc', 'd db Jh', 'p1 cc', 'p2 cc', 'd db 6d', 'p1 cc', 'p2 cc', 'p1 sm Jd7c6s3d', 'p2 sm Js5c2s2c']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #40 $10K H.O.R.S.E. Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 11
+players = ['BLUMENTHAL', 'YOCKEY', 'JOHNSON', 'GERHART']
+finishing_stacks = [2910000, 1100000, 1365000, 3570000]
+_time = '0:31:22'
+
+[12]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0, 0]
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [1205000, 3770000, 2910000, 1060000]
+actions = ['d dh p1 5c4c3d2c', 'd dh p2 AsKhQd9h', 'd dh p3 ????????', 'd dh p4 AhJc6c3s', 'p3 f', 'p4 cbr 160000', 'p1 cc', 'p2 cc', 'd db Js3cAc', 'p1 cc', 'p2 cc', 'p4 cbr 80000', 'p1 cbr 160000', 'p2 f', 'p4 cc', 'd db Qs', 'p1 cc', 'p4 cbr 160000', 'p1 cc', 'd db 5s', 'p1 cbr 160000', 'p4 f']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #40 $10K H.O.R.S.E. Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 12
+players = ['JOHNSON', 'GERHART', 'BLUMENTHAL', 'YOCKEY']
+finishing_stacks = [1845000, 3610000, 2910000, 580000]
+_time = '0:33:56'
+
+[13]
+variant = 'FR'
+ante_trimming_status = false
+antes = [20000, 20000, 20000, 20000]
+bring_in = 20000
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [2270000, 140000, 1925000, 4610000]
+actions = ['d dh p1 7h2d4h', 'd dh p2 5d4c6c', 'd dh p3 ??????', 'd dh p4 Ac6s8c', 'p4 pb', 'p1 cbr 80000', 'p2 cbr 120000', 'p3 f', 'p4 cc', 'p1 cc', 'd dh p1 8s', 'd dh p2 9h', 'd dh p4 Ts', 'p1 cbr 80000', 'p4 cc', 'd dh p1 6h', 'd dh p2 8h', 'd dh p4 4s', 'p1 cbr 160000', 'p4 cc', 'd dh p1 5h', 'd dh p2 6d', 'd dh p4 9c', 'p1 cbr 160000', 'p4 f', 'p1 sm 7h2d4h8s6h5h', 'p2 sm 5d4c6c9h8h6d', 'd dh p1 ??', 'd dh p2 ??', 'p1 sm ??????????????', 'p2 sm ??????????????']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #40 $10K H.O.R.S.E. Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 13
+players = ['BLUMENTHAL', 'YOCKEY', 'JOHNSON', 'GERHART']
+finishing_stacks = [1890000, 0, 1905000, 4230000]
+_time = '0:40:06'

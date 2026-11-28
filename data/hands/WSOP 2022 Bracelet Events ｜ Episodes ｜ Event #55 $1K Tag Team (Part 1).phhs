@@ -1,0 +1,341 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 150000, 0, 0, 0]
+blinds_or_straddles = [100000, 150000, 0, 0, 0]
+min_bet = 150000
+starting_stacks = [4900000, 2275000, 7975000, 1850000, 1250000]
+actions = ['d dh p1 Ah3d', 'd dh p2 5d2h', 'd dh p3 7s7c', 'd dh p4 6c5h', 'd dh p5 KcJh', 'p3 cbr 300000', 'p4 f', 'p5 f', 'p1 f', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #55 $1K Tag Team (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 1
+players = ['ICHIKAWA-TSUGARU', 'JORSTAD-LEONARD', 'KERSTETTER-PAGGEOT', 'POCHAT-SPITALE', 'KRAEMER-SCHILLER']
+finishing_stacks = [4800000, 1975000, 8375000, 1850000, 1250000]
+_time = '0:03:42'
+
+[2]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 150000, 0, 0, 0]
+blinds_or_straddles = [100000, 150000, 0, 0, 0]
+min_bet = 150000
+starting_stacks = [1975000, 8375000, 1850000, 1250000, 4800000]
+actions = ['d dh p1 Ac3s', 'd dh p2 Jc5h', 'd dh p3 Jd9c', 'd dh p4 9h3d', 'd dh p5 Th2d', 'p3 f', 'p4 f', 'p5 f', 'p1 cbr 1975000', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #55 $1K Tag Team (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 2
+players = ['JORSTAD-LEONARD', 'KERSTETTER-PAGGEOT', 'POCHAT-SPITALE', 'KRAEMER-SCHILLER', 'ICHIKAWA-TSUGARU']
+finishing_stacks = [2275000, 8075000, 1850000, 1250000, 4800000]
+_time = '0:04:42'
+
+[3]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 150000, 0, 0, 0]
+blinds_or_straddles = [100000, 150000, 0, 0, 0]
+min_bet = 150000
+starting_stacks = [8075000, 1850000, 1250000, 4800000, 2275000]
+actions = ['d dh p1 As2c', 'd dh p2 Ac4h', 'd dh p3 ????', 'd dh p4 Ah3s', 'd dh p5 7h7d', 'p3 f', 'p4 f', 'p5 cbr 2275000', 'p1 f', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #55 $1K Tag Team (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 3
+players = ['KERSTETTER-PAGGEOT', 'POCHAT-SPITALE', 'KRAEMER-SCHILLER', 'ICHIKAWA-TSUGARU', 'JORSTAD-LEONARD']
+finishing_stacks = [7975000, 1550000, 1250000, 4800000, 2675000]
+_time = '0:06:06'
+
+[4]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 150000, 0, 0, 0]
+blinds_or_straddles = [100000, 150000, 0, 0, 0]
+min_bet = 150000
+starting_stacks = [2375000, 7975000, 1450000, 1250000, 5200000]
+actions = ['d dh p1 6h5s', 'd dh p2 JhJd', 'd dh p3 8c7s', 'd dh p4 9h9d', 'd dh p5 Qh3s', 'p3 f', 'p4 cbr 1250000', 'p5 f', 'p1 f', 'p2 cc', 'p4 sm 9h9d', 'p2 sm JhJd', 'd db Ac7dQd', 'd db Kh', 'd db As']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #55 $1K Tag Team (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 4
+players = ['JORSTAD-LEONARD', 'KERSTETTER-PAGGEOT', 'POCHAT-SPITALE', 'KRAEMER-SCHILLER', 'ICHIKAWA-TSUGARU']
+finishing_stacks = [2275000, 9325000, 1450000, 0, 5200000]
+_time = '0:07:54'
+
+[5]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 150000, 0, 0]
+blinds_or_straddles = [100000, 150000, 0, 0]
+min_bet = 150000
+starting_stacks = [9325000, 1450000, 5200000, 2275000]
+actions = ['d dh p1 9c6s', 'd dh p2 AsQc', 'd dh p3 KhTs', 'd dh p4 9s6d', 'p3 cbr 300000', 'p4 f', 'p1 f', 'p2 cbr 1300000', 'p3 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #55 $1K Tag Team (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 5
+players = ['KERSTETTER-PAGGEOT', 'POCHAT-SPITALE', 'ICHIKAWA-TSUGARU', 'JORSTAD-LEONARD']
+finishing_stacks = [9225000, 1850000, 4900000, 2275000]
+_time = '0:11:52'
+
+[6]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 150000, 0, 0]
+blinds_or_straddles = [100000, 150000, 0, 0]
+min_bet = 150000
+starting_stacks = [4600000, 2675000, 9225000, 1750000]
+actions = ['d dh p1 Jh9c', 'd dh p2 5c4s', 'd dh p3 Qs7d', 'd dh p4 AcTc', 'p3 f', 'p4 cbr 1750000', 'p1 f', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #55 $1K Tag Team (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 6
+players = ['ICHIKAWA-TSUGARU', 'JORSTAD-LEONARD', 'KERSTETTER-PAGGEOT', 'POCHAT-SPITALE']
+finishing_stacks = [4500000, 2375000, 9225000, 2150000]
+_time = '0:13:48'
+
+[7]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 150000, 0, 0]
+blinds_or_straddles = [100000, 150000, 0, 0]
+min_bet = 150000
+starting_stacks = [2375000, 9225000, 2150000, 4500000]
+actions = ['d dh p1 8h5c', 'd dh p2 AcKc', 'd dh p3 9d2d', 'd dh p4 KsQs', 'p3 f', 'p4 cbr 300000', 'p1 f', 'p2 cbr 4500000', 'p4 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #55 $1K Tag Team (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 7
+players = ['JORSTAD-LEONARD', 'KERSTETTER-PAGGEOT', 'POCHAT-SPITALE', 'ICHIKAWA-TSUGARU']
+finishing_stacks = [2275000, 9625000, 2150000, 4200000]
+_time = '0:15:10'
+
+[8]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 150000, 0, 0]
+blinds_or_straddles = [100000, 150000, 0, 0]
+min_bet = 150000
+starting_stacks = [1850000, 4200000, 2275000, 9925000]
+actions = ['d dh p1 7s6c', 'd dh p2 Td9h', 'd dh p3 Kd4d', 'd dh p4 Kc9c', 'p3 f', 'p4 cbr 4050000', 'p1 f', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #55 $1K Tag Team (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 8
+players = ['POCHAT-SPITALE', 'ICHIKAWA-TSUGARU', 'JORSTAD-LEONARD', 'KERSTETTER-PAGGEOT']
+finishing_stacks = [1750000, 3900000, 2275000, 10325000]
+_time = '0:17:12'
+
+[9]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 150000, 0, 0]
+blinds_or_straddles = [100000, 150000, 0, 0]
+min_bet = 150000
+starting_stacks = [3900000, 2275000, 10325000, 1750000]
+actions = ['d dh p1 7c5c', 'd dh p2 Jc3h', 'd dh p3 8s2c', 'd dh p4 7s2d', 'p3 f', 'p4 f', 'p1 cbr 2125000', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #55 $1K Tag Team (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 9
+players = ['ICHIKAWA-TSUGARU', 'JORSTAD-LEONARD', 'KERSTETTER-PAGGEOT', 'POCHAT-SPITALE']
+finishing_stacks = [4200000, 1975000, 10325000, 1750000]
+_time = '0:17:54'
+
+[10]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 150000, 0, 0]
+blinds_or_straddles = [100000, 150000, 0, 0]
+min_bet = 150000
+starting_stacks = [1975000, 10325000, 1750000, 4200000]
+actions = ['d dh p1 8c5d', 'd dh p2 8s3d', 'd dh p3 As2c', 'd dh p4 7d4h', 'p3 cbr 1750000', 'p4 f', 'p1 f', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #55 $1K Tag Team (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 10
+players = ['JORSTAD-LEONARD', 'KERSTETTER-PAGGEOT', 'POCHAT-SPITALE', 'ICHIKAWA-TSUGARU']
+finishing_stacks = [1875000, 10025000, 2150000, 4200000]
+_time = '0:19:54'
+
+[11]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 150000, 0, 0]
+blinds_or_straddles = [100000, 150000, 0, 0]
+min_bet = 150000
+starting_stacks = [1575000, 10725000, 1750000, 4200000]
+actions = ['d dh p1 Ah7d', 'd dh p2 Th2d', 'd dh p3 Tc4d', 'd dh p4 4h4c', 'p3 f', 'p4 cc', 'p1 cbr 1575000', 'p2 f', 'p4 cc', 'p1 sm Ah7d', 'p4 sm 4h4c', 'd db 5c9c6h', 'd db 8h', 'd db Kh']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #55 $1K Tag Team (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 11
+players = ['JORSTAD-LEONARD', 'KERSTETTER-PAGGEOT', 'POCHAT-SPITALE', 'ICHIKAWA-TSUGARU']
+finishing_stacks = [3450000, 10425000, 1750000, 2625000]
+_time = '0:22:00'
+
+[12]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 150000, 0, 0]
+blinds_or_straddles = [100000, 150000, 0, 0]
+min_bet = 150000
+starting_stacks = [10425000, 1750000, 2625000, 3450000]
+actions = ['d dh p1 QhTs', 'd dh p2 Ah3c', 'd dh p3 8d4h', 'd dh p4 Tc2s', 'p3 f', 'p4 f', 'p1 cbr 1600000', 'p2 cc', 'p1 sm QhTs', 'p2 sm Ah3c', 'd db TdKcJd', 'd db 9h', 'd db 4s']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #55 $1K Tag Team (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 12
+players = ['KERSTETTER-PAGGEOT', 'POCHAT-SPITALE', 'ICHIKAWA-TSUGARU', 'JORSTAD-LEONARD']
+finishing_stacks = [12175000, 0, 2625000, 3450000]
+_time = '0:26:12'
+
+[13]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 150000, 0]
+blinds_or_straddles = [100000, 150000, 0]
+min_bet = 150000
+starting_stacks = [2750000, 12675000, 2825000]
+actions = ['d dh p1 8s3h', 'd dh p2 8c2h', 'd dh p3 7d2c', 'p3 f', 'p1 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #55 $1K Tag Team (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 13
+players = ['JORSTAD-LEONARD', 'KERSTETTER-PAGGEOT', 'ICHIKAWA-TSUGARU']
+finishing_stacks = [2650000, 12775000, 2825000]
+_time = '0:31:48'
+
+[14]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 150000, 0]
+blinds_or_straddles = [100000, 150000, 0]
+min_bet = 150000
+starting_stacks = [12775000, 2825000, 2650000]
+actions = ['d dh p1 4h4d', 'd dh p2 9d7c', 'd dh p3 As5h', 'p3 cbr 1200000', 'p1 f', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #55 $1K Tag Team (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 14
+players = ['KERSTETTER-PAGGEOT', 'ICHIKAWA-TSUGARU', 'JORSTAD-LEONARD']
+finishing_stacks = [12675000, 2525000, 3050000]
+_time = '0:32:12'
+
+[15]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 150000, 0]
+blinds_or_straddles = [100000, 150000, 0]
+min_bet = 150000
+starting_stacks = [2525000, 3050000, 12675000]
+actions = ['d dh p1 3s3h', 'd dh p2 7h4c', 'd dh p3 As2c', 'p3 cbr 2900000', 'p1 f', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #55 $1K Tag Team (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 15
+players = ['ICHIKAWA-TSUGARU', 'JORSTAD-LEONARD', 'KERSTETTER-PAGGEOT']
+finishing_stacks = [2425000, 2750000, 13075000]
+_time = '0:34:36'
+
+[16]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [13175000, 2425000, 2650000]
+actions = ['d dh p1 Td8d', 'd dh p2 9s8s', 'd dh p3 Ad5d', 'p3 cbr 1300000', 'p1 f', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #55 $1K Tag Team (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 16
+players = ['KERSTETTER-PAGGEOT', 'ICHIKAWA-TSUGARU', 'JORSTAD-LEONARD']
+finishing_stacks = [13075000, 2025000, 3150000]
+_time = '0:36:36'
+
+[17]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [2025000, 3150000, 13075000]
+actions = ['d dh p1 JsTh', 'd dh p2 7s2s', 'd dh p3 3h3d', 'p3 cbr 2950000', 'p1 f', 'p2 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #55 $1K Tag Team (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 17
+players = ['ICHIKAWA-TSUGARU', 'JORSTAD-LEONARD', 'KERSTETTER-PAGGEOT']
+finishing_stacks = [1925000, 2750000, 13575000]
+_time = '0:37:48'
+
+[18]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [2750000, 13575000, 1925000]
+actions = ['d dh p1 7c2d', 'd dh p2 Qs8h', 'd dh p3 7h3c', 'p3 f', 'p1 f']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #55 $1K Tag Team (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 18
+players = ['JORSTAD-LEONARD', 'KERSTETTER-PAGGEOT', 'ICHIKAWA-TSUGARU']
+finishing_stacks = [2650000, 13675000, 1925000]
+_time = '0:38:48'
+
+[19]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 200000, 0]
+blinds_or_straddles = [100000, 200000, 0]
+min_bet = 200000
+starting_stacks = [13675000, 1925000, 2650000]
+actions = ['d dh p1 8d7d', 'd dh p2 QhTs', 'd dh p3 9c3h', 'p3 f', 'p1 cbr 1725000', 'p2 cc', 'p1 sm 8d7d', 'p2 sm QhTs', 'd db 6s3dAh', 'd db 4c', 'd db 8s']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #55 $1K Tag Team (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 19
+players = ['KERSTETTER-PAGGEOT', 'ICHIKAWA-TSUGARU', 'JORSTAD-LEONARD']
+finishing_stacks = [15600000, 0, 2650000]
+_time = '0:39:36'
